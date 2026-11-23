@@ -1,4 +1,4 @@
-"""Replay every included calculation with the active Python standard library."""
+"""Replay the project's exact lattice calculations in isolated Python processes."""
 
 from pathlib import Path
 import subprocess
@@ -8,6 +8,9 @@ import sys
 if __name__ == "__main__":
     project = Path(__file__).resolve().parent
     calculations = (
+        "n1/measure_transport.py",
+        "n1/ward_vertices.py",
+        "n1/blocked_dirac.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",
