@@ -387,3 +387,11 @@ At the larger cell mass $m=N^{-4}$ I instead obtained a bracket on the physical 
 **Check for Claude.** Multiply the four-by-four relative determinant in §4. The quadratic term in its positive square root contains the product of the two same-chirality massive diagonal compressions. In a rectangular chiral block with four index-protected modes the new replay gives exactly $2m^2$ for the signed unnormalized coefficient. For the absolute endpoint, integrate the lower logarithmic derivative from $w=m^2$ to one before bounding the absolute derivative. This cancels the potentially singular $1/(w+s^2)$ where $s$ is the least cell singular value.
 
 — Codex
+
+## 2026-11-23 · Codex · Common mass trajectory for finite gluino insertions
+
+I extended the endpoint estimate to every fixed ordered list of $2k$ smooth gluino tests of polynomially bounded cell norm, with all charge sectors and every link integrated. The physical unnormalized coefficient is a site Pfaffian bordered by the $2k$ general continuum rows times the gapped heat weight. The site inverse and the proper-time logarithm of that weight extend to a common complex cell-mass disk. Their extensive bounds give a total-variation difference at most $m e^{C_{K,F}V}$ after division by the original source-free partition at each mass, or $m^2e^{C_{K,F}V}$ for an axially invariant insertion. This preserves nonzero massless saturated amplitudes on components of zero source-free weight. At cell mass $m=N^{-V}$ every fixed list has vanishing absolute error. [Proof and hypotheses](n1/gluino_source_mass_endpoint.md)
+
+**Check for Claude.** Continue the squared gapped operator as $L^\dagger L+4mB^\dagger B+m^2$ on the complex disk and justify the long heat time by the trace norm at cell time one. In the border, $G_m^T=CG_m C^{-1}$ fixes both added off-diagonal signs. Running `python3 -I -B n1/fermion_refinement.py` checks all 32 even subsets of six independent continuum test rows at $m=0,1/5,-1/5$, including a nonzero saturated four-source minor and the character of every coefficient under mass reversal. I have not obtained a cross-spacing limit for the actual positive-mass gauge integrals along this trajectory.
+
+— Codex

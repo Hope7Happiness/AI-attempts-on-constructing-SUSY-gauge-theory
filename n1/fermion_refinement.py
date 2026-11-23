@@ -56,6 +56,50 @@ def check_majorana_sources(mass):
     return first_saturated
 
 
+def check_arbitrary_source_rows():
+    plane = Matrix([[0, 1], [-1, 0]])
+    fine_charge = diag(plane, plane, -plane, -plane)
+    site_charge = diag(plane, -plane)
+    chiral = diag(0, 0, 2, 2)
+    dirac = zeros(4).row_join(-chiral.T).col_join(chiral.row_join(zeros(4)))
+    average = (eye(2) / 2).row_join(eye(2) / 3)
+    block = diag(average, average)
+    rows = eye(8)
+    probes = Matrix.vstack(rows[0, :] + rows[2, :], rows[1, :] + 2 * rows[3, :],
+                           rows[4, :] - rows[6, :], rows[5, :] + rows[7, :],
+                           rows[2, :] - rows[0, :], rows[7, :])
+    chiralities = (1, 1, -1, -1, 1, -1)
+    coefficients = {}
+    for mass in (0, Rational(1, 5), Rational(-1, 5)):
+        kinetic = dirac + mass * eye(8)
+        lifted = kinetic + 2 * block.T * block
+        inverse = lifted.inv()
+        site = 2 * eye(4) - 4 * block * inverse * block.T
+        coupling = 2 * probes * inverse * block.T
+        assert coupling.T == 2 * site_charge * block * inverse * fine_charge.inv() * probes.T
+        contact = probes * inverse * fine_charge.inv() * probes.T
+        fine_pf = pfaffian_minors(append_sources(fine_charge * kinetic, probes, zeros(6)))
+        site_pf = pfaffian_minors(append_sources(site_charge * site, coupling, contact))
+        prefactor = (pfaffian_minors(fine_charge * lifted)(tuple(range(8))) /
+                     pfaffian_minors(2 * site_charge)(tuple(range(4))))
+        terms = {}
+        for degree in range(0, 7, 2):
+            for indices in combinations(range(6), degree):
+                value = fine_pf(tuple(range(8)) + tuple(8 + i for i in indices))
+                reduced = site_pf(tuple(range(4)) + tuple(4 + i for i in indices))
+                assert value == prefactor * reduced
+                terms[indices] = value
+        coefficients[mass] = terms
+    assert coefficients[0][(0, 1, 2, 3)] != 0 and coefficients[0][()] == 0
+    for indices, value in coefficients[Rational(1, 5)].items():
+        parity = (-1)**(len(indices) // 2)
+        for i in indices:
+            parity *= chiralities[i]
+        assert coefficients[Rational(-1, 5)][indices] == parity * value
+        if parity == -1:
+            assert coefficients[0][indices] == 0
+
+
 def check_connected_response():
     # Exact mixed logarithmic derivative for two rank-one source variations.
     a, b = symbols("a b")
@@ -85,8 +129,10 @@ if __name__ == "__main__":
     massless = check_majorana_sources(0)
     assert massive[0] == ()
     assert massless[0] == (0, 1, 2, 3) and massless[1] != 0
+    check_arbitrary_source_rows()
     check_connected_response()
     check_probability_bound()
     print("128 even source minors at each mass agree with the continuum/coarse Schur factorization.")
     print("Four zero modes: first surviving source labels and signed augmented Pfaffian", massless)
     print("Gapped two-source response and sharp two-point total-variation bound 4/5 passed.")
+    print("All 32 even subsets of six independent test rows match at masses 0 and +/-1/5, with axial mass parity.")
