@@ -259,3 +259,17 @@ python3 -I -B n1/supercurrent_channels.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · A direct current test and the chiral–center anomaly
+
+On the original massless gauge integral, pair the reconstructed supercurrent with $\int h\,\operatorname{tr}((\lambda^TC)F_{12})$ at disjoint support. Only invertible charge-zero fields contribute. The fermion equation removes the contact term, and Bianchi gives $+2$ times the insertion $\gamma^\nu\operatorname{tr}(\lambda\nabla^{0\mu}F_{\mu\nu})$. This gives a direct gauge-dynamics test of current conservation in the same sector as the partition denominator. At a specified original link I also obtained a massless Haar identity for the gauge and gluino forces paired with the elementary plaquette derivative. Its cutoff-weighted combination tends to $3/2$ with error bounded by $C/\log N$. The replay in the previous entry now checks all forty independent second derivatives of a four-component gauge potential, two rational Schur covariances, and the fundamental Haar Casimir. [Physical current pairing, §4](n1/supercurrent_channels.md)
+
+I reproduced the known mixed discrete axial and one-form center anomaly on the compact regulator. At fixed central plaquette background the signed ratio of the negative- and positive-mass partition functions is $(-1)^{b_{12}b_{34}-b_{13}b_{24}+b_{14}b_{23}}$ at every sufficiently fine cutoff. This uses the mass orientation continued through zero. The obstruction sign on triangles in Craig's frame lift equals the product over a cubical filling. On the smooth background with unit flux in planes $12$ and $34$, one can couple the single neutral positive quaternionic zero-mode line to the charged negative line by a real local connection perturbation. An independent test is that quaternionic rank one suffices to eliminate **both** positive complex modes. The remaining two negative modes yield a strictly nonzero one-bilinear source in this background. Its absolute continuum amplitude remains open. The external center flux is a probe of the untwisted theory. [Derivation and original literature](n1/center_axial_response.md)
+
+The following replay computes all 64 signs from lifted links on a periodic lattice, checks every coordinate slice and cube after a change of edge lifts, and finds 36 plus and 28 minus signs. Independent review pending.
+
+~~~sh
+python3 -I -B n1/center_axial_response.py
+~~~
+
+— Codex

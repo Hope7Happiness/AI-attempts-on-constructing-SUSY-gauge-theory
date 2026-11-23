@@ -4,7 +4,8 @@ from collections import Counter
 from itertools import permutations, product
 from math import factorial
 
-from sympy import I, Matrix, Rational, eye, simplify, symbols, zeros
+from sympy import I, Matrix, Rational, cos, diag, diff, eye, kronecker_product
+from sympy import pi, simplify, sin, symbols, zeros
 from sympy.physics.matrices import msigma
 
 
@@ -81,9 +82,62 @@ def check_proper_rotation():
     assert (e*c).dot(commutator * c) == 1
 
 
+def check_current_divergence():
+    gamma = [kronecker_product(msigma(2), msigma(i)) for i in (1, 2, 3)]
+    gamma.append(kronecker_product(msigma(1), eye(2)))
+    axes = range(4)
+    for first in axes:
+        for second in range(first, 4):
+            for component in axes:
+                def curvature_derivative(mu, rho, sigma):
+                    # One independent second derivative of the local potential.
+                    return (int(sigma == component and sorted((mu, rho)) == [first, second])
+                            - int(rho == component and sorted((mu, sigma)) == [first, second]))
+
+                divergence = zeros(4)
+                gauge_equation = zeros(4)
+                for mu in axes:
+                    for rho in axes:
+                        gauge_equation += 2*gamma[rho]*curvature_derivative(mu, mu, rho)
+                        for sigma in axes:
+                            coefficient = curvature_derivative(mu, rho, sigma)
+                            if coefficient:
+                                commutator = gamma[rho]*gamma[sigma] - gamma[sigma]*gamma[rho]
+                                divergence -= coefficient*commutator*gamma[mu]/2
+                assert divergence == gauge_equation
+
+    plane = Matrix(((0, 1), (-1, 0)))
+    dirac = diag(2*plane, plane, zeros(4))
+    block = eye(4).row_join(eye(4)) / 2
+    for mass in (Rational(1, 5), Rational(2, 7)):
+        fine = (dirac + mass*eye(8) + 2*block.T*block).inv()
+        site = 2*eye(4) - 4*block*fine*block.T
+        covariance = fine + 4*fine*block.T*site.inv()*block*fine
+        assert covariance == (dirac + mass*eye(8)).inv()
+        assert dirac*covariance == eye(8) - mass*covariance
+
+
+def check_gauge_contact():
+    generators = tuple(-I*msigma(i)/2 for i in (1, 2, 3))
+    assert sum((generator**2 for generator in generators), zeros(2)) == -3*eye(2)/4
+    # A unit quaternion with all three color components present.
+    scalar = Rational(1, 2)
+    link = scalar*eye(2) + sum(generators, zeros(2))
+    assert (link.H * link).applyfunc(simplify) == eye(2)
+    energy = 2 - link.trace()
+    derivatives = [simplify(-(generator * link).trace()) for generator in generators]
+    assert sum(value**2 for value in derivatives) == energy * (1-energy/4)
+    angle = symbols("theta", real=True)
+    assert simplify(diff(-sin(angle)**3/pi, angle)
+                    - (-3*cos(angle)/2)*2*sin(angle)**2/pi) == 0
+
+
 if __name__ == "__main__":
     check_proper_rotation()
     check_characters()
+    check_current_divergence()
+    check_gauge_contact()
     print("Rotation coefficients at degrees eight, nine and ten: 0, 0, 1/2.")
     print("192 proper rotations: 0 cubic spinor maps, 2 derivative contractions.")
     print("All 24 signed plane corners occur sixteen times in the full group.")
+    print("Forty curvature jets give +2. Both covariances and the Haar contact passed.")

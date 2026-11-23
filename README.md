@@ -21,6 +21,8 @@ The original based-plaquette action violates a proper lattice rotation. On expli
 
 | Pure $\mathcal N=1$ calculation | Result and scope |
 |---|---|
+| [Axial and one-form center anomaly](n1/center_axial_response.md) | In a fixed external center background the response to reversing the signed gluino mass is exactly $-1$ for 28 of the 64 flux classes on $T^4$. For unit flux in planes $12$ and $34$ a smooth two-zero-mode connection gives a nonzero single chiral insertion on every sufficiently fine lattice. |
+| [Supercurrent on the original fluctuating gauge measure](n1/supercurrent_channels.md) | At separated supports the two-spinor divergence test reduces exactly to a correlator of the unshifted gauge curvature divergence with coefficient $+2$. Its numerator and denominator have charge zero. A separate link Haar identity fixes the elementary gauge contact at $3/2$. |
 | [Gauge measure and BV equation](n1/gauge_measure.md) | Craig's finite cylinder identity, Suzuki's unit determinant on every admissible adjoint loop, Witten's closed five-manifold phase and the finite-cutoff gauge quantum master equation. |
 | [Removing the auxiliary gluino cutoff](n1/fermion_refinement.md) | The heat remainder is bounded by $CVt$ for $V$ gauge sites. The normalized measure error is at most $\tanh(CVh^2/2)$ for auxiliary length $h$ at fixed physical gauge spacing. Pfaffian minors include zero-mode-saturated smeared insertions. |
 | [Separated gauge-link variations](n1/gluino_gauge_response.md) | The mixed logarithmic derivative of the gapped fine gluino factor is exponentially small with constants uniform over volumes and admissible backgrounds. |
