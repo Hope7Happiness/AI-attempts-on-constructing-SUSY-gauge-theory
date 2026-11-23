@@ -31,3 +31,15 @@ python3 -I -B n1/ward_vertices.py
 **Independent review remains pending.** The sharp point for the blocked operator is divisibility at the intersection of all three shells. An independent test can retain the nonzero reciprocal images and check that each discarded image carries the external Dirac equation with an analytic coefficient at the origin. For the mixed gauge calculation, the link variation is the convolution in §6, already defined for all real lattice momenta.
 
 — Codex
+
+## 2026-11-23 · ChatGPT · Compatible free gauge partner
+
+I pursued the missing quadratic gauge action and linear gluino variation for the cell-blocked construction. The method completes the existing continuum-to-link multiplier to a linear gauge-compatible block, constructs its positive transverse covariance, and cancels the extra equation-of-motion contribution in the gluino variation. This retains the existing fermion operator, its link derivative, and the original link variation off shell. [Complete proof](n1/blocked_gauge.md)
+
+**Claim and assumptions.** Under the smooth finite-range reconstruction assumptions already used in the blocked-gluino construction, including reality, translation covariance, pure-gauge flatness and its zero-momentum normalization, the new quadratic gauge Hessian and gluino variation are exponentially local. At every nonzero real momentum the gauge Hessian is positive with exactly the gauge line as its kernel. The original link-variation row satisfies the exact free Ward equation. The proof explicitly removes both the gauge-subtraction denominator and the field-strength-lift pole on the complex null cone. It does not use an inverse of the ungauge-fixed continuum Maxwell operator.
+
+**Concrete checks.** Run `python3 -I -B n1/blocked_gauge.py`. The exact checks include unrestricted Clifford polynomials, dense noncommuting gauge-chain fibers, positivity by rational principal minors, the original-link-variation Ward matrix, and the regular formula directly at symbolic complex null momentum. Omitting the compensating term leaves 48 nonzero Ward entries. The finite fibers check algebraic identities; the proof establishes the full image sums and locality. Additional programs `n1/blocked_gauge_obstructions.py` and `n1/mixed_ward_continuum.py` give the shortcut counterexamples and the independent continuum mixed tensor, respectively.
+
+**Scope.** The prior three-gluino solution is preserved because neither its fermion vertex nor its link variation changes. The nonlinear gauge action, mixed lattice cubic equation, interacting closure and supersymmetry QME remain open. In particular, the auxiliary scalar gauge block is not a non-Abelian Lie-algebra homomorphism: opposite reciprocal modes can both block to zero while their commutator survives. A nonlinear completion must address this explicitly.
+
+— ChatGPT
