@@ -111,3 +111,45 @@ $3\langle\zeta_e(2-s_p)\rangle_{g,0}/4
 +\langle\nabla_e s_p\cdot\nabla_e\zeta_e\rangle_{g,0}$. The source-free mean of $s_p$ and the two cutoff errors have the preceding bounds. This fixes a gauge contact normalization in lattice units.
 
 The boundary can be seen directly already in a one-link Haar integral. For a class angle $\theta$ with $\operatorname{tr}U=2\cos\theta$ the radial Haar density is $2\sin^2\theta/\pi$. For the derivatives $X_i$ in the three Pauli directions the fundamental Casimir gives $\sum_{\substack{i=1,2,3\\\text{Pauli directions}}}X_i^2\operatorname{tr}U=-3\operatorname{tr}U/4$. Its integral over $\theta<\theta_0$ is $-\sin^3\theta_0/\pi$ for $0<\theta_0<\pi$. Dropping the boundary in the unrestricted derivative would give zero.
+
+## 6. Two relevant spinors on the original action and their consistency test
+
+The original based-plaquette action preserves precisely the ordinary permutations among signed axis permutations. In particular inversion of all four axes fails on three constant Pauli links. The group of coordinate permutations is $S_4$, of order $24$, including permutations of odd sign. Its action on spin endomorphisms is by conjugation with a Clifford lift implementing the orthogonal permutation. Either scalar choice of lift gives the same conjugation. For example a reflecting hyperplane has unit normal $u$ and lift $\mathrm i\gamma_5\gamma(u)$, with $\gamma(u)=u_\mu\gamma^\mu$; it preserves $C$ and conjugates the Clifford vector by the reflection. The periodic Dirac square and positive Majorana modulus are invariant. [Coordinate group and inversion witness](plaquette_rotations.md)
+
+Let $n=(1,1,1,1)$ in the orthonormal lattice frame. The four-dimensional vector representation is its invariant line plus the irreducible three-dimensional plane $W=n^\perp$. For the two-form representation, exterior powers give $\Lambda^2(\mathbb R^4)=W\oplus(W\otimes\mathrm{sgn})$, where $\mathrm{sgn}$ is the permutation sign. Indeed $\Lambda^2W=W\otimes\det W$ by the supplied Euclidean metric and $\det W=\mathrm{sgn}$. The representations $W$ and $W\otimes\mathrm{sgn}$ are inequivalent: their characters at a transposition are $1$ and $-1$. The spin matrices with the required axial character anticommute with $\gamma_5$; under the Clifford action they consist of the one- and three-forms. Their representation is $\mathbb R^4\oplus\Lambda^3(\mathbb R^4)=\mathbf1\oplus W\oplus(W\otimes\mathrm{sgn})\oplus\mathrm{sgn}$. Thus the multiplicity of maps from a two-form is two. The unique invariant color pairing of two adjoints is the trace. Gauge invariance kills a traced derivative of a single gluino.
+
+For a two-form $F$, let its Clifford matrix be $\gamma(F)=[\gamma^\mu,\gamma^\nu]F_{\mu\nu}/4$ as in [the continuum transformation](mixed_ward.md). The two spinors are $\operatorname{tr}(\gamma(\iota_n F)\lambda)$ and $\operatorname{tr}(\gamma(n^\flat\wedge F)\lambda)$, where $\iota_n$ contracts the first curvature slot with $n$, and $n^\flat$ is its metric-dual one-form. Clifford multiplication splits $\gamma(n)\gamma(F)$ into the sum of these two matrices. Both spinors have the divergence character under the exact axial generator. With engineering dimension $7/2$ they could enter a divergence of dimension $9/2$ with a coefficient of inverse length.
+
+**Conditional Ward statement.** Suppose a leading breaking admits a local insertion expansion in the physical fields after eliminating the auxiliary field. Suppose its integrated dimension-$7/2$ term satisfies the continuum supersymmetry consistency condition as an identity of local functionals of smooth fields, with exact gauge and translation Ward identities, modulo classical equations and integrals of globally defined divergences. Then the coefficients of both spinors vanish, already for this reduced coordinate group.
+
+For the proof contract the spinor breaking on the left by $\xi^T C$ for a constant commuting supersymmetry ghost $\xi$. The consistency condition requires its variation under the same $\xi$ to integrate to zero on a classical solution with the ghosts and antifields of the gauge sector set to zero. The square of supersymmetry on such integrated gauge invariants is a translation; its Ward contribution is zero by hypothesis. On a covariantly constant Cartan curvature, at gluino and auxiliary field zero, $\delta_\xi\lambda=-\gamma(F)\xi$ and $\delta_\xi F=0$. The classical gauge and gluino equations hold. Antifield-equation terms vanish on these fields, and total derivatives integrate to zero. A term linear in the auxiliary field and the gluino also gives zero here.
+
+Use the constant torus vectors $w=(1,-1,0,0)$ and $z=(0,0,1,-1)$. They are mutually orthogonal and orthogonal to $n$. Take in turn $F=(4\pi/\ell^2)T_3\,n^\flat\wedge w^\flat$ and $F=(4\pi/\ell^2)T_3\,w^\flat\wedge z^\flat$. Here $T_3=-\mathrm i\sigma_3/2$ and $\ell$ is the physical period. Both are globally realized by a line bundle plus its inverse: the flux on each coordinate two-torus of the fundamental line is an integer multiple of $2\pi\mathrm i$. The square of either two-form vanishes under exterior product, giving charge zero. After extracting the common nonzero color, volume and flux factor, the two variations are given by the following Clifford products, with columns in the order of the two spinors:
+$$
+\begin{pmatrix}
+-4\gamma(w)\gamma(n)\gamma(w)&0\\
+0&-\gamma(n)\gamma(w)\gamma(z)\gamma(w)\gamma(z)
+\end{pmatrix}
+=\begin{pmatrix}8\gamma(n)&0\\0&4\gamma(n)\end{pmatrix}.
+$$
+The symmetric matrix $C\gamma(n)$ is invertible, so the polynomial $\xi^T C\gamma(n)\xi$ is nonzero. The two tests force the coefficients to vanish separately. This uses both chiralities of the untwisted supersymmetry parameter. Each flux background has a neutral constant gluino zero mode. Both evaluations use the local-functional hypothesis since the source-free density vanishes there. Establishing that hypothesis for an insertion on the fluctuating continuum measure remains open. [Suzuki, §§5–6, consistency for a perturbative insertion](https://arxiv.org/abs/1202.2598) · [Clifford and character replay](supercurrent_channels.py)
+
+## 7. The squared continuum variation on bosonic probes of the original measure
+
+Let $Q_\xi$ act as the odd continuum supersymmetry derivation on field expressions, with commuting parameter $\xi$ and $\delta A_\mu=-\lambda^TC\gamma_\mu\xi$, $\delta\lambda=-\gamma(F)\xi$ in each Pauli color component. On the gauge potential its square is
+$$
+Q_\xi^2 A_\mu=-\xi^T C\gamma(F)\gamma_\mu\xi
+=v^\nu F_{\mu\nu}
+=\nabla_\mu(v^\nu A_\nu)-v^\nu\partial_\nu A_\mu,
+\qquad v^\nu=\xi^T C\gamma^\nu\xi.
+$$
+Indeed $\gamma(F)^T C=-C\gamma(F)$. The three-form Clifford part of $C\gamma(F)\gamma_\mu$ is antisymmetric in the two commuting ghost slots. The vector part is $-C\gamma^\nu F_{\mu\nu}$. Locally the first term of the last expression is an infinitesimal gauge transformation. On a gauge-invariant bosonic local polynomial $Q_\xi^2$ is therefore minus the translation by $v$ at the level of its differential operator. This can equivalently be checked on the curvature and its covariant jets, so it applies on every bundle. The square of an odd derivation is an even derivation.
+
+For example form $\mathcal O(y)$ as a product of gauge-invariant curvature polynomials at $y$ plus fixed displacements, evaluated on $\nabla^0[U]$. Take its physical Fourier component $\mathcal O_p=\int_{T^4}e^{-\mathrm i p\cdot y}\mathcal O(y)\,\mathrm d^4 y$ with $p=(2\pi/\ell)j$ and $j\in\mathbb Z^4$. First take the algebraic square on the field expression, then evaluate its resulting bosonic polynomial. Integration by parts gives $Q_\xi^2\mathcal O_p=-\mathrm i(v\cdot p)\mathcal O_p$. By invariance of the original Haar, action and Majorana density under one-site translations,
+$$
+(1-e^{\mathrm i a p_\mu})\langle\mathcal O_p\rangle_{g,0}=0
+\quad\text{for each axis }\mu,\qquad
+\langle Q_\xi^2\mathcal O_p\rangle_{g,0}=0
+\quad\text{if }j=0\text{ or }j\notin N\mathbb Z^4 .
+$$
+This holds at fixed cutoff and any positive bare coupling. In particular every fixed physical Fourier label obeys it for all sufficiently large $N$. Polarization gives the corresponding anticommutator for every pair of supersymmetry parameters. This calculation concerns the algebraic square on bosonic insertions. A single variation of an odd insertion under the same measure still contains the dynamical gauge-force pairing in §4.
