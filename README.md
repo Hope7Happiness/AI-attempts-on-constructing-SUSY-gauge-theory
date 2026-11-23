@@ -1,6 +1,6 @@
 # AI attempts on constructing SUSY gauge theory
 
-The current construction concerns pure four-dimensional $\mathcal N=1$, $SU(2)$ Yang–Mills. The MSSM and $\mathcal N=4$ remain longer-term targets. [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
+The main construction concerns pure four-dimensional $\mathcal N=1$, $SU(2)$ Yang–Mills. Its massless finite-volume partition function is nonzero with the common Majorana orientation. A second calculation treats one exact scalar supercharge of a deformed twisted $U(N)$ regulator with an $\mathcal N=4$ continuum target. [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
 
 | Pure $\mathcal N=1$ calculation | Result and scope |
 |---|---|
@@ -11,8 +11,11 @@ The current construction concerns pure four-dimensional $\mathcal N=1$, $SU(2)$ 
 | [Cubic three-gluino Ward equation](n1/three_gluino_ward.md) | An exponentially local quadratic gluino variation exists in this channel for arbitrary off-shell lattice fields. Near zero the remainder factors analytically through the free equations. Cartan's theorem B supplies the global periodic coefficients. |
 | [Published blocking calculation and new gauge action](n1/gauge_block.md) | The scalar image sum and the Bietenholz–Wiese two-dimensional plaquette action are recovered. A covariant curvature correction and a positive plaquette term match the four-dimensional gauge Hessian to the blocked gluino. |
 | [Mixed Ward identity](n1/mixed_ward.md) | With this gauge action the complete quadratic and cubic classical Ward identities hold off shell for exponentially local transformations around the vacuum. The free commutator closes on the physical pole. |
+| [Constant noncommuting links and finite-volume normalization](n1/constant_quartic.md) | Craig's weights give the reduced Yang–Mills commutator potential. The Ginsparg–Wilson relation fixes the quadratic gluino kernel coefficient. An explicit background lifts all twelve vacuum zero modes. |
+| [Quartic Ward identity and the momentum expansion](n1/quartic_compatibility.md) | A single global cubic-order supercharge satisfies the quartic identity on constant fields. For three gauge and one gluino leg, the first momentum derivative of the quartic variation also vanishes for arbitrary colors. The leading constant-field commutator closes modulo gauge and the leading equations. |
+| [Arbitrary momenta in a Cartan subalgebra](n1/cartan_quartic.md) | Both quartic gauge terms factor through the Maxwell equation on the linear leg. A local cubic field change gives the quartic Ward identity for arbitrary off-shell momenta in the common Cartan direction. |
 
-The interacting supersymmetry algebra, the supersymmetry quantum master equation and the existence of the supersymmetric continuum limit remain open. The local proof uses Craig's admissible-background reconstruction as external input. The independent reproduction covers the finite comparison lemma and the real-representation specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
+For pure $\mathcal N=1$ the general non-Abelian four-point Ward equation, the interacting supersymmetry algebra at general momentum, the supersymmetry quantum master equation and the continuum limit remain open. We use Craig's admissible-background reconstruction as external input. The independent derivations cover the finite comparison lemma, the constant-field curvature of the interpolation and Witten's phase on closed five-manifolds in the real adjoint specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
 
 ## Earlier calculations
 
@@ -22,6 +25,7 @@ The interacting supersymmetry algebra, the supersymmetry quantum master equation
 | MSSM field content, three generations | [Top-Yukawa contribution to the Higgs mass](mssm/higgs_mass.md) | A positive additive mass for the specified regulator, a bound for every periodic size, and exact or bounded values at three sizes. |
 | MSSM gauge and matter interactions | [Measure, projected Yukawa vertices and invariant operators](mssm/README.md) | Finite-spacing measure from existing results. Exact character counts give 47 Hermitian scalar masses and 1,987 quartics of bidegree $(2,2)$ with matter parity and unrestricted flavor. |
 | $\mathcal N=4$ Yang–Mills | [Twisted action on the four-dimensional $A_4^*$ lattice](n4/README.md) | Exact noncommutative check of the Bianchi identity, scalar-supercharge nilpotence and invariance of the closed action term. |
+| Twisted $U(N)$, finite periodic volume | [Claude's scalar-charge regulator](n4/exact_q_regulator.md) and [Codex's partition-function calculation](n4/partition_function.md) | A coercive scalar-charge-exact deformation has convergent integrals and a finite-cutoff master equation for gauge symmetry and one scalar charge. Its periodic partition function and every unnormalized scalar-charge-closed polynomial integral vanish. |
 
 ## Reproduce
 
@@ -34,6 +38,6 @@ python3 verify.py
 
 ## Current research questions
 
-- **Pure Yang–Mills.** Determine the quartic Ward obstruction for four independent external fields and the first interacting correction to supercharge closure. The earlier [holonomy calculation](n1/README.md) is a separate finite-volume diagnostic.
+- **Pure Yang–Mills.** Determine the quadratic momentum coefficient for three gauge fields and one gluino and the linear momentum coefficient for one gauge field and three gluinos in noncommuting color channels. Then test analytic division at the intersection of the four external mass shells.
 - **MSSM.** Apply the scalar mass subtraction obtained from the constant Higgs background to the Higgs and Higgsino two-point functions at nonzero momentum. Determine the residual subtraction required by their supersymmetry Ward identity with the same projected vertices.
-- **Maximal supersymmetry.** Use the exactly preserved scalar charge as a control for a Ward identity of a second twisted supercharge. The [finite-spacing calculation](n4/README.md) retains the $U(1)$ trace sector of the $U(N)$ lattice theory and identifies the contribution from the soft scalar potential.
+- **Maximal supersymmetry.** Determine whether a finite-cutoff prescription for the trace sector gives nonzero normalized correlators and retains the scalar charge. The present periodic deformation has zero partition function.

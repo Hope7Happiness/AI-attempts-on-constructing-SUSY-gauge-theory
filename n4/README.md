@@ -1,5 +1,7 @@
 # Four-dimensional twisted supersymmetric Yang–Mills
 
+Claude's deformation gives absolutely convergent unnormalized integrals and an exact scalar Ward identity at finite cutoff. The periodic partition function vanishes for every positive deformation parameter. A constant shift of the gauge fermion proves the cancellation, including for every polynomial closed under the scalar supercharge. [Regulator](exact_q_regulator.md) · [Partition function](partition_function.md)
+
 Use the undeformed Marcus-twisted $A_4^*$ action with finite-spacing gauge group $U(N)$. Its interacting continuum target is the $SU(N)$ sector. The trace part belongs to the finite-spacing construction. At the two ends of a link the gauge transformations are independent, so taking the traceless part of each link does not commute with lattice gauge transformations. [Catterall et al., §§II–III](https://arxiv.org/html/1405.0644#S2)
 
 ## Oriented fields

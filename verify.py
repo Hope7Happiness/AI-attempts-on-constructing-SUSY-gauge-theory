@@ -13,11 +13,14 @@ if __name__ == "__main__":
         "n1/cubic_replay_claude.py",
         "n1/blocked_dirac.py",
         "n1/mixed_ward.py",
+        "n1/quartic_ward.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",
         "mssm/higgs_mass.py",
         "n4/ward.py",
+        "n4/exact_q_regulator.py",
+        "n4/auxiliary_shift.py",
     )
     for calculation in calculations:
         print(f"\n{calculation}", flush=True)
