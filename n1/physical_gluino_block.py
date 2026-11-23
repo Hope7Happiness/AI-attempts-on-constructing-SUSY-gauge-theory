@@ -33,6 +33,84 @@ def exponential(quadratic, dimension):
     return combine(terms)
 
 
+def integrate_block(polynomial, start, size):
+    # The integrated blocks have size divisible by four in the site orientation.
+    assert size % 4 == 0
+    low_bits = (1 << start) - 1
+    block_bits = ((1 << size) - 1) << start
+    return {(mask & low_bits) | ((mask >> size) & ~low_bits): value
+            for mask, value in polynomial.items() if mask & block_bits == block_bits}
+
+
+def transport_kernel(variables, first, last, average, dilation, charge):
+    old = variables[first:first + average.cols]
+    new = variables[last:last + average.rows]
+    mapped = apply_matrix(average, old)
+    residual = [combine(((1, target), (-1/sqrt(dilation), source)))
+                for target, source in zip(new, mapped)]
+    precision = 2 / (1 - Rational(1, dilation))
+    quadratic = combine(((-precision/2, pairing(residual, charge, residual)),))
+    norm = pfaffian_minors(precision*charge)(tuple(range(charge.rows)))
+    return combine(((1/norm, exponential(quadratic, charge.rows)),))
+
+
+def contact_removed_source(density, charge, rows):
+    size, probes = charge.rows, rows.rows
+    spinors = [{1 << i: 1} for i in range(size)]
+    sources = [{1 << (size+i): 1} for i in range(probes)]
+    coupling = exponential(pairing(sources, rows, spinors), 2*probes)
+    transformed = integrate_block(wedge(density, coupling), 0, size)
+    sources = [{1 << i: 1} for i in range(probes)]
+    contact = pairing(sources, rows * charge.inv() * rows.T, sources)
+    return wedge(exponential(combine(((Rational(1, 4), contact),)), probes), transformed)
+
+
+def check_multiscale_composition():
+    plane = Matrix([[0, 1], [-1, 0]])
+    charge = diag(plane, -plane)
+    chirality = diag(1, 1, -1, -1)
+    average = (3*eye(4)/5).row_join(4*eye(4)/5)
+    assert average * average.T == eye(4)
+    variables = [{1 << i: 1} for i in range(16)]
+    first = transport_kernel(variables, 0, 8, average, 3, charge)
+    second = transport_kernel(variables, 8, 12, eye(4), 3, charge)
+    assert integrate_block(first, 8, 4) == {0: 1}
+    composite = integrate_block(wedge(first, second), 8, 4)
+    assert composite == transport_kernel(variables, 0, 8, average, 9, charge)
+
+    fine_charge = diag(charge, charge)
+    fine_chirality = diag(chirality, chirality)
+    site = eye(8) + fine_chirality
+    action = combine(((-Rational(1, 2), pairing(variables[:8], fine_charge*site, variables[:8])),))
+    charged = exponential(action, 8)
+    assert axial_density(charged, fine_charge, fine_chirality) == combine(((-4, charged),))
+    charge_sources = contact_removed_source(charged, fine_charge, eye(8))
+    assert set(charge_sources) == {sum(1 << i for i in (2, 3, 6, 7))}
+    assert integrate_block(wedge(charged, first), 0, 8) == {}
+    insertions = {sum(1 << i for i in (2, 3, 6, 7)): 1}
+    saturated = wedge(charged, insertions)
+    exact = integrate_block(saturated, 0, 8)
+    assert exact.get(0) != 0
+    assert integrate_block(integrate_block(wedge(saturated, first), 0, 8), 0, 4) == exact
+
+    # A neutral mixture with a quartic term remains in the axial kernel after blocking.
+    rotation = zeros(2).row_join(-eye(2)).col_join(eye(2).row_join(zeros(2)))
+    terms = []
+    for sign in (1, -1):
+        site = eye(8) + diag(sign*rotation, -sign*rotation)
+        action = combine(((-Rational(1, 2), pairing(variables[:8], fine_charge*site,
+                                                   variables[:8])),))
+        terms.append((Rational(1, 2), exponential(action, 8)))
+    neutral = combine(terms)
+    reduced = integrate_block(wedge(neutral, first), 0, 8)
+    assert axial_density(reduced, charge, chirality) == {}
+    assert contact_removed_source(reduced, charge, eye(4)) == contact_removed_source(
+        neutral, fine_charge, average/sqrt(3))
+    assert reduced[0] != 0
+    quadratic = {mask: value / reduced[0] for mask, value in reduced.items() if mask.bit_count() == 2}
+    assert combine(((1, reduced), (-reduced[0], exponential(quadratic, 4)))) != {}
+
+
 def axial_density(polynomial, charge, chirality):
     size = charge.rows
     variables = [{1 << i: 1} for i in range(size)]
@@ -114,6 +192,10 @@ def check_ward_and_covariance():
     assert pf[0] == pf[1] and pf[0] != 0
     assert physical_pair == eye(4)/2
     assert (gaussian_mean.inv() - physical_pair).applyfunc(cancel) == 2*eye(4)/(9*t**2)
+    for site in opposite:
+        shifted = site.inv() - eye(4)/2
+        squared = (site.H * site).inv() - eye(4)/4
+        assert (shifted.H * shifted - squared).applyfunc(cancel) == zeros(4)
 
     # Four unpaired fine zero modes map to one chirality of eight site modes.
     charge = diag(plane, plane, -plane, -plane)
@@ -257,9 +339,11 @@ if __name__ == "__main__":
     check_curvature_and_response()
     check_two_bundle_resolvent()
     check_joint_haar_coordinates()
+    check_multiscale_composition()
     print("Three-to-one block: 32 source minors at each of two masses, including a saturated quartet.")
     print("Axial Grassmann divergence at charge 0 and +/-1; traced quartic equals the variance 8I/9.")
     print("Coarse lift inverse bound 3200; squared constant-spin response (26/9)^2 times {1:8, 4:4}.")
     print("Two-bundle resolvent with a singular bridge; 5184 non-Abelian fine links recovered at fixed coarse links.")
     print("Noncommuting Hermitian spectra: quadratic trace error equals the variance, quartic trace remainder bounded.")
     print("Equal-weight opposite fields: exact conditional propagator I/2; Gaussian inverse error 2I/(9t^2).")
+    print("Two physical source kernels compose to dilation 9; charge-one saturation and a non-Gaussian axial density passed.")

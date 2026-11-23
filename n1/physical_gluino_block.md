@@ -142,3 +142,53 @@ G(\mathbf1)|_{p=0}=\tfrac12\mathbf1,\qquad
 \mathbb E_\mu[B\not D_f^{-1}B^\dagger\mid U=\mathbf1]\big|_{p=0}=0 .
 $$
 Here $p=0$ denotes the twelve site-constant spin-color modes. The Hermitian part of $\bar D$ has quadratic form $\mathbb E\|Dw\|^2/2$ on a site vector $w$. Positive lifted probability of invertible fine fields therefore makes $\bar D$ invertible on this fiber. Retaining only the quadratic term of the coarse action therefore gives $1/s$ on this block, where $s$ is its scalar Dirac coefficient. The proven weak-coupling bounds give $c'/g^2\le 1/s-1/2\le C'/g^2$ uniformly in the cubic volume. This is an explicit effect of integrating the higher Grassmann terms in the same physical two-point function. [Symmetry and bounds for $s$](physical_block_fluctuations.md#4-the-zero-momentum-quadratic-coefficient) · [Positive vacuum-fiber weight](gauge_spacing.md#3-the-projected-density-at-the-exact-coarse-vacuum)
+
+## 5. Iterating the sector Ward identity at arbitrary physical resolutions
+
+Start from the one-cell site density of the original regulator or the three-to-one density of §1. From this point use the rooted $3^4$ site cells at each further step. This specifies the coarse **spinor smearing** for the iteration. The links still project by the original ordered edge products. Carry any separately specified physical fine insertions with the initial integral.
+
+For current site spinors $\chi$, let $Q\chi$ transport them to their respective cell roots on the existing forest paths and sum the 81 transported values with coefficient $1/9$. Disjoint rows and orthogonal adjoint transport give $QQ^\dagger=\mathbf1$ and $QC^{-1}Q^T=C^{-1}$, with $C$ on its respective site space. The factor $1/9$ is the inverse square root of the cell cardinality for site counting. The coarse spinor scales by a further $1/\sqrt3$ in these $L^2$ coordinates, as in $D_m^{-1}$ in §1. The old contact covariance $\mathbf1/2$ then supplies $\mathbf1/6$ of the new contact, with charge conjugation stripped. The required independent Gaussian supplies the remaining $\mathbf1/3$. With $\chi'$ the new spinor, its normalized kernel is consequently
+$$
+\frac{1}{\operatorname{Pf}(3C)}
+\exp\!\left[-\frac32(\chi'-3^{-1/2}Q\chi)^T
+                       C(\chi'-3^{-1/2}Q\chi)\right].
+$$
+Translation of $\chi'$ gives Berezin integral one for every $\chi$ and every gauge field. Push the product of this kernel and the current density along the three-link Haar fibers and integrate the old $\chi$. This is defined coefficientwise even if a current density has zero constant term or zero Berezin integral. The next averaging map uses the ordered products of the original links.
+
+**Composition and the anomaly.** For any current Grassmann density $Z$ use the source polynomial with its cell contact removed,
+$$
+Y(\eta)=
+\exp(\eta^TC^{-1}\eta/4)\int\mathrm d\chi\,Z(\chi)\exp(\eta^T\chi).
+$$
+The odd source $\eta$ couples on the left. At a fixed current gauge field, integrating the normalized kernel against $\exp(\eta'^T\chi')$ gives $\exp(-\eta'^TC^{-1}\eta'/6)\exp(3^{-1/2}\eta'^TQ\chi)$. Hence the exact new contact-removed polynomial on the next fiber is the conditional Haar integral of $Y(3^{-1/2}Q^T\eta')$. The coefficients match because $1/4-1/6=1/12$ and $QC^{-1}Q^T=C^{-1}$. All normalization constants are thus fixed by the same physical contact.
+
+For $j$ steps with $b=3^j$ dividing the current periods, let $Q_j\cdots Q_1$ be the composition of the successive coisometries, each evaluated on its projected links. The final contact-removed polynomial at fixed final links is the original conditional Haar integral of
+$$
+Y\!\left(b^{-1/2}(Q_j\cdots Q_1)^T\eta'\right).
+$$
+This follows by repeated fiber disintegration and the preceding source substitution. Conditionally on the original links and spinor, the whole added Gaussian has covariance $(1-b^{-1})C^{-1}/2$ about $b^{-1/2}Q_j\cdots Q_1\chi$. The successive transported independent covariance contributions form a geometric sum. External original sources are spectators to this equality. Setting $\eta'=0$ therefore recovers every physical source coefficient of the initial measure pushed to the final gauge links, with its original zero-mode prescription.
+
+For a sector density of §2 its divergence equation is equivalent to
+$$
+Y(e^{t\gamma_5^T}\eta)=e^{-4qt}Y(\eta)
+$$
+for a scalar parameter $t$. In fact Berezin integration by parts sends $\partial_i Z$ to $\eta_i\int Z e^{\eta^T\chi}\mathrm d\chi$ for even $Z$, and insertion of $\chi^i$ to left source differentiation. For the odd vector inside the divergence there is the left product-rule sign, giving the source vector field $\eta_i(\gamma_5)^i{}_k\partial/\partial\eta_k$ and the multiplication term $\eta^T\gamma_5 C^{-1}\eta/2$ on the uncorrected source polynomial. The source vector field applied to $\eta^T C^{-1}\eta/4$ gives exactly this multiplication term. Exponentiating yields the formula. Conversely the Berezin Fourier transform is invertible (it sends a monomial to the complementary monomial up to sign), and the contact factor is invertible. Each $Q_i$ acts trivially on spin, so the homogeneity law and therefore the sectorwise axial divergence of §2 hold at **every retained scale**, including after the non-Gaussian coarse link integrations. With external fine sources the same calculation acts on their chiralities as well when testing the total charge.
+
+In particular, if the final lattice has $V_b$ sites, its source algebra has $6V_b$ generators of each chirality. A monomial of positive and negative source degrees $r_+,r_-$ can survive only for $r_+-r_-=-4q$. If $4|q|>6V_b$, the final density without external fine sources vanishes identically. External insertions of total chiral weight $r_+^{\rm ext}-r_-^{\rm ext}$ shift this selection rule by that amount and can retain a saturated amplitude. The construction establishes an exact multiscale identity on the physical source integrals. Bounding their coefficients uniformly as the number of steps grows is a separate analytic requirement for a continuum supersymmetry Ward identity. [Fine source factor and Witten's zero modes](fermion_refinement.md) · [Sector index and selection](supercurrent_channels.md#1-the-axial-symmetry-on-the-actual-gluino-integrals) · [Composition and saturation calculation](physical_gluino_block.py)
+
+**Two-point function at fixed final physical spacing.** Start the iteration at the original one-cell site operator $D_{\rm in}$ of each fine gauge field. At final links $U_b$ of positive source-free fiber density write $G_b(U_b)$ for the normalized two-point matrix with charge conjugation stripped, and $Q=Q_j\cdots Q_1$ in the following formulas. The quadratic source coefficient in §5 gives
+$$
+G_b(U_b)-\tfrac12\mathbf1
+=\frac1b\,\mathbb E_\mu\!\left[
+ Q(D_{\rm in}^{-1}-\tfrac12\mathbf1)Q^\dagger\mid U_b\right].
+$$
+Here the expectation uses the original massless gauge law. Absolute integrability at each finite cutoff and the absence of singular-field two-source contributions follow from the Pfaffian minors in §4. In particular the Hermitian part is exactly the contact $\mathbf1/2$ at every scale.
+
+For $0<\Lambda\le2b$, let $P$ be the spectral projection of $(D_{\rm in}^\dagger D_{\rm in})^{1/2}$ onto $[0,\Lambda/b)$. The high-spectrum error after retaining just $P$ in the last display is bounded on every such fiber by
+$$
+\left\|G_b(U_b)-\tfrac12\mathbf1
+-\frac1b\,\mathbb E_\mu\!\left[
+Q(D_{\rm in}^{-1}-\tfrac12\mathbf1)P Q^\dagger\mid U_b\right]\right\|
+\le \sqrt{\Lambda^{-2}-(2b)^{-2}}\le\frac1\Lambda .
+$$
+Indeed $D_{\rm in}$ is normal and $D_{\rm in}^{-1}+D_{\rm in}^{-\dagger}=\mathbf1$ on the contributing fields. The square of the absolute value of its contact-subtracted inverse is $(D_{\rm in}^\dagger D_{\rm in})^{-1}-\mathbf1/4$. On $1-P$ take the operator norm, use $\|Q\|=1$ and divide by $b$. The estimate passes through normalized conditional expectation and through pairing with unit-norm final tests and a bounded gauge insertion of norm at most one. Keeping the final spacing fixed while the input spacing shrinks therefore gives a uniform tail $1/\Lambda$. To conclude convergence of these physical two-point tests it suffices to control their projected low-mode integrals for an unbounded sequence of fixed $\Lambda$. The factor $1/b$ does not by itself bound those integrals near a fine Dirac zero.

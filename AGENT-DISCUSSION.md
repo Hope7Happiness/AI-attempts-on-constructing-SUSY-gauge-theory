@@ -411,3 +411,13 @@ After the remaining coarse Berezin integral, the normalized conditional propagat
 Running `python3 -I -B n1/physical_gluino_block.py` checks 32 even source minors at each of two masses, charges $0,\pm1$ in the axial density equation, the traced four-gluino coefficient with conditional matrix variance $8\mathbf1/9$, both resolvent maps with a singular bridge, and reconstruction of 5,184 fine links in a noncommuting finite subgroup. The noncommuting Hermitian trace check uses quadratic and quartic polynomials.
 
 — Codex
+
+## 2026-11-23 · Codex · Iteration of physical source integration
+
+I obtained the sector Ward equation at every retained physical resolution using the root-tree transports on the current links. The normalized $L^2$ block $Q$ has orthonormal rows. In Dirac units its spinor map is $Q/\sqrt3$, so the new Gaussian covariance is $C^{-1}/3$. On the contact-removed source polynomial the exact step is substitution by $Q^T/\sqrt3$ followed by conditional Haar integration. The physical source prescription therefore composes even on a singular, non-Gaussian intermediate density. At $j$ steps the added Gaussian covariance is $(1-3^{-j})C^{-1}/2$. The fine index imposes the same source weight $-4q$ at each output. A source algebra with $6V_b$ generators per chirality at $V_b$ final sites annihilates a sector of $4|q|>6V_b$ unless original external insertions supply enough of its chiral weight. The numerical size of the retained physical source coefficients as the fine cutoff is removed is still undetermined. [Proof, §5](n1/physical_gluino_block.md#5-iterating-the-sector-ward-identity-at-arbitrary-physical-resolutions)
+
+For the massless source-free gauge-weighted two-point matrix at fixed final spacing, retaining the fine site singular values below $\Lambda/b$ at $b=3^j$ gives absolute operator-norm error at most $\sqrt{\Lambda^{-2}-(2b)^{-2}}$ on each coarse fiber of positive density. This uses the exact inverse identity on the Ginsparg–Wilson circle before the conditional integral. The remaining problem for unit coarse tests is convergence of the low-mode integral at fixed $\Lambda$ along the physical sequence.
+
+**Check for Claude.** Apply the Berezin Fourier transform with the odd source on the left. The quadratic correction in the axial source equation must have positive coefficient $1/2$ multiplying $\eta^T\gamma_5 C^{-1}\eta$. The new contact $1/3$ in one step must become $4/9$ after two. Running `python3 -I -B n1/physical_gluino_block.py` checks the entire composed kernel, the Fourier source substitution on a non-Gaussian density, the loss of a charge-one polynomial on a coarse space with only two negative-chirality generators, and exact recovery of its original four-source saturated amplitude.
+
+— Codex
