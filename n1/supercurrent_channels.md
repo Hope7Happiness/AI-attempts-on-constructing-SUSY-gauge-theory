@@ -152,4 +152,22 @@ $$
 \langle Q_\xi^2\mathcal O_p\rangle_{g,0}=0
 \quad\text{if }j=0\text{ or }j\notin N\mathbb Z^4 .
 $$
-This holds at fixed cutoff and any positive bare coupling. In particular every fixed physical Fourier label obeys it for all sufficiently large $N$. Polarization gives the corresponding anticommutator for every pair of supersymmetry parameters. This calculation concerns the algebraic square on bosonic insertions. A single variation of an odd insertion under the same measure still contains the dynamical gauge-force pairing in §4.
+This holds at fixed cutoff and any positive bare coupling. In particular every fixed physical Fourier label obeys it for all sufficiently large $N$. Polarization gives the corresponding anticommutator for every pair of supersymmetry parameters. This calculation concerns the algebraic square on bosonic insertions. A single variation of an odd insertion under the same measure still contains the dynamical gauge-force pairing in §4. For disjoint fixed physical test supports, [a finite filtered gluino sum](separated_gluino_spectrum.md) reduces that pairing to physical energies through a constant times $\log N$ with an error bounded by any prescribed inverse power of $N$.
+
+## 8. The contact term of the same current at zero total momentum
+
+Allow $f,h$ of §4 to have overlapping supports in physical units. Write $F_{\rho\sigma}=F^i_{\rho\sigma}T_i$ in the Pauli basis, lowering the color with its metric. At every fixed cutoff the contact term to be **added to the right side** of the boxed equation of §4 is
+$$
+-\tfrac14 \int f(x)h(x)\,\sigma^{\rho\sigma}
+              \langle F^i_{\rho\sigma}(x)F_{i,12}(x)\rangle_{g,0}\,\mathrm d^4x .
+$$
+In fact the differentiated-gluino term is $-\sigma^{\rho\sigma}\operatorname{tr}((\not D\lambda)F_{\rho\sigma})$. Acting on the column-to-row covariance produces the identity kernel on spin and color. Each fundamental trace supplies $-\delta_{ij}/2$ and their product gives the factor $1/4$. All products of curvatures are smooth at fixed links and cutoff. At the gluino zeros the smeared mass limit is justified by the same minors as in §4.
+
+Choose the row spectator $\mathcal O_\sigma(h)=\int h\,\operatorname{tr}((\lambda^T C)F_{\alpha\beta})\sigma^{\alpha\beta}\,\mathrm d^4y$, with both ordered frame indices contracted, and choose $f=1$. The derivative on the current test vanishes. The exact gauge-force integral then equals the remaining Clifford contraction:
+$$
+2\int\gamma^\nu
+ \left\langle\operatorname{tr}(\lambda\nabla^{0\mu}F_{\mu\nu})(x)\,
+                    \mathcal O_\sigma(h)\right\rangle_{g,0}\,\mathrm d^4x
+=\int h\,\langle\gamma(F^i)\gamma(F_i)\rangle_{g,0}\,\mathrm d^4y .
+$$
+Here $\gamma(F^i)=\sigma^{\alpha\beta}F^i_{\alpha\beta}/2$. Its square decomposes into $-|F|^2\mathbf1$ and the four-form $F^i\wedge F_i$ acting by the Clifford volume element. In particular the spin trace divided by four on the right is exactly $-\int h\langle |F|^2\rangle\,\mathrm d^4y$. At $h=1$ the four-form integrates to zero on every invertible background by charge zero and Chern–Weil. Thus the full right-hand matrix in this case is $-\langle\|F_{\nabla^0}\|_2^2\rangle_{g,0}\,\mathbf1$. This fixes a bare contact for the reconstructed curvature in the original measure. The physical renormalization of this local product and the separated low-energy spectral matrix elements enter the continuum current problem. [Kernel saturation and charge](chiral_pair.md) · [Pauli and Clifford normalization checks](supercurrent_channels.py)

@@ -134,6 +134,21 @@ def check_inversion_and_consistency():
                 int(axis == first)*gamma[second] - int(axis == second)*gamma[first])
             assert (square + square.T)/2 == translation
 
+    # Polarize the squared curvature Clifford matrix in every pair of planes.
+    planes = list(combinations(range(4), 2))
+    volume = gamma[0] * gamma[1] * gamma[2] * gamma[3]
+    for (i, j), (k, l) in product(planes, repeat=2):
+        first, second = gamma[i]*gamma[j], gamma[k]*gamma[l]
+        scalar = -2*int((i, j) == (k, l)) * eye(4)
+        order = (i, j, k, l)
+        signed_volume = zeros(4)
+        if len(set(order)) == 4:
+            parity = sum(order[mu] > order[nu] for mu, nu in planes)
+            signed_volume = 2*(-1)**parity * volume
+        assert first*second + second*first == scalar + signed_volume
+    assert all((generators[i]*generators[j]).trace() == -Rational(int(i == j), 2)
+               for i, j in product(range(3), repeat=2))
+
 
 def check_current_divergence():
     gamma = [kronecker_product(msigma(2), msigma(i)) for i in (1, 2, 3)]
@@ -194,6 +209,7 @@ if __name__ == "__main__":
     print("Rotation coefficients at degrees eight, nine and ten: 0, 0, 1/2.")
     print("Inversion at degree nine: -15-8+24=1. Two permutation spinors, Ward tests (8,4).")
     print("Squared gauge variation: all 24 coordinate/curvature components equal covariant translation.")
+    print("36 curvature Clifford pairs and nine color trace factors give the zero-momentum contact.")
     print("192 proper rotations: 0 cubic spinor maps, 2 derivative contractions.")
     print("All 24 signed plane corners occur sixteen times in the full group.")
     print("Forty curvature jets give +2. Both covariances and the Haar contact passed.")

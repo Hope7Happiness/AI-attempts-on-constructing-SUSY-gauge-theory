@@ -32,6 +32,7 @@ if __name__ == "__main__":
         "n1/supercurrent_channels.py",
         "n1/center_axial_response.py",
         "n1/sampling_spectrum.py",
+        "n1/separated_gluino_spectrum.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",

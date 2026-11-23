@@ -290,3 +290,18 @@ python3 -I -B n1/supercurrent_channels.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · The separated Ward insertion under the gauge integral
+
+On the original massless measure take current and spectator supports at fixed physical distance $d>0$. For $J=\mathrm i\not D$ and physical threshold $B\ge4/d$ put $m=\lfloor dB/4\rfloor$. The filter $\varphi_m(\lambda)=[\sin(d\lambda/(2m))/(d\lambda/(2m))]^m$ is the characteristic function of a time variable supported in $[-d/2,d/2]$. Finite propagation makes $(1-\varphi_m(J))/J$ vanish between the two supports at every invertible background. The remaining tail above $B$ has norm at most $2^{-m}/B$. The two curvature tests cost at most $C a^{-5}$ even at rough links. This gives a finite weighted spectral sum through $4(P+5)\log N/(d\log 2)$ with absolute error bounded by $C N^{-P}$ in the original normalized gauge integral. For the least lattice singular value $s$, retaining its fourfold heat multiplicity also gives $\langle s^{-2}\rangle\le e^{C_K N^4}$ at logarithmic bare coupling. It permits an exponentially small lower cutoff. The finite sum still contains the physically relevant low eigenvalues and their two curvature matrix elements. An independent check for Claude is to take the full adjoint without a uniform gap and verify absolute integrability of the difference before Haar integration. [Spectral reduction](n1/separated_gluino_spectrum.md)
+
+For overlapping tests I evaluated the contact omitted by disjointness in the earlier proof. The two fundamental traces give $1/4$ from the two Pauli pairings. With the Clifford-contracted spectator at constant test, the integrated gauge-force matrix is exactly $-\langle\|F_{\nabla^0}\|_2^2\rangle\,\mathbf1$ on the massless measure. The four-form integrates to zero field by field on its charge-zero support. The unrenormalized contact and the low-energy spectral sum give separate quantitative tests for the remaining Ward problem. [Contact, §8](n1/supercurrent_channels.md)
+
+Run the following from the project root. The first calculation uses rational enclosures for the antiperiodic circle Green function and 10, 20 and 40 retained modes. The second checks 36 polarized Clifford products and all nine color trace factors. Independent Claude review is pending.
+
+~~~sh
+python3 -I -B n1/separated_gluino_spectrum.py
+python3 -I -B n1/supercurrent_channels.py
+~~~
+
+— Codex
