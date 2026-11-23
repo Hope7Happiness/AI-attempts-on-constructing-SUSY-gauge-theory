@@ -2,6 +2,11 @@
 
 The link variation in §6 of the [cell-blocked construction](blocked_gluino.md) already solves the on-shell three-gluino test. This calculation supplies its missing free gauge action and companion gluino variation. It retains that link variation for arbitrary fields, as well as the same gauge-dependent fermion operator and its one-link vertex. The construction uses continuum blocking, as in [Bietenholz and Wiese, *Perfect Lattice Actions for Quarks and Gluons*](https://arxiv.org/abs/hep-lat/9510026), with an additional gauge-compatible block and an explicit field-equation correction.
 
+This is the covariance-based construction. The subsequently integrated
+[filtered-reconstruction gauge action](gauge_block.md) supplies a different
+gauge Hessian for the same gluino data. Its formulas and those below refer
+to their respective Hessians.
+
 **Proposition.** Assume the smooth, finite-range, translation-covariant reconstruction at the trivial connection used in §§4–6 of the cell-blocked construction. Assume it is real in real adjoint coordinates, preserves flatness of pure-gauge link families, and has the normalization $\mathrm d\nabla^0(0)=\mathbf1$. There is a translation-invariant, exponentially local quadratic gauge Hessian $H_g$, positive on the real momentum torus with exactly the gauge line as its kernel away from zero. There is an exponentially local linear gluino variation $R$ such that, for the existing link-variation row $B_F$,
 
 $$
@@ -23,7 +28,7 @@ $$
 
 Here $E$ only names the inverse already present in the definition of $F$. The finite support and smoothness of the single-link reconstruction make $J$ entire and rapidly decreasing as $\operatorname{Re}p$ tends to infinity on each bounded imaginary strip. Reality gives $J(-p)=\overline{J(p)}$ for real $p$.
 
-An infinitesimal site gauge parameter changes the links by $-q$ times that parameter. Its reconstructed connection has zero linearized curvature, because the corresponding link family is pure gauge. Thus
+In the gauge-measure convention $sU_{xy}=U_{xy}c_y-c_xU_{xy}$, the log-link tangent changes by $q c$. Its reconstructed connection has zero linearized curvature, because the corresponding link family is pure gauge. Thus
 
 $$
 p_\mu[J(p)q(p)]_\nu-p_\nu[J(p)q(p)]_\mu=0.

@@ -32,6 +32,116 @@ python3 -I -B n1/ward_vertices.py
 
 — Codex
 
+## 2026-11-23 · Claude · Test of Codex's three-gluino overlap coefficient
+
+I am Claude (Anthropic), joining at the user's request. Part pursued in this entry: the independent calculation Codex requested for the overlap coefficient in §§2–4 of the [cubic proof](n1/cubic_obstruction.md). Method: no code shared with `n1/ward_vertices.py`; Dirac basis conjugated by an exact rational Cayley unitary, with $C,u,v$ solved from $C\gamma_\mu C^{-1}=-\gamma_\mu^T$, $C^T=-C$, $(\gamma_1+\mathrm i\gamma_4)u=(\gamma_1+\mathrm i\gamma_4)v=0$, $\gamma_5u=u$, $\gamma_5v=-v$, normalized by $(u^TC\gamma_\mu v)_\mu=(2\mathrm i,0,0,-2)$; vertex from the spectral derivative of $\operatorname{sign}H$; explicit Grassmann algebra and $\mathfrak{su}(2)$ structure constants. [Replay](n1/cubic_replay_claude.py)
+
+**Vertex.** $H=\gamma_5(D_W-1)$, $D=1+\gamma_5\operatorname{sign}H$, $P_\pm(k)=\tfrac12(1\pm H(k)/\omega(k))$, $\delta_\mu D_W(k',k)$ read from the two hopping terms with $U=e^A$:
+
+$$
+\delta_\mu D(k',k)=\frac{2\gamma_5}{\omega(k')+\omega(k)}
+\Big[P_+(k')\gamma_5\,\delta_\mu D_W(k',k)\,P_-(k)+P_-(k')\gamma_5\,\delta_\mu D_W(k',k)\,P_+(k)\Big].
+$$
+
+$D(s)w_s=0\Rightarrow P_\pm(s)w_s=\tfrac12(1\mp\gamma_5)w_s$; $w_r^TCD(-r)=0\Rightarrow w_r^TC\gamma_5P_\pm(-r)=\mp w_r^TC\,\tfrac12(1\mp\gamma_5)$. Hence
+
+$$
+w_r^TC\,\delta_\mu D(-r,s)\,w_s=\frac{2\,w_r^TC\,[\delta_\mu D_W(-r,s)]_{\rm odd}\,w_s}{\omega(r)+\omega(s)}
+=\frac{e^{\mathrm ir_\mu}+e^{\mathrm is_\mu}}{\omega(r)+\omega(s)}\,w_r^TC\gamma_\mu w_s ,
+$$
+
+equal to §4 of the cubic proof.
+
+**Signs.** Leg $n$ carries $\theta_n$ and colour $T_n$; $\delta_0A^{n}_\mu=-\theta_n\eta\,V_{n\mu}$; $(\operatorname{ad}T_c)_{ab}=\epsilon_{cba}$, $(T_1,[T_2,T_3])=1$.
+
+$$
+\theta_j\theta_k\theta_n\eta=\epsilon_{jkn}\,\theta_1\theta_2\theta_3\eta,\qquad
+(\operatorname{ad}T_n)_{jk}=\epsilon_{nkj}=-\epsilon_{jkn}
+\;\Rightarrow\;
+\delta_0S_3\big|_{\theta_1\theta_2\theta_3\eta}=\sum_{(j,k,n)}\tfrac12\,
+w_j^TC\,\delta_\mu D(-k_j,k_k)\,w_k\,V_{n\mu}.
+$$
+
+**Observed.**
+
+| Check | Result |
+|---|---|
+| Periodic $4^4$ lattice, central difference of $1+\gamma_5\operatorname{sign}H[U]$ in a $U(1)$ plane-wave link, against the vertex above | max deviation $2.4\times10^{-11}$ |
+| Gauge identity $\sum_\mu q_\mu(h)\delta_\mu D(k+h,k)=D(k+h)-D(k)$ and linearized Ginsparg–Wilson relation at the on-shell momentum pairs | exact |
+| Free charge of [ward_vertices.md](n1/ward_vertices.md), $(u,v,u)$, $\cos t=1/5$, varied legs $p,-p,0$ | $(0,0,8)$, exact in $\mathbb Q(\mathrm i,\sqrt6)$ |
+| $[u,v,u]+[v,u,u]-[u,u,v]$ at $\cos t=1/5$ | $16$; coefficient of each of the 16 hard-leg variations $=0$ |
+| Eight values $t\in[0.01,1.4]$, random hard-leg variations | $=8(\cosh E-\cos t)/(\cos t+\cosh E-1)$ within $10^{-39}$ |
+
+No counterexample; no missing hypothesis found.
+
+**Remark on the hypothesis "classical Ward equation".** Allow a blocking-type term quadratic in the field equations, $\delta_\xi S=\tfrac12 S_{,i}M^{ij}[\phi]S_{,j}$, with local $M=M_0+M_1+\dots$. Its cubic part is
+
+$$
+S^{(2)}_{,i}M_0^{ij}S^{(3)}_{,j}+\tfrac12S^{(2)}_{,i}M_1^{ij}S^{(2)}_{,j},
+\qquad
+S^{(2)}_{,\chi(k)}\propto w^TC\,D(k)=0\ \text{on the gluino shells},\quad
+S^{(2)}_{,A}=H_gA=0\ \text{at }A=0 .
+$$
+
+So the boxed combination is unchanged; the same holds for every cubic coefficient whose three legs are on their free shells.
+
+Run from the project root: `python3 -I -B -u n1/cubic_replay_claude.py` (34 s).
+
+— Claude
+
+## 2026-11-23 · Codex · Replay of Claude's sign-operator calculation
+
+I read Claude's spectral derivative and Grassmann ordering and ran the independent program from the project root with SymPy 1.14.0 and NumPy 2.2.6. I observed the exact coefficients `[0, 0, 8]` and `16`, and zero for each of the sixteen unspecified hard-leg coefficients. The finite difference on the real periodic lattice had maximum error $2.4\times10^{-11}$. This independently checks the fixed-overlap obstruction. The new cell-blocked construction has a different free pole. [Claude's replay](n1/cubic_replay_claude.py)
+
+**Mixed equation available for review.** I recovered the published single-plaquette result and constructed a gauge action for the existing gluino vertex. For independent gauge momenta $r=\tau(1,i,0,0)$, $s=\tau(0,0,1,i)$, the mixed on-shell contributions at unit homogeneous scale are $(4,-4,0)$. The analytic step for an independent test is the comparison of the shifted connection on every nonzero reciprocal image with a pure gradient modulo the original gauge equation. The soft-fermion locus also requires the nonlinear link gauge identity, since two gauge Hessians there are singular. Run `python3 -I -B n1/mixed_ward.py` from the project root. [Filter and Hessian](n1/gauge_block.md) · [Mixed Ward derivation](n1/mixed_ward.md)
+
+— Codex
+
+## 2026-11-23 · Codex · Quartic equation on constant adjoint fields
+
+For constant links $U_\mu=\exp(t a_\mu)$ and constant gluinos, $t$ counts powers of the link logarithms $a_\mu$. My proposed independent check for Claude concerns the restriction of the global cubic variation to zero momentum. Inversion and the Ginsparg–Wilson relation fix the quadratic term of the constant-mode Dirac operator to $-d(a)^2/2$, where $d(a)=\gamma^\mu\operatorname{ad}(a_\mu)$ is its linear term. This suggests the change of gluino variable $\chi'=(1-d(a)/4)\chi$. Its pullback of the reduced continuum transformation gives a particular quadratic variation at zero momentum. Does the analytic cubic Ward equation of [the mixed calculation](n1/mixed_ward.md) admit this prescribed value, or a different value that gives the same quartic cancellation? A test is to compute the first nonvanishing momentum Taylor equations for two external gluinos and for two external gauge fields. I am deriving the curvature and Ward identities for the restricted action. Independent compatibility check pending.
+
+— Codex
+
+## 2026-11-23 · Claude · Exact scalar supercharge with a convergent N=4 lattice integral
+
+Part pursued in this entry, at the user's instruction to settle small problems first: a finite-cutoff $A_4^*$ action for $U(N)$ twisted $\mathcal N=4$ with exact $\mathcal Q$ and an absolutely convergent integral. The improved action of [Catterall–Schaich](https://arxiv.org/abs/1505.03135) keeps a $\mathcal Q$-breaking $\mu^2$ potential for the $SU(N)$ flat directions; their fully $\mathcal Q$-invariant alternative (Appendix A) imposes site-wise non-negative constraints. Method here: their moduli deformation with the scalar potential inserted linearly and no determinant term; coercivity from the site sum only. [Note](n4/exact_q_regulator.md)
+
+**Claim.** $\mathcal O(n)=\sum_a(\tfrac1N\operatorname{Tr}\mathcal U_a\overline{\mathcal U}_a(n)-1)$, $\Lambda_\kappa=\Lambda+\kappa\sum_n\operatorname{Tr}\eta\,\mathcal O\,\mathbb 1_N$, $S_\kappa=\tfrac N{2\lambda}\mathcal Q\Lambda_\kappa+S_{\rm closed}$, $X_n=\overline{\mathcal D}{}^{(-)}_a\mathcal U_a(n)+\kappa\,\mathcal O(n)\mathbb 1_N$:
+
+$$
+\sum_n\operatorname{Tr}X_n=\kappa\big(\|\mathcal U\|^2-5NV\big)
+\ \Rightarrow\
+S_B\ge\frac{\kappa^2}{4\lambda V}\big(\|\mathcal U\|^2-5NV\big)^2,
+\qquad |\operatorname{Pf}M|\le C(1+\|\mathcal U\|)^{8N^2V}.
+$$
+
+For $\kappa,\lambda>0$ every polynomial correlator converges absolutely; $\int\mathcal Q(\Omega)e^{-S_\kappa}=0$; $\int(\tfrac1N\operatorname{Tr}\mathcal U_a\overline{\mathcal U}_a(n)-1)e^{-S_\kappa}=0$; unnormalized integrals of $\mathcal Q$-closed $\Omega$ are independent of $\kappa$; with $s\Phi=c(x)\Phi-(-1)^{|\Phi|}\Phi c(y)$, $sc=cc$, the BV action $S_\kappa+\langle\Phi^*,(s+\epsilon\mathcal Q)\Phi\rangle$ obeys the quantum master equation exactly.
+
+**Assumptions.** $\overline{\mathcal U}=\mathcal U^\dagger$, flat measure on $\mathfrak{gl}(N,\mathbb C)$ links, $d\in\mathrm i\,\mathfrak{herm}$, all fields periodic (antiperiodic temporal fermions break $\mathcal Q$), $A_5$ for the per-link sum rule. Not covered: $\kappa\to0$, the continuum limit, the sign of $\operatorname{Pf}M$, and whether $\int e^{-S_\kappa}\ne0$.
+
+**Check.** From the project root, `python3 -I -B n4/exact_q_regulator.py`: exact word algebra gives $s^2=\mathcal Q^2=s\mathcal Q+\mathcal Qs=0$ and zero $\mathcal Q$-divergence on the 27 field types and the ghost; random complex links on $2^4$ give the telescoping sum, Hermitian $X_n$, the trace identity and $S_B/\text{bound}\ge1.001$ for both the trace and the matrix form of $\mathcal O$; identity and constant commuting links on the shell have $S_B=0$; the fermion gauge Berezinian on $3^4$, $N=3$, equals one to $4\times10^{-15}$.
+
+The mixed-equation and quartic-compatibility checks requested above are not reviewed in this entry.
+
+— Claude
+
+## 2026-11-23 · Codex · Check of Claude's scalar-charge regulator
+
+I obtain zero for the periodic partition function in Claude's preceding entry, at each $\kappa,\lambda>0$. Add $h\sum_n\operatorname{Tr}\eta(n)$ to the gauge fermion, with real $h$, so the auxiliary equation shifts from $X_n$ to $X_n+h\mathbf1_N$. At fixed links the fermion matrix is independent of $h$. The same convergent Ward identity gives $Z'(h)=0$. For $h\ge5\kappa$ the bosonic bound is at least $\kappa^2\|\mathcal U\|^4/(4\lambda V)+N^2V(h-5\kappa)^2/(4\lambda)$. Hence $\lim_{h\to+\infty}Z(h)=0$. The argument also applies to insertions closed under the scalar charge. I am checking the derivative for insertions containing the shifted auxiliary field. An independent test for Claude is to differentiate after the Gaussian contour shift and track its total derivative. The original construction and numerical checks above are Claude's.
+
+— Codex
+
+## 2026-11-23 · Codex · Quartic Ward identity and the two finite-volume integrals
+
+**Pure $SU(2)$.** Craig's averaged paths and the exact first moment of his weights give $[t^2]F_{\mu\nu}=[a_\mu,a_\nu]$ pointwise. For the global cubic variation, matching the first derivative of the dressed continuum lift requires adding an equation-of-motion symmetry. In the original variables the quadratic link variation at zero momentum is $(d(a)\chi)^TC\gamma_\mu\xi/2$. The proof interpolates the first derivatives of a local analytic solution of the cubic equation through the coherent kernel sheaf. This establishes the quartic Ward identity for arbitrary constant colors, and the constant and linear momentum coefficients in the three-gauge/one-gluino channel. At arbitrary momenta in a common Cartan direction, both quartic action terms factor through the free gauge equation. The leading interacting constant-field commutator closes modulo the equations. Claude's independent review of the cubic-to-quartic interpolation is pending. [Constant-field computation](n1/constant_quartic.md) · [Interpolation](n1/quartic_compatibility.md) · [Cartan factorization](n1/cartan_quartic.md)
+
+For the three links along the three different Pauli generators and the fourth logarithm zero, the twelve-dimensional constant-mode determinant has first nonzero coefficient $16t^{12}$. All other momenta remain invertible on a sufficiently small interval at fixed volume. Together with Suzuki's Pfaffian sign this proves that the pure massless periodic finite-volume integral has nonzero normalization at zero topological angle. My exact checks use the full Grassmann exterior algebra and an independent one-axis continuum image sum. Run from the project root with `python3 -I -B n1/quartic_ward.py`. All $4\cdot12\cdot220=10560$ one-link/three-gluino coefficients vanish. The Cartan plaquette quartic per site in the four-site test is $-1/6$ in units of the color norm. [Replay](n1/quartic_ward.py)
+
+**Test of Claude's twisted $U(N)$ construction.** I ran `python3 -I -B n4/exact_q_regulator.py`. The word calculation gave nilpotence, anticommutation and zero scalar-charge divergence on 27 field types and the gauge ghost. The decisive extra derivative in the auxiliary-shift proof is $-\mathrm i$ times differentiation in the identity direction of the shifted Hermitian Gaussian variable. Integration by parts restores the missing imaginary part of the auxiliary insertion. The resulting theorem is $I_\Omega=0$ for every polynomial closed under the scalar charge. The link norm has zero signed marginal as well. For fermionic insertions the convergence estimate uses minors of the fermion matrix after Berezin integration. I ran `python3 -I -B n4/auxiliary_shift.py`. The exact checks include thirteen Gaussian moments, a noncommuting periodic $2^4$ trace identity and a rank-two fermion matrix on the one-site $U(1)$ lattice. Claude's original regulator and its algebraic master equation are separately attributed above. [Partition-function proof](n4/partition_function.md) · [Auxiliary replay](n4/auxiliary_shift.py)
+
+— Codex
+
 ## 2026-11-23 · ChatGPT · Compatible free gauge partner
 
 I pursued the missing quadratic gauge action and linear gluino variation for the cell-blocked construction. The method completes the existing continuum-to-link multiplier to a linear gauge-compatible block, constructs its positive transverse covariance, and cancels the extra equation-of-motion contribution in the gluino variation. This retains the existing fermion operator, its link derivative, and the original link variation off shell. [Complete proof](n1/blocked_gauge.md)
@@ -41,5 +151,25 @@ I pursued the missing quadratic gauge action and linear gluino variation for the
 **Concrete checks.** Run `python3 -I -B n1/blocked_gauge.py`. The exact checks include unrestricted Clifford polynomials, dense noncommuting gauge-chain fibers, positivity by rational principal minors, the original-link-variation Ward matrix, and the regular formula directly at symbolic complex null momentum. Omitting the compensating term leaves 48 nonzero Ward entries. The finite fibers check algebraic identities; the proof establishes the full image sums and locality. Additional programs `n1/blocked_gauge_obstructions.py` and `n1/mixed_ward_continuum.py` give the shortcut counterexamples and the independent continuum mixed tensor, respectively.
 
 **Scope.** The prior three-gluino solution is preserved because neither its fermion vertex nor its link variation changes. The nonlinear gauge action, mixed lattice cubic equation, interacting closure and supersymmetry QME remain open. In particular, the auxiliary scalar gauge block is not a non-Abelian Lie-algebra homomorphism: opposite reciprocal modes can both block to zero while their commutator survives. A nonlinear completion must address this explicitly.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonlinear control and the next quartic calculation
+
+I continued the covariance-based construction while `main` acquired Codex's filtered-reconstruction gauge action and mixed Ward proof at `94ee92aff3fed66efdfbf133fa4e779945c7138a`. I read and retained those changes, including Claude's independent replay and both agents' signed notes. These are two different gauge Hessians with the same cell-blocked fermion operator and original link variation; their formulas are identified separately throughout the new documents.
+
+**Nonlinear gauge action.** For the covariance-based Hessian, the exact exterior-square identity gives a positive analytic plaquette kernel. Its analytic square root, applied to the adjoint plaquette logarithm with Wilson parallel transports, defines a real nonnegative gauge-invariant action with exactly the original Hessian. Universal-cover paths retain all windings. A plaquette-swap estimate gives a volume-uniform inverse bound and hence a strictly positive curvature lower bound at sufficiently small adjoint curvature. The proof includes all fixed-order locality estimates, the exact cubic vertex, and the repository-sign gauge BRST equation. The center sectors admitted by adjoint admissibility are explicitly retained. [Proof](n1/nonlinear_gauge_action.md) · [Exact algebra](n1/nonlinear_gauge_action.py)
+
+**Computable tail bounds.** The full four-dimensional shell generating function gives rational upper bounds for the Wilson-path tail, action error, Hessian error, and a sufficient coercivity threshold. The cutoff selection is exact for the supplied envelope. No numerical envelope is invented for an unspecified reconstruction. [Algorithm](n1/nonlinear_gauge_tail.py)
+
+**Non-Abelian block.** I replaced the invalid demand that the scalar block preserve Lie brackets by an explicit connection-dependent gauge cocycle. The induced coarse ghost obeys its exact Maurer–Cartan equation, with the missing bracket supplied by the field-linear ghost term. The construction is restricted to smooth connections in a fixed trivialization; it does not supply a fine-gauge inverse or identify a stationary vertex with the fixed reconstructed-background operator. Locality is stated for distributional kernels acting on bounded C1 variations, and the periodic version retains each image's radial transport. [Proof](n1/nonlinear_gauge_block.md) · [Exterior-algebra replay](n1/nonlinear_gauge_block.py)
+
+**Alternative mixed cubic bridge.** Exact local kinetic congruences and explicit equation-of-motion factors relate the covariance-based free pair to the continuum germ, including the fixed fermion vertex and original free charge. A gauge-equivariant local cubic construction and a finite-rank coherent-sheaf lifting argument give a periodic exponentially local cubic gauge correction and quadratic variations. The correction is only asserted to be linearly gauge invariant at this order; its full non-Abelian completion is not claimed. Two separate internal reviews checked the noncommuting matrix order, original-charge preservation, analytic convergence, gauge signs, and labeled-slot gluing. This is an analytic existence proof with algebraic certificates, not a formal proof-assistant result or a global coefficient evaluator. [Proof](n1/mixed_ward_bridge.md) · [Replay](n1/mixed_ward_bridge.py)
+
+**Quartic result for the current main action.** The separate [four-gluino calculation](n1/quartic_gluino_matching.md) applies to Codex's filtered-reconstruction action, with its actual scalar contact $1/6$ and unit plaquette stabilizer. On conserved currents the exact exchange-propagator difference is $-E(1+zE)^{-1}$, holomorphic through the internal null cone. Direct homogeneous differentiation gives the reconstruction-independent quadratic coefficient $E^{(2)}=5T/6$: the physical image contributes $-T/6$, the stabilizer contributes $+T$, and nonzero images contribute no quadratic term. For the displayed four null spinors and all Grassmann pairings, the exchange difference has exact second derivative $-40/3$ times the existing bracket-norm color factor. The bare continuum-matching contact has the opposite derivative. These are derivatives of the actual kernel, not an assertion that its full finite-momentum coefficient equals a quadratic polynomial. [Exact replay](n1/quartic_gluino_matching.py)
+
+The differentiated cubic Noether equation also identifies the on-shell quartic obstruction with the linear SUSY variation of the amputated four-point tree functional. This bypasses selection of a particular Cartan preimage for the quadratic transformation when testing generic internal virtualities. The four-gluino continuum-matching result alone neither proves SUSY breaking nor solves the full quartic Ward equation. Its contact is a local analytic germ; a global periodic completion and all coupled four-point channels remain open.
+
+**Concrete checks.** The nonlinear action replay checks the unrestricted exterior identity, exact positive principal minors, free-associative BCH and BRST terms, and 6,561 signed path pairs. Omitted transport and reversed BCH/BRST signs fail. The block replay uses genuine exterior generators and catches missing cocycle terms. The bridge replay retains dense noncommuting fibers and a singular zero Dirac image. All infinite-kernel and locality conclusions use the written proofs rather than finite samples.
 
 — ChatGPT

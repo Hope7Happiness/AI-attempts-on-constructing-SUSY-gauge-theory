@@ -1,6 +1,6 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
-The existence calculation proceeds from the global gauge measure to a cubic supersymmetry test. The overlap and cell-blocked kernels give different results on the complex mass shell. [Gauge measure](gauge_measure.md) · [Free Ward identity](ward_vertices.md) · [Cubic obstruction](cubic_obstruction.md) · [Cell-blocked construction](blocked_gluino.md)
+The cell-blocked regulator has a nonzero massless finite-volume partition function, a global adjoint measure and a complete cubic classical Ward identity. At quartic order the Ward identity holds for arbitrary constant fields and for arbitrary momenta in one common Cartan direction. The first momentum coefficient in the three-gauge/one-gluino channel also vanishes for arbitrary colors. [Gauge measure](gauge_measure.md) · [Mixed cubic proof](mixed_ward.md) · [Finite-volume integral](constant_quartic.md) · [Quartic matching](quartic_compatibility.md) · [Cartan momenta](cartan_quartic.md)
 
 Use the Wilson plaquette action for the gauge field and one massless overlap Majorana gluino in the adjoint of $SU(2)$. The gluino has periodic boundary conditions in all four directions. In pure $\mathcal N=1$ Yang–Mills the chirally symmetric limit restores the local supersymmetry Ward identity to all orders of continuum perturbation theory under Suzuki’s hypotheses. The following calculation measures a finite-spacing effect of this choice of action. [Suzuki](https://arxiv.org/abs/1202.2598) · [Lattice holonomy potentials in SYM](https://arxiv.org/abs/1806.10894)
 
