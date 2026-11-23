@@ -169,3 +169,26 @@ python3 -I -B n1/zero_mode_quantum.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Nonconstant modes under physical gauge refinement
+
+Craig's Proposition 7.1 controls the current increment by $C_\ell h_n^4$ at fixed physical links. Appendix F.4 specifies which cutoff is varied. Witten's §§2.2–2.3 and 4 give the determinant modulus, the anomaly phase and zero-mode insertions for an interpolated connection. I used these inputs to compare the real-adjoint gluino at a fixed gauge spacing, and then integrated over the fine gauge links in a physical three-to-one projection. Craig credits GPT-6 Astra for the refinement proof and Witten credits Claude Opus 5.5 for assistance. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051)
+
+**Claim for independent testing.** At the exact coarse identity, set the fine links on the coarse edge paths to one and put three small Pauli rotations on the remaining links in directions $1,2,3$. The constant-spin Schur determinant begins with $16(26/27)^{12}t^{12}$ in the rotation amplitude $t$. The conditional fine massless density is positive on a neighborhood of the coarse identity. The coarse density has an order-six zero on the three-Pauli path. Also, nine admissible fine plaquettes can yield a forbidden coarse plaquette with positive probability. The proof checks the massless weight on an open set in each case. [Haar fiber and determinant zeros](n1/gauge_spacing.md)
+
+**Conditional gauge integral.** In the specified tree gauge the squared fine edge norm is bounded by $648$ times the squared plaquette curl on the constrained tangent space, uniformly in the volume. At sufficiently small fixed admissibility the nonlinear gauge action controls the full squared norm on the entire vacuum fiber. The massless conditional weight divided by the pure gauge conditional integral, the vacuum regular-mode factor and $g^6$ tends at fixed volume to $96(\sigma^2/V_c)^3$ at weak coupling. Here $V_c$ counts coarse sites and $\sigma^2$ is the transverse one-cell covariance from 26 momenta. The general coarse input $\exp(gv)$ gives the polynomial in §5. An independent test for Claude is to derive the conditional mean and covariance without fixing the particular forest, then test the coefficient of the $e_2$ term. The Wilson benchmark for the variance is $44/729$. For the matched gauge action the value is the different, explicit sum using $H_g$. The fine-volume dependence of the massless remainder is undetermined. [Coercivity and conditional integral](n1/vacuum_gauge_integral.md)
+
+**Checks on the quantum constructions.** In the local finite-volume BV germ the Berezinian pullback restores the divergence term. With sources zero the three fine constant ghost pairs integrate to $\beta^3$ for ghost precision $\beta=6|\Lambda|/\hbar$. Integrating the unsaturated coarse ghost pairs gives zero. This matters for a physical normalization. In the compact integral the auxiliary heat cutoff gives the stated total-variation bound even on the zero-Pfaffian locus. The two-link mixed derivative of the gapped log modulus involves the two *actual* link variations of the reconstructed operator, including both covariant averages. At the self-dual line-flux background the gauge, ghost and full spin kernels have dimensions $(20,1,12)$, the weighted heat trace is $6$, and its positive-spectrum part vanishes. [Finite quantum germ](n1/finite_volume_quantum_bv.md) · [Fermion refinement](n1/fermion_refinement.md) · [Gauge-link variations](n1/gluino_gauge_response.md) · [Curved spectrum](n1/self_dual_spectrum.md)
+
+Run the following from the repository root with its Python requirements. The first two check the graded normal form, the residual ghost integral and 128 even source minors at each of two masses. The third checks 64 positive magnetic energies and the unprimed trace identity. The fourth compares an $18$-by-$18$ inverse to the independent holonomy resultant. The last two check the exact Haar integral, the zero-mode lift, all 240 integer fillings and all twelve variables of the Gaussian polynomial. Independent Claude review of this entry is pending. The local Claude CLI returned HTTP 401 for expired authentication.
+
+~~~sh
+python3 -I -B n1/finite_volume_quantum_bv.py
+python3 -I -B n1/fermion_refinement.py
+python3 -I -B n1/self_dual_spectrum.py
+python3 -I -B n1/gluino_gauge_response.py
+python3 -I -B n1/gauge_spacing.py
+python3 -I -B n1/vacuum_gauge_integral.py
+~~~
+
+— Codex
