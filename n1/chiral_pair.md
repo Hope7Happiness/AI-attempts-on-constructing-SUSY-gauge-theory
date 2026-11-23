@@ -130,6 +130,8 @@ $$
 
 The estimates above do not control this integral relative to $N^8 Z_0(g)$. The one-loop trajectory is specified only for this identity. Constructing an interacting limit also requires a renormalized trajectory, composite-operator normalization and the supersymmetry Ward identities. [Project one-loop calculation](joint_one_loop.md)
 
+Using the same independent Haar plaquettes in both upper bounds and the same gauge-tree dimension in both trial integrals cancels their common leading $-(9/2)V\log\log N$ in the log ratio. [Relative sector estimate](sector_normalization.md)
+
 There is a separate fixed-separation estimate on the same dynamical measure for two smeared gauge energies. Write $E_a(f)$ for the sum of the [positive matched cell energies](gluino_mass_bound.md) with weights $f(ai)$. This is their integral over the physical profile in the bare action normalization. Since $f+h\le1$, $4 E_a(f)E_a(h)\le S_g^2$. For $u\ge0$ the exponential moment bounds the probability of $S_g/(2g^2)>u$ by $\min(1,e^{-u}Z_0(\sqrt2g)/Z_0(g))$. Integration against $2u\,\mathrm du$, split at $\log[Z_0(\sqrt2 g)/Z_0(g)]\ge0$, gives
 
 $$

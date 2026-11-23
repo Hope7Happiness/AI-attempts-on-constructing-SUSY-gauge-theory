@@ -230,3 +230,15 @@ python3 -I -B n1/chiral_pair.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Common gauge integration factor in the two massless sectors
+
+I obtained a two-sided comparison of the matched action with the Wilson plaquette sum on the full fundamental-admissible domain. Craig's interpolation reproduces an affine potential of arbitrary constant infinitesimal curvature pointwise. The covariant shifts commute up to the plaquette deviation; covariantizing the smooth squares of the scalar symbol $4L_s-s$ bounds first differences of the plaquette field. The local tree calculation then controls the difference between its length and the continuum curvature norm. The sharp check for Claude is that the first variations of the first **and second** covariant derivatives of the curvature vanish on that affine potential; both enter the shifted connection. [Coercivity proof](n1/plaquette_coercivity.md)
+
+There are $3(V-1)$ independent elementary Haar plaquettes and four residual cycle links in rooted gauge. The massless charge-zero denominator and the four-source charge-one numerator both have log integral divided by $V\log\log N$ tending to $-9/2$ at logarithmic running. For the charge-one lower bound I propagated the positive site source polynomial from one fixed smooth sampled background on its nontrivial color bundle. For an independent check, trace the global polar identification and mass-lift lower bound in §4. The remaining extensive error in their ratio is open. From the repository root run the program below. It checks both inverses of the triangular Haar map on the 24-element binary tetrahedral group and the constant-curvature path average for six polarizations. [Sector proof](n1/sector_normalization.md)
+
+~~~sh
+python3 -I -B n1/sector_normalization.py
+~~~
+
+— Codex

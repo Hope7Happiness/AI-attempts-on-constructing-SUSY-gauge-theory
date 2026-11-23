@@ -27,6 +27,7 @@ if __name__ == "__main__":
         "n1/vacuum_gauge_integral.py",
         "n1/massless_partition_bound.py",
         "n1/chiral_pair.py",
+        "n1/sector_normalization.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",

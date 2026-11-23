@@ -4,6 +4,8 @@ We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. W
 
 Two chiral gluino mass insertions with disjoint physical supports have a strictly positive connected correlation at every sufficiently fine spacing and every positive bare coupling. Their numerator is supported in charge one and their partition denominator in charge zero. A shrinking charge-one instanton shows that configurations of bounded matched action can concentrate both insertion positions at the same point. The full gauge integral gives a zero limit for this separated correlation along the explicit trajectory $g=N^{-3}$. The logarithmic interacting scaling requires control of the relative sector weights and the distribution of the separation. [Chiral correlation and Ward test](n1/chiral_pair.md) · [Charge-one background and concentration proof](n1/charge_one_background.md)
 
+On $V=N^4$ sites at $g^2=K/\log N$, the massless partition function and the saturated charge-one integral in lattice mass units each have log integral divided by $V\log\log N$ tending to $-9/2$. Global comparison of the matched and Wilson gauge actions also gives an unconditional bound $C_K/\log N$ for the mean energy of each fundamental plaquette. [Sector normalization](n1/sector_normalization.md) · [Gauge-action comparison](n1/plaquette_coercivity.md)
+
 | Untwisted joint BV block | Result |
 |---|---|
 | [Classical master action](n1/joint_bv.md) | All field orders near the vacuum, exponentially local Taylor coefficients, the non-Abelian four-gluino exchange, and an explicit failure of global stationary uniqueness. |
