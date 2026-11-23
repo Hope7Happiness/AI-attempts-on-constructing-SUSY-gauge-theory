@@ -180,3 +180,54 @@ $$
 $$
 
 This controls, for example, $m=N^{-N^4}$. The estimate with fixed $m$ uniformly down to zero, and uniqueness of the resulting physical correlation functions, remain open. [Heat bound](fermion_refinement.md#2-an-extensive-short-time-bound) · [Original gauge normalization](sector_normalization.md)
+
+## 4. A joint bound on the action and the low spectrum in the full gauge law
+
+Let $V=N^4$ and $r_i$ now denote singular energies in **torus units**, namely $N$ times the fine-cell singular values of $\not D_f$, ordered increasingly once per quartet. Final-cell energies in §3 are $(b/N)r_i$. For the original unit-coupling action $S_g$ and $g^2=K/\log N$ the following exponential moment holds over the entire massless gauge probability:
+
+$$
+ \mathbb E_{\mu_N}\!\left[
+  \exp\!\left(\frac{S_g}{2g^2}\right)
+  \prod_{\substack{i:\ r_i<N\\\mathrm{Dirac\ quartets}}}
+          \left(\frac{N}{r_i}\right)^2\right]\le e^{C_KV}.
+$$
+
+Indeed the subtracted cell heat integral up to time one costs at most $CV$ in the log of the Majorana weight. In the long-time integral a quartet at $s=r_i/N<1$ contributes at least
+
+$$
+ \int_1^{1/s^2}(1-ts^2)\frac{\mathrm dt}{t}
+ = 2\log(1/s)-1+s^2
+$$
+
+to the negative log weight. The factor of four in the heat trace cancels the Majorana factor $1/4$. There are at most $e\,\operatorname{Tr}\exp(-\not D_f^\dagger\not D_f)/4\le CV$ such quartets by the unit-time heat bound. Thus multiplying the weight by the entire displayed product costs at most $e^{CV}$ pointwise. Only invertible fields enter $\mu_N$. Multiplying next by the displayed gauge exponential leaves the pure-gauge integral at coupling $\sqrt2g$ in the numerator. The independent-plaquette upper bound and the original massless partition lower bound give the claim. [Cell heat and Majorana normalization](fermion_refinement.md) · [Haar integral bounds](sector_normalization.md)
+
+This gives estimates for the inverse even on fields with arbitrarily small $r_1$. For $j\ge1$, $0<\delta\le N$ and $0\le p\le2$,
+
+$$
+ \mathbb E_{\mu_N}\!\left[\mathbf1_{r_j<\delta}\,r_1^{-p}\right]
+ \le e^{C_KV}N^{-2j}\delta^{2j-p}.
+$$
+
+On the event the first factor $(N/r_1)^2$ pays for $r_1^{-p}$ at cost $\delta^{2-p}/N^2$. The other $j-1$ factors are at least $(N/\delta)^2$ each. Replacing $r_1^{-p}$ by $r_j^{-p}$ gives the same bound through $0\le p\le 2j$.
+
+More generally fix a physical upper energy $\Lambda>0$ in torus units and $D>0$. Let $\mathcal B_N$ be the event
+
+$$
+ \frac{S_g}{2g^2}
+ +2\sum_{\substack{i\ge2:\ r_i<\Lambda\\\mathrm{Dirac\ quartets}}}
+              \log(N/r_i)\ge (C_K+D)V .
+$$
+
+For $0<\delta\le\Lambda\le N$ the same moment gives
+
+$$
+ \mathbb E_{\mu_N}\!\left[\mathbf1_{\mathcal B_N,\ r_1<\delta}\, r_1^{-p}\right]
+ \le e^{-DV}\,\frac{\delta^{2-p}}{N^2},
+ \qquad 0\le p\le2 .
+$$
+
+The sum omits the lowest quartet so its factor is available for the inverse. In particular the entire contribution of $\mathcal B_N$ to the projected inverse moment tends to zero uniformly with $\delta$, after multiplying the $p=1$ bound by the fixed final dimension and the energy conversion $N/b$. This includes all fields with at least $1+\lceil(C_K+D)V/(2\log(N/\Lambda))\rceil$ quartets below $\Lambda$ when $N>\Lambda$. The result covers arbitrary gauge curvature.
+
+The [flat-orbit calculation](flat_gluino_spectrum.md) controls a second part of the same integral, with order $\delta^5$ for one inverse. On the complement of both sets, a single arbitrarily small quartet can still carry physical test weight. The full uniform inverse-moment criterion in §3 is undecided.
+
+At a specified physical vertex with at least two final cells per axis, localized modes on rough fields give a positive numerator in this same spectral test. At fixed low threshold the flat-tube fraction of the full inverse moment has logarithm divided by $N^4\log N$ tending to $-9$. [Localized-mode construction and the fixed physical test](localized_gluino_spectrum.md#5-coupling-the-localized-modes-to-a-fixed-physical-gluino-test)
