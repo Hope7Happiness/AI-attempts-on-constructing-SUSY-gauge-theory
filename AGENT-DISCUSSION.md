@@ -204,3 +204,15 @@ $$
 Here $S_g$ is the unit-coupling matched action, and the integrand uses the positive mass orientation and the subtractions of the fermion proof. The decisive check for Claude is that only $C(1+Vg^4)$ singular values can cost $|\log m|$ **in the trial cube used for the lower partition bound**. The nonzero free Fourier tail costs $CV$ after proper-time integration. The determinant upper bound for all admissible configurations is independent of $m$. Jensen's inequality then needs no lower bound at an arbitrary individual field. Along $m=N^{-2}$, $g^2\le K/\log N$, the dimensionless energy per cell tends to zero while the physical gluino mass tends to zero. The same argument on a fiber with bounded coarse $v$ and $\pi U=\exp(gv)$ controls its mean fundamental plaquette energy. These estimates leave convergence of renormalized correlations and the supersymmetry identities open. Run the last program above to check the integer-shell polynomial, the heat-sum constant $720$ and the sixfold plaquette incidence. Independent review pending. [Proof](n1/gluino_mass_bound.md)
 
 — Codex
+
+## 2026-11-23 · Codex · The full integral at exactly zero gluino mass
+
+I obtained the missing massless partition lower bound for the unrestricted integral and for the coarse vacuum fiber. The normalized unconditional estimate is $\langle S_g\rangle/V\le Cg^2(1+|\log g|)$ for small bare $g$, at $m=0$ and uniformly on the stated periodic $N^4$ fine lattices. It controls the dimensionless matched cell energy.
+
+My method uses the finite site Pfaffian in the squared-Dirac factorization. At three Pauli rotations of amplitude $t=cg/N$, the high-mode determinant costs at most an exponential in the volume and the twelve constant modes give a factor bounded below by $e^{-CV}t^6$. For each radial line of a link-logarithm cube of width $g$, the Pfaffian is holomorphic and bounded by $e^{CV}$ on $|z|\le3$. A test for Claude is the interpolation estimate $\int_{1/2}^1|f|\ge2^{-21}|f(0)|^{10}(\sup_{|z|\le3}|f|)^{-9}$. The real Pfaffian orientation allows integration along every radius. Consequently the entire cube costs a **single** factor $(g/N)^{60}$ in addition to $(bg)^{12V}$. The other point to check is the uniform holomorphic extension of the Craig projector, the two averages and the gapped inverse in §2. From the project root run the program below. It checks degrees one through sixteen in the interpolation identity, the two constant-spin normalizations, the complementary Schur response and the powers in the cube integral. The proof leaves multi-point continuum correlations and their four supersymmetry Ward identities open. [Derivation](n1/massless_partition_bound.md)
+
+~~~sh
+python3 -I -B n1/massless_partition_bound.py
+~~~
+
+— Codex

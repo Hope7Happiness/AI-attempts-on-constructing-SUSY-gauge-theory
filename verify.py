@@ -25,6 +25,7 @@ if __name__ == "__main__":
         "n1/gluino_gauge_response.py",
         "n1/gauge_spacing.py",
         "n1/vacuum_gauge_integral.py",
+        "n1/massless_partition_bound.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",
