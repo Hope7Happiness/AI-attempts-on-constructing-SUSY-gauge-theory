@@ -1,6 +1,6 @@
 # Dirac spectral weight of a gluino averaged at fixed physical spacing
 
-On the periodic $N^4$ torus let $\mu_N$ be the original exactly massless $SU(2)$ gauge probability at $g^2=K/\log N$, with $K>0$ fixed. Use the fine cell Dirac operator $\not D_f$, its radial site average $B$ and its site Schur complement $D_{\rm in}$. Compose the rooted three-to-one spinor averages to obtain $Q$ at scale ratio $b=3^j$ dividing $N$. The final spinor space has dimension $12V_b$, where $V_b=(N/b)^4$ counts the final sites. All norms below use the original positive spin-color metrics. The Hilbert–Schmidt norm obeys $\|M\|_{\rm HS}^2=\operatorname{Tr}(M^\dagger M)$. [Original averaging maps](physical_gluino_block.md#5-iterating-the-sector-ward-identity-at-arbitrary-physical-resolutions)
+On the periodic $N^4$ torus with $N\in3\mathbb N$, let $\mu_N$ be the original exactly massless $SU(2)$ gauge probability at $g^2=K/\log N$, with $K>0$ fixed. Use the fine cell Dirac operator $\not D_f$, its radial site average $B$ and its site Schur complement $D_{\rm in}$. Compose the rooted three-to-one spinor averages to obtain $Q$ at scale ratio $b=3^j$ dividing $N$. The final spinor space has dimension $12V_b$, where $V_b=(N/b)^4$ counts the final sites. All norms below use the original positive spin-color metrics. The Hilbert–Schmidt norm obeys $\|M\|_{\rm HS}^2=\operatorname{Tr}(M^\dagger M)$. [Original averaging maps](physical_gluino_block.md#5-iterating-the-sector-ward-identity-at-arbitrary-physical-resolutions)
 
 **Theorem.** Uniformly in $b$ and all sufficiently large $N$,
 

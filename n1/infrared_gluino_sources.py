@@ -7,7 +7,7 @@ from pathlib import Path
 from random import Random
 from runpy import run_path
 
-from sympy import I, Matrix, Rational, Symbol, atan, conjugate, diag, diff, eye, factor, pi, simplify, zeros
+from sympy import I, Matrix, Rational, Symbol, atan, conjugate, diag, diff, eye, factor, integrate, oo, pi, simplify, zeros
 
 
 pfaffian_minors = run_path(str(Path(__file__).with_name("fermion_refinement.py")))["pfaffian_minors"]
@@ -112,6 +112,27 @@ def check_valence_mass():
     assert factor(mass/2 - mass**2*energy/(mass**2+energy**2) -
                   mass*(mass-energy)**2/(2*(mass**2+energy**2))) == 0
 
+    # The original constant-profile force has a positive Hermitian mass derivative.
+    kinetic = chiral_matrix(diag(eye(2), 3*eye(2)))
+    squared = kinetic.H * kinetic
+    positive = (3*eye(2)/5).row_join(4*eye(2)/5)
+    negative = (4*eye(2)/5).row_join(-3*eye(2)/5)
+    curvature = diag(positive, negative).H
+    assert curvature.H * curvature == eye(4)
+    for value in (Rational(0), Rational(2, 3), Rational(2)):
+        force = (kinetic*curvature).H * (value*eye(8) + kinetic).inv() * curvature
+        expected = -curvature.H * squared * (squared + value**2*eye(8)).inv() * curvature
+        assert (force + force.H)/2 == expected
+        contact_change = value**2 * curvature.H * (squared + value**2*eye(8)).inv() * curvature
+        assert expected + eye(4) == contact_change
+        band_floor = value**2 / (9 + value**2)
+        assert (contact_change - band_floor*eye(4)).is_positive_semidefinite
+    response = 2*x/(1+x**2)**2
+    assert factor(diff(-1/(1+x**2), x)-response) == 0
+    assert integrate(response, (x, 0, oo)) == 1
+    assert integrate(x*response, (x, 0, oo)) == pi/2
+    assert integrate(response, (x, Rational(1, 2), 2)) == Rational(3, 5)
+
 
 def rooted_path(point, side):
     steps = []
@@ -195,4 +216,5 @@ if __name__ == "__main__":
     print("Fine Majorana Pfaffian: 1 + (43136/390625) z^2; noncommuting quaternionic projection.")
     print("Exact zero quartet survives the nonzero filtered source; two-line determinant coefficients verified.")
     print("Valence-mass integral pi/2, positive infrared majorant and endpoint error checked exactly.")
+    print("Hermitian supercurrent force: positive mass response, moments 1 and pi*r/2, band fraction 3/5.")
     print("Triadic overlap counts, noncommuting common-root transport and exact Gram loss 11I/18.")

@@ -1,6 +1,6 @@
 # Near-zero gluinos in the massless gauge integral
 
-Use the compact fundamental-admissible $SU(2)$ regulator on the periodic four-torus, with zero gluino mass and zero theta angles. With $N$ fine cells per axis, write $\mu_N$ for the source-free gauge probability and $Z_N(0)>0$ for its normalization. After the rooted blocking steps let $b=3^j$ be the ratio of final to fine spacing and $Q$ the composed site coisometry. The continuum Dirac operator $\not D_f$ is in fine cell units. Its smooth one-cell average $B$, the gapped operator $L=\not D_f+2B^\dagger B$, and the fine site operator $D_{\rm in}=2-4BL^{-1}B^\dagger$ all use the same reconstructed connection. At an invertible field,
+Use the compact fundamental-admissible $SU(2)$ regulator on the periodic four-torus, with zero gluino mass and zero theta angles. For the project periods $N\in3\mathbb N$ in fine cells per axis, write $\mu_N$ for the source-free gauge probability and $Z_N(0)>0$ for its normalization. After the rooted blocking steps let $b=3^j$ be the ratio of final to fine spacing and $Q$ the composed site coisometry. The continuum Dirac operator $\not D_f$ is in fine cell units. Its smooth one-cell average $B$, the gapped operator $L=\not D_f+2B^\dagger B$, and the fine site operator $D_{\rm in}=2-4BL^{-1}B^\dagger$ all use the same reconstructed connection. At an invertible field,
 
 $$
 D_{\rm in}^{-1}-\tfrac12=B\not D_f^{-1}B^\dagger .
@@ -106,6 +106,15 @@ To prove it, $p_N$ is real analytic in link charts on a neighborhood of the comp
 In a chart where $p_N$ is identically zero, $\{0<p_N\le u\}$ is empty. At a zero in any other connected analytic chart a real directional derivative of some finite order $l\ge1$ is nonzero. Shrink the coordinate box so its absolute value is bounded below by $c>0$. On each interval parallel to that direction, if the set $|p_N|\le u$ has length $v>0$, one can choose $l+1$ points in it spaced by at least $v/(2l+2)$, using quantiles of length on that set. The divided difference at these points has absolute value at least $c/l!$ by the mean value theorem and at most $(l+1)u[(2l+2)/v]^l$. Integrating the resulting length bound over the transverse coordinates, using bounded Haar Jacobians, costs at most $C_N u^{1/l}$. Away from the zeros there is a positive local lower bound. A finite cover therefore gives Haar measure at most $C_N u^{\alpha_N/2}$ for $0<p_N\le u\le1$ with a single $\alpha_N>0$ at that cutoff.
 
 The source coefficient of degree $2k$ vanishes unless at least $k$ quartets are selected, in which case $p_N\le(\delta/(2b))^{2k}$. Its product with $p_N$ is bounded by $\binom dk(4b^2)^{-k}$ by the preceding singular-value estimate. Apply the Haar sublevel bound, $\mathcal W(L)\le e^{CN^4}$ and $Z_N(0)>0$. This proves the power law. In particular the one-line second moment tends to zero as $\delta\downarrow0$ at fixed cutoff, even on a lattice with whole components of zero source-free weight. The proof supplies no refinement-uniform exponent and prefactor.
+
+For the actual bare two-gluino supercurrent pairing $\mathcal I(f,h)$ with fixed smooth physical profiles, this proves integrability of orders strictly above two at fixed cutoff. If $s$ is the least site singular value, the same sublevel estimate and $p_N\le(s/2)^2$ on $0<s<1$ give $\mu_N\{0<s<t\}\le C_{N,g}t^{2+\alpha_N}$ for $t<1$. The exact continuum inverse in fine units is $L^{-1}+4L^{-1}B^\dagger D_{\rm in}^{-1}BL^{-1}$. The force and spectator rows are bounded at this cutoff, so $\|\mathcal I(f,h)\|\le C_{N,f,h}(1+s^{-1})$ for the fixed-field two-source value. For $0<p<2+\alpha_N$, integration over $2^{-j-1}t\le s<2^{-j}t$, $j\ge0$, gives
+
+$$
+\mathbb E_{\mu_N}\!\left[\mathbf1_{0<s<t}\|\mathcal I(f,h)\|^p\right]
+\le C_{N,g,f,h,p}\,t^{2+\alpha_N-p}.
+$$
+
+All four spin components obey the bound. [Original physical force and source prescription](supercurrent_source_integrals.md#2-the-absolute-insertion-on-fluctuating-links)
 
 ## 3. A positive resolvent test in final physical units
 

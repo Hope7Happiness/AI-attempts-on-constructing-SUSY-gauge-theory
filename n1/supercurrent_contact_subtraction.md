@@ -149,3 +149,79 @@ Replace $G_t$ by $G_{t,R}$ in $H_t=\gamma_5(2-4B_t G_tB_t^\dagger)$ and take the
 Use these approximants in both bounded product expressions $C_t$ and $\not D_t C_t$ of §4 before taking their Taylor coefficients. Every multiplication, adjoint, wave evolution, momentum derivative and polynomial in this construction respects bundle gauge covariance. Propagation together with the local Duhamel construction bounds dependence on the links themselves by $C(R^2+R+1)$ cells, including the reconstruction paths. The product errors in operator norm are smaller than every inverse power of $N$ since $b^{-1}$ grows only logarithmically to the indicated power. Pairing against $\widetilde W$ costs at most $C S_g\le C V$ in spatially integrated norm. Increasing the chosen Fourier moment absorbs this factor. Finally $a R^2\le\ell/\sqrt N$. This proves the claimed locality even after a bounded extra gauge insertion.
 
 The uncomputed term for this Ward test is the signed low-spectrum pairing. Extending the construction to other fermionic insertions requires control of their own correlations with the gluino inverse.
+
+## 7. Physical mass scale of the constant-profile contact
+
+Set both profiles equal to one. Keep the gauge law exactly massless and give the inverse in the bare force a physical valence mass $m>0$. With $W$ the curvature map and $J=\mathrm i\not D_A$ in physical units as above, the force matrix on the four external spin components is
+
+$$
+\mathcal I(m)=
+\left\langle(\not D_A W)^\dagger(m+\not D_A)^{-1}W\right\rangle_{g,0}.
+$$
+
+Write $\operatorname{Re}\mathcal I$ for its Hermitian part and $\preceq$ for the order on Hermitian matrices. With $a=\ell/N$ the fine spacing and $g^2=K/\log N$, the response is a positive matrix measure whose total and first moments satisfy
+
+$$
+\begin{aligned}
+\int_0^\infty \partial_m\operatorname{Re}\mathcal I(m)\,\mathrm dm
+ &=\langle\|F\|_2^2\rangle_{g,0}\,\mathbf1_4,\\
+\frac{c_K}{a}\,\mathbf1_4
+ &\preceq
+\frac{\displaystyle\int_0^\infty m\,\partial_m\operatorname{Re}\mathcal I(m)\,\mathrm dm}
+     {\langle\|F\|_2^2\rangle_{g,0}}
+ \preceq \frac{C_K}{a}\,\mathbf1_4 .
+\end{aligned}
+$$
+
+**Proof.** Anti-Hermiticity gives the following identities on the original measure:
+
+$$
+-\operatorname{Re}\mathcal I(m)
+=\left\langle W^\dagger\frac{J^2}{J^2+m^2}W\right\rangle_{g,0},
+\qquad
+\partial_m\operatorname{Re}\mathcal I(m)
+=\left\langle W^\dagger\frac{2mJ^2}{(J^2+m^2)^2}W\right\rangle_{g,0}
+\succeq0 .
+$$
+
+Indeed $-\not D_A(m+\not D_A)^{-1}=-1+m(m+\not D_A)^{-1}$. Differentiation on a compact positive mass interval is justified by the bounded multiplier and the integrable curvature norm. On the support of the massless gauge probability $J$ has no kernel and the charge is zero. In the Clifford square defining $W^\dagger W$, the integrated four-form is therefore zero and $W^\dagger W=\|F\|_2^2\mathbf1_4$ on each contributing field. For a positive physical singular energy $r$ the scalar integrals are
+
+$$
+\int_0^\infty\frac{2mr^2}{(r^2+m^2)^2}\,\mathrm dm=1,\qquad
+\int_0^\infty\frac{2m^2r^2}{(r^2+m^2)^2}\,\mathrm dm=\frac\pi2 r .
+$$
+
+The first follows by differentiation of $-r^2/(r^2+m^2)$ and the second by $m=r\tan\theta$. Positivity permits integration in either order after taking any fixed spin polarization. The first moment matrix is consequently $(\pi/2)\langle W^\dagger |J|W\rangle_{g,0}$. The constant-profile bare massless force equals minus the total mass in the first display. [Clifford contact with its sign](supercurrent_channels.md#8-the-contact-term-of-the-same-current-at-zero-total-momentum)
+
+Let $0<b<B$ be the fixed edges of the established curvature band in **fine** units. With $V=N^4$, that result gives
+
+$$
+\left\langle W^\dagger\mathbf1_{[b,B]}(a|J|)W\right\rangle_{g,0}
+\succeq c_K Vg^2\mathbf1_4,\qquad
+c_KVg^2\le\langle\|F\|_2^2\rangle_{g,0}\le C_KVg^2 .
+$$
+
+It yields the lower first-moment bound by $|J|\ge b/a$ in the band. For any unit polarization $\eta$, $\|JW\eta\|_2^2=\|\mathrm d_A^*F\|_2^2$ by Bianchi and Clifford contraction. Its expectation is bounded by $C_K Vg^2/a^2$ from the local derivative and gauge-action bounds. Cauchy–Schwarz applied to $\langle (W\eta)^\dagger |J|W\eta\rangle_{g,0}$ gives the upper first-moment bound. [Curvature band and derivative estimate](electric_curvature.md#3-spectral-weight-of-the-physical-curvature-spinor)
+
+In fact the valence mass interval $[b/(2a),2B/a]$ carries a strictly positive fraction of the bare contact, uniformly for large $N$ in every spin polarization. For $b/a\le r\le B/a$, the scalar $r^2/(r^2+m^2)$ decreases from at least $4/5$ to at most $1/5$ between those endpoints. Therefore
+
+$$
+\operatorname{Re}\mathcal I(2B/a)-\operatorname{Re}\mathcal I(b/(2a))
+\succeq \tfrac35\left\langle W^\dagger\mathbf1_{[b,B]}(a|J|)W\right\rangle_{g,0}
+\succeq c'_K\langle\|F\|_2^2\rangle_{g,0}\mathbf1_4 .
+$$
+
+At a fixed positive physical mass the same band gives an absolute lower bound after subtracting the massless bare contact. To display the two limits write $\mathcal I_N$ for $\mathcal I$ at fine period $N$. For $0<am\le B$,
+
+$$
+\begin{aligned}
+\operatorname{Re}\mathcal I_N(m)-\mathcal I_N(0)
+ &=\left\langle W^\dagger\frac{m^2}{J^2+m^2}W\right\rangle_{g,0}\\
+ &\succeq
+ \frac{(am)^2}{B^2+(am)^2}
+ \left\langle W^\dagger\mathbf1_{[b,B]}(a|J|)W\right\rangle_{g,0}\\
+ &\succeq c_K(m\ell)^2\,\frac{N^2}{\log N}\,\mathbf1_4 .
+\end{aligned}
+$$
+
+At each fixed $N$ the first line tends to zero as $m\downarrow0$ by dominated convergence. For each fixed $m>0$ its least eigenvalue tends to $+\infty$ as $N\to\infty$. Even the vanishing physical mass $m_N=\sqrt{\log N}/(\ell N)$ leaves the least eigenvalue bounded below by $c_K>0$. Along any $m_N\downarrow0$, vanishing of this **absolute bare** difference requires $m_N\ell N/\sqrt{\log N}\to0$. This result uses the massless gauge law at every $m$ and constant profiles at both insertions. The separated, renormalized Ward identity still depends on the signed low-energy matrix elements. [Physical inverse and massless near-zero integral](infrared_gluino_sources.md)
