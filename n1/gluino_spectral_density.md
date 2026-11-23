@@ -1,6 +1,6 @@
 # The gluino spectral density in the fluctuating massless measure
 
-Let $n_+(b)$ count the positive-chirality singular values of the reconstructed massless adjoint Dirac operator through $b$, including zeros and complex multiplicities, in lattice units. On the original periodic $N^4$ regulator put $V=N^4$ and $g^2=K/\log N$ with fixed $K>0$. For any bounded sequence $b>0$ such that $g^2/b^4\to0$,
+Let $n_+(b)$ count the positive-chirality singular values of the reconstructed massless adjoint Dirac operator through $b$, including zeros and complex multiplicities, in lattice units. On the original periodic $N^4$ regulator, through the project periods $N\in3\mathbb N$, put $V=N^4$ and $g^2=K/\log N$ with fixed $K>0$. For any bounded sequence $b>0$ such that $g^2/b^4\to0$,
 $$
 \left\langle\left|\frac{n_+(b)}{V b^4}-\frac{3}{16\pi^2}\right|\right\rangle_{g,0}
 \le C_K\left(\frac{g^2}{b^4}\right)^{1/7}

@@ -42,7 +42,7 @@ At each invertible link field, the [separated divergence pairing](supercurrent_c
 
 The massless normalized measure gives its full weight to invertible charge-zero fields, and the unnormalized two-insertion covariance has a finite smeared integral at fixed $N$ by the site Pfaffian minor formula. Thus both the full matrix element and the filtered finite sum have well-defined integrals. The error estimate is pointwise and absolute; averaging gives the assertion without division by a small eigenvalue in the discarded part.
 
-At $g^2=K/\log N$ the first prefactor can also be bounded in mean by $C_{K,f,h,\ell}a^{-5}g^2$. In cell units the integrated squared curvature and squared first derivative are each bounded by $C S_g$ by local reconstruction and global plaquette coercivity. In physical units the second bound acquires $a^{-2}$. Cauchy–Schwarz on the two tests gives $C_{f,h}a^{-1}S_g$ pointwise, and $\langle S_g\rangle\le C_K N^4g^2$. [Local curvature estimates](charge_one_background.md) · [Massless action moment](sector_mass_matching.md)
+Along the sector-estimate sequence $N\in3\mathbb N$, at $g^2=K/\log N$ the first prefactor can also be bounded in mean by $C_{K,f,h,\ell}a^{-5}g^2$. In cell units the integrated squared curvature and squared first derivative are each bounded by $C S_g$ by local reconstruction and global plaquette coercivity. In physical units the second bound acquires $a^{-2}$. Cauchy–Schwarz on the two tests gives $C_{f,h}a^{-1}S_g$ pointwise, and $\langle S_g\rangle\le C_K N^4g^2$. [Local curvature estimates](charge_one_background.md) · [Massless action moment](sector_mass_matching.md)
 
 ## 3. The massless probability at the lower end of the window
 

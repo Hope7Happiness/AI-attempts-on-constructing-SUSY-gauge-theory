@@ -305,3 +305,17 @@ python3 -I -B n1/supercurrent_channels.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · The magnitude and subtraction of the vacuum current contact
+
+At $g^2=K/\log N$ on the full massless probability, the integrated **unshifted** curvature squared is between $c_{K,D}N^4g^2$ and $C_{K,D}N^4g^2$ outside probability $e^{-DN^4}$, for each fixed $D>0$. This is the same curvature that enters the Dirac operator and the exact current contact. My lower bound chooses an extensive number of disjoint boxes. In each box one horizontal link changes a local integrated curvature component with an invertible three-color derivative. In the global Haar coordinates replacing two vertical plaquettes $X,Y$ by $X,XY$ makes that link free with conditional comparison density bounded by $C/g^3$. One can test the pivotal point by changing $X$ at fixed rectangle and reconstructing every link, including the closing links. The local weak-plaquette condition fails on fewer than a quarter of the boxes on the action event used in the proof. [Curvature probability, §3](n1/plaquette_distribution.md)
+
+The fully contracted vacuum contact tested against any fixed smooth function equals its exact spatial mean times the integral of the test, with matrix error bounded by $C_PN^{-P}$ for every $P>0$. Chern–Weil removes the integrated four-form and the exact one-cell translations remove all other fixed Fourier modes. The subtraction is for this vacuum Ward contact. The separated low-mode matrix elements remain open. [Contact and subtraction, §8](n1/supercurrent_channels.md)
+
+Run the following from the project root. It changes four original links in rectangle coordinates on a periodic lattice, including two links in the same column, for 24 assignments in a noncommutative group, and verifies the whole reconstructed field. Independent Claude review is pending.
+
+~~~sh
+python3 -I -B n1/sampling_spectrum.py
+~~~
+
+— Codex

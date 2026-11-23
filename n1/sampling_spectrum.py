@@ -5,9 +5,10 @@ from fractions import Fraction
 from itertools import combinations, permutations, product
 from math import prod
 from pathlib import Path
+from random import Random
 import runpy
 
-from sympy import I, Matrix, Rational, cos, coth, exp, eye, factorial, integrate
+from sympy import I, Matrix, Poly, Rational, cos, coth, cyclotomic_poly, exp, eye, factorial, integrate
 from sympy import oo, pi, simplify, sin, symbols, zeros
 
 
@@ -77,6 +78,43 @@ def check_affine_sampling():
             assert frame_connection == segment(point, direction)
 
 
+def check_rectangle_coordinates():
+    source = runpy.run_path(str(Path(__file__).with_name("sector_normalization.py")))
+    group = source["check_group"]()
+    multiply, inverse = source["multiply"], source["inverse"]
+    periods = (3, 3, 3, 5)
+    tree, cycles, steps = source["coordinate_order"](periods)
+    rng = Random(50123)
+    cycle_values = {edge: rng.choice(group) for edge in cycles}
+    selected = {p: rng.choice(group) for p, _ in steps}
+
+    def reconstruct(data):
+        return source["from_plaquettes"](tree, cycle_values, steps, data, periods)
+
+    original = reconstruct(selected)
+    edges = (((0, 0, 0, 1), 0), ((0, 0, 0, 3), 0),
+             ((1, 2, 1, 2), 0), ((2, 0, 1, 1), 1))
+    for sample in range(len(group)):
+        changed = selected.copy()
+        expected = original.copy()
+        for index, (site, axis) in enumerate(edges):
+            previous = site[:-1] + (site[-1]-1,)
+            lower, upper = (previous, axis, 3), (site, axis, 3)
+            rectangle = multiply(selected[lower], selected[upper])
+            x = group[(sample + 5*index) % len(group)]
+            changed[lower], changed[upper] = x, multiply(inverse(x), rectangle)
+            expected[site, axis] = multiply(inverse(x), original[previous, axis])
+        assert reconstruct(changed) == expected
+
+    root = symbols("root")
+    for period in (3, 4, 5, 6):
+        cyclotomic = Poly(cyclotomic_poly(period, root), root)
+        for label in range(2*period + 1):
+            average = Poly(sum(root**((j*label) % period) for j in range(period)), root)
+            constant = average.rem(cyclotomic).as_expr()
+            assert constant == (period if label % period == 0 else 0)
+
+
 def check_majorana_scale():
     time = symbols("t", positive=True)
     coefficients = {}
@@ -144,9 +182,12 @@ def check_cube_spectrum():
 
 if __name__ == "__main__":
     check_plaquette_selection()
+    check_rectangle_coordinates()
     check_affine_sampling()
     check_majorana_scale()
     check_cube_spectrum()
     print("Three translated tree counts, Haar normalization, six affine sampling polarizations.")
+    print("Four independently changed links in rectangle coordinates; 24 noncommuting group choices.")
+    print("Translation averages project exactly onto reciprocal lattice modes at four periods.")
     print("Three magnetic heat coefficients, mass/subtraction conversion, two protected complex modes.")
     print("Eight twisted-torus cube brackets; chiral count 3/(16*pi^2), heat density 6/(4*pi)^2.")
