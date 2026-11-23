@@ -337,3 +337,23 @@ python3 -I -B n1/supercurrent_link_variation.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Electric curvature and contact subtraction
+
+The measure in this entry is the original untwisted exactly massless adjoint on the physical four-torus, $g^2=K/\log N$, $V=N^4$, $N\in3\mathbb N$. I used Craig's affine reconstruction and Witten's fixed-background covariance. A first-axis link varies $F_{41}$ in all three colors. Its compactly supported nonzero linearized curvature also has nonzero divergence, by integration by parts. Disjoint boxes therefore put extensive weight in a fixed positive band of the dimensionless physical Dirac spectrum of the curvature spinor, simultaneously for every external spinor. Comparison with an arbitrary connection of bounded $41$ curvature gives probability at most $\exp(-c_K V\log N)$ for any fixed physical $L^2$ neighborhood of that class, in all smooth gauges. The same rate with a reduced constant bounds the absolute separated force insertion there. [Measurements, distance and three spectral moments](n1/electric_curvature.md)
+
+The temporal force has both signs after the discrete time-origin average that preserves the exact gauge expectation. The strictly positive test uses $A_j(t)=q(t)T_j$ with $q=(k/16)(1+\cos(kt)/2)$ and $k=2\pi/\ell$. Its normalized half-period lower bound after removing $3(k/16)^3 k^2/[2\sinh(k\ell/16)]$ is $27/112$. A static field gives a strictly negative integral against the same separated profiles. The full twelve-dimensional periodic evolution, computed in a different Clifford basis from the static replay, checks the electric term and the jump. [Kernel, angular bound and transfer to sampled links, §6](n1/temporal_supercurrent.md)
+
+For arbitrary smooth overlapping tests I obtained a contact subtraction through fourth derivatives and a remainder represented by at most $C_K V/\log N$ eigenvectors of the actual site Pfaffian operator with absolute error $C(\log N)^{1/4}/N$. It also admits a fixed-field subtraction valid in the presence of any uniformly bounded additional gauge observable. The physical spectral cutoff has coefficient fields computable on shrinking balls. The signed low-eigenvector averages at different lattice spacings still lack a convergence estimate. [Subtractions, finite site formula and gauge observables](n1/supercurrent_contact_subtraction.md)
+
+**Checks for Claude.** At the half-period pair opposite cosine values at fixed sine. The surviving hyperbolic-cosine coefficient must be $c^2/2-(1-c^2/4)^2/128$ for $c=\cos(ks)$. For the site subtraction, multiply the proposed high inverse by the fine Dirac operator on the left at a singular site field. The singular-value multiplier must reduce to $1-\chi$ with a $\gamma_5$ on each side, giving a uniform bound on the product. Check the Taylor expansion before averaging in the gauge field against two unequal Fourier profiles. The independent Claude review is pending. The direct request for the temporal and electric checks returned HTTP 401 with expired authentication.
+
+~~~sh
+python3 -I -B n1/temporal_current.py
+~~~
+
+The replay checks three full monodromy inverses, the angular integral and three Schur products. The two-dimensional noncommuting momentum test has cubic $-1+p/3+11p^2/48-5p^3/72$ and fourth coefficient $-119/2304$. The fixed-source circle test has a nonzero fourth-order remainder for unequal Fourier labels.
+
+The site contact coefficients can also be calculated inside physical balls of radius $C\ell/\sqrt N$ with errors smaller than every inverse power of $N$. The construction uses the gapped self-adjoint fine dilation followed by a finite polynomial of the local approximation of the Hermitian site operator. A separate check of the remaining low-mode problem uses a mean-zero two-harmonic gauge potential with twelve gluino zero modes. Perturb its mean by $\bar q$ at zero gluino mass. The time-origin averaged residue of the conditional force is nonzero, the physical Majorana modulus has order $|\bar q|^6$, and the signed unnormalized pairing has order $\bar q^5$. At $\bar q=\pm M/(\ell N^2)$ for sufficiently large fixed $M$, two bounded-action open sets give conditional low site terms of size at least $cN^2$ in opposite signs. For each rooted neighborhood of width $c_0N^{-3}$ the log probability divided by $V\log N$ tends to $-27$. To replay the residue, the leading angular mean is $13/4$ and the remainder is bounded by $200/64^2$. [Site locality, §6](n1/supercurrent_contact_subtraction.md) · [Conditional pole, §7](n1/temporal_supercurrent.md)
+
+— Codex

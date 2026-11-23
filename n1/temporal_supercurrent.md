@@ -113,3 +113,81 @@ At squared singular levels $(4\pm2\sqrt3)\tau^2$ the two weights per volume are 
 **Application at finite gauge spacing.** Give the original lattice arbitrary admissible spatial links independent of the time layer, with all temporal links equal to identity. Craig's reconstructed connection is a pullback of a spatial connection. Indeed, in every coordinate-order transport the time step can be deleted. Each spatial order occurs equally often and the spatial links have the same value in every layer. The averaged path and its polar normalization are consequently independent of the two time labels. Craig's weight at a vertex is the product of its spatial weight and its one-dimensional time weight. The weighted transport matrix therefore factors into the spatial matrix tensored with the orthogonal projector onto the real unit column of time weights. The projector onto eigenvalues near one has the same tensor factor, by spectral calculus. An orthonormal spatial frame tensored with this real unit time column gives the reconstructed frame. Its time connection component is zero since the column has zero inner product with its derivative. Period translation transports the time column to itself under the time-label shift, so this frame has trivial temporal holonomy. The real adjoint block inherits this splitting. [Craig, Appendix A.1–A.2](https://arxiv.org/html/2610.09093v1#A1)
 
 The displayed sign formula thus holds **at the original physical gauge spacing** for every such field with nonzero reconstructed curvature and an invertible gluino. The static slice has zero product Haar measure when the full set of links is integrated. The neighborhoods in §4 give the quantitative statement for the full compact measure.
+
+## 6. Opposite signs after averaging the time origin
+
+Take $A_j(t)=q(t)T_j$ on the three spatial axes, $A_4=0$, with $q$ smooth, strictly positive and $\ell$-periodic, and $2\|q\|_\infty<2\pi/\ell$. A prime denotes a time derivative. For the $W,\Gamma,\gamma_5$ of §1, the curvature column and gauge-divergence column are
+$$
+\gamma(F)(s)=W\,[q(s)^2+q'(s)\gamma_5],\qquad
+\gamma^\nu\nabla^\mu F_{\mu\nu}(t)=-[q''(t)-2q(t)^3]W\Gamma .
+$$
+In fact $F_{4j}=q'T_j$ and the $j$-th row of $W\gamma_5$ is $\gamma^4\gamma^j$. The temporal divergence vanishes and the spatial commutators give $-2q^3T_j$. The Dirac operator on $W$ times a temporal spinor acts by $\gamma^4(\partial_t-2q\gamma_5)$ on that spinor. To check invertibility on the entire spatially constant block, its evolution generator divided by $q$ is the constant Hermitian matrix $-\gamma^4 d(A/\tau)$ of §1, with absolute eigenvalues one and two. Its monodromy eigenvalues are therefore $e^{\pm L},e^{\pm2L}$ with $L=\int_0^\ell q(t)\,\mathrm dt>0$. The spatially nonconstant subspace has free singular gap $2\pi/\ell$, and the perturbation there has operator norm at most $2\|q\|_\infty$.
+
+For distinct times $t,s$ integrate forward from $s$ to $t$ on the circle and write $\Delta=2\int_s^t q(u)\,\mathrm du-L$. In external chirality $\epsilon=\pm1$ the inverse of $\partial_t-2\epsilon q$ has kernel
+$$
+\frac{e^{2\epsilon\int_s^t q(u)\,\mathrm du}}{1-e^{2\epsilon L}}
+=-\frac{\epsilon e^{\epsilon\Delta}}{2\sinh L}.
+$$
+This solves the homogeneous equation off the diagonal with periodic jump one. The inverse of the restricted Dirac operator multiplies this kernel on the right by $\gamma^4$. Using $\Gamma^\dagger=-\Gamma$, $W^\dagger W=3\mathbf1$ and $\Gamma\gamma_5=-\gamma^4$, the real spin trace divided by four of the conditioned force kernel per spatial volume is
+$$
+\frac{3[q''(t)-2q(t)^3]}{2\sinh L}
+\left[q(s)^2\cosh\Delta-q'(s)\sinh\Delta\right].
+$$
+At $q=\tau>0$ this gives $-3\tau^5\cosh(2\tau(t-s)-\tau\ell)/\sinh(\tau\ell)$ for the forward separation $0<t-s<\ell$, as in §1.
+
+Now take $k=2\pi/\ell$, $\tau=k/16$ and $q(t)=\tau(1+\cos(kt)/2)$. At $t=s+\ell/2$ put $c=\cos(ks)$ and $u=\sin(ks)$. Then $\Delta=-u/8$, and the kernel divided by $3\tau^3 k^2/(2\sinh(\tau\ell))$ equals
+$$
+\left[\frac c2-\frac{(1-c/2)^3}{128}\right]
+\left[(1+c/2)^2\cosh(u/8)-8u\sinh(u/8)\right].
+$$
+In the uniform average over $s$ pair $c$ with $-c$ at fixed $u$. The term in $c u\sinh(u/8)$ integrates to zero, and the remaining term in $u\sinh(u/8)$ is nonnegative. The even part multiplying the hyperbolic cosine is
+$$
+\frac{c^2}{2}-\frac{(1-c^2/4)^2}{128}.
+$$
+Use the mean $1/2$ of $c^2$, $\cosh(u/8)\ge1$, and $\cosh(u/8)\le e^{1/8}\le8/7$ by the geometric-series bound. The time-origin averaged kernel per spatial volume at separation $\ell/2$ is at least
+$$
+\frac{3\tau^3 k^2}{2\sinh(\tau\ell)}
+\left(\frac14-\frac{8}{7\cdot128}\right)
+=\frac{3\tau^3 k^2}{2\sinh(\tau\ell)}\,\frac{27}{112}>0 .
+$$
+It is continuous in the separation near $\ell/2$. Choose nonnegative smooth temporal profiles of positive integral supported in sufficiently small neighborhoods of $\ell/2$ and $0$. The averaged force pairing with these same profiles is strictly positive on this time-dependent connection and strictly negative on the static connection $A_j=\tau T_j$. Spatial integration gives the common factor $\ell^3$.
+
+At finite cutoff average the conditional pairing over the $N$ simultaneous temporal lattice translations of the profiles. This leaves its integral against the original measure exactly unchanged. On each of the two sampled smooth connections this discrete average converges to the corresponding continuous average. The sampling error in §2 is uniform for all translates of the smooth profiles, and the remaining time-origin function is continuous and periodic. Throughout rooted neighborhoods of the two samples with radius $c_0a$ the signs of the real normalized spin traces of the discrete averages stay strict with a margin independent of $N$. Indeed the physical connection differs from its smooth center by at most $C c_0+C_Aa^2$ in a common polar identification, and the constants in §3 are uniform over translates of these tests. The probability proof of §4 applies also to the bounded, gapped temporal potential $q(t)T_j$ above. Its physical gap stays positive on that box and its cell potential is bounded by $C a$ relative to the flat connection, as required in the heat-trace estimate. Each of the two rooted neighborhoods has log probability divided by $V\log N$ tending to $-9$. The contribution from all connections within any fixed physical $L^2$ distance of the entire bounded-electric-curvature class has a stronger estimate than the separate background evaluations alone provide. [Massless probability and its signed insertion, §2](electric_curvature.md) · [Exact Clifford, monodromy and time-average replay](temporal_current.py)
+
+## 7. A pole in the remaining signed low-mode pairing
+
+Keep the gluino exactly massless. Use a mean $\bar q$ of the **gauge potential** and set
+$$
+k=2\pi/\ell,\qquad \varepsilon=k/64,\qquad
+q(t)=\bar q+\varepsilon\bigl(\cos(kt)-\tfrac12\cos(2kt)\bigr).
+$$
+For small $|\bar q|$ the spatially nonconstant gap in §6 remains positive. On the entire spatially constant block let $H=-\gamma^4 d(A/\tau)$ as in its evolution equation there. Multiplication by $\exp(H\int_0^t(q-\bar q))$ is periodic, bounded with bounded inverse, and conjugates $\partial_t-H\bar q$ to $\partial_t-Hq$. Consequently at $\bar q=0$ the kernel has exactly twelve complex dimensions. For $\bar q\ne0$ the physical inverse norm is at most $C/|\bar q|$ by Fourier expansion of $\partial_t-H\bar q$ using the eigenvalues $\pm1,\pm2$ of $H$. The periodic kernel formula in §6 only used $L=\ell\bar q\ne0$, so applies for both signs.
+
+The simple pole survives the time-origin average. To verify its residue at separation $\ell/2$, put $c=\cos(ks)$, $u=\sin(ks)$, $C=\cos(2ks)$, $S=\sin(2ks)$ and $r=\varepsilon/k=1/64$. After multiplying the kernel by $2\sinh(\ell\bar q)/(3\varepsilon^3 k^2)$, its limit as $\bar q\to0$ is
+$$
+\left[c+2C-2r^2(-c-C/2)^3\right]
+\left[(c-C/2)^2\cosh(4ru)-(u-S)\frac{\sinh(4ru)}r\right].
+$$
+Indeed the second harmonic integrates to zero over the half-period, giving $\Delta=-4ru$. At $r=0$ substitute $C=2c^2-1$, $S=2uc$ and $u^2=1-c^2$ in $(c+2C)[(c-C/2)^2-4u(u-S)]$. Its even part is $4c^6+4c^4-14c^2+15/2$, of mean $4(5/16)+4(3/8)-14(1/2)+15/2=13/4$. For $|z|\le1/16$ the exponential Taylor remainders give $|\cosh z-1|\le(16/15)|z|^2/2$ and $|\sinh z-z|\le(16/15)|z|^3/6$. Apply these with $z=4ru$. The second bracket differs from its $r=0$ value by at most $43r^2$, using $|c-C/2|\le3/2$ and $|u-S|\le2$. Its value at zero has modulus at most $41/4$. The change in the first bracket is at most $27r^2/4$, and $|c+2C|\le3$. Subtracting this error from $13/4$ gives the following lower bound on the mean at $r=1/64$,
+$$
+\frac{13}{4}-\left[3\cdot43+\frac{27}{4}
+                \left(\frac{41}{4}+\frac{43}{64^2}\right)\right]\frac1{64^2}
+>\frac{13}{4}-\frac{200}{64^2}>3 .
+$$
+By continuity in the separation, fixed nonnegative temporal profiles supported sufficiently near $\ell/2$ and $0$ give a strictly positive limit of $\bar q$ times the time-averaged, real normalized force pairing, including the spatial factor $\ell^3$. Both profiles have positive integral.
+
+For the corresponding fixed-background Majorana heat weight in one fixed physical subtraction scheme, division by $|\bar q|^6$ has a finite strictly positive limit. The Dirac operators depend analytically on $\bar q$ by a bounded perturbation. The spectral projection of the isolated twelve-dimensional cluster is therefore analytic, by the resolvent contour about zero for $\mathrm i\not D_A$. In its smooth unitary identification with the kernel the compressed matrix vanishes at zero. Dividing by $\bar q$ gives a matrix with an invertible limit, since the preceding inverse bound excludes any singular value smaller than $c|\bar q|$. Each of the twelve positive singular values of the Dirac operator in this cluster thus contributes $|\bar q|^{1/2}$ times a factor with positive finite limit to the Majorana modulus. The complement has a uniform gap and continuous primed heat weight, by the local short-time subtraction and exponential large-time decay at this fixed physical volume. Accordingly the unnormalized signed pairing divided by $\bar q^5$ has a strictly positive limit on this family. [Majorana prescription and finite-rank saturation](fermion_refinement.md) · [Witten, §2.3](https://arxiv.org/html/2611.05051v1#S2.SS3)
+
+Sample the two sequences $\bar q=\pm1/(\ell N)$ on the original lattices. The matched actions are bounded uniformly by smooth sampling. In the sampling isometry the physical Dirac operator error is at most $C a^2$ and the curvature error at most $C a$, uniformly on this compact smooth family. At these nonzero means the ratio $a^2/|\bar q|$ tends to zero, so the sampled inverse exists and differs from the smooth inverse by at most $C a^2/|\bar q|^2$. Moving the curvature derivative onto the separated profile as in §2 gives total pairing error at most $C(a^2/|\bar q|^2+a/|\bar q|)$, bounded on both sequences. The kernel multiplied by $\bar q$ converges uniformly on the separated supports and all their translates. Its discrete time-origin mean therefore has the same limiting residue by Riemann summation.
+
+It follows that on the two sampled sequences the discrete-average pairing is respectively greater than $cN$ and less than $-cN$ for all sufficiently large $N$. The same inequalities hold after reducing $c$ for the signed site term supported on $|H_{\rm site}|\le\sqrt g$ in the [finite site subtraction, §§4–5](supercurrent_contact_subtraction.md). Here $H_{\rm site}$ is the Hermitian site gluino operator. All local subtraction terms vanish on separated supports, the fixed-field error tends to zero, and bounded $S_g$ puts the site rank within the stated cutoff. This gives a failure of a uniform conditional bound even on bounded-action samples after time-origin averaging. Their bounded electric curvature places them in the class with exponentially small total contribution in the [fluctuating measure, §2](electric_curvature.md).
+
+There are also open sets of the actual compact measure on which the two signed values exceed $cN^2$ and are below $-cN^2$, respectively. Use $\bar q=\pm M/(\ell N^2)$ with a sufficiently large fixed $M>0$ and keep every free rooted link within $\rho_N=c_0 N^{-3}$ of its own sample, up to a common root rotation. In the polar comparison the additional changes of physical connection and curvature are bounded by $C\rho_N/a$ and $C\rho_N/a^2$. The latter follows by one more cell derivative of the same smooth finite-link projector used in §4. Including the center sampling errors, use
+$$
+\frac{a^2+\rho_N/a}{|\bar q|}
+=\frac{\ell^3+c_0}{M},\qquad
+a+\rho_N/a^2=\frac{\ell+c_0/\ell^2}{N}.
+$$
+Thus the first ratio is small enough for the inverse Neumann bound by choosing $M$ large. In the separated Bianchi formula the error multiplied by $|\bar q|$ is at most $C[(a^2+\rho_N/a)/|\bar q|+a+\rho_N/a^2]$ on the entire neighborhood. Choose $M$ to make its limiting upper bound less than half the strictly positive residue for the chosen profiles. This proves the two strict inequalities, also for the retained site term. The plaquettes in either neighborhood have deviations bounded by $Ca^2$, hence $S_g\le C$.
+
+For each of these two specified neighborhoods the log probability divided by $V\log N$ tends to $-27$. For one root orientation the Haar volume is between $(c\rho_N)^{9V+3}$ and $(C\rho_N)^{9V+3}$. Covering the root rotations by $C\rho_N^{-3}$ balls and doubling the width by a fixed factor bounds the union from above. The massless weight is at most $e^{C V}$, and the partition lower bound gives $-\log Z_0(g)\le C_K V(1+\log\log N)$ for large $N$. This proves the upper rate. For the reverse bound keep one root orientation. The physical gluino gap is at least $c|\bar q|$ by the preceding comparison. Relative to the flat operator the physical potential is bounded uniformly. Use the heat estimate of §4 with its finite low-mode term replaced by $C\exp(-c a^2\bar q^2 t)$. The lower bound on the log weight is $-CV-C(1+|\log(a|\bar q|)|)$. The gauge exponent costs at most $C/g^2$ and $Z_0(g)\le e^{CV}$. Since $\log\rho_N/\log N\to-3$, the rates agree. The remaining signed low-mode average thus has essential upper and lower ranges growing at least quadratically in $N$ on finite-action configurations.
