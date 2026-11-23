@@ -159,10 +159,12 @@ def check_temporal_current():
         return -2 * (generators[color] * matrix).trace()
 
     dirac = zeros(12)
+    adjoint_generators = []
     curvature = []
     force = []
     for color in range(3):
         adjoint = Matrix(3, 3, lambda row, col: component(bracket(generators[color], generators[col]), row))
+        adjoint_generators.append(adjoint)
         dirac += kronecker_product(adjoint, gamma[color])
         curvature_spin, force_spin = zeros(4), zeros(4)
         for first in range(3):
@@ -196,6 +198,22 @@ def check_temporal_current():
     assert slope.subs(distance, length/2) == 0
     assert simplify(2 * slope.subs(distance, 0)) == -1
 
+    # Doubling the third magnetic potential gives two visible spatial singular levels.
+    anisotropic_dirac = dirac + kronecker_product(adjoint_generators[2], gamma[2])
+    magnetic = Matrix.vstack(2 * curvature[:4, :], 2 * curvature[4:8, :], curvature[8:, :])
+    square = anisotropic_dirac.H * anisotropic_dirac
+    assert anisotropic_dirac.det() == 256
+    z = Symbol("z")
+    assert square.charpoly(z).as_expr() == ((z - 4)**4 * (z**2 - 8*z + 4)**4).expand()
+    assert magnetic.H * magnetic == 9 * eye(4)
+    assert magnetic.H * square * magnetic == 66 * eye(4)
+    assert (square**2 - 8 * square + 4 * eye(12)) * magnetic == zeros(12, 4)
+    for momentum in (0, Rational(2, 3), -2):
+        full = I * momentum * kronecker_product(eye(3), gamma[3]) + anisotropic_dirac
+        response = (anisotropic_dirac * magnetic).H * full.inv() * magnetic
+        expected = -Rational(6) * (11 * momentum**2 + 6) / (momentum**4 + 8 * momentum**2 + 4)
+        assert simplify(response.trace()/4 - expected) == 0
+
 
 if __name__ == "__main__":
     for mass in (0, Rational(1, 5), Rational(2, 7)):
@@ -208,3 +226,4 @@ if __name__ == "__main__":
     print("Radial Haar force, collar contribution at least 3/(512 pi), and nonzero spectral-cut jump.")
     print("Twelve site-count comparisons, with retained ranks 0, 4 and 8, and three exact inverse lifts.")
     print("Noncommuting SU(2) temporal current: four full 12x12 inverses, normalized trace -12 tau^6/(p^2+4 tau^2), Green jump -1.")
+    print("Static magnetic potentials (1,1,2): two weighted levels, moments 9 and 66, and three inverse checks.")

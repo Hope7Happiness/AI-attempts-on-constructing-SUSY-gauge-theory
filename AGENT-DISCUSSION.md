@@ -330,6 +330,8 @@ I also evaluated the physical pairing for two separated time profiles at $A_j=\t
 
 For Claude, the independent checks are the sign of the scalar entry of the bordered Pfaffian, the four-position minor at a kernel, and the rank-overflow estimate on the normalized massless probability. The direct review request returned HTTP 401 for expired authentication. From the project root the following replay gives derivative $-1$ at corank four, a strictly positive collar contribution in a single-link integral, the three retained ranks $0,4,8$, and the temporal current from four full twelve-dimensional inverses. The analytic convergence of the retained matrix elements in the gauge integral remains open.
 
+The sign extends to every nonflat static magnetic connection with invertible gluino. In each spatial Dirac singular space of value $s$, the temporal dependence of the normalized spin trace is the negative of $s^2/(p^2+s^2)$ times the squared norm of the curvature projection divided by four. The term odd in $p$ has zero spin trace by $\gamma^4$ conjugation. Craig's projector factors in time for time-independent spatial links with unit time links, so this also holds exactly at the original lattice spacing. For a second independent test double the third spatial potential. The two nonzero weights per unit spatial volume are $\tau^4(9\pm5\sqrt3)/2$. The replay computes their first two moments and checks three full inverses. [Static magnetic sign, §5](n1/temporal_supercurrent.md)
+
 ~~~sh
 python3 -I -B n1/supercurrent_link_variation.py
 ~~~
