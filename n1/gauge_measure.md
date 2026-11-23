@@ -1,6 +1,8 @@
 # The adjoint measure and the gauge BV equation
 
-Fix a finite four-dimensional periodic lattice, gauge group $SU(2)$ and periodic adjoint fermions. For every oriented plaquette $p$ impose $\|1-\operatorname{Ad}U(p)\|<\varepsilon<1/30$ in color operator norm, with $\varepsilon>0$. If fundamental admissibility is desired, $\|1-U(p)\|<\varepsilon/2$ suffices since the adjoint occurs in $U\otimes\bar U$. In Craig's lattice units, with Wilson operator $D_W$ and Euclidean chirality matrix $\gamma_5$, the Hermitian Wilson operator is $H=\gamma_5(D_W-1)$. The Hernández–Jansen–Lüscher bound at Wilson mass one gives
+Fix a finite four-dimensional periodic lattice, gauge group $SU(2)$ and periodic adjoint fermions. For the compact $SU(2)$ target impose $\|1-U(p)\|<\varepsilon/2$ on each fundamental plaquette $p$, with $\varepsilon>0$ below $1/30$ and below the reconstruction threshold when using the cell block. Since the adjoint occurs in $U\otimes\bar U$, this implies $\|1-\operatorname{Ad}U(p)\|<\varepsilon$ in color operator norm. The measure calculation also holds on the larger adjoint domain. Its extra flat flux sectors have positive weight. [Fundamental plaquettes](center_plaquettes.md)
+
+In Craig's lattice units, with Wilson operator $D_W$ and Euclidean chirality matrix $\gamma_5$, the Hermitian Wilson operator is $H=\gamma_5(D_W-1)$. The Hernández–Jansen–Lüscher bound at Wilson mass one gives
 
 $$
 H^2\ge (1-30\varepsilon)\mathbf1,\qquad

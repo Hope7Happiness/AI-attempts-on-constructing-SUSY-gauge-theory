@@ -1,6 +1,13 @@
 # AI attempts on constructing SUSY gauge theory
 
-The main construction concerns pure four-dimensional $\mathcal N=1$, $SU(2)$ Yang–Mills. Its massless finite-volume partition function is nonzero with the common Majorana orientation. A second calculation treats one exact scalar supercharge of a deformed twisted $U(N)$ regulator with an $\mathcal N=4$ continuum target. [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
+We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. A joint gauge, gluino and ghost block gives an analytic classical lattice master action for all four supersymmetry generators near the vacuum and every flat reference connection. A separate compact-link regulator has positive finite-volume normalization on the fundamental plaquette domain. The exact quantum integral of the constant modes reproduces the published reduced matrix integral. [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
+
+| Untwisted joint BV block | Result |
+|---|---|
+| [Classical master action](n1/joint_bv.md) | All field orders near the vacuum, exponentially local Taylor coefficients, the non-Abelian four-gluino exchange, and an explicit failure of global stationary uniqueness. |
+| [Flat holonomies and weak curvature](n1/flat_background_block.md) | Covariant fluctuation averages cover all flat reference gauge orbits. The gauge and Dirac fluctuation inverses have uniform bounds at the stated curvature threshold. Regular changes of reference are classically BV canonical. |
+| [Four-dimensional one-loop determinants](n1/joint_one_loop.md) | Exact cancellation of relative charged determinants on flat tori. The heat trace on curved backgrounds gives the pure $SU(2)$ gauge beta-function coefficient $6$. |
+| [Quantum constant modes](n1/zero_mode_quantum.md) | All four supercharges in the exact reduced quantum master equation. Direct Grassmann and Gram integration recover $Z_{4,2}=\sqrt{8\pi}/4$ in the published measure. The gauge-invariant squared field norm has infinite mean. |
 
 | Pure $\mathcal N=1$ calculation | Result and scope |
 |---|---|
@@ -12,10 +19,11 @@ The main construction concerns pure four-dimensional $\mathcal N=1$, $SU(2)$ Yan
 | [Published blocking calculation and new gauge action](n1/gauge_block.md) | The scalar image sum and the Bietenholz–Wiese two-dimensional plaquette action are recovered. A covariant curvature correction and a positive plaquette term match the four-dimensional gauge Hessian to the blocked gluino. |
 | [Mixed Ward identity](n1/mixed_ward.md) | With this gauge action the complete quadratic and cubic classical Ward identities hold off shell for exponentially local transformations around the vacuum. The free commutator closes on the physical pole. |
 | [Constant noncommuting links and finite-volume normalization](n1/constant_quartic.md) | Craig's weights give the reduced Yang–Mills commutator potential. The Ginsparg–Wilson relation fixes the quadratic gluino kernel coefficient. An explicit background lifts all twelve vacuum zero modes. |
+| [Fundamental plaquettes and adjoint magnetic flux](n1/center_plaquettes.md) | The larger adjoint domain gives either plaquette sign probability $1/2$ on the specified even-period planes and gives positive weight to a nontrivial flat flux sector. The compact $SU(2)$ target uses fundamental admissibility. |
 | [Quartic Ward identity and the momentum expansion](n1/quartic_compatibility.md) | A single global cubic-order supercharge satisfies the quartic identity on constant fields. For three gauge and one gluino leg, the first momentum derivative of the quartic variation also vanishes for arbitrary colors. The leading constant-field commutator closes modulo gauge and the leading equations. |
 | [Arbitrary momenta in a Cartan subalgebra](n1/cartan_quartic.md) | Both quartic gauge terms factor through the Maxwell equation on the linear leg. A local cubic field change gives the quartic Ward identity for arbitrary off-shell momenta in the common Cartan direction. |
 
-For pure $\mathcal N=1$ the general non-Abelian four-point Ward equation, the interacting supersymmetry algebra at general momentum, the supersymmetry quantum master equation and the continuum limit remain open. We use Craig's admissible-background reconstruction as external input. The independent derivations cover the finite comparison lemma, the constant-field curvature of the interpolation and Witten's phase on closed five-manifolds in the real adjoint specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
+For the compact-link action the general non-Abelian four-point identity remains open. For the joint Lie-algebra block the four-dimensional quantum master equation on general fields and nonperturbative continuum existence remain open. The compact regulator uses Craig's admissible-background reconstruction as external input. The independent derivations cover the finite comparison lemma, the constant-field curvature of the interpolation and Witten's phase on closed five-manifolds in the real adjoint specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
 
 ## Earlier calculations
 
@@ -38,6 +46,6 @@ python3 verify.py
 
 ## Current research questions
 
-- **Pure Yang–Mills.** Determine the quadratic momentum coefficient for three gauge fields and one gluino and the linear momentum coefficient for one gauge field and three gluinos in noncommuting color channels. Then test analytic division at the intersection of the four external mass shells.
+- **Pure Yang–Mills.** In the joint block, determine the quantum master equation with nonconstant fields and arbitrary antifields and obtain cutoff-uniform control of gauge-invariant observables. For the compact action the first undetermined four-point coefficients have momentum degree two for three gauge fields and degree one for three gluinos.
 - **MSSM.** Apply the scalar mass subtraction obtained from the constant Higgs background to the Higgs and Higgsino two-point functions at nonzero momentum. Determine the residual subtraction required by their supersymmetry Ward identity with the same projected vertices.
 - **Maximal supersymmetry.** Determine whether a finite-cutoff prescription for the trace sector gives nonzero normalized correlators and retains the scalar charge. The present periodic deformation has zero partition function.
