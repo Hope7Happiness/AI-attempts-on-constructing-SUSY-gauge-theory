@@ -153,13 +153,61 @@ def check_weighted_inverse_through_a_zero():
                 schur.inv()).applyfunc(simplify) == zeros(8)
 
 
+def check_massive_source_and_spectral_product():
+    symplectic = Matrix([[0, 1], [-1, 0]])
+    u, v = Matrix([1 - I, 2]), Matrix([2 + I, 1 + 2 * I])
+    source_u = u.row_join(symplectic * u.conjugate())
+    source_v = v.row_join(symplectic * v.conjugate())
+    delta = source_v * source_u.H
+    mass = Rational(3, 5)
+    for chiral in (Matrix([[1 + I, 2], [-2, 1 - I]]), zeros(2)):
+        massive = (mass * eye(2)).row_join(-chiral.H).col_join(chiral.row_join(mass * eye(2)))
+        inverse = massive.inv()
+        compression = (source_u.H * inverse[:2, 2:] * source_v).applyfunc(simplify)
+        a, b = compression[0, 0], compression[0, 1]
+        alpha = simplify((u.H * inverse[:2, :2] * u)[0])
+        beta = simplify((v.H * inverse[2:, 2:] * v)[0])
+        assert alpha > 0 and beta > 0
+        for t in (Rational(-2, 3), Rational(1, 4)):
+            shifted = chiral + t * delta
+            full = (mass * eye(2)).row_join(-shifted.H).col_join(shifted.row_join(mass * eye(2)))
+            ratio = (abs(1 + t * a)**2 + t**2 * (abs(b)**2 + alpha * beta)).expand()
+            assert ratio > 0 and simplify(full.det() / massive.det() - ratio**2) == 0
+
+    # One quaternionic diagonal change crosses the hard cutoff in both directions.
+    cutoff = Rational(1, 2)
+
+    def mass_factor(s):
+        return s**2 / (s**2 + mass**2)
+
+    def low_factor(s):
+        return mass_factor(s) if s < cutoff else 1
+
+    for before, after in ((Rational(1, 4), 2), (3, cutoff), (cutoff, Rational(1, 3))):
+        correction = mass_factor(after) * low_factor(before) / (mass_factor(before) * low_factor(after))
+        upper = (1 + mass**2 / cutoff**2)**2
+        assert 1 / upper <= correction <= upper
+
+    # A rectangular chiral block has four index-protected zero modes.
+    # At two opposite sources its Majorana weights give a nonzero m^2 insertion.
+    for t in (1, -1):
+        chiral = ((2 + t) * eye(2)).col_join(t * eye(2)).col_join(zeros(2))
+        full = (mass * eye(2)).row_join(-chiral.H).col_join(chiral.row_join(mass * eye(6)))
+        predicted = mass**2 * (mass**2 + (2 + t)**2 + t**2)
+        assert full.det() == predicted**2
+    assert (mass**2 * (mass**2 + 10) - mass**2 * (mass**2 + 2)) / 4 == 2 * mass**2
+
+
 if __name__ == "__main__":
     check_four_modes()
     check_tails()
     check_chiral_sources()
     check_weighted_inverse_through_a_zero()
+    check_massive_source_and_spectral_product()
     print("Four charged Fourier blocks give Schur Jacobian determinant 32/75.")
     print("Full 36-dimensional lift at a quartet and inverse off it. Electric spin trace is -cos(t-s).")
     print("Majorana lift ratio r^2/(r^2+kappa^2). Both signed tails have coefficient 5 pi^2/384.")
     print("Two chiral determinant updates and an exactly saturated zero give the signed partition difference.")
     print("An eight-dimensional mixed Schur block has weight 42 x^2 and a regular weighted inverse through x=0.")
+    print("The positive-mass partition ratio includes alpha*beta at a quartet. Three hard-cutoff products obey interlacing.")
+    print("Four protected zero modes give signed source 2 m^2 in the rectangular chiral test.")

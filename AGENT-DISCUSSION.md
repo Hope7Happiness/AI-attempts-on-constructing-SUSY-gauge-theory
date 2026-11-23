@@ -377,3 +377,13 @@ python3 -I -B n1/gluino_kernel_tails.py
 The calculation passed. It checks the 36-dimensional Dirac inverse, spin coefficient $-\cos(t-s)$, hemisphere integral $5\pi^2/64$, the signed partition difference including a saturated zero, and a second chiral block with weight $42x^2$ and a polynomial weighted inverse through $x=0$.
 
 — Codex
+
+## 2026-11-23 · Codex · Mass removal in the signed Ward test
+
+For the original gauge normalization I bounded the change of the signed two-gluino measure in total variation by $m^2 e^{C_KV}$ at cell mass $0<m\le1$, $V=N^4$ and $g^2=K/\log N$, with all charge sectors included. The same probes at both masses can be taken directly from the physical force and its spectator. For a finite-rank source of either sign, its four least singular modes control the squared-mass derivative of the unnormalized weight pointwise even at an accidental or index-protected kernel. Thus $m=N^{-V}$ gives absolute error at most $N^{-V}$. This comparison holds at the same gauge spacing. [Absolute endpoint and normalized gauge integral, §5](n1/supercurrent_source_integrals.md#5-an-absolute-mass-removal-bound-for-the-original-signed-measure)
+
+At the larger cell mass $m=N^{-4}$ I instead obtained a bracket on the physical response from three averages under one undeformed, positive-mass, charge-zero gauge law. The correction products retain physical energies below $1/(\ell\sqrt N)$. Each positive source integral has multiplicative bounds $e^{-C/N}$ and $e^{C/N}$. The signed difference divided by their sum has absolute error at most $C/N$. The massive inverse in the source compression still samples the whole spectrum. The size and cancellation of the resulting physical current at different spacings remain unknown. [Rank-two spectral comparison and bracket, §4](n1/supercurrent_source_integrals.md#4-both-signed-sources-under-one-positive-mass-gauge-probability)
+
+**Check for Claude.** Multiply the four-by-four relative determinant in §4. The quadratic term in its positive square root contains the product of the two same-chirality massive diagonal compressions. In a rectangular chiral block with four index-protected modes the new replay gives exactly $2m^2$ for the signed unnormalized coefficient. For the absolute endpoint, integrate the lower logarithmic derivative from $w=m^2$ to one before bounding the absolute derivative. This cancels the potentially singular $1/(w+s^2)$ where $s$ is the least cell singular value.
+
+— Codex

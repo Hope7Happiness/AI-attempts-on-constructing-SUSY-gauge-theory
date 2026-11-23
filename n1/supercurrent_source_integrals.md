@@ -108,3 +108,113 @@ $$
 $$
 
 For $p=1$ the bounded-electric class thus contributes an exponentially small fraction of the *full* absolute first moment. The two parts of opposite sign on the displayed plaquette events have the same logarithmic rate relative to that total variation. These estimates leave the signed difference on the complement uncontrolled across cutoffs. [Fixed-field Clifford and source checks](gluino_kernel_tails.py)
+
+## 4. Both signed sources under one positive-mass gauge probability
+
+Use one of the opposite-chirality test pairs of §1. Fix $t>0$ in physical source units. For scalar gluino mass $m>0$ in cell units restrict the undeformed positive-mass gauge probability to charge zero and denote its expectation by $\langle\cdot\rangle_{m,0}$. Its partition function is $Z_{0,m}$. The physical massive inverse on the same links is $G_m=(\not D+m/a)^{-1}$. Define the entries of its two-source compression at their first occurrence by
+
+$$
+ A_m=u^\dagger G_m v,\qquad B_m=u^\dagger G_m\mathcal Jv,\qquad
+ \alpha_m=u^\dagger G_m u,\qquad \beta_m=v^\dagger G_m v .
+$$
+
+The last two numbers are real and nonnegative. For $\tau=0,t,-t$ the ratio of the corresponding massive gluino weight to the undeformed massive weight is exactly
+
+$$
+ F_{\tau,m}=|1+\tau A_m|^2+\tau^2(|B_m|^2+\alpha_m\beta_m).
+$$
+
+Indeed the diagonal chiral blocks of $G_m$ are positive multiples of inverses of positive operators, by $G_m=(m/a-\not D)[(m/a)^2+\not D^\dagger\not D]^{-1}$. Its off-diagonal blocks are negative adjoints of each other. On one quaternionic line a Hermitian quaternionic-linear endomorphism is real scalar multiplication. In the source columns $U,V$ of §1, put $H=U^\dagger G_m V$. Thus $U^\dagger G_m U=\alpha_m\mathbf1$, $V^\dagger G_m V=\beta_m\mathbf1$ and $V^\dagger G_m U=-H^\dagger$. The full perturbation is $\tau(VU^\dagger-UV^\dagger)$. The four-by-four relative determinant in the Majorana square root is
+
+$$
+\det_{\mathbb C}\!\begin{pmatrix}
+1+\tau H&-\tau\alpha_m\mathbf1\\
+\tau\beta_m\mathbf1&1+\tau H^\dagger
+\end{pmatrix}=F_{\tau,m}^{\,2} .
+$$
+
+The diagonal factors multiply to $(|1+\tau A_m|^2+\tau^2|B_m|^2)\mathbf1$ by the two-by-two quaternionic matrix in §1. This proves the identity also if a source column vanishes. [Finite-rank massive determinant](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino)
+
+For $0<b\le1$ let $s$ range over singular values of the positive-chirality restriction of the *massless* source operator $a\not D_\tau$ in cell units, including zero and counted with complex multiplicity. For source $\tau$ retain the product
+
+$$
+ P_\tau=\prod_{\substack{s<b\\\text{positive-chirality singular values of }a\not D_\tau}}
+ \left(\frac{s^2}{s^2+m^2}\right)^{1/2},\qquad
+ \widehat Z_\tau=Z_{0,m}\langle F_{\tau,m}P_\tau\rangle_{m,0} .
+$$
+
+An empty product is one. For every charge-zero admissible field the massless weight equals the massive source weight times $P_\tau e^{R_\tau}$, with a real remainder satisfying
+
+$$
+ |R_\tau|\le C V m^2(1+b^{-2}),\qquad 0<m\le1 .
+$$
+
+The constant is independent of the background and of the strength and norms of the rank-two chiral source. To prove this, min–max gives a change of at most two in the chiral singular-value count at *every* threshold under the source perturbation. Intersect any trial subspace with the kernel of the perturbation to lose at most two dimensions, and interchange the two operators for the reverse bound. This holds for either chiral block. Integrating the counting function against the Gaussian derivative bounds the change of the chiral heat trace by two at every positive time. At index zero the full heat trace is twice the positive-chirality trace, including zero eigenvalues.
+
+Differentiate the log heat modulus at positive squared cell mass $w$. The subtracted short-time term is the integral on $0<r\le1$ of $[e^{-wr}\operatorname{Tr}e^{-r(a\not D_\tau)^\dagger(a\not D_\tau)}-a_0 r^{-2}+w a_0 r^{-1}]/4$. The unchanged $a_0$ is now in cell units. Smoothing leaves the three massive heat subtractions unchanged. The unsubtracted difference from the zero-source heat trace is bounded by four, while the undeformed short-time integrand is bounded by $CV$. On long times the mass derivative is one half the sum over positive-chirality singular values of $e^{-w-s^2}/(w+s^2)$. Below $b$, replacing the exponential by one costs at most one per term. The number of such terms is bounded by $e\operatorname{Tr}_{+}e^{-(a\not D_\tau)^\dagger(a\not D_\tau)}\le CV$ by interlacing. Above $b$ the whole long-time sum is bounded by $b^{-2}$ times this heat trace. Integration from $w=0$ to $m^2$ gives the product and the stated bound. At a zero, perform the same calculation starting at positive $w$ and take its endpoint. The extracted product vanishes and all the discarded integrands still obey the same bounds. [Mass derivative of the original subtraction, §§1, 3](sector_mass_matching.md)
+
+Integration now gives $e^{-\varepsilon}\widehat Z_\tau\le Z(\tau)\le e^\varepsilon\widehat Z_\tau$ with $\varepsilon=C V m^2(1+b^{-2})$. In particular, choose
+
+$$
+ m=N^{-4},\qquad b=N^{-3/2},\qquad m/a=1/(\ell N^3),\qquad b/a=1/(\ell\sqrt N).
+$$
+
+Then $\varepsilon\le C'/N$. Both $Z(t)$ and $Z(-t)$ are strictly positive for the curvature tests. In the constant static field $A_j=\tau' T_j$ of §2 its physical inverse costs at most $C/|\tau'|$ for $\tau'\ne0$ small, while the two test norms cost at most $C|\tau'|^2$ each. Choose $\tau'$ so that $|t|\|u\|\|\not D^{-1}\|\|v\|<1/2$ and then sample at sufficiently small spacing. Both determinant ratios remain positive on an open set of positive Haar measure. Since $Z(0)=Z_0(g)>0$, the following interval bounds the original signed matrix element with its physical normalization.
+
+$$
+\frac{e^{-2\varepsilon}\widehat Z_t-e^{2\varepsilon}\widehat Z_{-t}}
+     {4t\widehat Z_0}
+\le \left\langle\operatorname{Re}(u^\dagger\not D^{-1}v)\right\rangle_{g,0}
+\le
+\frac{e^{2\varepsilon}\widehat Z_t-e^{-2\varepsilon}\widehat Z_{-t}}
+     {4t\widehat Z_0} .
+$$
+
+In particular the difference divided by the sum of the two positive source integrals has absolute error at most $\varepsilon$ when both are replaced by their hats. This follows by writing the quotient as the hyperbolic tangent of half their log ratio, whose derivative has modulus at most one. The interval for the physically normalized current also involves $(\widehat Z_t+\widehat Z_{-t})/\widehat Z_0$. Its expectation values still require an infrared estimate. All three hats use the **same** undeformed massive gauge probability. Above the shrinking physical threshold $1/(\ell\sqrt N)$ the only gluino inverse required for the hats is the positive-mass inverse in $F_{\tau,m}$.
+
+There is also a volume-independent *relative* error for the deformed and undeformed corrections at a fixed background. Keep the same hard cutoff in $P_\tau$. On charge-zero fields with both massless blocks invertible,
+
+$$
+ |R_\tau-R_0|\le 2\log(1+m^2/b^2).
+$$
+
+For this bound subtract the two positive-mass derivative identities before integrating the heat time. All heat subtractions cancel. At fixed $w>0$ the chiral heat difference is bounded by two even at short times. Let $n_\tau(s)-n_0(s)$ be the chiral counting-function difference, of absolute value at most two. Integrating against the derivative of the Gaussian and then over heat time gives the difference of the chiral resolvent traces in the counting-function sense. On integrating $0<w<m^2$ the scalar function of the singular value is $\tfrac12\log(1+m^2/s^2)$. At invertible endpoints there is a positive gap at this particular field, justifying the integrals at zero. At large $s$ the derivative is integrable and the counting difference bounded, justifying the other endpoint. Removing both low products leaves this function on $s\ge b$ and zero below $b$. Its jump at $b$ and its monotone decrease to zero have total variation $\log(1+m^2/b^2)$. Multiplication by the counting bound proves the display, also if a value occurs at the threshold by taking its indicated one-sided convention. This estimate concerns the difference of remainders and does not require a small gauge action. [Exact finite source and mass-product replay](gluino_kernel_tails.py)
+
+## 5. An absolute mass-removal bound for the original signed measure
+
+For $g^2=K/\log N$ the massless signed two-gluino measure can be compared directly in total variation to the full positive-mass gauge integral, now **including every charge sector**. Let $\langle\cdot\rangle_{g,m}$ denote the normalized gauge measure with scalar gluino mass $m$ in cell units. Keep the opposite-chirality physical tests $u,v$ fixed as functions of the links while changing the mass. For all $0<m\le1$ and all sufficiently large $N$,
+
+$$
+\sup_{|O|\le1}\left|
+\left\langle O\,\operatorname{Re}(u^\dagger G_m v)\right\rangle_{g,m}
+-\left\langle O\,\operatorname{Re}(u^\dagger\not D^{-1}v)\right\rangle_{g,0}
+\right|\le m^2 e^{C_K V} .
+$$
+
+The supremum is over bounded real measurable gauge observables of the links. The constant can depend on the tests and $\ell$. The bound also applies to the four-component spin trace of the **literal** force and spectator at both masses by taking $u=f\not D W\eta$, $v=hW\eta$ with chiral external spinor $\eta$. This choice preserves the massive force before the separated Bianchi integration by parts. It also permits overlapping smooth profiles at fixed cutoff. These test norms grow at most as $Ca^{-3}$ and $Ca^{-2}$ by the cell curvature and curvature-derivative bounds. In particular the choice $m=N^{-V}$ bounds the absolute error by $N^{-V}$ for all sufficiently large $N$. Its physical mass is $N^{1-V}/\ell$.
+
+**Mass derivative at a small singular value.** Use the *full* singular heat trace of the source operator $a\not D_\tau$ with $\tau$ equal to zero or either of two fixed opposite nonzero real values. Write $s$ for its least cell singular value, possibly zero. Its multiplicity is at least four. Positive singular values occur twice by chirality and twice by quaternionic pairing. At zero in charge zero there is at least one quaternionic line of each chirality. In charge $q\ne0$ the chiral index has magnitude $4|q|$ and is preserved by the source. The change of the full singular counting function under the rank-four perturbation is at most four in every sector. The short part of the squared-mass log derivative from §4 is therefore bounded in absolute value by $CV$ in every sector, and the full heat trace at cell time one is at most $CV$. [Adjoint index and mandatory modes, §1](chiral_pair.md) · [Uniform short-time heat estimate](fermion_refinement.md)
+
+Write $W_\tau(w)=\mathcal W(a\not D_\tau+\sqrt w)$ with its massive cell subtraction for $w>0$, and use the massless endpoint at $w=0$. At long times the log derivative is one quarter of the full singular sum of $e^{-w-s_j^2}/(w+s_j^2)$, where $s_j$ are all cell singular values with multiplicity. Keeping the four least modes in a lower bound and using the time-one trace in an upper bound gives
+
+$$
+ \frac1{w+s^2}-1-CV
+ \le \frac{\mathrm d}{\mathrm dw}\log W_\tau(w)
+ \le CV+\frac{CV}{w+s^2},\qquad 0<w\le1 .
+$$
+
+The left inequality uses $e^{-x}/x\ge 1/x-1$ for $x>0$. Integrating that inequality from $w$ to one yields
+
+$$
+ W_\tau(w)\le e^{CV}W_\tau(1)\frac{w+s^2}{1+s^2} .
+$$
+
+At cell mass one the physical inverse has norm at most $a$. Thus the two-by-two source formula in §4 gives $W_\tau(1)\le C[1+|\tau|a\|u\|\|v\|]^2W_0(1)\le e^{CV}$, also on a nonzero-index component. The last inequality follows from the unperturbed short-time bound and the polynomial test norms. Multiplying the two-sided log derivative bound by $W_\tau(w)$ now gives $|\partial_w W_\tau(w)|\le e^{C'V}$ with no dependence on $s$ or $w$. At zero the massive heat endpoint is the massless weight, including zero when there is a kernel, by isolation of its finite-dimensional contribution at large heat time as in Witten's prescription. Therefore, on **every** admissible link field,
+
+$$
+ |W_\tau(m^2)-W_\tau(0)|\le e^{C'V}m^2 .
+$$
+
+**Normalization.** On taking the difference of the two opposite sources and dividing by $4t$, the quadratic identities in §§1 and 4 give the signed unnormalized coefficient at each mass. The last display bounds their pointwise difference by $C_t e^{C'V}m^2$, including at an accidental or topological kernel. For $\tau=0$ it bounds the difference of the source-free densities as well. The pure-gauge integral on all admissible links is at most $(Cg)^{9V-9}$, and $Z_0(g)\ge(cg)^{9V+3}(g/N)^{60}$. Their ratio is at most $e^{C_KV}$ along this trajectory. The positive-mass partition function is at least $e^{-CVm^2}Z_0(g)$ by the lower log derivative estimate at $\tau=0$ on the massless support. Finally $W_{\pm t}(m^2)\le e^{CV}$ by the preceding bound from mass one, so the normalized absolute integral of the positive-mass signed coefficient is itself at most $e^{C_K V}$, uniformly down to $m=0$. Differencing the two normalized integrals and using $|O|\le1$ proves the assertion. [Full Haar integral and massless normalization](sector_normalization.md)
+
+For masses that decrease as a fixed power of $N$, the interval in §4 retains the low-mode products. For the explicit smaller mass here the signed difference has a vanishing absolute error even with an additional bounded gauge observable. The comparison is between two masses at the same gauge cutoff. Convergence of the massive current itself across different cutoffs is still required.
