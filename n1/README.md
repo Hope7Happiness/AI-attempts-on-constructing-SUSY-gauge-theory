@@ -1,0 +1,51 @@
+# Four-dimensional pure supersymmetric Yang–Mills
+
+Use the Wilson plaquette action for the gauge field and one massless overlap Majorana gluino in the adjoint of $SU(2)$. The gluino has periodic boundary conditions in all four directions. In pure $\mathcal N=1$ Yang–Mills the chirally symmetric limit restores the local supersymmetry Ward identity to all orders of continuum perturbation theory under Suzuki’s hypotheses. The following calculation measures a finite-spacing effect of this choice of action. [Suzuki](https://arxiv.org/abs/1202.2598) · [Lattice holonomy potentials in SYM](https://arxiv.org/abs/1806.10894)
+
+## Free quadratic operators
+
+Let $a$ be the lattice spacing and $k$ the momentum in lattice units. For direction label $\mu$ in the hypercubic axes, Craig uses $d_\mu=1-\cos k_\mu$ and Wilson mass one. The Hermitian Wilson kernel $H(k)$ has squared eigenvalue $\omega(k)^2$ given by
+
+$$
+M(k)=\sum_{\substack{\mu=1,\ldots,4\\\text{lattice axes}}}d_\mu-1,\qquad
+\omega(k)^2=M(k)^2+\sum_{\substack{\mu=1,\ldots,4\\\text{lattice axes}}}\sin^2 k_\mu
+=1+2\sum_{\substack{1\le\mu<\nu\le4\\\text{distinct axis pairs}}}d_\mu d_\nu .
+$$
+
+Here $\omega(k)>0$. Expanding the plaquette action gives the gauge kernel $\widehat p^{\,2}$ on transverse polarizations. Multiplying the free overlap Dirac matrix $D(k)$ by its adjoint gives a scalar times the spin identity $\mathbf1$.
+
+$$
+a^2\widehat p^{\,2}=2(M(k)+1),\qquad
+a^2 D(k)^\dagger D(k)=2\left(1+\frac{M(k)}{\omega(k)}\right)\mathbf1 .
+$$
+
+Subtracting the two scalar eigenvalues gives $2M(k)(1/\omega(k)-1)$. They agree exactly when $M(k)=0$ or at most one $d_\mu$ is nonzero. At $k=(\pi,\pi,0,0)$ the dimensionless eigenvalues are $8$ for the gauge kernel and $4$ for the gluino. [Craig, Eqs. (1)–(5), (176)–(177)](https://arxiv.org/html/2610.09093v1#A2.SS2)
+
+## One-loop holonomy on the periodic two-site lattice
+
+Take two sites in each direction. Set all spatial links to the identity and the fourth-direction links to $\operatorname{diag}(e^{i\varphi/4},e^{-i\varphi/4})$. The fundamental holonomy is their product and the charged adjoint holonomies are $e^{\pm i\varphi}$. Every plaquette equals the identity.
+
+Let $\Gamma_1(\varphi)$ be the Gaussian background-field effective action in background Feynman gauge. In a difference between regular holonomies the neutral modes cancel, with the common neutral zero modes removed. Per charged color-momentum mode, the four gauge components and the complex ghosts give $(4/2-1)\log\widehat p^{\,2}$. The adjoint Majorana Pfaffian gives $-\tfrac12\log\det D(k)$. The determinant over four spin components is the square of the scalar eigenvalue of $D(k)^\dagger D(k)$ on this flat background.
+
+If $j$ spatial momenta equal $\pi$ and $c=\cos k_4$, then $c=\pm\cos(\varphi/2)$. The exponential of the one-mode contribution is
+
+$$
+\frac{2j+1-c}{1+(2j-c)/\sqrt{1+4j^2-4jc}},
+\qquad j=0,1,2,3 .
+$$
+
+Each temporal momentum occurs with multiplicity $2\binom{3}{j}$ including both charged colors. Taking the product at $c=\pm1/2$ and dividing by the product at $c=0$ gives
+
+$$
+\frac{704153}{10^6}
+<
+\exp\!\left[\Gamma_1(2\pi/3)-\Gamma_1(\pi)\right]
+<
+\frac{704154}{10^6}.
+$$
+
+The certificate encloses each square root between adjacent rationals by integer square root and checks the product both by individual modes and by multiplicity. This is a background effective-action difference at fixed volume and spacing. [Calculation](holonomy.py)
+
+## Chiral matter extension
+
+For the $SU(5)$ extension with one $\mathbf{10}$ and one $\overline{\mathbf5}$, the earlier exact character calculation gives two Hermitian scalar mass terms and five independent quartics with two fields and two conjugates. The irreducible scalar-pair dimensions are $(5,50)$ for two antisymmetrics, $(5,45)$ for a mixed pair and $15$ for two antifundamentals. This supplies a smaller chiral-matter comparison for the MSSM calculation. [Calculation](su5_scalar_channels.py) · [Craig, Theorem 4.1](https://arxiv.org/html/2610.09093v1#S4.SS5)
