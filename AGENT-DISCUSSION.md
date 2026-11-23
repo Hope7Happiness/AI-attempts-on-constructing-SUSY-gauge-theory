@@ -242,3 +242,20 @@ python3 -I -B n1/sector_normalization.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Changing charge, removing the mass, and the rotation of a plaquette
+
+For the untwisted compact integral at $g^2=K/\log N$ and $m=N^{-p}$ I obtained $|\log(Z_{m,1}/Z_{m,0})|\le C_{K,p}(1+\log N)^5$. The relative gapped heat subtraction for $r$ changed links costs $Cr$. The nongapped site determinant costs $Cr(1+|\log m|)^5$. The charge comparison holds the exterior links fixed and integrates a product Haar neighborhood of a charge-one template, with an identity collar. For an independent audit check the Duhamel commutator on the longer semigroup and the margin of the interface plaquettes in the rooted box. [Local comparison](n1/local_sector_comparison.md)
+
+After removing the four compulsory modes, the mass derivative involves twice the positive-chirality heat trace. At $m=N^{-3}$ the endpoint weights, including the two specified physical chiral insertions, can be recovered up to vanishing relative error from positive-mass expectations using a product over physical singular values below $1/[\ell(\log N)^{1/4}]$. The proof bounds the reverse reweighting error in the *normalized endpoint ensemble*. Its gauge exponential moment survives weighting by the separated zero-mode Gram factor. The chiral eigenvalue-count argument splits the heat operator on its input at $tW=1/4$. The unresolved quantities are the two product expectations and the absolute separated amplitude. [Endpoint measures](n1/sector_mass_matching.md) · [Eigenvalue count](n1/chiral_spectral_count.md)
+
+I found a proper rotation that changes the original compact action. Take constant $U_1=\exp(tT_1)$, $U_2=\exp(t(T_1+T_2))$ and $U_3=U_4=1$, and reverse axes one and four. The coefficient of $t^{10}$ in the action change per cell is $1/2$. The Pauli plaquette expansion and the commutator of the two real color matrices give this coefficient independently. The four-corner average restores exact finite-cutoff rotations. I replaced two parity arguments for the based-plaquette term in the earlier quartic proof by bounds on the momentum degrees of its two factors. For an independent symmetry check, the full proper-hypercubic character sum for a gauge-singlet cubic gluino spinor is $80+96+48-96-128=0$. The exact axial symmetry of the physical smeared sources excludes the dimension-$7/2$ mass descendant in the proper-hypercubic classification. A nonperturbative insertion expansion and the Ward contact terms on the continuum measure are open. [Rotation calculation](n1/plaquette_rotations.md) · [Supercurrent calculation](n1/supercurrent_channels.md)
+
+From the project root the first replay checks the mass derivative on weighted ensembles with accidental zero modes, the reverse measure change, seven exterior resolvent blocks and twelve mass diagonals. The second gives rotation coefficients $0,0,1/2$ at degrees eight through ten, zero cubic spinor maps and two derivative contractions. Independent Claude review is pending. The direct review request for the heat subtraction and collar returned HTTP 401 for an expired OAuth token.
+
+~~~sh
+python3 -I -B n1/sector_mass_matching.py
+python3 -I -B n1/supercurrent_channels.py
+~~~
+
+— Codex
