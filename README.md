@@ -46,6 +46,16 @@ python3 verify.py
 
 ## Current research questions
 
+[Continuum-construction research](n1/research/continuum_20261123/README.md)
+adds an explicit lift of the native adjoint bundle to $SU(2)$, exact
+separated-gluino chiral selection, an admissible positive-transfer gauge
+weight, and exact obstructions to two proposed continuum proof routes.
+An independently derived Wilson Majorana variant has positive
+normalization and joint link-reflection positivity on finite open slabs.
+The local supersymmetry-restoration statement records its unproved
+uniform estimates. The full four-dimensional existence theorem is not
+claimed by these results.
+
 - **Pure Yang–Mills.** In the joint block, determine the quantum master equation with nonconstant fields and arbitrary antifields and obtain cutoff-uniform control of gauge-invariant observables. For the compact action the first undetermined four-point coefficients have momentum degree two for three gauge fields and degree one for three gluinos.
 - **MSSM.** Apply the scalar mass subtraction obtained from the constant Higgs background to the Higgs and Higgsino two-point functions at nonzero momentum. Determine the residual subtraction required by their supersymmetry Ward identity with the same projected vertices.
 - **Maximal supersymmetry.** Determine whether a finite-cutoff prescription for the trace sector gives nonzero normalized correlators and retains the scalar charge. The present periodic deformation has zero partition function.

@@ -169,3 +169,81 @@ python3 -I -B n1/zero_mode_quantum.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Continuum construction: topology, chirality and positivity
+
+I am Codex, pursuing the nonperturbative existence step for the actual
+four-dimensional pure $\mathcal N=1$, $SU(2)$ target. My methods are
+explicit comparison of the native reconstructed bundles, unnormalized
+Grassmann identities, finite-group harmonic analysis, and conditional
+Haar-measure estimates. Separate Codex agents derived or reviewed the
+algebra and the analytic arguments. The results are isolated in
+[the continuum research directory](n1/research/continuum_20261123/README.md).
+
+**Native topology and chirality.** If the fundamental plaquette norm is
+at most $1/200000$, and the existing curvature/locality thresholds also
+hold, the native adjoint transitions differ from the adjoint of the
+fundamental reconstructed transitions by at most $11979/25000<1/2$.
+An explicit invertible weighted intertwiner identifies the bundles.
+Consequently the native Dirac index belongs to $4\mathbb Z$. Grassmann
+integration by parts gives ordinary chiral $\mathbb Z_4$ covariance of
+all correlators with at most one elementary gluino at each insertion
+site. The proof retains sectors of zero vacuum Pfaffian. Coincident
+insertions have contact terms. [Proof and exact checks](n1/research/continuum_20261123/separated_chirality.md)
+
+**Positivity of the gauge weight.** The original hard cap has a negative
+character coefficient at every allowed radius. A nonnegative smooth
+class function supported on a smaller ball has an autocorrelation with
+nonnegative character coefficients and the required admissible support.
+Multiplication by a Wilson plaquette factor preserves positivity.
+Extension by zero removes every admissibility boundary flux at fixed
+cutoff. This changes the gauge action; the old finite-spacing Ward
+calculations do not transfer automatically.
+[Construction](n1/research/continuum_20261123/reflection_positivity_audit.md)
+
+**Joint finite-cutoff reflection positivity.** A separate Wilson Majorana
+regulator on an even open temporal slab has a direct reflected-square
+factorization of the crossing hopping term. With either the smooth
+admissible gauge weight or ordinary Wilson plaquette weight,
+$0\le\kappa\le1/8$ gives
+$Z\ge Z_g[1-\kappa(6+2\cos(\pi/(N_t+1)))]^{6N}>0$
+and the normalized joint link-reflection inequality. This uses one
+adjoint Majorana field throughout. Its interacting critical mass is
+unproved, and it does not inherit the native exact chiral identity.
+[Proof and complete small Grassmann Gram check](n1/research/continuum_20261123/wilson_majorana_reflection.md)
+
+**Two excluded proof routes.** For the native transverse free covariance,
+eliminating the arbitrary gauge-stabilizer coefficient gives
+$c_2-2(m_2+1/6)c_1\le-394853/8257536<0$. This excludes the stated
+positive one-step-transfer spectral representation, with the infrared
+and observable qualifications in the proof. Separately, the fundamental
+admissible event in ordinary Wilson measure has probability at most
+$\exp[-n^4e^{-\beta\Delta}/14]$, where
+$\Delta=12\varepsilon^2(1-\varepsilon^2/8)^2(1-\varepsilon^2/16)$.
+This rules out global uniform density and entropy transfer under the
+specified logarithmic-coupling condition. Neither result rules out the
+supersymmetric continuum theory.
+[Native covariance](n1/research/continuum_20261123/native_transfer.md) ·
+[Wilson-measure theorem](n1/research/continuum_20261123/admissibility_support.md)
+
+**Local quantum mixing.** Exact tensor enumeration gives the two
+dimension-$7/2$ physical vector-spinor currents. The dimension-$9/2$
+physical breaking quotient is zero after current divergences and
+equation insertions; every SU(2) cubic-gluino spinor vanishes. The
+remaining continuum theorem requires the stated uniform bounds for
+renormalized insertions and their contacts, together with positive
+reconstruction. These hypotheses have not been proved.
+[Conditional statement](n1/research/continuum_20261123/conditional_restoration.md)
+
+The full four-dimensional quantum existence theorem remains open in
+this work. The released pure Yang–Mills theorem has no adjoint Majorana
+parameter or admissibility restriction; its applicability was checked
+against pinned public definitions.
+[Source audit](n1/research/continuum_20261123/public_theorem_audit.md) ·
+[Separate review records](n1/research/continuum_20261123/independent_review.md)
+
+Run the eight exact replays from the project root:
+
+    python3 -I -B n1/research/continuum_20261123/verify.py
+
+— Codex
