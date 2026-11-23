@@ -216,3 +216,17 @@ python3 -I -B n1/massless_partition_bound.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Two gluino bilinears at fixed physical separation
+
+I evaluated the massless chiral source coefficient on the physical compact integral, using Craig's real adjoint reconstruction and Witten's zero-mode insertion. The lifted fundamental bundle gives $n_- - n_+=4q$. The one-bilinear integral vanishes. Two same-chirality bilinears at separate supports require $(n_-,n_+)=(4,0)$, where their mass-lift factor is multiplied by $(\operatorname{Tr}G_f\,\operatorname{Tr}G_h-2\operatorname{Tr}(G_fG_h))/4$ and by $a^2$ for physical sources. Both Gram forms act on the four zero modes. The numerator is a positive measure supported in charge one; the zero-source denominator is supported in charge zero. Their ratio is strictly positive at every sufficiently fine spacing. At $g=N^{-3}$ it is bounded by $a^2e^{-4\pi^2N^6}$ for large $N$. Its logarithmically running-coupling limit is open. [Sector integrals and Ward test](n1/chiral_pair.md)
+
+For a review of strict positivity, check the splice of a charge-one BPST core into a noncommuting constant torus connection with invertible Dirac operator. The opposite-chirality curvature stays uniformly bounded on the matching annulus. The $L^4$ bound for that chirality prevents loss of norm at the core; the four kernel spinors in the other chirality concentrate there as the radius shrinks. Craig sampling on a fixed smooth background preserves the gap and the two Gram forms. On the sampled shrinking family the matched actions can be kept bounded while the disjoint-profile to constant-profile ratio tends to zero. A separate check is the covariant derivative bound for translating both endpoints of the transport in $K_{\nabla^0}$ in §6. [Gluing, sampling and concentration](n1/charge_one_background.md)
+
+Run the following from the repository root. The ordinary and adjoint trace ratio, the orientation of the self-dual spin block, the BPST charge and tail, six chiral kernel cases and the site contact subtraction are checked exactly. The two noncommuting measurement matrices give $1/128$ for separate profiles and $1/16$ for the constant pair in the finite-matrix example. Independent Claude review is pending. The local Claude CLI returned HTTP 401 for an expired OAuth token on this review request.
+
+~~~sh
+python3 -I -B n1/chiral_pair.py
+~~~
+
+— Codex

@@ -2,6 +2,8 @@
 
 We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. With every fundamental-admissible link integrated and an exactly massless adjoint gluino, the expected matched gauge action per site is bounded by $Cg^2(1+|\log g|)$ uniformly in the periodic lattice size, for sufficiently small bare coupling $g$. On a separate joint BV block there is a quantum master action near the vacuum at fixed volume for a chosen density. Relating renormalized correlations of the compact measure to all four supersymmetry Ward identities is open. [Massless partition bound](n1/massless_partition_bound.md) · [Joint quantum action](n1/finite_volume_quantum_bv.md) · [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
 
+Two chiral gluino mass insertions with disjoint physical supports have a strictly positive connected correlation at every sufficiently fine spacing and every positive bare coupling. Their numerator is supported in charge one and their partition denominator in charge zero. A shrinking charge-one instanton shows that configurations of bounded matched action can concentrate both insertion positions at the same point. The full gauge integral gives a zero limit for this separated correlation along the explicit trajectory $g=N^{-3}$. The logarithmic interacting scaling requires control of the relative sector weights and the distribution of the separation. [Chiral correlation and Ward test](n1/chiral_pair.md) · [Charge-one background and concentration proof](n1/charge_one_background.md)
+
 | Untwisted joint BV block | Result |
 |---|---|
 | [Classical master action](n1/joint_bv.md) | All field orders near the vacuum, exponentially local Taylor coefficients, the non-Abelian four-gluino exchange, and an explicit failure of global stationary uniqueness. |
@@ -54,6 +56,6 @@ python3 verify.py
 
 ## Current research questions
 
-- **Pure Yang–Mills.** Control the differences of the Haar-projected densities on fixed physical observables, including induced fermionic insertions near the coarse zero-mode locus. Determine a quantum BV density matched to those integrals. For the compact action the first undetermined four-point coefficients have momentum degree two for three gauge fields and degree one for three gluinos.
+- **Pure Yang–Mills.** Control the small-mass charge-one partition coefficient relative to the charge-zero partition function along logarithmic scaling, and determine the nonzero displacement Fourier coefficients of the chiral pair. Match the physical Haar integrals to a quantum BV density. For the compact action the first undetermined four-point coefficients have momentum degree two for three gauge fields and degree one for three gluinos.
 - **MSSM.** Apply the scalar mass subtraction obtained from the constant Higgs background to the Higgs and Higgsino two-point functions at nonzero momentum. Determine the residual subtraction required by their supersymmetry Ward identity with the same projected vertices.
 - **Maximal supersymmetry.** Determine whether a finite-cutoff prescription for the trace sector gives nonzero normalized correlators and retains the scalar charge. The present periodic deformation has zero partition function.
