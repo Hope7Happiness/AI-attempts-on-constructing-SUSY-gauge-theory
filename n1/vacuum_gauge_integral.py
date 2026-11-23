@@ -4,7 +4,7 @@ from collections import Counter
 from itertools import combinations, permutations, product
 from math import factorial
 
-from sympy import Matrix, Rational, diff, ones, symbols, zeros
+from sympy import Matrix, Rational, diff, exp, integrate, log, ones, oo, pi, sqrt, symbols, zeros
 
 
 AXES = range(4)
@@ -170,14 +170,37 @@ def check_general_coarse_mean():
     assert half_laplacian(gram.trace()) == 12
 
 
+def check_mass_bound():
+    radius = symbols("j", positive=True)
+    assert ((2*radius+1)**4 - (2*radius-1)**4).expand() == 64*radius**3 + 16*radius
+    x = symbols("x", positive=True)
+    gaussian = integrate(((1+x)**3).expand()*exp(-x*x), (x, 0, oo))
+    assert gaussian == 2 + 5*sqrt(pi)/4
+    assert 80 * 6 * (1 + integrate(x**-3, (x, 1, oo))) == 720
+    sites, constant = symbols("N K", positive=True)
+    coupling_squared = constant / log(sites)
+    mass_log = 2 * log(sites)
+    bound = coupling_squared * (1 + (coupling_squared**2 + sites**-4)*mass_log)
+    assert (bound - constant/log(sites) - 2*constant**3/log(sites)**2 - 2*constant/sites**4).expand() == 0
+    # Fundamental plaquette energy is counted once for each of the six planes.
+    edges_used = Counter()
+    for site in CELL:
+        for i, j in combinations(AXES, 2):
+            for (p, axis), _ in boundary_terms(site, i, j):
+                edges_used[reduce_cell(p), axis] += 1
+    assert len(edges_used) == 4 * len(CELL) and set(edges_used.values()) == {6}
+
+
 if __name__ == "__main__":
     forced, row_bound, column_bound = check_tree_fillings()
     assert (row_bound, column_bound) == (18, 36)
     variance = check_wilson_response(forced)
     moment = check_gram_moment()
     check_general_coarse_mean()
+    check_mass_bound()
     print("240 tree-gauge links: every integer plaquette filling verified, absolute row/column bounds",
           row_bound, column_bound)
     print("Four exact 240-coordinate constrained Wilson responses; one-cell variance", variance)
     print("Leading normalized Majorana coefficient:", moment, "* (sigma^2/V_c)^3")
     print("General coarse mean: all coefficients of 4(det Q + 2 nu e2(Q) + 6 nu^2 tr Q + 24 nu^3) passed.")
+    print("Massive physical limit: integer shell 64j^3+16j, heat bound 720/s^2, six plaquettes per link.")

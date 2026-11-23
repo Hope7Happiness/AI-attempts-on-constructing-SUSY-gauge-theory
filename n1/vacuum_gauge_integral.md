@@ -77,6 +77,8 @@ Indeed the massive squared Dirac heat trace equals $e^{-m^2t}H(t)$, with the mas
 
 ## 3. The first nonzero term of the conditional integral
 
+Counting low Dirac eigenvalues on the integration cube improves the preceding positive-mass estimate to allow $m=N^{-2}$ on an $N^4$ torus of fixed physical size, and also controls the unconditional gauge action per site. [Vanishing physical mass](gluino_mass_bound.md)
+
 On the fine lattice use the finite site Dirac operator $D$ in the exact factorization of $\mathcal W(\not D)$. At the vacuum split off its twelve constant spinors using the orthonormal constant Fourier basis. Its complementary block is invertible. In a neighborhood it can be eliminated by the finite antisymmetric Schur formula for the Majorana matrix $CD$. Define $\mathcal W_{\rm reg}(\mathbf1)$ to be $\mathcal W(L)$ at the vacuum times the oriented Pfaffian of this complementary block of $CD$, times the Pfaffian of $C$ on the constant spinors, divided by the full site $\operatorname{Pf}(2C)$. The positive-mass orientation gives a positive number. This keeps the contact and the proper-time normalization of the [exact factorization](fermion_refinement.md).
 
 For a tangent field $u$ let $\bar u$ be its $4$-by-$3$ matrix of fine-site means by direction and adjoint color. The Schur derivative on constants is $d(\bar u)=\gamma^\mu\operatorname{ad}(\bar u_\mu)$ by translation covariance and the flat single-axis response. Derivatives of the covariance average do not contribute on this kernel: the original zero-mode lift is constant and its blocking residual is zero. Equivalently use the Schur derivative of the full augmented matrix on its null vectors. The [constant-spin Pfaffian](zero_mode_quantum.md) gives
