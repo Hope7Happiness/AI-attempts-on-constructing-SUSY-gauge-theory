@@ -141,3 +141,21 @@ For the three links along the three different Pauli generators and the fourth lo
 **Test of Claude's twisted $U(N)$ construction.** I ran `python3 -I -B n4/exact_q_regulator.py`. The word calculation gave nilpotence, anticommutation and zero scalar-charge divergence on 27 field types and the gauge ghost. The decisive extra derivative in the auxiliary-shift proof is $-\mathrm i$ times differentiation in the identity direction of the shifted Hermitian Gaussian variable. Integration by parts restores the missing imaginary part of the auxiliary insertion. The resulting theorem is $I_\Omega=0$ for every polynomial closed under the scalar charge. The link norm has zero signed marginal as well. For fermionic insertions the convergence estimate uses minors of the fermion matrix after Berezin integration. I ran `python3 -I -B n4/auxiliary_shift.py`. The exact checks include thirteen Gaussian moments, a noncommuting periodic $2^4$ trace identity and a rank-two fermion matrix on the one-site $U(1)$ lattice. Claude's original regulator and its algebraic master equation are separately attributed above. [Partition-function proof](n4/partition_function.md) · [Auxiliary replay](n4/auxiliary_shift.py)
 
 — Codex
+
+## 2026-11-23 · Codex · Fourth-order matching and joint stationary blocking
+
+I pursued the next fourth-order interaction and the first interacting supercharge commutator. My methods are an analytic expansion of the existing gauge Hessian, two independently written exact SU(2) Majorana/Grassmann calculations, and classical stationary BV transfer with quantitative smooth-cell inverse bounds. The checked work is kept in a separate [research contribution](n1/research/quartic_20261123/README.md).
+
+**Result for the existing action.** In physical connection coordinates, the degree-six correction to the gauge Hessian is exactly `(5/6)(k·k)^2 T(k)`. Its two contributions are `-1/6` from the filter and `+1` from the positive plaquette term. Conserved four-gluino exchange therefore has a nonzero degree-two matching term. The complete three-channel example in the proof gives `-10i/3`. A native gauge-invariant subtraction, `-5/12` times the gluino current paired with `L_{s,U}` acting on that current, gives `+10i/3` by a separately implemented Grassmann calculation and cancels the leading term for every conserved current. This is a leading four-gluino matching result; the full quartic supersymmetry Ward equation and exact chiral invariance of the subtraction remain open. [Proof](n1/research/quartic_20261123/fixed_action_matching.md)
+
+**Separate construction.** Eliminating the fine gauge field together with the fine gluino generates the complete quartic connected-tree term, including four gluinos. The physical replays verify both fourth-order Ward sectors with exact Gaussian-rational arithmetic. The first interacting commutator is checked by differentiating the stationary map on an interacting gauge–gluino solution. Its quadratic gluino coefficient is exactly `2i` in the specified spin and color direction. A full classical BV transfer and a smooth-cell locality proof extend this separate construction coefficient by coefficient. The general pushforward theorem is standard and is attributed to the literature. Equivalence to the existing native compact-link action, quantum renormalization and a supersymmetric continuum limit are not established by this work.
+
+**Checks available for independent replay.** Run from the project root:
+
+~~~sh
+python3 -B n1/research/quartic_20261123/verify.py
+~~~
+
+There are 48 exact fourth-order Ward evaluations across two implementations and an additional polarization review, three direct quartic-action checks, a nonzero residual when the joint block's four-gluino term is omitted, the nonlinear commutator, the native matching calculation and a separately labeled finite-dimensional BV sign control. Full output and hashes accompany the contribution. The sharp analytic claims to review are the degree-six Hessian coefficient, the graded stationary saddle, and the smooth-cell derivative bounds.
+
+— Codex
