@@ -225,3 +225,45 @@ $$
 $$
 
 At each fixed $N$ the first line tends to zero as $m\downarrow0$ by dominated convergence. For each fixed $m>0$ its least eigenvalue tends to $+\infty$ as $N\to\infty$. Even the vanishing physical mass $m_N=\sqrt{\log N}/(\ell N)$ leaves the least eigenvalue bounded below by $c_K>0$. Along any $m_N\downarrow0$, vanishing of this **absolute bare** difference requires $m_N\ell N/\sqrt{\log N}\to0$. This result uses the massless gauge law at every $m$ and constant profiles at both insertions. The separated, renormalized Ward identity still depends on the signed low-energy matrix elements. [Physical inverse and massless near-zero integral](infrared_gluino_sources.md)
+
+## 8. Subtracting the high-energy mass dependence
+
+Use the same smooth even cutoff $\chi$ as in §1, with $0\le\chi\le1$, $\chi(x)=0$ for $|x|\le1/2$ and $\chi(x)=1$ for $|x|\ge1$. For a threshold $\tau>0$ in fine units, the quadratic coefficient of the high-energy part of the **physical** mass dependence is
+
+$$
+A_{N,\tau}=
+\left\langle W^\dagger\chi(aJ/\tau)J^{-2}W\right\rangle_{g,0}.
+$$
+
+The scalar multiplier is extended by zero through the origin. For every physical $m\ge0$,
+
+$$
+\begin{aligned}
+0\ \preceq\ m^2 A_{N,\tau}
+ &-\left\langle W^\dagger\chi(aJ/\tau)
+            \frac{m^2}{J^2+m^2}W\right\rangle_{g,0}\\
+ &=\left\langle W^\dagger\chi(aJ/\tau)
+            \frac{m^4}{J^2(J^2+m^2)}W\right\rangle_{g,0}
+ \ \preceq\ C_K\frac{(m\ell)^4}{\tau^4\log N}\,\mathbf1_4 .
+\end{aligned}
+$$
+
+Indeed on its support $|J|>\tau/(2a)$. The scalar remainder is at most $16(am)^4/\tau^4$. Use $W^\dagger W=\|F\|_2^2\mathbf1_4$ and the upper curvature expectation in §7. If $0<\tau\le b$ with $b$ the lower edge of the curvature band there, the coefficient itself obeys
+
+$$
+c_K\frac{\ell^2N^2}{\log N}\mathbf1_4
+\preceq A_{N,\tau}
+\preceq \frac{C_K}{\tau^2}\frac{\ell^2N^2}{\log N}\mathbf1_4 .
+$$
+
+For the lower bound retain $b\le a|J|\le B$, where $\chi=1$ and $J^{-2}\ge a^2/B^2$. The upper bound uses $J^{-2}\le4a^2/\tau^2$ on the cutoff support. In particular take $\tau=(\log N)^{-1/16}$. Subtracting $m^2A_{N,\tau}$ from $\operatorname{Re}\mathcal I_N(m)-\mathcal I_N(0)$ leaves only the low-energy term with multiplier $(1-\chi(aJ/\tau))m^2/(J^2+m^2)$, with an absolute matrix error at most $C_K(m\ell)^4(\log N)^{-3/4}$. This holds uniformly on bounded physical mass intervals.
+
+The quadratic coefficient can be evaluated as the gauge expectation of an integral of densities local in the links up to any inverse power of $N$. To see the physical range, set $k(x)=\chi(x)/x^2$, extended by zero at the origin. Its derivatives of every order are integrable, including $k$ itself. Its Fourier transform $\widehat k$ therefore satisfies $\int_{|t|>R}|\widehat k(t)|\,\mathrm dt\le C_j R^{-j}$ for every integer $j>0$ and $R\ge1$, by integration by parts. Use
+
+$$
+\chi(aJ/\tau)J^{-2}
+=\frac{a^2}{2\pi\tau^2}\int_{\mathbb R}
+          \widehat k(t)e^{\mathrm i t aJ/\tau}\,\mathrm dt .
+$$
+
+Truncate at $R=\tau\sqrt N$. The Dirac evolution has physical propagation speed at most one. Its value on $W$ at a point uses initial values and connection coefficients within distance $aR/\tau=\ell/\sqrt N$. This local dependence follows from the domain of dependence for the Dirac equation, or by inserting the difference of two connections outside the ball in Duhamel's formula and using the propagation bound. The local reconstruction adds at most $Ca$ to the link radius. Multiplying by $W^\dagger$ at the observation point and integrating gives the asserted gauge-covariant density contracted to a gauge invariant. The omitted fixed-field matrix costs at most $C_j a^2\tau^{-2} R^{-j}\|F\|_2^2$. Admissibility gives deterministically $\|F\|_2^2\le C N^4$. For either fixed $\tau>0$ or the logarithmic choice above, increasing $j$ bounds the error by $C_{P,\ell}N^{-P}$ for each prescribed $P>0$ (with dependence on the fixed $\tau$ when appropriate). The same approximation therefore works with any extra bounded gauge insertion. The low-energy part of the force retains its original physical inverse. [Dirac propagation](separated_gluino_spectrum.md#1-exact-identity-at-a-positive-separation) · [Local contact subtraction on smooth momentum tests](supercurrent_contact_subtraction.md#2-taylor-coefficients-as-local-counterterms-in-this-pairing)

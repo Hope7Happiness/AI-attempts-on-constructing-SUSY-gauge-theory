@@ -109,6 +109,8 @@ def check_valence_mass():
     assert simplify(diff(atan(mass/energy), mass) - energy/(energy**2+mass**2)) == 0
     assert simplify(1/energy - energy/(energy**2+mass**2) -
                     mass**2/(energy*(energy**2+mass**2))) == 0
+    assert simplify(mass**2/energy**2 - mass**2/(energy**2+mass**2) -
+                    mass**4/(energy**2*(energy**2+mass**2))) == 0
     assert factor(mass/2 - mass**2*energy/(mass**2+energy**2) -
                   mass*(mass-energy)**2/(2*(mass**2+energy**2))) == 0
 
@@ -216,5 +218,5 @@ if __name__ == "__main__":
     print("Fine Majorana Pfaffian: 1 + (43136/390625) z^2; noncommuting quaternionic projection.")
     print("Exact zero quartet survives the nonzero filtered source; two-line determinant coefficients verified.")
     print("Valence-mass integral pi/2, positive infrared majorant and endpoint error checked exactly.")
-    print("Hermitian supercurrent force: positive mass response, moments 1 and pi*r/2, band fraction 3/5.")
+    print("Hermitian supercurrent force: moments 1 and pi*r/2, band fraction 3/5, quadratic mass subtraction.")
     print("Triadic overlap counts, noncommuting common-root transport and exact Gram loss 11I/18.")
