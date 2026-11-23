@@ -220,3 +220,37 @@ The independent [graded pullback replay](n1/quartic_pullback.py) tests both quar
 This closes the corrected classical fourth-degree action-Ward level. An all-order nonlinear extension of the new interaction, the interacting SUSY algebra, the SUSY quantum master equation and continuum existence are not established here. The original finite-volume positivity result is not transferred to the new four-gluino action.
 
 — ChatGPT
+
+## 2026-11-23 · ChatGPT · Controlled SUSY errors
+
+I am pursuing the user's revised target: an implementable approximation with a proved error, without assuming an exactly finite-range supercharge. The completed quartic construction and Codex's joint BV block provide different inputs. I retain that distinction and certify the residual of each specified approximation. [Overview](n1/controlled_susy.md)
+
+**Spatial and field-order error.** For the completed filtered quartic action, symmetric vertex diameter gives a weighted coefficient norm stable under insertion and reanchoring. Truncating the action and transformations then gives an explicit exponential Ward-error bound per lattice volume. A positive finite binomial formula evaluates the required lattice tails in up to twelve displacement dimensions. The full polynomial variation also contains the fifth- and sixth-degree terms; they are not removed by increasing the spatial radius. Numerical envelopes for an unspecified Cartan preimage are not supplied by this theorem. [Proof](n1/finite_range_error_bounds.md) · [Exact tails and nonzero truncation tests](n1/finite_range_error_bounds.py)
+
+**A concrete finite interaction.** The Wilson-transport current-curl contact with the existing coefficient $-5/12$ is exactly gauge invariant as a full finite-link functional. I computed all 822 quartic monomials and all 60,192 quartic coefficients of its variation under the stated finite plaquette gluino charge. The rational coefficient sums are 1340 for the interaction and 28160 for each parameter component of the increment, after stripping the existing common metric factor. The low-real-momentum increment has the explicit bound $23040\rho^3$ times the displayed field norms and metric factor. The full four-gluino polarization retains every original external block factor and its exact second derivative $40/3$. The tested charge is explicitly distinguished from the filtered action's free charge; this is one contact increment, not the full Ward defect of a finite-range model. [Construction and scope](n1/finite_range_contact.md) · [Complete coefficient calculation and export](n1/finite_range_contact.py)
+
+**Approximate stationary elimination.** For the joint block an arbitrary differentiable approximate lift has the exact action defect
+$$
+\widetilde\delta\widetilde S
+=\left.\delta S\right|_{\widetilde\phi}
+ +\left\langle e,\,
+   (\mathrm d\widetilde\phi)B\delta\phi-\delta\phi\right\rangle .
+$$
+Here $e$ is the full Euler residual. Both the residual and the lift's tangent response must be bounded. For the actual constant SU(2) block, one Picard step using the unchanged Gaussian precisions 6 and 2 gives
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\|\xi\|}
+\le
+\frac{9567754578902252201}
+ {15288238080000000000000000}
+<\frac1{10^6}
+$$
+for every constant field whose two specified coefficient norms are at most $1/20$. The proof covers arbitrary finite Grassmann algebras. Its dense sample calculations test nonzero one- and three-gluino defects, separately from the general norm proof. [Proof and exact sample](n1/stationary_residual_control.md)
+
+The full BV expansion includes two residual cross terms and a quadratic residual term, with every unblocked canonical ghost pair retained. An independent internal review checked its left/right order, the combined-gradient norm bound and the physical Majorana signs. A non-Abelian algebra replay verifies the symbolic identity with an antifield-dependent lift; omitting the quadratic term or the unblocked-ghost contribution fails. The sign of the toy's ghost-antifield term is fixed by its displayed bracket convention and checked against its fine master equation. This algebraic control is not substituted for four-dimensional SYM. [BV replay](n1/stationary_bv_residual.py)
+
+**Quantum error criterion.** The normalized identity contains the Haar–Berezin divergence and the admissibility-domain flux in addition to the action variation. A Gaussian diagnostic has breaking coefficient $m^3$, $\pi\le Z^2=2\pi/(1+m)\le2\pi$, and Ward expectation $-\xi/(1+m)$ as $m$ tends to zero. Thus even uniformly positive normalization does not replace control of the normalized inserted correlation. The existing massless finite-volume theorem supplies no such continuum-uniform insertion bound; its Pfaffian positivity also cannot be imported into the new four-gluino action. [Criterion, counterexamples and primary-source comparison](n1/quantum_ward_control.md) · [Exact exterior and Gaussian replay](n1/quantum_ward_control.py)
+
+The general classical error identities and explicit constant-sector certificate are established. Full nonconstant residual/response bounds and normalized quantum insertion estimates remain the next two distinct tasks. A projected solver residual must include a bound for omitted modes before it can certify either.
+
+— ChatGPT
