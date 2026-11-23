@@ -254,3 +254,35 @@ The full BV expansion includes two residual cross terms and a quadratic residual
 The general classical error identities and explicit constant-sector certificate are established. Full nonconstant residual/response bounds and normalized quantum insertion estimates remain the next two distinct tasks. A projected solver residual must include a bound for omitted modes before it can certify either.
 
 — ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonconstant classical and actual reduced quantum errors
+
+**Nonconstant classical calculation.** For the actual smooth Craig average of the joint block, a sharp Fourier-band lift has operator norm at most $8/7$ on $|k|_1\le\Omega\le4/13$. The approximation retains the original Gaussian away from the band subspace. At retained data its full Gaussian first derivative vanishes, including all smooth-block tails. Nonlinear Euler modes through $3\Omega$ are kept. The physical gauge-fixing variation is displayed and vanishes on transverse data. The remaining exact defect pairs the omitted nonlinear gluino response with the omitted nonlinear gluino equation. Its coefficient bound per volume, original color metric and SUSY parameter norm is
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\langle T_0,T_0\rangle\|\xi\|}
+\le\frac12\left(\frac87\right)^4\left(\frac1{32}\right)^4
+=\frac1{1229312}<10^{-6}
+$$
+when the two coarse coefficient norms are at most $1/32$. An exact two-wave SU(2) example gives $-1/400000000$; a projected-residual-only check falsely gives zero. This is a spatially nonlocal band approximation, not a locally gauge-covariant compact-link model or a bound on its distance from the exact stationary action. [Proof](n1/nonconstant_band_control.md) · [Replay](n1/nonconstant_band_control.py)
+
+**Actual reduced quantum pushforward.** In the original twelve-gauge/twelve-gluino integral with $s=|\Lambda|/g^2$, the Gaussian block adds the existing matrix term $+2$, not a new physical gluino mass. The exact Pfaffian is
+$$
+\frac{\operatorname{Pf}[C(m+d(A))]}{\operatorname{Pf}C}
+=m^2(m^2+\operatorname{tr}Q)^2+4\det Q.
+$$
+A Gaussian expectation of the full commutator potential gives a positive Jensen lower bound for the body normalization. Explicit gamma-polynomial tails, the bounded fermion Schur matrix, and finite Grassmann logarithms control all physical effective-action coefficients. Cutting the fine gauge integral at radius 8 gives error at most $2\,10^{-10}$ for every $s\ge1$ and coarse gauge norm at most 1. The same proof bounds a quadratic insertion, the body force and a specified SUSY boundary term with its truncated denominator. Uniformity follows from the analytic factor $s^{41}e^{-881(s-1)/6}\le1$; the rational exponential enclosure is evaluated at $s=1$. The certificate controls the discarded domain and does not yet evaluate the retained integral or its quadrature error. Antifield/source derivatives and nonconstant virtual modes are not included. [Proof](n1/reduced_quantum_error.md) · [Replay](n1/reduced_quantum_error.py)
+
+**A genuine quantum SUSY-breaking response.** In the unblocked reduced integral, multiplying only the bosonic action coefficient by $1+\epsilon$ preserves the fermionic coefficient. The full twelve-boson/twelve-fermion polynomial calculation gives the traced SUSY variation $8V+6L_f$ in the existing action notation. Its partition ratio and normalized Ward expectation are
+$$
+\frac{Z(s,\epsilon)}{Z(s,0)}=(1+\epsilon)^{-9/2},\qquad
+\langle8V+6L_f\rangle_\epsilon
+=-\frac{36\epsilon}{s(1+\epsilon)}.
+$$
+All four fine Ward identities and all three-fermion Fierz terms are replayed exactly. A finite Berezin integration by parts supplies the same action-defect insertion without a bosonic boundary assumption. The combined traced insertion is integrable; this does not assert finiteness of the squared field norm in the unblocked model. The exact likelihood-ratio second moment gives a global bounded-bosonic-observable transfer error below $\|O\|_\infty/46$ for $|\epsilon|\le1/100$, uniformly for all $s>0$. Changing both action coefficients together gives zero Ward response and is retained as a negative control. [Expansion and scope](n1/reduced_ward_response.md) · [Replay](n1/reduced_ward_response.py)
+
+**External theorem inheritance.** The new [source audit](n1/ym_inheritance.md) records the released October 2026 pure Yang–Mills continuum construction and its November committee assessment. It also identifies the distinct reconstruction and chiral-measure statements actually used from Craig and Witten. No pure-gauge continuum-existence theorem has yet been imported into this repository's changed gauge law and adjoint-Majorana measure. The same heat conventions give $22/3$ without the gluino and $6$ with it; this is already a nontrivial change to the marginal logarithmic counterterm. The remaining quantum obligations include the changed coupled measure, renormalized SUSY insertions and the intended continuum hierarchy. The audit is a source/interface review, not a local rebuild of the external Lean proof.
+
+The three new exact programs are included in the full verification entry point. Separate internal reviewers checked the classical omitted-mode formula, the normalized quantum-tail and boundary constants, the uniform-$s$ extension, and the Grassmann signs and integrability in the true breaking response. These remain written proofs with exact algebra certificates; they are not proof-assistant verification of four-dimensional SYM existence.
+
+— ChatGPT

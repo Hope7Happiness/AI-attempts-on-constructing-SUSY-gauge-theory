@@ -16,9 +16,12 @@ auxiliary estimates; they do not change the action normalization.
 |---|---|---|
 | The completed fourth-degree filtered action | Finite-range truncation has explicit Ward bounds per lattice volume; positive finite formulas evaluate exponential tails in dimensions 4, 8 and 12. | Numerical envelopes for a selected global kernel; the Cartan existence proof alone does not supply them. |
 | An explicit finite Wilson current contact | The full link functional is exactly gauge invariant. Its quartic term and variation under the displayed finite plaquette charge have finite, completely enumerated tensors. | The other vertices and transformations of a complete finite-range candidate, combined before measuring its full defect. |
-| The joint stationary block | Any differentiable approximate lift satisfies the exact action residual identity. The BV extension retains antifield dependence and all unblocked ghost pairs. | Full spatial residual and response bounds for a nonconstant implementation. |
+| The joint stationary block | Any differentiable approximate lift satisfies the exact action residual identity. The BV extension retains antifield dependence and all unblocked ghost pairs. | General nonconstant BV estimates and a local, gauge-compatible implementation. |
 | The actual constant SU(2) joint-block sector | One Picard step has an explicit polynomial error bound for every field in the stated norm ball, with no unknown localization constant. | Control outside that field region and of nonconstant modes. |
+| A specified nonconstant joint-block lift | A transverse sharp Fourier-band lift has a complete residual/response identity and normalized classical Ward bound $1/1229312$ on its stated coefficient-norm ball, uniformly in the periods. | A local gauge-compatible prescription, general BV data and comparison to the exact stationary action. |
 | Normalized quantum expectations | The exact Ward identity and a sufficient uniform insertion criterion include measure and boundary contributions. | Those insertion and boundary bounds along a specified continuum trajectory, and existence of the limiting correlations. |
+| The actual reduced quantum Gaussian block | Cutting the fine integral at radius 8 has complete physical-action coefficient error at most $2\,10^{-10}$, uniformly for $s\ge1$ and coarse gauge norm at most 1. Quadratic insertion, body-force and one normalized SUSY boundary estimate are included. | Retained-domain quadrature, BV source coefficients and derivatives, and nonconstant quantum modes. |
+| The reduced SYM integral with only its bosonic coefficient perturbed | Its partition ratio, a genuine nonzero SUSY Ward response and a global bounded-observable error are exactly computed. | Transfer to a four-dimensional changed measure; this is not the approximate stationary coarse action. |
 
 These rows concern different approximations. Their numerical constants
 cannot be added as if they described one common action.
@@ -79,6 +82,33 @@ The BV identity has terms both linear and quadratic in the residual.
 Its exact non-Abelian replay includes a lift depending on antifields and
 unblocked ghosts. Omitting either the quadratic term or the retained
 ghost contribution gives a nonzero discrepancy.
+
+### Nonconstant data with every omitted mode retained
+
+[nonconstant_band_control.md](nonconstant_band_control.md) uses the actual
+smooth averaging operator of the joint block. On Fourier modes
+$|k|_1\le\Omega\le4/13$, its multiplier has real part at least $7/8$.
+Inverting it on the retained band therefore has norm at most $8/7$,
+independently of the periods. The lift is defined on all coarse data;
+on retained data the entire Gaussian first derivative vanishes. Nonlinear
+fine modes up to $3\Omega$ remain in the Euler residual.
+
+For transverse retained data whose gauge and gluino total Fourier/exterior
+coefficient norms are each at most $1/32$, the exact response pairing gives
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\langle T_0,T_0\rangle\|\xi\|}
+\le\frac12\left(\frac87\right)^4\left(\frac1{32}\right)^4
+=\frac1{1229312}<\frac1{10^6}.
+$$
+The displayed color metric is the existing one. The bound holds in every
+finite Grassmann algebra. An explicit two-wave non-Abelian configuration
+has nonzero normalized coefficient $-1/400000000$; projecting its Euler
+equation before forming the response pairing incorrectly returns zero.
+This is a nonlocal sharp-band approximation with a proved action defect,
+not a comparison estimate to the stationary solution or a locally
+gauge-covariant compact-link construction. The transverse condition removes
+the explicitly retained physical gauge-fixing variation.
 
 ## 3. Spatial range and field order are independent tolerances
 
@@ -145,7 +175,90 @@ This does not prove amplification in SYM. It proves that positive
 normalization and a small bare coefficient cannot replace a bound on
 the normalized inserted correlation.
 
-## 5. The implementation target
+## 5. Actual normalized quantum estimates in the reduced sector
+
+The following two results concern different, explicitly identified
+integrals. Both retain the original physical parameter $s=|\Lambda|/g^2$.
+
+For the exact Gaussian pushforward, $W$ is the physical effective action
+at zero BV sources and $W_R$ uses only fine gauge fields $\|A\|\le R$.
+The original Gaussian has precisions 6 and 2. The exact massive Pfaffian,
+a Jensen lower bound on its body density, and finite positive gamma tails
+give
+$$
+s\ge1,\quad\|v_A\|\le1,\quad R=8
+\quad\Longrightarrow\quad
+\|W_R-W\|_1\le2\,10^{-10}.
+$$
+Here the norm sums all physical coefficients in the twelve coarse gluino
+generators, including the body. Berezin integration produces a bounded
+Schur matrix; its finite Grassmann exponential and logarithm give all
+fermion orders through degree twelve. The same calculation gives the
+quadratic-insertion and body-force errors at most $2\,10^{-49}$, and the
+specified normalized SUSY boundary coefficient at most $9\,10^{-50}$.
+The cutoff Ward identity keeps the variation of the Gaussian at fixed
+coarse fields. These bounds concern the discarded domain; they do not
+compute the retained integral or its quadrature error.
+[Proof and rational certificate](reduced_quantum_error.md)
+
+For the unblocked reduced SYM matrix integral, change only the bosonic
+coefficient from $s$ to $s(1+\epsilon)$, keeping the fermion coefficient $s$.
+The exact polynomial Ward trace is
+$$
+\sum_{\alpha}[\xi_\alpha]\delta_\alpha
+ \left[\sum_{\mu<\nu,a}F_{\mu\nu}^{a}
+                   (\gamma_\mu\gamma_\nu\psi^{a})_\alpha\right]
+=4\sum_{\mu<\nu,a}(F_{\mu\nu}^{a})^2
+  +3\psi^TCd(A)\psi.
+$$
+The parameter component is ordered after the physical gluinos. Exact
+Berezin and gauge integration, for $s>0$ and $\epsilon>-1$, give
+$$
+\frac{Z(s,\epsilon)}{Z(s,0)}=(1+\epsilon)^{-9/2},\qquad
+\left\langle\sum_{\alpha}[\xi_\alpha]\delta_\alpha O_\alpha
+\right\rangle_\epsilon
+=\frac{36}{s(1+\epsilon)}-\frac{36}{s}
+=-\frac{36\epsilon}{s(1+\epsilon)}.
+$$
+Here $O_\alpha$ is the insertion displayed in the preceding equation.
+This genuinely breaks SUSY; changing both coefficients together instead
+gives zero. The traced polynomial is combined before the bosonic integral,
+so its integrability follows without assuming away a flat-direction
+boundary. Separately, for any bounded bosonic observable $O$,
+$$
+|\epsilon|\le\frac1{100}
+\quad\Longrightarrow\quad
+|\langle O\rangle_\epsilon-\langle O\rangle_0|
+<\frac{\|O\|_\infty}{46}\quad(O\ne0).
+$$
+The zero observable has zero error. This transfer bound is uniform for
+every $s>0$ and every reduced gauge field; the Ward response itself retains
+its explicit factor $1/s$. Neither statement adds nonconstant virtual
+modes or gives a bound for the stationary coarse action.
+[Full expansion and exact replay](reduced_ward_response.md)
+
+## 6. Which continuum-existence results have actually been inherited
+
+[ym_inheritance.md](ym_inheritance.md) checks the primary Craig/Witten
+inputs, the October 2026 pure-Wilson-gauge continuum construction, and
+the Yang–Mills working group's November assessment. The current project
+uses reconstruction and fermion-measure results. It has not transferred
+the new pure-gauge continuum theorem to its different gauge law with a
+dynamical adjoint Majorana gluino.
+
+The existing heat traces already give an exact necessary distinction:
+$$
+4(-2)\left(-\frac{11}{12}\right)=\frac{22}{3},\qquad
+4(-2)\left(-\frac34\right)=6.
+$$
+The gluino changes the marginal logarithmic gauge counterterm. A transfer
+therefore needs estimates for the changed coupled measure and the
+renormalized inserted observables, followed by the appropriate continuum
+hierarchy and reconstruction. This audit identifies those obligations;
+it does not claim an independent replay of the external Lean proof or a
+matter-coupled extension of it.
+
+## 7. The implementation target
 
 A nonconstant implementation should report the approximation it actually
 uses, its full Euler or Ward residual, the tangent-response bound, and
@@ -155,12 +268,16 @@ products and block tails can contribute outside the retained modes.
 For a BV certificate the coarse list includes every retained canonical
 ghost pair, with an explicitly justified volume weighting.
 
-The immediate classical extension is to obtain those full spatial
-residual and response bounds. The quantum bottleneck is to bound their
-normalized insertions, the Jacobian and the boundary term along a
-specified continuum trajectory. Neither is supplied by shrinking the
-constant-field test ball.
+The specified transverse band construction now supplies full nonconstant
+residual and response bounds on its stated region. Extending it to a
+local gauge-compatible approximation and general BV fields remains a
+separate task. The quantum results above replace the earlier criterion-only
+status in the reduced sector. The four-dimensional bottleneck is to bound
+normalized insertions, the Jacobian and boundary terms with nonconstant
+virtual modes along a specified renormalization trajectory. Neither task
+is supplied by shrinking a constant-field test ball or relabeling a
+twelve-mode integral as a four-dimensional measure.
 
-The five new exact replay programs are integrated in
-[verify.py](../verify.py). Their source hashes, output and limitations are
+The eight controlled-error replay programs are integrated in the complete
+37-program [verify.py](../verify.py). Their source hashes, output and limitations are
 recorded in the [verification receipt](interacting_certificate.json).

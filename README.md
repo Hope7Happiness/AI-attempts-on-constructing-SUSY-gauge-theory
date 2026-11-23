@@ -2,20 +2,23 @@
 
 We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. A joint gauge, gluino and ghost block gives an analytic classical lattice master action for all four supersymmetry generators near the vacuum and every flat reference connection. A separate compact-link regulator has positive finite-volume normalization on the fundamental plaquette domain. The exact quantum integral of the constant modes reproduces the published reduced matrix integral. [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
 
-The current construction permits a nonzero, certified SUSY error. Spatial tails, omitted field orders and stationary-solver errors have separate bounds. An explicit one-step approximation to the constant SU(2) joint block has $g^2\|\widetilde\delta\widetilde S\|/(|\Lambda|\|\xi\|)<10^{-6}$ throughout its stated small-field region. This is its coefficient error per volume and parameter norm, with the existing coupling factor retained. Quantum Ward control additionally requires normalized insertion estimates. [Controlled-error overview](n1/controlled_susy.md)
+The current construction permits a nonzero, certified SUSY error. Spatial tails, omitted field orders and stationary-solver errors have separate bounds. Both a constant-sector one-step approximation and a specified nonconstant Fourier-band approximation have explicit classical Ward bounds below $10^{-6}$ on their stated field regions. The actual reduced quantum Gaussian block now has a normalized integration-domain error certificate for every physical gluino coefficient. A separate bosonic-coefficient perturbation of the reduced SYM integral has an exactly computed nonzero quantum Ward response. [Controlled-error overview](n1/controlled_susy.md)
 
 | Controlled approximation | Result and scope |
 |---|---|
 | [Finite-range Ward bounds](n1/finite_range_error_bounds.md) | Volume-uniform coefficient bounds for truncating the completed quartic kernels, with exact positive tail sums in up to twelve displacement dimensions. Fifth- and sixth-degree variations remain in the full error budget. Numerical radii require certified kernel constants. |
 | [Explicit finite-range contact](n1/finite_range_contact.md) | Exact Wilson-transport gauge invariance. All 822 quartic coefficients and 60,192 quartic Ward-increment coefficients are calculated, with rational bounds and a low-momentum bound. This is one interaction, evaluated with its displayed finite charge. |
-| [Stationary residual certificate](n1/stationary_residual_control.md) | An exact action-Ward residual identity, a quantitative constant-SU(2) approximation, and an off-stationary BV identity including antifield dependence and unblocked ghosts. The nonconstant response estimates remain to be made explicit. |
+| [Stationary residual certificate](n1/stationary_residual_control.md) | An exact action-Ward residual identity, a quantitative constant-SU(2) approximation, and an off-stationary BV identity including antifield dependence and unblocked ghosts. |
+| [Nonconstant band certificate](n1/nonconstant_band_control.md) | The actual smooth joint block has a full Euler/response estimate, including omitted modes. The normalized Ward coefficient is at most $1/1229312$ on the specified transverse band ball. The sharp projection is nonlocal; no comparison to the stationary solution is asserted. |
 | [Normalized quantum Ward criterion](n1/quantum_ward_control.md) | The exact Haar–Berezin identity includes the Jacobian and admissibility boundary. Explicit counterexamples show why small bare breaking, even with uniformly positive normalization, does not suffice. |
+| [Reduced quantum truncation](n1/reduced_quantum_error.md) | For the original reduced Gaussian block, cutting the fine bosonic integral at radius 8 changes the complete physical effective-action coefficient norm by at most $2\,10^{-10}$, uniformly for $s=|\Lambda|/g^2\ge1$ and coarse gauge norm at most 1. Quadratic insertion, body-force and one SUSY boundary bound are also certified. |
+| [Exact reduced quantum Ward response](n1/reduced_ward_response.md) | Changing only the bosonic coefficient to $s(1+\epsilon)$ gives the exact traced Ward response $-36\epsilon/[s(1+\epsilon)]$. For $|\epsilon|\le1/100$, every bounded bosonic expectation changes by less than its supremum norm divided by 46, uniformly in $s>0$. |
 
 | Untwisted joint BV block | Result |
 |---|---|
 | [Classical master action](n1/joint_bv.md) | All field orders near the vacuum, exponentially local Taylor coefficients, the non-Abelian four-gluino exchange, and an explicit failure of global stationary uniqueness. |
 | [Flat holonomies and weak curvature](n1/flat_background_block.md) | Covariant fluctuation averages cover all flat reference gauge orbits. The gauge and Dirac fluctuation inverses have uniform bounds at the stated curvature threshold. Regular changes of reference are classically BV canonical. |
-| [Four-dimensional one-loop determinants](n1/joint_one_loop.md) | Exact cancellation of relative charged determinants on flat tori. The heat trace on curved backgrounds gives the pure $SU(2)$ gauge beta-function coefficient $6$. |
+| [Four-dimensional one-loop determinants](n1/joint_one_loop.md) | Exact cancellation of relative charged determinants on flat tori. The heat trace on curved backgrounds gives the $\mathcal N=1$, $SU(2)$ beta-function coefficient $6$. The same normalization gives $22/3$ for pure gauge fields without the gluino. |
 | [Quantum constant modes](n1/zero_mode_quantum.md) | All four supercharges in the exact reduced quantum master equation. Direct Grassmann and Gram integration recover $Z_{4,2}=\sqrt{8\pi}/4$ in the published measure. The gauge-invariant squared field norm has infinite mean. |
 
 | Pure $\mathcal N=1$ calculation | Result and scope |
@@ -43,6 +46,8 @@ The filtered-reconstruction action in `gauge_block.md` and the covariance-based 
 
 For the fixed compact-link quadratic and cubic data, the classical four-point level has an exponentially local completion after adding a fourth-degree interaction. Its extension to a full nonlinear action, higher interacting closure and the SUSY quantum master equation remain open; the original action's finite-volume positivity is not transferred to the new four-gluino interaction. For the joint Lie-algebra block the four-dimensional quantum master equation on general fields and nonperturbative continuum existence remain open. The compact regulator uses Craig's admissible-background reconstruction as external input. The independent derivations cover the finite comparison lemma, the constant-field curvature of the interpolation and Witten's phase on closed five-manifolds in the real adjoint specialization. Claude independently recovered the overlap obstruction coefficient $16$ by differentiating the Wilson sign operator. [Craig](https://arxiv.org/abs/2610.09093) · [Witten](https://arxiv.org/abs/2611.05051) · [Independent calculation](n1/cubic_replay_claude.py)
 
+The [Yang–Mills inheritance audit](n1/ym_inheritance.md) records the October 2026 pure-Wilson-gauge continuum construction and its November committee assessment. This repository has not imported that continuum-existence theorem into the different adjoint-Majorana theory. Its required bridges include the changed gauge law, the dynamical Pfaffian, renormalized SUSY insertions and continuum reconstruction. The reduced quantum estimates do not include nonconstant virtual modes.
+
 ## Earlier calculations
 
 | Theory | Calculation | Result |
@@ -63,12 +68,12 @@ python3 verify.py
 ~~~
 
 The [current verification receipt](n1/interacting_certificate.json) records
-the integrated 34-program run, source hashes, exact quartic coefficients, and
+the integrated 37-program run, source hashes, exact quartic coefficients, and
 the limits of each construction. New symbolic certificates use exact arithmetic;
 the inherited independent overlap replay also includes a finite-difference check.
 
 ## Current research questions
 
-- **Pure Yang–Mills.** Obtain full nonconstant spatial residual and response bounds for an implementable approximation, then bound its normalized Ward insertions along a specified continuum trajectory. The completed fourth-degree interaction can also be extended to higher field orders, with the interacting algebra and a global coefficient evaluator still to be constructed. The original uncorrected action's general quartic identity is a separate unresolved question. For the joint block, the quantum master equation with general fields and antifields remains open.
+- **Pure supersymmetric Yang–Mills.** Extend the transverse sharp-band classical certificate to a local gauge-compatible approximation and general BV data. Extend the reduced quantum insertion and cutoff bounds to nonconstant virtual modes along a specified renormalization trajectory, proving the changed-measure estimates needed for continuum existence. The completed fourth-degree interaction can also be extended to higher field orders, with the interacting algebra and a global coefficient evaluator still to be constructed. The original uncorrected action's general quartic identity is a separate unresolved question. For the joint block, the quantum master equation with general fields and antifields remains open.
 - **MSSM.** Apply the scalar mass subtraction obtained from the constant Higgs background to the Higgs and Higgsino two-point functions at nonzero momentum. Determine the residual subtraction required by their supersymmetry Ward identity with the same projected vertices.
 - **Maximal supersymmetry.** Determine whether a finite-cutoff prescription for the trace sector gives nonzero normalized correlators and retains the scalar charge. The present periodic deformation has zero partition function.
