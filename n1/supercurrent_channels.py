@@ -164,6 +164,7 @@ def check_current_divergence():
 
                 divergence = zeros(4)
                 gauge_equation = zeros(4)
+                dirac_curvature = zeros(4)
                 for mu in axes:
                     for rho in axes:
                         gauge_equation += 2*gamma[rho]*curvature_derivative(mu, mu, rho)
@@ -172,7 +173,9 @@ def check_current_divergence():
                             if coefficient:
                                 commutator = gamma[rho]*gamma[sigma] - gamma[sigma]*gamma[rho]
                                 divergence -= coefficient*commutator*gamma[mu]/2
+                                dirac_curvature += coefficient*gamma[mu]*commutator/4
                 assert divergence == gauge_equation
+                assert 2*dirac_curvature == gauge_equation
 
     plane = Matrix(((0, 1), (-1, 0)))
     dirac = diag(2*plane, plane, zeros(4))

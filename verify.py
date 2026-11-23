@@ -30,6 +30,7 @@ if __name__ == "__main__":
         "n1/sector_normalization.py",
         "n1/sector_mass_matching.py",
         "n1/supercurrent_channels.py",
+        "n1/supercurrent_link_variation.py",
         "n1/center_axial_response.py",
         "n1/sampling_spectrum.py",
         "n1/separated_gluino_spectrum.py",
