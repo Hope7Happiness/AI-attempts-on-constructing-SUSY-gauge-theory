@@ -231,3 +231,121 @@ The sum omits the lowest quartet so its factor is available for the inverse. In 
 The [flat-orbit calculation](flat_gluino_spectrum.md) controls a second part of the same integral, with order $\delta^5$ for one inverse. On the complement of both sets, a single arbitrarily small quartet can still carry physical test weight. The full uniform inverse-moment criterion in §3 is undecided.
 
 At a specified physical vertex with at least two final cells per axis, localized modes on rough fields give a positive numerator in this same spectral test. At fixed low threshold the flat-tube fraction of the full inverse moment has logarithm divided by $N^4\log N$ tending to $-9$. [Localized-mode construction and the fixed physical test](localized_gluino_spectrum.md#5-coupling-the-localized-modes-to-a-fixed-physical-gluino-test)
+
+## 5. Comparing the massless laws inside a box at fixed exterior
+
+Take two admissible fields $U,U'$ agreeing outside a single cube of side $L$ in **fine cells**, including its incident changed edges in a fixed-width collar. Let $s_i(U)$ be the singular values of the original finite site matrix $D_{\rm in}[U]$ in decreasing order, now with **complex multiplicity**. For $0<\delta\le1$ replace the normalized site Pfaffian $p_N$ by the positive number
+
+$$
+ p_{N,\delta}(U)=
+ \prod_{\substack{1\le i\le12V\\\mathrm{complex\ site\ singular\ values}}}
+       \left(\frac{\max(s_i(U),\delta)}{2}\right)^{1/2}.
+$$
+
+Let $w_\delta(U)=e^{-S_g[U]/g^2}\mathcal W(\not D_f+2B^\dagger B)p_{N,\delta}(U)$, using the original gapped heat factor. For the fixed fundamental plaquette threshold $\varepsilon/2$ the following relative bound holds independently of the volume, exterior, and both topological charges:
+
+$$
+ \left|\log\frac{w_\delta(U')}{w_\delta(U)}\right|
+ \le C\left[\frac{\varepsilon^2(1+L)^4}{g^2}
+       +(1+L+|\log\delta|)^4(1+|\log\delta|)\right].
+$$
+
+**Proof.** Put $\Delta=D_{\rm in}[U']-D_{\rm in}[U]$. In the common site frames, its compression to sites on both sides farther than $R$ from the changed cube has norm at most $C e^{-cR}$. The resolvent identity inserts the localized commutator of the two gapped continuum blocks between two exponentially decaying inverses. This is the [local sector comparison at zero block mass, §1](local_sector_comparison.md#1-the-massive-site-determinant-under-a-local-change-of-links). Discarding that exterior compression leaves rank at most twice the spin-color dimension of the $(R+C)$-enlarged cube. Consequently the count $n(x)$ of singular values of $\Delta$ above $x$ obeys
+
+$$
+ n(x)\le C(1+L+\log(C/x))^4,\qquad 0<x<4,
+$$
+
+with $C>4$. The enclosing cube can be counted on the covering lattice even if it wraps around the torus. This bound counts the union of the affected sites once.
+
+Add the singular rank-one terms of $\Delta$ of size greater than $\delta$ one at a time. All intermediate matrices have norm at most six since the norm of every partial singular sum is at most $\|\Delta\|\le4$. A rank-one change alters each singular-value count above any fixed level by at most one. Indeed on the kernel of the change both maps agree, and intersection with that kernel costs at most one dimension in the min–max subspace. Integrating the count difference against $\mathrm dx/x$ from $\delta$ to six bounds the change in the sum of $\log\max(s_i,\delta)$ by $\log(6/\delta)$ per added term.
+
+The remaining terms have total trace norm at most
+
+$$
+ \int_0^\delta n(x)\,\mathrm dx
+ \le C\delta(1+L+|\log\delta|)^4.
+$$
+
+For any matrix increment $E$ the change in the same log sum is at most $\|E\|_1/\delta$. To verify it use the Hermitian matrix with off-diagonal blocks $D_{\rm in},D_{\rm in}^\dagger$ and the even scalar function $x\mapsto\log\max(|x|,\delta)$. Its trace is twice the required sum. Smooth the scalar function by convolution, retaining its Lipschitz constant $1/\delta$. Differentiating the finite matrix trace along the affine segment gives the trace of the scalar derivative at the matrix times the Hermitian off-diagonal increment. This derivative formula follows by diagonalization at each point or by polynomial approximation with one derivative on the spectral interval. The trace norm of the increment is $2\|E\|_1$. Passing to the uniform scalar limit proves the bound, including at crossings and at zero. Combining the large and small terms proves the site part. The changes in the gapped log heat weight and in the action are at most $C(1+L)^4$ and $C\varepsilon^2(1+L)^4$, respectively, by the localized heat and action estimates. [Heat and action, §§2–3](local_sector_comparison.md#2-a-relative-bound-for-the-gapped-heat-factor)
+
+For the **actual** massless measure at this exterior the only additional factor is
+
+$$
+ \frac{p_N(U)}{p_{N,\delta}(U)}
+ =\prod_{\substack{i:\ s_i(U)<\delta\\\mathrm{complex\ site\ singular\ values}}}
+                  (s_i(U)/\delta)^{1/2}.
+$$
+
+It is zero at a kernel. On invertible configurations every quartet below $\delta$ contributes $(s/\delta)^2$. Restrict product Haar on the inner links to the admissible completions of the specified exterior. Multiply it by this last product and normalize whenever its integral is positive. The true conditional massless gauge probability has density relative to that comparison probability between $e^{-A}$ and $e^A$, with $A$ the right side of the box estimate. Indeed this density is $w_\delta$ divided by its comparison mean, and its maximum-to-minimum ratio is at most $e^A$. Both conditional measures retain precisely the same zero-weight sectors.
+
+At torus energy $0<t\le1$ choose $\delta=t/(2N)$. Any field with $r_1\ge t$ has $p_N/p_{N,\delta}=1$, because $D_{\rm in}^{-1}=\mathbf1/2+B\not D_f^{-1}B^\dagger$ has norm at most $1/2+N/t$. On a cube with $L\le C_0\log(N/t)$ and $g^2=K/\log N$, the comparison cost is at most $C_{K,C_0}[1+\log(N/t)]^5$, independently of the exterior volume. The remaining conditional factor is explicitly the low-site spectrum on each completion. Controlling that factor across boxes would be needed for a uniform estimate of the physical inverse.
+
+## 6. A cutoff-uniform inverse bound after resampling links
+
+Fix a torus energy $0<t_0\le1$. Let $\pi_\delta$ be the normalized link measure with weight $w_\delta$ of §5 at the site singular-value floor $\delta=t_0/(2N)$, and let $q_\delta=p_N/p_{N,\delta}$. The original massless law is exactly $q_\delta\,\mathrm d\pi_\delta/\mathbb E_{\pi_\delta}q_\delta$. For a prescribed box, at fixed exterior, draw its inner links from the conditional **clipped** measure. Write $K_\delta(U,\mathrm dU')$ for this transition probability. More generally take any transition satisfying detailed balance, meaning that $\pi_\delta(\mathrm dU)K_\delta(U,\mathrm dU')$ is unchanged by exchanging the fields. Conditional resampling has this property by disintegrating over the exterior. A mixture of such box updates with fixed probabilities and any positive integer power of a reversible transition have it as well.
+
+Write $\mathcal G=\{r_1\ge t_0\}$, counting an exact physical kernel as $r_1=0$. For $j$ positive-energy quartets on the source-free support, $0<t\le t_0/(16M^2)$ and $0\le p\le2$,
+
+$$
+ \mathbb E_{\mu_N}\!\left[\mathbf1_{r_j<t}\, r_1^{-p}\,K_\delta(U,\mathcal G)\right]
+ \le \left(\frac{16M^2}{t_0}\right)^{2j} t^{2j-p}\,\mu_N(\mathcal G).
+$$
+
+Here $M\ge1$ is the common gapped inverse bound. The constants hold for every volume, every bare coupling with positive normalization and every such transition. With $r_j^{-p}$ the same bound holds for $0\le p\le2j$. [Physical and site singular-value comparison, §3](physical_dirac_resolvent.md#3-a-deterministic-bound-on-the-lowest-periodic-quartet)
+
+**Proof.** On $r_j<t$ each of the first $j$ site quartets exists below $\delta$. In fact its site value is at most $8M^2r_i/N$ for $1\le i\le j$ by min–max. Therefore
+
+$$
+ q_\delta(U)\,r_1^{-p}\le
+ (16M^2/t_0)^{2j} r_1^{2-p}
+ \prod_{\substack{2\le i\le j\\\mathrm{lowest\ quartets}}}r_i^2
+ \le (16M^2/t_0)^{2j}t^{2j-p} .
+$$
+
+On $U'\in\mathcal G$ the inverse bound at the end of §5 gives $q_\delta(U')=1$. After writing the left-hand expectation in the reversible pair measure, replace $q_\delta(U)r_1^{-p}$ by the displayed bound times $q_\delta(U')$. Integrating first over $U$ now costs at most one, and dividing by $\mathbb E_{\pi_\delta}q_\delta$ gives precisely $\mu_N(\mathcal G)$. When the initial field is singular its joint mass with the factor $q_\delta(U)$ is taken to be zero. For the variant with $r_j^{-p}$ use $\prod_{i=1}^j r_i^2\le r_j^{2j}$, the product being over the lowest quartets.
+
+For a fixed final resolution let $\nu_N$ now be in **torus units** with the same rows $QB$ as in §3. For an event $E$ let $\nu_{N,E}$ include its indicator in the expectation. If $d$ is the fixed number of rows and $0<\eta\le1$, the theorem implies
+
+$$
+ \int_{(0,t)}\!\frac{\mathrm d\nu_{N,\{K_\delta(U,\mathcal G)\ge\eta\}}(r)}{r}
+ \le \frac{d}{\eta}\left(\frac{16M^2}{t_0}\right)^2 t\,\mu_N(\mathcal G).
+$$
+
+Indeed the fixed-field integral is at most $d\,\mathbf1_{r_1<t}/r_1$ by row contraction. Thus choosing $\eta=\sqrt{t}$ proves uniform decay on the indicated fields. The full positive inverse criterion is equivalent to its restriction to $K_\delta(U,\mathcal G)<\sqrt{t}$, for any chosen sequence of reversible transitions. The fixed ratio $b/N$ at a fixed final resolution only rescales the energy and inverse by constants.
+
+For an implementable comparison using ordinary Haar draws, replace the box by fresh independent Haar links and count only admissible outputs in $\mathcal G$. The same bound holds with the additional factor $e^A$, where $A$ is the bound in §5 on the log ratio of the clipped weights. Indeed plain Haar resampling is reversible for product Haar. On the restricted pair $w_\delta(U)\le e^A w_\delta(U')$, which suffices for the same exchange. For boxes of side $L\le C_0\log N$, fixed $t_0$ and $g^2=K/\log N$, this version has $A\le C_{K,C_0,t_0}(1+\log N)^5$. In particular at $t=\exp[-(\log N)^6]$ its inverse-weighted contribution with the output indicator tends to zero for $j=p=1$.
+
+For a single prescribed local box, the ability to open the gap cannot be imposed on every exterior. Place one of the magnetic packets of the localized-mode trial in a disjoint cube, with its reconstruction collar disjoint as well. At sufficiently large $N$ the trial has positive original massless probability and admits a chiral unit vector supported in this packet with Dirac norm less than $t_0/N$. Every admissible change in the prescribed box preserves this trial vector under the common exterior identification, so $K_\delta(U,\mathcal G)=0$ there. If needed the trial threshold can be taken strictly below $t$ at each fixed $t>0$ and sufficiently large $N$. The unresolved estimate concerns the total inverse weight where the chosen changes rarely open the gap. [Magnetic trial, §§1–3](localized_gluino_spectrum.md)
+
+The same exchange can retain unrelated small modes. On an invertible $U$, let $q_\delta^{(j)}(U)$ be the clipped-weight ratio $q_\delta(U)$ with the factors from its $j$ smallest quartets removed (a factor above the floor is one). It is positive. In the theorem replace $K_\delta(U,\mathcal G)$ by
+
+$$
+ \int \min\!\left(1,\frac{q_\delta(U')}{q_\delta^{(j)}(U)}\right)
+                   K_\delta(U,\mathrm dU').
+$$
+
+The same right side holds with $\mu_N(\mathcal G)$ replaced by one. Indeed the bound for $q_\delta(U)r_1^{-p}$ before discarding the remaining factors has the extra multiplier $q_\delta^{(j)}(U)$. Its product with the minimum is at most $q_\delta(U')$. Exchange the fields and integrate over all $U'$. The displayed weight equals one on a gapped output and can also equal one when the output keeps arbitrarily small quartets. For instance it equals one if the selected quartets are lifted through the floor while all the other clipped factors retain their product. The resulting uniform bound on the physical test holds on every field where this expected minimum is at least $\sqrt t$. Bounding the complementary contribution remains necessary.
+
+## 7. Removal of a polynomial infrared window in the separated Ward insertion
+
+Take the separated physical two-gluino force and spectator of the supercurrent identity. Integrate the Dirac derivative by parts using Bianchi first. Let $\mathcal I_{<t}(f,h)$ be the part of this resulting matrix pairing with $0<\ell|\not D_{\rm phys}|<t$, where $\ell$ is the side of the physical torus and $f,h$ are fixed smooth separated profiles. Here $\not D_{\rm phys}=N\not D_f/\ell$. Use a single clipped-measure box update of side $L\le C_0\log N$. Let $A(U)$ be the expected minimum in the last paragraph of §6 with $j=1$. For the original massless gauge law at $g^2=K/\log N$,
+
+$$
+ \mathbb E_{\mu_N}\!\left[\mathbf1_{A(U)\ge(\log N)^{-1/2}}
+         \|\mathcal I_{<N^{-4}}(f,h)\|\right]
+ \le \frac{C_{K,C_0,t_0,f,h,\ell}}{\sqrt{\log N}}
+$$
+
+for sufficiently large $N$. The norm includes all four spin components. Multiplication by a gauge probe of modulus at most one preserves the bound.
+
+**Proof.** The two rows after integration by parts contain $\gamma(\mathrm df)F$ and $hF$, with fixed spin and color contractions, and the contact vanishes at separated supports. Their physical $L^2$ norm product is at most $C_{f,h,\ell}\|F\|_2^2\le C_{f,h,\ell}S_g(U)$ by the reconstruction estimate. The restricted physical inverse costs at most $\ell\,\mathbf1_{r_1<t}/r_1$. Thus the integrand norm is at most $C_{f,h,\ell}S_g(U)\,\mathbf1_{r_1<t}/r_1$. [Physical Ward insertion after Bianchi, §4](separated_gluino_spectrum.md#4-moving-the-curvature-derivative-onto-the-physical-test) · [Reconstructed curvature bound](chiral_spectral_count.md#1-heat-kernel-estimate-on-the-torus)
+
+In the pair exchange of §6 the input and output gauge actions differ by at most $C\varepsilon^2(1+L)^4$ since only the box changes. Keep the action factor and bound it by the output action plus this error before exchanging the pair. The result is
+
+$$
+ \mathbb E_{\mu_N}[A(U)\|\mathcal I_{<t}(f,h)\|]
+ \le C_{t_0,f,h,\ell}\,t\,[\mathbb E_{\mu_N} S_g+C\varepsilon^2(1+L)^4].
+$$
+
+The original massless action estimate gives $\mathbb E_{\mu_N}S_g\le C_K N^4/\log N$. Set $t=N^{-4}$ and divide by the stated lower threshold for $A(U)$ on the indicated event. This proves the estimate. Control of the complementary fields and of the remaining physical energy range is needed for the full Ward identity. [Massless gauge action at logarithmic coupling](sector_normalization.md#5-the-remaining-relative-normalization)

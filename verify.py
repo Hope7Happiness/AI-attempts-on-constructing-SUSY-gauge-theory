@@ -26,6 +26,7 @@ if __name__ == "__main__":
         "n1/gauge_spacing.py",
         "n1/physical_gluino_block.py",
         "n1/infrared_gluino_sources.py",
+        "n1/physical_dirac_resolvent.py",
         "n1/vacuum_gauge_integral.py",
         "n1/massless_partition_bound.py",
         "n1/chiral_pair.py",
