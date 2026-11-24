@@ -48,6 +48,7 @@ if __name__ == "__main__":
         "n1/inversion_gluino_modes.py",
         "n1/localized_gluino_spectrum.py",
         "n1/center_axial_response.py",
+        "n1/twisted_small_volume.py",
         "n1/sampling_spectrum.py",
         "n1/separated_gluino_spectrum.py",
         "n1/separated_spin_curvature.py",
