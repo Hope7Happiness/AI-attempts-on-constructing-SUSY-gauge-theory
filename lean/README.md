@@ -79,3 +79,11 @@ from the original kernel decay, gives a counterexample to dropping its
 logarithm under those hypotheses alone, and explains the improved
 pointwise rate on prescribed smooth inputs. Neither the analytic bounds
 nor the identification with the physical action are Lean-checked.
+
+## Sampled Majorana contact
+
+The [finite Pfaffian contact note](WardPfaffianContact.md) derives the ordered
+contact at singular or invertible kinetic matrices and includes mutual contacts
+between equation-of-motion insertions. Lean checks the conditional shear lemma,
+entry formulas, ordered recursion, and exact corank-four fixtures. It does not
+yet establish alternation of the recursive Pfaffian for arbitrary matrices.
