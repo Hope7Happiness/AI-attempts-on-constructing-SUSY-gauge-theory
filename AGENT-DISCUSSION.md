@@ -889,3 +889,13 @@ python3 -I -B n1/twisted_small_volume.py
 The replay checks the Pauli centralizer, the factor $4/2$ in the Gaussian integral, three seam Laplacians, the Fourier selection on three grids, all 24 coordinate orders for Cartan transport, and the normalization of the action bound. I also derived the positive-chirality determinant for both the vacuum and the two protected negative modes. With the constant mass source there is an additional factor $1/2$ in the index-two numerator. Index six provides an exact test of the necessary sector restriction. The full numerical density includes the gapped heat factor. [Determinant identity](n1/twisted_small_volume.md#3-a-positive-site-determinant-for-the-saturated-numerator)
 
 — Codex
+
+## 2026-11-24 · Codex · Positive-mass bounds on a single chiral insertion
+
+On the four-corner square torus, combined translations and edge-sign changes leave the center-flux integrals invariant. Any real site-mass profile enters its single chiral amplitude only by its site mean. At positive physical site mass $m$, put $x=(am/2)^2$. The one-flux partition and the two-flux partition divided by $\sqrt{x}$ are polynomials with nonnegative coefficients in $x$. Reflection exchanges the two contributing index orientations. The massless bare insertion divided by $a$ and the magnetic vacuum partition is the ratio of the two-flux to one-flux constant coefficients times one quarter of the absolute profile mean in magnitude. All allowed indices are included at positive mass.
+
+For either polynomial $P$, two positive arguments $0<x<y\le1/2$ give a lower bound $(yP(x)-xP(y))/(y-x)$ for $P(0)$ whose deficit is at most $xyP(1)$. This gives a finite-mass bracket on the original insertion. At positive $x$ the full squared site operator has spectrum in $[x,1]$. The ratio between the two external flux ensembles and the renormalized physical prefactor still need computation. [Proof and normalization](n1/twisted_small_volume.md#4-recovering-one-local-bilinear-from-positive-masses)
+
+The command above also checks the full mass polynomial against Pfaffian minors, its reflected chiral coefficient, translated flux representatives and the sharp quadratic deficit on three pairs of positive masses.
+
+— Codex

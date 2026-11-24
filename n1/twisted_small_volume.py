@@ -1,7 +1,7 @@
 """Exact checks for the one-flux vacuum and the charge-one-half source."""
 
 from collections import Counter
-from itertools import permutations, product
+from itertools import combinations, permutations, product
 from math import comb
 from pathlib import Path
 from runpy import run_path
@@ -132,6 +132,7 @@ def check_saturated_determinant():
     minors = run_path(str(Path(__file__).with_name("fermion_refinement.py")))["pfaffian_minors"]
     skew = Matrix([[0, 1], [-1, 0]])
     mass = symbols("u", real=True)
+    half_mass = symbols("v", positive=True)
     for tangent, index in ((Rational(1, 3), 0), (Rational(3, 4), 2),
                            (Rational(1, 2), 6), (Rational(0), 0), (Rational(0), 2)):
         # One conjugate pair on the GW circle with quaternionic multiplicity.
@@ -155,6 +156,14 @@ def check_saturated_determinant():
         positive = [j for j in range(size) if chirality[j, j] == 1]
         negative = [j for j in range(size) if chirality[j, j] == -1]
         block = squared.extract(positive, positive) / 4
+        massive = half_mass*eye(size) + (1-half_mass)*dirac/2
+        scaled_square = half_mass**2*eye(size) + (1-half_mass**2)*squared/4
+        assert (massive.H * massive - scaled_square).applyfunc(factor) == zeros(size)
+        mass_polynomial = Poly(minors(charge * massive)(tuple(range(size))) /
+                               minors(charge)(tuple(range(size))), half_mass)
+        assert mass_polynomial.eval(1) == 1
+        assert all(coefficient >= 0 and power % 2 == index//2 % 2
+                   for (power,), coefficient in mass_polynomial.terms())
         shift = Rational(1, 7)
         lifted = block + shift*eye(block.rows)
         correction = sqrt((block * lifted.inv()).det())
@@ -163,10 +172,16 @@ def check_saturated_determinant():
         assert block.rank() - squared.extract(negative, negative).rank() == index
         if index == 0:
             assert pfaffian.nth(0) == sqrt(block.det())
+            assert mass_polynomial.nth(0) == sqrt(block.det())
         elif index == 2:
             assert pfaffian.nth(0) == 0 and 2*pfaffian.nth(1) == sqrt(block.det())
+            # On the reflected partner the protected pair occupies positive chirality.
+            reflected_source = Poly(minors(charge * (dirac + mass*(eye(size)-projector)))(
+                tuple(range(size))) / normalization, mass)
+            assert reflected_source.nth(1) == 0
+            assert 2*mass_polynomial.nth(1) == 4*(pfaffian.nth(1) + reflected_source.nth(1))
         else:
-            assert block.det() > 0 and pfaffian.nth(1) == 0
+            assert block.det() > 0 and pfaffian.nth(1) == mass_polynomial.nth(1) == 0
 
 
 def check_rational_force():
@@ -186,6 +201,72 @@ def check_rational_force():
     assert simplify(energy.diff(direction).subs(direction, 0) - force) == 0
 
 
+def check_mass_endpoint_bounds():
+    for x, y in ((Rational(1, 4), Rational(1, 2)), (Rational(1, 10), Rational(1, 3)),
+                 (Rational(1, 256), Rational(1, 128))):
+        for degree in range(20):
+            constant = int(degree == 0)
+            intercept = (y*x**degree - x*y**degree) / (y-x)
+            assert 0 <= constant - intercept <= x*y
+            if degree >= 2:
+                powers = sum(y**(degree-2-h) * x**h for h in range(degree-1))
+                assert constant - intercept == x*y*powers
+            if degree == 2:
+                assert constant - intercept == x*y
+    # On the two-torus encode the unit center flux by a plaquette at (0,0).
+    # Moving it one step in either direction is precisely the boundary
+    # sign change of its common edge. Tensoring with the other plane
+    # implements the two-flux construction on a four-torus.
+    n = 3
+    for axis in (0, 1):
+        delta = (1-axis, axis)
+        seam_edge = (delta, 1-axis)
+
+        def edge(i, j, direction):
+            return int(((i % n, j % n), direction) == seam_edge)
+
+        for i, j in product(range(n), repeat=2):
+            curl = (edge(i, j, 0) + edge(i+1, j, 1)
+                    - edge(i, j+1, 0) - edge(i, j, 1)) % 2
+            assert curl == (int((i, j) == (0, 0)) ^ int((i, j) == delta))
+
+    # Enumerate all edge signs on a 2x2 torus. Exact plaquette signs
+    # and a translated flux coset have equal multiplicities.
+    sites = list(product(range(2), repeat=2))
+    edge_indices = {(site, axis): 2*j + axis for j, site in enumerate(sites) for axis in range(2)}
+    multiplicities = Counter()
+    for assignment in range(1 << len(edge_indices)):
+        curls = []
+        for i, j in sites:
+            edges = (((i, j), 0), (((i+1) % 2, j), 1),
+                     ((i, (j+1) % 2), 0), ((i, j), 1))
+            curls.append(sum((assignment >> edge_indices[e]) & 1 for e in edges) % 2)
+        multiplicities[tuple(curls)] += 1
+    odd = {(1-first, *rest): count for (first, *rest), count in multiplicities.items()}
+    assert not multiplicities.keys() & odd.keys()
+    assert len(odd) == len(multiplicities) == 8 and set(odd.values()) == set(multiplicities.values()) == {32}
+
+    shift = run_path(str(Path(__file__).with_name("center_axial_response.py")))["step"]
+    for n in (2, 3):
+        sites = list(product(range(n), repeat=4))
+        indices = {site: j for j, site in enumerate(sites)}
+        basis = {}
+        for site in sites:
+            for mu, nu in combinations(range(4), 2):
+                edges = ((site, mu), (shift(site, mu, n), nu),
+                         (shift(site, nu, n), mu), (site, nu))
+                row = 0
+                for start, axis in edges:
+                    row ^= 1 << (4*indices[start] + axis)
+                while row:
+                    pivot = row.bit_length()-1
+                    if pivot not in basis:
+                        basis[pivot] = row
+                        break
+                    row ^= basis[pivot]
+        assert len(basis) == 3*n**4 - 3
+
+
 if __name__ == "__main__":
     phases = check_holonomies_and_orbit_factor()
     check_twisted_laplacian(phases)
@@ -194,9 +275,11 @@ if __name__ == "__main__":
     check_action_defect()
     check_saturated_determinant()
     check_rational_force()
+    check_mass_endpoint_bounds()
     print("Four single-flux flat orbits, order-two stabilizer, Gaussian prefactor ratio 1.")
     print("Three seam Laplacians and the Fourier correction -4*N^4 passed over exact roots of unity.")
     print("All 24 coordinate orders, half-charge action 4*pi^2, and N^4*b^6=(2*pi)^6/N^8 passed.")
     print("Chiral determinants and Pfaffian minors agree at indices 0 and 2, including accidental kernels.")
     print("At index 6 the opposite-chirality determinant is positive and the one-bilinear coefficient vanishes.")
     print("The shifted determinant correction, its absolute bound, and the noncommuting rational force passed.")
+    print("Positive-mass polynomials, reflected chiral factor 1/4, quadratic endpoint bounds and flux-coset counts passed.")
