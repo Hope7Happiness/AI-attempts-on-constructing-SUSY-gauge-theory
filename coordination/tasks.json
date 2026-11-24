@@ -625,6 +625,41 @@
         "n1/research/wilson_bare_coupling_window/"
       ],
       "issue_number": 58
+    },
+    {
+      "id": "C13-wilson-local-gauge-marginal",
+      "title": "Construct a local positive gauge marginal on the Wilson low-mass window",
+      "milestone": "C13",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Approximate the full physical Wilson Pfaffian by a compact gauge action on the noncritical bare-mass interval and bound the normalized difference.",
+      "prerequisites": [
+        "Use the local box occupancy event, physical thermal transfer and oriented single-Majorana normalization."
+      ],
+      "deliverables": [
+        "Control the signed marginal, fixed source minors, spin dependence and odd thermal insertions in a common finite-range model."
+      ],
+      "acceptance": [
+        "Prove the comparison on the good set, bound the full absolute variation outside it and state the order of physical limits."
+      ],
+      "excluded_claims": [
+        "No interacting critical gluino trajectory, supercharge construction, pure gauge continuum identification or milestone closure."
+      ],
+      "depends_on": [
+        "wilson-bare-coupling-window"
+      ],
+      "source_commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+      "sources": [
+        {
+          "path": "n1/research/wilson_bare_coupling_window/README.md",
+          "ref": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_local_gauge_marginal/"
+      ],
+      "issue_number": 63
     }
   ]
 }
