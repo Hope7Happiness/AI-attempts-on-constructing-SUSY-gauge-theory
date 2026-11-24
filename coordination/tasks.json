@@ -446,6 +446,48 @@
         "coordination/reviews/"
       ],
       "issue_number": 18
+    },
+    {
+      "id": "A09-corners-positive-mass",
+      "title": "Positive-mass bounds on a single chiral insertion",
+      "milestone": "A09",
+      "route": "native_corners",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Derive finite-positive-mass bounds on a two-flux single bilinear normalized by the magnetic partition, including all topological sectors.",
+      "prerequisites": [
+        "Use the positive scalar site mass with the complete heat weight and the finite-volume magnetic normalization."
+      ],
+      "deliverables": [
+        "Prove the endpoint normalization for general site profiles and bound both endpoint coefficients by positive-mass partition functions.",
+        "Verify the massive Pfaffian polynomials, reflection normalization, spectral interval and secant bounds."
+      ],
+      "acceptance": [
+        "Use the full Haar integrals, specify the site mass and both background fluxes, and separately review the finite-cutoff proof."
+      ],
+      "excluded_claims": [
+        "An estimate of statistical variance and a numerical value of the renormalized condensate remain separate questions."
+      ],
+      "depends_on": [
+        "A09-corners-magnetic-box"
+      ],
+      "source_commit": "bf4cf112121a05d4585221991d1ac4bd06c479b4",
+      "sources": [
+        {
+          "path": "n1/twisted_small_volume.md",
+          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
+        },
+        {
+          "path": "n1/chiral_pair.md",
+          "ref": "bf4cf112121a05d4585221991d1ac4bd06c479b4"
+        }
+      ],
+      "file_scope": [
+        "n1/twisted_small_volume.md",
+        "n1/twisted_small_volume.py",
+        "coordination/reviews/"
+      ],
+      "issue_number": 20
     }
   ]
 }

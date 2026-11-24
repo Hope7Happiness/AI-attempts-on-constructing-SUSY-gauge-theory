@@ -151,3 +151,58 @@ $$
 $$
 
 The supremum is finite at fixed $N$. For every $\eta>0$, §2 supplies a strictly positive lower bound on the same unshifted numerator divided by $a$ of the form $c_{N,\eta}\exp[-(4\pi^2+C N^{-8}+\eta)/g^2]$. Consequently even the **uncorrected** shift $\delta=e^{-t/g^2}$ gives relative excess tending to zero at fixed sufficiently large $N$ whenever $t>C N^{-8}$. Choose $\eta<t-C N^{-8}$ and use $(1+\delta)^{3V}-1\le 3V\delta(1+\delta)^{3V-1}$. This comparison controls the displacement of the determinant in the source integral. A numerical evaluation of the ratio requires the off-flat Dirac and gapped heat factors. The physical condensate also requires the two-flux fluctuation prefactor and the renormalization of the bilinear.
+
+## 4. Recovering one local bilinear from positive masses
+
+Let $Z^{\rm site}_{N,\sigma}(m)$ use the physical scalar site mass $m>0$, at fixed bare coupling $g$, with **all** admissible links at the specified center flux $\sigma$ integrated. The fine insertion is $am B^\dagger B$ in cell units, as in the [constant site mass calculation](chiral_pair.md#7-two-original-site-masses-at-fixed-physical-separation). Put $x=(am/2)^2$. The two mass functions below have continuous endpoint values at $x=0$.
+
+$$
+ Z^{\rm site}_{N,\sigma_{12}}(2\sqrt{x}/a),\qquad
+ \frac{Z^{\rm site}_{N,\sigma_{12,34}}(2\sqrt{x}/a)}{\sqrt{x}} .
+$$
+
+Both are polynomials in $x$ with nonnegative coefficients. At $0<x\le1$ the full normalized squared site operator used in either integrand has spectrum in $[x,1]$, for every gauge field. For a real site profile $f_a$ with arithmetic mean $\bar f_a=V^{-1}\sum_{i\in\mathrm{sites}} f_a(i)$,
+
+$$
+ \frac{\left|\displaystyle\int_{\sigma_{12,34}}O_{-,a}(f)\right|}
+ {a\,Z_0(\sigma_{12};g)}
+ =
+ \frac{|\bar f_a|}{4}\,
+ \frac{\displaystyle\lim_{x\downarrow0}Z^{\rm site}_{N,\sigma_{12,34}}(2\sqrt{x}/a)/\sqrt{x}}
+ {\displaystyle\lim_{x\downarrow0}Z^{\rm site}_{N,\sigma_{12}}(2\sqrt{x}/a)} .
+$$
+
+**Determinant.** The [finite-rank mass identity](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino) gives the positive square root of the absolute complex determinant of $\sqrt{x}\mathbf1+(1-\sqrt{x})D/2$ times $\mathcal W(L)$. Its normalized squared operator is
+
+$$
+ \big[\sqrt{x}\mathbf1+(1-\sqrt{x})D/2\big]^\dagger
+ \big[\sqrt{x}\mathbf1+(1-\sqrt{x})D/2\big]
+ = x\mathbf1+(1-x)D^\dagger D/4 .
+$$
+
+For $k=n_-+n_+$ complex zero modes the determinant weight, divided by $\mathcal W(L)$, is
+
+$$
+ (\sqrt{x})^{k/2}
+ \prod_{\substack{0<s<2\\\mathrm{site\ singular\ quartets}}}
+ \left[\frac{s^2}{4}+x\left(1-\frac{s^2}{4}\right)\right].
+$$
+
+Here each quartet of a singular value $s$ enters once. The eigenvalue $2$ gives a factor one. At fixed $N$ the degree is bounded by the site dimension and at $x=1$ the product is one. In the one-flux background $k/2$ is even, while in the two-flux background it is odd, by the mod-four index and the quaternionic pairing. After extracting the common $\sqrt{x}$ in the latter case every coefficient at fixed links is nonnegative. Integration against $e^{-S_g/g^2}\mathcal W(L)\,\mathrm dH$ proves both polynomial claims and preserves their endpoint values. [Center flux and index](center_axial_response.md#1-the-bundle-obstruction-and-the-exact-sign)
+
+**Source normalization.** The one-flux constant coefficient is exactly $Z_0(\sigma_{12};g)$. The two-flux constant coefficient receives only $k=2$, hence $(n_-,n_+)=(2,0)$ or $(0,2)$. On $(2,0)$ its site factor is $\sqrt{\det K_+}$, twice the one-bilinear site coefficient divided by $a$ in §3. An orientation-reversing lattice reflection exchanges the two chiralities. It preserves the four-corner action and both mod-two fluxes. A reflected representative differs from the original by an edge-sign coboundary, whose change of variables preserves the heat weight, adjoint sources and Haar measure. Thus the other chirality contributes equally, yielding the factor $1/4$. The same coboundary argument with every lattice translation gives identical unnormalized one-bilinear coefficients at every site. Linearity in $f_a$ gives the displayed profile formula, including exact vanishing at zero mean. [Corner reflections](plaquette_rotations.md#2-an-exactly-invariant-four-corner-action) · [Source through kernels](https://arxiv.org/html/2611.05051v1#S2.SS3)
+
+**Finite-mass bounds.** Let $P$ denote either polynomial displayed at the start of this section. For $0<x<y\le1/2$,
+
+$$
+ 0\le P(0)-\frac{yP(x)-xP(y)}{y-x}
+ \le xy P(1),\qquad P(0)\le P(x).
+$$
+
+Indeed the secant expression evaluates the constant and linear monomials exactly at zero. For the monomial of degree $j\ge2$ the deficit is $xy\sum_{\substack{0\le h\le j-2\\\mathrm{divided\ difference\ powers}}}y^{j-2-h}x^h$, with $h$ enumerating the powers in the divided difference. The sum lies between zero and $(j-1)2^{2-j}\le1$. Summing with the nonnegative coefficients proves the inequalities. For $y=2x\le1/2$, the secant becomes $2P(x)-P(2x)$ and the deficit is bounded by $2x^2P(1)$. Clipping the lower bound at zero and taking the smaller upper bound gives an explicit interval for each endpoint. Divide the numerator lower bound by the denominator upper bound, and the numerator upper bound by the denominator lower bound when the latter is positive. At fixed cutoff it becomes positive for sufficiently small $x$ because the exact one-flux denominator is positive. Multiply both bounds by $|\bar f_a|/4$.
+
+At $x=1$ the site determinant equals one and each partition still includes its full gapped heat and gauge weights. Positive-mass RHMC can use the full squared operator with the inverse fourth root in the pseudofermion action. The resulting spectral interval is fixed before sampling, including all topological sectors. Ratios of partition functions across center backgrounds still require their relative free energies. The finite-mass error bound involves $P(1)$ in the same unnormalized sector and gives no cutoff-uniform relative variance.
+
+**A common positive reference.** There is an explicit ensemble in which these relative normalizations are sector frequencies. In the union of the two flux classes allow each fundamental face to lie within $\varepsilon/2$ of either center. Its unique nearest sign $\sigma_p(U)$ is closed by the cube identity. Keep configurations whose sign class is either $b_{12}=1$ alone or $b_{12}=b_{34}=1$. Use the signed-corner action evaluated with these actual signs and the density $e^{-S_g/g^2}\mathcal W(L)\,\mathrm dH$, normalized on the union. This is an auxiliary integration law for comparing the two fixed external sources. [Closure of plaquette signs](center_plaquettes.md) · [Change of edge lifts](center_axial_response.md)
+
+For any specified sign representative its domain is disjoint from those for the other representatives. The edge-sign group acts transitively on the representatives of a given class and preserves its integral. Each class contains $2^{3V-3}$ sign representatives. Indeed, over the field of two elements there are $4V$ edge coordinates, and the kernel of their curl has dimension $(V-1)+4$ from vertex differences and the four circle periods. Summing over representatives therefore multiplies both fixed-source integrals by the same factor. At mass $2/a$ their ratio is the ratio of the two class probabilities in this auxiliary law. For $0<x\le1$, multiply the appropriate class indicator by the field's determinant polynomial from this section, with the factor $1/\sqrt{x}$ in the two-flux class. Extend to $x=0$ by continuity. The expectation gives its $P(x)$ divided by $Z^{\rm site}_{N,\sigma_{12}}(2/a)+Z^{\rm site}_{N,\sigma_{12,34}}(2/a)$. Each such observable lies in $[0,1]$, since its fieldwise polynomial has nonnegative coefficients summing to one at $x=1$. All entries of the secant bounds can thus be measured in the same normalization. Along every continuous admissible trajectory each plaquette sign is fixed. Sampling the auxiliary class frequencies requires a move between components or a separate computation of their relative weights.
