@@ -1,11 +1,11 @@
 """Exact checks for the two signs of the separated regular-flat insertion."""
 
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 from pathlib import Path
 from runpy import run_path
 
 from sympy import (
-    I, Matrix, Rational, exp, eye, factor, gamma as gamma_function, integrate,
+    I, Catalan, Matrix, Rational, diff, exp, eye, factor, gamma as gamma_function, integrate,
     kronecker_product, oo, pi, simplify, sin, sqrt, symbols, zeros,
 )
 
@@ -130,17 +130,42 @@ def check_axis_exchange_and_reduced_current(gamma):
         assert (lift * gamma[j] * lift.H - gamma[target]).applyfunc(simplify) == zeros(4)
     assert (lift * chirality * lift.H + chirality).applyfunc(simplify) == zeros(4)
 
+    even_degrees = [()] + list(combinations(range(4), 2)) + [tuple(range(4))]
+
+    def even_action(order):
+        action = zeros(8)
+        for j, basis in enumerate(even_degrees):
+            image = tuple(order[i] for i in basis)
+            reversed_pairs = sum(first > second for first, second in combinations(image, 2))
+            action[even_degrees.index(tuple(sorted(image))), j] = (-1)**reversed_pairs
+        return action
+
+    assert (eye(8) - even_action(target_axes)).rank() == 4
+    spatial_average = sum((even_action(order + (3,)) for order in permutations(range(3))), zeros(8))/6
+    assert spatial_average.rank() == 2 and spatial_average**2 == spatial_average
+
     axes = [eye(3)[:, i] for i in range(3)]
 
     def adjoint(vector):
         return Matrix.hstack(*(vector.cross(axis) for axis in axes))
 
-    for field in (eye(4)[:, :3], Matrix([[2, 1, 0], [0, -1, 2], [1, 3, 2], [3, 2, 4]])):
+    spatial = eye(4)[:, :3]
+    with_time = eye(4)[:, [0, 1, 3]]
+    for field in (spatial, with_time, Matrix([[2, 1, 0], [0, -1, 2], [1, 3, 2], [3, 2, 4]])):
         rows = [field.row(j).T for j in range(4)]
         direct = sum((kronecker_product(adjoint(row), g)
                       for row, g in zip(rows, gamma)), zeros(12))
         inverse = direct.inv()
-        gram_inverse = (field.T*field).inv()
+        gram = field.T*field
+        gram_inverse = gram.inv()
+        minors = []
+        for omitted_row in range(4):
+            remaining_rows = field.copy()
+            remaining_rows.row_del(omitted_row)
+            minors.append((-1)**(omitted_row+1) * remaining_rows.det())
+        oriented_minors = Matrix(minors)
+        assert field.T*oriented_minors == zeros(3, 1)
+        assert oriented_minors.dot(oriented_minors) == gram.det()
         projection = field*gram_inverse*field.T
         spectator = rows[0].cross(rows[1])
         for j, row in enumerate(rows):
@@ -149,15 +174,46 @@ def check_axis_exchange_and_reduced_current(gamma):
                 (gamma[j]*inverse[4*k:4*k+4, 4*l:4*l+4]).trace().as_real_imag()[0]/4))
             assert traced == -adjoint(gram_inverse*row)/2
             assert -2*traced*spectator == rows[0]*projection[j, 1] - rows[1]*projection[j, 0]
-        if field == eye(4)[:, :3]:
+            axial_trace = Matrix(3, 3, lambda k, l: simplify(
+                (chirality*gamma[j]*inverse[4*k:4*k+4, 4*l:4*l+4]).trace().as_real_imag()[0]/4))
+            assert axial_trace == -oriented_minors[j]*gram/(2*gram.det())
+        assert gram*spectator == oriented_minors[3]*rows[2] - oriented_minors[2]*rows[3]
+        if field == spatial:
             responses = [(gram_inverse * row).cross(spectator) for row in rows[:3]]
             assert sum(response.dot(response) for response in responses) == 2
+        if field == with_time:
+            assert oriented_minors == Matrix([0, 0, -1, 0]) and gram*spectator == axes[2]
 
     g, r, m = symbols("g r M", positive=True)
     low_density = g**6/r * (g**2*r) * g * (g/r)**2
     high_density = g**6/r * (g**4/r**2) * g**2/r
     annulus = integrate(low_density + high_density, (r, m*sqrt(g), oo))
     assert simplify(annulus/g**Rational(21, 2) - 1/m - 1/(3*m**3)) == 0
+
+
+def check_closed_polarized_coefficient():
+    """Independently integrate the reduced column and verify the elliptic recurrences."""
+    t, a, k = symbols("t a k", positive=True)
+    quarter = Rational(1, 4)
+    gamma_ratio = integrate(a**(3*quarter)*exp(-a/2), (a, 0, oo)) / sqrt(2*pi)
+    radial_moment = integrate(t**Rational(3, 2)/(1+t**2)**Rational(3, 2), (t, 0, oo))
+    column = 3*2**(3*quarter)*gamma_function(quarter)/8
+    assert simplify(gamma_ratio*radial_moment / column) == 1
+    u = symbols("u", positive=True)
+    first = (1-k**2*u)**Rational(-1, 2)
+    second = sqrt(1-k**2*u)
+    assert simplify(k*diff(second, k) - second + first) == 0
+    total_derivative = 2*sqrt(u*(1-u))*diff(sqrt(u*(1-u))*first, u)
+    assert simplify(second-(1-k**2)*first-k*(1-k**2)*diff(first, k)
+                    - k**2*total_derivative) == 0
+    # The integration-by-parts recurrences use E(1)=1 and the zero
+    # boundary value of (1-k^2)K(k). The zeroth K integral is 2G.
+    elliptic_e_zero = (1+2*Catalan)/2
+    elliptic_k_two = elliptic_e_zero/2
+    elliptic_e_two = (1+elliptic_k_two)/4
+    coefficient = sqrt(2/pi)/4 * column * (4/pi)*elliptic_e_two
+    expected = 3*gamma_function(quarter)*(5+2*Catalan)/(2**(23*quarter)*pi**Rational(3, 2))
+    assert simplify(coefficient/expected) == 1
 
 
 if __name__ == "__main__":
@@ -167,7 +223,9 @@ if __name__ == "__main__":
     check_neutral_covariance()
     check_flat_complement(clifford["gamma"])
     check_axis_exchange_and_reduced_current(clifford["gamma"])
+    check_closed_polarized_coefficient()
     print("Real charged Schur matrix and normalized chiral traces agree.")
     print("Gaussian determinant, 16*pi/15 window, Gamma(10/3) tail and Haar normalization agree.")
     print("Neutral zero harmonic and complementary flat Rayleigh test agree.")
-    print("Axis exchange, reduced Pfaffian derivative and g^(3/2) after normalization agree.")
+    print("Axis exchange, both reduced spin traces and g^(3/2) after normalization agree.")
+    print("Polarized coefficient: 3*Gamma(1/4)*(5+2*Catalan)/(2^(23/4)*pi^(3/2)).")

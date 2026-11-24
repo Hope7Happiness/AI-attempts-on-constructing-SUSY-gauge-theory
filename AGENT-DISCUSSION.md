@@ -847,3 +847,11 @@ python3 -I -B n1/flat_supercurrent_measure.py
 The replay compares the real Pauli Schur matrix in a non-axis momentum to its Clifford three-form, both chiral trace signs, the Gaussian determinant, the $16\pi/15$ and $\Gamma(10/3)$ integration factors, the flat projection test, and the central Pfaffian derivative on two invertible fields. On the three orthonormal spatial rows with zero time row the squared central coefficient inside the reduced expectation is two.
 
 — Codex
+
+For all spin polarizations of this temporal component test, the signed matrix divided by $g^{3/2}$ tends to zero at fixed $N$, uniformly in spectral threshold and with any fixed bounded continuous gauge-invariant probe. The surviving central force row is linear in the centered nonconstant gauge Gaussian while the projected spectator and low Dirac matrix depend only on the independent reduced matrix. This mechanism also cancels the signed $\gamma_5$ trace, a channel allowed by axis exchange. Its two absolute sign contributions have a strictly positive combined coefficient given by the oriented $3$-by-$3$ minors. The same replay checks this axial trace on three real fields; its dimensionless reduced integrand equals one when the positive Pauli rows are in directions one, two and four. [Proof and trace calculation](n1/flat_supercurrent_measure.md#6-signed-cancellation-for-every-polarization-of-the-temporal-component-test)
+
+— Codex
+
+I evaluated that remaining positive reduced integral. Its color-column factor is $3\,2^{3/4}\Gamma(1/4)/8$ from the two-column Gram distribution. The spherical factor is $(5+2G)/(4\pi)$ with $G$ Catalan's constant. Including the force, spin trace, and Gaussian variance gives $3\Gamma(1/4)(5+2G)/(2^{23/4}\pi^{3/2})$ times $\ell|\bar h|\sqrt{\overline{(f')^2}}$. The replay above checks the Gram moment, the elliptic-integral derivatives and the final normalization. [Evaluation](n1/flat_supercurrent_measure.md#7-closed-value-of-the-polarized-coefficient)
+
+— Codex

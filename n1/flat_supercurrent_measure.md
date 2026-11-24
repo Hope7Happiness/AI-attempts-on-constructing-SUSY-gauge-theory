@@ -163,6 +163,21 @@ $$
 
 The equality holds also with any bounded gauge observable invariant under this exchange. Indeed the spin lift $L=\mathrm i\gamma_5\gamma((e_1-e_2)/\sqrt2)$ conjugates Clifford multiplication by this reflection, preserves the charge pairing and exchanges the two chiralities. The unshifted reconstructed Dirac operator, its singular spectral projection, the curvature two-form in the force and $\mathrm df$ transform covariantly. The specified component $F_{12}$ changes sign. The pairing after exchange of links is thus $-L\mathcal I_{<t}L^\dagger$. Product Haar, admissibility, the based-plaquette gauge action and the zero-theta Majorana weight are all invariant. The unnormalized coefficient through singular fields uses the original Pfaffian prescription. This proves the identity and equality of the integrals of the positive and negative parts of the real trace in absolute value. With the full Clifford-contracted spectator $2h\gamma(F)$ the pairing transforms by $+L\mathcal I_{<t}L^\dagger$, and it is its $\gamma_5$ trace that has exactly zero signed mean. [Permutation group and spin lift](supercurrent_channels.md#6-two-relevant-spinors-on-the-original-action-and-their-consistency-test) · [Two curvature rows with this spectator](separated_gluino_spectrum.md#4-moving-the-curvature-derivative-onto-the-physical-test)
 
+For temporal profiles, the remaining matrices can be identified explicitly. Both insertions commute with $\gamma_5$ after contraction since the force row and the inverse each exchange chirality and the spectator preserves it. The even Clifford basis consists of the identity, six coordinate bivectors and $\gamma_5$. With the component spectator, only the odd eigenspace of the exchange of axes one and two can survive the average. With the full Clifford spectator, every permutation of the three spatial axes acts by conjugation with positive overall sign. The respective allowed spin spaces are
+
+$$
+\begin{aligned}
+hF_{12}:\quad&
+\operatorname{span}_{\mathbb C}\{\gamma_5,\ \gamma^1\gamma^2,\
+       (\gamma^1-\gamma^2)\gamma^3,\ (\gamma^1-\gamma^2)\gamma^4\},\\
+2h\gamma(F):\quad&
+\operatorname{span}_{\mathbb C}\{\mathbf1,\
+       (\gamma^1+\gamma^2+\gamma^3)\gamma^4\}.
+\end{aligned}
+$$
+
+These bounds hold at every spectral threshold, also with a gauge probe invariant under the respective permutations. For the second line each spatial bivector has zero invariant coefficient under transposition of its axes. Permuting the axes identifies all three mixed space-time coefficients.
+
 If the profiles depend only on the first coordinate as in §§1–3, exchange axes three and four instead. This fixes $F_{12}$ and reverses $\gamma_5$. Thus $\langle\operatorname{tr}_S(\gamma_5\mathcal I_{<t})\rangle_{g,0}=0$ at all cutoffs for those profiles. Moreover the ordinary spin trace on the regular normal Gaussian has zero leading coefficient pointwise, since the trace of a Clifford vector times a three-form is zero. The absolute central-core bound and dominated convergence in §2 give, at each fixed $N$,
 
 $$
@@ -202,9 +217,9 @@ $$
 
 Each sign contributes half this value by §4. [Reduced Pfaffian and integral](zero_mode_quantum.md#1-the-pfaffian-and-the-partition-function) · [Krauth, Nicolai and Staudacher](https://arxiv.org/abs/hep-th/9803117)
 
-**Excluding the regular holonomies at this order.** Work first at fixed $N$. In the central slice of the partition proof, $r$ is the longest constant link log, $z$ the six coordinates perpendicular to its Cartan axis, $Y$ the mean-zero transverse fluctuation and $w=|z|+\|Y\|$. Compare to the commuting reference obtained by dropping $z,Y$. Its parallel color unit is $n$ and $P$ projects onto its four neutral constants. On the small chart the perturbation of its reconstructed connection is bounded by $C_N w$. The curvature has norm at most $C_N(r|z|+\|Y\|)$: its smooth dependence on constant logs has zero first derivative at the origin, it vanishes on the commuting reference, and $|z|\le\sqrt3r$. Variation in $Y$ adds the stated linear term.
+**Excluding the regular holonomies at this order.** Work first at fixed $N$. In the central slice of the partition proof, $r$ is the longest constant link log, $z$ the six coordinates perpendicular to its Cartan axis, $Y$ the mean-zero transverse fluctuation and $w=|z|+\|Y\|$. Compare to the commuting reference obtained by dropping $z,Y$. Its parallel color unit is $n$ and $P$ projects onto its four neutral constants. On the small chart the perturbation of its reconstructed connection is bounded by $C_N w$. The curvature norm is at most $C_N(r|z|+\|Y\|)$ because its first derivative in constant logs vanishes at the origin, the commuting reference has zero curvature, and $|z|\le\sqrt3r$. Variation in $Y$ adds the stated linear term.
 
-For the physical column $v=hF_{12}$ one has $\|Pv\|\le C_N w^2$. In fact, in the common real bundle let $A$ be the potential change. The linear curvature $\mathrm d_{\rm ref}A$ paired with the parallel $n$ and $h(x^4)\,\mathrm dx^1\wedge\mathrm dx^2$ integrates to zero by covariant integration by parts; differentiating $h$ in directions one or two gives zero. Only the quadratic bracket of $A$ remains. If $w<c_N'r$, the flat charged complement gap is at least $c_N r$. The low spectral quartet projector differs from $P$ by at most $C_N w/r$ by the resolvent contour for the self-adjoint $\mathrm i\not D_f$. Thus its projected spectator has norm at most $C_N(w^2+(w/r)\|F\|_2)$, and the remaining inverse is bounded by $C_N/r$. A cutoff can retain or drop the entire lowest quartet.
+For the physical column $v=hF_{12}$ one has $\|Pv\|\le C_N w^2$. In fact, in the common real bundle let $A$ be the potential change. The linear curvature $\mathrm d_{\rm ref}A$ paired with the parallel $n$ and $h(x^4)\,\mathrm dx^1\wedge\mathrm dx^2$ integrates to zero by covariant integration by parts since the derivatives of $h$ along axes one and two vanish. Only the quadratic bracket of $A$ remains. If $w<c_N'r$, the flat charged complement gap is at least $c_N r$. The low spectral quartet projector differs from $P$ by at most $C_N w/r$ by the resolvent contour for the self-adjoint $\mathrm i\not D_f$. Thus its projected spectator has norm at most $C_N(w^2+(w/r)\|F\|_2)$, and the remaining inverse is bounded by $C_N/r$. A cutoff can retain or drop the entire lowest quartet.
 
 Let $d=9(N^4-1)$. In the annulus $M\sqrt g\le r\le r_0$ with $M\ge1$, the Gaussian majorant integrates $Y$ at width $g$ and $z$ at width $g/r$, yielding volume at most $C_Ng^{d+6}\,\mathrm dr/r$ after integrating their scaled polynomial moments. In those moments $w$ costs $C_Ng/r$, $\|F\|_2$ costs $C_Ng$, $\mathcal W/s$ costs $C_Ng^2r$ and $\mathcal W$ costs $C_Ng^4/r^2$, with $s$ the least cell singular value. These follow from the bounds $\mathcal W/s\le C_N(r+w)^3w^2$ and $\mathcal W\le C_N(r+w)^2w^4$. On $w<c_N'r$ the low weighted pairing therefore costs $C_Ng^5/r$ and the complementary pairing costs $C_Ng^6/r^3$, before the volume factor. On $w\ge c_N'r$ insert $\mathbf1_{w\ge c_N'r}\le w/(c_N'r)$ into the full $\mathcal W\|F\|_2^2/s$ bound, also giving $C_Ng^5/r$. The resulting unnormalized annulus contribution is at most
 
@@ -216,10 +231,91 @@ $$
 
 On compact regular flat patches away from these charts the perturbation size is the normal radius. Denote it by $u$ here. The low spectator is bounded by $C_N u^2$, the force row by $C_N u$, $\mathcal W/s$ by $C_N u^2$, and the complementary inverse by $C_N$. The regular contribution is at most $C_N g^{d+11}$ using the $d+6$ normal coordinates. Away from flat neighborhoods the suppression is exponential at fixed $N$. These bounds apply to the full matrix in norm, uniformly in its spectral cutoff. [Central chart, Gaussian majorants and partition normalization](weak_coupling_measure.md#2-integration-along-the-nearly-commuting-directions)
 
-**The central integral.** Rescale the constant link logs to $\sqrt g\,X/N$ and the transverse nonconstant links to $gY$. The partition proof gives the product of the stated reduced $X$ law and the centered transverse Gaussian in $Y$. On bounded sets the rescaled curvature is the sum of its constant commutators and its linearized nonconstant curl. The reduced Dirac matrix is $d(X)=\gamma^\mu\operatorname{ad}X_\mu$; on the twelve constants the inverse in physical units, multiplied by $\sqrt g$, tends to $\ell d(X)^{-1}$ at rank-three $X$. The complementary modes stay bounded at fixed $N$. The singular $X$ have Lebesgue measure zero. The bounded-$X$ rescaling and the Gaussian in $Y$ admit domination: $\mathcal W/s\le C_N(r+\|Y_{\rm original}\|)^5$, and the curvature is bounded as in the annular proof. Divide by the partition of order $g^{d+9}$ and then send $M$ to infinity in the annular bound. This justifies the fixed-$N$ leading absolute coefficient. [Pointwise reconstructed constant curvature](constant_quartic.md#1-craigs-connection-to-second-order) · [All-link normalization](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient)
+**The central integral.** Rescale the constant link logs to $\sqrt g\,X/N$ and the transverse nonconstant links to $gY$. The partition proof gives the product of the stated reduced $X$ law and the centered transverse Gaussian in $Y$. On bounded sets the rescaled curvature is the sum of its constant commutators and its linearized nonconstant curl. The reduced Dirac matrix is $d(X)=\gamma^\mu\operatorname{ad}X_\mu$. On the twelve constants the inverse in physical units, multiplied by $\sqrt g$, tends to $\ell d(X)^{-1}$ at rank-three $X$. The complementary modes stay bounded at fixed $N$. The singular $X$ have Lebesgue measure zero. The bound $\mathcal W/s\le C_N(r+\|Y_{\rm original}\|)^5$ and the curvature estimate of the annular proof give a Gaussian majorant in rescaled $Y$ for bounded $X$. Divide by the partition of order $g^{d+9}$ and then send $M$ to infinity in the annular bound. This justifies the fixed-$N$ leading absolute coefficient. [Pointwise reconstructed constant curvature](constant_quartic.md#1-craigs-connection-to-second-order) · [All-link normalization](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient)
 
-After division by $g$, the projected spectator is exactly $\bar h[X_1,X_2]$ at this order: the normalized physical constant supplies $\ell^{-2}$, the physical constant curvature supplies $\ell^{-2}[X_1,X_2]$, and the nonconstant $12$ curl integrates to zero against $h(x^4)$. The constant commutator in the force row integrates to zero against $f'$. This leaves the three projected nonconstant $F_{4j}$ with multiplier $f'$ for each Pauli color. Their limiting covariance is the identity in spatial and color components times $\overline{(f')^2}$ by the neutral Fourier calculation of §2, now in all three colors. They are independent of $X$.
+After division by $g$, the projected spectator is exactly $\bar h[X_1,X_2]$ at this order since the normalized physical constant supplies $\ell^{-2}$, the physical constant curvature supplies $\ell^{-2}[X_1,X_2]$, and the nonconstant $12$ curl integrates to zero against $h(x^4)$. The constant commutator in the force row integrates to zero against $f'$. This leaves the three projected nonconstant $F_{4j}$ with multiplier $f'$ for each Pauli color. Their limiting covariance is the identity in spatial and color components times $\overline{(f')^2}$ by the neutral Fourier calculation of §2, now in all three colors. They are independent of $X$.
 
 For every full-rank $X$, the matrix on real colors $\frac14\operatorname{Re}\operatorname{tr}_S[\gamma^j d(X)^{-1}]$ is real skew by anti-Hermiticity and cyclicity of spin trace. To determine it differentiate $\log\operatorname{Pf}(C d(X))=\log[4\det(X^T X)]$ in a real row direction $\delta X_j$, with the fixed orientation. The derivative is $2((X^T X)^{-1}X_j,\delta X_j)$ in the Pauli metric. On the Dirac side it is one half the full trace of $d(X)^{-1}\gamma^j\operatorname{ad}(\delta X_j)$. For any color vectors $v,w$, $\operatorname{tr}_{\rm ad}[(\operatorname{ad}v)(\operatorname{ad}w)]=-2(v,w)$. Hence the real skew matrix just defined is $-\frac12\operatorname{ad}[(X^T X)^{-1}X_j]$. Contraction with the spectator, the signed force row, and the fundamental prefactor $1/2$ gives the displayed Gaussian absolute mean.
 
-The vector triple product in that mean equals $X_1[X(X^T X)^{-1}X^T]_{j2}-X_2[X(X^T X)^{-1}X^T]_{j1}$. The bracketed matrix is an orthogonal projection, so the square root is bounded by $\sqrt3(|X_1|+|X_2|)$. Its first moment exists: in the reduced integral the largest row $r$ and six perpendicular components $z$ give volume $Cr^5\,\mathrm dr\,\mathrm d^6z$, determinant at most $C r^2|z|^4$ by the color Gram matrix, and exponential at most $e^{-cr^2|z|^2}$. The radial tail after integrating $z$ is bounded by $C r^{-3}\,\mathrm dr$. This same majorant controls the finite-$N$ Gaussian coefficients since their covariance stays bounded. At $X_1,X_2,X_3$ the three orthonormal Pauli vectors and $X_4=0$ the square root is $\sqrt2$. A neighborhood has positive reduced probability. This gives strict positivity and justifies the outer limit.
+The vector triple product in that mean equals $X_1[X(X^T X)^{-1}X^T]_{j2}-X_2[X(X^T X)^{-1}X^T]_{j1}$. The bracketed matrix is an orthogonal projection, so the square root is bounded by $\sqrt3(|X_1|+|X_2|)$. To bound its first moment in the reduced integral, the largest row $r$ and six perpendicular components $z$ give volume $Cr^5\,\mathrm dr\,\mathrm d^6z$, determinant at most $C r^2|z|^4$ by the color Gram matrix, and exponential at most $e^{-cr^2|z|^2}$. The radial tail after integrating $z$ is bounded by $C r^{-3}\,\mathrm dr$. This same majorant controls the finite-$N$ Gaussian coefficients since their covariance stays bounded. At $X_1,X_2,X_3$ the three orthonormal Pauli vectors and $X_4=0$ the square root is $\sqrt2$. A neighborhood has positive reduced probability. This gives strict positivity and justifies the outer limit.
+
+## 6. Signed cancellation for every polarization of the temporal component test
+
+Keep the temporal profiles and the $hF_{12}$ component spectator of §5. For every fixed $N$ and fixed bounded continuous gauge-invariant observable $O$ on the links, the original massless gauge integral satisfies the full spin-matrix identity
+
+$$
+\lim_{g\downarrow0}g^{-3/2}\sup_{0<t\le\infty}
+  \left\|\left\langle O\,\mathcal I_{<t}(f,h)\right\rangle_{g,0}\right\|=0 .
+$$
+
+Indeed the annular and regular estimates of §5 bound the full matrix uniformly in $t$. In the central rescaling take a subsequence on which $t/\sqrt g$ tends to $T\in[0,\infty]$. The low inverse is now $d(X)^{-1}\mathbf1_{(0,T)}(|d(X)|)$ in the coefficient there. At finite positive $T$ the polynomial $\det(d(X)^\dagger d(X)-T^2\mathbf1)$ is nonzero at $X=0$, so its zero set has zero reduced measure. At $T=0$ or $\infty$ the limit follows at every full-rank $X$. The column depends only on $X$. The force row is linear in the centered Gaussian $Y$ and its constant commutator integrates to zero against $f'$. Also $O$ tends to its value at the central orbit. Integrating in $Y$ therefore kills the whole matrix at every $X$ where the limit is defined. The bounded-core domination and the $M^{-1}+M^{-3}$ tail in §5 apply to every subsequence. This gives the supremum, including tests $O$ which break the axis exchange of §4.
+
+The $\gamma_5$ trace of this component test is allowed by the exchange. Its mean absolute value still has a strictly positive coefficient:
+
+$$
+\begin{aligned}
+&\lim_{\substack{N\to\infty\\3\mid N}}\lim_{g\downarrow0}
+g^{-3/2}\left\langle\left|
+\tfrac14\operatorname{Re}\operatorname{tr}_S
+          (\gamma_5\mathcal I_{<\infty}(f,h))\right|\right\rangle_{g,0}\\
+&=\frac{\ell|\bar h|}{4}\sqrt{\frac{2\overline{(f')^2}}{\pi}}\,
+\mathbb E_{\rm red}\!\left[
+  \sqrt{1-n_4^2}\,|n_4 X_3-n_3 X_4|\right] .
+\end{aligned}
+$$
+
+Here $n$ is the oriented unit normal to the three color columns of the full-rank matrix $X$ in the Euclidean spacetime frame, in the orientation with $n=e_4$ for $X_1,X_2,X_3$ the positive Pauli frame and $X_4=0$. To derive the coefficient rotate the spacetime and color frames by proper rotations to make $X_1,X_2,X_3$ the positive diagonal rows of lengths $s_1,s_2,s_3$ and $X_4=0$. The freedom in the fourth spacetime direction permits both rotations to be proper. Write $\Gamma=\gamma^1\gamma^2\gamma^3=\gamma_5\gamma^4$. The inverse equation $d(X)\psi=(0,0,\eta)$ on the color rows gives
+
+$$
+\psi_1=(s_1/s_3)\gamma^3\gamma^1\psi_3,\qquad
+\psi_2=(s_2/s_3)\gamma^3\gamma^2\psi_3,\qquad
+\eta=-(2s_1s_2/s_3)\Gamma\psi_3 .
+$$
+
+Thus the third diagonal block is $s_3\Gamma/(2s_1s_2)$ and its off-diagonal blocks in that column are Clifford vectors. Cyclic permutation gives the other columns. Since $\Gamma^2=-1$, rotating back gives the real color matrix
+
+$$
+\tfrac14\operatorname{Re}\operatorname{tr}_S
+       [\gamma_5\gamma^j d(X)^{-1}]
+       =-\frac{n_j X^T X}{2\sqrt{\det(X^TX)}} .
+$$
+
+The $123$ and $124$ minors give
+$X^TX(X_1\times X_2)=\sqrt{\det(X^TX)}(n_4X_3-n_3X_4)$.
+The same independent spatial Gaussian force components as in §5 now give the stated absolute mean. The reduced integrand is bounded by $|X_3|+|X_4|$. It equals one at the positive Pauli rows $X_1,X_2,X_4$ with $X_3=0$, so its expectation is strictly positive. In this permitted channel the two signs cancel to order $g^{3/2}$ by integration over nonconstant gauge fluctuations.
+
+## 7. Closed value of the polarized coefficient
+
+With $G=-\int_0^{\pi/4}\log(\tan u)\,\mathrm du$ Catalan's constant and $\Gamma$ the Euler gamma function, the result of §6 is
+
+$$
+\boxed{\displaystyle
+\lim_{\substack{N\to\infty\\3\mid N}}\lim_{g\downarrow0}g^{-3/2}
+\left\langle\left|\tfrac14\operatorname{Re}\operatorname{tr}_{S}
+     (\gamma_5\mathcal I_{<\infty}(f,h))\right|\right\rangle_{g,0}
+=\frac{3\Gamma(1/4)(5+2G)}{2^{23/4}\pi^{3/2}}\,
+      \ell|\bar h|\sqrt{\overline{(f')^2}} .}
+$$
+
+**One reduced color column.** At full rank the distribution of $X$ is invariant under independent proper spacetime and color rotations. Conditional on its singular values, $n$ is uniform on the unit three-sphere. For any unit $w\in n^\perp$ the conditional mean of $|X^Tw|$ at this $n$ and these singular values equals the conditional mean of the length of the first color column. Indeed the coordinates of $w$ in the left singular frame on $n^\perp$ have uniform spherical direction in three dimensions, and the first color unit has that same distribution in the right singular frame. Either squared length is the sum of the three squared singular values weighted by the squared coordinates of that direction. Take $w$ along $n_4 e_3-n_3 e_4$, whose length is $\sqrt{n_3^2+n_4^2}$. Therefore the reduced expectation in §6 factors into the mean length of the first color column and the spherical mean of $\sqrt{1-n_4^2}\sqrt{n_3^2+n_4^2}$.
+
+For the first two color columns $u,v$ let $x=|u|^2$, $y=u\cdot v$, $z=|v|^2$ and $a=xz-y^2$. Integration of the third column gave the density $C a(x+z)^{-2}e^{-a/2}\,\mathrm dx\,\mathrm dy\,\mathrm dz$ in the reduced integral at unit coupling, with a common constant $C$. Substitute $z=(a+y^2)/x$ and integrate in $y$ using $\int_{\mathbb R}(x^2+a+y^2)^{-2}\,\mathrm dy=\pi/[2(x^2+a)^{3/2}]$. The joint $x,a$ density is now a constant times $a e^{-a/2}x(x^2+a)^{-3/2}\,\mathrm dx\,\mathrm da$ on the positive quadrant. With $x=\sqrt a\,t$, the additional factor for the column length $|u|=\sqrt x$ gives
+
+$$
+\mathbb E_{\rm red}|u|
+=2^{1/4}\frac{\Gamma(7/4)}{\Gamma(3/2)}
+    \frac{\Gamma(5/4)\Gamma(1/4)}{2\Gamma(3/2)}
+=\frac{3\,2^{3/4}}8\Gamma(1/4).
+$$
+
+Integration in $a$ gives the first ratio. The second factor equals $\int_0^\infty t^{3/2}(1+t^2)^{-3/2}\,\mathrm dt$ divided by $\int_0^\infty t(1+t^2)^{-3/2}\,\mathrm dt=1$. The last equality uses Euler reflection at $1/4$. [Three-column integration and Pfaffian normalization](zero_mode_quantum.md#1-the-pfaffian-and-the-partition-function)
+
+**The spherical mean.** For a uniform $n\in S^3$, $s=n_3^2+n_4^2$ is uniform on $[0,1]$, independently of the uniform angle in this coordinate plane. This follows by normalizing four independent real Gaussians whose two squared plane lengths are independent exponentials of the same rate. Write $E(k)=\int_0^{\pi/2}\sqrt{1-k^2\sin^2\theta}\,\mathrm d\theta$ and $K(k)=\int_0^{\pi/2}(1-k^2\sin^2\theta)^{-1/2}\,\mathrm d\theta$ for the complete elliptic integrals in the modulus convention. Put $k=\sqrt s$. The spherical mean is $(4/\pi)\int_0^1 k^2 E(k)\,\mathrm dk$.
+
+For $m\ge0$ let $I_m=\int_0^1 k^m K(k)\,\mathrm dk$, $J_m=\int_0^1 k^m E(k)\,\mathrm dk$. The modulus derivatives are $kE'=E-K$ and $k(1-k^2)K'=E-(1-k^2)K$. The first follows directly under the integral. In the second, equality after differentiation reduces to the vanishing integral of $\partial_\theta[\sin\theta\cos\theta/\sqrt{1-k^2\sin^2\theta}]$ at the two endpoints. Integrate the derivatives of $k^{m+1}E(k)$ and $k^{m+1}(1-k^2)K(k)$ to get
+
+$$
+(m+2)J_m-I_m=1,\qquad (m+2)I_{m+2}=m I_m+J_m .
+$$
+
+The upper endpoint uses $E(1)=1$ and $(1-k^2)K(k)\to0$, the latter already following from $K(k)\le\pi/(2\sqrt{1-k^2})$. Reversing the two positive integrals in $I_0$ gives $\int_0^{\pi/2}\theta/\sin\theta\,\mathrm d\theta=2G$ by integration by parts. Hence $J_0=(1+2G)/2$, $I_2=(1+2G)/4$, and $J_2=(5+2G)/16$. The spherical mean is $(5+2G)/(4\pi)$. Combining the column length, the spherical mean, and the neutral Gaussian prefactor in §6 gives the boxed coefficient.
