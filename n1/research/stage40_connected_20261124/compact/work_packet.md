@@ -11,35 +11,104 @@ GPT-6 Astra Pro, compact-complement agent.**
 - Prior reviewed input: the complete compact coercivity, positive cut identity,
   and nonlinear scalar relative normalization in `stage40_20261124/compact/`.
 
-## Frozen acceptance and first missing estimate
+## Frozen acceptance
 
 C12 requires a quantitative compact-complement estimate weighted by all
 needed fermionic source coefficients, spatial and scale accumulation in the
 same joint norm, and every rough/topological configuration. Marginal tails,
 a scalar normalization estimate, and a chart-only theorem do not meet it.
 
-The first missing expression is the connected difference of actual rough
-regions, normalized by the same full good integral. This packet will derive
-its spatial decay by using one common cut good exterior, rather than
-conditioning on an arbitrary rough exterior. The cut good measure is
-uniformly convex with the exact Haar density and full fine Pfaffian.
+The earlier pair bridge and the full fixed-real first-step construction
+remain in this packet as intermediate results. The current all-depth
+component uses the exact positive cut identity, complete coefficient
+envelopes, full Majorana forests, and the finite-collar Gaussian theorem.
+It does not condition on an arbitrary rough exterior.
 
-## Current mechanism
+## Current complete component statement
 
-For separated regions, every removed positive scalar atom belongs to one
-region. Restored good and bad insertions are bounded by their actual on-site
-integrals because those scalar atoms remain nonnegative. Their derivatives
-have explicit polynomial coupling losses. The desired four-partition
-determinant becomes a covariance on two independent copies of the common
-good measure. The quartic packet supplies its weighted covariance theorem.
+The new assembly is
+[uniform_interacting_compact_component.md](uniform_interacting_compact_component.md).
+It makes the positive selections in a noncircular order and gives a
+strictly positive, explicit coupling interval independent of depth and
+volume. On its concrete unintegrated mixed-input class,
+\[
+ \|W_{\rm full}-W_{\rm GOOD}\|_{\sigma/2}
+ \le\frac{4\sigma}{9}
+       \exp\left[-\frac{h r^2}{4\pi^2g^2}\right],
+             \qquad h=\frac{\alpha}{722\cdot13632}.
+\]
+The fixed positive angle \(r\), output support exponent \(\sigma/2\),
+coarse coefficient radius, and all source radii are chosen before the
+coupling. The norm includes the scalar coefficient, every retained and
+original-source degree, and all coarse Taylor and support coefficients.
 
-The complete fine Pfaffian does not factor between the regions. Its exact
-factorization error is the mixed derivative of the logarithm along two
-complete crossing-hopping interpolations. The original fine gap holds
-throughout, and both connecting inverses retain exponential spatial decay.
-The extraction packet is developing the full marked multi-region version.
+The input class contains the exact physical bare interaction zero and
+an explicitly verified later-reference curvature quadratic plus a
+small GOOD, finite-global remainder. The full Majorana integration
+keeps rare labels until the compact integration. Its complete covariance
+supports are joined before the bosonic forest. Strong rank charges
+remain attached only to their original cut matrices; long weak
+scalar factors use trace charges.
 
-After the pair estimate, the remaining work is the all-order connected tree
-bound, its complete source substitution, curved compensated cuts, and
-applicability to a declared global interacting input class. No score or
-acceptance statement is changed by this packet.
+The complete assembly has the accepting
+[independent component review](../quartic/uniform_component_independent_review.md).
+The frozen C12 criterion and its exact scale application are separately
+reviewed by the coordinating and extraction agents. This work packet
+makes no score change.
+
+## Exact scalar inputs
+
+- [positive_reference_localization.md](positive_reference_localization.md)
+  gives the actual finite-support positive gauge list and retains every
+  long tail and winding path.
+- [all_depth_relative_centering.md](all_depth_relative_centering.md)
+  gives the curved positive comparison and simultaneous strong cut gap.
+- [all_depth_stationary_mean.md](all_depth_stationary_mean.md)
+  constructs the mean of the full reference with complete connected
+  constant and Taylor coefficients.
+- [weak_energy_trace_and_fixed_angle.md](weak_energy_trace_and_fixed_angle.md)
+  proves the actual square-root path moment, adaptive weak trace charges,
+  and a fixed physical GOOD angle.
+- [all_depth_guarded_action_matching.md](all_depth_guarded_action_matching.md)
+  proves the exact identity with the nonstationary finite comparison,
+  all \(Q\) factors, and the fully centered tail. Its cutoff pays the
+  stationary value, the full linear derivative, and all mean supports.
+- [auxiliary_gaussian_extensions.md](auxiliary_gaussian_extensions.md)
+  makes the measurable auxiliary-domain extension explicit. It preserves
+  the original compact integral while making the principal-angle and
+  GOOD envelopes valid on the whole enlarged Gaussian space.
+
+The scalar inputs have the separately attributed
+[all-depth scalar review](all_depth_scalar_independent_review.md).
+The actual finite covariance core has the
+[compact-agent review](all_depth_gaussian_core_review.md);
+the weak trace estimate also has a separate quartic-agent review.
+
+## Spatial and scale interface
+
+For the physical logarithmic cutoff \(L(g)\), the original rough collar
+has at most \([2(L(g)+3)+1]^4\) cells per bad cell. Its graph degree,
+animal count, exact compact normalization, global interaction cost,
+complete source support, and strong cut determinant all appear in the
+assembly's equations (33)--(44). The explicit final coupling restriction
+pays them by the fixed-angle exponential. Roots in distant source or
+stationary supports are included.
+
+The exact global history bridge is
+[exact_tagged_history_and_scale_norm.md](../quartic/exact_tagged_history_and_scale_norm.md).
+Its global statement uses the existing C10 density norm and the actual
+correlated normalized kernel; its local statement uses the existing C11
+joint analytic norm. The same real region marks identify the underlying
+integral. A local logarithm is not assigned to an arbitrary rough coarse
+background. The coordinating agent is matching the displayed uniform
+component constants to that exact scale accounting and the frozen
+criterion.
+
+## Retained boundaries of scope
+
+The theorem neither proves that a generated physical output meets the
+next global interaction class nor constructs a tuned coupling/mass
+trajectory. Those are the separate C15 and C16 obligations. It does
+not assert a normalized continuum source limit or a supercharge algebra.
+No compact topology, coarse holonomy, field coordinate, source contact,
+or saturation coefficient has been removed.

@@ -111,13 +111,62 @@ are preserved. The parallel C07 proofs support the same already credited
 point, which is not counted twice. The integrated pre-C13 totals are
 25/26/36 under the unchanged frozen map.
 
-## Remaining work toward 40
+## Complete uniform complement and scale checkpoint
 
-C12 still requires the all-depth interacting complement assembly and exact
-scale compatibility. The all-depth positive reference, stationary map,
-strong Majorana envelopes, weak energy charges and fixed finite Gaussian
-core are being matched with their actual constants. The local analytic
-bound cannot be substituted for a global compact density bound. The scale
-argument must retain the full mixed-region/source history and its exact
-normalization. Later output-to-input membership and the critical trajectory
-remain the separately named C15 and C16 milestones.
+The C13 proof was published at
+`fd2e772273019d38b7fade7874e8a5e14ffa5e39`, and the independently audited
+38-point ledger at `896c00fb50ddde7e45f728f908442d6ac267d22f`.
+
+The [actual all-depth component](compact/uniform_interacting_compact_component.md)
+now matches the complete positive reference, its full stationary map,
+strong Majorana/source envelopes, weak trace reserves, fixed finite
+Gaussian core and explicit non-Gaussian input class. All nine primitive
+budgets meet one positive activity target. The full logarithmic collar,
+animal count, strong cut rank and finite global interaction cap are paid
+by the exact compact complement estimate. The opposite curvature quadratic
+is explicitly verified as an admitted input, with the actual bare Wilson
+input unchanged.
+
+Two [independent](compact/uniform_component_independent_review.md)
+[assembly reviews](quartic/uniform_component_independent_review.md) check
+the complete Majorana, overlap, compact/Haar and Gaussian pipeline. The
+[auxiliary-domain supplement](compact/auxiliary_gaussian_extensions.md)
+resolves the principal-coordinate versus enlarged-Gaussian domain issue
+without changing any physical configuration or coefficient. It also
+applies to the previously published analytic first-step identity.
+
+The [exact tagged-history theorem](quartic/exact_tagged_history_and_scale_norm.md)
+keeps the full true correlated reference and all previous source/history
+labels in the existing C10 global density norm. The same new-step marked
+integral has the local analytic bound on its chosen coarse chart. Complete
+region coefficients have a global contraction at unit tag radius, and
+the local complement bounds have an explicit geometric scale sum on the
+declared admitted-input domain. Neither a local chart bound nor a chosen
+tag weight is asserted to be a global rare-event probability.
+
+The [frozen C12 audit](extraction/c12_criterion_review.md) checks all three
+unchanged clauses against the actual component and its two independently
+reviewed history arguments. Its two-point ledger integration is made in
+a separate immutable commit after publication of this proof packet.
+
+The live issue was reread before publication. Its concurrent PR57 at
+`5f5bd5f34bd4e24cab1bda57b43380fcf8d8cfcf` supplies a valid pole for the
+normalized averaged kernel in moving staircase-relative coordinates.
+The [cross-packet comparison](compact/crosspacket_scope_review.md) checks
+that exact configuration against the actual frozen-base guard: every
+denominator variable remains fixed, the average stays zero, and the
+guarded kernel equals one. The independent rational program checks all
+81 complete paths at four full quaternion-basis arguments, all 160 forest
+edges and all 131 actual nonforest denominator variables. These finite
+checks support the exact comparison; they do not replace the analytic
+proof. The concurrent PR54 and PR57 work is preserved at its own scope.
+
+## Remaining construction obligations
+
+The component theorem applies to every actual current input satisfying
+the explicit hypotheses. Proving that a generated physical output
+satisfies the next input is C15. Selecting the coupled physical running
+parameters is C16; full induction and physical normalization have their
+own C17/C18 obligations. None is inferred from the complete C12/C13
+component results. The continuum hierarchy and supersymmetry charge
+algebra remain open.
