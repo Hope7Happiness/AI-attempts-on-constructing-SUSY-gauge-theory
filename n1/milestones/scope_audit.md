@@ -1,0 +1,217 @@
+# Scope and dependency audit of map 1.0.0
+
+**Assessment date: 24 November 2026.** The assessed main commit and the
+open proof commits are pinned in [the ledger](ledger.json). This document
+records why the current credit has its stated scope and how the separate
+routes can be compared. It is a review of repository arguments and their
+hypotheses, not external human refereeing or a formal proof certificate.
+
+## 1. The unit of completion
+
+A milestone is a specified mathematical conclusion. A scoped
+finite-regulator conclusion can be complete while the continuum theorem
+is open. A result whose stated conclusion depends on an unproved
+renormalized expansion or an uncontrolled limiting estimate remains
+partial. Finite symbolic checks can verify their identities; they cannot
+establish missing volume or cutoff uniformity.
+
+The score is calculated separately for each regulator. The maximum of
+those totals is the coherent headline. The union is only research
+coverage. Publishing this roadmap adds no scientific points.
+
+For the current strongest route, the 23 points consist of 10 finite
+definition points, one microscopic-locality point, seven ultraviolet
+preparatory points, and five current/classification/contact points.
+No interacting continuum or supercharge-operator milestone is complete.
+The detailed arithmetic is generated in [assessment.json](assessment.json).
+
+## 2. Main evidence and open proof contributions
+
+The native C03 determinant bound and C04 source-inclusive fine-integration
+bound use the open stage-25 contribution. The native C01, C02, C05, C06,
+and C08 closures use assessed main. The complex-chart improvement of
+C02 in the open contribution is useful supporting evidence but is not
+required for its credited real-background statement.
+
+Every credited Wilson item uses the open transfer/source contribution.
+The map does not represent those proofs as merged. The earlier PR4 free
+covariance audit is retained only with its restricted negative conclusion.
+The catalog labels every evidence link by its publication location.
+
+All referenced proof-file contents were retrieved at pinned commits and
+checked against their Git blob hashes. This establishes which text was
+reviewed; it does not establish the mathematical truth of every claim
+in that text. External interpolation, heat-kernel, index and
+reconstruction results remain explicit inputs of the cited notes.
+
+## 3. Separate applications to the four-corner measure
+
+The four-corner action is a separate physical measure. Its shared free
+Hessian does not identify its normalized correlations with those of the
+original action. The following applications use the same fermionic
+identity and separately verified bosonic hypotheses.
+
+The action comparison, coercivity and sector trial transfer are stated
+in [plaquette_rotations.md, section 2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md).
+They keep the new action's own expectations and normalization. Quantitative
+native source-mass estimates using those sector trials retain the
+asymptotic lattice sequence whose side length is divisible by three.
+
+### E01: the actual coordinate symmetry
+
+The four-corner action is invariant under signed coordinate permutations
+by reindexing its based corners. The native fermion reconstruction has
+the corresponding proper-rotation covariance, and its exact axial source
+law is unchanged. The local classification in
+[supercurrent_channels.md, sections 1–3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md)
+therefore applies to this regulator's stated operator basis.
+
+This earns only the classification point. It does not prove that the
+full fluctuating breaking insertion has a renormalized local expansion.
+The original action has fewer coordinate symmetries; its additional
+anisotropic classification remains partial.
+
+### E02: the separated bare-current identity
+
+The background-by-background Dirac and Bianchi calculation is unchanged.
+Its finite-volume integration uses the same gapped factor and finite
+source minors, a bounded nonnegative gauge weight, and a nonzero
+normalization. The corner action has those properties by its own
+coercivity and sector trial estimates. This proves the separated bare
+defect formula under the corner weight, without setting the defect to
+zero. See [supercurrent_channels.md, section 4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md).
+
+### E03: one contact coefficient and its vacuum subtraction
+
+The elementary coefficient follows from pointwise fermion algebra. Its
+vacuum diagonal subtraction additionally needs translations and a
+curvature-energy upper moment. The corner measure retains translations
+and has its own moment estimate from the transferred action bounds.
+The subtracted mean must be computed in the corner measure. This result
+does not normalize every composite supersymmetry transformation. See
+[supercurrent_channels.md, section 8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md).
+
+### E04: exact differentiation of the two-source functional
+
+The finite source minors, differentiation through zero modes, and the
+admissibility collar are unchanged. Haar integration by parts must use
+the derivative of the actual corner gauge action. In the explicit
+action-difference term, the original one-corner expression is replaced
+by the complete four-corner sum with its coefficient one eighth.
+No old force formula is copied unchanged. This closes the exact
+finite-functional identity, not the limiting remainder bound. See
+[supercurrent_link_variation.md, sections 1–2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_link_variation.md).
+
+### E05: local high-energy subtraction
+
+The fixed-field subtraction uses the same fine kernel, Dirac propagation,
+reconstruction and translations. Its normalized estimate can be applied
+with the corner action's transferred action moments and its own local
+subtraction coefficients. The complete low-energy term is retained.
+The optional further deletion on a rank-overflow event is unnecessary
+for this credit; no general high inverse moment is assumed. The selected
+inverse-second-moment argument, when used, requires the same separately
+transferred heat upper bound, coercivity and partition lower bound.
+See [supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md).
+
+Two separate scope reviews found no missing input in these applications.
+Their detailed hypothesis checks and excluded claims are included in the
+route entries of the catalog. No normalized continuum equivalence of
+the two actions has been proved or scored.
+
+## 4. The Wilson source interface
+
+The current Wilson proof uses ordinary Wilson gauge weight with positive
+gauge coupling parameter and hopping parameter strictly between zero
+and one sixth. Open-slab endpoint statements do not automatically extend
+the stronger source and Hamiltonian conclusions to the endpoint.
+
+Its physical prescription retains temporal holonomy and distinguishes
+the ordinary antiperiodic thermal trace from a periodic parity trace.
+Strict normalization is not inferred from a nonzero periodic supertrace.
+The finite-volume zero-temperature statement is kept separate from the
+subsequent spatial limit.
+
+The proved normalized source estimates concern words of gauge-invariant
+time-slice insertions with bounded continuous spatial-link coefficients
+and fixed Grassmann degree. They do not supply arbitrary colored
+insertions, inter-time line dressings, unbounded electric operators, or
+cutoff-uniform renormalized continuum source bounds. The exact insertion
+map includes the ordering contacts at coincident time; it is not a
+coincident-time algebra homomorphism.
+
+The transfer estimates give temporal smearing by absolutely summable
+integer-time coefficients: the bound is the absolute coefficient sum
+times the stated product of insertion bounds. This elementary
+consequence supplies the prelimit time-test norm in B03. It is not a
+claim of continuum time differentiability.
+
+See [the source-transfer theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md)
+and [the source-locality proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md).
+
+## 5. Boundaries between categories
+
+| Nearby obligations | Distinct conclusions |
+|---|---|
+| A04, B04, C04 | A04 defines every finite coefficient through zero modes. B04 gives its faithful physical time-insertion map and contacts. C04 bounds the source-inclusive fine-integration output in the declared local norm. |
+| B01, C02 | B01 is locality of the complete microscopic action/site operator. C02 is locality and trace-ideal control of the stabilized fine inverse, including the stated link variations. Neither is locality of the massless physical inverse. |
+| C05–C06, C15–C17 | The first pair supplies exact integration and composition identities. The later milestones require uniform quantitative output bounds that allow indefinite repetition. Exact composition alone earns no induction point. |
+| C17–C18, D01–D04 | C17–C18 establish uniform scale and normalized-source estimates. D01–D04 prove convergence and compatibility of the physical distributional hierarchy on one common limiting sequence. |
+| A06, C08, B08 | A06 removes an auxiliary regulator at fixed physical gauge spacing. C08 removes a temporary mass for fixed native source families with the stated constants. B08 constructs a renormalized massless physical parameter trajectory. |
+| B03, D08 | B03 supplies the prelimit time/source interface. D08 reconstructs the whole-space continuum physical theory after its Euclidean hypotheses hold. |
+| E03, E12–E13 | One bare spectator contact and its vacuum subtraction are not the renormalized collision rules for every observable and overlapping current product. |
+| D08, E14, F08 | D08 constructs translations in the physical state space. E14 identifies their normalized local stress tensor. F08 identifies the charge anticommutator with those same physical generators on a common domain. |
+| E11, F01–F10 | Local separated Ward identities do not establish charge limits, operator domains, adjoints, global algebra, or vacuum annihilation. |
+
+## 6. Continuum and vacuum logic
+
+The map permits a finite-volume continuum limit followed by physical
+volume removal, or a proved compatible volume-first/joint construction.
+D10 produces the full Euclidean-space hierarchy. Full continuous
+covariance and positivity belong to D06–D07 for that hierarchy.
+D11 retains the interaction witness, normalization and global SU(2)
+specification through the chosen limits. D08 then supplies the physical
+spacetime reconstruction. This order avoids invoking full spacetime
+symmetry on a finite torus.
+
+The interaction witness in D05 must distinguish the limiting theory
+from its appropriate Gaussian/Wick comparison. Nonzero connected
+correlations of composite observables can occur in a Gaussian theory
+and therefore do not suffice by themselves.
+
+F09 distinguishes the finite-energy vacuum sector from additional
+sectors with surface charges. F10 requires that the chosen vacuum belongs
+to the charge domains and is annihilated by them. Shifting the zero of
+energy does not prove that condition. None of these requirements forces
+a mass-gap, confinement, unique-vacuum or exact-condensate theorem into
+the requested construction target.
+
+## 7. Revision and verification boundary
+
+Before publication, the main branch advanced by two commits through
+[`a0807675f124c27be485c4fbb7f84976ba4956c5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a0807675f124c27be485c4fbb7f84976ba4956c5).
+The updated weak-coupling proof concerns the original measure at fixed
+lattice size. Its exact partition coefficient and signed Ward
+cancellation do not provide a uniform rate on the physical running
+trajectory. The scalar-inverse proof controls a different operator from
+the full gluino inverse; the physical spin-curvature endpoint and growing
+Ward curvature rows still require estimates. These notes are additional
+partial evidence for C, D and E. C11 and C18 are now partial on the
+original native route. No completed milestone or numerical score changes.
+All field modes and source coefficients remain obligations of the full
+construction.
+
+See [weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md)
+and [local_color_direction.md, sections 4–5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/local_color_direction.md).
+
+The readable overview, catalog, obstruction register and numerical
+assessment are generated from one ledger. The validator rejects an
+incorrect total, duplicate identifiers, missing closure evidence,
+invalid source pins and dependency cycles, and detects stale generated
+files. The proof reviews remain necessary because these bookkeeping
+checks cannot decide a nonperturbative mathematical theorem.
+
+The map is explicitly revisable under [workflow.md](workflow.md). A
+counterexample changes the route or its acceptance conditions and is
+preserved in history; it never becomes completion credit for the false
+statement.

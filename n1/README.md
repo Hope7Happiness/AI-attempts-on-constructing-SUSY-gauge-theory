@@ -1,5 +1,7 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
+**Construction roadmap:** [75 revisable milestones totaling 100 points](milestones/README.md). The [full catalog](milestones/catalog.md) records precise completion criteria, separate regulator routes, pinned evidence, remaining gaps, and next actions. Future construction work follows this map and its [revision procedure](milestones/workflow.md).
+
 At logarithmic bare coupling the original gauge integral of the event $\ell^2\lambda_0\le R$ is bounded above by $\exp(C_K N^4-c_KN^4\log N/(1+R)^2)$ for $0\le R\le\sqrt{\log N}$. Here $\lambda_0$ is the bottom of the reconstructed adjoint scalar covariant Laplacian. The bound includes the absolute two-curvature Ward pairing. Low periodic gluino spinors must compensate the resulting kinetic energy by spin curvature. [Moving holonomy loops and localized trial](local_color_direction.md#4-the-scalar-laplacian-of-the-physical-gluino-connection)
 
 At fixed cutoff the full massless partition coefficient at order $g^{9N^4}$ factors into the vacuum nonconstant determinants and the exact reduced matrix integral. In the separated signed Ward force the coefficient at order $g$ vanishes after integration over the charged fluctuations at each regular flat field. [Central and regular holonomies](weak_coupling_measure.md) · [Two-row cancellation](weak_coupling_measure.md#4-both-curvature-insertions-in-the-signed-supercurrent)

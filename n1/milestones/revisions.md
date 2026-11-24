@@ -1,0 +1,106 @@
+# Map revisions and assessment history
+
+## Version 1.0.0 — 24 November 2026
+
+This is the first atomic, route-specific milestone map. It has **75
+milestones totaling 100 points**. It was requested as a revisable guide
+for subsequent construction work, rather than as a new proof contribution.
+
+The six category budgets are:
+
+| Category | Milestones | Points |
+|---|---:|---:|
+| A — Complete finite-regulator definition | 9 | 10 |
+| B — Regulator and physical source interface | 10 | 10 |
+| C — Uniform ultraviolet construction | 18 | 25 |
+| D — Interacting continuum quantum theory | 12 | 20 |
+| E — Renormalized supersymmetry currents and contacts | 16 | 20 |
+| F — Supercharges, algebra, and vacuum | 10 | 15 |
+| Total | 75 | 100 |
+
+The weights allocate attention to proof obligations. They are not a
+measured distribution of future work time. In particular, a one-point
+positivity obstruction can decide whether many later obligations are
+reachable on a chosen route.
+
+### Assessed evidence
+
+Main was initially assessed at
+[`e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2),
+then updated through
+[`a0807675f124c27be485c4fbb7f84976ba4956c5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a0807675f124c27be485c4fbb7f84976ba4956c5)
+before publication. The two intervening commits strengthen partial
+weak-coupling and physical endpoint inputs; no full milestone closes.
+Original-native C11 and C18 change from open to partial, with zero score
+change. The existing credited proof notes are unchanged and retain their
+earlier immutable pins.
+The open transfer/source work was assessed at the exact commits recorded
+in [ledger.json](ledger.json). An earlier pinned free-covariance audit
+is included as an obstruction with its original limitations.
+
+| Scope | Native original | Native four-corner | Wilson–Majorana | Coherent headline |
+|---|---:|---:|---:|---:|
+| Assessed main only | 20 | 21 | 0 | 21 |
+| Main and reviewed open proof contributions | 22 | 23 | 15 | 23 |
+
+Cross-route research coverage is 29 points. It is a separate inventory,
+not a completion percentage for one theory. The exact machine-computed
+assessment is [assessment.json](assessment.json).
+
+### Relation to the earlier 25-point assessment
+
+The earlier assessment is preserved in
+[the stage-25 research note](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/story_and_roadmap.md).
+It used a coarser research-program rubric, combining contributions made
+on separate regulator routes. This version introduces explicit atomic
+acceptance criteria and requires a coherent route for the headline score.
+There is no valid numerical subtraction that interprets 25 becoming 23
+as two points of lost physics. Conversely, newer main results cannot be
+added to the old score without reassessing its obligations and scope.
+
+This map contribution adds **zero new scientific completion points**.
+Its output is the detailed allocation, evidence audit, work order,
+validation mechanism, and revision policy.
+
+### Decisions made during this assessment
+
+- The original native action and the four-corner action are separate
+  measures. The latter's stronger finite coordinate symmetry earns E01;
+  no normalized continuum equivalence is asserted.
+- C03 and C04 require the open native determinant/source proofs. They
+  account for the two-point difference between each native main-only
+  and branch-inclusive total.
+- The Wilson score concerns ordinary Wilson gauge weight and Wilson
+  Majorana fermions, with the parameter and source domains stated in
+  the catalog. The older Wilson-gauge/overlap obstruction is a different
+  problem.
+- Native B03–B07 allow controlled prelimit Euclidean source forms. A
+  positive finite-spacing native Hamiltonian is not compulsory; the
+  quantified reflection defect still needs proof.
+- D10 supplies a hierarchy on all Euclidean space before D06–D08 claim
+  full rotations, continuum reflection positivity, and spacetime
+  reconstruction. A controlled joint or volume-first limit is allowed.
+- D05 requires an interaction-sensitive witness. A nonzero connected
+  correlator of Gaussian composite fields alone does not qualify.
+- Existing infrared, contact, and spectral results are recorded as
+  partial inputs. No D or F milestone is complete.
+- Impossible generic inverse-moment estimates, Gaussian blocking
+  closure, and other known failures are kept in an unscored register.
+
+## Procedure for the next revision
+
+When an obligation is split, merged, replaced, or reweighted, append a
+section containing the old and new map versions, the affected identifiers,
+the mathematical reason, the old-to-new mapping, and the weight balance.
+Recompute every route. Separate changes due to new proofs from changes
+due to accounting or corrected evidence. Keep the total at 100.
+
+A failed attempted estimate belongs in the obstruction register. A better
+proof architecture can replace an obsolete estimate without pretending
+that the obsolete one was proved. A later route comparison can transfer
+only the observables and limiting regimes actually covered by its theorem.
+
+Keep the earlier ledger and generated assessment retrievable in Git
+history. Evidence updates that leave all acceptance criteria and weights
+unchanged may use a new assessment entry under the same map version;
+material changes to the obligations require a new version.

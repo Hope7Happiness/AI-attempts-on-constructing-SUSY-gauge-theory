@@ -1,0 +1,203 @@
+# Known obstructions and invalid shortcuts
+
+This register carries **zero completion points**. It records why certain proposed estimates or proof strategies must be changed before they become future work packets. Its statements keep the scope of their pinned evidence.
+
+Generated from [ledger.json](ledger.json); see [the full milestone catalog](catalog.md) for the replacement obligations.
+
+## G01
+
+**Do not require a uniform sixth moment of the raw massless propagator.**
+
+The current regulator has transverse quartet tails with a divergent sixth absolute moment at fixed sufficiently fine cutoff.
+
+Related milestones: [C10](catalog.md#c10), [C14](catalog.md#c14), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/gluino_kernel_tails.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_kernel_tails.md), sections 5,6 (assessed main; proof note)
+- [n1/flat_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/flat_gluino_spectrum.md) (assessed main; proof note)
+
+## G02
+
+**Do not close physical blocking within quadratic fermion actions.**
+
+Fine gauge fluctuations force a four-gluino coefficient; its conditional variance is nonzero and bounded by the stated positive multiples of the squared coupling.
+
+Related milestones: [C07](catalog.md#c07), [C10](catalog.md#c10), [C13](catalog.md#c13).
+
+Evidence:
+
+- [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 3,4 (assessed main; proof note)
+- [n1/projected_gluino_fluctuations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/projected_gluino_fluctuations.md) (assessed main; proof note)
+
+## G03
+
+**Do not identify the exact pushforward with the independently generated coarse native measure.**
+
+The pushed-forward density can be positive at coarse links where the independently generated massless coarse density has zero modes.
+
+Related milestones: [C05](catalog.md#c05), [C12](catalog.md#c12), [C15](catalog.md#c15).
+
+Evidence:
+
+- [n1/gauge_spacing.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_spacing.md), sections 3 (assessed main; proof note)
+
+## G04
+
+**Do not restrict the proof to smooth or static comparison backgrounds.**
+
+Such neighborhoods can carry exponentially small source-weighted mass in the actual fluctuating gauge law.
+
+Related milestones: [C12](catalog.md#c12), [C14](catalog.md#c14), [D01](catalog.md#d01), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/electric_curvature.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/electric_curvature.md) (assessed main; proof note)
+- [n1/supercurrent_source_integrals.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_source_integrals.md) (assessed main; proof note)
+
+## G05
+
+**Do not impose the original admissibility domain anew on every coarse edge product without accounting for the omitted image.**
+
+The exact coarse links range over the full image of the fine domain, and later site-density composition does not automatically reproduce the original small-curvature fine-gap hypotheses.
+
+Related milestones: [C06](catalog.md#c06), [C12](catalog.md#c12), [C15](catalog.md#c15).
+
+Evidence:
+
+- [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 1,5 (assessed main; proof note)
+- [n1/gauge_spacing.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_spacing.md) (assessed main; proof note)
+
+## G06
+
+**Do not interpret normalized analytic cell spectral traces approaching free values as an interacting continuum theorem.**
+
+Those traces have a different normalization and resolution from the infrared physical source criterion.
+
+Related milestones: [C14](catalog.md#c14), [D01](catalog.md#d01), [D05](catalog.md#d05).
+
+Evidence:
+
+- [n1/projected_gluino_fluctuations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/projected_gluino_fluctuations.md), sections 4 (assessed main; proof note)
+- [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md) (assessed main; proof note)
+
+## G07
+
+**Do not transfer the stabilized fine-operator gap to the physical massless Dirac operator.**
+
+The stabilizing average retains its compensating coarse fields and zero modes; the physical Dirac/site operators have protected or arbitrarily near-zero modes. Their infrared response requires its own criterion.
+
+Related milestones: [C01](catalog.md#c01), [C14](catalog.md#c14), [D01](catalog.md#d01).
+
+Evidence:
+
+- [n1/physical_dirac_resolvent.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_dirac_resolvent.md), sections 1–3 (assessed main; proof note)
+- [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 2,3 (assessed main; proof note)
+
+## G08
+
+**Do not infer physical native positivity from a positive bosonic action or from the Wilson route.**
+
+An earlier audit excludes a positive one-step-transfer spectral representation for the stated native free transverse covariance. Its scope is a free covariance test, not a gauge-invariant interacting no-go theorem and not an obstruction to a controlled positive continuum limit.
+
+Related milestones: [B02](catalog.md#b02), [B03](catalog.md#b03), [D07](catalog.md#d07).
+
+Evidence:
+
+- [n1/research/continuum_20261123/native_free_covariance_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1/n1/research/continuum_20261123/native_free_covariance_audit.md), sections 3–4 (open pull request #4; proof note)
+
+## G09
+
+**Do not identify a local quantum master-action germ with the normalized compact gauge measure.**
+
+The fixed-volume local construction has its own chosen density. Matching that density, its global field domain, and its renormalized physical source hierarchy to the compact theory is a separate unproved task.
+
+Related milestones: [B10](catalog.md#b10), [C15](catalog.md#c15), [E16](catalog.md#e16).
+
+Evidence:
+
+- [n1/finite_volume_quantum_bv.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/finite_volume_quantum_bv.md), sections full note (assessed main; proof note)
+
+## G10
+
+**Do not impose the four-corner symmetry group on the original action.**
+
+The original action has the smaller coordinate-permutation symmetry. Its relevant channels have only a conditional consistency exclusion, and its full dimension-nine-halves anisotropic basis remains open.
+
+Related milestones: [E01](catalog.md#e01), [E08](catalog.md#e08), [D06](catalog.md#d06).
+
+Evidence:
+
+- [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 1–3 (assessed main; proof note)
+- [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 3,6 (assessed main; proof note)
+
+## G11
+
+**Do not equate a relative collar estimate or a small rough-cell fraction with a vanishing physical current defect.**
+
+The collar estimate is relative to a spectral majorant that still needs physical source control. Small geometric volume of rough cells does not bound the mass of the low-energy wave functions on them. The full signed source-weighted force and all normalization factors are needed.
+
+Related milestones: [C14](catalog.md#c14), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/supercurrent_link_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_link_variation.md), sections 2–5 (assessed main; proof note)
+
+## G12
+
+**Do not certify interaction from a nonzero connected correlator of composite fields alone.**
+
+Composites of Gaussian fields can have nonzero connected cumulants. The witness must violate the appropriate complete Gaussian/Wick prediction for the stated field generators or use another justified interaction criterion. This is a logical acceptance-condition check, not a newly earned theorem.
+
+Related milestones: [D05](catalog.md#d05), [D11](catalog.md#d11).
+
+This is an acceptance-condition restriction; it receives no proof credit.
+
+## G13
+
+**Do not identify an external family-index response with the dynamical supercharge algebra.**
+
+The chiral boundary-phase family index and tested four-source topological response constrain global regulator data. They do not supply renormalized supercurrent collisions, charge domains, or charge anticommutators.
+
+Related milestones: [A09](catalog.md#a09), [E13](catalog.md#e13), [F08](catalog.md#f08), [F09](catalog.md#f09).
+
+Evidence:
+
+- [n1/physical_dirac_resolvent.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_dirac_resolvent.md), sections 4–7 (assessed main; proof note)
+
+## G14
+
+**Do not sum an inverse-logarithmic cell-scale comparison as if it were a convergent physical-scale construction.**
+
+The normalized analytic cell-trace comparison is bounded by the sum of the squared bare couplings. Under the stated logarithmic trajectory its available bound is not summable over geometric scale changes. A stronger physical-source comparison is still required.
+
+Related milestones: [C17](catalog.md#c17), [D01](catalog.md#d01), [D02](catalog.md#d02).
+
+Evidence:
+
+- [n1/projected_gluino_fluctuations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/projected_gluino_fluctuations.md), sections 4 (assessed main; proof note)
+
+## G15
+
+**Do not assume a single prescribed local box opens the physical gap for every exterior field.**
+
+A remote magnetic packet leaves an untouched low-mode trial vector, and the obstructing fields have positive probability in the original massless measure. The available local-resampling estimate is conditional on a success-probability or clipped-minor-ratio threshold; it does not prove that this event carries most of the physical source weight. An adaptive multi-box mechanism or a direct complementary-event estimate is needed.
+
+Related milestones: [C14](catalog.md#c14), [D01](catalog.md#d01), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 3–6 (assessed main; proof note)
+
+## G16
+
+**Do not replace the full physical gluino endpoint by the scalar inverse or by a fixed-cutoff weak-coupling limit.**
+
+The new scalar inverse bound does not control the endpoint spin-curvature inverse. Bounds for unit test rows leave the actual growing curvature-source rows unresolved. The signed Ward cancellation is at fixed lattice size and has no proved cutoff-uniform rate along the physical running trajectory. Its narrow flat tubes dominate the fixed-size weak-coupling limit but have vanishing weight on the physical logarithmic trajectory. The quadratic flat-background inversion symmetry does not repair the nonlinear original action. The full source functional and all field modes must remain in the construction.
+
+Related milestones: [C14](catalog.md#c14), [C18](catalog.md#c18), [D01](catalog.md#d01), [E07](catalog.md#e07), [E11](catalog.md#e11).
+
+Evidence:
+
+- [n1/local_color_direction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/local_color_direction.md), sections 4–5 (assessed main; proof note) — Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled.
+- [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
