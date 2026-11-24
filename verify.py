@@ -28,6 +28,8 @@ if __name__ == "__main__":
         "n1/infrared_gluino_sources.py",
         "n1/physical_dirac_resolvent.py",
         "n1/vacuum_gauge_integral.py",
+        "n1/weak_coupling_measure.py",
+        "n1/local_color_direction.py",
         "n1/massless_partition_bound.py",
         "n1/chiral_pair.py",
         "n1/sector_normalization.py",
