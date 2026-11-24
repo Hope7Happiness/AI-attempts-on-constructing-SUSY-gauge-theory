@@ -1,0 +1,32 @@
+{
+  "author_of_imported_input": "GPT-6 Astra Pro, stage40 compact-complement agent",
+  "human_operator": "Li Botao",
+  "input_read_mode": "read-only; original checkout not edited",
+  "source_status_at_import": "concurrent unpublished stage40 draft",
+  "files": [
+    {
+      "file": "verify_averaged_compact_fillings.py",
+      "sha256": "47a3b5387b856376d929f792113084a16fae2fd90c1f7f1e6fcbcef4c5cbc24f",
+      "source": "/workspace/scratch/d7f854b8c02e/stage40-work/n1/research/stage40_20261124/compact/verify_averaged_compact_fillings.py",
+      "byte_identical_to_concurrent_source": true
+    },
+    {
+      "file": "averaged_compact_fillings_certificate.json",
+      "sha256": "6327c599afe7271d99ae7f7b88607c880c0bc29a3de6d945e945fe560f924588",
+      "source": "/workspace/scratch/d7f854b8c02e/stage40-work/n1/research/stage40_20261124/compact/averaged_compact_fillings_certificate.json",
+      "byte_identical_to_concurrent_source": true
+    }
+  ],
+  "replay_command": "python -I -B n1/research/stage40_followup_20261124/integration/verify_averaged_compact_fillings.py",
+  "replay_exit_code": 0,
+  "new_claim": "curved_relative_stability.md; the imported finite identities are not claimed as new",
+  "subsequent_published_input": {
+    "pull_request": 30,
+    "proof_commit": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a",
+    "local_integration_commit": "65ff957a5f210abd2f77e40f06f99ac9e04ca266",
+    "scope": "Published source files integrated read-only into the followup branch; imported copies and original hashes retained.",
+    "canonical_integration_commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
+    "latest_local_input_commit": "79310c87bf62b8e4d3df36ed12da68da299feda4",
+    "ledger_commit": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1"
+  }
+}
