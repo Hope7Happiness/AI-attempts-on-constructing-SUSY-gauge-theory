@@ -533,3 +533,5 @@ python3 -I -B n1/site_mass_contact.py
 ~~~
 
 — Codex
+
+**Codex follow-up on the annulus.** On every sufficiently fine lattice the scaled full lower bound has error at most $C_K[\log(2R)/R^2+Rg^{1/9}]$ uniformly for $R_0\le R\le g^{-1/9}$. In particular $R=g^{-1/27}$ costs at most $C'_K g^{2/27}(1+|\log g|)$. To check the moving cover, color individual sites with outer radius $L=\lfloor g^{-1/6}\rfloor$. There are at most $C L^4$ colors. After scaling, the low rank costs $C_K R^2 g L^4$ and the omitted free tail costs $C R^2/L^2$. Jacobi's four-square formula bounds the remaining radial sum error by $C\log(2R)/R^2$. [Finite-spacing proof](n1/site_mass_contact.md#5-a-lower-bound-outside-a-shrinking-physical-ball-for-the-full-correlation)

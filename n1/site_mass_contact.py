@@ -1,6 +1,7 @@
 """Exact checks for the two-site Majorana mass correlation and its short-distance bound."""
 
 from itertools import product
+from math import isqrt
 from pathlib import Path
 from random import Random
 from runpy import run_path
@@ -130,6 +131,28 @@ def check_free_green_coefficient():
     assert tail == 3/(4*pi**2)
 
 
+def check_four_square_shells():
+    upper = 160
+    axis = range(-isqrt(upper), isqrt(upper)+1)
+    planar = [0] * (upper+1)
+    for x, y in product(axis, repeat=2):
+        squared = x*x + y*y
+        if squared <= upper:
+            planar[squared] += 1
+    shells = [0] * (upper+1)
+    for m in range(1, upper+1):
+        shells[m] = sum(planar[j]*planar[m-j] for j in range(m+1))
+        assert shells[m] == 8*sum(d for d in range(1, m+1) if m % d == 0 and d % 4)
+    # Partial summation excludes the boundary shell at the lower endpoint.
+    lower = 36
+    cumulative = [sum(shells[:m+1]) for m in range(upper+1)]
+    by_shells = sum(Rational(shells[m], m**3) for m in range(lower+1, upper+1))
+    by_parts = Rational(cumulative[upper], upper**3) - Rational(cumulative[lower], lower**3)
+    by_parts += sum(cumulative[m]*(Rational(1, m**3)-Rational(1, (m+1)**3))
+                    for m in range(lower, upper))
+    assert by_shells == by_parts
+
+
 def check_periodic_annular_cover():
     # Enumerate the covering step on a circle. The unequal last interval
     # and the periodic seam exercise both boundaries of the distance test.
@@ -202,10 +225,12 @@ if __name__ == '__main__':
     check_lift_and_rank_loss()
     check_ordered_tree_strip()
     check_free_green_coefficient()
+    check_four_square_shells()
     check_periodic_annular_cover()
     check_four_dimensional_cover()
     print('Majorana half-traces 4 and 85, noncommuting profile interference and both lift identities checked.')
     print('Ordered-tree link strip equals the exact product of one conjugated plaquette per crossed step.')
     print('Unit Dirac flux, harmonic Hessian trace, point coefficient 3/(4*pi^4) and tail 3/(4*pi^2) checked.')
+    print('Jacobi counts on 160 four-square shells and strict-endpoint partial summation checked.')
     print('Colored products on 151 periodic sites cover the annulus and exclude every pair within six cells.')
     print('Four-dimensional collars checked on every displacement through six cells from each box source.')
