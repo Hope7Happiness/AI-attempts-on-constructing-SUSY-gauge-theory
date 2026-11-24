@@ -1,0 +1,115 @@
+{
+  "scope": "Exact six staple signs and all actual averaged paths; probability inequality is proved separately",
+  "passed": true,
+  "fine_periods": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "retained_coarse_links": "all identity",
+  "integrated_links_per_coarse_cell": 244,
+  "distinguished_link": {
+    "initial_vertex": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "direction": 0
+  },
+  "negative_exterior_links": [
+    {
+      "initial_vertex": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direction": 1
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direction": 2
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "direction": 0
+    }
+  ],
+  "conditional_staple_signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "actual_averaging_paths_checked": 5184,
+  "target_path_occurrences": 3,
+  "affected_coarse_edges": [
+    {
+      "initial_vertex": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "direction": 0,
+      "target_path_occurrences": 2
+    },
+    {
+      "initial_vertex": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "direction": 0,
+      "target_path_occurrences": 1
+    }
+  ],
+  "minimum_scalar_path_mean_at_target_plus_identity": "65/81",
+  "minimum_scalar_path_mean_at_target_minus_identity": "61/81",
+  "uniform_kernel_log_ratio_coefficient_over_g_squared": "16/27",
+  "minimum_exponential_good_event_suppression_coefficient": "616/27",
+  "conditional_probability_bound": "25920^8 * exp(9) * pi^4/(2*g^3) * exp(-(24*(1+cos(r/2))-32/27)/g^2)",
+  "parameter_domain": "0 < r <= pi; 0 < g <= 1; |m| <= 1/2592"
+}

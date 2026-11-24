@@ -1,0 +1,20 @@
+{
+  "scope": "Finite support geometry only; no analytic determinant or connected-integration certification",
+  "reviewer": "GPT-6 Astra Pro, quartic agent",
+  "passed": true,
+  "residual_rows": 244,
+  "residual_support_cell_histogram": {
+    "1": 136,
+    "2": 108
+  },
+  "averaged_rows": 324,
+  "averaged_support_cell_histogram": {
+    "2": 324
+  },
+  "full_averaged_kernel_support_cells": 2,
+  "ordinary_plaquette_types_checked": 486,
+  "all_supports_maximum_coordinate_diameter": 1,
+  "maximum_collar_cells_per_bad_cell": 81,
+  "gauge_coordinates_per_cell": 732,
+  "fine_spinor_color_entries_per_cell": 972
+}

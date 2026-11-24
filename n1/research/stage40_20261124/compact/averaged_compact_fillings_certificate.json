@@ -1,0 +1,31 @@
+{
+  "scope": "Exact noncommuting path identities and incidence counts; no analytic concentration or connected-correlation certification",
+  "passed": true,
+  "forest_links_per_cell": 80,
+  "integrated_nonforest_links_per_cell": 244,
+  "old_residual_link_filling_rows": 240,
+  "residual_filling_weighted_column_maximum": 192,
+  "boundary_links_per_coarse_edge": 27,
+  "averaged_paths_per_coarse_edge": 81,
+  "averaged_path_filling_rows": 324,
+  "averaged_path_swap_histogram": {
+    "0": 12,
+    "3": 36,
+    "6": 72,
+    "9": 84,
+    "12": 72,
+    "15": 36,
+    "18": 12
+  },
+  "averaged_path_maximum_factor_count": 18,
+  "averaged_path_weighted_column_maximum": 1134,
+  "averaged_path_unweighted_column_maximum": 108,
+  "averaged_path_weighted_column_after_division_by_81": 14,
+  "total_actual_path_plaquette_factors": 2916,
+  "full_path_maximum_length": 19,
+  "straight_path_incidence_per_fine_link": 3,
+  "all_filling_plaquettes_have_identity_staircase_reference": true,
+  "global_distance_bound_plaquette_coefficient": 3408,
+  "global_distance_bound_kernel_coefficient": 54,
+  "global_action_coercivity_denominator": 1704
+}

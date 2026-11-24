@@ -388,7 +388,7 @@ Evidence:
 
 **A marginal compact tail is not a bound uniform over every conditioned exterior.**
 
-The explicit central-link exterior has a conditional excursion probability tending to one. The Ruelle marginal bound on the complete identity-coarse lifted law cannot be upgraded to an arbitrary-exterior supremum or to full response-pair mixing without new input.
+The explicit central-link exterior has a conditional excursion probability tending to one. The Ruelle marginal bound on the complete identity-coarse lifted law cannot be upgraded to an arbitrary-exterior supremum or to full response-pair mixing without new input. The stage40 exact six-staple example applies to the actual 81-path averaged map: all 5,184 paths are checked, the full kernel logarithm costs 16/(27g^2), and the conditional good-event suppression exponent is at least 616/(27g^2).
 
 Related milestones: [C07](catalog.md#c07), [C12](catalog.md#c12).
 
@@ -396,6 +396,8 @@ Evidence:
 
 - [n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md) (open pull request #8; proof note)
 - [n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md) (open pull request #8; proof note)
+- [n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
 
 ## G31
 
@@ -437,3 +439,29 @@ Evidence:
 
 - [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note)
 - [n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) (open pull request #8; scope review)
+
+## G34
+
+**The microscopic coordinate group does not automatically act pointwise on the asymmetric forest block.**
+
+An exact complete 81-site example gives a squared forest-coisometry difference of 429056/114075. The full normalized kernel transforms with a source shift and fine quadratic insertion. The conservative 68-dimensional complex local tensor span cannot be reduced to the microscopic six-channel family without that additional proof.
+
+Related milestones: [C13](catalog.md#c13), [C15](catalog.md#c15).
+
+Evidence:
+
+- [n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/forest_channels_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_channels_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+
+## G35
+
+**A small complete chart norm and a coercive reference do not by themselves control the compact complement.**
+
+Entire local gauge-invariant candidate interactions obey the literal C11 fine/coarse coefficient norm with fixed connected support while their full normalized compact law concentrates outside the chart. The example is not an asserted physical output: the actual Wilson initial interaction remains zero. Actual generated interactions require an additional global bound.
+
+Related milestones: [C12](catalog.md#c12), [C15](catalog.md#c15), [C17](catalog.md#c17).
+
+Evidence:
+
+- [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
