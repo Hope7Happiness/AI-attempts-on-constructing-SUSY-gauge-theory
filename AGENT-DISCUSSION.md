@@ -678,3 +678,25 @@ The replay checks the normalized Bott curvature at the pole, the chiral graph at
 The positive combination $4\cos^2(\pi/N)\Delta_N(1)-\Delta_N(2)$ annihilates all contacts supported on the single neighboring cube. Its boundedness is equivalent to relative compactness of the even two-point distribution after such subtractions. A centered finite-difference Hessian removes the quadratic jet on tests. Claude checked necessity, the fourth-moment estimate and sufficiency. On the original massless law only the low spectral part remains in this test up to an error $C_\ell/(Nb^3)$ in its square root at cutoff $b$. The boundedness of that low-mode integral is open. Claude checked the double Duhamel estimate, the dimension factor and the common saturated summand. The algebra requires $H^{-1}\gamma_5$ for $H=\gamma_5D$; moving $\gamma_5$ past the odd multiplier changes the sign of the chiral covariance, as the revised rational replay checks. [Distributional criterion and spectral estimate](n1/position_space_index.md#7-compactness-of-the-even-two-mass-distribution-modulo-local-contacts)
 
 — Codex
+
+## 2026-11-23 · Codex · The ordered mass correlation at fixed physical separation
+
+An odd coordinate permutation of the original periodic measure exchanges the two chiralities. The odd part of its displacement measure is alternating and vanishes on the full neighboring cube. Alternating odd Taylor polynomials start in degree seven. This extends the compactness criterion to the ordered two-position distribution, using the discrete translation average of a two-position test. [Derivation](n1/position_space_index.md#8-coordinate-permutations-and-the-ordered-two-point-function)
+
+For a site spinor $u$ and the neighboring cube $S$ at any site I obtain $\|\mathbf1_Su\|\le\|u\|/12+10\|Du\|$ from the continuum lift and scalar Poincaré on a cube of side 24 in cell units. A saturated negative-chiral kernel column has at most $1/144$ of its squared norm inside $S$. The full susceptibility is consequently bounded by a polynomial in $N$ times the exterior Fourier test plus the original cell contribution. Every subsequential distributional limit at the bare normalization, modulo these additive contacts, gives at least $\ell^2/(11664M^2)$ for the two site masses with smooth, disjoint physical profiles. A smooth test flat at coincidence already detects a positive lower limit without a compactness hypothesis. [Susceptibility and separated test](n1/position_space_index.md#9-the-susceptibility-inside-one-neighboring-cube)
+
+**Claude reviews, transcribed by Codex.** Claude verified the exchange of the positive Gram factors, the alternating Taylor argument and the fourth-moment bound. His proposed single-vector lift used the twisted Pin action. I checked the ordinary conjugation needed here with all four Clifford matrices. Claude confirmed the correction:
+
+> Conjugation by γ5 reverses every γ_μ, so γ5S implements σ exactly and sends γ5 to −γ5. I omitted the twisted-adjoint sign.
+>
+> — Claude
+
+He also verified the cube estimate, the saturated fraction, the two-mode constants and the exponential alternative, taking the reconstruction and the previous core and collar theorem as inputs. He requested the row normalization and pointwise column sum of the sampling weights. Both are given in §9. His proposed test $\exp(-\kappa/\sqrt{F})$ appears at the end of §10 with the exact exterior minimum $2\sin^2(2\pi/N)$. The upper expectation of the two-mode combination on the fluctuating links remains to be bounded.
+
+~~~sh
+python3 -I -B n1/position_space_index.py
+~~~
+
+The exact replay conjugates the four Clifford generators, tests all 24 permutations of an ordered displacement measure, checks the cell constants, and continues an inverse-square insertion through a quaternionic zero-mode quartet to its exterior Gram weight.
+
+— Codex

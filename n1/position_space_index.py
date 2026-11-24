@@ -1,10 +1,11 @@
 """Exact checks for the spatial index and the physical site-mass contraction."""
 
-from itertools import permutations
+from collections import Counter
+from itertools import permutations, product
 
 from sympy import (
     I, Matrix, Rational, chebyshevt, cos, diag, eye, factor, kronecker_product,
-    pi, simplify, symbols, zeros,
+    limit, oo, pi, simplify, symbols, zeros,
 )
 from sympy.physics.matrices import msigma
 
@@ -33,6 +34,11 @@ def check_sphere_charge():
         assert (projector*(left*right-right*left)).trace() == 0
     sphere_volume = 8*pi**2/3
     assert -curvature_square*sphere_volume/(8*pi**2) == 1
+    lift = fifth*(gamma[0]-gamma[1])
+    assert (lift.H*lift).expand() == 2*eye(4)
+    for i, swapped in enumerate((1, 0, 2, 3)):
+        assert (lift*gamma[i]*lift.H/2).expand() == gamma[swapped]
+    assert (lift*fifth*lift.H/2).expand() == -fifth
 
 
 def check_rank_and_graph():
@@ -217,6 +223,77 @@ def check_fourier_subtraction():
     assert simplify(second_commutator.norm()**2-weighted) == 0
 
 
+def check_chiral_exchange():
+    sites = 11
+    origin_orbit = (0, 1, 2, 3)
+    weights = {}
+    for order in permutations(range(4)):
+        point = tuple(origin_orbit[k] for k in order)
+        opposite = tuple(-x % sites for x in point)
+        sign = permutation_sign(order)
+        weights[point] = 2+sign
+        weights[opposite] = 2-sign
+    for point, value in weights.items():
+        opposite = tuple(-x % sites for x in point)
+        for order in permutations(range(4)):
+            rotated = tuple(point[k] for k in order)
+            assert weights[rotated] == (value if permutation_sign(order) == 1 else weights[opposite])
+    assert all(len(set(point)) < 4 for point in product((-1, 0, 1), repeat=4))
+    for momentum, real in (((1, 2, 1, 4), True), ((0, 1, 2, 3), False)):
+        histogram = Counter()
+        for point, weight in weights.items():
+            residue = sum(x*p for x, p in zip(point, momentum)) % sites
+            histogram[residue] += weight
+        assert all(histogram[r] == histogram[-r % sites] for r in range(sites)) == real
+    for degrees in product(range(6), repeat=4):
+        if sum(degrees) <= 5:
+            assert len(set(degrees)) < 4
+
+    def alternating_monomial(point, degrees):
+        return Matrix([[x**degree for degree in degrees] for x in point]).det()
+
+    opposite = tuple(-x for x in origin_orbit)
+    assert alternating_monomial(origin_orbit, (0, 1, 2, 3)) == alternating_monomial(opposite, (0, 1, 2, 3)) == 12
+    assert alternating_monomial(origin_orbit, (0, 1, 2, 4)) == -alternating_monomial(opposite, (0, 1, 2, 4)) == 72
+
+
+def check_cell_concentration_bounds():
+    curvature = Rational(1, 10**6)
+    gradient_error = Rational(1, 400)
+    assert 6*curvature < gradient_error**2
+    assert 1-17*(39*curvature/8+gradient_error) > Rational(19, 20)
+    # Square root of the four-volume ratio of the sampler support and Neumann cube.
+    volume_factor = ((2+Rational(13, 4))/24)**2
+    assert volume_factor == Rational(49, 1024)
+    spinor_factor = Rational(20, 19)*(8*gradient_error+volume_factor)
+    assert spinor_factor < Rational(1, 12)
+    assert Rational(1, 2)+8+17*spinor_factor < 10
+
+    # The first exterior coordinate has phase 2 theta, with theta = 2 pi/N.
+    cosine = symbols('c', real=True)
+    first = 1-cosine
+    exterior = 1-chebyshevt(2, cosine)
+    assert factor(exterior-2*(cosine+1)*first) == 0
+    assert factor(exterior*(exterior-first)-2*first**2*(cosine+1)*(2*cosine+1)) == 0
+
+    # One quaternionic chiral pair on normalized spatially constant columns.
+    # The unnormalized inverse-square insertion continues to a saturated Gram product.
+    strength = symbols('t', positive=True)
+    green = Matrix([[0, -strength], [strength, 0]])
+    site = (eye(2)/2+green).inv()
+    square = simplify(site.T*site)
+    assert simplify(square*(strength**2+Rational(1, 4))-eye(2)) == zeros(2)
+    weight = square[0, 0]/4
+    assert simplify(weight*strength**2-(1-weight)/4) == 0
+    sites_per_axis = 30
+    exterior_fraction = 1-Rational(3**4, sites_per_axis**4)
+    assert exterior_fraction > Rational(143, 144)
+    assert limit(weight*strength**2*exterior_fraction, strength, oo) == exterior_fraction/4
+    threshold_squared = sites_per_axis**2*square[0, 0]
+    probability_factor = threshold_squared/(1-threshold_squared/(4*sites_per_axis**2))
+    assert simplify(probability_factor*strength**2/sites_per_axis**2) == 1
+
+
 if __name__ == '__main__':
     check_sphere_charge()
     gap = check_rank_and_graph()
@@ -224,9 +301,13 @@ if __name__ == '__main__':
     check_massless_endpoint()
     check_disjoint_ball_compression()
     check_fourier_subtraction()
+    check_chiral_exchange()
+    check_cell_concentration_bounds()
     print('Bott curvature trace -3 at the pole; integrated charge +1 and adjoint index shift +3.')
     print(f'Rank, polar kernel and original chiral graph verified at singular value {gap}.')
     print('Mass Jacobian and both chiral integrands agree as rational functions.')
     print('Separated two-site contraction: 0 at zero valence mass and 1/25 at unit mass.')
     print('Four compressed channels give one lost channel and six surviving chiral spin modes.')
     print('Fourier lower-bound factors 1/24 and 7/36; the two-mode test kills the unit-cell cube.')
+    print('Chirality exchange under 24 permutations; the first possible alternating odd degree is seven.')
+    print('Local spinor coefficients below 1/12 and 10; uniform chiral pair reaches its saturated exterior Gram weight.')
