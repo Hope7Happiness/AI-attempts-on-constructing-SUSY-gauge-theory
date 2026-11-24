@@ -1659,7 +1659,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1669,9 +1669,9 @@ Closure evidence:
 
 **Dependencies:** [C05](#c05), [C04](#c04)
 
-**Current gap or scope boundary:** Full-fiber operator variance and restricted-domain spatial covariance are now proved on the stated native lifted laws, but the complete actual-law rooted quartic bound remains open. Wilson exact blocking also retains a generated quartic without supplying its full gauge covariance estimate.
+**Current gap or scope boundary:** Prove separation between the two complete response pairs under the full compact conditional gauge law, with a rooted local bound uniform in volume and compatible exceptional coarse backgrounds.
 
-**Next concrete action:** Prove an actual lifted-law covariance or equivalent cumulant estimate connecting separated fine neighborhoods, then sum the complete spin/color/position kernel in the rooted norm. Include general coarse links and a controlled complementary-background contribution; keep the disconnected density products separate.
+**Next concrete action:** Prove separation between the two complete response pairs under the full compact conditional gauge law, with a rooted local bound uniform in volume and compatible exceptional coarse backgrounds.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1687,11 +1687,9 @@ Remaining condition: Control separated complete response pairs on the actual non
 
 Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
 
-**Wilson–Majorana assessment.** Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.
+**Wilson–Majorana assessment.** The complete quartic density and connected three-pairing covariance are derived under the actual positive lifted law. Full compact word coercivity, a normalized one-link mean-square estimate, the complete coarse bound of six, local fine-Pfaffian comparisons and a GOOD-region cluster estimate are proved. The available full-law estimate still decays only within each response pair and loses the coarse volume when the second pair is summed.
 
-Remaining condition: Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.
-
-Next route action: Upgrade the conditional variance statement to a rooted four-field cumulant estimate, including its exceptional coarse backgrounds.
+Outside this credit: Completion of this milestone from a first-step, restricted-chart, direct-source or extensive bound.
 
 **Supporting or partial evidence:**
 
@@ -1706,6 +1704,12 @@ Next route action: Upgrade the conditional variance statement to a rooted four-f
 - [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
 - [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
 - [n1/research/stage30_20261124/perturbative/quartic_finite_coupling_bridge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/quartic_finite_coupling_bridge.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/quartic/quartic_reduction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/quartic_reduction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/compact_coercivity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/compact_coercivity.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/local_positive_energy.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/local_positive_energy.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/coarse_source_bound.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/coarse_source_bound.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/local_fermion_comparison.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/local_fermion_comparison.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
 
 ### C08
 
@@ -1972,7 +1976,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
+| Wilson–Majorana | partial | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -1982,9 +1986,9 @@ Closure evidence:
 
 **Dependencies:** [C05](#c05), [C10](#c10)
 
-**Current gap or scope boundary:** Native complete-domain variance and critical Gaussian extraction are partial inputs. No route has the full all-degree actual small-field gauge integration theorem with volume- and step-independent constants.
+**Current gap or scope boundary:** Resolve the actual thin-path gauge reference loss by a proved averaging or normalization mechanism, verify uniform background-dependent determinant/source and nonlinear input bounds for the actual repeated family, and establish the complete connected integration estimate in that class.
 
-**Next concrete action:** Carry the non-small massless quadratic and weak-coupling gauge backgrounds exactly, establish a valid local interaction domain, and prove one actual conditional gauge-integration estimate for the complete source density with every determinant and induced interaction retained.
+**Next concrete action:** Resolve the actual thin-path gauge reference loss by a proved averaging or normalization mechanism, verify uniform background-dependent determinant/source and nonlinear input bounds for the actual repeated family, and establish the complete connected integration estimate in that class.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2000,11 +2004,9 @@ Remaining condition: Integrate all fine gauge fluctuations in a critical joint s
 
 Next route action: Integrate all fine gauge fluctuations in a critical joint source domain with connected local bounds uniform in volume and scale number, including every nonlinear correction.
 
-**Wilson–Majorana assessment.** The linearized curl bound, fixed-volume vacuum calculation, and conditional variance estimates are inputs; they do not establish this source-inclusive small-field integration theorem.
+**Wilson–Majorana assessment.** The actual first Wilson step now has an exact flat-chart product-ball reduction, complete nonlinear/determinant/source analytic majorant and a reviewed even-exterior cluster application. Connected gauge-support fine inverse representations and the actual all-depth free fermion gap/locality are also proved. These do not give the actual all-depth gauge reference: closed-current covariance under thin-path blocking grows at least as b/16 in unit original coupling. Uniform background analytic radii and the repeated gauge normal form remain unproved.
 
-Remaining condition: The linearized curl bound, fixed-volume vacuum calculation, and conditional variance estimates are inputs; they do not establish this source-inclusive small-field integration theorem.
-
-Next route action: Prove one conditional small-field gauge-integration estimate for the complete source density in the C10 norm, with all determinant and induced interaction terms retained.
+Outside this credit: Completion of this milestone from a first-step, restricted-chart, direct-source or extensive bound.
 
 **Supporting or partial evidence:**
 
@@ -2018,6 +2020,13 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 - [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
 - [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
 - [n1/research/stage30_20261124/gauge/critical_gaussian_extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/critical_gaussian_extraction.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/gauge/connected_localization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_localization.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/flat_background_gap.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/flat_background_gap.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/good_fiber_reduction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/cluster_application.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md) (open pull request #8; scope review) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/free_blocked_fermion_family.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/free_blocked_fermion_family.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
 
 ### C12
 
@@ -2027,7 +2036,7 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 |---|---|---:|---|
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
+| Wilson–Majorana | partial | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -2037,9 +2046,9 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 
 **Dependencies:** [C10](#c10), [C11](#c11)
 
-**Current gap or scope boundary:** Native simultaneous lifted-law tails give partial source-weighted control at the vacuum fiber. No complete actual joint-norm complement estimate and scale accumulation theorem is established.
+**Current gap or scope boundary:** Construct relative compact-complement activities with local cancellation of exterior normalization, complete source support and all coarse backgrounds, then prove the required spatial and accumulated scale bounds.
 
-**Next concrete action:** After fixing the actual massless local domain in C11, bound a connected complementary-field contribution in that domain, including its full physical source weight, the entire coarse image, topology, and the spatial combinatorics needed to sum scales.
+**Next concrete action:** Construct relative compact-complement activities with local cancellation of exterior normalization, complete source support and all coarse backgrounds, then prove the required spatial and accumulated scale bounds.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2055,11 +2064,9 @@ Remaining condition: Extend the complement estimate to the actual joint source n
 
 Next route action: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
 
-**Wilson–Majorana assessment.** Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.
+**Wilson–Majorana assessment.** The identity-coarse-link compact fiber has an exact finite-range nonnegative energy decomposition with weighted filling constant 192. Changing k free links costs at most 25920^(4k) in the full fine Pfaffian ratio and has a complete relative retained Gaussian bound. Global normalized energy estimates and explicit exceptional-background Hessian obstructions are recorded. None cancels exterior partition functions locally or proves summable full source-weighted complementary activities.
 
-Remaining condition: Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.
-
-Next route action: Bound one connected complementary-field contribution in the C10 norm, including its physical source weight, the entire coarse image, and the spatial combinatorics needed to sum such contributions.
+Outside this credit: Completion of this milestone from a first-step, restricted-chart, direct-source or extensive bound.
 
 **Supporting or partial evidence:**
 
@@ -2070,6 +2077,12 @@ Next route action: Bound one connected complementary-field contribution in the C
 - [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 10 (open pull request #8; proof note) — The explicit extensive loss and conditional local radius identify requirements for large-field induction; no C12 estimate is proved.
 - [n1/research/stage30_20261124/gauge/joint_bad_link_tail.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/joint_bad_link_tail.md) (open pull request #8; proof note)
 - [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_20261124/quartic/local_positive_energy.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/local_positive_energy.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/compact_coercivity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/compact_coercivity.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/local_fermion_comparison.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/local_fermion_comparison.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/compact_mixing_theorem_audit.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/gauge/connected_localization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_localization.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
 
 ### C13
 
@@ -2109,7 +2122,7 @@ Next route action: Bound one connected complementary-field contribution in the C
 |---|---|---:|---|
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
+| Wilson–Majorana | partial | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -2119,9 +2132,9 @@ Next route action: Bound one connected complementary-field contribution in the C
 
 **Dependencies:** [C08](#c08), [C10](#c10)
 
-**Current gap or scope boundary:** The native complete-source finite-rank-mass identity makes the remaining partition ratio explicit; its cutoff-uniform bound is open. Same-cutoff auxiliary mass removal and finite thermal positivity do not close the physical infrared hierarchy on the Wilson route.
+**Current gap or scope boundary:** Prove the required physically normalized estimate for the actual hierarchical source family by a gauge-weighted or nonlocal mechanism, together with the necessary absolute-probe bound or another valid normalization on a mass domain compatible with the chosen physical construction. Establish any stronger conditional norm and composite renormalization needed by the block.
 
-**Next concrete action:** Use the existing two-sided site/continuum resolvent comparison and the physical source weights to prove one explicit normalized infrared criterion.
+**Next concrete action:** Prove the required physically normalized estimate for the actual hierarchical source family by a gauge-weighted or nonlocal mechanism, together with the necessary absolute-probe bound or another valid normalization on a mass domain compatible with the chosen physical construction. Establish any stronger conditional norm and composite renormalization needed by the block.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2137,9 +2150,9 @@ Remaining condition: Bound the complete finite-rank probe partition ratio unifor
 
 Next route action: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
 
-**Wilson–Majorana assessment.** Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.
+**Wilson–Majorana assessment.** A complete physical-resolution transfer estimate holds on the common signed mass interval for its stated source algebra. At nonnegative bare mass a full exterior-source positive probe and an explicit normalized direct-forest bound retain saturation and arbitrary bounded gauge spectators. The actual hierarchical rows admit no cutoff-uniform pointwise time-local Gram-majorant budget: it is at least 16/(81 a^2 R). An actual 972-dimensional negative-mass example disproves extension of the real-probe domination; the exact absolute imaginary-chiral-probe ratio is identified but not bounded.
 
-Remaining condition: Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.
+Outside this credit: Completion of this milestone from a first-step, restricted-chart, direct-source or extensive bound.
 
 **Supporting or partial evidence:**
 
@@ -2164,6 +2177,17 @@ Remaining condition: Mass removal, eigenvalue counts, finite-resolution transfer
 - [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 - [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.md), sections full note (assessed main; proof note) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
 - [n1/position_space_index.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.py) (assessed main; finite certificate) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
+- [n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/physical_resolution_transfer_bound.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/full_block_source_probe.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/full_block_source_probe.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/forest_path_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/forest_path_interface.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (open pull request #8; scope review) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/source_probe_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/source_probe_certificate.json) (open pull request #8; finite certificate) — Substantive partial Wilson evidence; no completion credit.
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json) (open pull request #8; finite certificate) — Substantive partial Wilson evidence; no completion credit.
+- [n1/local_gluino_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/local_gluino_mass_response.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/gluino_source_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/gluino_source_determinant.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/position_space_index.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/research/stage35_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate scope assessment; native states and scores unchanged.
 
 ### C15
 
@@ -2350,6 +2374,10 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 - [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.md), sections full note (assessed main; proof note) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
 - [n1/position_space_index.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.py) (assessed main; finite certificate) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
+- [n1/local_gluino_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/local_gluino_mass_response.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/gluino_source_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/gluino_source_determinant.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/position_space_index.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/research/stage35_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate scope assessment; native states and scores unchanged.
 
 ### D02
 
@@ -2485,6 +2513,10 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 - [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 - [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.md), sections full note (assessed main; proof note) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
 - [n1/position_space_index.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5323d8e3349d61993fe19d54e489b2c99a237d4f/n1/position_space_index.py) (assessed main; finite certificate) — Original-native mass-averaged separated lower bound, shrinking-distance massless bound and conditional low-quartet alternative; no complete physical source upper bound or continuum convergence.
+- [n1/local_gluino_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/local_gluino_mass_response.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/gluino_source_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/gluino_source_determinant.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/position_space_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/56d3c3d41039713b0c9928c83086028f0065b81b/n1/position_space_index.md) (assessed main; proof note) — Original-native result at the new main pin; no automatic Wilson transfer, full normalized infrared upper bound or interacting continuum witness.
+- [n1/research/stage35_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate scope assessment; native states and scores unchanged.
 
 ### D06
 
@@ -2853,7 +2885,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2900,13 +2932,28 @@ Closure evidence:
 - [n1/separated_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/separated_gluino_spectrum.md), sections 2 (assessed main; proof note) — Pointwise bound of unshifted curvature and its first derivative by the original gauge action.
 - [n1/sector_mass_matching.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/sector_mass_matching.md), sections 2 (assessed main; proof note) — Action-moment argument reapplied with the corner sector bounds.
 
-**Wilson–Majorana assessment.** The Wilson temporal insertion map has its own canonical source contacts, but these do not prove the specified supercurrent-spectator contact coefficient and its vacuum subtraction. That distinct obligation is unearned.
+**Wilson–Majorana assessment.** For the actual full compact Wilson law at 0 <= m <= 1/2592, the oriented physical Pfaffian is nonnegative and its thermal partition is positive. The complete current-first Majorana identity fixes both scalar and four-form Clifford contacts. Spatial reflection cancels the four-form expectation, leaving minus the exact mean of the complete curvature square times the spinor identity. The compact clover square is at most 24. Translation and Fourier aliasing prove the exact-mean vacuum diagonal subtraction on arbitrary fixed smooth tests, with the displayed N^(-2) remainder and canonical coupling factors retained.
 
-Remaining condition: Compute and normalize the Wilson current-spectator collision term and prove its smooth-test vacuum subtraction.
+Hypothesis checks:
+
+- The full compact Wilson gauge law, the entire four-dimensional Majorana spinor space, all adjoint colors and the original thermal spin structure are retained.
+- Accretivity and the charge reality identity prove the physical Pfaffian sign for nonnegative bare mass; identity links provide a strictly positive thermal partition at zero.
+- The subtraction uses the exact mean in this Wilson law, not the mean of a native regulator.
+- The common nonnegative bare-mass domain overlaps all earlier fine estimates; no interacting mass tuning is inferred.
+
+Outside this credit: An interacting critical bare-mass trajectory.; Convergence of the retained low-energy source hierarchy.; A renormalized conserved supercurrent or a continuum supercharge algebra.; All contacts with additional independent fermionic insertions.
+
+Closure evidence:
+
+- [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — Complete contact, physical positivity, zero-momentum matrix and quantified vacuum subtraction.
+- [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E03 acceptance and mass-domain review.
+- [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite identities and exponents only; not an analytic certificate.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — Exact minus-one-quarter contact, zero-momentum curvature-energy matrix, and rapidly decreasing test-alias remainder after subtracting the exact spatial mean.
+- [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
+- [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
 
 ### E04
 
@@ -2997,7 +3044,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3045,14 +3092,32 @@ Closure evidence:
 - [n1/separated_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/separated_gluino_spectrum.md), sections 1-3,5 (assessed main; proof note) — Action-controlled test norms, pointwise physical propagation, optional inverse second-moment argument, and site inverse identity.
 - [n1/sector_mass_matching.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/sector_mass_matching.md), sections 2 (assessed main; proof note) — Exponential action-moment proof reapplied with the corner measure's own bounds.
 
-**Wilson–Majorana assessment.** The native fine/site decomposition is not a Wilson high-energy supercurrent subtraction. The Wilson transfer/source bounds alone do not supply a local current-pair counterterm with a vanishing physical remainder.
+**Wilson–Majorana assessment.** On the same nonnegative bare-mass physical family, an exact smooth high-covariance factorization retains the entire residual finite source polynomial, including kernels and saturation. Thermal momentum conjugation and full matrix Duhamel bounds produce a degree-five differential subtraction before gauge averaging. At a=ell/N and b=N^(-1/8), the high remainder is bounded by the displayed constant times N^(-9/8), its highest coefficient by N^(-1/4), and the ordinary local coefficient replacement by N^(-23/8). Polynomial approximants in the original Wilson hopping give physical link radius ell(N^(-1/2)+4N^(-1)) with arbitrarily high inverse-power error. All logarithmic coupling factors and arbitrary bounded gauge spectators are retained.
 
-Remaining condition: Construct the corresponding local subtraction for the Wilson current pairing and prove its physical remainder bound along the declared trajectory.
+Hypothesis checks:
+
+- The actual Hermitian gamma_5 D_W and bounded smooth multiplier are used; the multiplier is not idempotent, and the full low source polynomial is retained.
+- The auxiliary thermal momentum identity changes no physical spin structure or integration measure.
+- The complete spinor matrix and all derivative strings enter the coefficient total-variation estimates.
+- The seven exact cell moments produce ordinary local coefficient functions, with the stated remainder.
+- Link-local polynomial approximants are gauge covariant before the actual normalized physical integration.
+- Bare mass is nonnegative; no pointwise physical Pfaffian sign is assumed on the negative interval.
+
+Outside this credit: An interacting critical bare-mass trajectory.; Convergence of the retained low-energy source hierarchy.; A renormalized conserved supercurrent or a continuum supercharge algebra.; A complete operator-product renormalization theorem.; Uniform infrared control of the residual source polynomial.
+
+Closure evidence:
+
+- [n1/research/stage35_20261124/currents/local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md) (open pull request #8; proof note) — Full exact source split, local differential coefficients, normalized remainder and shrinking link support.
+- [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — Physical positive gauge marginal on the stated mass family.
+- [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E05 acceptance, coefficient total variation and source scope.
+- [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite moments, matrix identities and rational powers only.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections 1-6 (assessed main; proof note) — Degree-three physical-spectrum and degree-four site subtractions, quantified remainders, bounded gauge spectators, and shrinking physical locality.
 - [n1/separated_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/separated_gluino_spectrum.md), sections 4-5 (assessed main; proof note) — Separated current source reduction with its retained low-energy part and normalized error.
+- [n1/research/stage35_20261124/currents/local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md) (open pull request #8; proof note) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
+- [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
 
 ### E06
 

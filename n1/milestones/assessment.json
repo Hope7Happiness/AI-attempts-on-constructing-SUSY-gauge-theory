@@ -6,14 +6,14 @@
   "route_scores": {
     "native_original": 24,
     "native_corners": 26,
-    "wilson_majorana": 30
+    "wilson_majorana": 32
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 30,
+  "headline_score": 32,
   "main_only_headline_score": 21,
   "cross_route_coverage": 32,
   "main_only_cross_route_coverage": 21,
@@ -70,7 +70,7 @@
       "scores": {
         "native_original": 5,
         "native_corners": 6,
-        "wilson_majorana": 4
+        "wilson_majorana": 6
       }
     },
     {
@@ -100,9 +100,9 @@
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 29,
-      "open": 39,
-      "partial": 7
+      "complete": 31,
+      "open": 33,
+      "partial": 11
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred."

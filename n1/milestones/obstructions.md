@@ -262,13 +262,15 @@ Evidence:
 
 **Do not identify repeated thin-edge coarse variables with stationary cell averages.**
 
-The full free transverse covariance of the actual ordered-edge block grows at least linearly with its blocking ratio at fixed nonzero coarse momentum. All aliases contribute. This obstructs a proposed uniform reference comparison, while leaving the fixed-ratio one-loop pole and finite matching intact.
+The full free transverse covariance of the actual ordered-edge block grows at least linearly with its blocking ratio at fixed nonzero coarse momentum. All aliases contribute. This obstructs a proposed uniform reference comparison, while leaving the fixed-ratio one-loop pole and finite matching intact. The new Wilson proof extends this recorded obstruction to every closed zero-period current with exact covariance lower bound b/16, including the coarse plaquette variance g^2 b/4. It does not assert an interacting compact-theory variance.
 
 Related milestones: [C05](catalog.md#c05), [C09](catalog.md#c09), [C11](catalog.md#c11), [C17](catalog.md#c17).
 
 Evidence:
 
 - [n1/research/stage30_20261124/perturbative/thin_edge_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/thin_edge_covariance.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md) (open pull request #8; scope review)
 
 ## G22
 
@@ -336,3 +338,45 @@ Related milestones: [C14](catalog.md#c14), [D01](catalog.md#d01), [D05](catalog.
 Evidence:
 
 - [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
+
+## G27
+
+**The nonnegative-mass real-probe domination has no automatic negative-mass extension.**
+
+On the complete thermal 3^4 Wilson lattice with the stated central temporal twist, m=-1/2592 and t=1/864 give a positive original full Pfaffian and a zero real-probe Pfaffian. The all-real-mass imaginary-chiral-probe identity survives, but its absolute partition ratio still needs a bound.
+
+Related milestones: [B08](catalog.md#b08), [C14](catalog.md#c14), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/stage35_20261124/sources/full_block_source_probe.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/full_block_source_probe.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/sources/source_probe_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/source_probe_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (open pull request #8; scope review)
+
+## G28
+
+**A direct time-first physical average is not the actual hierarchical source row.**
+
+The actual nested scale-three paths have independently varying temporal branches. Any pointwise positive Gram majorant depending only on spatial links within each original time slice has total trace at least 16/(81 a^2 R). This blocks the proposed uniform trace-budget method; it does not exclude a gauge-weighted normalized source theorem.
+
+Related milestones: [C06](catalog.md#c06), [C11](catalog.md#c11), [C14](catalog.md#c14), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/stage35_20261124/sources/forest_path_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/forest_path_interface.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_obstruction.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/sources/hierarchical_majorant_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/stage35_20261124/quartic/source_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/source_scope_review.md) (open pull request #8; scope review)
+
+## G29
+
+**A flat-chart gauge Hessian gap cannot be asserted on every exceptional compact coarse field in the same forest coordinates.**
+
+A single central negative coarse edge forces a noncentral minimizer below all fully central trial energies. Its residual global color orbit gives exact Hessian zero directions in the current forest coordinates. Further treatment of that orbit or another coordinate prescription may be possible; this is not an obstruction to all gauge integrations.
+
+Related milestones: [C11](catalog.md#c11), [C12](catalog.md#c12), [C15](catalog.md#c15).
+
+Evidence:
+
+- [n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md) (open pull request #8; proof note)
+- [n1/research/stage35_20261124/quartic/gauge_input_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/gauge_input_review.md) (open pull request #8; scope review)

@@ -14,7 +14,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route: 30/100, including scoped proof evidence in open pull requests. Main-only strongest route: 21/100.**
+**Strongest coherent route: 32/100, including scoped proof evidence in open pull requests. Main-only strongest route: 21/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana |
 |---|---:|---:|---:|---:|---:|
@@ -22,14 +22,14 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 1 | 1 | 7 |
 | [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 8 | 9 | 9 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 0 | 0 | 0 |
-| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 4 |
+| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 6 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 0 |
-| **Total** | **75** | **100** | **24** | **26** | **30** |
+| **Total** | **75** | **100** | **24** | **26** | **32** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana |
 |---|---:|---:|---:|
 | Assessed main only | 20 | 21 | 0 |
-| Assessed main plus reviewed open pull requests | 24 | 26 | 30 |
+| Assessed main plus reviewed open pull requests | 24 | 26 | 32 |
 
 The cross-route inventory covers **32/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
 
@@ -43,11 +43,11 @@ Each item below specifies a concrete deliverable on its named route. The queue d
 
 | Milestone and route | Next deliverable | Why it comes next |
 |---|---|---|
+| [C11](catalog.md#c11) — Wilson–Majorana | Resolve the actual thin-path gauge reference loss by a proved averaging or normalization mechanism, verify uniform background-dependent determinant/source and nonlinear input bounds for the actual repeated family, and establish the complete connected integration estimate in that class. | The actual first Wilson step now has an exact flat-chart product-ball reduction, complete nonlinear/determinant/source analytic majorant and a reviewed even-exterior cluster application. Connected gauge-support fine inverse representations and the actual all-depth free fermion gap/locality are also proved. These do not give the actual all-depth gauge reference: closed-current covariance under thin-path blocking grows at least as b/16 in unit original coupling. Uniform background analytic radii and the repeated gauge normal form remain unproved. |
+| [C07](catalog.md#c07) — Wilson–Majorana | Prove separation between the two complete response pairs under the full compact conditional gauge law, with a rooted local bound uniform in volume and compatible exceptional coarse backgrounds. | The complete quartic density and connected three-pairing covariance are derived under the actual positive lifted law. Full compact word coercivity, a normalized one-link mean-square estimate, the complete coarse bound of six, local fine-Pfaffian comparisons and a GOOD-region cluster estimate are proved. The available full-law estimate still decays only within each response pair and loses the coarse volume when the second pair is summed. |
+| [C12](catalog.md#c12) — Wilson–Majorana | Construct relative compact-complement activities with local cancellation of exterior normalization, complete source support and all coarse backgrounds, then prove the required spatial and accumulated scale bounds. | The identity-coarse-link compact fiber has an exact finite-range nonnegative energy decomposition with weighted filling constant 192. Changing k free links costs at most 25920^(4k) in the full fine Pfaffian ratio and has a complete relative retained Gaussian bound. Global normalized energy estimates and explicit exceptional-background Hessian obstructions are recorded. None cancels exterior partition functions locally or proves summable full source-weighted complementary activities. |
+| [C14](catalog.md#c14) — Wilson–Majorana | Prove the required physically normalized estimate for the actual hierarchical source family by a gauge-weighted or nonlocal mechanism, together with the necessary absolute-probe bound or another valid normalization on a mass domain compatible with the chosen physical construction. Establish any stronger conditional norm and composite renormalization needed by the block. | A complete physical-resolution transfer estimate holds on the common signed mass interval for its stated source algebra. At nonnegative bare mass a full exterior-source positive probe and an explicit normalized direct-forest bound retain saturation and arbitrary bounded gauge spectators. The actual hierarchical rows admit no cutoff-uniform pointwise time-local Gram-majorant budget: it is at least 16/(81 a^2 R). An actual 972-dimensional negative-mass example disproves extension of the real-probe domination; the exact absolute imaginary-chiral-probe ratio is identified but not bounded. |
 | [B08](catalog.md#b08) — Wilson–Majorana | Define a gauge-invariant renormalized gluino-mass condition and prove existence of the interacting tuned bare trajectory within a common domain of the transfer and blocking estimates. | The strongest coherent route now has the full finite blocking and Ward apparatus, but its additive mass correction remains untuned. |
-| [C07](catalog.md#c07) — Wilson–Majorana | Derive the full induced connected quartic kernel and bound all its spin/color/position entries under the actual compact conditional gauge law in a rooted local norm. | Exact all-source blocking retains this interaction; the fine gap does not estimate its gauge covariance. |
-| [C11](catalog.md#c11) — Wilson–Majorana | Construct a critical joint local domain around the complete non-small fermion quadratic and prove actual small-field gauge integration with volume- and step-independent constants. | C10 has an explicit extensive envelope and a conditional small-activity bound; neither pays for the critical induction. |
-| [C12](catalog.md#c12) — Wilson–Majorana | Bound the complementary compact gauge configurations with all required source coefficients in the same connected norm, including spatial combinatorics and accumulated scale losses. | The all-field fine inverse exists even on rough links, but their interacting gauge/source weight still needs control. |
-| [C14](catalog.md#c14) — Wilson–Majorana | Prove a physically normalized bound for the complete retained near-zero source sectors under the actual interacting gauge law and tuned mass trajectory. | Thermal positivity and the same-cutoff temporary-mass theorem do not control the continuum low-energy source hierarchy. |
 | [E07](catalog.md#e07) — Wilson–Majorana | Bound the entire physically rescaled Wilson current defect, including point-split cubic terms, source derivatives, mass insertion and thermal-boundary prescription, by a quantity tending to zero or its required signed cancellation. | E06 now fixes every term; a finite exact identity supplies no restoration estimate. |
 | [C07](catalog.md#c07) — Native four-corner | Extend the restricted-domain spatial covariance estimate to the actual nonconvex lifted fiber with its complement and general coarse backgrounds in one rooted norm. | The complete-domain Poincare estimate controls full-spinor variance but loses the separation needed for the complete quartic. |
 | [C14](catalog.md#c14) — Native four-corner | Bound the exact finite-rank positive-mass probe partition ratio uniformly at fixed physical source resolution under this route's own gauge law. | The new identity packages every source coefficient and saturation sector into one positive ratio, whose endpoint bound remains open. |
@@ -63,11 +63,11 @@ Complete milestones have a scoped proof and route-specific closure evidence. Par
 
 ## Evidence baseline and maintenance
 
-- Main: [`5323d8e3349d61993fe19d54e489b2c99a237d4f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5323d8e3349d61993fe19d54e489b2c99a237d4f).
+- Main: [`56d3c3d41039713b0c9928c83086028f0065b81b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56d3c3d41039713b0c9928c83086028f0065b81b).
 - Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
-- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`8dacbdc8b7edef99362347318f66de3fa810fbcd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8dacbdc8b7edef99362347318f66de3fa810fbcd).
+- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`255e23b6e4dfc9ea0522f70b12f82e95eaeb534a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a).
 
 Proof notes may remain pinned to an earlier assessed ancestor of main when their contents are unchanged. Each stored blob hash identifies the exact reviewed text.
 
@@ -87,7 +87,11 @@ Proof notes may remain pinned to an earlier assessed ancestor of main when their
 
 **Assessment update:** A further concurrent main update supplies original-native spatial-index propagation lower bounds, a fixed-physical-mass average and a conditional quartet-collapse alternative. The exactly massless lower-bound radius still shrinks in physical units, and the full source upper bound, renormalized convergence and interaction witness remain open. The six files are incorporated without changing any milestone state or score; totals remain 24/26/30.
 
-Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed.
+**Assessment update:** Incorporated nine concurrent main commits changing fourteen native files through this fixed pin. Physical-ball trial spinors, eight-gluino lower bounds and positive-source determinant comparisons strengthen native partial evidence, but do not provide the full normalized hierarchy or an interacting continuum witness. No native point or criterion changes.
+
+**Assessment update:** Research toward the requested 35 closes Wilson E03 and E05 on their stated nonnegative bare-mass family, with separate criterion reviews. Complete compact gauge/source lemmas, a first-step connected integration, actual all-depth free fermion locality and exact probe/blocking obstructions strengthen C07/C11/C12/C14 only to partial. The unchanged map therefore gives 24/26/32, not 35. All full field and source sectors remain retained; no criterion, weight, dependency or route is changed.
+
+Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims.
 
 Edit the ledger, record a versioned change when the obligations change, then regenerate and validate:
 
