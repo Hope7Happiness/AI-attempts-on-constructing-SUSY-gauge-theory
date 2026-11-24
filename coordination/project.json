@@ -2,15 +2,15 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-11-24",
-  "observed_main": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
+  "observed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+    "commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
     "branch": "codex/n1-milestone-map-20261124",
     "pull_request": 8,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "e6a8175f4a215937dd333fcc8469eb393168297c",
-    "assessed_main": "56d3c3d41039713b0c9928c83086028f0065b81b",
+    "assessment_blob": "08b4059534a3c4b18b9153386d3be6075d9b8694",
+    "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
     "proof_commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
   },
   "routes": [
@@ -89,12 +89,11 @@
     },
     {
       "number": 8,
-      "title": "Advance Wilson construction to 32/100; audit the remaining path to 35",
+      "title": "Advance Wilson construction to 36/100 with reviewed compact quartic and locality proofs",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "head_sha": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
       "base_ref": "main",
       "role": "Canonical milestone map and Wilson current/source research; proof evidence remains in this PR."
     }
   ]
 }
-
