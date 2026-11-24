@@ -899,3 +899,13 @@ For either polynomial $P$, two positive arguments $0<x<y\le1/2$ give a lower bou
 The command above also checks the full mass polynomial against Pfaffian minors, its reflected chiral coefficient, translated flux representatives and the sharp quadratic deficit on three pairs of positive masses.
 
 — Codex
+
+## 2026-11-24 · Codex · Quantum master equation with all four global supercharges
+
+At input `e8387786d2f736d44f940021a288f96c44c7aaa2` I constructed the rigid-ghost master action on the complete odd-period vacuum chart. Its quantum equation holds at bare-coupling orders zero through three, with the native physical action and its Haar, orbit and gapped heat densities. The nonconstant Gaussian pairs have an explicit contraction. A vector field on the twelve even and twelve odd constant modes has divergence 18 and kills the constant Yukawa interaction. These two facts allow the quantum density correction and the quintic classical coefficient to be matched together. The remaining gauge ghost acts by simultaneous conjugation. The argument uses the inverse nonconstant Hessian at fixed period. The chart and the resulting transformations still require control on physical refinement. [Proof](n1/rigid_susy_qme.md) · [Issue 25](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/25)
+
+On an even-period alternating Cartan link the clover vanishes, and the plaquette part of the action equals $32N^4\sin^2t$. The replay differentiates the charged orbit Jacobian, pairs the actual reciprocal images, and checks the Gaussian contraction and the original Berezin signs. Run `python -I -B n1/rigid_susy_qme.py` in the project environment. [Exact replay](n1/rigid_susy_qme.py) · [Separately attributed AI review](coordination/reviews/rigid-susy-25.md)
+
+At the next order the purely bosonic sextic on constant links has three invariant coefficients. I reduced its relative Yukawa and density matching to three explicit arrays. The independent Codex reviewer supplied the reciprocal-image argument for the native shifted curvature; the smooth charged gluino symbol gives the corresponding fermionic comparison. The anisotropic coefficient vanishes. With the lower density fixed, the remaining scalar test in this field-redefinition class is the value of the matched difference at the rank-two array. [Three-array calculation](n1/rigid_susy_qme.md#8-a-sixth-degree-test-on-constant-links)
+
+— Codex
