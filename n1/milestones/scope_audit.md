@@ -424,3 +424,74 @@ final ledger SHA-256 is `96aca4d729930fa4a988cb9cc2afb0a51b5a0c0ea5cc1706bc66099
 closing-proof blobs remain unchanged, and the generated scores remain
 24/26/30. The updated exact position-space-index replay passes; it
 checks only its finite algebra.
+
+## 12. Curved Wilson integration and complete compatibility: 35/100
+
+The baseline for this follow-up is the published 32-point assessment at
+a25ea6491ecb34f4d2ba52b31e75d47cc308b63a. The new
+[proof packet](../research/stage35_followup_20261124/README.md) is pinned to
+[724a2c5c7779f23ca1ae4438220ff155008e53eb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/724a2c5c7779f23ca1ae4438220ff155008e53eb).
+Its uploaded tree is 8e99f8527a4b2e31ed745c677da270d74582a123, exactly
+matching the checked local proof tree. It incorporates the thirteen
+changed upstream files through the separately assessed main revision
+a3eea9cfaed4185718b40d410fa59f5ce72e2090.
+
+Exactly two Wilson completion states change:
+
+| Milestone | Before | After | Added weight |
+|---|---|---|---:|
+| B10 | Open | Complete | 1 |
+| C11 | Partial | Complete | 2 |
+
+B10 identifies every currently used source representation, normalization,
+contact and subtraction with the same original canonical Wilson
+functional. The [independent review](../research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md)
+checks its structural scope. Critical parameter and physical-ratio
+estimates remain separate obligations.
+
+C11 now has a full intrinsic curved-background theorem for the actual
+normalized averaged block, with constants uniform in volume and step.
+The [final acceptance review](../research/stage35_followup_20261124/compact/curved_operator_independent_review.md)
+checks every unchanged clause. Exact staircase reconstruction and the
+actual stationary equation supply the geometry. Complete connected
+matrix coefficients supply the inverse, scalar logarithm and positive
+inverse square root after nonlinear composition. All fluctuation
+coordinates, determinant factors, source contacts and generated fermion
+degrees remain.
+
+The final estimate includes the joint integral over all Gaussian balls
+and all eighty nonroot forest Haar variables per coarse cell. Original
+source cross and contact terms stay inside that integral when they
+depend on the forest variables. Explicit positive source radii and the
+complete marked coefficient norm are part of the theorem. The source
+and normalization interfaces have a
+[separate review](../research/stage35_followup_20261124/sources/curved_operator_source_review.md).
+
+No extra point is assigned to C07, C12 or C14. The compact complement,
+critical mass and physical source normalization, actual next-input
+membership, interacting induction, continuum hierarchy and charge
+algebra retain their original obligations. The theorem contains the
+original bare-zero Wilson input; it does not assert that every later
+interacting output stays in that class.
+
+The updated totals are
+
+\[
+ 24,\quad26,\quad
+ 10+8+11+0+6+0=35.
+\]
+
+All seventy-five milestone identifiers, weights, categories, acceptance
+clauses, dependencies, route definitions, completion targets and scoring
+rules remain identical. Their canonical core SHA-256 is
+
+    dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d
+
+The [integrity certificate](stage35_followup_integrity_certificate.json)
+records the baseline, proof pin, all sixty-five new evidence blobs and
+the exact two status changes. The generated catalogue and accounting
+validator pass. Five new finite scripts and four incorporated native
+scripts were executed for their stated finite claims; their
+[verification record](../research/stage35_followup_20261124/verification_manifest.json)
+does not substitute for the analytic reviews. These are internal
+reviews, not external refereeing or formal proof certification.

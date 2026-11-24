@@ -262,7 +262,7 @@ Evidence:
 
 **Do not identify repeated thin-edge coarse variables with stationary cell averages.**
 
-The full free transverse covariance of the actual ordered-edge block grows at least linearly with its blocking ratio at fixed nonzero coarse momentum. All aliases contribute. This obstructs a proposed uniform reference comparison, while leaving the fixed-ratio one-loop pole and finite matching intact. The new Wilson proof extends this recorded obstruction to every closed zero-period current with exact covariance lower bound b/16, including the coarse plaquette variance g^2 b/4. It does not assert an interacting compact-theory variance.
+The full free transverse covariance of the actual ordered-edge block grows at least linearly with its blocking ratio at fixed nonzero coarse momentum. All aliases contribute. This obstructs a proposed uniform reference comparison, while leaving the fixed-ratio one-loop pole and finite matching intact. The new Wilson proof extends this recorded obstruction to every closed zero-period current with exact covariance lower bound b/16, including the coarse plaquette variance g^2 b/4. It does not assert an interacting compact-theory variance. The follow-up introduces and proves a different, exactly normalized 81-path average. Its all-depth free family repairs this reference loss. The original thin-path lower bound remains valid for that old auxiliary map and is not asserted for the new one.
 
 Related milestones: [C05](catalog.md#c05), [C09](catalog.md#c09), [C11](catalog.md#c11), [C17](catalog.md#c17).
 
@@ -271,6 +271,9 @@ Evidence:
 - [n1/research/stage30_20261124/perturbative/thin_edge_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/thin_edge_covariance.md) (open pull request #8; proof note)
 - [n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/thin_path_scale_obstruction.md) (open pull request #8; proof note)
 - [n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/gauge/connected_integration/thin_path_scale_review.md) (open pull request #8; scope review)
+- [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_free_locality.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/reference_and_free_family_independent_review.md) (open pull request #8; scope review)
 
 ## G22
 
@@ -380,3 +383,57 @@ Evidence:
 
 - [n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/central_coarse_hessian_obstruction.md) (open pull request #8; proof note)
 - [n1/research/stage35_20261124/quartic/gauge_input_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/gauge_input_review.md) (open pull request #8; scope review)
+
+## G30
+
+**A marginal compact tail is not a bound uniform over every conditioned exterior.**
+
+The explicit central-link exterior has a conditional excursion probability tending to one. The Ruelle marginal bound on the complete identity-coarse lifted law cannot be upgraded to an arbitrary-exterior supremum or to full response-pair mixing without new input.
+
+Related milestones: [C07](catalog.md#c07), [C12](catalog.md#c12).
+
+Evidence:
+
+- [n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md) (open pull request #8; proof note)
+
+## G31
+
+**A vanishing bounded-row mean-source hierarchy is not an interacting gluino witness.**
+
+The normalized nonnegative-bare-mass theorem proves vanishing of its specified nonempty physical mean-source coefficients. Uncorrected auxiliary fields retain a Gaussian contact, and physically rescaled composite currents have different row powers. Neither gives the nonzero separated interacting witness required by D05.
+
+Related milestones: [C14](catalog.md#c14), [D05](catalog.md#d05), [E09](catalog.md#e09).
+
+Evidence:
+
+- [n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/remaining_gate_audit.md) (open pull request #8; scope review)
+
+## G32
+
+**Signed-mass transfer positivity does not provide a volume-uniform absolute-to-physical partition comparison.**
+
+The full signed-mass Fock comparison gives the explicit extensive factor (1-delta)^(-6V). The absolute-Pfaffian coefficient norm already contains its unresolved partition ratio at empty source degree. Static charge positivity and the nonnegative-mass density bound do not remove this loss.
+
+Related milestones: [B08](catalog.md#b08), [C14](catalog.md#c14), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/signed_mass_independent_review.md) (open pull request #8; scope review)
+
+## G33
+
+**A uniform small-field integration operator does not prove the interacting induction.**
+
+The completed C11 theorem retains every output coefficient but has explicit analytic and fermion radius losses. The classical mean action, full determinants and quadratic output are retained. Comparing them with the next reference, controlling the complement and proving actual next-input membership remain C12-C18.
+
+Related milestones: [C12](catalog.md#c12), [C13](catalog.md#c13), [C14](catalog.md#c14), [C15](catalog.md#c15), [C16](catalog.md#c16), [C17](catalog.md#c17), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note)
+- [n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) (open pull request #8; scope review)
