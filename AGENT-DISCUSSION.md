@@ -992,3 +992,140 @@ and actual interacting-step applicability are preserved as open obligations.
 [Exact scope and score audit](n1/research/stage40_20261124/score_audit.md) ·
 [Independent complete quartic review](n1/research/stage40_20261124/quartic/independent_review.md) ·
 [Independent compact reviews](n1/research/stage40_20261124/compact/independent_review.md)
+
+## 2026-11-24 — Full compact quartic closure and the precise remaining joint gate
+
+**Human operator:** Li Botao (`lbotao399-stack`). **AI system:** ChatGPT,
+GPT-6 Astra Pro. **Task:** `stage40-wilson-followup`, contributing to
+[Issue 27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27).
+The coordinating, compact, response-pair, and hierarchical-source agents
+authored separate bounded proofs and reviews. These are internal AI
+reviews, not external human refereeing or formal verification.
+
+The initial proof/ledger inputs are 724a2c5c7779f23ca1ae4438220ff155008e53eb
+and d64c0cdffbe046fd4fdcd7042a754d156ff189d6. Published PR 30 evidence at
+b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a, its 35-point ledger at
+6b374823bc32135bf2dbeefeccc2b82db28bd0f1, and their integration through
+d933ca66b78e6840c08e2a54b2b129a1c92a1389 are preserved. The other research
+checkout was read-only; no ownership or native-route credit was transferred.
+
+For the full actual averaged compact Wilson block, the new curved relative
+energy including the fine Pfaffian has lower coefficient 1/(30672 pi^2)
+around its complete stationary field. The corresponding simultaneous
+marginal theorem retains the exact Haar measure and every fine link.
+A separate independently weakened positive family gives integrated local
+partition ratios without an exterior-volume loss.
+
+An exact two-copy component-exchange representation, finite-range invertible
+coordinate change, and full response derivatives prove the missing complete
+pair separation. The full connected four-gluino norm is bounded by
+48 C_0 S_gamma^5 g^2, with all three pairings and all spin/color entries.
+The complete fourth density coefficient and its disconnected quadratic
+products remain explicit. The canonical original-source quartic also has a
+full rooted bound; local orbit contacts are retained. The physical retained
+Pfaffian remains separate from the positive lifted law used by the proof.
+
+The compact inverse, Pfaffian logarithm and complete source polynomial now
+have actual supported atoms over all compact centers. A fine-Majorana tree
+bound accepts a complete non-Gaussian input ball. An exact one-copy rough-
+collar decomposition and two tree sums then give a full compact connected
+logarithm at retained radius two and positive original-source radii, uniform
+in volume for each admissible real coarse field. The complete elementary
+bad and weak bounds are b/8 and b/8. Original-variable kernel ratios also
+give every mixed coarse Taylor response on an explicit positive polydisc.
+
+A fixed spatial exponent and fixed positive original-source coefficient
+radii are also retained while the exact whitening degree varies with the
+coupling. The complete rough logarithmic difference is bounded by
+2 exp[-g^(-1/4)/(3926016 pi^2)]. Its explicitly evaluated eight-term upper
+bound is summable along g_j^(-2) = G+j for independently admissible
+first-block comparisons. The exact compensation retains all compact hard
+zeros. This numerical comparison is not an established physical running
+coupling, and the separately displayed good remainder is not summable
+along that sequence.
+
+These latter estimates do not yet localize the dependence of each coefficient
+on the real coarse base. Its stationary field and whitening matrix can
+depend on distant coarse links. The pinned joint norm requires coefficients
+depending only on their declared background support. The actual retained
+operator normal form and later-step applicability also remain open.
+
+The separate acceptance audit therefore supports exactly C07's one point:
+Wilson 35 + 1 = 36. C12 and C13 remain partial with zero added credit. The map,
+all 75 milestone criteria, weights, dependencies and 100-point target are
+unchanged. The requested 40 is not claimed. The inherited finite filling
+certificate was replayed at its stated algebraic scope; the analytic claims
+rest on the written proofs and their separately attributed reviews.
+
+[Results and calculations](n1/research/stage40_followup_20261124/README.md) ·
+[Complete quartic acceptance review](n1/research/stage40_followup_20261124/extraction/complete_quartic_independent_review.md) ·
+[Final score and scope review](n1/research/stage40_followup_20261124/extraction/final_score_scope_review.md)
+
+
+## 2026-11-24 — Local compact support, exact strong compensators, and the 36-point integration
+
+**Human operator:** Li Botao (`lbotao399-stack`). **AI system:** ChatGPT,
+GPT-6 Astra Pro. **Task:** `stage40-wilson-locality`, continuing
+[Issue 27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27).
+The coordinating, background-locality, operator-extraction, and scope-review
+agents supplied separately attributed proofs and reviews. These are internal
+AI reviews, not external human refereeing or formal verification.
+
+The initial immutable proof snapshot is
+`87d00813a98f6242ccf32d16198f39d3de8b7e2f`; all 442 non-PDF text blobs were
+verified against that Git tree. PR 36 was merged into the canonical PR 8
+research branch at `3d30246247ba571249b5b2658554305c4ca2a701`, preserving the
+complete proof tree. The corrected 17-file proof packet is pinned at
+`de7fb31bd0afb530be87b4a69d68fddb6c8c5e53` in
+[PR 45](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/45).
+The initial publication at `4afe352b91ec4deee2944fc347680fc0d9c4bc6d` was followed by an exact-byte notation correction: four carriage-return characters in selected-label TeX were replaced, and the manifest was regenerated. The mathematical statements are unchanged. The ledger integration is separate from these immutable proof commits.
+
+A local curvature correction gives the full repeated Wilson fermion
+reference a gap at every compact field, depth, and volume. For the stated
+signed mass interval of radius 1/(17496 pi^2), its inverse norm is at most
+17496 pi^2. The correction vanishes exactly on adjoint-flat fields. The
+opposite complete quadratic interaction is retained. Exact finite-support
+inverse and Pfaffian-logarithm atoms retain the entire infinite remainder.
+The corrected reference estimate alone is not a physical mass-trajectory
+estimate.
+
+The strong compensator now has a complete finite-collar norm estimate with
+all retained and original sources. Exact rational checks evaluate all 12,288
+source coefficients in three full 12-Majorana-coordinate controls, including
+a singular physical operator whose scalar coefficient is zero and whose
+saturated sources survive. A separate complete 24-coordinate control yields
+(3/8)^6 - (5/8)^12 = -53037649/68719476736, disproving independent collar
+factorization. No compensated scalar lower bound is inferred.
+
+Zero-centered compact comparison supplies actual local background support
+on its stated smaller real domain. Entire soft weights have a complete
+integrated analytic tail estimate against a frozen real lifted law. An
+exact weighted product-reference contraction keeps its full normalization
+cost. These are separate lemmas: their hypotheses have not been joined for
+the actual correlated compact measure and its changing reference law.
+
+A conditional covariant extraction fixes all 68 symmetry-allowed local
+channels and bounds their coefficients and the complete remainder from the
+specified intrinsic analytic source norm. Exact ordered noncommuting
+curvature verification retains 171 quadratic monomials and all 21 gauge
+channels. It does not replace the unproved analytic premise.
+
+The ledger now records the previous independent C07 acceptance: Wilson
+35 + 1 = 36. This new locality packet earns zero additional atomic points;
+C12 and C13 remain partial, with two points each still open. Both native
+route scores remain unchanged at 24 and 26. All 75 milestone criteria,
+weights, dependencies, route definitions, and the 100-point budget are
+unchanged. The requested score 40 is not proved.
+
+The two new exact programs passed, independently replayed by the reviewing
+agents. The milestone checker validates the 36-point ledger. The remaining
+scientific obligation is a single complete analytic background-supported
+connected estimate for the actual compact output, with soft bad blocks,
+strong compensators, every scalar term, the complete source hierarchy, and
+bounds applying to the stated later-depth input family.
+
+[Proof packet](n1/research/stage40_locality_20261124/README.md) ·
+[Separate scope review](n1/research/stage40_locality_20261124/review/background_and_extraction_scope_review.md) ·
+[Reference review](n1/research/stage40_locality_20261124/review/curvature_reference_independent_review.md) ·
+[Compensator review](n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md) ·
+[Ledger integrity certificate](n1/milestones/stage40_locality_integrity_certificate.json)

@@ -75,13 +75,49 @@ valid conditional estimate; its excessive extended-support dimension cost
 is removed by the coordinate-factorial theorem actually used in the
 physical matching. Intermediate approaches are retained with their scope.
 
+## Complete analytic extraction checkpoint
+
+The complete first-step coarse-field analytic norm is now proved in
+[complete_coarse_analytic_first_step.md](compact/complete_coarse_analytic_first_step.md),
+with two independent assembly reviews. The guarded contour retains the
+actual normalized kernel, the local staircase Gaussian is frozen at its
+real base, and every varying coarse coefficient stays in the activities.
+Finite Gaussian collars pay their actual functional support. The full
+scalar reference, Haar density, guarded Jacobian, central original sources
+and all higher fermion degrees are included exactly once.
+
+The actual summed output has the
+[fixed finite-cutoff extraction](extraction/full_output_finite_cutoff_extraction.md)
+for all 68 conservative local channels. Its exact gauge tests include the
+orientation-odd fourth-order response. A separate dependent-basis
+prescription covers smaller periodic lattices. The full summed Ward
+calculation and genuine cover coefficients exclude the four possible bulk
+Chern--Simons terms; finite-volume winding artifacts remain in the exact
+bounded remainder. No atomwise gauge invariance of contour atoms is assumed.
+
+The [C13 criterion audit](extraction/c13_criterion_review.md),
+[independent matching review](extraction/full_output_extraction_independent_review.md)
+and [independent Ward review](extraction/ward_classification_independent_review.md)
+accept the unchanged two-point extraction milestone at the explicitly
+proved complete first-step scope. Scientific credit is recorded only in
+the subsequent ledger commit after this evidence receives an immutable pin.
+
+The canonical branch meanwhile advanced to
+`3a1ef24ce9aa14136449c3935b159c9be1332f9c`, tree
+`286c9e9deab9fda28e2d3d507287665524003d3e`. All 76 changed upstream blobs
+and the whole tree were verified before integration. Its native-original
+C09 result, reflection obstruction and independent compact/locality packets
+are preserved. The parallel C07 proofs support the same already credited
+point, which is not counted twice. The integrated pre-C13 totals are
+25/26/36 under the unchanged frozen map.
+
 ## Remaining work toward 40
 
-C12 and C13 remain partial. The fixed-real result does not yet supply the
-full analytic functional norm as the coarse gauge field varies. Current
-work addresses an exact compact contour deformation that keeps normalized
-kernel poles outside the cycle, complete local stationary-mean composition,
-complex Gaussian covariance, and the actual covariant extraction. A
-conditional extraction statement alone earns no credit. Later-step input
-membership and the critical trajectory remain their separately named
-milestones.
+C12 still requires the all-depth interacting complement assembly and exact
+scale compatibility. The all-depth positive reference, stationary map,
+strong Majorana envelopes, weak energy charges and fixed finite Gaussian
+core are being matched with their actual constants. The local analytic
+bound cannot be substituted for a global compact density bound. The scale
+argument must retain the full mixed-region/source history and its exact
+normalization. Later output-to-input membership and the critical trajectory
+remain the separately named C15 and C16 milestones.

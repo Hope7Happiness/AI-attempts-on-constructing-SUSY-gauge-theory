@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-24",
+  "operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_proof_commit": "87d00813a98f6242ccf32d16198f39d3de8b7e2f",
+  "canonical_input_integration": "3d30246247ba571249b5b2658554305c4ca2a701",
+  "input_text_blobs_verified": 442,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux"
+  },
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/stage40_locality_20261124/compensator/verify_complete_compensator.py",
+      "result": "PASS",
+      "source_subsets_checked": 12288,
+      "physical_scalars": [
+        1,
+        0,
+        9
+      ],
+      "reference_scalars": [
+        8281,
+        5625,
+        2304
+      ],
+      "nonfactorization_difference": "-53037649/68719476736"
+    },
+    {
+      "command": "python3 -I -B n1/research/stage40_locality_20261124/extraction/verify_covariant_curvature_jet.py",
+      "result": "PASS",
+      "quadratic_monomials": 171,
+      "nonzero": 63,
+      "zero": 108,
+      "noncommuting_matrix_differences": 84
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "result": "PASS before ledger integration; historical totals24/26/35"
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "result": "PASS before snapshot integration; eleven tasks and nine PR snapshots"
+    }
+  ],
+  "supported_scores": {
+    "native_original": 24,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "score_scope": "The previously separately reviewed C07 proof supports35+1=36. New C12/C13 results in this packet are partial and earn zero. The later ledger commit records the accepted C07 mechanically.",
+  "review_files": [
+    "review/background_and_extraction_scope_review.md",
+    "review/curvature_reference_independent_review.md",
+    "extraction/strong_compensator_review.md"
+  ],
+  "limitations": [
+    "Finite computations check their complete executed algebra only.",
+    "AI scope reviews are not external human refereeing or formal verification.",
+    "C12/C13 analytic compact joining and actual later-depth compensated family remain open."
+  ],
+  "files": [
+    {
+      "path": "n1/research/stage40_locality_20261124/README.md",
+      "bytes": 8545,
+      "sha256": "b3afbfdc33694b5fd1ab122afccdda0c0485f01350144f043cc1f3256fe66013",
+      "git_blob_sha": "f049652c444ede581f6e37bf1489314309988a8d"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/background/analytic_soft_partition.md",
+      "bytes": 11826,
+      "sha256": "c2c711ae6a8e46afb095bfbf54d82c79b54607bf4fb6619e4a1554e032d48d62",
+      "git_blob_sha": "60222975cb4be4798ade2765cbcdc2fed2959657"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/background/weighted_product_contraction.md",
+      "bytes": 11764,
+      "sha256": "ed58458be5a573857584270cb88701c081908360c90dba98adf32747e93b2d7f",
+      "git_blob_sha": "a600234fc2bcdffc583e22b4b77d756c374c7e17"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/background/zero_centered_compact_support.md",
+      "bytes": 20256,
+      "sha256": "75673341e839fb6f3ffff17391963ead2281adc455e50d7c083cc609356dd66b",
+      "git_blob_sha": "8d9dcd46386458a4baf1312e853f5f9098d6c0e3"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/compensator/complete_compensator_certificate.json",
+      "bytes": 52175,
+      "sha256": "158e988eb2c8abaf47a0addd1ec3ff0dc31a18198060e0f3f1831e1ec96fab6c",
+      "git_blob_sha": "b937b0895d967a0913ac68a4457102815e2e38cc"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/compensator/complete_strong_source_bound.md",
+      "bytes": 9878,
+      "sha256": "f4d4d40e0a5210715d26873f4248bd6612e02bb081b480ad6ef2b764523a721f",
+      "git_blob_sha": "f259f72b3faeedc7bd1027e9bf5de32d8ac9cd97"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/compensator/verify_complete_compensator.py",
+      "bytes": 7825,
+      "sha256": "7d98332e3f2a4571371771c3ce357aa000ad86fd35a67719d04bf34417e90a94",
+      "git_blob_sha": "79793c5d704e720a4821b5e8d23ef35a7a572ed9"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/extraction/covariant_complete_extraction.md",
+      "bytes": 18657,
+      "sha256": "d0a1441fbbcb598e3588c95faed850d27436904c514e8c04910c9ce9927151a6",
+      "git_blob_sha": "ca37da1766558575dfa92cb4a6fde8c696354765"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/extraction/covariant_curvature_jet_certificate.json",
+      "bytes": 29420,
+      "sha256": "aa0de035dfdd4822f738bde3616409a68a9d822c9302287822b090a55763d1f3",
+      "git_blob_sha": "5521de46abb5d11a282d6dd65aabf1fe703f1954"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md",
+      "bytes": 13636,
+      "sha256": "1ad45fa5cb6d7d6b4f5780ea928d1afbbaf096b1cb5128b2c079c8c9e2e367fe",
+      "git_blob_sha": "2f0f13babac68c8f2d4e50f5cf6dba586d18960a"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/extraction/verify_covariant_curvature_jet.py",
+      "bytes": 9504,
+      "sha256": "ef98dd2ab9310922b1735b5ba1e1b7ba04c73aa2b07a43c23a645a996527a369",
+      "git_blob_sha": "bfdbd6483d60d2130a1c25b2b555cb2e5491884c"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/extraction/work_packet.md",
+      "bytes": 2661,
+      "sha256": "fc19bd48c9f60c0eef987fac798fd1cb9dff46597f8beaa0fb23445077e89c7d",
+      "git_blob_sha": "e01a15b29883080bcce6fdb51845063598fe0fef"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/review/all_compact_curvature_gap.md",
+      "bytes": 22386,
+      "sha256": "b4c241f8542fbd4067beff3d555bbdbc9dd57205c5b354e3103044599f88fcc3",
+      "git_blob_sha": "9e4a9b9630563ab5e1a0a8b6fde63867530bdf01"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/review/background_and_extraction_scope_review.md",
+      "bytes": 18309,
+      "sha256": "08122c4e43d6c5831cf064ae9a561a6fe34553b97ae94aa0a9ade4541d43c7ca",
+      "git_blob_sha": "6587fc4fb069462edadc8a76f9416e8960842863"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/review/curvature_reference_independent_review.md",
+      "bytes": 5356,
+      "sha256": "7b13997d3329239c1d41ed85c0755702628f8d92cf76a22b3d9949e7abf4399f",
+      "git_blob_sha": "3eb14b1afa1190b62e2952d9a8f1b4422220036c"
+    },
+    {
+      "path": "n1/research/stage40_locality_20261124/work_packet.md",
+      "bytes": 3743,
+      "sha256": "8c347390a5754e7c7fa16adbff27423fb3b2bc6b7c5449148612696140d0ba9d",
+      "git_blob_sha": "47b56a17ead95087a22d69bef42092458a1901b5"
+    }
+  ],
+  "publication_correction": "An independent provenance review found four carriage-return bytes in the selected-label TeX, which normalized to linefeeds during the first GitHub publication. They are replaced by explicit TeX mathrm tokens and the exact byte hashes are regenerated. This is a notation and provenance correction; the statement, proof, source coefficients and score are unchanged."
+}
