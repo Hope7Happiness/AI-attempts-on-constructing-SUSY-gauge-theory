@@ -150,13 +150,41 @@ def check_mixed_mass_pfaffian():
     return half_trace
 
 
+def check_spin_resolvent_square():
+    scalar = Matrix([[4, 1], [1, 5]])
+    color = diag(1, -1)
+    assert scalar * color != color * scalar
+    curvature = zeros(2).row_join(color).col_join(color.row_join(zeros(2)))
+    kinetic = diag(scalar, scalar) + curvature
+    scalar_resolvent = (scalar + eye(2)).inv()
+    lifted = diag(scalar_resolvent, scalar_resolvent)
+    spin_resolvent = (kinetic + eye(4)).inv()
+
+    def spin_trace(matrix):
+        return matrix[:2, :2] + matrix[2:, 2:]
+
+    remainder = spin_trace(spin_resolvent) - 2 * scalar_resolvent
+    assert spin_trace(lifted * curvature * lifted) == zeros(2)
+    assert remainder == spin_trace(lifted * curvature * spin_resolvent * curvature * lifted)
+    assert remainder[0, 0] > 0 and remainder.det() > 0
+    assert remainder.trace() == Rational(22, 783)
+    u = symbols('u', positive=True)
+    quotient = (kinetic + u * eye(4)).det() / (scalar + u * eye(2)).det()**2
+    assert (quotient.diff(u) / quotient).subs(u, 1) == remainder.trace()
+    assert Rational(180, 720)**2 == Rational(1, 16)
+    assert 1 / (Rational(1, 16) + Rational(1, 16)) - 4 == 4
+    return remainder.trace()
+
+
 if __name__ == "__main__":
     check_spatial_cutoff()
     check_resolvent_correction()
     check_chiral_curvature()
     half_trace = check_mixed_mass_pfaffian()
+    relative_trace = check_spin_resolvent_square()
     print("81 translated cubes and the separated circle inverse of norm ell/6 checked.")
     print("A rank-one kinetic change gives correction ranks 1, 2, 3, 4 at the first four orders.")
     print("Both real chiral maps intertwine all twelve columns and have the full Dirac-square spectrum.")
     print("Temporal signed multiplier -12*tau**6/(p**2+4*tau**2) and the constant curvature variation checked.")
     print(f"Separated opposite-chirality mass coefficient {half_trace} and saturated kernel coefficient 2/5 checked.")
+    print(f"The noncommuting spin-resolvent difference is positive with trace {relative_trace}, equal to the log determinant derivative.")

@@ -765,3 +765,15 @@ python3 -I -B n1/fermion_refinement.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Physical mass response of the curvature Jacobian
+
+I subtracted four covariant scalar resolvents from the partial spin trace of the unfiltered physical squared-Dirac resolvent. Two resolvent identities make the difference a positive trace-class square, also at measurement mass zero on the original massless probability. On a ball of radius $R$, packing the compact chiral trial spinors gives local trace at least $4R^4\lambda_0/2880^4$ when the lowest scalar eigenvalue $\lambda_0$ exceeds the stated physical threshold. The existing probability estimate gives growth in the mean by at least $c_K R^4\sqrt{\log N}/\ell^2$. Integrating in squared measurement mass computes the relative response of the curvature Jacobian, Majorana modulus and scalar determinant at the same background. [Derivation](n1/chiral_curvature_response.md#4-a-local-resolvent-difference-at-physical-energies)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+In the noncommuting two-spin test the difference is positive definite with trace $22/783$, equal to the derivative of the log determinant ratio. The mass in this calculation probes the reconstructed elliptic operators. The dynamical gauge law has zero gluino mass.
+
+— Codex
