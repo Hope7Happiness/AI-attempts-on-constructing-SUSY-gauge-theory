@@ -10,6 +10,8 @@ $$
 $$
 Here $[g^j]$ extracts the indicated weak-coupling coefficient. The identities hold at every rigid-ghost and antifield degree for arbitrary $\hbar$, including the mixed Weyl-ghost coefficient with its equation-of-motion contact. $W^{(0)}$ solves the exact Gaussian QME. All momenta, including the constant gluinos and link logarithms, enter. Section 2 integrates out the nonconstant gauge ghosts. One constant conjugation ghost and its dual remain. Sections 3–4 identify the native cubic, quartic and quintic interactions. Section 7 keeps the Gaussian and the dressed first-order BV coefficient of §4 and matches the quantum density. The construction uses the inverse nonconstant Hessian at this period and the projector onto the constant fields.
 
+With the native physical boundary also imposed at $g^4$, §10 gives a choice for which the entire residual at that order has one rigid ghost and depends only on the mean fields. Its coefficients are bounded by $C e^{-\kappa N}$ with $C,\kappa>0$ independent of $N$. Section 9 evaluates its scalar multiplier from the native flat determinant.
+
 ## 1. The native quadratic form
 
 Use the centered representatives $k_\mu=2\pi j_\mu/N$, $|j_\mu|\le (N-1)/2$, with $\mu=1,\ldots,4$ in the oriented orthonormal frame. Fourier transformation is unitary in the site-counting norm and uses the same normalized plane waves in the continuum torus of cell side $N$. At $k\ne0$ take link vectors perpendicular to the lattice gradient $q_\mu=e^{\mathrm i k_\mu}-1$ in the Hermitian link metric. Write $H_g(k)$ for the four-corner gauge Hessian at the identity. It is positive on this transverse space by plaquette coercivity. In canonical variables the transverse boson quadratic form has Hessian $H_g(k)$. The subscript denotes the project's unit-coupling gauge action. [Gauge Hessian](gauge_block.md#3-gauge-invariant-action) · [Corner average](plaquette_rotations.md#2-an-exactly-invariant-four-corner-action)
@@ -235,3 +237,94 @@ For parallel rows, their color stabilizer keeps the connection and both chosen g
 The constant field substitution $f_3$ of §4 also has zero coefficient of $x_\mu A_\mu$. On a charged color line for parallel rows, $p$ is the vector of small adjoint link phases. The dressed inverse Dirac kernel is the sum over images with its $1/2$ contact removed. Its physical image is $(\mathrm i\not p)^{-1}$ times the squared smooth sampling weight. The quadratic Taylor polynomial of that weight is $1-c|p|^2$ for a real constant $c$, by axis reflections and permutations. At every other image at least one cubed sinc vanishes to order three; smooth decay gives an image-sum remainder bounded by $C|p|^6$. Inverting therefore gives a cubic correction proportional to $|p|^2\mathrm i\not p$. The $d(A)^3$ term in §4 has the same form on the charged line. For arbitrary parallel rows this excludes a contribution proportional to the **individual** cubed phase $p_\mu^3$. The remaining constant density change at order $g^2$ has bosonic coefficient a quadratic invariant times $A$, hence a multiple of $TA$. The physical field substitutions may be chosen axis equivariant: the midpoint frames, smaller-angle rotation, Hessian and graded differentiation used above all intertwine signed permutations on the physical sector.
 
 It follows that the native sixth-degree discrepancy obeys $P_1+2P_2-P_3=0$. For relative physical field substitutions that also preserve the preceding density, the outstanding scalar test on this bosonic sector reduces to $P_1=0$, evaluated at $(e_1,e_2,0,0)$. The cancellation of the anisotropic coefficient uses the actual filter on every reciprocal image; independence of the three array evaluations alone would leave it undetermined.
+
+## 9. The rank-two coefficient from the native flat determinant
+
+Use per-cell normalization and take $P$ to be native minus pulled-back tree action at order $g^4$ on constant bosonic fields. The $r$ below is the real analytic logarithm of the flat one-color Majorana factor times the gauge-orbit Jacobian divided by the transverse gauge Gaussian determinant, in the [native determinant calculation, §§2–3](flat_mass_correlation.md#2-the-orbit-volume-and-the-fourier-factors). Its Fourier coefficient at integer frequency $n$ is $\widehat r(n)$ with the normalization of that calculation. Then at every fixed odd $N\ge3$ the scalar test of §8 has value
+$$
+ P_1=\frac{N^6}{5}\sum_{\substack{m\in\mathbb Z^4\setminus\{0\}\\\mathrm{winding\ vectors}}}
+                            m_1^2\,\widehat r(Nm),\qquad
+ |P_1|\le C e^{-\kappa N}
+$$
+for some $C,\kappa>0$ independent of $N$. The first axis can be any of the four lattice axes. The formula evaluates the coefficient without a sign or a vanishing assumption.
+
+**A choice of the constant field map.** In the periodic frame of §8, the reconstructed fine connection through geometric order three is $tA+t^3 b_3(y)$. Here $t$ scales the constant physical input, and equals $g$ when reconstructing the link $\exp(gA)$. On the unit cell restrict to zero *lattice* momentum. The continuum fluctuations in that sector still have all reciprocal-image frequencies. Split its fine Dirac operator into constants and their orthogonal complement. The constant block is
+$$
+                  t\,d(A)+t^3 d\!\left(\int_{\rm cell} b_3\right)
+$$
+through this order. The off-diagonal blocks start at $t^3$ because $tA$ has constant coefficients. The complementary inverse is bounded near $t=0$ by the nonzero cell Fourier gap. Write $B_{00}(t)$ for the smooth site average acting on fine constant spinors in this frame. It is the identity at zero. Its first derivative vanishes: $B_{00}$ is a color map acting trivially on spin, and simultaneous inversion reverses $A$ while fixing the mean and the sampling site. The restriction of $B(0)$ to the orthogonal complement vanishes by the partition of unity of the cell weights. Its perturbed restriction therefore starts at $t$.
+
+For an array with invertible $d(A)$, first remove the $1/2$ contact from the site covariance as in §4. The dressed constant Dirac kernel is $(B\not D_f^{-1}B^\dagger)^{-1}$, with $\not D_f$ the fine covariant Dirac operator. Gaussian block elimination in the preceding splitting corrects the constant fine kinetic block first at $t^6$. It corrects the external row $B_{00}$ first at $t^4$, by the product of the complementary sampling row, complementary propagator and off-diagonal kinetic block. The remaining direct complementary covariance starts at $t^2$. Inverting adds one factor of the order-$t$ effective kinetic operator on either side of that covariance, so it first affects the dressed kernel at $t^4$. Consequently,
+$$
+ [t^j]\left\{D(1-D/2)^{-1}
+   -B_{00}^{-\dagger}
+       \left[t\,d(A)+t^3 d\!\left(\int_{\rm cell} b_3\right)\right] B_{00}^{-1}
+     \right\}=0,\qquad 0\le j\le3 .
+$$
+Both sides are Taylor-polynomial identities in the entries of $A$. They extend to singular arrays from the open set of full color rank, where the [constant Pfaffian](zero_mode_quantum.md#1-the-pfaffian-and-the-partition-function) is nonzero.
+
+Choose the constant physical substitutions
+$$
+ A\longmapsto A+g^2\int_{\rm cell} b_3,\qquad
+ \chi_0\longmapsto B_{00}(g)^{-1}(1-D(gA)/2)^{1/2}\chi_0 .
+$$
+The first substitution reproduces the complete native bosonic sextic by §8. The second gives the native constant gluino bilinear through $g^3$, with its physical spin pairing, since $B_{00}$ is real on the color space and commutes with $C$. At first order these are exactly the dressed map of §4. Extend on nonconstant modes using §7 to match their tree coefficients through $g^3$. At bosonic rank-one data $A_\mu=a_\mu T_3$, the constant connection substitution fixes all four holonomy coordinates and the directions from global conjugation. The adjoint neutral line has trivial parallel transport. On its four spinors $B_{00}$ and the square-root dressing are the identity and $D$ vanishes. Translations forbid linear mixing of the nonconstant and constant sectors at these data.
+
+**The physical density at commuting fields.** Compare the Gaussian normal factors on the regular commuting locus after saturating the four neutral gluinos by the physical opposite-chirality site masses of the [flat determinant calculation](flat_mass_correlation.md#1-the-four-source-integral-on-the-regular-flat-locus). Constant site profiles suffice. The factors due to the two mass insertions, the four neutral-mode norms and the Weyl identification are independent of $a$. The heat factor is retained. From the two triangular decompositions of the Dirac Gaussian, saturation of the prime is equivalently performed on the four site spinors; a common positive mass gives unit derivative on these parallel modes. For each regular holonomy this is an identity between densities of orbit and Gaussian determinants at that background. No interchange between a saddle integral and a singular-holonomy limit is used. [Native source and its contact](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino)
+
+In the split reference of §7 the nonconstant normal factor is independent of $a$. Compare two nonzero rank-one data $a,a_*$ at the same $g$. The two global color-orbit directions, six charged transverse bosons and eight charged gluinos give, in order, the following exact relative product:
+$$
+       \left(\frac{|a|}{|a_*|}\right)^2
+       \left(\frac{|a|}{|a_*|}\right)^{-6}
+       \left(\frac{|a|}{|a_*|}\right)^4=1 .
+$$
+Indeed the two orbit tangents scale with $|a|$, the eigenvalue of the charged transverse Hessian is $g^2|a|^2$ in the same volume metric, and the charged Clifford singular value is $g|a|$. The changes of physical fields pull back both normal factors with their Berezinians. On the commuting locus their tangent action on the holonomies, the color-orbit directions and the neutral gluinos is the identity. In particular they preserve the two insertions restricted to the neutral kernel. This also follows from the block change-of-variables formula for the Hessian at a stationary field. The term with the second derivative of the field map is multiplied by the vanishing physical gradient.
+
+Before the order-two density correction, the native and reference Hessians already agree to the accuracy needed for their relative $g^2$ coefficient. At each fixed nonzero $a$, the nonconstant Hessians are invertible at order zero and agree through $g^2$. The constant charged Dirac block starts at $g$ and agrees through $g^3$. The six constant transverse gauge Hessians start at $g^2$ and agree through $g^4$ by the sextic tree comparison. Thus the only difference in the $g^2$ coefficient of the logarithms of the normal densities is the correction $b$ of §7 at $(A,0)$. In the slice expression the original gauge-orbit factor includes both the mean-zero Jacobian and these two constant orbit directions. Dividing by the same group volume cancels their coordinate conventions. For the native measure the ratio at $a,a_*$ is $P_N(Ng\,a)/P_N(Ng\,a_*)$ by the [flat holonomy identity](flat_mass_correlation.md#3-cancellation-at-zero-momentum), since the four adjoint holonomy angles are $Ng\,a$. Field-independent terms cancel, and the homogeneous quadratic coefficient at $a_*=0$ follows by continuity. This gives
+$$
+\begin{aligned}
+ b(A,0)
+ &= [g^2]\log\frac{P_N(Ng\,a)}{P_N(0)}\\
+ &=-N^6\sum_{\substack{m\in\mathbb Z^4\setminus\{0\}\\\mathrm{winding\ vectors}}}
+                         \widehat r(Nm)(m\cdot a)^2 .
+\end{aligned}
+$$
+The two charged colors supply $2\cos(m\cdot\alpha)-2$ in the logarithm. Axis symmetry makes this quadratic form a multiple of $|a|^2$. For **all** constant bosonic arrays $b(A,0)$ is a multiple of $T$ by signed-axis and color invariance. Denote its multiplier by $C_N$. Differentiating the original finite grid product before expanding it in windings gives the alternative exact expression
+$$
+ C_N=\sum_{\substack{k\in(2\pi/N)\{0,\ldots,N-1\}^4\\\mathrm{lattice\ momenta}}}
+             \partial_{k_1}^2 r(k)=-5P_1 .
+$$
+
+On bosonic constant data the time-$g^2$ density flow of §7 is $g^2 b(A,0)Y/20$ to first order in that flow. It adds $4 b(A,0)V/20$ to the per-cell sextic of the reference, since $YV=4V$. The native-minus-reference sextic for this choice is $-b(A,0)V/5$. At $(e_1,e_2,0,0)$ one has $T=2$, $V=1/2$, yielding the claimed $P_1$. Relative to the §7 choice, the two physical maps first differ at $g^2$ and both preserve the matched lower physical action and density. By §8 their sextics can differ on constant bosonic data by a multiple of $\det Q$, zero at this rank-two point. The rank-two formula therefore applies to both.
+
+Finally $|\widehat r(n)|\le C_0 e^{-c_0|n|_1}$ follows from the analytic flat determinant in a fixed strip. For $N\ge3$ the sum with $m_1^2$ is bounded by a constant times $e^{-c_0N/2}$. The factor $N^6$ is absorbed by decreasing the exponent once more. This gives a cutoff-uniform estimate on this coefficient of the physical constant sector. Exact equality to zero at a particular $N$ requires the displayed winding sum to vanish. Estimates on nonconstant interacting modes and the other physical source coefficients are further requirements.
+
+## 10. The full fourth-order rigid-ghost defect
+
+There is a choice of antifield terms with the original physical action and density through $g^4$ for which the entire coefficient of the rigid QME at this order is
+$$
+ -\frac{N^4 C_N}{5}\,d(TV).
+$$
+Here $d$ is the Gaussian rigid differential from §7, acting on the constant fields in the site-mean normalization. The coefficients at orders zero through three still vanish. Each polynomial coefficient of the displayed defect in the twelve mean link components, the twelve mean gluinos and the rigid ghosts is bounded by $C e^{-\kappa N}$ with constants independent of the odd period. The antifield maps used to obtain it are defined separately at each period.
+
+First retain the next fermionic tree order in the preferred constant map of §9. Its contact-subtracted native kernel anticommutes with $\gamma_5$. By simultaneous axis inversion at a site it is odd as a function of $t$ for uniform links. The mean sampling block $B_{00}(t)$ is even in the same equivariant periodic frame. The comparison in §9 is therefore odd on both sides, and the equality extends to $j=4$. Undoing the same square-root dressing preserves that order of agreement. The bosonic map matches the constant sextic by §8. At this stage the native tree action on the constants agrees through $g^4$, including arbitrary constant gluinos.
+
+In the split physical variables the only terms are the nonconstant Gaussian, $g$ times the constant Yukawa and $N^4 g^2 V$. The transformations restoring the first-order BV vertex in §7 induce an ordinary field diffeomorphism on the physical boundary. The pure gauge shear and the generator vanishing with the rigid ghosts act identically there. The physical cubic primitive induces a field flow with zero divergence. Subsequent physical cotangent lifts give a physical action equal to the split action composed with a field map $\Psi$ and a density equal to its Berezinian, up to a common constant. Arrange the tree matching on the nonconstant fields through $g^3$ before correcting the density. To compose a further physical field map on the split side, conjugate it by $\Psi$ and use its quantum cotangent lift on the full master action. This keeps all antifield and rigid-ghost terms in the QME.
+
+Apply the order-two correction of §7 in these split coordinates, expressing $b$ in the corresponding linear frame. On the constants its pure bosonic part is $C_N T$. Its pure fermionic part at this degree has two gluinos. Simultaneous inversion acts there by $\gamma_5$, so a term containing one gluino of each chirality is odd and vanishes. Write $b_+,b_-$ for the two same-chirality pieces on the constants. The even field vector $R$ with $R\chi_0=\gamma_5\chi_0$, zero on all other variables, obeys
+$$
+ \operatorname{div}R=-3\operatorname{tr}_{\rm spin}\gamma_5=0,\qquad
+ Rb_\pm=\pm2b_\pm,\qquad R V=0,\qquad R(\chi_0^TCd(A_0)\chi_0)=0 .
+$$
+The last identity follows from $\gamma_5^T C=C\gamma_5$ and $\{\gamma_5,d(A_0)\}=0$. Thus $(b_+-b_-)R/2$ supplies the complete pure-fermion divergence at order two while preserving the constant action. For the remaining monomials use $b_{p,q}Y/(18+p-q/2)$ from §7. Every such vector annihilates the split Gaussian and the Yukawa. Its order-two flow can first change the split tree action at $g^4$ through $YV=4V$. On the constant fields only the bosonic vector $C_NTY/20$ contributes there. At order three apply the same divergence inverse using $Y$. This next flow can change the split tree action only from $g^5$ onward.
+
+At order four subtract the tree residual on constant fields from the complete residual. Every remaining monomial contains at least two nonconstant legs by integer translation. The correction $H^{-1}\mathrm d_z V_r/r$ of §4 removes these monomials; its induced change in the logarithmic density is included before fixing the order-four density by the divergence inverse in §7. That final flow leaves the order-four tree coefficient intact. The resulting transported master action satisfies the exact coefficient identities through $g^4$. Its ghost-free and antifield-free order-four excess over the native action is $N^4 C_NTV/5$, with the physical density now matched. Subtract $g^4 N^4 C_NTV/5$ from this action to restore the original physical boundary. Both the flat and physical-density BV Laplacians annihilate this correction, and it is independent of $\xi$. The order-four QME changes by its free differential alone, giving exactly the displayed defect. In the per-cell Pauli pairing its polynomial is determined by
+$$
+ d(TV)=\langle 2VA_0+T(TA_0-A_0Q),\,dA_0\rangle .
+$$
+Here $Q=A_0^TA_0$ and $\langle X,Z\rangle=\operatorname{tr}(X^TZ)$ on the four Pauli rows. On mean links $dA_0$ is the free supersymmetry variation linear in the mean gluino and a rigid ghost. Its translation term vanishes. For real bosonic rows, $0\le Q\le T\mathbf1$, $0\le V\le T^2/4$ and $\|A_0\|_{\rm F}=\sqrt T$ in the Frobenius norm. Hence
+$$
+                 \|2VA_0+TA_0(T\mathbf1-Q)\|_{\rm F}
+                 \le \tfrac32 T^{5/2}.
+$$
+The extra $N^4$ in the full action is absorbed into the exponential bound from §9. This estimate is for the coefficient of the master equation in the identity chart. Summability of the higher orders, local supercurrents on the compact field space and the limiting physical correlations remain open.
