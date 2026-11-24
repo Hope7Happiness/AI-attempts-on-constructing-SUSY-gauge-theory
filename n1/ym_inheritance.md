@@ -1,5 +1,11 @@
 # What the Yang–Mills existence literature supplies to this project
 
+**24 November update:** [the matter-transfer audit](ym_transfer_interfaces.md)
+adds the broader announced gauge–fermion continuum construction and the direct
+$SU(2)$ adjoint specialization of Craig's Proposition 11.1. The pure-YM
+interface limitations below are limitations of that released package; they
+must not be read as limitations of every announced matter construction.
+
 **Source audit, 23 November 2026.** This note separates external results from the additional statements needed for this repository's four-dimensional $\mathcal N=1$ theory. It checks published theorem statements, original submissions and the Yang–Mills working group's assessment scope. It does not report an independent replay of the external Lean construction. No identification of a particular paper with a user's unspecified reference is assumed.
 
 ## 1. The actual external inputs in `n1`

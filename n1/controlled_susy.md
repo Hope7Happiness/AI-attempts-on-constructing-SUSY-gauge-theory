@@ -19,9 +19,12 @@ auxiliary estimates; they do not change the action normalization.
 | The joint stationary block | Any differentiable approximate lift satisfies the exact action residual identity. The BV extension retains antifield dependence and all unblocked ghost pairs. | General nonconstant BV estimates and a local, gauge-compatible implementation. |
 | The actual constant SU(2) joint-block sector | One Picard step has an explicit polynomial error bound for every field in the stated norm ball, with no unknown localization constant. | Control outside that field region and of nonconstant modes. |
 | A specified nonconstant joint-block lift | A transverse sharp Fourier-band lift has a complete residual/response identity and normalized classical Ward bound $1/1229312$ on its stated coefficient-norm ball, uniformly in the periods. | A local gauge-compatible prescription, general BV data and comparison to the exact stationary action. |
+| Full-mode physical stationary iteration | All Craig aliases are retained; contraction is below $1/3$. Field, tangent-response and stationary-action errors have explicit geometric bounds, uniform in periods and finite Grassmann algebras. | General BV data, large-field control and a local implementation; the physical gauge-fixing Ward term remains. |
 | Normalized quantum expectations | The exact Ward identity and a sufficient uniform insertion criterion include measure and boundary contributions. | Those insertion and boundary bounds along a specified continuum trajectory, and existence of the limiting correlations. |
 | The actual reduced quantum Gaussian block | Cutting the fine integral at radius 8 has complete physical-action coefficient error at most $2\,10^{-10}$, uniformly for $s\ge1$ and coarse gauge norm at most 1. Quadratic insertion, body-force and one normalized SUSY boundary estimate are included. | Retained-domain quadrature, BV source coefficients and derivatives, and nonconstant quantum modes. |
 | The reduced SYM integral with only its bosonic coefficient perturbed | Its partition ratio, a genuine nonzero SUSY Ward response and a global bounded-observable error are exactly computed. | Transfer to a four-dimensional changed measure; this is not the approximate stationary coarse action. |
+| Full massless-measure numerical sources | Residuals of the uniformly gapped fine operator give absolute Pfaffian and bordered-source errors through physical kernels, then normalized errors using a positive partition lower bound. | Certified full residuals and gauge quadrature errors; the theorem does not evaluate the Haar integral or prove a continuum Ward limit. |
+| Nonzero quantum Fourier modes on a specified curved background | Exact gauge/ghost/Majorana determinants and the quartic logarithm give a rationally certified infinite-mode higher-order remainder and cutoff tail. | General backgrounds, higher loops and full fluctuating-measure control; the finite marginal counterterm is a separate matching question. |
 
 These rows concern different approximations. Their numerical constants
 cannot be added as if they described one common action.
@@ -109,6 +112,30 @@ This is a nonlocal sharp-band approximation with a proved action defect,
 not a comparison estimate to the stationary solution or a locally
 gauge-covariant compact-link construction. The transverse condition removes
 the explicitly retained physical gauge-fixing variation.
+
+### Convergence to the actual stationary field
+
+The stronger [all-mode stationary theorem](nonconstant_stationary_control.md)
+now compares a solver directly with the actual physical stationary field.
+The norm is the Fourier/exterior coefficient sum, with weight $1+|p|_2$
+for fine fields. For $\|v\|_0\le1/1228800$ and fine norm ball $1/2560$,
+the unchanged Craig block satisfies
+$$
+\sum_{l\in\mathbb Z^4}|\widehat\rho(k+2\pi l)|\le1,
+\qquad
+\|H_0^{-1}\|_{0\to1}\le40.
+$$
+The full stationary iteration therefore obeys
+$$
+\|\phi_n-\phi(v)\|_1\le\frac3{10240}3^{-n},\qquad
+\frac{g^2\|S_n-S_{\rm lat}\|}
+{|\Lambda|\langle T_0,T_0\rangle}
+\le\frac9{26214400}9^{-n}.
+$$
+A finite nonconstant candidate has a provably nonzero omitted block alias;
+its full residual still certifies field error below $10^{-6}$. The proof
+retains the Feynman gauge-fixing variation. It supplies a physical
+stationary-action comparison, without claiming a full BV response bound.
 
 ## 3. Spatial range and field order are independent tolerances
 
@@ -237,7 +264,34 @@ its explicit factor $1/s$. Neither statement adds nonconstant virtual
 modes or gives a bound for the stationary coarse action.
 [Full expansion and exact replay](reduced_ward_response.md)
 
-## 6. Which continuum-existence results have actually been inherited
+## 6. Four-dimensional numerical and one-loop errors
+
+The new [quantum solver certificate](quantum_solver_certificates.md)
+controls the actual four-dimensional finite-cutoff source formulas from
+full solve residuals. It uses the gapped auxiliary inverse, the bordered
+Pfaffian at physical zero modes, and separate certified errors for the
+partition and source numerator. It does not use a physical massless
+Dirac gap. Auxiliary heat and solve tolerances $N^{-N^4}$ suffice for
+each fixed finite source list under the stated extensive normalization
+envelope; this is a sufficient, potentially expensive accuracy schedule.
+
+The [nonzero-mode one-loop certificate](nonconstant_quantum_control.md)
+integrates nonconstant virtual modes on a fixed noncommuting curved
+background. It removes exactly the quartic Taylor term and bounds the
+higher-order remainder over all remaining modes. This is a perturbative
+background calculation, distinct from a normalized nonperturbative
+supercurrent expectation.
+
+## 7. Which continuum-existence results have actually been inherited
+
+[ym_transfer_interfaces.md](ym_transfer_interfaces.md) updates the audit
+with Craig's 15 November account of the broader gauge–fermion continuum
+construction. Craig's Proposition 11.1 already applies to the adjoint
+overlap measure. The public working-group overview separately lists QCD
+and chiralSU5 packages for future release. Generic gauge–fermion
+existence should be imported after matching field content, regulator,
+massless source hierarchy and renormalized trajectory; the independently
+new target is the normalized supersymmetry Ward limit.
 
 [ym_inheritance.md](ym_inheritance.md) checks the primary Craig/Witten
 inputs, the October 2026 pure-Wilson-gauge continuum construction, and
