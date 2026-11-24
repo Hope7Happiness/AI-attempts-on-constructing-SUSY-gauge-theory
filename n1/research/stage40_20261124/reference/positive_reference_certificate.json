@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "human_operator": "Li Botao",
+  "ai_author": "GPT-6 Astra Pro, root research agent",
+  "scope": "Exact rational full-field construction identities; uniform analytic theorem is a separate written proof.",
+  "finite_reference_only": "The rational finite-support square-root symbol is a verification input, not a replacement for the actual repeated reference symbol.",
+  "periods": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "sites": 16,
+  "complete_links": 64,
+  "complete_real_link_coordinates": 192,
+  "plaquettes": 96,
+  "all_three_colors_retained": true,
+  "all_path_windings_retained": true,
+  "square_root_coefficients": {
+    "(0, 0, 0, 0)": "1/2",
+    "(1, 0, 0, 0)": "1/16",
+    "(-1, 0, 0, 0)": "1/16",
+    "(0, 1, 0, 0)": "1/16",
+    "(0, -1, 0, 0)": "1/16",
+    "(0, 0, 1, 0)": "1/16",
+    "(0, 0, -1, 0)": "1/16",
+    "(0, 0, 0, 1)": "1/16",
+    "(0, 0, 0, -1)": "1/16"
+  },
+  "constant": "1/8",
+  "field_results": {
+    "identity": {
+      "wilson": "0",
+      "positive": "0",
+      "old": "0",
+      "positive_minus_lower_bound": "0",
+      "positive_minus_old": "0"
+    },
+    "center_link": {
+      "wilson": "48",
+      "positive": "48",
+      "old": "48",
+      "positive_minus_lower_bound": "42",
+      "positive_minus_old": "0"
+    },
+    "single_noncentral_link": {
+      "wilson": "48/5",
+      "positive": "108/25",
+      "old": "108/25",
+      "positive_minus_lower_bound": "78/25",
+      "positive_minus_old": "0"
+    },
+    "complete_noncommuting_field": {
+      "wilson": "7424/25",
+      "positive": "14108738/78125",
+      "old": "14147474/78125",
+      "positive_minus_lower_bound": "11208738/78125",
+      "positive_minus_old": "-38736/78125"
+    },
+    "flat_nontrivial_holonomy": {
+      "wilson": "0",
+      "positive": "0",
+      "old": "0",
+      "positive_minus_lower_bound": "0",
+      "positive_minus_old": "0"
+    }
+  },
+  "exact_initial_wilson_equalities": 5,
+  "exact_gauge_covariance_fields": 1,
+  "complete_flat_factorization_entries_checked": 4608,
+  "curved_reference_difference_nonzero": true,
+  "no_milestone_completion_claim": true
+}

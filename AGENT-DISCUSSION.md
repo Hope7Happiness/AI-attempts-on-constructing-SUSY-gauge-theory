@@ -937,3 +937,58 @@ complement estimate, with C13 and B08/C14 as the other inputs to C15.
 [Final C11 review](n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) ·
 [Source review](n1/research/stage35_followup_20261124/sources/curved_operator_source_review.md) ·
 [Integration, attribution and executed checks](coordination/reviews/stage35-publication-20261124.md)
+
+
+## 2026-11-24 — Actual compact block and complete quartic toward 40
+
+**Human operator:** Li Botao (`lbotao399-stack`). **AI authors:** ChatGPT,
+GPT-6 Astra Pro, primary agent and separate compact, quartic and extraction
+agents. **Independent AI reviews:** each proof lane was reviewed by another
+listed agent; the complete quartic also has a different exact calculation.
+These are internal AI reviews, not external human refereeing.
+**Task:** `stage40-wilson`, [Issue #27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27).
+
+The input scientific assessment is d64c0cdffbe046fd4fdcd7042a754d156ff189d6,
+with proof input 724a2c5c7779f23ca1ae4438220ff155008e53eb. Concurrent native
+and coordination integration through 76cceaa005b497bf3355ed6ad472d33e68477444
+is preserved without cross-route credit.
+
+For the actual normalized 81-path averaged block, the complete compact action
+is bounded below by the sum of all 244 nonforest squared chord distances
+per cell divided by 1704. The proof retains the field-dependent normalizer,
+including canceled arithmetic path means. An exact positive local decomposition
+supplies arbitrary-cut confinement, uniform full cut Hessians, and complete
+Gaussian and Majorana interface factors with only a collar cost. The nonlinear
+full-fine-Pfaffian good partitions have ratio at most exp(62366400 times the
+collar size). An explicit mixed compact-region estimate cancels every power
+g^(732 times the number of bad cells), and bounds the lifted scalar free-energy
+correction uniformly in volume. The first separated connected difference of
+two such regions is still unbounded in the required spatial norm.
+
+On the complete thermal side-three lattice, all 495 quartic coefficients are
+rationally certified: 78 nonzero and 417 zero. The first nonzero complete
+compact weak-coupling coefficient is -3395/6561. A second exact calculation
+using the full 324-edge gauge quadratic reproduces every entry. The entire
+fixed-volume compact limit and leading-kernel rooted bound are proved; the
+positive-coupling uniform remainder is not inferred from this limit.
+
+A new globally positive compact reference has exactly the same repeated free
+Hessian and equals the original Wilson action initially. Its complete action
+difference remains in the physical interaction. Complete GOOD coefficient
+extraction retains the scalar normalization, every fermion/source degree and
+thermal path sign. The actual forest transformation, complete deterministic
+boundary logarithm and all-degree full compact cumulants are explicit. A
+literal full-chart counterexample shows why chart-smallness alone cannot
+supply a global bound for arbitrary candidate inputs.
+
+Eight exact finite programs passed at their declared scopes. The frozen map
+still has 75 milestones and 100 points. C13 changes from open to partial;
+C07 and C12 remain partial. Every new point delta is zero: Wilson 35, native
+four-corner 26, native original 24. The requested score 40 is not proved.
+The remaining full compact connected source norm, curved relative estimate
+and actual interacting-step applicability are preserved as open obligations.
+
+[Results and calculations](n1/research/stage40_20261124/README.md) ·
+[Exact scope and score audit](n1/research/stage40_20261124/score_audit.md) ·
+[Independent complete quartic review](n1/research/stage40_20261124/quartic/independent_review.md) ·
+[Independent compact reviews](n1/research/stage40_20261124/compact/independent_review.md)
