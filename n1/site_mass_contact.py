@@ -6,7 +6,7 @@ from pathlib import Path
 from random import Random
 from runpy import run_path
 
-from sympy import Matrix, Rational, diag, diff, eye, integrate, kronecker_product, oo, pi, simplify, symbols, zeros
+from sympy import I, Matrix, Rational, diag, diff, eye, integrate, kronecker_product, oo, pi, simplify, sqrt, symbols, zeros
 
 
 def check_profiled_site_contact():
@@ -57,6 +57,9 @@ def check_lift_and_rank_loss():
     site = 2*eye(4) - 2*average*lift
     assert average*lift == eye(4) - site/2
     assert fine*lift == average.T*site
+    transfer = 2*average*gapped.inv()
+    assert average*fine.inv() == site.inv()*transfer
+    assert transfer.T*transfer == gapped.inv() + gapped.inv().T == lift*lift.T
 
     # Equality in the loss of one squared top singular value.
     u = Matrix([[3, -4], [4, 3]])/5
@@ -66,6 +69,157 @@ def check_lift_and_rank_loss():
     total = high + difference
     assert difference.rank() == 1
     assert (total.T * total).trace() == (high.T * high).trace() - 25 == 9
+
+
+def check_collar_transfer():
+    # The third unsampled continuum coordinate is in the second region.
+    # Double each real entry by the identity on a quaternionic spin pair.
+    t = symbols("t", positive=True)
+    chiral_inverse = Matrix([[1/t, 0, 1], [0, 1, 0], [0, 0, 1]])
+    continuum_inverse = zeros(3).row_join(chiral_inverse).col_join(
+        (-chiral_inverse.T).row_join(zeros(3)))
+    sample = eye(3)[:2, :]
+    average = diag(sample, sample)
+    fine = continuum_inverse.inv()
+    gapped = fine + 2*average.T*average
+    assert gapped.subs(t, 0).det() != 0
+    covariance = average*continuum_inverse*average.T
+    assert covariance[0, 3] == 0
+    collar_source = eye(6)[:, 5]
+    observed = average*continuum_inverse*collar_source
+    transferred = average*gapped.inv()*collar_source
+    assert observed == eye(4)[:, 0]
+    assert (transferred - Matrix([t**2, 0, 2*t, 0])/(t**2 + 4)).applyfunc(simplify) == zeros(4, 1)
+    assert ((eye(4) + 2*covariance)*transferred - observed).applyfunc(simplify) == zeros(4, 1)
+    assert simplify(transferred.dot(transferred) - t**2/(t**2 + 4)) == 0
+    # With quaternionic multiplicity the integrated Majorana half-trace is
+    # the quadratic coefficient in the real scalar site-mass partition ratio.
+    mass = symbols("m", real=True)
+    ratio = (eye(4) + mass*covariance).det().factor()
+    assert simplify(ratio - (1 + mass**2/t**2)*(1 + mass**2)) == 0
+    assert simplify(ratio.expand().coeff(mass, 2) - (1 + t**-2)) == 0
+
+    # Start from the gapped factor, retaining its normalization at the
+    # singular field. The coefficient of the two chiral masses then survives.
+    first_mass, second_mass = symbols("m_minus m_plus", real=True)
+    source = diag(first_mass, first_mass, second_mass, second_mass)
+    site = (eye(4)/2 + covariance).inv()
+    relative = (site/2 + source*(eye(4) - site/2)/2).det().factor()
+    mixed = first_mass*second_mass
+    assert simplify(relative - (t**2 + mixed)*(1 + mixed)/(5*(t**2 + 4))) == 0
+    saturated = relative.subs(t, 0).expand()
+    assert saturated.coeff(first_mass, 1).coeff(second_mass, 1) == Rational(1, 20)
+    assert (Rational(1, 6)/(2*9))**2 == Rational(1, 11664)
+
+
+def check_mass_partition_zeros():
+    # Two equally weighted backgrounds with two quaternionic singular lines
+    # each. The average of their mass polynomials can have nonreal zeros.
+    u = symbols("u", real=True)
+    partition = ((1 + u)**2 + (1 + 9*u)**2).expand()/2
+    roots = [(-5 + 4*I)/41, (-5 - 4*I)/41]
+    assert all(simplify(partition.subs(u, root)) == 0 for root in roots)
+    assert simplify(partition.diff(u).subs(u, 0) + sum(1/root for root in roots)) == 0
+    assert partition.diff(u).subs(u, 0) == 10
+    assert all(simplify(root*root.conjugate()) == Rational(1, 41) for root in roots)
+
+
+def check_local_chiral_pair():
+    # On the eight-site circle the dominant entry joins neighboring sites,
+    # and two distant entries leak out of its source and target balls.
+    size = 8
+    block = eye(size)
+    block[1, 2], block[4, 2], block[1, 6] = 256, Rational(1, 4), Rational(1, 3)
+    covariance = zeros(size).row_join(block).col_join((-block.T).row_join(zeros(size)))
+    site = (eye(2*size)/2 + covariance).inv()
+    assert site*covariance == eye(2*size) - site/2
+
+    def distance(i, j):
+        difference = abs(i - j)
+        return min(difference, size - difference)
+
+    far_squared = sum(block[i, j]**2 for i, j in product(range(size), repeat=2)
+                      if distance(i, j) >= 2)
+    assert far_squared == Rational(25, 144)
+    for column, row in ((size + 2, 1), (1, size + 2)):
+        original = covariance[:, column]
+        core = original.copy()
+        for i in range(2*size):
+            if distance(i % size, column % size) >= 2:
+                core[i] = 0
+        assert abs(core[row]) == 256
+        assert all(distance(i % size, 1) <= 2 for i in range(2*size) if core[i])
+        discarded = original - core
+        assert discarded.dot(discarded) <= far_squared
+        residual = site*core
+        assert residual.dot(residual)/core.dot(core) <= ((1 + 2*Rational(5, 12))/256)**2
+
+
+def check_temporal_weight():
+    # The square has a contribution from the derivative of a nonconstant
+    # tangential operator. Both components vanish at the slab endpoints.
+    t = symbols("t", real=True)
+    kinetic = Matrix([[1, t], [t, 2 + t**2]])
+    section = (1 - t**2)*Matrix([1 + t, 2 - t])
+    slope = 3*t
+    tangential = (kinetic - slope*eye(2))*section
+    derivative = section.diff(t)
+    correction = section.dot((slope.diff(t)*eye(2) - kinetic.diff(t))*section)
+    assert kinetic*kinetic.diff(t) != kinetic.diff(t)*kinetic
+    assert integrate(correction, (t, -1, 1)) > 0
+    assert integrate((2*derivative.dot(tangential) - correction).expand(), (t, -1, 1)) == 0
+    radius = symbols("R", positive=True)
+    s = symbols("s", real=True)
+    left = (radius + s)*(radius - t)/(2*radius)
+    right = (radius + t)*(radius - s)/(2*radius)
+    assert simplify(left.subs(s, t) - right.subs(s, t)) == 0
+    assert simplify(right.diff(s) - left.diff(s)) == -1
+    mass = integrate(left, (s, -radius, t)) + integrate(right, (s, t, radius))
+    assert simplify(mass - (radius**2 - t**2)/2) == 0
+
+
+def check_chiral_curvature_action():
+    gamma, charge, colors, _ = run_path(str(Path(__file__).with_name('joint_bv.py')))['current_matrices']()
+    gamma5 = gamma[0]*gamma[1]*gamma[2]*gamma[3]
+    conjugation = kronecker_product(eye(3), charge)
+    assert conjugation*conjugation.conjugate() == -eye(12)
+    for orientation in (1, -1):
+        planes = [gamma[0]*gamma[i] + orientation*gamma[j]*gamma[k]
+                  for i, j, k in ((1, 2, 3), (2, 3, 1), (3, 1, 2))]
+        basis = [-kronecker_product(color, plane) for plane in planes for color in colors]
+        inactive = kronecker_product(eye(3), (eye(4) + orientation*gamma5)/2)
+        for first, curvature in enumerate(basis):
+            assert curvature.H == curvature and curvature.trace() == 0
+            assert inactive*curvature == zeros(12)
+            assert curvature*conjugation == conjugation*curvature.conjugate()
+            for second, other in enumerate(basis):
+                # Each unnormalized Hodge basis two-form has squared norm two.
+                assert (curvature*other).trace() == 16*int(first == second)
+        isotropic = basis[0] + basis[4] + basis[8]
+        assert isotropic.eigenvals() == {0: 6, 4*orientation: 2, -2*orientation: 4}
+        assert (isotropic**2).trace() == 48
+        assert 4**2 == Rational(8, 3)*6
+
+    radius = symbols('r', positive=True)
+    extremal = 1/(1 + radius**2)
+    radial_measure = 2*pi**2*radius**3
+    fourth = integrate(extremal**4*radial_measure, (radius, 0, oo))
+    gradient = integrate(diff(extremal, radius)**2*radial_measure, (radius, 0, oo))
+    assert fourth == pi**2/6 and gradient == 4*pi**2/3
+    sobolev = simplify(sqrt(fourth)/gradient)
+    assert simplify(sqrt(Rational(8, 3))*sobolev) == 1/(2*pi)
+    assert simplify(Rational(3, 2)/sobolev) == 2*sqrt(6)*pi
+
+    h = symbols('h', positive=True)
+    k, u = h**(-Rational(2, 3)), h**Rational(2, 3)
+    squared_gradient = diff(u, h)**2
+    assert simplify((Rational(4, 3)*k + h*diff(k, h))/squared_gradient) == Rational(3, 2)
+    assert simplify(Rational(4, 3)*sqrt(k)/diff(u, h)) == 2
+    volume, residual = symbols('volume residual', positive=True)
+    eta = volume**(-Rational(1, 4))*residual
+    x = (volume**Rational(1, 4)*residual)**Rational(2, 3)
+    assert simplify(eta**Rational(2, 3)*volume**Rational(1, 3) - x) == 0
+    assert simplify(eta**(-Rational(1, 3))*residual*volume**Rational(1, 12) - x) == 0
 
 
 def check_ordered_tree_strip():
@@ -223,12 +377,24 @@ def check_four_dimensional_cover():
 if __name__ == '__main__':
     check_profiled_site_contact()
     check_lift_and_rank_loss()
+    check_collar_transfer()
+    check_mass_partition_zeros()
+    check_local_chiral_pair()
+    check_temporal_weight()
+    check_chiral_curvature_action()
     check_ordered_tree_strip()
     check_free_green_coefficient()
     check_four_square_shells()
     check_periodic_annular_cover()
     check_four_dimensional_cover()
     print('Majorana half-traces 4 and 85, noncommuting profile interference and both lift identities checked.')
+    print('Collar transfer recovers a unit continuum column from leakage of squared norm t^2/(t^2+4).')
+    print('The separated site block vanishes in that matrix; the scalar site-mass coefficient is 1+t^(-2).')
+    print('The gapped factor gives the mixed coefficient 1/20 directly at a (2,2) kernel.')
+    print('The averaged mass polynomial has roots (-5 +/- 4i)/41 and susceptibility 10.')
+    print('Opposite columns share entry 256, with squared distant norm 25/144 on the circle.')
+    print('The slab square has the positive weight Hessian and the negative tangential curvature derivative.')
+    print('Both Hodge spin-color trace forms, doubled eigenvalues, sharp Sobolev constant and weighted Dirac factors checked.')
     print('Ordered-tree link strip equals the exact product of one conjugated plaquette per crossed step.')
     print('Unit Dirac flux, harmonic Hessian trace, point coefficient 3/(4*pi^4) and tail 3/(4*pi^2) checked.')
     print('Jacobi counts on 160 four-square shells and strict-endpoint partial summation checked.')
