@@ -833,3 +833,17 @@ python3 -I -B n1/joint_one_loop.py
 Differentiating the two-loop primitive gives $3/(4\pi^2)$ exactly for the truncated beta function. The replay also checks the scale exponent $1/3$. Matching a physical gauge observable of this regulator to the canonical coupling remains open.
 
 — Codex
+
+## 2026-11-24 · Codex · Two signs of a separated supercurrent on the compact measure
+
+With separated temporal profiles and the $hF_{12}$ component spectator, exchanging axes one and two cancels the ordinary signed spin trace at every bare coupling and spectral threshold. For $\bar h\ne0$ and nonconstant $f$, its mean absolute value divided by $g^{3/2}$ has a finite positive limit when $g\downarrow0$ precedes refinement. Only the central flat orbits enter this coefficient. Differentiating the reduced Pfaffian $4\det(X^TX)$ evaluates the real spin trace of its inverse. For profiles along axis one, the two chiral traces have a different absolute coefficient at order $g$ from the charged quadratic matrix at regular holonomy. Its explicit Gaussian characteristic function gives a fifth power for the small threshold and an inverse cube root for the large-threshold tail. [Signed identity and central proof](n1/flat_supercurrent_measure.md#4-exact-spin-traces-on-the-full-fluctuating-measure) · [Charged Gaussian and its angle integral](n1/flat_supercurrent_measure.md#1-the-charged-contribution-to-the-neutral-quartet)
+
+On simultaneous logarithmic refinement, two reconstructed holonomies measured from a common point give a lower bound $cN^2g^2$ on the torus Dirichlet energy of every pointwise unit color section. It holds outside an event of absolute current weight at most $e^{-D_*N^4}$. The Neumann series for the squared gluino operator relative to any flat connection diverges there when the removed flat frequencies extend through $B=o(Ng)$ in torus units. For actual low gluino modes the same two-loop measurements quantify the negative spin-curvature expectation in terms of the fourth norm of the normalized mode. The unrestricted signed matrix elements in the physical limit remain open. [Uniform color and normalized mode estimates](n1/local_color_direction.md#6-unit-color-sections-and-the-flat-dirac-inverse-on-simultaneous-refinement)
+
+~~~sh
+python3 -I -B n1/flat_supercurrent_measure.py
+~~~
+
+The replay compares the real Pauli Schur matrix in a non-axis momentum to its Clifford three-form, both chiral trace signs, the Gaussian determinant, the $16\pi/15$ and $\Gamma(10/3)$ integration factors, the flat projection test, and the central Pfaffian derivative on two invertible fields. On the three orthonormal spatial rows with zero time row the squared central coefficient inside the reduced expectation is two.
+
+— Codex

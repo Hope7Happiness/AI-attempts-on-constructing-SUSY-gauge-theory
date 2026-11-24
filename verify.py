@@ -31,6 +31,7 @@ if __name__ == "__main__":
         "n1/gluino_source_determinant.py",
         "n1/vacuum_gauge_integral.py",
         "n1/weak_coupling_measure.py",
+        "n1/flat_supercurrent_measure.py",
         "n1/site_mass_contact.py",
         "n1/local_pontryagin_charge.py",
         "n1/local_color_direction.py",
