@@ -63,7 +63,7 @@ Complete milestones have a scoped proof and route-specific closure evidence. Par
 
 ## Evidence baseline and maintenance
 
-- Main: [`2e481fa5653aebfe6736e47b9dfef44e2fb295e7`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e481fa5653aebfe6736e47b9dfef44e2fb295e7).
+- Main: [`5323d8e3349d61993fe19d54e489b2c99a237d4f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5323d8e3349d61993fe19d54e489b2c99a237d4f).
 - Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
@@ -84,6 +84,8 @@ Proof notes may remain pinned to an earlier assessed ancestor of main when their
 **Assessment update:** The reviewed stage-30 proof packet closes C09 on native four-corner (25 to 26) and fifteen fixed milestones on the separate Wilson route: A08, A09, C01-C06, C08-C10, E01, E02, E04 and E06 (15 to 30). Original native stays 24. All weights, acceptance statements, titles, dependencies and routes remain unchanged. Native full-domain variance, bad-link tails and the complete-source mass envelope remain partial and earn zero additional points. The coherent headline is Wilson 30, with no cross-route pooling and no D or F completion.
 
 **Assessment update:** Main advanced during publication. Its new gapped Weyl comparison proves an exponentially local bounded axial comparison current and a full finite Majorana axial Ward identity with the reconstructed cell charge. This strengthens already complete native A09 and partial E07-E08 inputs, but supplies no renormalized supersymmetry defect or multi-current collision theorem. No route status, completion point, weight or acceptance statement changes; totals remain 24/26/30.
+
+**Assessment update:** A further concurrent main update supplies original-native spatial-index propagation lower bounds, a fixed-physical-mass average and a conditional quartet-collapse alternative. The exactly massless lower-bound radius still shrinks in physical units, and the full source upper bound, renormalized convergence and interaction witness remain open. The six files are incorporated without changing any milestone state or score; totals remain 24/26/30.
 
 Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed.
 

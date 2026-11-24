@@ -402,7 +402,25 @@ Majorana axial-source identities. This is additional to the eight
 stage-30 packet checks. Neither test is a certification of the
 analytic comparison-current proof.
 
-The final synchronized ledger has SHA-256
+The synchronized ledger at commit `4d871ef057976b40dd7c7539accdda22cd58041c` has SHA-256
 `4233605e3b3635fce4c3428ded9cceacbfd48cfc0ce601149a48487ca0ccd35e`.
 The original closing-proof commit and its 61 pinned evidence
 blobs remain unchanged.
+
+## 11. Concurrent spatial-index update with unchanged completion
+
+Main revision `5323d8e3349d61993fe19d54e489b2c99a237d4f` is incorporated with its six exact
+upstream files and the existing roadmap paragraphs retained.
+[The scope review](../research/stage30_20261124/infrared/upstream_fourth_scope.md)
+separates its mass-averaged lower bound, shrinking physical-distance
+range and conditional spectral alternative from the complete physical
+source and continuum requirements. No new completion is assigned.
+
+A direct comparison with the preceding synchronized ledger verifies
+that all 75 milestone records and all 225 route-state records are
+unchanged except for supporting evidence lists. Two immutable
+upstream source pins and the assessed-main metadata are added. The
+final ledger SHA-256 is `96aca4d729930fa4a988cb9cc2afb0a51b5a0c0ea5cc1706bc6609994cdf77ee`. The original 61
+closing-proof blobs remain unchanged, and the generated scores remain
+24/26/30. The updated exact position-space-index replay passes; it
+checks only its finite algebra.

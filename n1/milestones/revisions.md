@@ -223,6 +223,16 @@ lists. The assessed-main pin and three source pins are updated;
 scores remain **24/26/30**. The scope review and verification are
 recorded in [scope_audit.md, section 10](scope_audit.md#10-final-upstream-synchronization-without-score-changes).
 
+### Final concurrent spatial-index synchronization
+
+Main `5323d8e3349d61993fe19d54e489b2c99a237d4f` adds original-native propagation lower
+bounds and a conditional spectral alternative. Its six changed files
+are incorporated, with the roadmap text preserved. The scope review
+retains the distinction between a mass average, a shrinking
+physical-distance range, and convergence at fixed physical separation.
+Only supporting evidence and the assessed-main pin change. All
+completion states and the scores **24/26/30** remain unchanged.
+
 ## Procedure for the next revision
 
 When an obligation is split, merged, replaced, or reweighted, append a
