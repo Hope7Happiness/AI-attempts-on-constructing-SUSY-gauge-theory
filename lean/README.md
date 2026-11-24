@@ -87,3 +87,7 @@ contact at singular or invertible kinetic matrices and includes mutual contacts
 between equation-of-motion insertions. Lean checks the conditional shear lemma,
 entry formulas, ordered recursion, and exact corank-four fixtures. It does not
 yet establish alternation of the recursive Pfaffian for arbitrary matrices.
+
+The [singular derivative note](PfaffianThreshold.md) isolates the two-source
+link derivative at corank four. Lean checks the order-counting equality case
+and two ordered-list lemmas needed by the unfinished generic alternation proof.
