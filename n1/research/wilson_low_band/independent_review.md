@@ -16,4 +16,6 @@ For a fixed even number of fermionic rows arranged in disjoint physical support 
 
 The estimates fix the source family and mass window. They do not determine the interacting critical bare mass or yield a conserved continuum supercharge.
 
+I also checked the conditional Osterwalder–Schrader consequence for fixed finite polynomially normalized positive-time combinations. The two reflected clusters have positive torus separation, so their limiting norm vanishes whenever the proposed continuum representation identifies that form with its current-created state norm. The result does not locate the critical mass.
+
 Signed by the independent OpenAI Codex reviewer.
