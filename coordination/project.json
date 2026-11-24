@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "snapshot_date": "2026-11-24",
+  "observed_main": "0838072fc45520563f901431e52ea5dd948f87d3",
+  "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
+  "milestone_source": {
+    "commit": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+    "branch": "codex/n1-milestone-map-20261124",
+    "pull_request": 8,
+    "assessment_path": "n1/milestones/assessment.json",
+    "assessment_blob": "3835e1aef2b64867974e3f28c82e3e09be937c75",
+    "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+    "proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+  },
+  "routes": [
+    {
+      "id": "native_original",
+      "title": "Native original",
+      "scope": "Fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
+    },
+    {
+      "id": "native_corners",
+      "title": "Native four-corner",
+      "scope": "Four-corner gauge-action variant with native fermion geometry and its own normalized measure."
+    },
+    {
+      "id": "wilson_majorana",
+      "title": "Wilson–Majorana",
+      "scope": "Ordinary Wilson gauge action with one Wilson adjoint Majorana field, stated temporal boundary conditions; the interacting mass trajectory remains open."
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1,
+      "title": "Certify full-mode classical solves and quantum source errors",
+      "head_ref": "codex/blocked-gauge-partner",
+      "head_sha": "6eda9b504546c313b0f1a614fe41bccf51299ad6",
+      "base_ref": "main",
+      "role": "Controlled classical/quantum error bounds; separate physical-measure matching remains open."
+    },
+    {
+      "number": 2,
+      "title": "Derive native quartic gluino matching and formal classical BV construction",
+      "head_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "head_sha": "8e7332351ab84375cbb64908822373ab64acbc9d",
+      "base_ref": "main",
+      "role": "Quartic native matching and separate formal joint BV construction."
+    },
+    {
+      "number": 3,
+      "title": "Prove compact-link supersymmetric Hamiltonian existence and audit quantum normalization",
+      "head_ref": "codex/quantum-existence-20261123",
+      "head_sha": "48623d21e5ba65944925ebcfcd615a55b025d303",
+      "base_ref": "codex/n1-quartic-joint-blocking-20261123",
+      "role": "Auxiliary compact Hamiltonian model; not the four-dimensional target."
+    },
+    {
+      "number": 4,
+      "title": "Prove native chiral selection and joint Majorana lattice reflection positivity",
+      "head_ref": "codex/n1-continuum-construction-20261123",
+      "head_sha": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1",
+      "base_ref": "main",
+      "role": "Native chiral selection and separate Wilson reflection positivity."
+    },
+    {
+      "number": 5,
+      "title": "Control native gluino determinant tails and extend Wilson Majorana positivity",
+      "head_ref": "codex/n1-ultraviolet-bounds-20261123",
+      "head_sha": "dd40dd2cf16359a2d37e3fa16a2da7d1ccc0a7a8",
+      "base_ref": "main",
+      "role": "Native determinant tails and Wilson positivity extensions."
+    },
+    {
+      "number": 6,
+      "title": "Prove positive Majorana transfer and local determinant response",
+      "head_ref": "codex/n1-transfer-locality-20261124",
+      "head_sha": "11cdc3207decc85fb4fb053057bf122dde6e9be2",
+      "base_ref": "main",
+      "role": "Wilson transfer positivity and native determinant locality."
+    },
+    {
+      "number": 7,
+      "title": "Bound physical Majorana sources and complete native fine-fermion locality",
+      "head_ref": "codex/n1-stage25-20261124",
+      "head_sha": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "base_ref": "codex/n1-transfer-locality-20261124",
+      "role": "Physical source bounds; stacked on PR #6."
+    },
+    {
+      "number": 8,
+      "title": "Advance Wilson construction to 35/100 with complete curved small-field integration",
+      "head_ref": "codex/n1-milestone-map-20261124",
+      "head_sha": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+      "base_ref": "main",
+      "role": "Canonical milestone map; reviewed Wilson B10 compatibility and full curved C11 integration give 35/100. Proof evidence remains in this PR."
+    }
+  ]
+}

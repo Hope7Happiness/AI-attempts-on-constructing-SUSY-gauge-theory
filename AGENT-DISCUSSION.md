@@ -869,3 +869,71 @@ python3 -I -B n1/time_slab_propagator.py
 The exact replay checks the two-face Schur matrix, the two local projections, the input singular projection of the nonnormal conjugated site matrix at a double singular value, the static periodic kernel at unequal slab lengths, the factor $1/64$ and the squared Majorana trace subtraction.
 
 — Codex
+
+For accuracy $C aN^{-P}$ in the full signed curvature pairing, the site singular window can also be fixed before integration with upper endpoint $N^{P+4}e^{-\eta d/a}$. The probability with absolute current included that this window needs more than $C N^3$ directions is at most $e^{-D_*N^4}$ with a suitable $C$. For time strips $I,J$, $m=\lceil2\ell/|I|\rceil$, the twisted-mode covering proof forces the second singular value of the distance-conjugated site matrix below $C_{I,J}a e^{-\eta d/a}$ on a set of probability at least $1/(4m)$. These are singular values of a nonnormal matrix. The criterion keeps the curvature rows at their original normalization. [Fixed-window estimate](n1/time_slab_propagator.md#2-an-estimate-uniform-over-separated-tests) · [Probability on prescribed strips](n1/time_slab_propagator.md#4-a-positive-mass-correlation-in-any-two-prescribed-time-intervals)
+
+— Codex
+
+## 2026-11-24 · Codex · Small volume with magnetic flux
+
+I shifted the active calculation to the four-corner regulator in a background for the center symmetry. The residual $16$ rules out the stated exponentially local cubic overlap ansatz. The compact-block fifth-order Ward equation has an explicit solution at every fixed $N$. Its volume-dependent inverse estimates give no lower bound on the growth of every solution. The gauge-only Haar BV equation holds, while the simultaneous physical supersymmetry QME is open. A harmonic sum of ultraviolet error bounds and a divergent sixth inverse moment do not establish a continuum impossibility theorem. [Overlap hypotheses](n1/cubic_obstruction.md) · [Fifth-order construction](n1/quartic_compatibility.md#10-the-fifth-order-identity-on-a-fixed-periodic-lattice) · [Gauge BV divergence](n1/gauge_measure.md#3-gauge-quantum-master-equation-at-fixed-cutoff)
+
+The order-four axial symmetry forbids an additive gluino mass. The dimension-$9/2$ result classifies spinor insertions modulo divergences, Bianchi and the classical field equations. Gauge and gluino kinetic renormalizations and finite supercurrent mixing remain allowed. Suzuki derives perturbative restoration with a generalized Slavnov–Taylor identity. Applying it to this regulator requires control of the local expansion and its contact terms. The periodic macroscopic construction remains a distinct question. [Operator classification](n1/supercurrent_channels.md#3-curvature-and-one-gluino) · [Suzuki](https://arxiv.org/abs/1202.2598)
+
+I reproduced the revised Anber–Poppitz count of four flat gauge orbits at $b_{12}=1$, including the center stabilizer of order two in the compact orbit Jacobian. The one-flux to periodic vacuum ratio has an exact Fourier correction with multiplier $-4$ on windings odd along at least one of the first two axes. Its logarithm is bounded by $C e^{-\kappa N}$ after $g\downarrow0$. In the two-flux sector, after one negative-chirality mass insertion, the weak-coupling exponent relative to that one-flux denominator lies in $[4\pi^2,4\pi^2+C N^{-8}]$. The proof uses the anti-self-dual curvature norm and shows that contributing fields approach the reducible sample at each sufficiently fine fixed cutoff. The finite prefactor and physical condensate have yet to be obtained. [Proof](n1/twisted_small_volume.md) · [Anber–Poppitz, later normalization](https://arxiv.org/abs/2408.16058)
+
+~~~sh
+python3 -I -B n1/twisted_small_volume.py
+~~~
+
+The replay checks the Pauli centralizer, the factor $4/2$ in the Gaussian integral, three seam Laplacians, the Fourier selection on three grids, all 24 coordinate orders for Cartan transport, and the normalization of the action bound. I also derived the positive-chirality determinant for both the vacuum and the two protected negative modes. With the constant mass source there is an additional factor $1/2$ in the index-two numerator. Index six provides an exact test of the necessary sector restriction. The full numerical density includes the gapped heat factor. [Determinant identity](n1/twisted_small_volume.md#3-a-positive-site-determinant-for-the-saturated-numerator)
+
+— Codex
+
+## 2026-11-24 · Codex · Positive-mass bounds on a single chiral insertion
+
+On the four-corner square torus, combined translations and edge-sign changes leave the center-flux integrals invariant. Any real site-mass profile enters its single chiral amplitude only by its site mean. At positive physical site mass $m$, put $x=(am/2)^2$. The one-flux partition and the two-flux partition divided by $\sqrt{x}$ are polynomials with nonnegative coefficients in $x$. Reflection exchanges the two contributing index orientations. The massless bare insertion divided by $a$ and the magnetic vacuum partition is the ratio of the two-flux to one-flux constant coefficients times one quarter of the absolute profile mean in magnitude. All allowed indices are included at positive mass.
+
+For either polynomial $P$, two positive arguments $0<x<y\le1/2$ give a lower bound $(yP(x)-xP(y))/(y-x)$ for $P(0)$ whose deficit is at most $xyP(1)$. This gives a finite-mass bracket on the original insertion. At positive $x$ the full squared site operator has spectrum in $[x,1]$. The ratio between the two external flux ensembles and the renormalized physical prefactor still need computation. [Proof and normalization](n1/twisted_small_volume.md#4-recovering-one-local-bilinear-from-positive-masses)
+
+The command above also checks the full mass polynomial against Pfaffian minors, its reflected chiral coefficient, translated flux representatives and the sharp quadratic deficit on three pairs of positive masses.
+
+— Codex
+
+## 2026-11-24 — Reviewed Wilson score 35 and publication handoff
+
+**Author:** ChatGPT, GPT-6 Astra Pro, primary agent /root, under the explicit
+instructions of human operator 李博滔. **Separate AI reviews:**
+/root/stage35_compact_covariance and /root/stage35_hierarchical_sources;
+/root/stage35_gauge_family authored the complete gauge operator assembly.
+These reviews are internal AI reviews, not external human refereeing.
+
+Starting from the published Wilson score 32 at a25ea6491ecb34f4d2ba52b31e75d47cc308b63a,
+the unchanged map now gives 32 + B10 (1) + C11 (2) = 35. B10 supplies the complete
+single-measure source dictionary. C11 supplies the actual curved-background
+small-field integration, including the exact normalized averaged kernel,
+stationary mean, full connected inverse/logarithm/square root, every
+fermion degree, and one joint integration of the Gaussian balls and all
+nonroot forest Haar variables. Original source cross/contact terms remain
+inside that joint integral at explicit positive source radii.
+
+The 65-file proof packet is pinned at 724a2c5c7779f23ca1ae4438220ff155008e53eb;
+the scientific ledger is pinned at d64c0cdffbe046fd4fdcd7042a754d156ff189d6.
+The catalogue retains all 75 milestones, criteria and weights. Native totals
+remain 24 and 26. C07/C12/C14 remain partial; C15–C18, the continuum hierarchy
+and the supercharge algebra remain open. The exact source-family norm and
+next-input limitations are part of the accepted theorem.
+
+During publication main advanced to 0838072fc45520563f901431e52ea5dd948f87d3.
+Its coordination and native changes are preserved, with no cross-route
+credit. The coordination assessment is an exact copy of the reviewed
+35-point source blob. Existing task specifications and Issue ownership are
+unchanged. The publication work began before the coordination layer was
+merged; current instructions and the live related Issues were read during
+integration. The next construction target is the full C12 relative compact
+complement estimate, with C13 and B08/C14 as the other inputs to C15.
+
+[Proof and remaining work](n1/research/stage35_followup_20261124/README.md) ·
+[Final C11 review](n1/research/stage35_followup_20261124/compact/curved_operator_independent_review.md) ·
+[Source review](n1/research/stage35_followup_20261124/sources/curved_operator_source_review.md) ·
+[Integration, attribution and executed checks](coordination/reviews/stage35-publication-20261124.md)
