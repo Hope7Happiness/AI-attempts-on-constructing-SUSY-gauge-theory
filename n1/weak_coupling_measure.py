@@ -6,7 +6,7 @@ from pathlib import Path
 from runpy import run_path
 
 from sympy import (
-    I, Matrix, Rational, diag, diff, eye, factor, integrate, kronecker_product,
+    I, Matrix, Rational, cos, diag, diff, expand, eye, factor, integrate, kronecker_product,
     limit, pi, simplify, sin, sqrt, symbols, zeros,
 )
 from sympy.physics.matrices import msigma
@@ -72,6 +72,10 @@ def check_neutral_quartet():
     assert schur.subs(u, -u) == -schur
 
     chirality = gamma[0] * gamma[1] * gamma[2] * gamma[3]
+    mixed_inverse = (eye(4) - chirality) * inverse_neutral * (eye(4) + chirality) / 4
+    # On the two parallel neutral chiral spin spaces the squared pole cancels
+    # exactly against the Pfaffian. Four charged factors remain.
+    assert factor(weight * (mixed_inverse.H * mixed_inverse).trace() / 2) == r**4
     inversion = kronecker_product(diag(1, -1, -1), chirality)
     assert inversion * ref * inversion.H == ref
     assert inversion * variation * inversion.H == variation.subs(u, -u)
@@ -104,10 +108,135 @@ def check_powers():
     assert simplify(variance) == 9*volume/2
 
 
+def check_flat_mass_coefficient():
+    side, ell = symbols("N ell", positive=True)
+    volume = side**4
+    gauge_dimension = 9 * (volume - 1)
+    assert 12 * volume - ((3 * volume - 1) + 4) == (gauge_dimension + 6).expand()
+    # On a one-vertex orbit choose angles pi, pi/2, 0, 0. The two axis
+    # variations have the same metric multiplier as the orbit differential.
+    half_turn = diag(-1, -1, 1)
+    quarter_turn = Matrix([[0, -1, 0], [1, 0, 0], [0, 0, 1]])
+    orbit_gram = sum(((eye(3) - g).T * (eye(3) - g)
+                      for g in (half_turn, quarter_turn)), zeros(3))
+    assert orbit_gram == diag(6, 6, 0)
+    assert sqrt(orbit_gram[:2, :2].det()) * 16*pi**2 / (2 * 4*pi) == 12*pi
+    assert (sqrt(volume)/side)**4 == volume
+
+    # Divide out the common P_N(0), (2*pi)^(d/2) and link-group volume.
+    regular = (ell / side)**2 * (2*pi)**3 * 16*pi**2 * sqrt(volume) / (8*pi)
+    central = 16 * 32 * sqrt(2) * pi**Rational(13, 2)
+    toron_volume = (4*pi)**4
+    assert simplify(regular * toron_volume / central) == 4*sqrt(2)*pi**Rational(3, 2)*ell**2
+    angle = symbols("alpha", real=True)
+    trace_square = 4 * cos(angle / 2)**2
+    assert integrate(trace_square, (angle, 0, 4*pi)) / (4*pi) - trace_square.subs(angle, 0) == -2
+
+    # Exact Fourier-grid selection for each of the four directions, including
+    # a mode which survives on a shifted grid and the one which is killed.
+    fourth_root = I
+    for frequency in (-8, -3, 0, 4, 5):
+        sampled = sum(fourth_root**(j*frequency) for j in range(4))
+        assert sampled == (4 if frequency % 4 == 0 else 0)
+    phase = symbols("phase", nonzero=True)
+    shift = (phase, Rational(-1), Rational(1), -I)
+    for mode in ((4, -4, 0, 8), (4, -3, 0, 8)):
+        grid_value = sum(prod((fourth_root**j * s)**n
+                              for j, s, n in zip(representative, shift, mode))
+                         for representative in product(range(4), repeat=4))
+        expected = 0
+        if all(n % 4 == 0 for n in mode):
+            expected = 4**4 * prod(s**n for s, n in zip(shift, mode))
+        assert grid_value == expected
+
+    # The shifted one-dimensional lattice Laplacian gives an exact winding
+    # determinant for a nontrivial phase, including its massless endpoint.
+    for nsites in (3, 6):
+        shift_matrix = zeros(nsites)
+        for j in range(nsites - 1):
+            shift_matrix[j + 1, j] = 1
+        shift_matrix[0, nsites - 1] = phase
+        laplacian = 2 * eye(nsites) - shift_matrix - shift_matrix.inv()
+        assert factor(laplacian.det() - (2 - phase - 1/phase)) == 0
+        assert nsites * laplacian.subs(phase, 1)[1:, 1:].det() == nsites**2
+
+
+def check_maxwell_adjugate():
+    # A complex reconstruction matrix and an anisotropic transverse kernel
+    # test the opposite-momentum transpose and the gradient scalar together.
+    k = Matrix([1, 2, -1, 3])
+    z = k.dot(k)
+    transverse = z * eye(4) - k * k.T
+    reconstruction = Matrix([[2, I, 0, 0], [0, 1, 0, 1], [0, 0, 3, -I], [0, 0, 0, 1]])
+    gradient_factor = 1 + 2*I
+    q = (I * gradient_factor * reconstruction.inv() * k).applyfunc(expand)
+    kinetic = eye(4) + z * transverse * diag(1, 3, 2, 1) * transverse
+    hessian = (reconstruction.H * kinetic * transverse * reconstruction).applyfunc(expand)
+    assert hessian.H == hessian and (hessian * q).applyfunc(expand) == zeros(4, 1)
+    assert kinetic * k == k
+    mass = symbols("mass")
+    det_transverse = (hessian + mass * eye(4)).det(method="domain-ge").as_poly(mass).nth(1)
+    predicted = z**2 * abs(reconstruction.det())**2 * kinetic.det() / abs(gradient_factor)**2
+    assert simplify(det_transverse / (q.H * q)[0] - predicted) == 0
+    assert transverse.adjugate() == z**2 * k * k.T
+
+
+def check_separated_site_minors():
+    # Two sites on a circle with adjoint holonomy diag(-1, -1, 1).
+    # Each real chiral matrix is repeated on a symplectic spin pair, so
+    # the oriented Majorana polynomial is the determinant for one copy.
+    shift_periodic = Matrix([[0, 1], [1, 0]])
+    shift_charged = Matrix([[0, -1], [1, 0]])
+    charged = eye(2) - shift_charged
+    neutral = eye(2) - shift_periodic
+    flat = diag(charged, charged, neutral)
+    at_first = (0, 2, 4)
+    at_second = (1, 3, 5)
+    first_profile = diag(1, 0)
+    second_profile = diag(0, 1)
+    left_mass, right_mass, lift = symbols("left_mass right_mass lift", real=True)
+    lifted_neutral = neutral + diag(lift, 0)
+
+    def spin_pair_polynomial(chiral):
+        top = (left_mass * first_profile).row_join(chiral)
+        bottom = (-chiral.T).row_join(right_mass * second_profile)
+        return top.col_join(bottom).det(method="domain-ge")
+
+    polynomial = (spin_pair_polynomial(charged)**2
+                  * spin_pair_polynomial(lifted_neutral)).expand()
+    coefficient = polynomial.coeff(left_mass, 1).coeff(right_mass, 1)
+    # At the flat field the sole neutral null vector is constant at the
+    # two sites. Each profile therefore supplies half the scalar mass.
+    uniform_mass = symbols("uniform_mass")
+    uniform = flat.row_join(uniform_mass * eye(6))
+    uniform = uniform.col_join((-uniform_mass * eye(6)).row_join(flat.T))
+    prime = uniform.det(method="domain-ge").expand().coeff(uniform_mass, 2)
+    assert prime == 64 and coefficient.subs(lift, 0) == prime / 4
+
+    # Independent minor and inverse calculations use different color frames
+    # at the two sites. The inverse swaps source and target indices.
+    frame = eye(6)
+    frame[1, 1], frame[1, 3], frame[3, 1], frame[3, 3] = 0, -1, 1, 0
+    for amplitude in (0, Rational(2, 5), Rational(-3, 7)):
+        chiral = frame * diag(charged, charged, lifted_neutral.subs(lift, amplitude)) * frame.T
+        minors = sum(chiral.minor_submatrix(i, j).det()**2
+                     for i in at_first for j in at_second)
+        assert minors == coefficient.subs(lift, amplitude)
+        if amplitude:
+            transfer = chiral.inv().extract(at_second, at_first)
+            assert minors == chiral.det()**2 * (transfer.T * transfer).trace()
+
+
 if __name__ == "__main__":
     check_rooted_density()
     check_neutral_quartet()
     check_powers()
+    check_flat_mass_coefficient()
+    check_maxwell_adjugate()
+    check_separated_site_minors()
     print("3^4 rooted cofactor, normalized SU(2) Haar density and noncommuting plaquette checked.")
     print("Neutral Schur square 4*u^2*v^2/r^2; the two-row Pfaffian minor changes sign exactly.")
     print("Central tail g^(d+9)/M^2, Ward annular powers and gamma shape 9V/2 checked.")
+    print("Mixed neutral mass minor r^4, Cartan and Weyl volumes, and 4*sqrt(2)*pi^(3/2)*ell^2 checked.")
+    print("Rank-three Maxwell adjugate with a complex gradient factor and four-axis phase sampling checked.")
+    print("Separated site masses give 16 from the primed weight 64; minors agree at three lifts.")

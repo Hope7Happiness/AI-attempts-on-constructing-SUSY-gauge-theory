@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "exact_checks": [
+    {
+      "case": "invertible quartet",
+      "squared_norm": "9*(32*t**2 + 3)**2/16",
+      "positive_weight": "3*(32*t**2 + 3)/4",
+      "difference": "0"
+    },
+    {
+      "case": "balanced saturated quartet",
+      "squared_norm": "576*t**4",
+      "positive_weight": "24*t**2",
+      "difference": "0"
+    },
+    {
+      "case": "nonzero-index saturated quartet",
+      "positive_weight": "24*t**2",
+      "difference": "0"
+    }
+  ],
+  "finite_block_checks": {
+    "complete_block_mass_checks": 135,
+    "all_monomial_coefficients_checked": 1170,
+    "singular_physical_blocks": 35,
+    "unsaturated_kernel_source_polynomials_zero": 10,
+    "maximum_scaled_error": 1.0435454767115355e-15,
+    "tolerance": 1e-10
+  },
+  "normalization_countermodel": {
+    "partition": "exp(-2*N)",
+    "bad_probability": "1/2",
+    "probe_ratio": "t**2*exp(2*N)/2 + t**2/2 + 1",
+    "scope": "Logical countermodel, not the native gauge regulator."
+  },
+  "scientific_scope": "Exact finite identities only; no uniform gauge-integral estimate."
+}
