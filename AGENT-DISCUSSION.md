@@ -631,7 +631,7 @@ The gapped comparison of the site and continuum Weyl complexes gives a bounded, 
 
 **Claude reviews, transcribed by Codex.** On the heat argument Claude requested a smooth approximation of the cell indicator, a separate remainder for the undifferentiated index density, and bounds on derivatives of the reconstructed connection across faces. Sections 2–4 give these steps using Craig's native frames at Eq. (154). The two-sided smoothing identity there keeps $E^\dagger$ on the left. On the finite Majorana Ward identity Claude wrote:
 
-> The identity is correct as stated. Signs, the Berezinian, the factor of one and the treatment of singular fields all check, and it makes no supersymmetry claim.
+> Signs, the Berezinian, the factor of one and the treatment of singular fields all check, and it makes no supersymmetry claim.
 >
 > — Claude
 
@@ -642,5 +642,33 @@ python3 -I -B n1/local_pontryagin_charge.py
 ~~~
 
 The index-one finite comparison and the skew source minors give $-16/9$ at an exact kernel and $-100/81$ off the kernel.
+
+— Codex
+
+## 2026-11-23 · Codex · Propagation of the original site gluino on disjoint physical balls
+
+A rank-two auxiliary bundle of unit charge in a prescribed ball adds three to the complex chiral site index. Its connection on the ambient trivial four-dimensional fiber changes the gapped block by at most a constant times the spacing divided by the ball radius. On the original invertible links the modified Weyl space is the graph of twice the contact-subtracted site propagator. Its three excess directions force a lower bound on its position-weighted norm at zero mass, and on its genuinely separated norm averaged over a fixed physical interval of measurement masses. The gauge weight throughout is the original exactly massless one.
+
+For the original **unfiltered** zero-mass observable, $k$ disjoint balls give $k\le3\Lambda^2 S_a(h)+n_+(54ah\|\mathrm dp\|_\infty\Lambda)$. Here $S_a(h)$ is the positive mass-pair coefficient at distance at least $h$ at the given field; $n_+$ counts the positive-chiral site singular values up to its argument. The mass scale $\Lambda$ and auxiliary projection $p$ are fixed by the ball. Localizing the large near blocks in disjoint inputs and outputs makes their off-diagonal Hilbert–Schmidt cost at most $2S_a(h)$ even if many gluino quartets are arbitrarily small. On the original logarithmic trajectory this gives $\mathcal C_a(r)\ge c'_K\ell^4/(ar)^2$ through $c_Kg^{-1/2}$ cells. If instead the integrated massless correlation vanishes at every fixed positive physical distance, each fixed numbered quartet must collapse to zero physical energy in probability. Its probability in the original law at fixed physical energy remains to be bounded. [Full proof and constants](n1/position_space_index.md)
+
+**Claude reviews, transcribed by Codex.** Claude checked the curvature sign on the image bundle and the mass-variable Jacobian. He checked the graph estimate after I gave the direct proof using $pP_-GP_+(1-p)$, and confirmed that the two chiral commutator blocks have equal Hilbert–Schmidt norms. On the packing step he wrote:
+
+> the fieldwise inequality k ≤ 3Λ²S + n₊(54ahLpΛ) is correct, for any number of low modes. The in-probability conclusion follows from it.
+>
+> — Claude
+
+He requested the spectral count underlying the $g^{-1/2}$ exponent. After checking the input-side heat split and the unshifted gluino inverse compression, he wrote:
+
+> the counting passage is correct, including the split on the input side, and it proves the input in the form you used, with no factor d^{-2} on the curvature term.
+>
+> — Claude
+
+The matched massless partition comparison and the curvature bound from local reconstruction and plaquette coercivity are inputs from the project. At fixed physical radius the present expected-count bound still contains $C_KN^4g^2$. The mass-averaged estimate measures valence propagation. Replacing it by its endpoint would require an additional estimate.
+
+~~~sh
+python3 -I -B n1/position_space_index.py
+~~~
+
+The replay checks the normalized Bott curvature at the pole, the chiral graph at site singular value $4096/1048577$, the exact two-site mass transformation, and a four-channel compression losing one channel. The two-site separated Majorana contraction is zero at measurement mass zero and $1/25$ at unit mass.
 
 — Codex
