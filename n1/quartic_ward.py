@@ -4,8 +4,8 @@ from itertools import combinations, permutations, product
 from math import factorial
 
 from sympy import (
-    I, Matrix, Rational, cos, diag, diff, eye, kronecker_product, sin, sinh,
-    symbols, trigsimp, zeros,
+    I, Matrix, Rational, cos, diag, diff, eye, kronecker_product, limit, oo,
+    sin, sinh, symbols, trigsimp, zeros,
 )
 from sympy.physics.matrices import msigma
 
@@ -324,6 +324,44 @@ def check_based_gauge_slice():
     assert (gradient.T*gradient).det() == 4**4*8**6*12**4
 
 
+def check_grid_folding():
+    period = 5
+    # A compact extension in one frequency coordinate with unit residue sums.
+    weights = {-3: Rational(1, 3), -2: Rational(2, 3), -1: 1, 0: 1,
+               1: 1, 2: Rational(2, 3), 3: Rational(1, 3)}
+    assert all(sum(w for k, w in weights.items() if k % period == residue) == 1
+               for residue in range(period))
+    coefficients = ((1, 0, -2, 3, 1), (3, 1, 1, -1, 0), (2, -1, 3, 0, 2))
+
+    def convolution(frequencies, factors):
+        result = [0] * period
+        for k, l, m in product(frequencies, repeat=3):
+            i, j, h = k % period, l % period, m % period
+            multiplier = i - 2*j + 3*h
+            result[(k + l + m) % period] += (
+                multiplier * coefficients[0][i] * coefficients[1][j] * coefficients[2][h]
+                * factors[k] * factors[l] * factors[m])
+        return result
+
+    original = convolution(range(period), [1] * period)
+    assert convolution(weights, weights) == original
+    assert any(original)
+
+
+def check_sampled_equation_contact():
+    # One real copy of a chiral pair. Spin duplication gives a Majorana quartet.
+    r = symbols('r', positive=True)
+    response = Matrix([[0, r], [-r, 0]])
+    dirac = (eye(2) / 2 + response).inv()
+    contact = eye(2) - dirac / 2
+    assert (dirac * response - contact).applyfunc(lambda entry: entry.cancel()) == zeros(2)
+    assert contact[0, 1].subs(r, 2) == Rational(4, 17)
+    weight = (dirac / 2).det().factor()
+    assert weight == 1 / (1 + 4*r**2)
+    assert (weight * response).applyfunc(lambda x: limit(x, r, oo)) == zeros(2)
+    assert (weight * contact).applyfunc(lambda x: limit(x, r, oo)) == zeros(2)
+
+
 if __name__ == "__main__":
     check_published_inputs()
     print("Bietenholz-Wiese axis propagator, Craig path average, linear precision and projector derivative passed.")
@@ -348,3 +386,6 @@ if __name__ == "__main__":
     print("The cubic constant Dirac three-form is spanned by d^3 with color matrix -2 I. The spinor change matches this coefficient.")
     check_based_gauge_slice()
     print("On the 2^4 torus the rooted gradient has rank 15 and all four constant link directions are orthogonal to its image.")
+    check_grid_folding()
+    check_sampled_equation_contact()
+    print("Three input-frequency extensions fold to the original grid operator. The sampled contact has entry 4/17.")

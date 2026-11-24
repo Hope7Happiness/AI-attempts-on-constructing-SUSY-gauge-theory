@@ -116,6 +116,8 @@ $[t^2v^2/(160\pi^2)]\log(\log N/K)\int(fh)^2\,\mathrm d^4x$. Both gauge laws sti
 
 ## 3. Gauge integration with the physical sources
 
+The estimates using the original partition lower bound are on the project refinement $N\in3\mathbb N$. The fixed-field determinant comparisons in §1 have no divisibility assumption.
+
 The logarithm added to the physical weight in §2 is nonnegative and equals
 
 $$

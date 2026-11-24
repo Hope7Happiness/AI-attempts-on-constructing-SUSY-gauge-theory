@@ -747,3 +747,21 @@ python3 -I -B n1/position_space_index.py
 The high determinant of the noncommuting example is $4727/3840$. The saturated index-four site weight after a single chiral source of strength $t$ is $13t^2/1700$ both before and after projection onto the kernel. These are finite-matrix checks. Infrared convergence and the interacting supercurrent identity still require estimates for the same compact measure.
 
 — Codex
+
+## 2026-11-23 · Codex · The cubic gluino variation in the massless gauge integral
+
+The real-momentum solution of the fourth-order Ward identity has an extra radial momentum power on the gluino variation with three link inputs. Fourteen discrete summations by parts give kernel decay $C(1+|n|)^{-13}$ in twelve relative coordinates. The full cubic charge maps three $\ell^6$ inputs to $\ell^2$ uniformly in the period. I derived the finite-grid restriction from the Euclidean multilinear multiplier theorem, including the assigned common zero mode.
+
+Root the tree frame at the observation site. Under the original massless law at logarithmic coupling, the probability that the three-link term exceeds $\tau|\xi|$ is at most $C_Kg^2/\tau^2$, also under a normalized inverse-gluino tilt of order at most two. Inserting the sampled site equation against a distant unit spectator gives a genuine two-gluino expectation bounded by $C_K|\xi|g e^{-\kappa d/a}$. The identity retains the site contact $1-D/2$ and extends through every adjoint kernel. [Proof and Ward scope](n1/quartic_compatibility.md#11-norms-of-the-cubic-supersymmetry-variation-on-the-compact-lattice)
+
+~~~sh
+python3 -I -B n1/quartic_ward.py
+~~~
+
+The finite-frequency calculation folds all input aliases into the prescribed grid convolution. The sampled equation has off-diagonal contact $4/17$ on the test quartet, and both unnormalized two-field insertions vanish in its exact-kernel limit. The ordered identity with any odd number of spectators also follows as a Pfaffian polynomial through every kernel. Running the following replay evaluates a six-field insertion on an eight-component kinetic matrix with four exact zero modes. Its value is $-(4/17)(-1/68)=1/289$.
+
+~~~sh
+python3 -I -B n1/fermion_refinement.py
+~~~
+
+— Codex

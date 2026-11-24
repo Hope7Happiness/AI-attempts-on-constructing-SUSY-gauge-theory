@@ -297,7 +297,7 @@ $$
 
 For physical sources $t f$ and $v$ on opposite chiralities the Pfaffian ratio is $\det_{\mathbb C}^{1/2}(1+tvX_f)$. The negative second derivative of its logarithm in the product $tv$, at zero, is $\operatorname{Tr}X_f^2/2$. The formulas below apply to this fixed-field trace on the full-probability invertible set. A gauge cumulant also differentiates the gauge average.
 
-First take smooth $f$ with fixed bounds $0<c\le f\le C$. Let $T_f=2(1+4X_f/a^2)^{-1/2}$ and take $b=g^{1/21}$. The part of $\operatorname{Tr}X_f^2$ left on $T_f\le2b$ with multiplier $1-\chi(T_f/b)$ is denoted here by $\operatorname{Tr}[X_f^2(1-\chi(T_f/b))]$. The difference between the full trace and this low contribution, taken before gauge integration, satisfies
+First take smooth $f$ with fixed bounds $0<c\le f\le C$. On the refinement $3\mid N$, $g^2=K/\log N$, let $T_f=2(1+4X_f/a^2)^{-1/2}$ and take $b=g^{1/21}$. The part of $\operatorname{Tr}X_f^2$ left on $T_f\le2b$ with multiplier $1-\chi(T_f/b)$ is denoted here by $\operatorname{Tr}[X_f^2(1-\chi(T_f/b))]$. The difference between the full trace and this low contribution, taken before gauge integration, satisfies
 
 $$
 \begin{aligned}
