@@ -35,6 +35,7 @@ if __name__ == "__main__":
         "n1/research/compact_reflection/uniform_kernel.py",
         "n1/research/compact_reflection/check_separated_pole.py",
         "n1/research/compact_reflection/check_magnetic_zero_mode.py",
+        "n1/research/based_one_loop/verify_based_response.py",
         "n1/flat_supercurrent_measure.py",
         "n1/site_mass_contact.py",
         "n1/local_pontryagin_charge.py",

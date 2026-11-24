@@ -581,6 +581,24 @@
       ],
       "file_scope": ["n1/research/compact_reflection/", "coordination/reviews/"],
       "issue_number": 34
+    },
+    {
+      "id": "C09-original-based-one-loop",
+      "title": "Match the two angular gauge coefficients of the original compact action",
+      "milestone": "C09", "route": "native_original", "priority": 2, "entry_level": false,
+      "summary": "Project the original compact-regulator background polarization onto the two independent kinetic tensors and evaluate the logarithm in each.",
+      "prerequisites": ["Use the physical heat subtraction and the background-covariant infrared prescription of the pinned compact one-loop proof."],
+      "deliverables": ["Compute the original-route logarithms, relevant and marginal channel inventory, and compact-fiber matching."],
+      "acceptance": ["Independently verify the angular Ward basis, lattice power counting, absence of spurious poles and the constrained fiber bridge."],
+      "excluded_claims": ["The one-loop matching does not control the nonperturbative trajectory or assign a value to either finite matching constant."],
+      "depends_on": [],
+      "source_commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
+      "sources": [
+        {"path": "n1/research/stage30_20261124/perturbative/compact_one_loop.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"},
+        {"path": "n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"}
+      ],
+      "file_scope": ["n1/research/based_one_loop/", "coordination/reviews/"],
+      "issue_number": 37
     }
   ]
 }

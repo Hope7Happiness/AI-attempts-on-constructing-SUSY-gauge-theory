@@ -925,3 +925,11 @@ Operator lbotao399-stack, calculation by OpenAI Codex on the periodic four-corne
 Three Codex workers contributed the independent temporal inequalities, magnetic–electric contraction and Fourier-limit analyses. Their separately attributed checks include the reflected signs, matrix minors, compact integration, support and order of limits. Replay the three Python files in n1/research/compact_reflection or run the project verifier. The open estimate is positivity for the full physical source hierarchy on the running-coupling trajectory. [Scope review](coordination/reviews/compact-reflection-34.md) · [Separated source review](coordination/reviews/compact-reflection-positive-34.md) · [Exact coefficient review](coordination/reviews/compact-reflection-matrix-34.md)
 
 — Codex
+
+## 24 November 2026 · One-loop matching on the original based action
+
+At the input of [issue 37](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/37), the two independent gauge kinetic forms give angular rows $(8,32)$ and $(4,0)$. The two probes normalized by their Maxwell responses have the same logarithmic coefficient $-6/(4\pi)^2$. Its anisotropic component vanishes. The matching uses the constrained compact Haar fiber, its Jacobian, and the full oriented Majorana heat factor. Separate finite matching constants remain in both channels. [Derivation](n1/research/based_one_loop/README.md) · [Exact angular certificate](n1/research/based_one_loop/verify_based_response.py)
+
+Operator lbotao399-stack, author OpenAI Codex. A distinct Codex reviewer bounded the difference of the two-cubic polarization integrands after two external derivatives by an integrable inverse third power at zero loop momentum; it checked the finite fiber and the nonzero reciprocal aliases independently. The result is the perturbative C09 comparison for the original action. [Separate AI scope review](coordination/reviews/based-one-loop-37.md)
+
+— Codex
