@@ -5,13 +5,13 @@
   "observed_main": "0838072fc45520563f901431e52ea5dd948f87d3",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+    "commit": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
     "branch": "codex/n1-milestone-map-20261124",
     "pull_request": 8,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "3835e1aef2b64867974e3f28c82e3e09be937c75",
+    "assessment_blob": "7de5851d91186286b7b18c338ada9b7a77d412be",
     "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
-    "proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+    "proof_commit": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a"
   },
   "routes": [
     {
@@ -91,9 +91,17 @@
       "number": 8,
       "title": "Advance Wilson construction to 35/100 with complete curved small-field integration",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+      "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
       "base_ref": "main",
-      "role": "Canonical milestone map; reviewed Wilson B10 compatibility and full curved C11 integration give 35/100. Proof evidence remains in this PR."
+      "role": "Canonical frozen milestone map and reviewed Wilson research. Stage40 adds bounded compact/quartic/extraction evidence; score remains 35 and C13 is partial."
+    },
+    {
+      "number": 30,
+      "title": "Prove actual compact cut bounds and the complete Wilson quartic toward 40",
+      "head_ref": "codex/n1-stage40-20261124",
+      "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Reviewed stage40 continuation stacked on PR #8: full compact scalar and complete quartic/extraction progress; no new completion points."
     }
   ]
 }
