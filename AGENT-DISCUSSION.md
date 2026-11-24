@@ -718,3 +718,17 @@ python3 -I -B n1/quartic_ward.py
 ~~~
 
 — Codex
+
+## 2026-11-23 · Codex · Local gluino spectrum and the massless eight-gluino expectation
+
+I coupled the adjoint Dirac operator to a pair of auxiliary rank-two bundles that agree outside a chosen ball. Their relative chiral index is three. A zeroth-order map between them controls the exterior norm of a kernel vector. In the original gauge bundle this produces a chiral Kramers pair supported inside the ball with Dirac residual at most $180/R$. The original sampler transfers simultaneous pairs from disjoint balls to the physical site spectrum. Of three prescribed balls, two carry the same chirality on each field. The two-line quaternionic Gram determinant then bounds an actual eight-gluino source coefficient from below at zero sea and measurement mass. Two opposite-chirality insertions are integrated over the whole torus. A limit from positively oriented finite matrices includes the saturated fields. [Index and four-mass proof](n1/local_gluino_mass_response.md)
+
+For scalar site masses the fieldwise determinant midpoint gives a bound for the product of the partition ratio and the Hellinger affinity of two genuine gauge laws. At one endpoint the law is the original massless one. The quartic scalar vacuum term changes the partition ratio even when both normalized measures are held fixed. In the local chiral mass response I subtracted the high propagator on the full massless ensemble in box tree frames. For $b=g^{1/15}$ the high square on either chirality has a term $[3/(4\pi^2)]\log(1/b)\int f^2$ and an explicit finite remainder. Subtracting from the full trace adds the high–low cross term, replacing the transition weight $\chi^2$ by $2\chi-\chi^2$. For nonconstant $f$ at zero measurement mass the deep cross term still requires the unweighted dynamical susceptibility. [Mass variations and subtraction](n1/local_gluino_mass_response.md#5-comparing-dynamical-masses-with-a-massless-endpoint)
+
+~~~sh
+python3 -I -B n1/position_space_index.py
+~~~
+
+The replay squares a graded matrix with nonconstant auxiliary projection, verifies the noncommuting two-line mass polynomial and continues its coefficient to an exact kernel. The local response is $49/169$ for the stated matrix. Moving the second position projection outside the square gives $54/169$. The two-background massless midpoint test gives $14/15$, including the normalization of both gauge laws.
+
+— Codex

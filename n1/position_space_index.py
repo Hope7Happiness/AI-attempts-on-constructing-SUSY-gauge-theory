@@ -294,6 +294,141 @@ def check_cell_concentration_bounds():
     assert simplify(probability_factor*strength**2/sites_per_axis**2) == 1
 
 
+def check_relative_index_square():
+    # The two auxiliary lines agree at the first site and differ at the second.
+    first = Matrix([1, 0])
+    rotated = Matrix([Rational(3, 5), Rational(4, 5)])
+    variable = kronecker_product(eye(2), diag(first, rotated))
+    reference = kronecker_product(eye(2), diag(first, first))
+    site_hopping = Matrix([[2, 3], [3, -1]])
+    physical = kronecker_product(msigma(1), site_hopping, eye(2))
+    on_image = variable.H * physical * variable
+    on_reference = reference.H * physical * reference
+    comparison = reference.H * variable
+    difference = on_reference * comparison - comparison * on_image
+    normal = (eye(8) - variable * variable.H) * physical * variable
+    assert difference == reference.H * normal and difference != zeros(4)
+
+    mass = symbols('mass', real=True)
+    operator = on_image.row_join(mass * comparison.H).col_join(
+        (mass * comparison).row_join(-on_reference)
+    )
+    chirality = kronecker_product(msigma(3), eye(2))
+    grading = diag(chirality, -chirality)
+    assert grading * operator + operator * grading == zeros(8)
+    diagonal = diag(on_image**2 + mass**2 * comparison.H * comparison,
+                    on_reference**2 + mass**2 * comparison * comparison.H)
+    off_diagonal = zeros(4).row_join(-mass * difference.H).col_join(
+        (-mass * difference).row_join(zeros(4))
+    )
+    assert (operator**2 - diagonal - off_diagonal).applyfunc(factor) == zeros(8)
+
+    # Bound pi by 22/7 in the compact-spinor residual.
+    assert 4 * (48 * Rational(22, 7) + 4)**2 < 3 * 180**2
+    assert 2 * 180 * 4 == 1440
+    energy, measurement = symbols('energy measurement', positive=True)
+    threshold = Rational(3, 4) / (measurement**2 + 4 * energy**2 / 3)
+    integrand = -2 * energy**4 * (threshold**2).diff(energy)
+    assert factor(integrand - 6 * energy**5 / (measurement**2 + 4 * energy**2 / 3)**3) == 0
+    assert factor(energy * integrand.subs(measurement, energy)) == Rational(162, 343)
+
+
+def check_local_mass_compressions():
+    # Each two-component block is a quaternionic line. The off-diagonal
+    # entries use noncommuting pure quaternions.
+    chiral = eye(2).row_join(I * msigma(1)).col_join(
+        (I * msigma(2)).row_join(2 * eye(2))
+    )
+    covariance = zeros(4).row_join(chiral).col_join((-chiral.H).row_join(zeros(4)))
+    susceptibility = chiral * chiral.H
+    left, right = diag(1, 1, 0, 0), diag(0, 0, 1, 1)
+    t, u, v = symbols('t u v', real=True)
+    sources = diag(t * left + u * right, v * eye(4))
+    polynomial = 1 + v * (2 * t + 5 * u) + 5 * t * u * v**2
+    determinant = (eye(8) + covariance * sources).det(method='domain-ge')
+    assert factor(determinant - polynomial**2) == 0
+    mixed = ((susceptibility * left).trace() * (susceptibility * right).trace() / 4
+             - (susceptibility * left * susceptibility * right).trace() / 2)
+    mixed = mixed.expand()
+    assert mixed == 5 and polynomial.diff(t, u, v, v) == 2 * mixed
+
+    # At unit uniform physical mass the response differentiates the same
+    # source polynomial. The trace of a compressed square is different.
+    massive = (susceptibility * (eye(4) + susceptibility).inv()).applyfunc(simplify)
+    conditional = polynomial.subs({u: 1, v: 1})
+    response = ((conditional.diff(t) / conditional)**2 - conditional.diff(t, 2) / conditional).subs(t, 1)
+    assert response == ((left * massive * left)**2).trace() / 2 == Rational(49, 169)
+    assert ((left * massive**2 * left).trace() / 2).expand() == Rational(54, 169)
+
+    # One zero quartet plus a regular quartet. The source-free weight and
+    # increasing inverse must be combined before taking the kernel limit.
+    slope = symbols('slope', positive=True)
+    regularized = (1 + t * v * slope**2) * (1 + 4 * u * v)
+    site_weight = 1 / ((1 + 4 * slope**2) * 17)
+    saturated = limit((regularized * site_weight).expand().coeff(t).coeff(u).coeff(v, 2),
+                      slope, oo)
+    assert saturated == Rational(1, 17)
+
+
+def check_dynamical_mass_midpoint():
+    a, s, mass_squared, step = symbols('a s mass_squared step', positive=True)
+    quartet = (s**2 + a**2 * mass_squared * (1 - s**2 / 4)) / 4
+    multiplier = quartet.diff(mass_squared) / quartet
+    endpoints = quartet.subs(mass_squared, mass_squared + step) * quartet.subs(
+        mass_squared, mass_squared - step
+    )
+    assert factor(endpoints - quartet**2 * (1 - step**2 * multiplier**2)) == 0
+    assert quartet.subs(s, 2) == 1
+    assert quartet.subs({s: 0, mass_squared: 0}) == 0
+    assert Rational(162, 343) / 8 == Rational(81, 1372)
+
+    # Two equally weighted gauge backgrounds, one quartet in each.
+    # At squared masses 0, 2, 4 the midpoint identity uses normalized laws.
+    singular = (Rational(6, 5), Rational(8, 5))
+    weights = [[quartet.subs({a: 1, s: value, mass_squared: mass})
+                for value in singular] for mass in (0, 2, 4)]
+    partitions = [sum(row) / 2 for row in weights]
+    assert partitions == [Rational(1, 2), Rational(3, 4), 1]
+    left, middle, right = weights
+    affinity = sum((low * high / (4 * partitions[0] * partitions[2]))**Rational(1, 2)
+                   for low, high in zip(left, right))
+    ratio = (partitions[0] * partitions[2])**Rational(1, 2) / partitions[1]
+    field_average = sum((low * high)**Rational(1, 2) for low, high in zip(left, right))
+    assert simplify(affinity * ratio) == field_average / (2 * partitions[1]) == Rational(14, 15)
+
+    energy = symbols('energy', nonnegative=True)
+    denominator = mass_squared + (1 - a**2 * mass_squared / 4) * energy**2
+    physical = (1 - a**2 * energy**2 / 4) / denominator
+    assert factor((physical**2).diff(energy) +
+                  4 * energy * (1 - a**2 * energy**2 / 4) / denominator**3) == 0
+    assert simplify(6 * (2 * pi**2) / (2*pi)**4) == 3 / (4 * pi**2)
+    assert simplify(12 * (2 * pi**2) / (8 * (2*pi)**4)) == 3 / (16 * pi**2)
+
+
+def check_spectral_cross_terms():
+    # The site multiplier is positive and fails to commute with both slices.
+    profile = Matrix([[4, 1, I], [1, 3, 1], [-I, 1, 4]]) / 6
+    high = diag(0, Rational(2, 5), Rational(1, 3))
+    middle = diag(0, Rational(3, 5), 0)
+    deep = diag(2, 0, 0)
+    total, low = high + middle + deep, middle + deep
+    difference = ((profile * total)**2 - (profile * low)**2).trace()
+    cross_mid = (profile * high * profile * middle).trace()
+    cross_deep = (profile * high * profile * deep).trace()
+    assert cross_mid > 0 and cross_deep > 0
+    assert difference == ((profile * high)**2).trace() + 2 * (cross_mid + cross_deep)
+    first = profile * high - high * profile
+    second = profile * middle - middle * profile
+    assert cross_mid == (profile**2 * high * middle).trace() - (first.H * second).trace() / 2
+    assert (high * deep).trace() == 0
+    assert (first.H * first).trace() / 2 == (
+        (profile**2 * high**2).trace() - ((profile * high)**2).trace()
+    )
+
+    transition = symbols('transition', real=True)
+    assert (transition**2 + 2 * transition * (1 - transition)).expand() == 2 * transition - transition**2
+
+
 if __name__ == '__main__':
     check_sphere_charge()
     gap = check_rank_and_graph()
@@ -303,6 +438,10 @@ if __name__ == '__main__':
     check_fourier_subtraction()
     check_chiral_exchange()
     check_cell_concentration_bounds()
+    check_relative_index_square()
+    check_local_mass_compressions()
+    check_dynamical_mass_midpoint()
+    check_spectral_cross_terms()
     print('Bott curvature trace -3 at the pole; integrated charge +1 and adjoint index shift +3.')
     print(f'Rank, polar kernel and original chiral graph verified at singular value {gap}.')
     print('Mass Jacobian and both chiral integrands agree as rational functions.')
@@ -311,3 +450,8 @@ if __name__ == '__main__':
     print('Fourier lower-bound factors 1/24 and 7/36; the two-mode test kills the unit-cell cube.')
     print('Chirality exchanges under odd permutations. The first possible alternating odd degree is seven.')
     print('The local spinor coefficients are below 1/12 and 10. The uniform chiral pair reaches its saturated exterior Gram weight.')
+    print('The relative Dirac square has the normal connection block and the local mass trace gives 162/343.')
+    print('The two quaternionic source lines give mixed coefficient 5 and saturated coefficient 1/17.')
+    print('The localized second mass response is 49/169. Compressing after squaring gives 54/169.')
+    print('At a massless endpoint the two-background midpoint and affinity give 14/15.')
+    print('The chiral log coefficient is 3/(4 pi^2) per physical volume. Both profile cross terms are verified.')
