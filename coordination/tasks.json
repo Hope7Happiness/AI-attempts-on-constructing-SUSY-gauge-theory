@@ -616,6 +616,24 @@
       ],
       "file_scope": ["n1/rigid_susy_qme.md", "n1/rigid_susy_qme.py", "coordination/reviews/"],
       "issue_number": 49
+    },
+    {
+      "id": "E06-corners-winding",
+      "title": "Cancel the fourth-order rigid supersymmetry obstruction on modified compact regulators",
+      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
+      "summary": "Continue the native obstruction calculation by varying the compact log density or the positive plaquette stabilizer.",
+      "prerequisites": ["Keep the periodic massless adjoint gluino, zero external flux and the native identity-chart conventions for the rigid ghosts."],
+      "deliverables": ["Determine the winding correction on flat and noncommuting links, the nonconstant density flow, and a cutoff-uniform compact comparison."],
+      "acceptance": ["Verify the exact fourth-order equation for the modified regulator, including all global ghosts, and distinguish its reflection properties and continuum scope."],
+      "excluded_claims": ["The native fixed-density coefficient, higher master coefficients and interacting continuum reconstruction have separate proof obligations."],
+      "depends_on": ["E06-corners-relative-obstruction"],
+      "source_commit": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"},
+        {"path": "n1/flat_mass_correlation.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"}
+      ],
+      "file_scope": ["n1/research/winding_density/", "n1/rigid_susy_qme.md", "coordination/reviews/"],
+      "issue_number": 55
     }
   ]
 }
