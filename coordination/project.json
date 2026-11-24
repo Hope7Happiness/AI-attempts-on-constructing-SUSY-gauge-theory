@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-11-24",
-  "observed_main": "0838072fc45520563f901431e52ea5dd948f87d3",
+  "observed_main": "2d026065bad040465292e57d33985476b66bc264",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
+    "commit": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
     "branch": "codex/n1-milestone-map-20261124",
     "pull_request": 8,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "7de5851d91186286b7b18c338ada9b7a77d412be",
+    "assessment_blob": "4b152bc757850f092f13196486dca8694815b25d",
     "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
-    "proof_commit": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a"
+    "proof_commit": "de7fb31bd0afb530be87b4a69d68fddb6c8c5e53"
   },
   "routes": [
     {
@@ -89,11 +89,11 @@
     },
     {
       "number": 8,
-      "title": "Advance Wilson construction to 35/100 with complete curved small-field integration",
+      "title": "Advance Wilson construction to 36/100 with reviewed compact quartic and locality proofs",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
+      "head_sha": "3d30246247ba571249b5b2658554305c4ca2a701",
       "base_ref": "main",
-      "role": "Canonical frozen milestone map and reviewed Wilson research. Stage40 adds bounded compact/quartic/extraction evidence; score remains 35 and C13 is partial."
+      "role": "Canonical frozen milestone map and reviewed Wilson research. The new assessment pins Wilson 36 from the prior full compact C07 proof. Locality and exact strong-source compensation remain partial C12/C13 evidence; the requested 40 is not claimed. This head is the observed pre-integration snapshot."
     },
     {
       "number": 30,
@@ -102,6 +102,14 @@
       "head_sha": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Reviewed stage40 continuation stacked on PR #8: full compact scalar and complete quartic/extraction progress; no new completion points."
+    },
+    {
+      "number": 45,
+      "title": "Advance compact locality and exact compensators; publish reviewed 36-point ledger",
+      "head_ref": "codex/n1-stage40-locality-20261124",
+      "head_sha": "2cbfa2bbdecaea01ef5da55f34714aba60b4cd3c",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Complete compact reference and strong compensator proofs, genuine real local support, analytic soft weights and conditional full operator extraction; exact 12,288-source and 171-monomial certificates. The pinned ledger accepts only prior C07 (+1), with zero new C12/C13 points."
     }
   ]
 }
