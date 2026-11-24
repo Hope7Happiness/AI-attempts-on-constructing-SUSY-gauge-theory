@@ -560,6 +560,27 @@
         "coordination/reviews/"
       ],
       "issue_number": 32
+    },
+    {
+      "id": "B02-corners-compact-reflection",
+      "title": "Test the two time reflections with compact gauge observables",
+      "milestone": "B02",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Evaluate both reflection forms of the normalized periodic massless measure using a bounded local observable.",
+      "prerequisites": ["Use the native unit stabilizer, zero external flux and the full massless heat weight."],
+      "deliverables": ["A gauge-invariant positive-half test with the signs derived from the compact integral.", "Determine the spatial support and order of the weak-coupling and volume limits."],
+      "acceptance": ["Check both signs independently, with an explicit finite-period calculation and the uniformity domain."],
+      "excluded_claims": ["The physical running-coupling reflection estimate is a separate proof obligation."],
+      "depends_on": [],
+      "source_commit": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5",
+      "sources": [
+        {"path": "n1/weak_coupling_measure.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"},
+        {"path": "n1/research/continuum_20261123/native_free_covariance_audit.md", "ref": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1"}
+      ],
+      "file_scope": ["n1/research/compact_reflection/", "coordination/reviews/"],
+      "issue_number": 34
     }
   ]
 }
