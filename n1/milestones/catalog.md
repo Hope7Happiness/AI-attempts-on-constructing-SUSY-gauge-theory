@@ -1709,9 +1709,9 @@ Closure evidence:
 
 **Dependencies:** [C05](#c05), [C04](#c04)
 
-**Current gap or scope boundary:** Prove the full two-response-pair separation estimate in a rooted local norm under the actual compact conditional measure, including compatible coarse backgrounds and its complementary field contribution.
+**Current gap or scope boundary:** Prove the positive-coupling remainder and separated complete response-pair estimate under the full actual compact conditional law, uniformly in volume and on the compatible coarse-field domain.
 
-**Next concrete action:** Prove the full two-response-pair separation estimate in a rooted local norm under the actual compact conditional measure, including compatible coarse backgrounds and its complementary field contribution.
+**Next concrete action:** Prove the positive-coupling remainder and separated complete response-pair estimate under the full actual compact conditional law, uniformly in volume and on the compatible coarse-field domain.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1727,9 +1727,9 @@ Remaining condition: Control separated complete response pairs on the actual non
 
 Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
 
-**Wilson–Majorana assessment.** Local normalized surgery, complete source-weighted compact marginal tails, all-compact lifted Pfaffian Hessian control, and the full curved small-field connected estimate are proved. These do not yet control separation between two complete response pairs under the full compact conditional law.
+**Wilson–Majorana assessment.** The complete actual averaged-law fourth-degree covariance and physical source dictionary are explicit. The whole compact fixed-volume weak-coupling limit is proved, all 495 coefficients on the full thermal side-three torus are rationally certified and independently reproduced, and the leading full kernel has a volume-independent rooted bound. The actual finite-coupling pair-separation remainder remains unbounded in that norm.
 
-Outside this credit: Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.; An interacting critical trajectory or complete continuum hierarchy.
+Outside this credit: Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.; A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.; Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.; An interacting critical trajectory, continuum hierarchy or supercharge algebra.
 
 **Supporting or partial evidence:**
 
@@ -1755,6 +1755,12 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 - [n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ruelle_probability_application.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; zero new points.
 - [n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/rough_exterior_obstruction.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; zero new points.
 - [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; zero new points.
+- [n1/research/stage40_20261124/quartic/actual_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/quartic/actual_compact_quartic.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/quartic/rational_quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/quartic/rational_quartic_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/quartic/independent_quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/quartic/independent_quartic_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/quartic/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/quartic/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/averaged_compact_coercivity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_compact_coercivity.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/connected_boundary_insertion.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/connected_boundary_insertion.md) (open pull request #30; proof note) — Complete deterministic boundary inverse/logarithm and source locality before the remaining compact gauge integral; no completion point.
 
 ### C08
 
@@ -2156,9 +2162,9 @@ Closure evidence:
 
 **Dependencies:** [C10](#c10), [C11](#c11)
 
-**Current gap or scope boundary:** Construct complete relative complement activities for the actual curved-background block, prove their rooted spatial bound with the same normalization and sources, and control their accumulated contribution along the interacting trajectory.
+**Current gap or scope boundary:** Integrate the same cut good domains and complete boundary factors into connected relative compact activities in the existing joint rooted norm. Prove the curved coarse-domain estimate and actual interacting scale applicability, retaining all scalar normalization and source contacts.
 
-**Next concrete action:** Construct complete relative complement activities for the actual curved-background block, prove their rooted spatial bound with the same normalization and sources, and control their accumulated contribution along the interacting trajectory.
+**Next concrete action:** Integrate the same cut good domains and complete boundary factors into connected relative compact activities in the existing joint rooted norm. Prove the curved coarse-domain estimate and actual interacting scale applicability, retaining all scalar normalization and source contacts.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2174,9 +2180,9 @@ Remaining condition: Extend the complement estimate to the actual joint source n
 
 Next route action: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
 
-**Wilson–Majorana assessment.** Relative surgery cancels exterior normalization with an explicit collar cost. The complete identity-coarse compact fiber has a source-weighted Ruelle marginal tail with no exponential exterior-volume factor. An exact rough-exterior example prevents upgrading this to an arbitrary-exterior conditional supremum. The new curved small-field domain and its exact complement are specified, but all-background relative connected complement activities and their interacting scale sum remain unproved.
+**Wilson–Majorana assessment.** The actual normalized 244-link averaged block now has all-compact coercivity, a complete fine-Pfaffian marginal tail and all-degree source envelope. Positive local cuts retain a uniform full gauge gap; Gaussian determinants, fine Pfaffians and complete retained/source interface factors have collar costs without an exterior-volume factor. A new nonlinear scalar good-partition comparison gives explicit mixed-region suppression and a volume-uniform scalar free-energy bound. A globally positive all-depth reference retains the exact free Hessian. Full connected compact activities, curved relative normalization and actual interacting-step bounds remain unproved.
 
-Outside this credit: Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.; An interacting critical trajectory or complete continuum hierarchy.
+Outside this credit: Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.; A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.; Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.; An interacting critical trajectory, continuum hierarchy or supercharge algebra.
 
 **Supporting or partial evidence:**
 
@@ -2199,6 +2205,16 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 - [n1/research/stage35_followup_20261124/compact/ultraviolet_tail_sum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/ultraviolet_tail_sum.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; zero new points.
 - [n1/research/stage35_followup_20261124/sources/compact_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/compact_scope_review.md) (open pull request #8; scope review) — Substantive partial Wilson evidence; zero new points.
 - [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note) — Substantive partial Wilson evidence; zero new points.
+- [n1/research/stage40_20261124/compact/averaged_compact_coercivity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_compact_coercivity.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/averaged_full_pfaffian_tail.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_full_pfaffian_tail.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/averaged_rough_exterior_obstruction.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/positive_cut_decomposition.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/positive_cut_decomposition.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/positive_compact_reference.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/positive_compact_reference.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/compact/nonlinear_cut_partition.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/compact/nonlinear_cut_partition.md) (open pull request #30; proof note) — Actual first-step scalar relative estimate; full connected source norm and curved/repeated scope remain open.
+- [n1/research/stage40_20261124/extraction/connected_boundary_insertion.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/connected_boundary_insertion.md) (open pull request #30; proof note) — Complete deterministic boundary inverse/logarithm and source locality before the remaining compact gauge integral; no completion point.
 
 ### C13
 
@@ -2208,7 +2224,7 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 |---|---|---:|---|
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
+| Wilson–Majorana | partial | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -2218,17 +2234,40 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 
 **Dependencies:** [C07](#c07), [C09](#c09), [C10](#c10), [C11](#c11)
 
-**Current gap or scope boundary:** The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.
+**Current gap or scope boundary:** Apply the complete extraction to a proved full compact connected logarithm, establish its actual gauge-covariant local normal form, and bound every relevant, marginal, higher fermion and marked remainder in the same joint norm with the full reference and scalar terms retained.
 
-**Next concrete action:** Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm.
+**Next concrete action:** Apply the complete extraction to a proved full compact connected logarithm, establish its actual gauge-covariant local normal form, and bound every relevant, marginal, higher fermion and marked remainder in the same joint norm with the full reference and scalar terms retained.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
+
+**Native original assessment.** The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.
+
+Remaining condition: The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.
+
+Next route action: Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm.
+
+**Native four-corner assessment.** The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.
+
+Remaining condition: The original and corner-averaged native actions have different exact coordinate groups. Current local classifications and quartic identities do not supply complete running interaction bounds.
+
+Next route action: Enumerate and extract the actual route’s relevant and marginal operators and its complete first four-gluino output; bound the extracted coefficients and the remaining interaction in one common norm.
+
+**Wilson–Majorana assessment.** The complete integrated GOOD output now has explicit scalar normalization, all-degree marked coefficient bounds and a fixed shortest-path-family quadratic extraction including thermal seam signs. The actual forest transformation is derived and exactly checked; a conservative complete local tensor family is distinguished from the microscopic six-channel symmetry reduction. All higher fermion terms are retained. The full compact connected norm and complete gauge-covariant operator reduction remain unproved.
+
+Outside this credit: Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.; A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.; Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.; An interacting critical trajectory, continuum hierarchy or supercharge algebra.
 
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 3,4 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 3 (assessed main; proof note)
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 6,7 (assessed main; proof note)
+- [n1/research/stage40_20261124/extraction/complete_coefficient_extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/complete_coefficient_extraction.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/forest_channels_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/forest_channels_certificate.json) (open pull request #30; finite certificate) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/full_compact_cumulants.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/full_compact_cumulants.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/quartic/actual_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/quartic/actual_compact_quartic.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
+- [n1/research/stage40_20261124/extraction/connected_boundary_insertion.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/extraction/connected_boundary_insertion.md) (open pull request #30; proof note) — Complete deterministic boundary inverse/logarithm and source locality before the remaining compact gauge integral; no completion point.
 
 ### C14
 
@@ -2341,11 +2380,20 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
+**Wilson–Majorana assessment.** The complete C11 small-field operator and new actual compact cut and extraction inputs are available. Their full relative connected compact assembly, critical physical-source estimates and actual next-input membership remain unproved.
+
+Remaining condition: Combine the full compact connected estimate, actual operator extraction and critical physical sources with C11, then verify every next-input parameter and radius.
+
+Next route action: Combine the full compact connected estimate, actual operator extraction and critical physical sources with C11, then verify every next-input parameter and radius.
+
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 5 (assessed main; proof note)
 - [n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md) (open pull request #8; proof note) — The small-field component is available; the unchanged complete-step induction is open.
 - [n1/research/stage35_followup_20261124/score_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/score_audit.md) (open pull request #8; scope review) — The small-field component is available; the unchanged complete-step induction is open.
+- [n1/research/stage40_20261124/reference/positive_compact_reference.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/positive_compact_reference.md) (open pull request #30; proof note) — Bounded reference and scope evidence; the full physical step remains open.
+- [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Bounded reference and scope evidence; the full physical step remains open.
+- [n1/research/stage40_20261124/score_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/score_audit.md) (open pull request #30; scope review) — Bounded reference and scope evidence; the full physical step remains open.
 
 ### C16
 
