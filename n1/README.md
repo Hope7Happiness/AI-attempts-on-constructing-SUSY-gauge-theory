@@ -1,5 +1,7 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
+For the native four-corner action, the master equation with all four global supersymmetry ghosts holds through bare-coupling order $g^3$ in the vacuum chart at each fixed odd period. The physical boundary includes the Haar, orbit and gapped heat densities. The construction retains all Fourier modes and the mixed translation identity. [Proof and density calculation](rigid_susy_qme.md) · [Exact replay](rigid_susy_qme.py)
+
 For the four-corner compact theory with external center flux, the small-box calculation reproduces the revised four-orbit magnetic vacuum count and fixes the ordered weak-coupling exponent $4\pi^2$ for one chiral bilinear at charge $1/2$. Its normalization is the strictly positive single-flux partition function. [Proof and order of limits](twisted_small_volume.md) · [Exact replay](twisted_small_volume.py)
 
 Separated nonnegative chiral mass sources can be restricted to physical site energies below $C_{P,d}\log N$ in the full partition, with relative error at most $C N^{-P}$ for any $P>0$. The square root of the actual zero-mass two-point function obeys the same error estimate. Overlapping profiles give a local quartic subtraction with its finite term after gauge integration. [Source determinants and zero-mode proof](gluino_source_determinant.md) · [Independent zero-mass subtraction in the spectrum of the source](local_gluino_mass_response.md#9-subtraction-at-exactly-zero-mass-using-the-source-spectrum)

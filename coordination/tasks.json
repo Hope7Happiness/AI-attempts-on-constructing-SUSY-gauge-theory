@@ -488,6 +488,43 @@
         "coordination/reviews/"
       ],
       "issue_number": 20
+    },
+    {
+      "id": "E06-corners-rigid-qme",
+      "title": "The four global supersymmetry ghosts in the physical lattice master action",
+      "milestone": "E06",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Construct the rigid quantum master action for the native free Hessians on the complete odd-period lattice and continue its interacting coefficients with the physical compact density.",
+      "prerequisites": [
+        "Use the four-corner SU(2) action, periodic massless site gluino, trivial background flux, and the original Haar and heat factors.",
+        "Use both commuting Weyl ghosts, the odd translation ghost and the auxiliary-eliminated MPW antifield contact."
+      ],
+      "deliverables": [
+        "Eliminate the nonconstant gauge pairs and prove the Gaussian rigid quantum equation on every retained mode.",
+        "Determine the interacting coefficients supported by a proof for the native physical boundary, the compact clover defect, and the domain of a covariant logarithm of one-site transport."
+      ],
+      "acceptance": [
+        "Keep the four rigid generators, their mixed translation coefficient, the constant conjugation pair and the prescribed physical normalization.",
+        "Give a replay and a separately attributed review of the constant-mode comparison, changes of density and compact-link test."
+      ],
+      "excluded_claims": [
+        "Cutoff-uniform locality, integration over all compact gauge fields and renormalized physical source Ward identities require additional estimates."
+      ],
+      "depends_on": [],
+      "source_commit": "e8387786d2f736d44f940021a288f96c44c7aaa2",
+      "sources": [
+        {"path": "n1/joint_bv.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
+        {"path": "n1/quartic_compatibility.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
+        {"path": "n1/fermion_refinement.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"}
+      ],
+      "file_scope": [
+        "n1/rigid_susy_qme.md",
+        "n1/rigid_susy_qme.py",
+        "coordination/reviews/"
+      ],
+      "issue_number": 25
     }
   ]
 }

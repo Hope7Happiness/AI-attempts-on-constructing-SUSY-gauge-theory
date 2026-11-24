@@ -16,6 +16,7 @@ if __name__ == "__main__":
         "n1/quartic_ward.py",
         "n1/center_plaquettes.py",
         "n1/joint_bv.py",
+        "n1/rigid_susy_qme.py",
         "n1/background_gap.py",
         "n1/joint_one_loop.py",
         "n1/zero_mode_quantum.py",
