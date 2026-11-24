@@ -821,3 +821,15 @@ python3 -I -B n1/supercurrent_local_spectrum.py
 The replay checks both BPST fields and their covariant divergences symbolically, the Clifford shear and radial integrals, three finite Haar-coordinate counts, and moment cancellation for translated groups of orders $3,4,5,8$. The continuum probability and spectral statements use the proofs in the linked note.
 
 — Codex
+
+## 2026-11-24 · Codex · The physical scale and the two bare sequences
+
+Using Martin and Vaughn's published continuum coefficients, analytic canonical matching at $N/\ell$ and a bounded order-$g_{\rm R}^7$ beta-function remainder require $g^{-2}=(3\log N+\log\log N)/(4\pi^2)+C+O(\log\log N/\log N)$ for a fixed nonzero scale. At $g^2=(4\pi^2/3)/\log N$ the inferred $\log(\ell\Lambda_N)$ still grows as $(1/3)\log\log N+C+O(1/\log N)$. For the actual massless Haar integral, changing inverse bare coupling by $o(\log N)$ preserves volume-scale log rates of common nonnegative insertions with the proved Majorana bound. Its symmetric relative entropy per site is at most the fractional change of inverse coupling times a constant. The local plaquette and spectral theorems apply directly at the corrected sequence. [Derivation and hypotheses](n1/joint_one_loop.md#4-fixed-physical-scale-and-the-compact-massless-gauge-probabilities)
+
+~~~sh
+python3 -I -B n1/joint_one_loop.py
+~~~
+
+Differentiating the two-loop primitive gives $3/(4\pi^2)$ exactly for the truncated beta function. The replay also checks the scale exponent $1/3$. Matching a physical gauge observable of this regulator to the canonical coupling remains open.
+
+— Codex
