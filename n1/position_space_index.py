@@ -309,5 +309,5 @@ if __name__ == '__main__':
     print('Separated two-site contraction: 0 at zero valence mass and 1/25 at unit mass.')
     print('Four compressed channels give one lost channel and six surviving chiral spin modes.')
     print('Fourier lower-bound factors 1/24 and 7/36; the two-mode test kills the unit-cell cube.')
-    print('Chirality exchange under 24 permutations; the first possible alternating odd degree is seven.')
-    print('Local spinor coefficients below 1/12 and 10; uniform chiral pair reaches its saturated exterior Gram weight.')
+    print('Chirality exchanges under odd permutations. The first possible alternating odd degree is seven.')
+    print('The local spinor coefficients are below 1/12 and 10. The uniform chiral pair reaches its saturated exterior Gram weight.')

@@ -1,9 +1,12 @@
-"""Exact checks of the constant non-Abelian and Cartan quartic Ward calculations."""
+"""Exact checks for the non-Abelian quartic Ward calculations."""
 
 from itertools import combinations, permutations, product
 from math import factorial
 
-from sympy import I, Matrix, Rational, cos, diff, eye, kronecker_product, sin, symbols, trigsimp, zeros
+from sympy import (
+    I, Matrix, Rational, cos, diag, diff, eye, kronecker_product, sin, sinh,
+    symbols, trigsimp, zeros,
+)
 from sympy.physics.matrices import msigma
 
 
@@ -209,6 +212,118 @@ def check_invertible_constant_mode():
     assert d.det() == 16
 
 
+def check_longitudinal_pair():
+    # On the four-site axis the vertex gauge rotations turn successively
+    # through T1, T2, -T1, -T2. Their first-order link is a pure gauge.
+    axes = (color[0], color[1], -color[0], -color[1])
+    assert all(-v.cross(axes[(j+1) % 4])/2 == -color[2]/2
+               for j, v in enumerate(axes))
+    rotations = (adjoint[0], adjoint[1], -adjoint[0], -adjoint[1])
+    omega = diag(*(kronecker_product(rotation, spin) for rotation in rotations))
+    shift = Matrix(4, 4, lambda j, k: int((j+1) % 4 == k))
+    free = (kronecker_product(eye(4)-(shift+shift.T)/2, eye(12))
+            + kronecker_product((shift-shift.T)/2, eye(3), gamma[0]))
+    # Expand e^(-t omega) D_0 e^(t omega) on all four constant T3 spinors.
+    constant = kronecker_product(Matrix.ones(4, 1), color[2], spin)
+    linear = free*omega-omega*free
+    quadratic = (omega**2*free+free*omega**2)/2-omega*free*omega
+    assert free*constant == zeros(48, 4)
+    assert linear*constant == free*omega*constant != zeros(48, 4)
+    assert free*omega**2*constant == zeros(48, 4)
+    assert quadratic*constant == linear*omega*constant == constant
+
+
+def check_soft_kinetic_frames():
+    direction = Matrix([1, I, 0, 0])
+    maxwell = -direction*direction.T
+    clifford = gamma[0]+I*gamma[1]
+    assert direction.dot(direction) == 0
+    assert maxwell.rank() == 1 and clifford.rank() == 2
+    assert maxwell**2 == zeros(4) and clifford**2 == zeros(4)
+    s = symbols('s', real=True)
+    ordinary_plaquette = 4*(sin(s/2)**2-sinh(s/2)**2)
+    assert diff(ordinary_plaquette, s, 4).subs(s, 0)/factorial(4) == -Rational(1, 6)
+
+
+def check_four_gluino_exchange():
+    fifth = gamma[0]*gamma[1]*gamma[2]*gamma[3]
+    spinors = (Matrix([0, 0, 1, 1]), Matrix([1, 1, 0, 0]),
+               Matrix([-1, 1, 0, 0]), Matrix([0, 0, -1, 1]))
+    for u, sign, chirality in zip(spinors, (1, -1, 1, -1), (-1, 1, 1, -1)):
+        assert (gamma[0]+sign*I*gamma[3])*u == zeros(4, 1)
+        assert fifth*u == chirality*u
+
+    def current(left, right):
+        return Matrix([(left.T*charge*matrix*right)[0] for matrix in gamma])
+
+    left, right = current(*spinors[:2]), current(*spinors[2:])
+    assert left == Matrix([0, -2, -2*I, 0]) and right == Matrix([0, -2, 2*I, 0])
+    assert current(spinors[0], spinors[3]) == current(spinors[1], spinors[2]) == zeros(4, 1)
+    assert color[0].dot(adjoint[2]*color[1]) == -1
+    assert color[0].cross(color[0]) == color[1].cross(color[1]) == zeros(3, 1)
+    t = symbols('t', real=True)
+    b = (sin(t)/t)**4
+    w_squared = ((3*b**2-2*b**3)**2).series(t, 0, 5).removeO()
+    assert w_squared == 1-Rational(8, 3)*t**4
+    # At p=2t e1, J(0)=1 suffices for the leading plaquette contribution.
+    gauge = (4*t**2*w_squared+(4*sin(t)**2)**3).series(t, 0, 7).removeO()
+    exchange = (-left.dot(right)/gauge).series(t, 0, 3).removeO()
+    assert exchange.coeff(t, -2) == -2 and exchange.coeff(t, 2) == Rational(80, 3)
+    sharp = (sin(t/2)*sinh(t/2)/(t/2)**2).series(t, 0, 5).removeO()
+    assert sharp == 1-t**4/1440
+    assert (exchange/sharp**4).series(t, 0, 3).coeff(t, 2) == Rational(4799, 180)
+    second, fourth = symbols('m_2 m_4')
+    bump = 1-second*t**2/2+fourth*t**4/24
+    smooth = (sharp**3*bump*bump.subs(t, I*t)).series(t, 0, 5).removeO()
+    coefficient = (exchange/smooth**4).series(t, 0, 3).coeff(t, 2)
+    assert (coefficient-Rational(533, 20)-Rational(2, 3)*(fourth-3*second**2)).expand() == 0
+
+
+def check_constant_quintic():
+    for matrix in gamma:
+        assert (charge*matrix).T == charge*matrix
+    for triple in combinations(range(4), 3):
+        matrix = charge*gamma[triple[0]]*gamma[triple[1]]*gamma[triple[2]]
+        assert matrix.T == -matrix
+        matching = [powers for powers in product(range(4), repeat=4)
+                    if sum(powers) == 3 and all(powers[j] % 2 == int(j in triple) for j in range(4))]
+        assert matching == [tuple(int(j in triple) for j in range(4))]
+
+    color_basis = [color[i]*color[j].T+color[j]*color[i].T
+                   for i in range(3) for j in range(i, 3)]
+    equations = Matrix.hstack(*(Matrix.vstack(*(
+        (generator*b-b*generator).reshape(9, 1) for generator in adjoint
+    )) for b in color_basis))
+    assert equations.rank() == 5
+    d = dirac_links[0]+dirac_links[4]+dirac_links[8]
+    triple = gamma[0]*gamma[1]*gamma[2]
+    cubic = d**3
+    three_form = Matrix(3, 3, lambda j, k: (triple.H*cubic[4*j:4*j+4, 4*k:4*k+4]).trace()/4)
+    assert three_form == sum((g**2 for g in adjoint), zeros(3)) == -2*eye(3)
+    assert (d**2).T*color_spin_charge*d+color_spin_charge*d*d**2 == 2*color_spin_charge*cubic
+
+
+def check_based_gauge_slice():
+    vertices = list(product(range(2), repeat=4))
+    gradient = zeros(4*len(vertices), len(vertices)-1)
+    constants = zeros(4*len(vertices), 4)
+    for j, vertex in enumerate(vertices):
+        for axis in range(4):
+            row = 4*j+axis
+            neighbor = list(vertex)
+            neighbor[axis] = 1-neighbor[axis]
+            k = vertices.index(tuple(neighbor))
+            if j:
+                gradient[row, j-1] = -1
+            if k:
+                gradient[row, k-1] = 1
+            constants[row, axis] = 1
+    assert gradient.T*constants == zeros(15, 4)
+    # The unrooted Laplacian has eigenvalues 4h at Hamming weight h.
+    # Its based determinant is the product of the fifteen nonzero eigenvalues / 16.
+    assert (gradient.T*gradient).det() == 4**4*8**6*12**4
+
+
 if __name__ == "__main__":
     check_published_inputs()
     print("Bietenholz-Wiese axis propagator, Craig path average, linear precision and projector derivative passed.")
@@ -222,3 +337,14 @@ if __name__ == "__main__":
     print("Dressed one-axis lift has slope -i*gamma_1/4. Four-site Cartan plaquette coefficient = -1/6.")
     check_invertible_constant_mode()
     print("Three noncommuting unit color directions: det d = 16, lifting all twelve periodic gluino zero modes.")
+    check_longitudinal_pair()
+    check_soft_kinetic_frames()
+    print("Two noncommuting longitudinal modes give cancelling unit constant-gluino terms on all four spinors.")
+    print("The matched Maxwell and Dirac ranks are 1 and 2 on the test cone. The ordinary plaquette defect has coefficient -1/6.")
+    check_four_gluino_exchange()
+    print("The non-Abelian exchange on the complex shell has pole coefficient -2 and quadratic coefficient 80/3.")
+    print("For unit site columns the sharp coefficient is 4799/180. The smooth coefficient includes the bump’s fourth cumulant.")
+    check_constant_quintic()
+    print("The cubic constant Dirac three-form is spanned by d^3 with color matrix -2 I. The spinor change matches this coefficient.")
+    check_based_gauge_slice()
+    print("On the 2^4 torus the rooted gradient has rank 15 and all four constant link directions are orthogonal to its image.")

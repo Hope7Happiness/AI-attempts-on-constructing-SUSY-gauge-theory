@@ -102,3 +102,159 @@ $$
 $$
 
 The subscript selects three gauge fields and one gluino. For general noncommuting colors the momentum-degree-two coefficient in this channel and the degree-one coefficient in the one-gauge/three-gluino channel require further division. [Exact Clifford calculation](quartic_ward.py) · [All momenta in one Cartan direction](cartan_quartic.md)
+
+## 5. The fourth-order identity on every real momentum
+
+**Theorem.** Use the compact gauge action and the classical site Majorana action $\chi^TCD[A]\chi/2$ in the unit-coupling conventions of §§1–4. Fix the analytic linear and quadratic charges $\delta_0,\delta_1$ matched there. There is a cubic variation $\delta_2$, linear in the arbitrary four-component supersymmetry parameter, such that for every finite periodic lattice of common period $N$, every color and all off-shell fields,
+
+$$
+\boxed{\delta_0 S_4+\delta_1 S_3+\delta_2 S_2=0.}
+$$
+
+One choice has a bounded symbol on the real torus of three independent four-momenta. Its position kernel in the three relative lattice positions is bounded by $C(1+|n|)^{-12}$ in cell units, uniformly in $N$. Here $n$ is the tuple of twelve integer displacement coordinates, using shortest representatives on a finite torus. The proof applies to the sharp cell average in §1 and to the smooth sampler in the compact Majorana factorization, with the lower charges constructed for the respective sampler. In BV notation, pairing these variations with the corresponding antifields gives the term linear in a rigid supersymmetry ghost. Its bracket with the classical action at zero antifields and fourth field order is exactly the boxed expression. Supercharge commutators enter at the next ghost degree. [Gauge and fermion actions](gauge_block.md#3-gauge-invariant-action) · [Finite-cutoff Majorana factorization](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino)
+
+**Smooth sampler.** At zero links the radial sampler $B$ of the Majorana factorization integrates against translates of Craig's real even weight $\rho_0$. Its Fourier transform $\widehat\rho_0$ equals one at zero and has vanishing linear term. The partition of unity gives $\widehat\rho_0(2\pi l)=0$ at every nonzero reciprocal vector $l$. Compact support and smoothness give rapid decay on bounded imaginary strips. Thus in the fermion image formulas of §§1–3 the physical pole is $\widehat\rho_0(k)^2[\mathrm i\gamma\cdot k]^{-1}$, the regular part takes the value $\mathbf1/2$ at zero, and each nonzero lifted image is
+
+$$
+[\mathrm i\gamma\cdot(k+2\pi l)]^{-1}\widehat\rho_0(k+2\pi l)D(k)\chi(k).
+$$
+
+These formulas follow by solving the free stationarity equation for each image with $L=\not\partial+2B^\dagger B$. Subtract the regular part times $D\chi$ from $\chi$ and divide by $\widehat\rho_0(k)$ to obtain the physical lifted image. All nonzero images have momentum degree at least two at zero. The background Schur derivative consists of the variation of $\not D$ between the lifts and one term proportional to the site equation for each varied sampler. The common three-gluino denominator therefore contains the three physical weights, with the Fierz numerator of the sharp-cell calculation. In the mixed channel the squared physical weight in $D^{-1}$ cancels the two inverse weights in the free gluino variation divided by $\widehat\rho_0$. The gauge kernels use the scalar filter of the gauge action. The radial inverse gap supplies exponential locality. [Three-gluino division](three_gluino_ward.md) · [Mixed cubic identity](mixed_ward.md) · [Radial inverse gap](flat_background_block.md#3-a-gap-for-weak-curvature)
+
+For the dressed variable $\chi'$ of §1, the linear Taylor polynomial of the physical lift is that of $(1-D/2)(1+D/4)\chi'$, namely $\chi'-\not\partial\chi'/4$. All other images have zero linear jet. On constant links the first Schur derivative pairs constant lifts at the vacuum, since $B1=B^\dagger1=1$ there and $D(0)$ annihilates constants. It gives $[t]D(t)=d(a)$. Inversion of the fermion sampler makes its second coefficient commute with $\gamma_5$ and the Ginsparg–Wilson relation then gives $[t^2]D(t)=-d(a)^2/2$. The parity and degree arguments of §§1–4 apply with these inputs. Both quartic residuals vanish at zero and the three-gauge residual has vanishing first jet. The analytic jet lifting in §3 produces one periodic quadratic charge with these properties for the smooth sampler. [Constant gluino jet](constant_quartic.md#2-the-non-abelian-gluino-kernel) · [Craig, Appendix A.1](https://arxiv.org/html/2610.09093v1#A1.SS1)
+
+## 6. Removing a nonzero longitudinal external momentum
+
+Denote the quartic residual by $R_4=\delta_0 S_4+\delta_1 S_3$. For a site gauge parameter $\omega$ let $\Gamma_{-1},\Gamma_0,\Gamma_1,\ldots$ be the successive terms of its exact infinitesimal gauge transformation in link logarithms and site fermions, starting at field degrees zero, one, two. Take the sign of $\omega$ so $\Gamma_{-1}A(k)=q(k)\omega(k)$ and $\Gamma_{-1}\chi=0$, with $q_\mu(k)=e^{\mathrm ik_\mu}-1$. The commutator of this transformation with $\delta_0+\delta_1$ has no field-independent term. The free gluino variation $R(k)A(k)\xi$ obeys $R(k)q(k)=0$, and the free link variation acts on $\chi$ alone. Write $Y_0,Y_1$ for the linear and quadratic parts of the commutator. Exact gauge invariance and the two lower Ward identities give
+
+$$
+Y_0 S_2=0,\qquad
+\Gamma_{-1}R_4=Y_0 S_3+Y_1 S_2 .
+$$
+
+These are the terms of field degrees two and three in $\Gamma[(\delta_0+\delta_1)S]=[\Gamma,\delta_0+\delta_1]S$. The external Grassmann parameter is included in the variation. The identities also hold coefficientwise in that parameter.
+
+Give $\omega$ momentum $k$ and a field input momentum $r$. The output of $Y_0(k,r)$ has momentum $p=k+r$ modulo $2\pi$. Polarizing $Y_0S_2=0$ against a second input at $-p$ makes the output kinetic equation a matrix times the input kinetic equation. With the Grassmann coefficients included, the polarized kinetic pairing is
+
+$$
+\mathrm d^2 S_2\big(Y_0(k,r)u(r),v(-p)\big)
+ +\mathrm d^2 S_2\big(u(r),Y_0(k,-p)v(-p)\big)=0 .
+$$
+
+The ordering uses the original Majorana bilinear. Thus $Y_0$ maps a free kinetic kernel vector to another. For a pure gauge input $q(r)\eta$, the output is a gluino. For $p\ne0$ real its kinetic matrix is invertible, so $Y_0(k,r)(q(r)\eta)=0$. This identity extends through $p=0$ by continuity and holds as a holomorphic germ there by analyticity. Continuation in $k$ uses the cubic identity on the full momentum torus before restriction to finite-volume modes. The extensions in §3 are holomorphic global sections, including their prescribed jet at zero.
+
+Fix a nonzero real $k$. For each input $r$ the analytic division in a neighborhood of the real tuple has two cases.
+
+1. If $p\ne0$, the polarized identity and inversion on the output give $Y_0(k,r)u$ as a multiple of the input equation plus a pure gauge output. For gauge outputs $H_g(p)$ has rank three, its kernel is the line $q(p)$, and a nonzero minor gives a holomorphic complement and inverse there. The gluino block has its full inverse.
+2. If $p=0$, then $r\ne0$. The gluino input factors through its own equation. A gauge input splits into a multiple of its equation and a pure gauge input by a rank-three minor at $r$. The latter gives zero by the preceding identity.
+
+In the polarized cubic vertex the resulting pure gauge output can be replaced by equations on its other two legs, since $\Gamma_{-1} S_3=-\Gamma_0 S_2$. This holds for each value of the gauge parameter, so substituting a parameter linear in another leg requires no differentiation of that parameter. All terms of $Y_1S_2$ already have an external equation. It follows that inserting a nonzero longitudinal gauge leg in $R_4$ gives a sum of free external equations with analytic coefficients. Its complementary gauge leg factors through $H_g(k)$ directly. If a nonzero external leg is a gluino, its own kinetic matrix suffices. This covers every real momentum tuple except the common origin, where $R_4=0$ for all colors by §3.
+
+At a fixed finite period this proves the identity by choosing the coefficients at the finitely many momenta. In particular longitudinal input pairs whose momenta sum to zero impose no extra constant-gluino equation. Reordering the polarized legs with their Grassmann signs gives the negative equation-insertion coefficients as a cubic field variation.
+
+## 7. A bounded division at small real momenta
+
+Write the three independent momenta as $t\eta$, with $t>0$ their joint Euclidean length and $\eta$ on the real unit sphere in twelve dimensions. The fourth momentum is minus their sum. Work first in a small angular neighborhood of one real direction. The exact field and equation frames also apply to legs whose direction vanishes at the center of this patch. In the physical leg momentum $k$, with $z=k\cdot k$ and $T(k)=z\mathbf1-kk^T$, they read
+
+$$
+H_g(k)=J(-k)^T(\mathbf1+zE(k))T(k)J(k),\qquad
+D(k)=[\widehat\rho_0(k)^2\mathbf1+\mathrm i(\gamma\cdot k)R_f(k)]^{-1}
+             \mathrm i\gamma\cdot k .
+$$
+
+Here $J$ is the physical linear reconstruction, $E$ the holomorphic gauge remainder of the Hessian factorization, and $R_f$ the regular part of the free gluino propagator. For the sharp sampler use $\Pi(k)$ in place of $\widehat\rho_0(k)$. The outer factors are invertible on a small complex neighborhood of zero, including its complex null cone, by their values at zero. In the gauge formula the reconstructed Hessian between the two $J$ frames is $T+z^2E$, with $Ek=0$, so $ET=zE$. In particular at $k=(s,\mathrm i s,0,0)$, $s\ne0$ sufficiently small, the matched Maxwell and Dirac ranks are one and two. The ordinary plaquette Hessian has rank three there because $4\sin^2(s/2)-4\sinh^2(s/2)$ has fourth Taylor coefficient $-1/6$. Transforming the external tensors by the displayed frames preserves vanishing orders of the residual. [Gauge factorization](gauge_block.md#3-gauge-invariant-action) · [Gluino factorization](blocked_gluino.md#1-free-kernel-and-the-ward-contraction)
+
+For one gauge and three gluinos, at least one gluino momentum has length at least a fixed positive multiple of $t$ in this angular neighborhood, by momentum conservation. Invert it. Its inverse costs $C/t$ and the residual vanishes at $t=0$. The resulting coefficient is bounded and analytic in $t$ and the local direction through $t=0$.
+
+For three gauge fields and one gluino, use a leg with nonzero direction. If it is a gauge leg, apply §6. In each subdivision there, at least one of $r/t$ and $(r+k)/t$ is nonzero at the chosen direction. Choose an input or output inverse accordingly. The divisions in §6 are meromorphic in $t$ with finite pole order and holomorphic in $\eta$ on a complex neighborhood of the chosen real direction. Indeed a nonzero component of a gauge direction makes $q_\mu(t\eta)/t$ nonzero at $t=0$. A nonzero real gluino direction gives an invertible leading Dirac matrix. A nonzero real gauge direction has a nonzero three-by-three minor of its leading transverse Maxwell matrix. Dividing the selected minor by its leading power of $t$ gives a unit on a smaller neighborhood. All other factors in the polarized gauge and Ward identities are analytic. This argument allows another partial momentum to vanish identically on the central ray.
+
+In the homogeneous equation frames absorb the factor $t^2$ from each inserted gauge equation and the factor $t$ from each gluino equation into their coefficients. The resulting right-hand side is a sum of Laurent series multiplying the insertion matrices $T(\eta_j)$ or $\mathrm i\gamma\cdot\eta_j$, independent of $t$. Its left-hand side $R_4(t\eta)$ vanishes through first order in $t$ by §4. Hence the sum of all terms at **each** Laurent degree below two is zero as an identity in $\eta$. Delete those coefficients in every series. Their tails start at $t^2$ and still give exactly $R_4(t\eta)$. Divide the coefficients back by the powers from their equations. The gauge coefficients are bounded and the gluino coefficient is bounded by $Ct$. The convergent expansions on the angular neighborhood control all angular derivatives and rescaled radial derivatives there. Undo the analytic frames.
+
+A finite smooth partition of unity on the real sphere and on the real momentum torus away from the origin combines these solutions. It multiplies the full insertion identity on each patch. Symmetrize identical legs with their statistics and impose the original color and reality symmetries by averaging. At the common origin set the cubic coefficient to zero. Both sides of the identity vanish there. Each derivative of total order $m$ of the resulting symbol at $t>0$ is bounded by $C_m t^{-m}$ near zero. Holomorphic division at the vertex of the complex mass shells remains open.
+
+For the position estimate split the symbol into smooth dyadic shells of radii $b$ near zero. Such a shell has volume bounded by $Cb^{12}$, and a derivative of order $m$ costs at most $C_m b^{-m}$. Integrate by parts thirteen times in the coordinate where the integer displacement $n$ is largest. The shell coefficient is bounded by $Cb^{12}(1+b|n|)^{-13}$. On the grid of period $N$, use the same bound for $b\ge c/N$ by summation by parts. An $m$-th difference costs $C_m/(Nb)^m$, its support after thirteen steps has at most $C(Nb)^{12}$ grid points, and the Fourier denominator has modulus $2|\sin(\pi n_j/N)|\ge4|n_j|/N$ for a shortest representative. The innermost ball of radius $c/N$ costs $CN^{-12}$ by its bounded number of grid points. Summing the two geometric series on either side of $b|n|=1$ proves the claimed kernel bound. Absolute summability in twelve relative dimensions does not follow from this exponent. Closure of the interacting superalgebra and the quantum Ward identities for the Haar and Majorana integral require additional identities.
+
+## 8. A non-Abelian exchange coefficient on the complex mass shell
+
+For four on-shell external gluino columns sufficiently close to zero momentum, the stationary Schur derivative in §5 gives the continuum color current between their physical lifts, coupled to the physical image $J(p)A(p)$ of the internal link. Each nonzero image on a gluino leg carries its zero external equation. For a pair of physical spinors $u,v$ write $j^\mu=u^TC\gamma^\mu v$ in the original orthonormal spin frame, with the color bracket supplied by the cubic vertex. The two Dirac equations give $p_\mu j^\mu=0$ for the sum $p$ of the two incoming momenta. Eliminating the internal gauge variable in the quadratic action with this linear source contributes minus the gauge inverse between two such currents. The cubic source bilinears are Grassmann-even, so the two orderings cancel the factor $1/2$ from stationary elimination.
+
+The quadratic Taylor term in the holomorphic matrix $E(p)$ of §7 can be computed without the nonlinear gauge reconstruction. With $z=p\cdot p$, the first nonzero term of $1-b(p)$ in the gauge filter is $z/6$ because the scalar contact is $1/6$ and the nonzero cell images vanish at $p=0$. From $1-w=(1-b)^2(1+2b)$ the degree-four term of $w^2-1$ is $-z^2/6$. In the two $J$ frames the physical term of $H_g$ is $w^2T$. The plaquette term $L_s^2 H_W$ begins at degree six with $z^2T$, since $L_s$ begins with $z$, $H_W$ with $T$ and $J(0)=\mathbf1$. Squared nonzero-image filters are divisible by $z^4$ and the image sum is normally convergent. Hence
+
+$$
+[t^0]E(tp)=[t^1]E(tp)=0,\qquad [t^2]E(tp)=\tfrac56 T(p).
+$$
+
+For $z\ne0$ the solution in the physical gauge variable $J(p)A(p)$ of the sourced Maxwell equation, modulo a longitudinal vector, is $(\mathbf1+zE(p))^{-1}j/z$ up to the sign of the source. Indeed $E(p)p=0$ and $p^TE(p)=0$, the second identity following from opposite-momentum transposition of the Hessian and the first identity at $-p$. On the transverse subspace $T=z\mathbf1$.
+
+In the spin basis of the replay, choose the incoming momenta $t(1,0,0,\mathrm i)$, $t(1,0,0,-\mathrm i)$ and their respective negatives in that order. Take colors $(T_1,T_2,T_1,T_2)$ with $T_j=-\mathrm i\sigma_j/2$, and physical lifted spinor columns
+
+$$
+(0,0,1,1)^T,\quad (1,1,0,0)^T,\quad
+(-1,1,0,0)^T,\quad (0,0,-1,1)^T .
+$$
+
+Their chiralities are $(-,+,+,-)$. The color brackets vanish in pairing $13,24$, and chirality kills both spin currents in pairing $14,23$. Pairing $12,34$ gives internal color $T_3$ with a color product of $+1$. Its spin currents $j_{12}$ and $j_{34}$ are $(0,-2,-2\mathrm i,0)$ and $(0,-2,2\mathrm i,0)$, with Euclidean bilinear product $8$. At internal momentum $p=(2t,0,0,0)$ one has $z=4t^2$. The coefficient of the ordered product of the four external Grassmann parameters in the stationary tree exchange per cell satisfies
+
+$$
+\begin{aligned}
+[t^{-2}]\!\left[-j_{34}^T(\mathbf1+zE(p))^{-1}j_{12}/z\right]&=-8/4=-2,\\
+[t^2]\!\left[-j_{34}^T(\mathbf1+zE(p))^{-1}j_{12}/z\right]&=\tfrac56\,8\cdot4=\tfrac{80}{3}.
+\end{aligned}
+$$
+
+The site inputs in these two coefficients are the samples of the stated physical lifts. If the four displayed columns are instead inserted directly at the sites, each physical lift contains one inverse sampling weight. On the chosen momenta all four weights agree, so the exchange is divided by $\widehat\rho_0(k_1)^4$. With the sharp average $[t^4]\Pi(k_1)=-1/1440$ by the product of the sine and hyperbolic sine factors, and the site coefficient of $t^2$ is $4799/180$. For Craig's smooth sampler the one-axis weight is the convolution of three unit box functions and the even bump $\beta$ of Eq. (137). Thus the four-dimensional weight at $k_1$ is $\Pi(k_1)^3\widehat\beta(t)\widehat\beta(\mathrm i t)$. Its quadratic coefficient vanishes. The original smooth-site coefficient of $t^2$ equals
+
+$$
+\frac{80}{3}
+ +8\left[-\frac1{480}+
+ \frac1{12}\int_{\mathbb R}x^4\beta(x)\,\mathrm dx
+ -\frac14\left(\int_{\mathbb R}x^2\beta(x)\,\mathrm dx\right)^2\right]
+=\frac{533}{20}
++\frac23\left[\int_{\mathbb R}x^4\beta(x)\,\mathrm dx
+ -3\left(\int_{\mathbb R}x^2\beta(x)\,\mathrm dx\right)^2\right].
+$$
+
+The pole coefficient is $-2$ for all three choices of external columns. [Craig, Eqs. (137)–(140)](https://arxiv.org/html/2610.09093v1#A1.SS1) · [Gauge filter and Hessian](gauge_block.md#2-a-filter-which-preserves-the-transverse-mass-shell) · [Exact spin, color and sampling replay](quartic_ward.py)
+
+## 9. Fifth field order on constant links and gluinos
+
+For uniform link logarithms $a_\mu$ and uniform gluinos use the dressed variable $\chi'=(1-D/2)^{1/2}\chi$ of §1. Its kernel $D(1-D/2)^{-1}$ anticommutes with $\gamma_5$. Simultaneous coordinate inversion sends the constant field $a$ to $-a$ and conjugates the kernel by $\gamma_5$, so this kernel is odd in $a$. Its linear coefficient is $d(a)=\gamma^\mu\operatorname{ad}(a_\mu)$. Its cubic coefficient has the form
+
+$$
+d(f_3(a))+c\,d(a)^3
+$$
+
+for a homogeneous cubic adjoint-valued link field $f_3$ and a scalar $c$ fixed by the kernel. Both unshifted fermion samplers intertwine every single-axis reflection, with spin conjugation by $\gamma_5\gamma_\mu$ for reflection of axis $\mu$. To prove the formula, decompose the odd Clifford matrices into vectors and three-forms. For a vector component, $C\gamma_\mu$ is symmetric, so antisymmetry of the Majorana bilinear makes its color matrix skew. Each skew matrix on the three-dimensional Pauli color space is the adjoint action of a unique color vector.
+
+For distinct $\mu,\nu,\rho$, $C\gamma_\mu\gamma_\nu\gamma_\rho$ is antisymmetric, so its color matrix is symmetric. Independent reflections force a cubic coefficient of this three-form to contain one copy each of $a_\mu,a_\nu,a_\rho$. Coordinate permutations make the resulting color trilinear map alternating. Its domain is the one-dimensional color volume representation, fixed by adjoint $SU(2)$. Its symmetric color-matrix value is consequently a scalar times the identity. Permuting axes relates the four triples with the Clifford orientation sign. The three-form coefficient of $d(a)^3$ spans this one-dimensional space. For $a_1=T_1,a_2=T_2,a_3=T_3$ the alternating matrix product evaluates to
+
+$$
+\operatorname{ad}T_1[\operatorname{ad}T_2,\operatorname{ad}T_3]
++\operatorname{ad}T_2[\operatorname{ad}T_3,\operatorname{ad}T_1]
++\operatorname{ad}T_3[\operatorname{ad}T_1,\operatorname{ad}T_2]
+=-2\mathbf1_3 .
+$$
+
+Subtracting its unique multiple leaves only the vector components already identified with $d(f_3)$. Since $d^T C=Cd$, the continuum reduced gluino action in the variables
+
+$$
+a+f_3(a),\qquad [\mathbf1+c\,d(a)^2/2]\chi'
+$$
+
+has precisely the required cubic kernel coefficient. The reduced continuum gauge potential begins at degree four, so the cubic link change first affects it at degree six. In the original action the integrated reconstructed-curvature square is even on constant links by simultaneous inversion. The based-plaquette square starts at degree at least six since the plaquette starts quadratically and the zero-field convolution annihilates its constant quadratic coefficient. Thus the gauge action has no fifth-order term on constants. Its fourth-order term is the reduced commutator potential. This proves equality of the two constant-field actions through total field degree five after the indicated analytic changes of variables. Pull back the reduced continuum symmetry with the equation-of-motion addition in §2. The two cubic field redefinitions first change the cubic variation. In the dressed variables the reduced equation-of-motion addition is precisely the one used to prescribe the global quadratic jet in §3. Undoing that same dressing therefore gives the fifth-order constant-field Ward identity with the matched lower charges. [Constant-field action](constant_quartic.md) · [Inversion of the curvature term](plaquette_rotations.md#1-constant-links)
+
+## 10. The fifth-order identity on a fixed periodic lattice
+
+At each fixed $N$ there is a choice of cubic and quartic field variations $\delta_2,\delta_3$ with the prescribed $\delta_0,\delta_1$ such that the fourth-order identity and
+
+$$
+\boxed{\delta_0S_5+\delta_1S_4+\delta_2S_3+\delta_3S_2=0}
+$$
+
+hold for arbitrary fields. This choice of higher variations has a finite-volume proof.
+
+In link logarithms choose the linear divergence-free gauge slice, with the divergence adjoint to the lattice gradient $q$. Apply a vertex gauge transformation equal to the identity at a fixed vertex to both the links and the site fermions of the slice. The gluino coordinate on the slice is the original gluino transported back by the inverse adjoint vertex transformation. This is an analytic coordinate chart near the vacuum. Its tangent map adds a based vertex gradient to a transverse link field. The gradient is an isomorphism from based vertex functions onto the longitudinal space, since subtracting the value at the base vertex makes any primitive unique. The finite-dimensional inverse function theorem gives the chart, also on Grassmann coefficients. Write $x$ for the constant modes on the slice, $y$ for the nonconstant transverse links and nonconstant gluinos, and $\omega$ for the based gauge coordinates near the identity. The action is independent of $\omega$. Translation invariance on the slice gives $\mathrm d_yS(x,0)=0$ at every constant field, since the nonconstant modes contain no translation-invariant covector. The free action is a nondegenerate quadratic form in $y$ alone.
+
+In these coordinates the constant-mode output of the linear charge depends only on $x$. Indeed the free charge preserves momentum, kills pure-gauge input, and taking the transverse slice subtracts a gradient of zero mean. The quadratic charge's constant-mode output at $y=0$ is also independent of $\omega$. For this step take an arbitrary based infinitesimal gauge transformation. Its vector field in the chart has zero $x$ and $y$ components exactly. The linear part $Y_0$ of its commutator from §6 has zero constant-mode output on the free kernel $(x,0,\omega)$. To see this in the original field coordinates, a pure-gauge input produces zero gluino, including when the output momentum is zero. A constant input with nonzero parameter momentum produces only a longitudinal output by the polarized kinetic identity. At zero parameter momentum the commutator is zero by global color equivariance. A change of chart carries $Y_0$ by the tangent map because the commutator has zero field-independent term. In the new chart its $x$ component on the kernel is precisely the derivative of the quadratic charge's $x$ component along the constant part of the based gauge generator. The term in which that generator's linear part acts on the linear charge's $x$ output vanishes because this output depends only on $x$. The constant gauge-coordinate directions span all based variations, proving the assertion. At $\omega=0$ both projected lower jets agree with the matched jets on constants, since the original charges there are translation-invariant and preserve the constant slice.
+
+Pull a fourth-order solution back to this chart, retaining its Taylor jets. Add to its cubic variation an $x$ component depending only on $x,\omega$, equal to the difference between the reduced cubic $x$ variation from §9 and its current cubic $x$ output evaluated at $y=0$. This preserves the fourth-order equation everywhere because $\mathrm d_x S_2=0$. At $y=0$ the action is its reduced action, all $y$ derivatives vanish, and the three relevant $x$ jets coincide with the reduced solution. The fifth residual therefore vanishes there for every $x,\omega$. Thus every monomial of the residual contains a $y$ variable. For its part of degree $j\ge1$ in $y$, Euler differentiation in $y$ reproduces it with factor $j$. Divide by $j$ and insert the inverse quadratic form on $y$ to write its negative as a variation of $S_2$. With the original Grassmann order this gives a quartic $\delta_3 y$. Pushing the jets back to the link and gluino coordinates proves the boxed identity. Averaging the higher variations over translations and global color rotations preserves both equations by linearity. Inverting the nonconstant kinetic form here introduces period-dependent constants. A volume-uniform estimate for this fifth-order extension, including its chosen cubic variation, remains open.

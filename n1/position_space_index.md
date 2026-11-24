@@ -318,7 +318,7 @@ The odd displacement measure, with weights $[w(z)-w(-z)]/2$, is therefore altern
 
 The odd measure tests only the alternating permutation average of the odd part of a smooth test $f$. Each Taylor homogeneous polynomial of that average is alternating, hence divisible by every coordinate difference, and thus by their degree-six product. The degree-six term also vanishes by oddness. In particular the Taylor terms of orders zero through three vanish, so the averaged test has absolute value at most $C_\ell |z|^4\|f\|_{C^4}$ on the torus, by local Taylor expansion and boundedness away from zero. The total variation of the odd measure is dominated by the positive even measure. The fourth-moment bound outside the cube in §7 therefore controls the odd functional on $C^4$ without any odd contact. This extends the conditional relative compactness to the full ordered displacement distribution.
 
-Finally the original weights are invariant under simultaneous lattice translations. For a displacement contact from §7 with signed mass $c_N(z)$ at $z$, assign the two-site contact $c_N(ai-aj)/N^4$ to $(i,j)$. A smooth two-position test $f(x,y)$ reduces exactly to the following smooth displacement test at the lattice sites:
+Finally the original weights are invariant under simultaneous lattice translations. For a displacement contact from §7 with signed mass $c_N(z)$ at $z$, assign the two-site contact $c_N(ai-aj)/N^4$ to $(i,j)$. For a smooth two-position test $f(x,y)$ the displacement functional acts on
 
 $$
 z\longmapsto \frac1{N^4}
@@ -403,7 +403,7 @@ $$
 \ \ge\ \frac{(d/\ell)^4}{11664M^2}.
 $$
 
-There is also a single smooth test whose derivatives of every order vanish at coincidence and whose bare response has a strictly positive lower limit even after deleting all neighboring-cube pairs. Use $F(z)$ from §6, the sum of $1-\cos(2\pi z^\mu/\ell)$ over the four axes. On the exterior $F(z)\ge32/N^2$; for $|z|\ge d$ one has $F(z)\ge8d^2/\ell^2$. Consequently
+There is also a single smooth test whose derivatives of every order vanish at coincidence and whose bare response has a strictly positive lower limit even after deleting all neighboring-cube pairs. Use $F(z)$ from §6, the sum of $1-\cos(2\pi z^\mu/\ell)$ over the four axes. The exterior has $F(z)\ge32/N^2$, and on $|z|\ge d$ one has $F(z)\ge8d^2/\ell^2$. Consequently
 
 $$
 \liminf_{N\to\infty}
