@@ -17,11 +17,13 @@ establish missing volume or cutoff uniformity.
 
 The score is calculated separately for each regulator. The maximum of
 those totals is the coherent headline. The union is only research
-coverage. Publishing this roadmap adds no scientific points.
+coverage. The initial roadmap publication added no scientific points.
+The later proof contribution closes C10 and E06 separately on each
+native route under the same acceptance criteria.
 
-For the current strongest route, the 23 points consist of 10 finite
-definition points, one microscopic-locality point, seven ultraviolet
-preparatory points, and five current/classification/contact points.
+For the current strongest route, the 25 points consist of 10 finite
+definition points, one microscopic-locality point, eight ultraviolet
+preparatory points, and six current/source/classification/contact points.
 No interacting continuum or supercharge-operator milestone is complete.
 The detailed arithmetic is generated in [assessment.json](assessment.json).
 
@@ -32,6 +34,23 @@ bound use the open stage-25 contribution. The native C01, C02, C05, C06,
 and C08 closures use assessed main. The complex-chart improvement of
 C02 in the open contribution is useful supporting evidence but is not
 required for its credited real-background statement.
+
+C10 and E06 use the new
+[reviewed proof contribution](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/README.md).
+The complete density norm includes the actual massless native input,
+with its explicit extensive envelope and conditional local-polymer
+radius. It does not establish a critical local induction domain. The
+complete Ward identity includes every finite smooth physical source,
+with the entire defect retained. Neither result supplies continuum
+convergence or supersymmetry restoration.
+
+Independent reviews caught and resolved two specific issues before
+credit: the odd-parameter relative sign in the physical transformation,
+and the compatible Hilbert radius required by the retained-source
+rescaling. The corrected earlier bosonic-square sign does not change
+its zero-expectation conclusion or the E02–E05 results. See the
+[norm review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md)
+and [Ward review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/ward_independent_review.md).
 
 Every credited Wilson item uses the open transfer/source contribution.
 The map does not represent those proofs as merged. The earlier PR4 free
@@ -188,7 +207,7 @@ the requested construction target.
 
 ## 7. Revision and verification boundary
 
-Before publication, the main branch advanced by two commits through
+Before the initial map publication, the main branch advanced by two commits through
 [`a0807675f124c27be485c4fbb7f84976ba4956c5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a0807675f124c27be485c4fbb7f84976ba4956c5).
 The updated weak-coupling proof concerns the original measure at fixed
 lattice size. Its exact partition coefficient and signed Ward
@@ -197,12 +216,25 @@ trajectory. The scalar-inverse proof controls a different operator from
 the full gluino inverse; the physical spin-curvature endpoint and growing
 Ward curvature rows still require estimates. These notes are additional
 partial evidence for C, D and E. C11 and C18 are now partial on the
-original native route. No completed milestone or numerical score changes.
+original native route. That upstream review changed no completed
+milestone or numerical score.
 All field modes and source coefficients remain obligations of the full
 construction.
 
 See [weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md)
 and [local_color_direction.md, sections 4–5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/local_color_direction.md).
+
+During the two-gate proof contribution, main advanced to
+[`0680103e15cc6f5703fedf3ab9899c3a4b94a151`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0680103e15cc6f5703fedf3ab9899c3a4b94a151).
+That revision is incorporated. It supplies a separated bare composite
+correlation lower bound and a controlled reduction for the actual
+growing curvature rows, but leaves the retained signed expectation
+undetermined. The latest source result therefore repairs the earlier
+bounded-row limitation without closing C14, D01, D05, or E07. Its
+scope is recorded in the
+[upstream review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md).
+The gain from 23 to 25 on the strongest route comes entirely from
+the separate C10 and E06 proofs.
 
 The readable overview, catalog, obstruction register and numerical
 assessment are generated from one ledger. The validator rejects an

@@ -242,6 +242,14 @@ def render_catalog(ledger, result):
 def render_readme(ledger, result):
     names = {r['id']: r['title'] for r in ledger['routes']}
     routes = list(names)
+    sources = {s['id']: s for s in ledger['evidence']}
+    native_open = sorted({
+        m['id'] for m in ledger['milestones']
+        for route, state in m['routes'].items()
+        if route.startswith('native_') and state['status'] == 'complete'
+        and any(sources[ref['source']]['availability'] == 'open_pull_request'
+                for ref in state['closure_evidence'])
+    })
     out = ['# N=1 SU(2): a revisable 100-point construction map', '',
            f'**{result["milestone_count"]} concrete milestones · {result["total_points"]} points · version {ledger["map_version"]} · assessed {ledger["assessment_date"]}.**', '',
            '[Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)', '',
@@ -257,8 +265,8 @@ def render_readme(ledger, result):
             '| Evidence included | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|',
             '| Assessed main only | ' + ' | '.join(str(result['main_only_route_scores'][r]) for r in routes) + ' |',
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(str(result['route_scores'][r]) for r in routes) + ' |', '',
-            f'The cross-route inventory covers **{result["cross_route_coverage"]}/100**; it is not the completion of one theory. The native routes depend on open pull-request evidence for C03–C04. Wilson’s credited interface currently lives in the open transfer/source contributions. Every route-level closure in the catalog identifies its sources.', '',
-            'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric; a new atomic, route-specific audit is a change of accounting, not a claim that physics has been undone. This planning contribution adds no scientific completion points.', '',
+            f'The cross-route inventory covers **{result["cross_route_coverage"]}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface currently lives in the open transfer/source contributions. Every route-level closure in the catalog identifies its sources.', '',
+            'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
             '**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
             '## The next work packets', '',
             'Each item below specifies a concrete deliverable. The first three develop the native analytic construction; the symmetry and positivity items test its missing inputs. The Wilson mass item is an alternative route. Work on distinct routes is not added into one completion total.', '',
@@ -266,7 +274,7 @@ def render_readme(ledger, result):
     for task in ledger['priority_queue']:
         mid = task['milestone']
         out.append(f'| [{mid}](catalog.md#{mid.lower()}) — {names[task["route"]]} | {task["deliverable"]} | {task["reason"]} |')
-    out += ['', 'After the joint norm is available, C11–C18 organize the actual small-field and complementary-field integration, parameter extraction, massless source control, and full scale induction. E07 must use those source estimates to control the exact current defects. D and F remain the construction and operator targets, with their own acceptance statements.', '',
+    out += ['', 'C11–C18 organize the critical local domain, actual small-field and complementary-field integration, parameter extraction, massless source control, and full scale induction. A norm theorem retains its declared extensive losses and local hypotheses. E07 must use physical source estimates to control the full exact current defect. D and F remain the construction and operator targets, with their own acceptance statements.', '',
             '## Limits and dependencies', '',
             'The identifiers are stable labels, not a chronological sorting rule. D10 removes the physical-volume boundary in Euclidean space. D06–D07 then establish full covariance and positivity of that whole-space hierarchy; D11 identifies the intended global theory and surviving interaction witness. D08 performs the spacetime reconstruction, after those hypotheses are proved. Controlled volume-first or joint limits are permitted when their compatibility is established.', '',
             'Complete milestones have a scoped proof and route-specific closure evidence. Partial, open, and blocked milestones receive zero until their full acceptance statements are met. Difficulty labels describe the kind of missing theorem; they are not calendar estimates.', '',
@@ -276,7 +284,7 @@ def render_readme(ledger, result):
         out.append(f'- Open pull request [#{branch["pull_request"]}](https://github.com/{ledger["repository"]}/pull/{branch["pull_request"]}): [`{branch["commit"]}`](https://github.com/{ledger["repository"]}/commit/{branch["commit"]}).')
     out += ['', 'Proof notes may remain pinned to an earlier assessed ancestor of main when their contents are unchanged. Each stored blob hash identifies the exact reviewed text.']
     for update in ledger.get('assessment_updates', []):
-        out += ['', '**Latest upstream review:** ' + update['summary']]
+        out += ['', '**Assessment update:** ' + update['summary']]
     out += ['', ledger['review_scope'], '',
             'Edit the ledger, record a versioned change when the obligations change, then regenerate and validate:', '',
             '```sh', 'python -I -B n1/milestones/manage.py render', 'python -I -B n1/milestones/manage.py check', '```', '',

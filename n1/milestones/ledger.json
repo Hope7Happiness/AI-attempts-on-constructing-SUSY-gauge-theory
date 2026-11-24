@@ -4,17 +4,33 @@
   "assessment_date": "2026-11-24",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "a0807675f124c27be485c4fbb7f84976ba4956c5",
-  "assessed_main_tree": "002b4313b607e508be9b6b437dc0e1e621d4c147",
+  "assessed_main": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+  "assessed_main_tree": "c3bf21d9274cc803f3c7d1e4dc5e29990b4df1ea",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
-    "a0807675f124c27be485c4fbb7f84976ba4956c5"
+    "a0807675f124c27be485c4fbb7f84976ba4956c5",
+    "0680103e15cc6f5703fedf3ab9899c3a4b94a151"
   ],
   "assessment_updates": [
     {
       "commit": "a0807675f124c27be485c4fbb7f84976ba4956c5",
       "previous_assessed_main": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
       "summary": "Two upstream commits were reviewed before publication. Exact fixed-lattice weak-coupling partition and signed Ward results, plus scalar inverse and physical gluino endpoint comparisons, strengthen partial native-original inputs. C11 and C18 are marked partial on that route; no additional completion criterion is met and no score changes."
+    },
+    {
+      "commit": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+      "previous_assessed_main": "a0807675f124c27be485c4fbb7f84976ba4956c5",
+      "summary": "Main advanced during the proof work. Its separated opposite-chirality bare mass correlation, actual curvature-row reduction, and real chiral-curvature response strengthen partial original-native inputs for C14, D01, D05, and E07. The retained signed expectation and the continuum interaction witness remain open. These upstream results earn no additional completion point."
+    },
+    {
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "previous_assessment": "f28f8c2330bbc645c7caf64e675ca1ac15dad94a",
+      "summary": "The independently reviewed complete density norm (C10) and exact regulated supersymmetry source functional (E06) close one point each on both native routes. The norm retains its explicit extensive loss and conditional local-polymer hypotheses; the Ward functional retains its entire defect. A parity-sign error was corrected before acceptance. No weights, acceptance criteria, dependencies, or routes change: original native 22 to 24, native four-corner 23 to 25, Wilson 15 unchanged.",
+      "route_point_deltas": {
+        "native_original": 2,
+        "native_corners": 2,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -35,6 +51,12 @@
       "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage25-20261124"
+    },
+    {
+      "pull_request": 8,
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-milestone-map-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -104,40 +126,46 @@
   ],
   "priority_queue": [
     {
-      "milestone": "C07",
-      "route": "native_original",
-      "deliverable": "The complete four-gluino coefficient as a position/spinor kernel, with a rooted local norm under the actual conditional gauge law and explicit exceptional-background treatment.",
-      "reason": "Exact blocking already generates this interaction; the existing contracted variance does not control the full vertex."
+      "milestone": "C11",
+      "route": "native_corners",
+      "deliverable": "An exact treatment of the massless quadratic and weak-coupling gauge backgrounds, a valid local interaction domain, and one conditional gauge-integration estimate for the entire source density with explicit volume and step constants.",
+      "reason": "C10 now supplies the full-density norm and exact block bounds, but its extensive loss and conditional local radius do not establish the critical induction domain."
     },
     {
-      "milestone": "C10",
-      "route": "native_original",
-      "deliverable": "One explicit norm for every Grassmann degree, source insertion, and gauge dependence; prove multiplication, connected integration, and rescaling estimates with declared constants.",
-      "reason": "All later induction estimates need the same stable norm, including the induced four-gluino term and physical source minors."
+      "milestone": "C07",
+      "route": "native_corners",
+      "deliverable": "A full lifted-law covariance or equivalent connected-source bound for separated Dirac responses, including the finite-coupling remainder and general coarse-background complement in one rooted norm.",
+      "reason": "The complete leading kernel is local, but fixed-volume leading convergence and a contracted variance do not control the actual finite-coupling vertex."
     },
     {
       "milestone": "C14",
-      "route": "native_original",
-      "deliverable": "Bound the physical source-weighted complement where the conditional gap-opening probability or retained clipped-minor ratio is below its stated threshold, using the exact site/physical-resolvent comparison.",
-      "reason": "The conditional estimate does not prove that its good event carries most of the measure. Near-zero modes under the full gauge law remain a central obstruction."
+      "route": "native_corners",
+      "deliverable": "A cutoff-uniform bound for the complete retained massless physical source functional under this route's own gauge law, including its exceptional configurations and normalization.",
+      "reason": "Fine gaps and source reductions leave the actual low-energy endpoint uncontrolled. New original-route results cannot be transferred merely from a shared free Hessian."
+    },
+    {
+      "milestone": "E07",
+      "route": "native_corners",
+      "deliverable": "A vanishing physical-limit estimate for the full defect in equation (17), including physically rescaled source rows, collar terms, reconstruction discrepancy, and normalization.",
+      "reason": "E06 now identifies every term of the exact Ward functional. Establishing the identity supplies no estimate that its defect vanishes."
+    },
+    {
+      "milestone": "B02",
+      "route": "native_corners",
+      "deliverable": "A precise reflected-source form and a normalized spacing-dependent reflected lower bound whose negative error vanishes for every tested finite physical source family.",
+      "reason": "A positive physical reconstruction remains necessary. The native free obstruction and the Wilson positivity result do not supply this theorem."
     },
     {
       "milestone": "E01",
       "route": "native_original",
       "deliverable": "The complete dimension-nine-halves anisotropic current-breaking basis under the actual original-action permutation group, including cubic-gluino channels.",
-      "reason": "The stronger four-corner classification cannot be imported into the original action."
-    },
-    {
-      "milestone": "B02",
-      "route": "native_original",
-      "deliverable": "A precise native reflected-source form and a normalized spacing-dependent lower bound tending to zero for each physical finite source family.",
-      "reason": "A physical positivity mechanism is required; exact native finite-spacing transfer positivity is not being assumed."
+      "reason": "This is a separate original-route obligation; the four-corner classification cannot be imported."
     },
     {
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "A nonperturbative renormalized zero-gluino-mass condition with existence and control of a compatible interacting parameter trajectory.",
-      "reason": "The Wilson route has a positive source interface but no established massless critical trajectory."
+      "reason": "The Wilson route retains its positive source interface and unchanged score, but no massless critical trajectory is established."
     }
   ],
   "evidence": [
@@ -630,6 +658,226 @@
       "pull_request": null,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/vacuum_gauge_integral.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+      "path": "n1/research/milestone25_20261124/joint_density_norm.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "709ed07bc43a08de723da353901a0a25d9252703",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/density_norm_scope_review.md",
+      "path": "n1/research/milestone25_20261124/density_norm_scope_review.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "7e5e3761d68b0558d3f51d8e9eb8b239dd373915",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_joint_density_norm.py",
+      "path": "n1/research/milestone25_20261124/verify_joint_density_norm.py",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "9a76b52f3206c5434c36246d9e1cf333c83df350",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_joint_density_norm.py"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/norm_certificate_results.json",
+      "path": "n1/research/milestone25_20261124/norm_certificate_results.json",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "3b04d4558a4d02a0e427f4add6258add7f8d207c",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/norm_certificate_results.json"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+      "path": "n1/research/milestone25_20261124/regulated_ward_functional.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "f2c68a903d57d1f6e37704f9d7d16285c7af6fe1",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_independent_review.md",
+      "path": "n1/research/milestone25_20261124/ward_independent_review.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "082290d4e5415c35748f91d92026798219c27018",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/ward_independent_review.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_scope_review.md",
+      "path": "n1/research/milestone25_20261124/ward_scope_review.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "6007b779e00ab57e7244c161e655b17d4de433b6",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/ward_scope_review.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_regulated_ward.py",
+      "path": "n1/research/milestone25_20261124/verify_regulated_ward.py",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "997e8be829068f3d684b75c853d85746d4afdbe0",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_regulated_ward.py"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verification.json",
+      "path": "n1/research/milestone25_20261124/verification.json",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "4f5e1b1180be40eebb84f9d8aa1a84a2a7840f35",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verification.json"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_continuum_sign.py",
+      "path": "n1/research/milestone25_20261124/verify_continuum_sign.py",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "328c27a5073fbcce1c40139abf7ec2d27c637f72",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_continuum_sign.py"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/continuum_sign_verification.json",
+      "path": "n1/research/milestone25_20261124/continuum_sign_verification.json",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "3a773cd299e43a8968c3ce80fc99732e0a824177",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/continuum_sign_verification.json"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_analysis.md",
+      "path": "n1/research/milestone25_20261124/quartic_analysis.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "6afac14eedf0f102b77effaea30ca43d9838cebc",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_quartic_obstruction.py",
+      "path": "n1/research/milestone25_20261124/verify_quartic_obstruction.py",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "d6f9bb1997feb652d453efa588c7c96f8ae319b3",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_quartic_obstruction.py"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_certificate.json",
+      "path": "n1/research/milestone25_20261124/quartic_certificate.json",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "bc07a491ca163808e8923c159ebb8484bfeac2d0",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/supercurrent_channels.md",
+      "path": "n1/supercurrent_channels.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "a3dd3bb3284a114f42d7e98b8d70a3b3bebda1ec",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/supercurrent_channels.py",
+      "path": "n1/supercurrent_channels.py",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "f7c42265ce277f302a670b12d5cabc6f93fed40c",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.py"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/README.md",
+      "path": "n1/research/milestone25_20261124/README.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "d3f083b21856a53fb291e5100c38d42fc15d2cc3",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/README.md"
+    },
+    {
+      "id": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/upstream_scope.md",
+      "path": "n1/research/milestone25_20261124/upstream_scope.md",
+      "commit": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f",
+      "blob_sha": "f08157af3ad48395fe641eee4a2b8dccc06781c5",
+      "availability": "open_pull_request",
+      "pull_request": 8,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md"
+    },
+    {
+      "id": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_pair.md",
+      "path": "n1/chiral_pair.md",
+      "commit": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+      "blob_sha": "8a1df3b0c868d50e0e4dfdfc530fb213eb2c4907",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_pair.md"
+    },
+    {
+      "id": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.md",
+      "path": "n1/separated_spin_curvature.md",
+      "commit": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+      "blob_sha": "5b73d690eab5a82607d3d22caacacede3756adc5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.md"
+    },
+    {
+      "id": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_curvature_response.md",
+      "path": "n1/chiral_curvature_response.md",
+      "commit": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+      "blob_sha": "f4b52aa65471211a4f0dd541e25b6193e97703c7",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_curvature_response.md"
+    },
+    {
+      "id": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.py",
+      "path": "n1/separated_spin_curvature.py",
+      "commit": "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
+      "blob_sha": "b4ac744e0a14de166b0b49df11d4f474a5560a85",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.py"
     }
   ],
   "milestones": [
@@ -3232,21 +3480,21 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.",
+          "closure_note": "The new calculation gives every fourth-degree density and logarithmic coefficient. On this route's own coarse-identity fiber, fixed-volume weak-coupling convergence and the constrained Hessian gap give a rooted exponential bound for the full leading coefficient. The full finite-coupling locality theorem is still unproved, so this remains partial and earns zero.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.",
-          "next_action": "Upgrade the conditional variance statement to a rooted four-field cumulant estimate, including its exceptional coarse backgrounds."
+          "remaining_condition": "The complete density and logarithmic fourth coefficients are known. At the coarse identity the full leading lifted-law weak-coupling kernel has a rooted exponential bound on each native route. A volume-uniform finite-coupling remainder, general coarse-background control, and the required actual conditional covariance estimate remain missing. The physical-Pfaffian law cannot replace the lifted law defining the action vertex.",
+          "next_action": "Prove an actual lifted-law covariance or equivalent cumulant estimate connecting separated fine neighborhoods, then sum the complete spin/color/position kernel in the rooted norm. Include general coarse links and a controlled complementary-background contribution; keep the disconnected density products separate."
         },
         "native_corners": {
           "status": "partial",
-          "closure_note": "Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.",
+          "closure_note": "The new calculation gives every fourth-degree density and logarithmic coefficient. On this route's own coarse-identity fiber, fixed-volume weak-coupling convergence and the constrained Hessian gap give a rooted exponential bound for the full leading coefficient. The full finite-coupling locality theorem is still unproved, so this remains partial and earns zero.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.",
-          "next_action": "Upgrade the conditional variance statement to a rooted four-field cumulant estimate, including its exceptional coarse backgrounds."
+          "remaining_condition": "The complete density and logarithmic fourth coefficients are known. At the coarse identity the full leading lifted-law weak-coupling kernel has a rooted exponential bound on each native route. A volume-uniform finite-coupling remainder, general coarse-background control, and the required actual conditional covariance estimate remain missing. The physical-Pfaffian law cannot replace the lifted law defining the action vertex.",
+          "next_action": "Prove an actual lifted-law covariance or equivalent cumulant estimate connecting separated fine neighborhoods, then sum the complete spin/color/position kernel in the rooted norm. Include general coarse links and a controlled complementary-background contribution; keep the disconnected density products separate."
         },
         "wilson_majorana": {
           "status": "open",
@@ -3273,6 +3521,21 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/projected_gluino_fluctuations.md",
           "sections": "1–3",
           "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_analysis.md",
+          "sections": "1-6",
+          "scope": "Complete coefficient identities and leading local theorem; no finite-coupling completion. The physical-law correction is a fixed-volume leading-coefficient statement, not a theorem on the running trajectory."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_quartic_obstruction.py",
+          "sections": "",
+          "scope": "70,026 complete quartic coefficient checks and 144 determinant-weighted mean covariance entries."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_certificate.json",
+          "sections": "",
+          "scope": ""
         }
       ],
       "dependencies": [
@@ -3280,8 +3543,8 @@
         "C04"
       ],
       "input_notes": [],
-      "current_gap": "Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.",
-      "next_action": "Upgrade the conditional variance statement to a rooted four-field cumulant estimate, including its exceptional coarse backgrounds.",
+      "current_gap": "The complete density and logarithmic fourth coefficients are known. At the coarse identity the full leading lifted-law weak-coupling kernel has a rooted exponential bound on each native route. A volume-uniform finite-coupling remainder, general coarse-background control, and the required actual conditional covariance estimate remain missing. The physical-Pfaffian law cannot replace the lifted law defining the action vertex.",
+      "next_action": "Prove an actual lifted-law covariance or equivalent cumulant estimate connecting separated fine neighborhoods, then sum the complete spin/color/position kernel in the rooted norm. Include general coarse links and a controlled complementary-background contribution; keep the disconnected density products separate.",
       "scope_note": "",
       "difficulty": "uniform finite-scale analytic gate"
     },
@@ -3496,22 +3759,62 @@
       ],
       "routes": {
         "native_original": {
-          "status": "open",
-          "closure_note": "The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.",
-          "next_action": "Specify a weighted source-density/Grassmann-degree norm; prove its first contraction and rescaling bounds without assuming finite sixth inverse moments."
+          "status": "complete",
+          "closure_note": "An independently specified exterior norm includes every gauge-dependent Grassmann degree and finite physical source. Its product and factorial-free Gaussian bounds give norm at most one for the exact full conditional Haar/Berezin physical block at exterior radius two. The actual native massless density obeys the explicit input bound exp[(c_W+48)V], without dividing by a physical Pfaffian or inverting the physical propagator. Compatible Hilbert source radii give the exact rescaling. The complete coarse gauge image is retained. The local-polymer companion has proved conditional product, reblocking, and marked-source estimates. Apply these statements with this route's own complete nonnegative gauge-action factor.",
+          "closure_evidence": [
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+              "sections": "1-4, 6-10; equations (9)-(13b), (18), (21), (24), (26)-(29)",
+              "scope": "Unconditional full-density norm and actual native input; conditional local companion; exact physical source scaling and explicit extensive loss."
+            },
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/density_norm_scope_review.md",
+              "sections": "1-6",
+              "scope": "Independent review against every unchanged C10 acceptance condition, including the massless-background and source-radius corrections."
+            }
+          ],
+          "hypothesis_checks": [
+            "The exact three-to-one physical kernel and its covariant coisometry are those already defined in physical_gluino_block.md Section 5; no new coarse admissibility restriction is imposed.",
+            "The contact Gaussian is an invariant reference factor. Its full conditional covariance has scalar factors between one third and one half; the native massless quadratic form is retained exactly in the relative density.",
+            "The native identity D+D^dagger=D^dagger D gives ||D-2||<=2, including physical Dirac zeros. The gapped heat estimate supplies |log W(L)|<=c_W V. Either native action is nonnegative.",
+            "The scalar density envelope changes from kappa to 81 kappa per block. Retained-source scaling uses one common Hilbert exterior radius; incompatible source weights require their actual induced map norm.",
+            "Local connected-family bounds require their displayed smallness condition. It is not assumed for the native massless free Gaussian or the physical weak-coupling gauge background."
+          ],
+          "excluded_claims": [
+            "No critical local induction neighborhood containing the actual massless native trajectory",
+            "No normalized physical mixing estimate, full finite-coupling quartic locality bound, or C07 completion",
+            "No C11-C12 gauge/large-field theorem, uniform ultraviolet induction, vacuum ratio bound, or continuum hierarchy"
+          ],
+          "next_action": "Use the theorem with its explicit source costs and extensive loss in C11. Establish a valid critical local domain before applying the conditional small-polymer estimates to the native trajectory."
         },
         "native_corners": {
-          "status": "open",
-          "closure_note": "The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.",
-          "next_action": "Specify a weighted source-density/Grassmann-degree norm; prove its first contraction and rescaling bounds without assuming finite sixth inverse moments."
+          "status": "complete",
+          "closure_note": "An independently specified exterior norm includes every gauge-dependent Grassmann degree and finite physical source. Its product and factorial-free Gaussian bounds give norm at most one for the exact full conditional Haar/Berezin physical block at exterior radius two. The actual native massless density obeys the explicit input bound exp[(c_W+48)V], without dividing by a physical Pfaffian or inverting the physical propagator. Compatible Hilbert source radii give the exact rescaling. The complete coarse gauge image is retained. The local-polymer companion has proved conditional product, reblocking, and marked-source estimates. Apply these statements with this route's own complete nonnegative gauge-action factor.",
+          "closure_evidence": [
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+              "sections": "1-4, 6-10; equations (9)-(13b), (18), (21), (24), (26)-(29)",
+              "scope": "Unconditional full-density norm and actual native input; conditional local companion; exact physical source scaling and explicit extensive loss."
+            },
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/density_norm_scope_review.md",
+              "sections": "1-6",
+              "scope": "Independent review against every unchanged C10 acceptance condition, including the massless-background and source-radius corrections."
+            }
+          ],
+          "hypothesis_checks": [
+            "The exact three-to-one physical kernel and its covariant coisometry are those already defined in physical_gluino_block.md Section 5; no new coarse admissibility restriction is imposed.",
+            "The contact Gaussian is an invariant reference factor. Its full conditional covariance has scalar factors between one third and one half; the native massless quadratic form is retained exactly in the relative density.",
+            "The native identity D+D^dagger=D^dagger D gives ||D-2||<=2, including physical Dirac zeros. The gapped heat estimate supplies |log W(L)|<=c_W V. Either native action is nonnegative.",
+            "The scalar density envelope changes from kappa to 81 kappa per block. Retained-source scaling uses one common Hilbert exterior radius; incompatible source weights require their actual induced map norm.",
+            "Local connected-family bounds require their displayed smallness condition. It is not assumed for the native massless free Gaussian or the physical weak-coupling gauge background."
+          ],
+          "excluded_claims": [
+            "No critical local induction neighborhood containing the actual massless native trajectory",
+            "No normalized physical mixing estimate, full finite-coupling quartic locality bound, or C07 completion",
+            "No C11-C12 gauge/large-field theorem, uniform ultraviolet induction, vacuum ratio bound, or continuum hierarchy"
+          ],
+          "next_action": "Use the theorem with its explicit source costs and extensive loss in C11. Establish a valid critical local domain before applying the conditional small-polymer estimates to the native trajectory."
         },
         "wilson_majorana": {
           "status": "open",
@@ -3538,6 +3841,26 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/physical_gluino_block.md",
           "sections": "3–5",
           "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+          "sections": "1-4, 6-10; equations (9)-(13b), (18), (21), (24), (26)-(29)",
+          "scope": "Unconditional full-density norm and actual native input; conditional local companion; exact physical source scaling and explicit extensive loss."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/density_norm_scope_review.md",
+          "sections": "1-6",
+          "scope": "Independent review against every unchanged C10 acceptance condition, including the massless-background and source-radius corrections."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_joint_density_norm.py",
+          "sections": "",
+          "scope": "Exact finite identities only."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/norm_certificate_results.json",
+          "sections": "",
+          "scope": "Executed complete finite Gaussian, reblocking, product, and noncommutative fiber checks."
         }
       ],
       "dependencies": [
@@ -3545,9 +3868,9 @@
         "C05"
       ],
       "input_notes": [],
-      "current_gap": "The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.",
-      "next_action": "Specify a weighted source-density/Grassmann-degree norm; prove its first contraction and rescaling bounds without assuming finite sixth inverse moments.",
-      "scope_note": "",
+      "current_gap": "The complete native density/operator norm is established, including the actual massless input and all source coefficients. Its extensive envelope grows by 81 per block, and its local-polymer companion has a conditional smallness radius. A critical local domain for the actual massless trajectory and the estimates paying those losses remain C11-C12; the Wilson kernel/source application is not established.",
+      "next_action": "Use the native unconditional density bounds and exact physical rescaling to construct a critical local domain and actual conditional gauge-integration estimate in C11. Do not assume the massless free Gaussian lies in the contact-reference small-polymer radius. Derive a separate application for the Wilson route before crediting it.",
+      "scope_note": "This closes the unchanged norm-and-operator obligation. Contractivity of the unnormalized density map is not a uniform bound on normalized correlations or a critical multiscale induction. All physical fields and generated degrees are retained.",
       "difficulty": "norm design constrained by counterexamples"
     },
     {
@@ -3567,8 +3890,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The full original-measure fixed-volume weak-coupling asymptotics now control nonconstant fluctuations and nearly commuting directions. Missing are volume- and step-independent bounds for the complete conditional source density in the joint interaction norm. No corresponding new corner or Wilson theorem is inferred.",
-          "next_action": "Prove one conditional small-field gauge-integration estimate for the complete source density in the C10 norm, with all determinant and induced interaction terms retained."
+          "remaining_condition": "The original-measure fixed-volume weak-coupling asymptotics are partial inputs. C10 now supplies unconditional density/source operator bounds with an explicit extensive envelope and a conditional local-polymer companion. Missing are a critical local domain adapted to the actual massless quadratic and weak-coupling gauge backgrounds, and volume- and step-independent control of their complete conditional source density. The contact-reference smallness condition cannot be assumed for the native free Gaussian.",
+          "next_action": "Carry the non-small massless quadratic and weak-coupling gauge backgrounds exactly, establish a valid local interaction domain, and prove one actual conditional gauge-integration estimate for the complete source density with every determinant and induced interaction retained."
         },
         "native_corners": {
           "status": "open",
@@ -3576,8 +3899,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The linearized curl bound, fixed-volume vacuum calculation, and conditional variance estimates are inputs; they do not establish this source-inclusive small-field integration theorem.",
-          "next_action": "Prove one conditional small-field gauge-integration estimate for the complete source density in the C10 norm, with all determinant and induced interaction terms retained."
+          "remaining_condition": "The original-measure fixed-volume weak-coupling asymptotics are partial inputs. C10 now supplies unconditional density/source operator bounds with an explicit extensive envelope and a conditional local-polymer companion. Missing are a critical local domain adapted to the actual massless quadratic and weak-coupling gauge backgrounds, and volume- and step-independent control of their complete conditional source density. The contact-reference smallness condition cannot be assumed for the native free Gaussian.",
+          "next_action": "Carry the non-small massless quadratic and weak-coupling gauge backgrounds exactly, establish a valid local interaction domain, and prove one actual conditional gauge-integration estimate for the complete source density with every determinant and induced interaction retained."
         },
         "wilson_majorana": {
           "status": "open",
@@ -3609,6 +3932,11 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+          "sections": "3-4, 10",
+          "scope": "Available unconditional input and block bounds; the massless critical local domain and its useful uniform estimates remain unproved."
         }
       ],
       "dependencies": [
@@ -3616,8 +3944,8 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "The full original-measure fixed-volume weak-coupling asymptotics now control nonconstant fluctuations and nearly commuting directions. Missing are volume- and step-independent bounds for the complete conditional source density in the joint interaction norm. No corresponding new corner or Wilson theorem is inferred.",
-      "next_action": "Prove one conditional small-field gauge-integration estimate for the complete source density in the C10 norm, with all determinant and induced interaction terms retained.",
+      "current_gap": "The original-measure fixed-volume weak-coupling asymptotics are partial inputs. C10 now supplies unconditional density/source operator bounds with an explicit extensive envelope and a conditional local-polymer companion. Missing are a critical local domain adapted to the actual massless quadratic and weak-coupling gauge backgrounds, and volume- and step-independent control of their complete conditional source density. The contact-reference smallness condition cannot be assumed for the native free Gaussian.",
+      "next_action": "Carry the non-small massless quadratic and weak-coupling gauge backgrounds exactly, establish a valid local interaction domain, and prove one actual conditional gauge-integration estimate for the complete source density with every determinant and induced interaction retained.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -3638,8 +3966,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.",
-          "next_action": "Bound one connected complementary-field contribution in the C10 norm, including its physical source weight, the entire coarse image, and the spatial combinatorics needed to sum such contributions."
+          "remaining_condition": "Current plaquette probabilities and smooth/static-neighborhood suppression do not bound all source-weighted large-field contributions. The C10 unconditional norm retains every coefficient, but its extensive envelope and the unproved native critical local domain leave the required spatial combinatorics and scale accumulation uncontrolled.",
+          "next_action": "After fixing the actual massless local domain in C11, bound a connected complementary-field contribution in that domain, including its full physical source weight, the entire coarse image, topology, and the spatial combinatorics needed to sum scales."
         },
         "native_corners": {
           "status": "open",
@@ -3647,8 +3975,8 @@
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.",
-          "next_action": "Bound one connected complementary-field contribution in the C10 norm, including its physical source weight, the entire coarse image, and the spatial combinatorics needed to sum such contributions."
+          "remaining_condition": "Current plaquette probabilities and smooth/static-neighborhood suppression do not bound all source-weighted large-field contributions. The C10 unconditional norm retains every coefficient, but its extensive envelope and the unproved native critical local domain leave the required spatial combinatorics and scale accumulation uncontrolled.",
+          "next_action": "After fixing the actual massless local domain in C11, bound a connected complementary-field contribution in that domain, including its full physical source weight, the entire coarse image, topology, and the spatial combinatorics needed to sum scales."
         },
         "wilson_majorana": {
           "status": "open",
@@ -3680,6 +4008,11 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/gluino_kernel_tails.md",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+          "sections": "10",
+          "scope": "The explicit extensive loss and conditional local radius identify requirements for large-field induction; no C12 estimate is proved."
         }
       ],
       "dependencies": [
@@ -3687,8 +4020,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.",
-      "next_action": "Bound one connected complementary-field contribution in the C10 norm, including its physical source weight, the entire coarse image, and the spatial combinatorics needed to sum such contributions.",
+      "current_gap": "Current plaquette probabilities and smooth/static-neighborhood suppression do not bound all source-weighted large-field contributions. The C10 unconditional norm retains every coefficient, but its extensive envelope and the unproved native critical local domain leave the required spatial combinatorics and scale accumulation uncontrolled.",
+      "next_action": "After fixing the actual massless local domain in C11, bound a connected complementary-field contribution in that domain, including its full physical source weight, the entire coarse image, topology, and the spatial combinatorics needed to sum scales.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -3773,11 +4106,11 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.",
+          "closure_note": "The latest original-native result controls a separated propagation lower bound and an absolute curvature-row reduction. The retained low-energy source expectation under the full gauge law, its normalization, and cutoff-uniform endpoint criterion remain unresolved. The scalar inverse and gapped fine operator alone do not control that criterion.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.",
+          "remaining_condition": "The latest original-native result controls a separated propagation lower bound and an absolute curvature-row reduction. The retained low-energy source expectation under the full gauge law, its normalization, and cutoff-uniform endpoint criterion remain unresolved. The scalar inverse and gapped fine operator alone do not control that criterion.",
           "next_action": "Use the existing two-sided site/continuum resolvent comparison and the physical source weights to prove one explicit normalized infrared criterion."
         },
         "native_corners": {
@@ -3829,6 +4162,21 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/local_color_direction.md",
           "sections": "4–5",
           "scope": "Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.md",
+          "sections": "1-3",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_pair.md",
+          "sections": "6",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/upstream_scope.md",
+          "sections": "",
+          "scope": "Scope assessment of the upstream advance; no full reproof or added completion point."
         }
       ],
       "dependencies": [
@@ -3836,7 +4184,7 @@
         "C10"
       ],
       "input_notes": [],
-      "current_gap": "Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion. The new scalar inverse estimate controls the scalar kinetic operator, while the complete physical gluino inverse still involves the endpoint spin-curvature factor. Uniform source-weighted control at that endpoint is missing.",
+      "current_gap": "The latest original-native result controls a separated propagation lower bound and an absolute curvature-row reduction. The retained low-energy source expectation under the full gauge law, its normalization, and cutoff-uniform endpoint criterion remain unresolved. The scalar inverse and gapped fine operator alone do not control that criterion.",
       "next_action": "Use the existing two-sided site/continuum resolvent comparison and the physical source weights to prove one explicit normalized infrared criterion.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
@@ -4096,11 +4444,11 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.",
+          "closure_note": "A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.",
+          "remaining_condition": "A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.",
           "next_action": "Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate."
         },
         "native_corners": {
@@ -4152,6 +4500,26 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/local_color_direction.md",
           "sections": "4–5",
           "scope": "Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_pair.md",
+          "sections": "6",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.md",
+          "sections": "1-3",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/upstream_scope.md",
+          "sections": "",
+          "scope": "Scope assessment of the upstream advance; no full reproof or added completion point."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.py",
+          "sections": "",
+          "scope": "Finite normalization and noncommuting resolvent checks only."
         }
       ],
       "dependencies": [
@@ -4161,7 +4529,7 @@
         "C18"
       ],
       "input_notes": [],
-      "current_gap": "The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.",
+      "current_gap": "A specified original-native separated bare mass correlation has a positive cutoff-independent lower bound, and the physical curvature rows have a controlled reduction. These do not prove convergence of the complete physical two-point family or determine the retained low-energy expectation. Wilson fixed-spacing operator bounds still do not remove the spacing cutoff.",
       "next_action": "Close the complement of the current gap-opening/resampling event in the full positive inverse/source criterion, then establish a two-cutoff Cauchy estimate.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -4366,11 +4734,11 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
+          "closure_note": "The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
+          "remaining_condition": "The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.",
           "next_action": "Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory."
         },
         "native_corners": {
@@ -4407,6 +4775,16 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_pair.md",
+          "sections": "6",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/upstream_scope.md",
+          "sections": "",
+          "scope": "Scope assessment of the upstream advance; no full reproof or added completion point."
         }
       ],
       "dependencies": [
@@ -4414,7 +4792,7 @@
         "C16"
       ],
       "input_notes": [],
-      "current_gap": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
+      "current_gap": "The original-native separated opposite-chirality bare composite correlation is bounded below, but no common continuum limit or interaction-sensitive departure from the complete Gaussian prediction is proved. A nonzero connected composite correlation alone does not close this milestone; the intended interacting limiting witness remains unresolved.",
       "next_action": "Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
@@ -5326,22 +5704,64 @@
       ],
       "routes": {
         "native_original": {
-          "status": "partial",
-          "closure_note": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
-          "next_action": "Extend the exact two-source change-of-variables calculation to a general source polynomial, retaining its moving-row terms and full Majorana grading."
+          "status": "complete",
+          "closure_note": "The full commuting spinor parameter defines a left odd derivation with Q A=+g lambda^T C gamma xi and Q lambda=-gamma(F)xi/g, obtained by converting the established even variation with an odd parameter. Haar integration by parts is applied to the complete unnormalized physical insertion, including its fine covariance. Equation (17) retains gauge, heat, site, fermion/mass, odd-divergence, source, bundle, averaging, and collar contributions. Gapped source minors and the fixed-cutoff heat derivative give the massless identity through every kernel stratum. The calculation uses this route's own gauge-action derivative and positive integrated partition function.",
+          "closure_evidence": [
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+              "sections": "1-6; equations (1)-(21), especially (17)",
+              "scope": "Complete supersymmetry-normalized finite-cutoff source identity and coefficientwise massless continuation."
+            },
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_independent_review.md",
+              "sections": "1-5",
+              "scope": "Independent review, including the caught parity error and its corrected continuum action cancellation."
+            }
+          ],
+          "hypothesis_checks": [
+            "The physical source algebra consists of arbitrary finite ordered polynomials in smooth physical rows with differentiable gauge coefficients; their norms and first derivatives are bounded on the fixed-cutoff closure inside the reconstruction domain.",
+            "The same polar bundle identification is used in the transformation, covariant source derivatives, and reconstruction comparison.",
+            "The odd tangent is an insertion of the full physical gluino. Its tangent-source contractions and the derivative of its fermion-dependent coefficient are retained.",
+            "The positive scalar mass term is included before coefficientwise passage to zero mass. No background physical Pfaffian is divided out.",
+            "The supported incident-plaquette collar gives a valid zero extension for Haar integration. Its derivative and the difference from an uncollared transformation are explicit.",
+            "The four-corner application repeats the calculation with its own differentiable action and normalization, without identifying its measure with the original measure."
+          ],
+          "excluded_claims": [
+            "No vanishing bound for the regulator defect, collar terms, or reconstruction mismatch in the physical limit",
+            "No local renormalized insertion expansion or E07-E08 completion",
+            "No conserved renormalized supercurrent, physical adjoint relation, charge operator, or supersymmetry algebra"
+          ],
+          "next_action": "Estimate the complete normalized source-weighted defect in E07 and its local renormalized insertion in E08. The exact identity alone supplies no further point."
         },
         "native_corners": {
-          "status": "partial",
-          "closure_note": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
-          "next_action": "Extend the exact two-source change-of-variables calculation to a general source polynomial, retaining its moving-row terms and full Majorana grading."
+          "status": "complete",
+          "closure_note": "The full commuting spinor parameter defines a left odd derivation with Q A=+g lambda^T C gamma xi and Q lambda=-gamma(F)xi/g, obtained by converting the established even variation with an odd parameter. Haar integration by parts is applied to the complete unnormalized physical insertion, including its fine covariance. Equation (17) retains gauge, heat, site, fermion/mass, odd-divergence, source, bundle, averaging, and collar contributions. Gapped source minors and the fixed-cutoff heat derivative give the massless identity through every kernel stratum. The calculation uses this route's own gauge-action derivative and positive integrated partition function.",
+          "closure_evidence": [
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+              "sections": "1-6; equations (1)-(21), especially (17)",
+              "scope": "Complete supersymmetry-normalized finite-cutoff source identity and coefficientwise massless continuation."
+            },
+            {
+              "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_independent_review.md",
+              "sections": "1-5",
+              "scope": "Independent review, including the caught parity error and its corrected continuum action cancellation."
+            }
+          ],
+          "hypothesis_checks": [
+            "The physical source algebra consists of arbitrary finite ordered polynomials in smooth physical rows with differentiable gauge coefficients; their norms and first derivatives are bounded on the fixed-cutoff closure inside the reconstruction domain.",
+            "The same polar bundle identification is used in the transformation, covariant source derivatives, and reconstruction comparison.",
+            "The odd tangent is an insertion of the full physical gluino. Its tangent-source contractions and the derivative of its fermion-dependent coefficient are retained.",
+            "The positive scalar mass term is included before coefficientwise passage to zero mass. No background physical Pfaffian is divided out.",
+            "The supported incident-plaquette collar gives a valid zero extension for Haar integration. Its derivative and the difference from an uncollared transformation are explicit.",
+            "The four-corner application repeats the calculation with its own differentiable action and normalization, without identifying its measure with the original measure."
+          ],
+          "excluded_claims": [
+            "No vanishing bound for the regulator defect, collar terms, or reconstruction mismatch in the physical limit",
+            "No local renormalized insertion expansion or E07-E08 completion",
+            "No conserved renormalized supercurrent, physical adjoint relation, charge operator, or supersymmetry algebra"
+          ],
+          "next_action": "Estimate the complete normalized source-weighted defect in E07 and its local renormalized insertion in E08. The exact identity alone supplies no further point."
         },
         "wilson_majorana": {
           "status": "open",
@@ -5363,6 +5783,51 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/supercurrent_link_variation.md",
           "sections": "2",
           "scope": "The chosen gauge-equation test explicitly does not assume a lattice supersymmetry transformation."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+          "sections": "1-6; equations (1)-(21), especially (17)",
+          "scope": "Complete supersymmetry-normalized finite-cutoff source identity and coefficientwise massless continuation."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_independent_review.md",
+          "sections": "1-5",
+          "scope": "Independent review, including the caught parity error and its corrected continuum action cancellation."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/ward_scope_review.md",
+          "sections": "",
+          "scope": "Additional root scope review."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_regulated_ward.py",
+          "sections": "",
+          "scope": "485 exact finite source checks; no analytic limit claim."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verification.json",
+          "sections": "",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_continuum_sign.py",
+          "sections": "",
+          "scope": "40 jets, 256 Clifford tensor entries, and 880 full-adjoint cubic coefficients; rejects the incorrect relative sign."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/continuum_sign_verification.json",
+          "sections": "",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/supercurrent_channels.md",
+          "sections": "7",
+          "scope": "Consistent correction of the odd-derivation square sign; the zero-expectation conclusion is unchanged."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/supercurrent_channels.py",
+          "sections": "",
+          "scope": ""
         }
       ],
       "dependencies": [
@@ -5373,9 +5838,9 @@
       "input_notes": [
         "Complete regulated source functional"
       ],
-      "current_gap": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
-      "next_action": "Extend the exact two-source change-of-variables calculation to a general source polynomial, retaining its moving-row terms and full Majorana grading.",
-      "scope_note": "A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.",
+      "current_gap": "The exact full physical-source Ward defect is established at fixed cutoff for both native routes, after correcting the odd-parameter relative sign. Its complete renormalized physical limit, including collar and reconstruction terms, remains E07-E08. No corresponding full Wilson identity is supplied.",
+      "next_action": "Use the complete defect in equation (17) as the input to E07 and E08, retaining every source, conditional covariance, frame/averaging derivative, collar term, and zero-mode coefficient. Prove source-weighted physical bounds before asserting restoration.",
+      "scope_note": "The completed statement is an exact identity on arbitrary finite smooth smeared physical source polynomials, with the entire regulator defect retained. It is neither finite-spacing supersymmetry of the measure nor a continuum current or charge-algebra theorem.",
       "difficulty": "major"
     },
     {
@@ -5392,11 +5857,11 @@
       "routes": {
         "native_original": {
           "status": "partial",
-          "closure_note": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
+          "closure_note": "E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
+          "remaining_condition": "E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.",
           "next_action": "Attack the weighted eigenfunction mass in rough boxes and the signed low-energy matrix element in the exact gauge-force decomposition, using the actual gauge measure."
         },
         "native_corners": {
@@ -5438,6 +5903,26 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/local_color_direction.md",
           "sections": "4–5",
           "scope": "Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.md",
+          "sections": "2-3",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_curvature_response.md",
+          "sections": "1-3",
+          "scope": "Additional partial input at assessed main; no completion credit."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/upstream_scope.md",
+          "sections": "",
+          "scope": "Scope assessment of the upstream advance; no full reproof or added completion point."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+          "sections": "5-7",
+          "scope": "The complete exact defect to be estimated; its vanishing limit remains open."
         }
       ],
       "dependencies": [
@@ -5450,7 +5935,7 @@
       "input_notes": [
         "Source-inclusive infrared and joint-integration bounds from gate C"
       ],
-      "current_gap": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral. The new signed Ward cancellation takes the weak-coupling limit at fixed lattice size. The new bounded-row inverse comparison does not control the growing curvature rows in the actual physical Ward insertion.",
+      "current_gap": "E06 now supplies the complete native regulated defect. The latest original-native estimate handles the actual growing curvature rows in a controlled reduction, but its retained signed expectation remains undetermined. The full normalized defect, collar and reconstruction contributions still lack physical-limit control. Fixed-lattice weak-coupling cancellation supplies no cutoff-uniform rate.",
       "next_action": "Attack the weighted eigenfunction mass in rough boxes and the signed low-energy matrix element in the exact gauge-force decomposition, using the actual gauge measure.",
       "scope_note": "The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.",
       "difficulty": "central unresolved nonperturbative theorem"
@@ -5509,6 +5994,11 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/local_color_direction.md",
           "sections": "4–5",
           "scope": "Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled."
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+          "sections": "5-7",
+          "scope": "Explicit full insertion before any renormalized local expansion."
         }
       ],
       "dependencies": [
@@ -6807,7 +7297,7 @@
     {
       "id": "G16",
       "claim": "Do not replace the full physical gluino endpoint by the scalar inverse or by a fixed-cutoff weak-coupling limit.",
-      "reason": "The new scalar inverse bound does not control the endpoint spin-curvature inverse. Bounds for unit test rows leave the actual growing curvature-source rows unresolved. The signed Ward cancellation is at fixed lattice size and has no proved cutoff-uniform rate along the physical running trajectory. Its narrow flat tubes dominate the fixed-size weak-coupling limit but have vanishing weight on the physical logarithmic trajectory. The quadratic flat-background inversion symmetry does not repair the nonlinear original action. The full source functional and all field modes must remain in the construction.",
+      "reason": "The scalar inverse does not control the full endpoint spin-curvature inverse. The earlier bounded-row estimate alone did not control growing curvature rows; the later main result gives a source-valid reduction with an explicit correction, but leaves its retained signed expectation undetermined. Fixed-lattice weak-coupling Ward cancellation has no proved cutoff-uniform rate, and its narrow flat tubes have vanishing weight on the physical logarithmic trajectory. The full source functional and all field modes remain required.",
       "evidence": [
         {
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/local_color_direction.md",
@@ -6818,6 +7308,16 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/separated_spin_curvature.md",
+          "sections": "2-3",
+          "scope": "Actual physical-curvature row reduction with retained signed contribution."
+        },
+        {
+          "source": "0680103e15cc6f5703fedf3ab9899c3a4b94a151:n1/chiral_curvature_response.md",
+          "sections": "3",
+          "scope": "Continuum curvature deformation still needs matching to finite-link Haar variation."
         }
       ],
       "related_milestones": [
@@ -6827,7 +7327,82 @@
         "E07",
         "E11"
       ]
+    },
+    {
+      "id": "G17",
+      "claim": "Convert odd-parameter order before importing continuum supersymmetry signs.",
+      "reason": "For a commuting spinor parameter and a left odd variation parameter, the physical gauge and fermion variations have opposite signs. Copying both minus signs from the even variation makes the mixed action variations add. The new proof and the existing bosonic-square convention are corrected consistently; the entire source defect is still retained.",
+      "evidence": [
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
+          "sections": "2",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/verify_continuum_sign.py",
+          "sections": "",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/supercurrent_channels.md",
+          "sections": "7",
+          "scope": ""
+        }
+      ],
+      "related_milestones": [
+        "E06",
+        "E07",
+        "E15",
+        "F06"
+      ]
+    },
+    {
+      "id": "G18",
+      "claim": "Do not assume the native massless Gaussian lies in a small-polymer neighborhood of the contact reference.",
+      "reason": "The unconditional C10 norm carries the complete massless quadratic form exactly. Its initial envelope is exponential in the fine volume and its exponent coefficient grows by 81 per physical block. The conditional local-polymer estimate does not establish an appropriate critical local domain or pay this extensive growth. Those require the actual C11-C12 construction, not an extra smallness assumption.",
+      "evidence": [
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/joint_density_norm.md",
+          "sections": "3-4, 10",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/density_norm_scope_review.md",
+          "sections": "3-5",
+          "scope": ""
+        }
+      ],
+      "related_milestones": [
+        "C10",
+        "C11",
+        "C12",
+        "C15",
+        "C18"
+      ]
+    },
+    {
+      "id": "G19",
+      "claim": "Distinguish disconnected fourth density products, the connected action vertex, and its actual conditional gauge law.",
+      "reason": "Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory.",
+      "evidence": [
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_analysis.md",
+          "sections": "1-6",
+          "scope": ""
+        },
+        {
+          "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/quartic_certificate.json",
+          "sections": "",
+          "scope": ""
+        }
+      ],
+      "related_milestones": [
+        "C07",
+        "C10",
+        "C11",
+        "C13"
+      ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, including a separate review of route transfers. External analytic/reconstruction inputs are recorded in the cited proof notes; they were not all re-proved. No external human refereeing or formal proof checking is claimed."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, including separate route-transfer reviews and independent acceptance reviews of the new complete density norm and full regulated Ward identity. The parity-sign and source-radius issues found in review were corrected before credit. External analytic/reconstruction inputs remain recorded in the proof notes; they were not all re-proved. No external human refereeing or formal proof checking is claimed."
 }

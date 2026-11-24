@@ -44,8 +44,9 @@ is included as an obstruction with its original limitations.
 | Main and reviewed open proof contributions | 22 | 23 | 15 | 23 |
 
 Cross-route research coverage is 29 points. It is a separate inventory,
-not a completion percentage for one theory. The exact machine-computed
-assessment is [assessment.json](assessment.json).
+not a completion percentage for one theory. The first machine-computed
+assessment is preserved at
+[the original publication commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f28f8c2330bbc645c7caf64e675ca1ac15dad94a/n1/milestones/assessment.json).
 
 ### Relation to the earlier 25-point assessment
 
@@ -86,6 +87,61 @@ validation mechanism, and revision policy.
   partial inputs. No D or F milestone is complete.
 - Impossible generic inverse-moment estimates, Gaussian blocking
   closure, and other known failures are kept in an unscored register.
+
+## Second assessment under version 1.0.0 — 24 November 2026
+
+The proof contribution at
+[`f8a949eb8410ecba2ff8633ac152ba785ae45e4f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f8a949eb8410ecba2ff8633ac152ba785ae45e4f)
+closes **C10** and **E06**, one point each, separately on both native
+routes. All 75 milestone identifiers, titles, weights, acceptance
+conditions, dependencies, category budgets, and regulator routes are
+unchanged. This is an evidence update, not a map revision.
+
+| Route | First assessment | C10 | E06 | Second assessment |
+|---|---:|---:|---:|---:|
+| Native original | 22 | +1 | +1 | **24** |
+| Native four-corner | 23 | +1 | +1 | **25** |
+| Wilson–Majorana | 15 | 0 | 0 | **15** |
+
+The coherent headline is **25/100**. Cross-route inventory becomes
+**31/100**, still not one theory's score. Main-only totals remain
+20, 21, and zero. The prior ledger and 23-point assessment remain
+available at the first publication commit
+[`f28f8c2330bbc645c7caf64e675ca1ac15dad94a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f28f8c2330bbc645c7caf64e675ca1ac15dad94a).
+
+### Exact scope of the gain
+
+- **C10:** an independently specified all-degree density norm,
+  actual massless native input bound, complete Haar/Berezin block
+  estimate, local source costs, and compatible physical rescaling.
+  The extensive envelope grows by 81 per step. The local-polymer
+  companion remains conditional, and the native massless Gaussian is
+  not assumed to satisfy its smallness condition. C11 and C12 stay
+  incomplete.
+- **E06:** the full exact supersymmetry Ward defect for arbitrary
+  finite smooth physical source polynomials, with every required
+  action, measure, source, bundle, averaging, mass, and domain term.
+  Independent review corrected the odd-parameter relative sign before
+  acceptance. The complete defect is retained; E07, E08, continuum
+  currents, and supercharges stay incomplete.
+- **C07:** the full leading lifted-law quartic kernel is locally
+  controlled at the coarse identity, but its finite-coupling remainder
+  and general backgrounds are not. It remains partial and earns zero.
+
+Main advanced to
+[`0680103e15cc6f5703fedf3ab9899c3a4b94a151`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0680103e15cc6f5703fedf3ab9899c3a4b94a151)
+during this work. Its new separated-correlation and actual curvature-row
+results strengthen partial original-native inputs without closing a
+milestone. Existing evidence pins are preserved, and the two new
+closing proofs are pinned before this ledger update.
+
+The work queue now begins with a critical local domain and actual
+conditional gauge integration on the four-corner route, the full
+finite-coupling quartic bound, and physical low-energy source/defect
+control. The separate original anisotropic-classification and Wilson
+critical-mass tasks remain visible. Three additional unscored
+guardrails preserve the parity-sign, critical-background, and
+conditional-law lessons of this contribution.
 
 ## Procedure for the next revision
 

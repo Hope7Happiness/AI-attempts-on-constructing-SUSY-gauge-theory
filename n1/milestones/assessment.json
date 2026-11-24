@@ -4,8 +4,8 @@
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
-    "native_original": 22,
-    "native_corners": 23,
+    "native_original": 24,
+    "native_corners": 25,
     "wilson_majorana": 15
   },
   "main_only_route_scores": {
@@ -13,9 +13,9 @@
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 23,
+  "headline_score": 25,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 29,
+  "cross_route_coverage": 31,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -46,8 +46,8 @@
       "count": 18,
       "budget": 25,
       "scores": {
-        "native_original": 7,
-        "native_corners": 7,
+        "native_original": 8,
+        "native_corners": 8,
         "wilson_majorana": 0
       }
     },
@@ -68,8 +68,8 @@
       "count": 16,
       "budget": 20,
       "scores": {
-        "native_original": 4,
-        "native_corners": 5,
+        "native_original": 5,
+        "native_corners": 6,
         "wilson_majorana": 0
       }
     },
@@ -88,15 +88,15 @@
   "status_counts": {
     "native_original": {
       "blocked": 0,
-      "complete": 21,
-      "open": 32,
-      "partial": 22
+      "complete": 23,
+      "open": 31,
+      "partial": 21
     },
     "native_corners": {
       "blocked": 0,
-      "complete": 22,
-      "open": 36,
-      "partial": 17
+      "complete": 24,
+      "open": 35,
+      "partial": 16
     },
     "wilson_majorana": {
       "blocked": 0,

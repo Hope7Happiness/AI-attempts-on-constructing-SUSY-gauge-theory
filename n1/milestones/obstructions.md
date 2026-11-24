@@ -193,7 +193,7 @@ Evidence:
 
 **Do not replace the full physical gluino endpoint by the scalar inverse or by a fixed-cutoff weak-coupling limit.**
 
-The new scalar inverse bound does not control the endpoint spin-curvature inverse. Bounds for unit test rows leave the actual growing curvature-source rows unresolved. The signed Ward cancellation is at fixed lattice size and has no proved cutoff-uniform rate along the physical running trajectory. Its narrow flat tubes dominate the fixed-size weak-coupling limit but have vanishing weight on the physical logarithmic trajectory. The quadratic flat-background inversion symmetry does not repair the nonlinear original action. The full source functional and all field modes must remain in the construction.
+The scalar inverse does not control the full endpoint spin-curvature inverse. The earlier bounded-row estimate alone did not control growing curvature rows; the later main result gives a source-valid reduction with an explicit correction, but leaves its retained signed expectation undetermined. Fixed-lattice weak-coupling Ward cancellation has no proved cutoff-uniform rate, and its narrow flat tubes have vanishing weight on the physical logarithmic trajectory. The full source functional and all field modes remain required.
 
 Related milestones: [C14](catalog.md#c14), [C18](catalog.md#c18), [D01](catalog.md#d01), [E07](catalog.md#e07), [E11](catalog.md#e11).
 
@@ -201,3 +201,45 @@ Evidence:
 
 - [n1/local_color_direction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/local_color_direction.md), sections 4–5 (assessed main; proof note) — Original native measure: scalar kinetic/inverse control and exact scalar–Dirac endpoint comparison. The full gluino endpoint and physically growing curvature-source rows remain uncontrolled.
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
+- [n1/separated_spin_curvature.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.md), sections 2-3 (assessed main; proof note) — Actual physical-curvature row reduction with retained signed contribution.
+- [n1/chiral_curvature_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_curvature_response.md), sections 3 (assessed main; proof note) — Continuum curvature deformation still needs matching to finite-link Haar variation.
+
+## G17
+
+**Convert odd-parameter order before importing continuum supersymmetry signs.**
+
+For a commuting spinor parameter and a left odd variation parameter, the physical gauge and fermion variations have opposite signs. Copying both minus signs from the even variation makes the mixed action variations add. The new proof and the existing bosonic-square convention are corrected consistently; the entire source defect is still retained.
+
+Related milestones: [E06](catalog.md#e06), [E07](catalog.md#e07), [E15](catalog.md#e15), [F06](catalog.md#f06).
+
+Evidence:
+
+- [n1/research/milestone25_20261124/regulated_ward_functional.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md), sections 2 (open pull request #8; proof note)
+- [n1/research/milestone25_20261124/verify_continuum_sign.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_continuum_sign.py) (open pull request #8; finite certificate)
+- [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.md), sections 7 (open pull request #8; proof note)
+
+## G18
+
+**Do not assume the native massless Gaussian lies in a small-polymer neighborhood of the contact reference.**
+
+The unconditional C10 norm carries the complete massless quadratic form exactly. Its initial envelope is exponential in the fine volume and its exponent coefficient grows by 81 per physical block. The conditional local-polymer estimate does not establish an appropriate critical local domain or pay this extensive growth. Those require the actual C11-C12 construction, not an extra smallness assumption.
+
+Related milestones: [C10](catalog.md#c10), [C11](catalog.md#c11), [C12](catalog.md#c12), [C15](catalog.md#c15), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 3-4, 10 (open pull request #8; proof note)
+- [n1/research/milestone25_20261124/density_norm_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md), sections 3-5 (open pull request #8; scope review)
+
+## G19
+
+**Distinguish disconnected fourth density products, the connected action vertex, and its actual conditional gauge law.**
+
+Even a deterministic Gaussian density has disconnected fourth-degree products between distant pairs. The logarithmic quartic is instead an antisymmetrized covariance under the lifted conditional law. Inserting the physical Pfaffian changes that law; its exact leading mean-covariance multiplier is three halves and can create a volume-inverse long-range correction. The leading fixed-volume result does not give a theorem on the physical running trajectory.
+
+Related milestones: [C07](catalog.md#c07), [C10](catalog.md#c10), [C11](catalog.md#c11), [C13](catalog.md#c13).
+
+Evidence:
+
+- [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (open pull request #8; proof note)
+- [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (open pull request #8; finite certificate)
