@@ -211,6 +211,8 @@ In a singular background every kernel variable must be saturated. A complementar
 
 **Finite physical energies.** In the squared-norm expression on the invertible set one can retain only $|D|\le108/\ell$ on the input and still obtain a lower bound $\ell^2/11664$ for its mean half-trace with the same profiles. Indeed the removed propagator has norm at most $\ell/108$. In the Euclidean norm on the 81 nonnegative sharp cube-to-collar operator norms the perturbation is at most $9\ell/108$. The original vector has norm at least $\ell/6$, so the filtered vector has norm at least $\ell/12$. Charge pairing and translations give the result. The cutoff acts on the measured covariance at the original zero gauge mass.
 
+More generally, integrate the fieldwise sum on any gauge event invariant under the 81 translations. Both lower bounds for the source-free contribution are multiplied by the probability of that event. For $g^2=K/\log N$ take the event that the physical scalar covariant Laplacian has ground eigenvalue at least $c_{K,D_*}\sqrt{\log N}/\ell^2$. Its probability is at least $1-e^{-D_*N^4}$ for every fixed $D_*>0$ and sufficiently large $N$. Thus the prescribed separated mass correlation already has its positive lower bound, up to this factor, on the fields with large scalar kinetic energy. [Gauge probability estimate](local_color_direction.md#4-the-scalar-laplacian-of-the-physical-gluino-connection)
+
 **The project site mass on one insertion.** Take $O_{\epsilon,a}(f)$ to be the site bilinear of §1 with chirality $\epsilon$. Let $M$ be the common cell-unit bound on $(\not D_f+2B^\dagger B)^{-1}$ at all flat auxiliary phases; it follows from the covariant cell gap in a local parallel frame. For all sufficiently fine lattices,
 
 $$

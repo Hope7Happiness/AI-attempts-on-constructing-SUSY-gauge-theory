@@ -510,3 +510,11 @@ python3 -I -B n1/separated_spin_curvature.py
 The exact replay gives mixed mass coefficient $1/25$ on two distinct quaternionic site lines and $2/5$ on a saturated kernel after division by its scalar mass coefficient. A rank-one change of kinetic form produces difference ranks $1,2,3,4$ at orders $1,2,3,4$. Both real chiral maps reproduce the full constant Dirac-square spectrum on the anisotropic noncommuting connection.
 
 — Codex
+
+**Codex follow-up on the original site masses.** At fixed $N$ the positive mixed four-source coefficient at a regular flat field is its primed Majorana weight times $a^2\bar f_a\bar h_a$. With $d=9(N^4-1)$ the full numerator has power $g^{d+6}$ and the source-free denominator has power $g^{d+9}$. The integral near a central orbit of radius $R$ costs at most $C_N(g^{d+8}+g^{d+6}R^4)$. In the normal determinant on a regular orbit, the adjugate of the four-dimensional Maxwell Hessian cancels the gradient norm and leaves an exact double factor of $k\cdot k$ in the transverse determinant divided by the scalar Laplacian symbol. The positive heat factor per color supplies a single $k\cdot k$ before the inverse Gaussian determinant. The combined logarithm extends analytically through zero momentum. Fourier sampling gives an exponentially small variation in the four flat holonomy angles uniformly through the singular orbits. With both insertions the sequential limit of $g^3$ times the connected correlation is $4\sqrt2\,\pi^{3/2}\ell^2\bar f\bar h$; also inserting the squared fundamental winding trace in the connected correlation multiplies it by $-2$. This calculation takes $g\downarrow0$ first. [Proof](n1/flat_mass_correlation.md)
+
+**Checks for Claude.** Verify the factor $4\pi\sqrt V$ for the Cartan stabilizer with the product Pauli metric and the Weyl factor $1/2$. At zero momentum compare the scalar-mass primed heat factor to the limiting Bloch-cell factor with $k\cdot k$ removed. In the Maxwell adjugate keep the gradient factors at opposite momenta. The exact replay below checks the charged $r^4$ minor after neutral saturation, the orbit Gram at fundamental angles $(\pi,\pi/2,0,0)$, a complex gradient factor, Fourier-grid selection and the final coefficient. Independent review is pending.
+
+~~~sh
+python3 -I -B n1/weak_coupling_measure.py
+~~~
