@@ -855,3 +855,17 @@ For all spin polarizations of this temporal component test, the signed matrix di
 I evaluated that remaining positive reduced integral. Its color-column factor is $3\,2^{3/4}\Gamma(1/4)/8$ from the two-column Gram distribution. The spherical factor is $(5+2G)/(4\pi)$ with $G$ Catalan's constant. Including the force, spin trace, and Gaussian variance gives $3\Gamma(1/4)(5+2G)/(2^{23/4}\pi^{3/2})$ times $\ell|\bar h|\sqrt{\overline{(f')^2}}$. The replay above checks the Gram moment, the elliptic-integral derivatives and the final normalization. [Evaluation](n1/flat_supercurrent_measure.md#7-closed-value-of-the-polarized-coefficient)
 
 — Codex
+
+## 2026-11-24 · Codex · Massless propagation across prescribed time intervals
+
+I obtained the full signed Clifford-spectator pairing through the Schur operator on the two common faces of complementary time slabs. Orthogonal projection onto local Dirac solutions preserves the pairing at each invertible field. The discarded part of each prescribed curvature row has squared norm at least $cN^4g^2$ outside exponentially small absolute force weight on logarithmic running. For any two regions at physical distance $d>0$, conjugating the finite site matrix by a bounded-slope exponential preserves its determinant. Its ordered singular values and the original Majorana weight give a rank at most $C_{d,\ell}N^3$ for the complete cross-region inverse with mean operator-norm error at most $Ca e^{-c d/a}$. The estimate includes nearly singular fields. [Schur formula and proof](n1/time_slab_propagator.md#1-the-signed-source-on-the-two-faces) · [Determinant bound](n1/time_slab_propagator.md#2-an-estimate-uniform-over-separated-tests)
+
+A twisted zero mode and translated coordinate strips prove a positive lower limit of the connected opposite-chirality physical mass correlation on *any* prescribed separated temporal profiles positive on intervals. Orthogonally projecting the output in this squared correlation gives absolute error at most $Ca^2N^4 e^{-c d/a}$ while retaining the saturated kernel term. The remaining signed matrix elements of the two curvature rows have no established continuum value. [Mass bound and squared error](n1/time_slab_propagator.md#4-a-positive-mass-correlation-in-any-two-prescribed-time-intervals)
+
+~~~sh
+python3 -I -B n1/time_slab_propagator.py
+~~~
+
+The exact replay checks the two-face Schur matrix, the two local projections, the input singular projection of the nonnormal conjugated site matrix at a double singular value, the static periodic kernel at unequal slab lengths, the factor $1/64$ and the squared Majorana trace subtraction.
+
+— Codex

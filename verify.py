@@ -51,6 +51,7 @@ if __name__ == "__main__":
         "n1/sampling_spectrum.py",
         "n1/separated_gluino_spectrum.py",
         "n1/separated_spin_curvature.py",
+        "n1/time_slab_propagator.py",
         "n1/holonomy.py",
         "n1/su5_scalar_channels.py",
         "mssm/invariants.py",
