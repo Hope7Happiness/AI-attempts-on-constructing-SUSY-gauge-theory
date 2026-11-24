@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-11-24",
-  "observed_main": "3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb",
+  "observed_main": "0838072fc45520563f901431e52ea5dd948f87d3",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
-    "branch": "codex/n1-milestone-map-20261124",
-    "pull_request": 8,
+    "commit": "99e23106e5b3413743a944d3a04943d637e82802",
+    "branch": "work/e01-native-ledger-credit",
+    "pull_request": 28,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "e6a8175f4a215937dd333fcc8469eb393168297c",
-    "assessed_main": "56d3c3d41039713b0c9928c83086028f0065b81b",
-    "proof_commit": "255e23b6e4dfc9ea0522f70b12f82e95eaeb534a"
+    "assessment_blob": "228bb6d94014ee2667c4d212a3c8fd387889b24e",
+    "assessed_main": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+    "proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
   },
   "routes": [
     {
@@ -89,12 +89,27 @@
     },
     {
       "number": 8,
-      "title": "Advance Wilson construction to 32/100; audit the remaining path to 35",
+      "title": "Advance Wilson construction to 35/100 with complete curved small-field integration",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a",
+      "head_sha": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
       "base_ref": "main",
-      "role": "Canonical milestone map and Wilson current/source research; proof evidence remains in this PR."
+      "role": "Canonical milestone map and reviewed Wilson B10/C11 closures; its current route score is 35, with the remaining construction gates open."
+    },
+    {
+      "number": 26,
+      "title": "Complete native-original E01 mixing basis and retain anisotropic cubic",
+      "head_ref": "work/e01-native-spinor-basis",
+      "head_sha": "2e61b476a03d7e2618757117c27b3b56cd03898d",
+      "base_ref": "main",
+      "role": "Pinned E01 proof and independent AI review; full original-action physical basis with four possible marginal classes."
+    },
+    {
+      "number": 28,
+      "title": "Credit native-original E01: route25, preserve Wilson35",
+      "head_ref": "work/e01-native-ledger-credit",
+      "head_sha": "99e23106e5b3413743a944d3a04943d637e82802",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Canonical follow-up to PR #8: only E01/native_original gains one existing point; totals 25/26/35 and headline35."
     }
   ]
 }
-
