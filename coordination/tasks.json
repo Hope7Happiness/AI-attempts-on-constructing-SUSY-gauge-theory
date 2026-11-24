@@ -625,6 +625,48 @@
         "n1/research/wilson_bare_coupling_window/"
       ],
       "issue_number": 58
+    },
+    {
+      "id": "wilson-one-loop-mass",
+      "title": "Reproduce the Wilson adjoint gluino mass subtraction and compare the signed interval",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Which formal one-loop mass subtraction follows from the project action, and where does it sit relative to the sufficient thermal signed interval?",
+      "prerequisites": [
+        "Wilson action and thermal mass convention.",
+        "The sufficient nonperturbative constant on the signed Wilson mass window."
+      ],
+      "deliverables": [
+        "Derive the scalar exchange and tadpole and their gauge-parameter cancellation.",
+        "Compare with the published Wilson one-loop counterterm and the sufficient signed mass interval."
+      ],
+      "acceptance": [
+        "Keep adjoint group normalization, gauge independence, integral convergence and the distinct orders of limits explicit.",
+        "Record a separate scope review and a reproducible exact algebra check."
+      ],
+      "excluded_claims": [
+        "No gauge-invariant nonperturbative critical tuning, interacting massless supersymmetry or B08 credit."
+      ],
+      "depends_on": [
+        "wilson-bare-coupling-window"
+      ],
+      "source_commit": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+      "sources": [
+        {
+          "ref": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+          "path": "n1/research/wilson_bare_coupling_window/README.md"
+        },
+        {
+          "ref": "7a44ebc9390f7c99a4be9e8adf090a20d219eef2",
+          "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_one_loop_mass/"
+      ],
+      "issue_number": 62
     }
   ]
 }
