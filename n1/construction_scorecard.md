@@ -1,37 +1,80 @@
-# Construction scorecard: fixed evidence milestones
+# Historical internal execution checklist
 
-**Rubric:** `susy-current-route-13-v1`, fixed on 24 November 2026 before
-assessing the new results in this turn. Each of the thirteen gates is worth
-one point. The score counts scoped evidence milestones of the present
-construction route. **It is neither a percentage of the theory proved nor a
-probability of success.** The remaining gates can contain most of the
-mathematical difficulty.
+**This file is not the canonical scientific ledger and awards no
+construction points.** The thirteen-item checklist was prepared before the
+repository's canonical milestone map was inspected. Its former title and
+filename are retained to preserve the history; its assessment is now
+explicitly limited to internal execution items.
+
+The canonical ledger is map **1.0.0**, with **75 milestones and 100 weighted
+points**, pinned at
+[`a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones).
+The separate [AI scope review](../coordination/reviews/pr1-finite-source-errors.md)
+compares the new results with that map's unchanged acceptance conditions.
+**The canonical increment from these results is zero on every route.**
+
+The old labels `G01` through `G13` below refer only to this historical
+checklist, identified as `susy-current-route-13-v1`. They are **not** the
+canonical obstruction identifiers `G01` through `G29`; in particular the
+internal algorithm item `G06` is unrelated to canonical obstruction `G06`.
+Canonical scientific milestones use `A01` through `F10` within their
+respective categories.
 
 The baseline is the published commit
 [`6eda9b504546c313b0f1a614fe41bccf51299ad6`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/6eda9b504546c313b0f1a614fe41bccf51299ad6):
-**7 / 13 gates covered**. This means that their stated, restricted results
+**7 / 13 internal items covered**. This means that their stated, restricted results
 have written proof evidence and recorded checks in that revision. It is
 not a new independent proof of every inherited analytic argument.
 
-After independent analytic review and replay of the two new programs, the
-assessment is **8 / 13 gates covered: +1 for G06 only**. The result closes
-the finite-algorithm gap for the specified physical small-field stationary
-problem. The full graded BV and continuum theory gates remain open.
+At the published PR #1 output
+[`a2f216badd57bb149553180bbb9ffd41689599a4`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a2f216badd57bb149553180bbb9ffd41689599a4),
+separate AI analytic review and replay support **8 / 13 internal items
+covered**, with only the old local item `G06` newly covered. This records a
+finite algorithm for the specified physical small-field stationary
+problem. It is **not a theory score increase**. The auxiliary joint-BV
+construction has not been matched to the full physical compact measure.
 
 The integrated main revisions
 [`a3eea9cfaed4185718b40d410fa59f5ce72e2090`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/a3eea9cfaed4185718b40d410fa59f5ce72e2090)
 and
 [`3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb)
-earn no automatic points for added commits, documents or replay programs.
+provide no automatic scientific credit for added commits, documents or replay programs.
 Their stronger physical source, time-slab and prescribed singular-window
-estimates strengthen evidence of existing gates.
+estimates are recorded at their actual scope.
 
-The complete criteria, baseline statuses and assessment record are also
+## Canonical assessment remains unchanged by this contribution
+
+| Route | Pinned canonical assessment | Increment from these two results |
+|---|---:|---:|
+| `native_original` | 24/100 | 0 |
+| `native_corners` | 26/100 | 0 |
+| `wilson_majorana` | 32/100 | 0 |
+
+These totals are the pinned assessment, not a new re-evaluation of every
+current branch. Its main-only totals `20/21/0` refer to assessed main
+`56d3c3d41039713b0c9928c83086028f0065b81b`. The canonical workflow keeps
+the three routes separate. This checklist does not modify their statuses,
+weights, acceptance statements, evidence pins or generated assessment.
+
+The finite stationary algorithm remains an auxiliary method under canonical
+**B10**, obstruction **G09** (unmatched local BV density) and obstruction
+**G21** (stationary averages are not the actual thin-edge physical block).
+It does not perform the gauge integration required by **C11** or bound
+the complete physical defect required by **E07**.
+
+The sourced quantum result strengthens already-complete native-original
+**A03/A04, C08 and E05** and adds partial evidence toward **C14, D01 and
+E07**. It does not bound the retained full-source partition ratio, establish
+physical-cutoff convergence, or control the complete source-weighted Ward
+defect. The `exp(C V)` envelope is also insufficient for **B05** and **C18**.
+No new four-corner or Wilson application is claimed.
+
+The historical criteria, internal baseline statuses and correction record are also
 stored in [construction_scorecard.json](construction_scorecard.json).
 
-## Fixed gates and baseline evidence
+## Historical internal items and baseline evidence
 
-| Gate | Required result and exact scope | Baseline | Evidence / remaining obligation |
+| Internal ID | Required result and exact scope | Baseline | Evidence / remaining obligation |
 |---|---|---:|---|
 | G01 | The actual finite-cutoff compact massless adjoint measure is well defined and gauge invariant, with a strictly positive source-free partition; sectors and kernels are included. | 1 | [Gauge measure](gauge_measure.md), [massless partition](massless_partition_bound.md), [normalization](sector_normalization.md). |
 | G02 | Every fixed finite ordered physical gluino source has an exact unnormalized formula through zero-mode saturation, with the original normalization. An invertible-field-only formula is insufficient. | 1 | [Source/block identity](fermion_refinement.md), [finite source endpoint](gluino_source_mass_endpoint.md). |
@@ -45,23 +88,23 @@ stored in [construction_scorecard.json](construction_scorecard.json).
 | G10 | The complete **normalized nonperturbative SUSY Ward defect** tends to zero for the required generating family of renormalized physical insertions, including the retained low spectrum, source variations, contact terms and measure/domain terms. | 0 | [Quantum criterion](quantum_ward_control.md), [current channels and conditional consistency](supercurrent_channels.md). A fixed-cutoff weak-coupling limit, one background or one temporal channel is insufficient. |
 | G11 | A common nontrivial four-dimensional continuum hierarchy exists for the required normalized bosonic and fermionic correlations of the identified adjoint-Majorana model, along a stated trajectory and order of limits. | 0 | [External-theorem interface](ym_transfer_interfaces.md). An imported theorem must actually match field content, regulator or a proved transfer, and sources. A common subsequence is allowed if it meets the stated existence target. |
 | G12 | That same hierarchy has the required reconstruction, positivity/unitarity and graded locality, with the claimed supersymmetry generators and algebra on physical states. | 0 | Purely bosonic reconstruction and formal classical charges are insufficient. A mass-gap theorem is not required by this gate. |
-| G13 | Computational claims have source-controlled entry points, dependencies, machine-readable results and source hashes, meaningful failure controls, and an explicit distinction between finite replay and the scope of analytic review. | 1 | [Runner](../verify.py), [receipt](interacting_certificate.json), [authored discussion and review scope](../AGENT-DISCUSSION.md). More passing tests do not earn additional points. |
+| G13 | Computational claims have source-controlled entry points, dependencies, machine-readable results and source hashes, meaningful failure controls, and an explicit distinction between finite replay and the scope of analytic review. | 1 | [Runner](../verify.py), [receipt](interacting_certificate.json), [authored discussion and review scope](../AGENT-DISCUSSION.md). Passing tests are evidence for the finite statements they execute. |
 
-The covered baseline gates are **G01, G02, G03, G04, G05, G09, G13**.
-The gates open at baseline are **G06, G07, G08, G10, G11, G12**.
+The covered historical baseline items are **G01, G02, G03, G04, G05, G09, G13**.
+The items open at that baseline are **G06, G07, G08, G10, G11, G12**.
 
-## Audited assessment after this work
+## Historical internal assessment of the new results
 
-| Evidence added | Gate assessment | Scope of the result |
+| Evidence added | Internal item assessment | Scope of the result |
 |---|---|---|
-| [Finite stationary algorithm](stationary_ward_convergence.md), [actual Craig-block replay](stationary_ward_convergence.py) | **G06: 0 to 1; +1 point** | Actual multiplier enclosures, omitted aliases, finite rational iteration, complete residual stopping, and field/action/response certificates. The generic response convergence theorem is on the half-radius coarse ball. |
-| [Sourced curvature coefficients](curvature_source_control.md), [exact source/kernel controls](curvature_source_control.py) | **G02, G03, G09 strengthened; +0 points** | The actual positive chiral-source measure, separated rank at most `C N^3`, and controlled removal of a positive site floor through saturated kernels. No claim that the retained integrals have a continuum limit. |
+| [Finite stationary algorithm](stationary_ward_convergence.md), [actual Craig-block replay](stationary_ward_convergence.py) | **Internal G06 newly covered; canonical increment 0** | Actual multiplier enclosures, omitted aliases, finite rational iteration, complete residual stopping, and field/action/response certificates. The generic response convergence theorem is on the half-radius coarse ball. |
+| [Sourced curvature coefficients](curvature_source_control.md), [exact source/kernel controls](curvature_source_control.py) | **Internal G02, G03, G09 strengthened; canonical increment 0** | The actual positive chiral-source measure, separated rank at most `C N^3`, and controlled removal of a positive site floor through saturated kernels. No claim that the retained integrals have a continuum limit. |
 | Full graded BV response; physical density identification; complete Ward limit; continuum hierarchy; graded reconstruction | **G07, G08, G10, G11, G12 remain 0** | Neither the finite stationary algorithm nor the sourced covariance reduction meets these criteria. |
 
-The current covered gates are **G01, G02, G03, G04, G05, G06, G09, G13**.
-The current open gates are **G07, G08, G10, G11, G12**.
+The covered internal items at the output pin are **G01, G02, G03, G04, G05, G06, G09, G13**.
+The open internal items at that pin are **G07, G08, G10, G11, G12**.
 
-### Why G06 now earns its point
+### Why the internal algorithm item is covered
 
 The classical result gives a **constructive finite algorithm theorem plus
 a runnable replay using the actual block**. It is not a general production
@@ -120,12 +163,12 @@ execution with `python3 -I -B`; these checks establish their finite
 algebraic claims, while the full-integral estimates rely on the written
 proof and its stated inherited bounds.
 
-## The finite-algorithm gate is stronger than an existence estimate
+## The historical algorithm criterion
 
 G05 already proves convergence of an iteration that uses the complete
 smooth-block inverse. G06 asks for an actual finite realization of that
 iteration, or another certified finite solver for the same equations.
-To earn its point the new result must provide all of the following:
+The internal criterion requires all of the following:
 
 1. **Actual multiplier enclosures.** The specified Craig weight is
    evaluated to certified accuracy by a finite procedure. Replacing it by
@@ -148,29 +191,29 @@ To earn its point the new result must provide all of the following:
    material error term were dropped. It accompanies the analytic proof;
    a finite sample alone does not establish its general termination.
 
-The point was zero at baseline. It is awarded here only after the complete
-scoped claim, finite procedure and actual-block replay were checked.
-Merely adding this criterion to the scorecard earns nothing.
+This internal item was open at baseline. Its scoped claim, finite procedure
+and actual-block replay have now been checked by separate AI instances.
+That finding awards no canonical scientific point.
 
-## Rules for updating the score
+## Review rules retained from the historical checklist
 
-- A gate earns one point only when its complete stated scope is supported.
-  A conditional theorem does not close a gate if an essential hypothesis
+- An internal item is covered only when its complete stated scope is supported.
+  A conditional theorem does not close an item if an essential hypothesis
   remains unproved for this model.
-- A new theorem can strengthen an already covered gate without changing
-  the score. Sharper constants, another exact example, a larger replay
-  suite or additional commits have no automatic score increment.
+- A new theorem can strengthen an already covered result. Sharper constants,
+  another exact example, a larger replay suite or additional commits do not
+  automatically meet a separate canonical acceptance statement.
 - An imported theorem counts after its hypotheses, normalization and
   source interfaces have been matched. A literature citation alone does
   not instantiate it.
 - Record the new evidence, independent review and any scope limitations
   before changing the assessment. Preserve negative controls and
   unsuccessful routes rather than hiding them.
-- Changes to the rubric require a new version and recomputation of both
-  baseline and current assessment. Do not redefine a gate after seeing a
-  favorable calculation merely to obtain a higher score.
+- This checklist is retained as history, not maintained as a competing
+  scientific ledger. Future scientific status and criterion changes follow
+  the canonical milestone workflow and its route-specific review procedure.
 
-## What a high score would still not imply
+## Scientific limitations
 
 The rows refer to different constructions: a compact massless measure,
 a local joint-block BV germ, and quantitative approximations. They cannot
@@ -178,7 +221,8 @@ be silently combined into one completed theory. G07 and G08 record
 obligations of the present BV route; another rigorous direct Ward route
 could replace them only through an explicit documented change of route.
 
-The essential continuum questions **G10, G11 and G12 remain open**.
+The historical internal continuum items **G10, G11 and G12 remain open**.
 Accordingly the present status is **no completed interacting continuum
-SUSY theory**. A point gained in numerical realization or local classical
-control does not change that status by itself.
+SUSY theory**. No canonical milestone is newly completed by the two
+results reviewed here. Their separate AI scope review is not external
+human refereeing or machine-checked formal verification.

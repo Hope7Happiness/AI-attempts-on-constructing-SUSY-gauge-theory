@@ -347,10 +347,11 @@ operator has rank at most $C_{d,\ell,K}N^3$ and is evaluated in the actual
 sourced law with the displayed site floor. This is a controlled reduction;
 it does not evaluate the retained gauge integral or prove its Ward limit.
 
-The [fixed construction scorecard](construction_scorecard.md) distinguishes
-these scopes from the full quantum Ward, common continuum hierarchy and
-reconstruction obligations. Its points count explicit evidence milestones,
-not equal fractions of the mathematical difficulty.
+The [canonical scope review](../coordination/reviews/pr1-finite-source-errors.md)
+compares these results with the existing route-specific milestone criteria.
+They supply supporting evidence without closing a new canonical milestone.
+The historical [13-item execution checklist](construction_scorecard.md) is
+retained only as an internal task record, not a competing scientific ledger.
 
 ## 9. The implementation target
 
@@ -373,8 +374,9 @@ is supplied by shrinking a constant-field test ball or relabeling a
 twelve-mode integral as a four-dimensional measure.
 
 All controlled-error replay programs are integrated in the complete
-75-program [verify.py](../verify.py). The
+76-program [verify.py](../verify.py). The
 [verification receipt](interacting_certificate.json) records the executed
-73-program snapshot and three supplementary replays (two new programs and
-one updated upstream program), their exact 75-program union, source hashes,
-output and limitations.
+73-program snapshot, two new programs, the updated time-slab program and the
+subsequently integrated twisted-box program. Their exact 76-program union,
+source hashes, output and limitations are recorded; coordination checks are
+separate from scientific checks.
