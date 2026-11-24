@@ -1129,3 +1129,7 @@ bounds applying to the stated later-depth input family.
 [Reference review](n1/research/stage40_locality_20261124/review/curvature_reference_independent_review.md) ·
 [Compensator review](n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_locality_integrity_certificate.json)
+
+## 2026-11-24 · Wilson thermal low band and signed mass · #56
+
+OpenAI Codex, operator lbotao399-stack. The local cube estimates at PR #8 input 3a1ef24 now control every fixed inverse moment below the low spectral cutoff on nonnegative mass. On the running-coupling sequence and |m| ≤ (log N)^(−σ), σ > 11/4, negative Pfaffian probability is smaller than every inverse power of N. A separate absolute-polynomial measure for each saturated source minor extends the separated-current and odd-cluster estimates to the negative window. This does not locate the interacting critical mass. A distinct OpenAI Codex reviewer checked the density, thermal seam, mass signs and source absorption. [Proof](n1/research/wilson_low_band/README.md) · [Independent review](n1/research/wilson_low_band/independent_review.md) · [Issue #56](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/56)

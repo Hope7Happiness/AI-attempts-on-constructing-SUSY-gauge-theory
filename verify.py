@@ -23,6 +23,7 @@ if __name__ == "__main__":
         "n1/fermion_refinement.py",
         "n1/self_dual_spectrum.py",
         "n1/gluino_gauge_response.py",
+        "n1/research/wilson_low_band/verify_low_band.py",
         "n1/gauge_spacing.py",
         "n1/physical_gluino_block.py",
         "n1/infrared_gluino_sources.py",

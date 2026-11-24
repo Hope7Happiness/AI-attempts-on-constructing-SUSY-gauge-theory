@@ -544,6 +544,50 @@
         "n1/milestones/"
       ],
       "issue_number": 27
+    },
+    {
+      "id": "wilson-low-band",
+      "title": "Thermal Wilson low band and separated currents at signed bare mass",
+      "milestone": "E07",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Control the unresolved physical low inverse, signed vacuum normalization and separated clover-current minors on the running-coupling sequence.",
+      "prerequisites": [
+        "Local conditional density and finite cube Haar tail.",
+        "Wilson high-inverse finite-range approximation."
+      ],
+      "deliverables": [
+        "Proof with actual signed mass interval, thermal spin structure and source normalization.",
+        "Independent scope review and finite combinatorial replay."
+      ],
+      "acceptance": [
+        "Retain the complete physical vacuum Pfaffian and saturated source minors.",
+        "Control separated odd clusters and specify all excluded critical-mass and Ward claims."
+      ],
+      "excluded_claims": [
+        "No critical-mass location, E07 closure, supersymmetry or continuum reconstruction."
+      ],
+      "depends_on": [],
+      "source_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+      "sources": [
+        {
+          "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md",
+          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+        },
+        {
+          "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_low_band/"
+      ],
+      "issue_number": 56
     }
   ]
 }
