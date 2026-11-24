@@ -1129,3 +1129,35 @@ bounds applying to the stated later-depth input family.
 [Reference review](n1/research/stage40_locality_20261124/review/curvature_reference_independent_review.md) ·
 [Compensator review](n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_locality_integrity_certificate.json)
+
+## 2026-11-24: C12 joined strong collars, Issue 46
+
+Human operator: Li Botao (`lbotao399-stack`). AI contribution: ChatGPT,
+GPT-6 Astra Pro, coordinating, spectral-research, construction-audit and
+literature-audit agents, with separately attributed reviews.
+Scientific input: `4afe352b91ec4deee2944fc347680fc0d9c4bc6d` (PR 45,
+since merged into the canonical PR 8 branch). This continues the
+construction program in Issue 27; it is not a mass-gap claim.
+
+The [new packet](n1/research/c12_joined_compensators_20261124/README.md)
+resolves the non-idempotent soft-label algebra by an exact auxiliary
+binary partition, with exterior labels summed before coefficient norms.
+It proves complete strong Majorana tree bounds and correlated Gaussian
+connected estimates at every finite collar order under explicit local
+source envelopes. Density derivatives avoid differentiating compact
+hard indicators. Degree-weighted Cauchy radii and the exact Pruefer sum
+control the tree constants. The scalar density normalizers are retained.
+
+The physical joining is still incomplete. Fermionic covariance atoms
+carry their full actual background support; enlarging strong collars
+along these atoms can cost more than their available decay. The exact
+reference Pfaffian ratio, coarse derivatives of the changing normalized
+law and later-depth scalar compensation remain. No conditional lemma
+is promoted to the actual physical output theorem.
+
+Exact finite controls and separately signed AI reviews are in the
+packet. The singular full 12+12-coordinate Majorana control retains its
+zero scalar and nonzero saturated source coefficient. The correlated
+Gaussian controls retain 732 coordinates per complete cell. These
+checks do not prove analytic uniformity or full construction. C12/C13
+remain partial and all milestone scores are unchanged.

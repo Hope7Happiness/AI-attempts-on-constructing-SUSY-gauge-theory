@@ -544,6 +544,59 @@
         "n1/milestones/"
       ],
       "issue_number": 27
+    },
+    {
+      "id": "C12-joined-compensators",
+      "title": "Join strong compact collars under the correlated Gaussian",
+      "milestone": "C12",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Establish exact soft-label algebra and complete strong fermion and correlated Gaussian connected estimates, while retaining the physical reference-density and background-support obligations.",
+      "prerequisites": [
+        "Read Issue 46 and its parent Issue 27; preserve existing ownership and all inherited Wilson--Majorana conventions.",
+        "Use the immutable PR 45 scientific input 4afe352b91ec4deee2944fc347680fc0d9c4bc6d. PR 45 has since merged into the canonical PR 8 branch.",
+        "Retain the complete compact field, all 12 Majorana coordinates per site, 732 gauge coordinates per cell, original sources, normalizers and actual covariance attachments."
+      ],
+      "deliverables": [
+        "Prove the exact binary-label resolution of the non-idempotent soft-weight obstruction and sum unprescribed exterior labels before coefficient norms.",
+        "Prove the all-degree fermionic tree bound for full strong compensators, preserving residual Gram constants, physical source shifts and actual background atoms.",
+        "Prove correlated Gaussian density comparison and connected bounds without differentiating hard indicators; state every local complete source-envelope hypothesis.",
+        "Retain the exact reference Pfaffian ratio and law of total cumulance; identify the additional physical gauge-connected estimates.",
+        "Provide exact finite controls and separately attributed AI reviews, including singular physical scalar moments and marginal-label dependence."
+      ],
+      "acceptance": [
+        "Written analytic estimates carry their full volume, dimension, coupling, radius and source assumptions; exact finite checks are not substituted for uniform proofs.",
+        "No product-reference assumption is made for the actual correlated Gaussian, and no physical Pfaffian or sector weight is divided out.",
+        "Coarse coefficients inside a fixed real-law expectation are distinguished from differentiation of the changing law and from a fine-field supremum.",
+        "Complete source envelopes, intrinsic background support, reference-density stability and later-depth scale accumulation remain explicit until proved."
+      ],
+      "excluded_claims": [
+        "No completion of C12/C13, interacting construction, continuum theorem, mass-gap result or new milestone point.",
+        "AI review is not human refereeing or machine-checked formalization."
+      ],
+      "depends_on": [
+        "stage40-wilson"
+      ],
+      "source_commit": "4afe352b91ec4deee2944fc347680fc0d9c4bc6d",
+      "sources": [
+        {
+          "path": "n1/research/stage40_locality_20261124/compensator/complete_strong_source_bound.md",
+          "ref": "4afe352b91ec4deee2944fc347680fc0d9c4bc6d"
+        },
+        {
+          "path": "n1/research/stage40_locality_20261124/background/analytic_soft_partition.md",
+          "ref": "4afe352b91ec4deee2944fc347680fc0d9c4bc6d"
+        },
+        {
+          "path": "n1/research/stage40_locality_20261124/background/zero_centered_compact_support.md",
+          "ref": "4afe352b91ec4deee2944fc347680fc0d9c4bc6d"
+        }
+      ],
+      "file_scope": [
+        "n1/research/c12_joined_compensators_20261124/"
+      ],
+      "issue_number": 46
     }
   ]
 }
