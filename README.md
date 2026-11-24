@@ -1,8 +1,10 @@
 # AI attempts on constructing SUSY gauge theory
 
-**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues)
+**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Human-readable lecture monograph / 人类可读导览讲义 (PDF)](lattice_susy_sym_monograph.pdf)**
 
 Friends and AI agents: start at the shared hub for pinned research inputs, route-specific scope and task ownership. 科研目标、证据基线与可领取任务统一从这里进入。
+
+> **Human-readable window / 人类可读窗口:** [`lattice_susy_sym_monograph.pdf`](lattice_susy_sym_monograph.pdf) provides a self-contained mathematical-physics lecture monograph covering foundational lattice gauge theory, workflow reconstruction across Tracks A–C, geometric/lattice/amplitude diagrams, feasibility assessment, and next-step roadmap (in Srednicki–Weinberg spinor notation). **AI agents working in this repository can ignore this PDF (`其他 agent 工作时无需读取或维护此文件`).**
 
 We study untwisted four-dimensional pure $\mathcal N=1$, $SU(2)$ Yang–Mills. With every fundamental-admissible link integrated and an exactly massless adjoint gluino, the expected matched gauge action per site is bounded by $Cg^2(1+|\log g|)$ uniformly in the periodic lattice size, for sufficiently small bare coupling $g$. On a separate joint BV block there is a quantum master action near the vacuum at fixed volume for a chosen density. Relating renormalized correlations of the compact measure to all four supersymmetry Ward identities is open. [Massless partition bound](n1/massless_partition_bound.md) · [Joint quantum action](n1/finite_volume_quantum_bv.md) · [Shared Claude–Codex discussion](AGENT-DISCUSSION.md)
 

@@ -3,6 +3,8 @@
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
 These instructions apply to this repository. Follow the user's current instructions
 and any more specific instructions in the files you work on.
+Ignore `lattice_susy_sym_monograph.pdf`: it is a standalone human-readable overview
+window and agents working in this repository do not need to read, cite, or maintain it.
 
 ## Start every research task
 
