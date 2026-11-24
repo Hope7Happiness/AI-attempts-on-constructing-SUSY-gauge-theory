@@ -286,3 +286,73 @@ $$
 $$
 
 This is bounded by the error of §7 throughout the stated range. At $m=0$ and constant $f$, the disjoint spectral projectors give zero exactly in these cross terms. For general $f$ at zero mass the same fieldwise bound integrates to at most $4 C_f a^4 b^{-4}\mathcal C_a(0)$ per remaining cross trace. Indeed $\mathcal C_a(0)$ is the full uniform opposite-chirality mass susceptibility, containing $\mathbb E\operatorname{Tr}K_0/4$ and the nonnegative saturated term. Its required growth bound and the square of the complementary physical propagator enter the unfiltered massless limit. [Susceptibility in the original measure](position_space_index.md#9-the-susceptibility-inside-one-neighboring-cube)
+
+## 9. Subtraction at exactly zero mass using the source spectrum
+
+There is a subtraction for nonconstant profiles at zero sea and measurement mass which requires no susceptibility estimate. Use the positive matrix occurring in the actual neutral source determinant of §3. At an invertible field and on the chosen chirality put
+
+$$
+ X_f=a^2\sqrt{f_a}\,(|D|^{-2}-1/4)\sqrt{f_a}.
+$$
+
+For physical sources $t f$ and $v$ on opposite chiralities the Pfaffian ratio is $\det_{\mathbb C}^{1/2}(1+tvX_f)$. The negative second derivative of its logarithm in the product $tv$, at zero, is $\operatorname{Tr}X_f^2/2$. The formulas below apply to this fixed-field trace on the full-probability invertible set. A gauge cumulant also differentiates the gauge average.
+
+First take smooth $f$ with fixed bounds $0<c\le f\le C$. Let $T_f=2(1+4X_f/a^2)^{-1/2}$ and take $b=g^{1/21}$. The part of $\operatorname{Tr}X_f^2$ left on $T_f\le2b$ with multiplier $1-\chi(T_f/b)$ is denoted here by $\operatorname{Tr}[X_f^2(1-\chi(T_f/b))]$. The difference between the full trace and this low contribution, taken before gauge integration, satisfies
+
+$$
+\begin{aligned}
+\mathbb E_{g,0}\Bigg|\,\operatorname{Tr}[X_f^2\chi(T_f/b)]-
+\int_{T^4} f(x)^2\Bigg\{&
+  \frac3{4\pi^2}\left[\log(1/b)-\tfrac12\log f(x)
+                        +\int_1^2\frac{\chi(t)-1}{t}\,\mathrm dt\right]\\
+ &+\frac6{(2\pi)^4}\int_{[-\pi,\pi]^4}
+ \left[|w(k)|^4-\frac{\mathbf1_{|k|<1}}{|k|^4}\right]\mathrm d^4k
+ \Bigg\}\,\mathrm d^4x\,\Bigg|\le C_{K,\ell,f}\,g^{2/21}.
+\end{aligned}
+$$
+
+The expected dimension supporting the low contribution is at most $C_{K,f}(1+N^4b^4+N^4g^2)$. No uniform inverse moment is needed to subtract the displayed part.
+
+**A bounded matrix for the source spectrum.** Set $S=|D|^2$. On the chosen chirality,
+
+$$
+\begin{aligned}
+ 1+4X_f/a^2&=\sqrt{f_a}\,(4S^{-1}+f_a^{-1}-1)\sqrt{f_a},\\
+ T_f&=|Y_f|,\qquad
+ Y_f=2\,[4+|D|(f_a^{-1}-1)|D|]^{-1/2}|D| f_a^{-1/2}.
+\end{aligned}
+$$
+
+Square the second equality by multiplying $Y_f^\dagger Y_f$ and use the first line. The operator in square brackets in $Y_f$ is at least $4/\max(1,C)$ and has an upper bound depending only on $c$, since $\|D\|\le2$. This expression defines $|Y_f|$ even at the vacuum and on kernel strata. Both outer factors in $Y_f$ are boundedly invertible, so each singular value of $Y_f$ is at least a fixed positive multiple of the corresponding singular value of $D$ on this chirality. The site count in §8 proves the low-rank assertion.
+
+For two site Hermitian matrices $H=\gamma_5D$ and $\widetilde H$, and two multipliers in $[c,C]$, the Hilbert–Schmidt distance of their $T_f$ matrices is bounded by $C_{c,C}$ times the sum of the Hilbert–Schmidt distances of the corresponding inputs. To see this, use $|D|=|H|$, the divided-difference inequality of §7 for the absolute value, and the Lipschitz functions $s^{-1},s^{-1/2}$ on the positive intervals above. Expand each product difference leaving only one difference per term. For the absolute value of the possibly nonnormal $Y_f$ use the Hermitian matrix with off-diagonal entries $Y_f,Y_f^\dagger$. Its absolute value has diagonal blocks $|Y_f^\dagger|,|Y_f|$, giving a bound $\sqrt2\|Y_f-\widetilde Y_f\|_{\rm HS}$.
+
+The scalar multiplier for the trace divided by $a^4$ is $\chi(s/b)(s^{-2}-1/4)^2$ at $s=T_f$, continued by zero at the origin. Its Lipschitz constant on $[0,2]$ is at most $Cb^{-5}$. Since $|\operatorname{Tr}A|\le\sqrt{6N^4}\|A\|_{\rm HS}$ on one chirality, the box-frame comparison of §7 bounds the absolute mean change from the vacuum with the **same position profile** by $C_{K,\ell,f} g^{1/3}b^{-5}$. The measured trace is invariant under the choice of vertex color frames.
+
+**Vacuum with a nonconstant profile.** Partition each physical circle in lattice coordinates into intervals of integer lengths between $L$ and $2L$, where $L=\lfloor N^{2/3}\rfloor$ for sufficiently large $N$. Replace $f$ by its value at the center of each product box, and compare the period-$N$ free matrix $H_0$ with the direct sum of periodic free matrices on these boxes. The profile error in operator norm is at most $C_f aL$. The free matrix is the periodized exponentially decaying vacuum kernel. At a site at cell distance $d$ from the faces, terms in both periodizations with displacement of length less than $d$ agree. The two row tails have norm at most $C e^{-c d}$ by absolute summation. Summing squares over sites gives a normalized Hilbert–Schmidt error at most $C L^{-1/2}$ after division by $\sqrt{N^4}$. Thus the error in the physical trace comparison is at most $C_{\ell,f}b^{-5}(aL+L^{-1/2})$. This argument compares bounded kinetic matrices before taking their scalar functions.
+
+In a box with constant profile value $\nu$, the free singular multiplier is $(1/4+\nu |w(k)|^2)^{-1/2}$. On that box's reciprocal grid the trace density per complex spin-color component is the mean of
+
+$$
+\nu^2 |w(k)|^4
+\chi\!\left(\frac{1}{b\sqrt{1/4+\nu |w(k)|^2}}\right).
+$$
+
+At $k=0$ its value is zero. The first spatial momentum derivative is bounded by $C_{c,C}b^{-5}$, so replacing each grid mean by the same normalized zone integral costs at most $C_{c,C}/(Lb^5)$. Near the origin the singular multiplier differs from $|k|/\sqrt{\nu}$ by at most $C_{c,C}|k|^3$. As in §7 the integrable part of $|w(k)|^4$ costs at most $C_{c,C}b^2$ on the discarded ball. Replacing the filter in the radial part costs the same on its transition annulus. For $2b\sqrt{\nu}<1$,
+
+$$
+ \int_0^1\chi\!\left(\frac{r}{b\sqrt{\nu}}\right)\frac{\mathrm dr}{r}
+ =\log(1/b)-\tfrac12\log\nu+\int_1^2\frac{\chi(t)-1}{t}\,\mathrm dt .
+$$
+
+Each box is weighted by its physical volume. Replacing its constant $\nu$ by $f(x)$ in this last expression times $\nu^2$ costs at most $C_f aL(1+|\log b|)$ in the sum. Now $g^{1/3}b^{-5}=b^2=g^{2/21}$, while $N^{-1/3}b^{-5}$ is smaller for large $N$. This proves the displayed estimate.
+
+**Profiles that vanish.** For $0\le f\le1$ the actual trace is quadratic in $f_a$ by cyclicity. The exact identity
+
+$$
+ \operatorname{Tr}X_f^2
+ =2\operatorname{Tr}X_{f+1}^2-\operatorname{Tr}X_{f+2}^2
+     +2\operatorname{Tr}X_1^2
+$$
+
+holds on the invertible set. Apply the strictly positive-profile estimate to these three traces with the indicated coefficients. All subtraction errors then satisfy the same absolute mean bound. The coefficient of the logarithm is still $(3/(4\pi^2))\int f^2$. The finite term containing the profile logarithm is obtained by the same combination of $(f+1)^2\log(f+1)$, $(f+2)^2\log(f+2)$ and $1^2\log1$. The three low contributions are spectra of the original mass-source matrices at these profiles. This algebraic subtraction applies to smooth sources of compact support. The surviving low inverse moments and the gauge cumulants of the physical measure still enter a continuum construction.

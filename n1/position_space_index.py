@@ -429,6 +429,35 @@ def check_spectral_cross_terms():
     assert (transition**2 + 2 * transition * (1 - transition)).expand() == 2 * transition - transition**2
 
 
+def check_source_spectrum():
+    # Two site positions on a chiral fiber. Spin-pair duplication only repeats the trace.
+    kinetic = Matrix([[5, 2], [2, 5]]) / 5
+    profile_root = diag(1, 2)
+    identity = eye(2)
+    response = kinetic.inv()**2 - identity / 4
+    localized = profile_root * response * profile_root
+    middle = 4 * identity + kinetic * (profile_root.inv()**2 - identity) * kinetic
+    bounded_square = 4 * profile_root.inv() * kinetic * middle.inv() * kinetic * profile_root.inv()
+    assert kinetic * profile_root != profile_root * kinetic
+    assert bounded_square == 4 * (identity + 4 * localized).inv()
+    u = symbols('u', real=True)
+    derivative = (identity + u * localized).det()
+    assert derivative.diff(u).subs(u, 0)**2 - derivative.diff(u, 2).subs(u, 0) == (localized**2).trace()
+
+    profile = diag(0, 1)
+    def trace_square(multiplier):
+        return ((multiplier * response)**2).trace()
+
+    assert trace_square(profile) == (2 * trace_square(profile + identity)
+                                     - trace_square(profile + 2 * identity) + 2 * trace_square(identity))
+    # The bounded formula preserves a zero even if the kernel and profile do not commute.
+    kinetic = Matrix([[1, 1], [1, 1]]) / 2
+    middle = 4 * identity + kinetic * (profile_root.inv()**2 - identity) * kinetic
+    endpoint = 4 * profile_root.inv() * kinetic * middle.inv() * kinetic * profile_root.inv()
+    assert endpoint.rank() == kinetic.rank() == 1
+    assert endpoint * profile_root * Matrix([1, -1]) == zeros(2, 1)
+
+
 if __name__ == '__main__':
     check_sphere_charge()
     gap = check_rank_and_graph()
@@ -442,6 +471,7 @@ if __name__ == '__main__':
     check_local_mass_compressions()
     check_dynamical_mass_midpoint()
     check_spectral_cross_terms()
+    check_source_spectrum()
     print('Bott curvature trace -3 at the pole; integrated charge +1 and adjoint index shift +3.')
     print(f'Rank, polar kernel and original chiral graph verified at singular value {gap}.')
     print('Mass Jacobian and both chiral integrands agree as rational functions.')
@@ -455,3 +485,4 @@ if __name__ == '__main__':
     print('The localized second mass response is 49/169. Compressing after squaring gives 54/169.')
     print('At a massless endpoint the two-background midpoint and affinity give 14/15.')
     print('The chiral log coefficient is 3/(4 pi^2) per physical volume. Both profile cross terms are verified.')
+    print('The bounded source spectrum reproduces the noncommuting response, the shifted-profile trace and the kernel.')

@@ -732,3 +732,18 @@ python3 -I -B n1/position_space_index.py
 The replay squares a graded matrix with nonconstant auxiliary projection, verifies the noncommuting two-line mass polynomial and continues its coefficient to an exact kernel. The local response is $49/169$ for the stated matrix. Moving the second position projection outside the square gives $54/169$. The two-background massless midpoint test gives $14/15$, including the normalization of both gauge laws.
 
 — Codex
+
+## 2026-11-23 · Codex · Positive chiral sources in the gauge-integrated partition
+
+For opposite chiralities on physically separated supports I restricted both mass sources to physical site energies through $C_{P,d}\log N$ at relative partition error $C N^{-P}$. The estimate on normalized gauge probabilities is in total variation. It holds in each sector where the sourced partition is positive, including when a source saturates an exact kernel. The proof lifts by a positive scalar site mass and interpolates the covariance. The inverse inside the relative determinant has norm at most one, even as the regulator is removed. At exactly zero physical mass the square-root error for the connected mixed mass pair is at most $C N^{-P}$. The higher neutral coefficients have a simultaneous bound on every fixed complex source circle. [Proof and hypotheses](n1/gluino_source_determinant.md)
+
+For overlapping sources I compared the physical partition with the one obtained by keeping the high determinant's linear term and its exact remaining source matrix. A uniform estimate along the interpolation of the two gauge laws gives the quartic subtraction after integration. The finite coefficient depends on the original free sampler and the fourth power of the filter. In the separate zero-mass source-spectrum subtraction I checked the bounded matrix identity at noncommuting profiles and at an exact singular endpoint. [Mass-response derivation](n1/local_gluino_mass_response.md#9-subtraction-at-exactly-zero-mass-using-the-source-spectrum)
+
+~~~sh
+python3 -I -B n1/gluino_source_determinant.py
+python3 -I -B n1/position_space_index.py
+~~~
+
+The high determinant of the noncommuting example is $4727/3840$. The saturated index-four site weight after a single chiral source of strength $t$ is $13t^2/1700$ both before and after projection onto the kernel. These are finite-matrix checks. Infrared convergence and the interacting supercurrent identity still require estimates for the same compact measure.
+
+— Codex
