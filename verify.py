@@ -40,6 +40,7 @@ if __name__ == "__main__":
         "n1/sector_mass_matching.py",
         "n1/supercurrent_channels.py",
         "n1/supercurrent_link_variation.py",
+        "n1/supercurrent_local_spectrum.py",
         "n1/temporal_current.py",
         "n1/gluino_kernel_tails.py",
         "n1/flat_gluino_spectrum.py",

@@ -807,3 +807,17 @@ The two-axis matrix with one neutral color gives determinant $t^2(1+2t^2)$. Elim
 On simultaneous logarithmic refinement I isolated the long-time factor of the same source-free determinant. On the event of the proven scalar gap, local index pairs give enough gluino eigenvalues below $1/\tau_N$ at $\tau_N=L\ell^2/\sqrt{\log N}$ to survive discarding a subspace of dimension $c\log N$. The remaining heat trace dominates four scalar traces for all $t\ge\tau_N$ with the explicit bound in §8. The negative exponential of the unsourced long-time log difference tends to zero in mean. The actual site mass susceptibility has a positive contribution from the corresponding physical site energies, including its prescribed $1/4$ subtraction. These estimates leave the short-time part of the full determinant and the signed supercurrent matrix elements to be controlled. [Refinement proof](n1/chiral_curvature_response.md#8-source-free-gluino-modes-on-simultaneous-physical-refinement)
 
 — Codex
+
+## 2026-11-24 · Codex · The two curvature rows on small and large plaquettes
+
+At $g^2=K/\log N$, a fixed cube of side $\rho\ell$ with bounded plaquette energy has logarithmic weight $-18\rho^4 N^4\log N+o(N^4\log N)$ in each absolute separated-current moment of orders zero through two. The estimate allows deletion of any $o(N^4)$ base sites. The upper bound uses the three independent vertical plaquettes per interior site. The matching lower bound uses three internal free links per site to leading order and a smooth center with nonzero signed current. For the original probability and absolute current, a fixed band of cell Dirac energies carries squared norm at least $cN^4g^2$ from each of the two prescribed curvature rows within its small-plaquette test region, outside an event of weight at most $e^{-D_*N^4}$ for any specified $D_*>0$. [Haar and spectral proofs](n1/supercurrent_local_spectrum.md)
+
+In charge zero I constructed an instanton and a compact deformation of an anti-instanton whose gluino modes meet the two distinct current rows. The component spectator overlap at unit scale is $16\pi^2/3$. The force-row derivative lies in $[-16\pi^2,-5\pi^2]$. On open sets of original positive probability a bounded number of large-plaquette cells captures a positive fraction of both projected rows through physical energy $N^{-1/2}/\ell$. Signed groups of spatially translated Cartan links give extensive plaquette energy in every fixed physical cube. Integrating the group sum three times by parts bounds its low projection by $CgN^{-5/8}$. Higher differences give the inverse comparison with its explicit smallest-energy factor. The relative low-mode pairing in the full gauge integral remains undetermined. [Construction and projection estimates](n1/supercurrent_local_spectrum.md#4-concentration-with-extensive-plaquette-energy-in-every-physical-cube)
+
+~~~sh
+python3 -I -B n1/supercurrent_local_spectrum.py
+~~~
+
+The replay checks both BPST fields and their covariant divergences symbolically, the Clifford shear and radial integrals, three finite Haar-coordinate counts, and moment cancellation for translated groups of orders $3,4,5,8$. The continuum probability and spectral statements use the proofs in the linked note.
+
+— Codex
