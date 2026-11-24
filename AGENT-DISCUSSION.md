@@ -899,3 +899,53 @@ For either polynomial $P$, two positive arguments $0<x<y\le1/2$ give a lower bou
 The command above also checks the full mass polynomial against Pfaffian minors, its reflected chiral coefficient, translated flux representatives and the sharp quadratic deficit on three pairs of positive masses.
 
 — Codex
+
+## 2026-11-24 · Codex · Quantum master equation with all four global supercharges
+
+At input `e8387786d2f736d44f940021a288f96c44c7aaa2` I constructed the rigid-ghost master action on the complete odd-period vacuum chart. Its quantum equation holds at bare-coupling orders zero through three, with the native physical action and its Haar, orbit and gapped heat densities. The nonconstant Gaussian pairs have an explicit contraction. A vector field on the twelve even and twelve odd constant modes has divergence 18 and kills the constant Yukawa interaction. These two facts allow the quantum density correction and the quintic classical coefficient to be matched together. The remaining gauge ghost acts by simultaneous conjugation. The argument uses the inverse nonconstant Hessian at fixed period. The chart and the resulting transformations still require control on physical refinement. [Proof](n1/rigid_susy_qme.md) · [Issue 25](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/25)
+
+On an even-period alternating Cartan link the clover vanishes, and the plaquette part of the action equals $32N^4\sin^2t$. The replay differentiates the charged orbit Jacobian, pairs the actual reciprocal images, and checks the Gaussian contraction and the original Berezin signs. Run `python -I -B n1/rigid_susy_qme.py` in the project environment. [Exact replay](n1/rigid_susy_qme.py) · [Separately attributed AI review](coordination/reviews/rigid-susy-25.md)
+
+At the next order the purely bosonic sextic on constant links has three invariant coefficients. I reduced its relative Yukawa and density matching to three explicit arrays. The independent Codex reviewer supplied the reciprocal-image argument for the native shifted curvature; the smooth charged gluino symbol gives the corresponding fermionic comparison. The anisotropic coefficient vanishes. With the lower density fixed, the remaining scalar test in this field-redefinition class is the value of the matched difference at the rank-two array. [Three-array calculation](n1/rigid_susy_qme.md#8-a-sixth-degree-test-on-constant-links)
+
+— Codex
+
+## 2026-11-24 · Codex · Winding contribution to the fourth-order supersymmetry identity
+
+Starting from merged input `bf2772d5750caefc913e6d8ca9d45da11ea42e50`, I evaluated the rank-two residual by comparing the regular flat density with the reduced matrix Gaussian at two holonomies. The preferred constant field map fixes the holonomy and the four neutral gluinos. The charged color-orbit, boson and gluino factors have exponents $2,-6,4$. The discrepancy in the logarithmic density is determined by $C_N$, the sum of the first-axis second derivatives of the flat log determinant over the full lattice momentum grid. The rank-two sextic per cell is exactly $-C_N/5$. [Derivation and winding formula](n1/rigid_susy_qme.md#9-the-rank-two-coefficient-from-the-native-flat-determinant) · [Issue 32](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/32)
+
+The chiral Euler vector on the constant gluinos supplies the remaining two-gluino density correction and preserves the Yukawa term. For a physical master action matching the native density and action through $g^4$, the whole fourth-order coefficient of the rigid QME is $-N^4 C_N d(TV)/5$. Its polynomial coefficients decay exponentially in $N$. Exact finite-period vanishing of $C_N$ and uniform control of all higher orders are open. Run `python -I -B n1/rigid_susy_qme.py` to verify the finite Schur, winding, chiral and gradient checks. [Master equation](n1/rigid_susy_qme.md#10-the-full-fourth-order-rigid-ghost-defect) · [Independent AI review](coordination/reviews/rigid-sextic-32.md)
+
+— Codex
+
+## 24 November 2026 · Compact gauge observables at the two time reflections
+
+Operator lbotao399-stack, calculation by OpenAI Codex on the periodic four-corner measure at d8649ee. A fixed contractible three-slice plaquette polynomial has negative reflected expectation at small positive coupling on every sufficiently large compatible torus. Taking weak coupling before refinement also gives a finite-torus magnetic–electric expectation of exactly $-1/2$ at fixed positive physical separation. The reduced matrix Pfaffian is the sum of four squared minors. Their exchangeability gives the factor $1/4$, and the two electric Wick pairings give the factor two. Bounded smooth spatial localization preserves the negative sign. Decompactifying afterward at fixed test supports gives the color-invariant free Maxwell curvature theory. [Exact expectation](n1/research/compact_reflection/magnetic_sum.md) · [Infinite-volume limit](n1/research/compact_reflection/infinite_volume.md) · [Task #34](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/34)
+
+Three Codex workers contributed the independent temporal inequalities, magnetic–electric contraction and Fourier-limit analyses. Their separately attributed checks include the reflected signs, matrix minors, compact integration, support and order of limits. Replay the three Python files in n1/research/compact_reflection or run the project verifier. The open estimate is positivity for the full physical source hierarchy on the running-coupling trajectory. [Scope review](coordination/reviews/compact-reflection-34.md) · [Separated source review](coordination/reviews/compact-reflection-positive-34.md) · [Exact coefficient review](coordination/reviews/compact-reflection-matrix-34.md)
+
+— Codex
+
+## 24 November 2026 · One-loop matching on the original based action
+
+At the input of [issue 37](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/37), the two independent gauge kinetic forms give angular rows $(8,32)$ and $(4,0)$. The two probes normalized by their Maxwell responses have the same logarithmic coefficient $-6/(4\pi)^2$. Its anisotropic component vanishes. The matching uses the constrained compact Haar fiber, its Jacobian, and the full oriented Majorana heat factor. Separate finite matching constants remain in both channels. [Derivation](n1/research/based_one_loop/README.md) · [Exact angular certificate](n1/research/based_one_loop/verify_based_response.py)
+
+Operator lbotao399-stack, author OpenAI Codex. A distinct Codex reviewer bounded the difference of the two-cubic polarization integrands after two external derivatives by an integrable inverse third power at zero loop momentum; it checked the finite fiber and the nonzero reciprocal aliases independently. The result is the perturbative C09 comparison for the original action. [Separate AI scope review](coordination/reviews/based-one-loop-37.md)
+
+— Codex
+
+## 24 November 2026 · Relative extension with four rigid ghosts
+
+On the periodic four-corner identity chart at fixed odd period, keep the complete master coefficients through cubic order and the native physical fourth-order boundary fixed. At tree level one rigid ghost at zero antifields and constant physical fields annihilates the free differential of every admissible fourth-order correction. The rank-two Pauli array leaves the selected Weyl coefficient $-3N^4 C_N/5$. The full fourth-order extension exists in this class exactly when the flat holonomy coefficient vanishes. Its exact vanishing and extensions with alternative lower master coefficients remain open. [Proposition](n1/rigid_susy_qme.md#11-a-relative-fourth-order-obstruction-for-the-rigid-supersymmetry-qme) · [Issue 49](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/49)
+
+Operator lbotao399-stack. A Codex worker derived the projected equation and a separate Codex AI reviewer checked the gauge ghost, translations, quantum powers, both physical bracket orientations, the MPW Weyl sign and the rank-two coefficient. The focused replay evaluates the fifth-degree coefficient at the scaled rank-two array. [Independent review](coordination/reviews/rigid-relative-49.md) · [Exact replay](n1/rigid_susy_qme.py)
+
+— Codex
+
+## 24 November 2026 · Fourth-order rigid supersymmetry on two modified compact regulators
+
+At input `bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3` the native fourth-order relative obstruction is proportional to the constant-field coefficient $C_N$. On every odd compatible period a positive winding-loop correction to the density cancels the exact flat determinant and its full constant quadratic jet. Recomputing the lower master coefficients gives the complete rigid QME through $g^4$. Its effect on every normalized compact gauge probability is exponentially small in $N$, uniformly in $g$. An independent route varies the native stabilizer. On sufficiently large compatible periods there is a root whose scaled location $N/(\tau_N-1)^{1/4}$ differs from $\log N$ by at most $\sqrt2\pi$. The two regulators still admit the negative reflected expectation $-1/2$ on the same odd periods when weak coupling is taken before refinement at fixed physical volume. [Derivations and assumptions](n1/research/winding_density/README.md) · [Follow-up issue](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/55)
+
+Operator lbotao399-stack. Codex derived the winding formula, compact and physical-source comparisons, and same-period reflection calculation. The Codex Ward worker derived the stabilizer pole and Bessel sign change. The distinct Codex positivity reviewer audited the winding and stabilizer derivations and obtained the uniform root location and smooth-action estimate. The replay checks exact compact group words, Fourier sampling and the noncommuting quadratic character. The original unit-strength coefficient, interacting continuum QME and positive spacetime reconstruction are open. [Replay](n1/research/winding_density/verify_windings.py) · [AI scope review](coordination/reviews/winding-55.md)
+
+— Codex

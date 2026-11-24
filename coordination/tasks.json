@@ -488,6 +488,235 @@
         "coordination/reviews/"
       ],
       "issue_number": 20
+    },
+    {
+      "id": "E06-corners-rigid-qme",
+      "title": "The four global supersymmetry ghosts in the physical lattice master action",
+      "milestone": "E06",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Construct the rigid quantum master action for the native free Hessians on the complete odd-period lattice and continue its interacting coefficients with the physical compact density.",
+      "prerequisites": [
+        "Use the four-corner SU(2) action, periodic massless site gluino, trivial background flux, and the original Haar and heat factors.",
+        "Use both commuting Weyl ghosts, the odd translation ghost and the auxiliary-eliminated MPW antifield contact."
+      ],
+      "deliverables": [
+        "Eliminate the nonconstant gauge pairs and prove the Gaussian rigid quantum equation on every retained mode.",
+        "Determine the interacting coefficients supported by a proof for the native physical boundary, the compact clover defect, and the domain of a covariant logarithm of one-site transport."
+      ],
+      "acceptance": [
+        "Keep the four rigid generators, their mixed translation coefficient, the constant conjugation pair and the prescribed physical normalization.",
+        "Give a replay and a separately attributed review of the constant-mode comparison, changes of density and compact-link test."
+      ],
+      "excluded_claims": [
+        "Cutoff-uniform locality, integration over all compact gauge fields and renormalized physical source Ward identities require additional estimates."
+      ],
+      "depends_on": [],
+      "source_commit": "e8387786d2f736d44f940021a288f96c44c7aaa2",
+      "sources": [
+        {"path": "n1/joint_bv.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
+        {"path": "n1/quartic_compatibility.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"},
+        {"path": "n1/fermion_refinement.md", "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"}
+      ],
+      "file_scope": [
+        "n1/rigid_susy_qme.md",
+        "n1/rigid_susy_qme.py",
+        "coordination/reviews/"
+      ],
+      "issue_number": 25
+    },
+    {
+      "id": "E06-corners-sextic-density",
+      "title": "Evaluate the rank-two rigid supersymmetry coefficient with its physical density",
+      "milestone": "E06",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Determine the remaining rank-two constant sextic using the native flat holonomy product and trace its effect through the next rigid master equation.",
+      "prerequisites": [
+        "Use the odd-period zero-flux vacuum chart, the smooth massless site average, the two physical chiral insertions saturating the neutral spinors and the original four-corner action."
+      ],
+      "deliverables": [
+        "Choose a constant field map that matches the sixth-degree bosonic tree and the preceding gluino coupling.",
+        "Evaluate the physical rank-two coefficient, prove its range of cutoff control and identify the corresponding rigid-ghost coefficient."
+      ],
+      "acceptance": [
+        "Keep the orbit and heat determinants, all reciprocal images, and the correct charged and neutral multiplicities.",
+        "Obtain a separate scope review of the Schur calculation, normal density, period powers and contribution to the physical master equation."
+      ],
+      "excluded_claims": [
+        "A bound on one coupling coefficient does not establish summability or convergence of physical correlations."
+      ],
+      "depends_on": ["E06-corners-rigid-qme"],
+      "source_commit": "bf2772d5750caefc913e6d8ca9d45da11ea42e50",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"},
+        {"path": "n1/flat_mass_correlation.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"}
+      ],
+      "file_scope": [
+        "n1/rigid_susy_qme.md",
+        "n1/rigid_susy_qme.py",
+        "coordination/reviews/"
+      ],
+      "issue_number": 32
+    },
+    {
+      "id": "B02-corners-compact-reflection",
+      "title": "Test the two time reflections with compact gauge observables",
+      "milestone": "B02",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Evaluate both reflection forms of the normalized periodic massless measure using a bounded local observable.",
+      "prerequisites": ["Use the native unit stabilizer, zero external flux and the full massless heat weight."],
+      "deliverables": ["A gauge-invariant positive-half test with the signs derived from the compact integral.", "Determine the spatial support and order of the weak-coupling and volume limits."],
+      "acceptance": ["Check both signs independently, with an explicit finite-period calculation and the uniformity domain."],
+      "excluded_claims": ["The physical running-coupling reflection estimate is a separate proof obligation."],
+      "depends_on": [],
+      "source_commit": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5",
+      "sources": [
+        {"path": "n1/weak_coupling_measure.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"},
+        {"path": "n1/research/continuum_20261123/native_free_covariance_audit.md", "ref": "7dd2f9a1126e1532cb0ecde08b77e271f8076fa1"}
+      ],
+      "file_scope": ["n1/research/compact_reflection/", "coordination/reviews/"],
+      "issue_number": 34
+    },
+    {
+      "id": "C09-original-based-one-loop",
+      "title": "Match the two angular gauge coefficients of the original compact action",
+      "milestone": "C09", "route": "native_original", "priority": 2, "entry_level": false,
+      "summary": "Project the original compact-regulator background polarization onto the two independent kinetic tensors and evaluate the logarithm in each.",
+      "prerequisites": ["Use the physical heat subtraction and the background-covariant infrared prescription of the pinned compact one-loop proof."],
+      "deliverables": ["Compute the original-route logarithms, relevant and marginal channel inventory, and compact-fiber matching."],
+      "acceptance": ["Independently verify the angular Ward basis, lattice power counting, absence of spurious poles and the constrained fiber bridge."],
+      "excluded_claims": ["The one-loop matching does not control the nonperturbative trajectory or assign a value to either finite matching constant."],
+      "depends_on": [],
+      "source_commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
+      "sources": [
+        {"path": "n1/research/stage30_20261124/perturbative/compact_one_loop.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"},
+        {"path": "n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md", "ref": "d933ca66b78e6840c08e2a54b2b129a1c92a1389"}
+      ],
+      "file_scope": ["n1/research/based_one_loop/", "coordination/reviews/"],
+      "issue_number": 37
+    },
+    {
+      "id": "E06-corners-relative-obstruction",
+      "title": "Determine the relative fourth-order obstruction for the rigid ghosts",
+      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
+      "summary": "Identify the invariant one-rigid-ghost projection when the complete lower master action is fixed.",
+      "prerequisites": ["Use the native odd-period vacuum chart, the original physical boundary and nonnegative quantum powers."],
+      "deliverables": ["Test arbitrary fourth-order antifield corrections and derive a necessary and sufficient criterion at fixed lower orders."],
+      "acceptance": ["Check the free physical equations, the residual and translation ghosts, and the rank-two Weyl coefficient."],
+      "excluded_claims": ["The determinant coefficient may vanish; changing lower antifield coefficients is a different extension problem."],
+      "depends_on": ["E06-corners-sextic-density"],
+      "source_commit": "f614c19aa8f0f8ce9a736af55cea694f46f2d597",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"}
+      ],
+      "file_scope": ["n1/rigid_susy_qme.md", "n1/rigid_susy_qme.py", "coordination/reviews/"],
+      "issue_number": 49
+    },
+    {
+      "id": "E06-corners-winding",
+      "title": "Cancel the fourth-order rigid supersymmetry obstruction on modified compact regulators",
+      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
+      "summary": "Continue the native obstruction calculation by varying the compact log density or the positive plaquette stabilizer.",
+      "prerequisites": ["Keep the periodic massless adjoint gluino, zero external flux and the native identity-chart conventions for the rigid ghosts."],
+      "deliverables": ["Determine the winding correction on flat and noncommuting links, the nonconstant density flow, and a cutoff-uniform compact comparison."],
+      "acceptance": ["Verify the exact fourth-order equation for the modified regulator, including all global ghosts, and distinguish its reflection properties and continuum scope."],
+      "excluded_claims": ["The native fixed-density coefficient, higher master coefficients and interacting continuum reconstruction have separate proof obligations."],
+      "depends_on": ["E06-corners-relative-obstruction"],
+      "source_commit": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"},
+        {"path": "n1/flat_mass_correlation.md", "ref": "bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3"}
+      ],
+      "file_scope": ["n1/research/winding_density/", "n1/rigid_susy_qme.md", "coordination/reviews/"],
+      "issue_number": 55
+    },
+    {
+      "id": "stage40-wilson",
+      "title": "Actual compact averaged block, full quartic and complete coefficient extraction",
+      "milestone": "C12",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "The reviewed Wilson–Majorana target of 40/100 has been achieved under the unchanged C07, C12 and C13 criteria: complete compact quartic, complete-source compact complement with admitted-input scale accumulation, and full finite-cutoff coefficient extraction. Preserve the full compact gauge and Majorana/source problem. Actual output-to-next-input closure, critical tuning and continuum reconstruction remain separate obligations. Live ownership and task status remain solely on Issue 27.",
+      "prerequisites": [
+        "Read current main coordination instructions and Issue 27; the live assignee is the human owner. Preserve the separate existing task records for C07 and C12.",
+        "Use current input 3a1ef24ce9aa14136449c3935b159c9be1332f9c, preserving its native-original C09 point and totals 25/26/36. The historical 35-point start remains recorded in Issue 27 and earlier proof 724a2c5c7779f23ca1ae4438220ff155008e53eb. Read concurrent PRs 52, 54 and 57 before claiming novelty or transferring their hypotheses.",
+        "Retain all 244 nonforest links, 80 forest Haar variables per cell, the full Majorana field and every original source/contact factor. Distinguish lifted and physical Pfaffian laws."
+      ],
+      "deliverables": [
+        "Prove compact coercivity and complete source-weighted bounds for the actual 81-path averaged normalized kernel; specify exact remaining connected estimates.",
+        "Calculate the full quartic under that law, including all 495 finite-torus coefficients, complete physical-source identities and an independently different exact replay.",
+        "Fix the actual forest transformation and a complete coefficient extraction scheme; retain all scalar and higher-fermion terms.",
+        "Provide separate AI scope reviews, explicit obstructions, frozen-map accounting and blob-pinned evidence. The stage40 name denotes a target, not a score.",
+        "Construct actual compact changes with full Haar Jacobians and genuine coefficient support; prove complete connected source estimates and changing normalized-reference bounds, retaining explicit scalar compensation and later-family gates."
+      ],
+      "acceptance": [
+        "Every finite certificate states its full field count and checks only its declared finite identities; volume/scale claims have separate written arguments.",
+        "The compact proof applies to the actual 244-link normalized averaged law, including zero arithmetic path means, rough exteriors and the complete fine Pfaffian.",
+        "Quartic agreement includes every alternating coefficient and independent exact residuals; the finite-volume limit is distinguished from the finite-coupling rooted estimate.",
+        "Extraction uses the actual retained-field transformation and complete marked norm; no microscopic symmetry or connected compact norm is assumed without proof.",
+        "Scientific milestone credit requires every original acceptance clause and a separately attributed review. Partial results and bounded task completion earn zero points."
+      ],
+      "excluded_claims": [
+        "No automatic 40-point score, uniform finite-coupling clustering, interacting output induction, critical trajectory, continuum hierarchy or supercharge algebra.",
+        "No cross-route credit for preserved concurrent native research. Internal AI review is not external human refereeing."
+      ],
+      "depends_on": [],
+      "source_commit": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "sources": [
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6"
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
+          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
+          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/compact/loop_reference_realization.md",
+          "ref": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "3a1ef24ce9aa14136449c3935b159c9be1332f9c"
+        },
+        {
+          "path": "n1/research/stage40_joining_20261124/README.md",
+          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+        },
+        {
+          "path": "n1/research/stage40_joining_20261124/score_audit.md",
+          "ref": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b"
+        },
+        {
+          "path": "n1/research/stage40_connected_20261124/README.md",
+          "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        },
+        {
+          "path": "n1/milestones/connected40_ledger_review.md",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage40_20261124/",
+        "n1/milestones/",
+        "n1/research/stage40_joining_20261124/",
+        "n1/research/stage40_connected_20261124/"
+      ],
+      "issue_number": 27
     }
   ]
 }

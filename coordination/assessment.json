@@ -4,18 +4,18 @@
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
-    "native_original": 24,
+    "native_original": 25,
     "native_corners": 26,
-    "wilson_majorana": 32
+    "wilson_majorana": 40
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0
   },
-  "headline_score": 32,
+  "headline_score": 40,
   "main_only_headline_score": 21,
-  "cross_route_coverage": 32,
+  "cross_route_coverage": 40,
   "main_only_cross_route_coverage": 21,
   "categories": [
     {
@@ -37,7 +37,7 @@
       "scores": {
         "native_original": 1,
         "native_corners": 1,
-        "wilson_majorana": 7
+        "wilson_majorana": 8
       }
     },
     {
@@ -46,9 +46,9 @@
       "count": 18,
       "budget": 25,
       "scores": {
-        "native_original": 8,
+        "native_original": 9,
         "native_corners": 9,
-        "wilson_majorana": 9
+        "wilson_majorana": 16
       }
     },
     {
@@ -88,9 +88,9 @@
   "status_counts": {
     "native_original": {
       "blocked": 0,
-      "complete": 23,
+      "complete": 24,
       "open": 30,
-      "partial": 22
+      "partial": 21
     },
     "native_corners": {
       "blocked": 0,
@@ -100,9 +100,9 @@
     },
     "wilson_majorana": {
       "blocked": 0,
-      "complete": 31,
-      "open": 33,
-      "partial": 11
+      "complete": 36,
+      "open": 31,
+      "partial": 8
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred."

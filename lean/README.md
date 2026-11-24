@@ -30,3 +30,38 @@ lean WardTruncation.lean
 ```
 
 The toolchain is Lean 4.19.0 (commit `6caaee842e94`), with no Mathlib dependency. The file was checked with the pinned compiler. The three audited theorems, `corrected_sum`, `corrected_output_identity`, and `centered_error_bound`, report only `propext` and `Quot.sound`. The file also checks examples that distinguish compensated from naive truncation and show the factor two can be attained.
+
+## Winding-density reweighting
+
+[`WindingReweighting.lean`](WindingReweighting.lean) checks the finite weighted
+variance chord, the denominator-free squared likelihood-ratio bound, and an exact
+two-point equality case, over integer weights and samples. This is a second
+finite-cutoff pilot. It does not formalize the compact gauge probability, the
+expected-value transfer on that probability, or the winding-density construction.
+
+For the [four-corner winding comparison at input `31d8da9`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31d8da93fc60404b9d335795097b7e55df925c7a/n1/research/winding_density/README.md),
+let `mu` be the normalized native gauge probability and let `nu` have
+density `Phi / m` relative to `mu`, where `m = E_mu[Phi]`. Let `u > 0`
+and `v >= u` be pointwise lower and upper bounds on `Phi`. Integrating
+`(Phi - u)(v - Phi) >= 0` bounds the variance by `(v - m)(m - u)`.
+The identity
+`(v - u)^2 m^2 - 4uv(v - m)(m - u) = ((u + v)m - 2uv)^2`
+then gives a bound of `(v - u) / (2 sqrt(uv))` on
+`||Phi / m - 1||_2`. Centering any `F` in native `L^2` and applying
+Cauchy–Schwarz yields
+`|E_nu[F] - E_mu[F]| <= sinh(D_N / 2) SD_mu(F)`,
+using `v/u <= exp(D_N)` from the source. The constant is sharp over two-point
+laws: take the mass of `v` to be `u/(u+v)` and take `F` proportional to
+the centered likelihood ratio. The Lean example uses endpoints 1 and 4.
+
+The transfer is uniform in bare coupling for a fixed bound on the native
+standard deviation. On any chosen sequence of probes the error tends to zero
+if `sinh(D_N / 2) SD_mu(F_N)` tends to zero. In particular, polynomial growth
+in the native standard deviation is enough for the exponential `D_N` in the
+source. No bound on a particular probe or on a fermion-saturated insertion
+measure is inferred here. This estimate neither settles reflection positivity
+on the interacting trajectory nor changes any milestone score.
+
+Run `lean WindingReweighting.lean` from this directory with the same toolchain.
+The chord, gap identity and finite bound report only `propext` and `Quot.sound`;
+the two-point equality example reports no axioms.
