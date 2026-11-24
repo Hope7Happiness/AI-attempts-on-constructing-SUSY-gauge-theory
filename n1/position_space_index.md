@@ -25,7 +25,7 @@ The inequality holds before the gauge integration. At exactly zero measurement m
 
 Choose a smooth Hermitian rank-two projection $p(x)$ on an auxiliary $\mathbb C^4$, constant outside the ball. To specify its charge, map the ball of radius $R$ to the unit four-sphere in $\mathbb R^5$ by $(r,\omega)\mapsto(\sin F(r)\,\omega,\cos F(r))$ in centered polar coordinates. Take $F$ increasing from zero to $\pi$, linear through the origin and constant $\pi$ on an outer collar. Extend by its south-pole value. The map, written $n$, has degree $+1$ in the outward orientation since a regular value near the north pole has one positive preimage.
 
-On the auxiliary copy take the four Hermitian Euclidean Clifford matrices and their oriented product as the fifth. Write $\gamma(n)$ for their Clifford contraction with the sphere vector and set $p=(1-\gamma(n))/2$. The projected connection on its image is $p\,\mathrm d$ and its squared curvature has trace $\operatorname{tr} p(\mathrm dp)^4$, with wedge products understood. At the north pole on the four oriented unit tangent vectors this trace is $-(4!)/8=-3$: each derivative contributes $-\gamma_\mu/2$ and the trace of $p\gamma_5$ is $-2$. Rotation covariance gives $-3$ times the sphere volume form. The degree-two trace $\operatorname{tr}p(\mathrm dp)^2$ vanishes by the Clifford trace. Thus
+On the auxiliary copy take the four Hermitian Euclidean Clifford matrices and their oriented product as the fifth. Write $\gamma(n)$ for their Clifford contraction with the sphere vector and set $p=(1-\gamma(n))/2$. The projected connection on its image is $p\,\mathrm d$ and its squared curvature has trace $\operatorname{tr} p(\mathrm dp)^4$, with wedge products understood. At the north pole on the four oriented unit tangent vectors this trace is $-(4!)/8=-3$ because each derivative contributes $-\gamma_\mu/2$ and the trace of $p\gamma_5$ is $-2$. Rotation covariance gives $-3$ times the sphere volume form. The degree-two trace $\operatorname{tr}p(\mathrm dp)^2$ vanishes by the Clifford trace. Thus
 
 $$
 -\frac1{8\pi^2}\int_{T^4}\operatorname{tr}p(\mathrm dp)^4
@@ -48,7 +48,7 @@ $$
 \|L'-L\|\le17a\|\mathrm dp\|_\infty .
 $$
 
-For the second inequality integrate the transport equation along a sampling segment; $[p,\mathrm dp]$ on a unit vector has the same norm as $\mathrm dp$ on that vector by its off-diagonal form relative to $p$. The scalar averaging weights have row and column integrals one. Both samplers are contractions. Hence for $17Ma\|\mathrm dp\|_\infty\le1/2$ the primed inverse has norm at most $2M$. In $D=2-4BL^{-1}B^\dagger$, replacing the inverse costs at most $136M^2a\|\mathrm dp\|_\infty$ and replacing the two samplers against the original inverse costs at most $26Ma\|\mathrm dp\|_\infty$. Set
+The second inequality follows by integrating the transport equation along a sampling segment. In its generator, $[p,\mathrm dp]$ on a unit vector has the same norm as $\mathrm dp$ on that vector by its off-diagonal form relative to $p$. The scalar averaging weights have row and column integrals one. Both samplers are contractions. Hence for $17Ma\|\mathrm dp\|_\infty\le1/2$ the primed inverse has norm at most $2M$. In $D=2-4BL^{-1}B^\dagger$, replacing the inverse costs at most $136M^2a\|\mathrm dp\|_\infty$ and replacing the two samplers against the original inverse costs at most $26Ma\|\mathrm dp\|_\infty$. Set
 
 $$
 \Lambda=16(136M^2+26M)\|\mathrm dp\|_\infty,\qquad b=a\Lambda .
@@ -151,7 +151,7 @@ $$
  =\frac{768}{\Lambda^2}\left(1-\frac{b^2}{1024}\right)^2.}
 $$
 
-The true zero-mass connected two-site correlation has this same lower bound after weighting and summing. Its single means vanish by the chiral selection rule. At a balanced $(2,2)$ kernel the saturated Majorana coefficient adds a nonnegative product of Gram forms; all other kernel contributions to the mixed coefficient vanish. The weight $\operatorname{tr}[(p_i-p_j)^2]$ is zero for $i=j$ and bounded by $4\|\mathrm dp\|_\infty^2\operatorname{dist}(ai,aj)^2$. Thus sites at shrinking positive distances can contribute to this last inequality. [Positive saturated coefficient](chiral_pair.md#6-a-cutoff-independent-lower-bound-for-opposite-chiralities)
+The true zero-mass connected two-site correlation has this same lower bound after weighting and summing. Its single means vanish by the chiral selection rule. At a balanced $(2,2)$ kernel the saturated Majorana coefficient adds a nonnegative product of Gram forms. This exhausts the contributing kernels for the mixed coefficient. The weight $\operatorname{tr}[(p_i-p_j)^2]$ is zero for $i=j$ and bounded by $4\|\mathrm dp\|_\infty^2\operatorname{dist}(ai,aj)^2$. Thus sites at shrinking positive distances can contribute to this last inequality. [Positive saturated coefficient](chiral_pair.md#6-a-cutoff-independent-lower-bound-for-opposite-chiralities)
 
 At a separated pair there is no entrywise monotonicity in $t$. For instance, take the positive-from-negative block of a skew chiral $G$ to be the real matrix with rows $(1,0),(1,1)$, with its negative transpose in the opposite block and identity on a paired spin copy. Then $D=(1/2+G)^{-1}$ satisfies Ginsparg–Wilson. The upper-right site entry in that chiral block of $G_t$ is $-t^2/(1+3t^2+t^4)$, including zero at $t=0$. This finite-matrix test isolates why the separated mass average alone gives no lower bound at the massless endpoint. [Exact calculation](position_space_index.py)
 
@@ -195,9 +195,9 @@ $$
 \mathbb E n_+(t)\le C_K(1+N^4t^4+N^4g^2).
 $$
 
-For the passage from continuum to site counting use $G=B\not D_f^{-1}B^\dagger$ with its two contracting chiral sampling maps. Each positive-chiral site singular value $\le t$ requires a continuum singular value $\le t/\sqrt{1-t^2/4}\le2t$. The covariant heat count adds $C\|F^-\|_2^2$ to the bound $C(1+N^4t^4)$, where $F^-$ is the anti-self-dual part of the original reconstructed curvature. This follows by integrating the four-dimensional diagonal bound $Cu^{-2}$ from $u=1/(4W)$ to infinity against $W=\|E_+\|+4t^2+2N^{-2}$; $E_+$ is the spin-curvature term on positive chirality. The integral is bounded by $4C\int W^2$, and $\|E_+\|\le C|F^-|$. Plaquette coercivity gives $\|F^-\|_2^2\le CS_g$. For the original massless probability, $\mathbb E e^{S_g/(2g^2)}=Z_0(\sqrt{2}g)/Z_0(g)$ and the partition comparison gives $\mathbb E S_g/(2g^2)\le CN^4+72|\log g|+60\log N$. These bounds give the stated count with its undivided term $C_K N^4g^2$. [Chiral spectral counting](chiral_spectral_count.md) · [Contraction onto original sites](rooted_gluino_spectral_weight.md#3-spectral-fraction-and-error-in-the-massless-two-point-function) · [Massless partition comparison](sector_normalization.md#5-the-remaining-relative-normalization)
+For the passage from continuum to site counting use $G=B\not D_f^{-1}B^\dagger$ with its two contracting chiral sampling maps. Each positive-chiral site singular value $\le t$ requires a continuum singular value $\le t/\sqrt{1-t^2/4}\le2t$. The covariant heat count adds $C\|F^-\|_2^2$ to the bound $C(1+N^4t^4)$, where $F^-$ is the anti-self-dual part of the original reconstructed curvature. This follows by integrating the four-dimensional diagonal bound $Cu^{-2}$ from $u=1/(4W)$ to infinity against $W=\|E_+\|+4t^2+2N^{-2}$, where $E_+$ is the spin-curvature term on positive chirality. The integral is bounded by $4C\int W^2$, and $\|E_+\|\le C|F^-|$. Plaquette coercivity gives $\|F^-\|_2^2\le CS_g$. For the original massless probability, $\mathbb E e^{S_g/(2g^2)}=Z_0(\sqrt{2}g)/Z_0(g)$ and the partition comparison gives $\mathbb E S_g/(2g^2)\le CN^4+72|\log g|+60\log N$. These bounds give the stated count with its undivided term $C_K N^4g^2$. [Chiral spectral counting](chiral_spectral_count.md) · [Contraction onto original sites](rooted_gluino_spectral_weight.md#3-spectral-fraction-and-error-in-the-massless-two-point-function) · [Massless partition comparison](sector_normalization.md#5-the-remaining-relative-normalization)
 
-Use $h=\ell/\lceil\ell/(\xi R)\rceil$ with a fixed $\xi>0$ sufficiently small for the grid condition. Set $t=54ah\|\mathrm dp\|_\infty\Lambda$. Since $t\le54(R\|\mathrm dp\|_\infty)(R\Lambda)\xi a/R$, one can choose $\xi$ so $C_K N^4t^4\le k/4$. Taking $R/a$ larger than a fixed constant enforces $t\le1$ and $b\le1/4$. Taking $R/a\le c\,g^{-1/2}$ for a sufficiently small fixed $c>0$ gives $C_K N^4g^2\le k/4$. Over this range $R/\ell\to0$ uniformly; thus $C_K\le k/4$ for all sufficiently large $N$. The first boxed bound gives $\mathbb E S_a(h)\ge k/(12\Lambda^2)$. Since $h\ge\xi R/2$, set $R=2ar/\xi$ and use positivity. This proves the asserted estimate for every $r$ in the stated interval. The sharper free short-distance coefficient in its previously derived range uses a different estimate. [Unfiltered free-coefficient bound](site_mass_contact.md#5-a-lower-bound-outside-a-shrinking-physical-ball-for-the-full-correlation)
+Use $h=\ell/\lceil\ell/(\xi R)\rceil$ with a fixed $\xi>0$ sufficiently small for the grid condition. Set $t=54ah\|\mathrm dp\|_\infty\Lambda$. Since $t\le54(R\|\mathrm dp\|_\infty)(R\Lambda)\xi a/R$, one can choose $\xi$ so $C_K N^4t^4\le k/4$. Taking $R/a$ larger than a fixed constant enforces $t\le1$ and $b\le1/4$. Taking $R/a\le c\,g^{-1/2}$ for a sufficiently small fixed $c>0$ gives $C_K N^4g^2\le k/4$. The uniform convergence $R/\ell\to0$ over this range yields $C_K\le k/4$ for all sufficiently large $N$. The first boxed bound gives $\mathbb E S_a(h)\ge k/(12\Lambda^2)$. Since $h\ge\xi R/2$, set $R=2ar/\xi$ and use positivity. This proves the asserted estimate for every $r$ in the stated interval. The sharper free short-distance coefficient in its previously derived range uses a different estimate. [Unfiltered free-coefficient bound](site_mass_contact.md#5-a-lower-bound-outside-a-shrinking-physical-ball-for-the-full-correlation)
 
 **Fixed physical distance.** If $\mathcal C_a(h/a)\to0$ for every fixed $h>0$ on a refinement, then for each fixed quartet number $j\ge1$ and each physical energy $\eta>0$,
 
@@ -206,3 +206,96 @@ $$
 $$
 
 Here $s_j$ is the $j$th original site singular value counted once per Majorana quartet below two, taking value two if fewer than $j$ such quartets occur. Choose $2j$ disjoint balls with $6R$ spacing by first taking $R$ fixed and sufficiently small. Choose a fixed grid side $h$ with $54h\|\mathrm dp\|_\infty\Lambda<\eta$. Since $\mathbb E S_a(h)\to0$, Markov's inequality gives $3\Lambda^2 S_a(h)<1$ with probability tending to one. The integer $n_+(54ah\|\mathrm dp\|_\infty\Lambda)$ is at least $2j$ on this event. Each original quartet contributes two complex positive-chirality site modes, which proves the implication. The upper bound presently available for the expected count at fixed physical energy contains $C_KN^4g^2$.
+
+## 6. A divergent difference at two fixed physical momenta
+
+At the original normalization write $w_{ij}=\langle O_{-,a}(\mathbf1_i)O_{+,a}(\mathbf1_j)\rangle^{\rm conn}_{g,0}\ge0$ for the full mixed site mass coefficient, including saturated kernels. For integer $j'$ let $\Delta_N(j')$ be the zero-momentum coefficient minus the real coefficient at physical Fourier momentum $2\pi j'/\ell$ along a coordinate axis, averaged over the four axes. Equivalently, in the orthonormal torus coordinates, with $z=ai-aj$ represented by shortest coordinate displacements,
+
+$$
+\Delta_N(j')=\frac14
+\sum_{\substack{\mu=1,\ldots,4\\\mathrm{coordinate\ axes}}}
+\sum_{\substack{i,j\\\mathrm{ordered\ site\ pairs}}}
+\big[1-\cos(2\pi j' z^\mu/\ell)\big]w_{ij}.
+$$
+
+The axis averages agree with the individual axis values by the proper even permutations of the positive axes. A source term supported on $i=j$ cancels identically. Along the same logarithmic bare trajectory the original unfiltered law satisfies
+
+$$
+\boxed{\displaystyle
+\liminf_{N\to\infty}\frac{\Delta_N(1)}{\ell^2\log\log N}
+\ \ge\ \frac1{24}+\frac{7\pi^2}{36}\,c'_K,}
+$$
+
+where $c'_K>0$ is the massless lower-bound constant in §5. In particular, after any position-diagonal subtraction the two fixed Fourier coefficients cannot both converge to finite values at this normalization.
+
+**Proof.** Put $\rho=a c_Kg^{-1/2}$, the upper physical radius in §5. Let $F(z)$ be the sum over the four axes of $1-\cos(2\pi z^\mu/\ell)$. For $|z|\le2\rho$ the fourth-order Taylor bound for cosine gives the first factor below. For $|z|>2\rho$, the inequality $1-\cos x\ge2x^2/\pi^2$ on $[-\pi,\pi]$ gives $F(z)\ge 8|z|^2/\ell^2$. Therefore for all sufficiently large $N$,
+
+$$
+F(z)\ge\frac{2\pi^2}{\ell^2}
+\left(1-\frac{4\pi^2\rho^2}{3\ell^2}\right)\min(|z|^2,\rho^2),
+\qquad
+\sum_{\substack{i,j\\\mathrm{ordered\ site\ pairs}}}
+\min(|z|^2,\rho^2)w_{ij}
+=\int_0^\rho 2s\,\mathcal C_a(s/a)\,\mathrm ds .
+$$
+
+On $r_0\le r\le g^{-1/9}$ the earlier unfiltered estimate bounds $(ar)^2\mathcal C_a(r)/\ell^4$ below by $3/(4\pi^2)-C_K[\log(2r)/r^2+rg^{1/9}]$, increasing the fixed $r_0$ if needed. Its error integrated against $\mathrm dr/r$ is bounded independently of $N$. On $g^{-1/9}\le r\le c_Kg^{-1/2}$ use $c'_K$ from §5. After the factor $1/4$ for the axis average, the lower bound on $\Delta_N(1)/\ell^2$ is at least
+
+$$
+\pi^2\left(1-\frac{4\pi^2\rho^2}{3\ell^2}\right)
+\left[\frac{3}{4\pi^2}\log(g^{-1/9})
+  +c'_K\log\big(c_Kg^{-1/2}/g^{-1/9}\big)-C_K\right].
+$$
+
+Now $\rho/\ell\to0$ and $\log(1/g)=(\log\log N-\log K)/2$. This proves the liminf. The layer integral still includes $\rho^2$ times the mass beyond $\rho$, so it does not determine where the divergence is supported. A common multiplicative normalization of the two gluino mass operators would enter quadratically. [Earlier unfiltered coefficient and integrated error](site_mass_contact.md#5-a-lower-bound-outside-a-shrinking-physical-ball-for-the-full-correlation) · [Permutation symmetry of the massless law](plaquette_distribution.md#1-entropy-of-a-specified-plaquette)
+
+There is also a positive test of boundedness away from coincidence. For each axis let $v_\mu(z)=1-\cos(2\pi z^\mu/\ell)$, and let $v_\star=1-\cos(2\pi/N)$. On the lattice each $v_\mu$ is either zero or at least $v_\star$. The double-angle formula gives
+
+$$
+4\cos^2(\pi/N)\Delta_N(1)-\Delta_N(2)
+=\frac12\sum_{\substack{\mu=1,\ldots,4\\\mathrm{coordinate\ axes}}}
+\sum_{\substack{i,j\\\mathrm{ordered\ site\ pairs}}}
+      v_\mu(z)\,[v_\mu(z)-v_\star]\,w_{ij}\ \ge\ 0 .
+$$
+
+The weight vanishes exactly when every coordinate difference is $0$ or one cell in either direction, including every nearest-neighbor contact. For fixed physical $0<h\le\ell$ and $v_\star\le h^2/\ell^2$, a pair at $|z|\ge h$ has some $|z^\mu|\ge h/2$. Then $v_\mu(z)\ge2h^2/\ell^2$, so half its term in the weight is at least $(h/\ell)^4$. In particular
+
+$$
+\mathcal C_a(h/a)\le(\ell/h)^4
+\big[4\cos^2(\pi/N)\Delta_N(1)-\Delta_N(2)\big].
+$$
+
+A uniform upper bound on this one combination would give subsequential weak convergence on compact sets away from coincidence in the sense of test functions supported there. Indeed the two-position space off the diagonal is locally compact and the positive measures have uniformly bounded mass on each member of its compact exhaustion. The upper bound and uniqueness of such a limit are open.
+
+If just $\sup_N\mathcal C_a(h/a)<\infty$ at every fixed $h>0$ along the refinement, the divergent Fourier differences already have a determined ratio. For a positive integer $j'$ and a real phase $\theta$, the squared modulus of the sum of the $j'$ phases $e^{\mathrm i k\theta}$, $0\le k<j'$, gives
+
+$$
+0\le j'^2(1-\cos\theta)-(1-\cos j'\theta)
+\le\frac{j'^2(j'^2-1)}6(1-\cos\theta)^2 .
+$$
+
+For the upper bound use $1-\cos k\theta\le k^2(1-\cos\theta)$ in the pair differences of that squared sum. On $|z|<h$ each $v_\mu\le2\pi^2h^2/\ell^2$, and the complementary squared-weight integral is at most $4\mathcal C_a(h/a)$. Divide by $\Delta_N(1)$, use its proved divergence, take the cutoff limit and then $h\downarrow0$. This yields $\Delta_N(j')/\Delta_N(1)\to j'^2$ for every fixed integer $j'$, with the zero and negative values following from cosine symmetry. This ratio concerns the leading divergent part under the stated separated bound.
+
+## 7. Compactness of the even two-mass distribution modulo local contacts
+
+Boundedness of $4\cos^2(\pi/N)\Delta_N(1)-\Delta_N(2)$ on a refinement is necessary and sufficient for relative compactness in distributions of the even displacement measures after a choice of additive contacts supported on the single cube of coordinate displacements $0,\pm a$. The even measure pairs a smooth function with the $w_{ij}$ sum of $[f(z)+f(-z)]/2$. A contact here is an arbitrary signed measure on those cube sites. Its coefficients depend on the cutoff. The statement concerns this two-point distribution at its original multiplicative normalization.
+
+Necessity follows by evaluating the subtracted distributions on the two fixed smooth trigonometric polynomials in §6. Relative compactness bounds both evaluations, and all the contact terms cancel in the displayed combination. For sufficiency take $N\ge6$. Outside the cube, the coordinate of largest absolute displacement has at least two cells. Its $v_\mu$ is at least $4\cos^2(\pi/N)v_\star\ge3v_\star$ and at least $2|z|^2/\ell^2$. Thus the nonnegative weight in §6 is at least $4|z|^4/(3\ell^4)$ there. Boundedness gives a uniform fourth-moment bound outside the cube.
+
+Remove all mass on the cube. On its complement subtract from each even test $f(z)$ its value at zero and half the quadratic form of its centered finite-difference Hessian at zero applied to $z$, the latter multiplied by a fixed smooth cutoff equal to one near zero and supported inside a coordinate ball of radius less than $\ell/2$. The diagonal second differences use the two neighboring axial sites and the mixed second differences use the four sites at the two independent signed axial steps. Thus all subtractions are evaluations on the stated cube and define a signed contact independent of the test. Taylor's theorem bounds the Hessian error by $C a^2\|f\|_{C^4}$. The first and third jets of an even test vanish at zero. Since $|z|\ge2a$ outside the cube, the remaining test is bounded there by $C_\ell |z|^4\|f\|_{C^4}$, using compactness outside the coordinate neighborhood. The subtracted functionals are uniformly bounded on $C^4(T^4)$. Weak-star sequential compactness of its dual ball follows by separability, giving the claimed relative compactness on smooth tests. This criterion leaves the actual boundedness of the two-mode combination to the gauge integral.
+
+The high site singular values can be removed from that scalar test with a uniform error. In this paragraph $b$ denotes the dimensionless spectral cutoff of the [site contact calculation](site_mass_contact.md), $0<b\le1$. Use its even smooth filter $\chi$ equal to zero on $[-1,1]$ and to one outside $[-2,2]$. At an invertible field remove from $G$ the high part
+
+$$
+G\chi(H/b)=\frac{\chi(H/b)}{H}\gamma_5-\frac12\chi(H/b),\qquad H=\gamma_5D .
+$$
+
+The quotient is continued by zero at the origin. The even $\chi(H/b)$ commutes with $\gamma_5$ since $H^2=D^\dagger D$ commutes with it. Moving $\gamma_5$ through $H^{-1}$ changes the sign of $G$ since $H^{-1}\gamma_5=1/2+G$ and $\gamma_5 H^{-1}=1/2-G$. On any field the Hermitian $H$ has exponentially decreasing cell kernels with uniform constants by the gapped sampling formula. For the diagonal unitary multiplier $U$ with entries $e^{2\pi\mathrm i\,i^\mu/N}$ in one coordinate direction, the scalar differences between its values at cells $i,j$ are bounded by $2\pi\,\operatorname{dist}(i,j)/N$ in cell units. Schur summation gives $\|[U,H]\|\le C/N$ and $\|[U,[U,H]]\|\le C/N^2$.
+
+Applying the commutator twice to the Duhamel formula for $e^{\mathrm i tH}$ gives a bound $|t|\|[U,[U,H]]\|+t^2\|[U,H]\|^2$. The functions $s\mapsto\chi(s)/s$ and $1-\chi(s)$ are smooth and square-integrable with every derivative. Their Fourier transforms have finite absolute moments through degree two by Plancherel and Cauchy–Schwarz. Fourier integration at $H/b$, including the factor $1/b$ in $\chi(H/b)/H$, therefore gives
+
+$$
+\big\|[U,[U,G\chi(H/b)]]\big\|\le C/(N^2 b^3).
+$$
+
+Squaring its Hilbert–Schmidt norm inserts the position weight $4v_\mu(z)^2$ in the squared kernel. The complex site dimension is $12N^4$. The nonnegative weight for the two-mode combination is bounded by half the axis sum of $v_\mu^2$. Restoring the physical factor $a^2/2$ and taking square roots, replacing $G$ by $G[1-\chi(H/b)]$ changes the square root of the two-mode combination by at most $C_\ell/(Nb^3)$. This uses the triangle inequality in the direct sum over fields and site pairs with the given positive weight. Keep the original nonnegative saturated kernel term on both sides as a common additional summand. In particular at $b=(\log N)^{-1/4}$ this error tends to zero while the retained subspace has expected complex dimension at most $C_KN^4/\log N$ by §5. No size bound on its inverse-weighted contribution follows from its rank alone.

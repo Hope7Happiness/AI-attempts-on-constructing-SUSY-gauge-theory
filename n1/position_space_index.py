@@ -2,7 +2,10 @@
 
 from itertools import permutations
 
-from sympy import Matrix, Rational, diag, eye, factor, kronecker_product, pi, symbols, zeros
+from sympy import (
+    I, Matrix, Rational, chebyshevt, cos, diag, eye, factor, kronecker_product,
+    pi, simplify, symbols, zeros,
+)
 from sympy.physics.matrices import msigma
 
 
@@ -80,6 +83,11 @@ def check_mass_transform():
     site = (eye(2)/2+green).inv()
     positive = diag(1, 0)
     negative = eye(2)-positive
+    chirality = positive-negative
+    hermitian = chirality*site
+    assert hermitian.T == hermitian
+    assert hermitian.inv()*chirality == eye(2)/2+green
+    assert chirality*hermitian.inv() == eye(2)/2-green
     spectral = Rational(6, 5)
     assert site.T*site == spectral**2*eye(2)
     # Rational parametrization of (x/2)^2+1 and both Jacobian factors.
@@ -156,14 +164,69 @@ def check_disjoint_ball_compression():
     assert 8*Rational(27, 1296)**2+2 < 3
 
 
+def check_fourier_subtraction():
+    sites = 8
+    # The first three displacements are arbitrary contacts in the one-cell cube.
+    weights = {(0, 0, 0, 0): 137, (1, 0, 0, 0): 41, (-1, 1, 1, 0): 53,
+               (2, 0, -1, 0): 3, (4, -2, 4, 0): 2}
+    first = 1-cos(2*pi/sites)
+
+    def delta(mode, measure):
+        return sum(weight*sum(1-cos(2*pi*mode*k/sites) for k in point)
+                   for point, weight in measure.items())/4
+
+    def difference(measure):
+        return simplify(4*cos(pi/sites)**2*delta(1, measure)-delta(2, measure))
+
+    direct = 0
+    for point, weight in weights.items():
+        factors = [1-cos(2*pi*k/sites) for k in point]
+        stencil = simplify(sum(v*(v-first) for v in factors)/2)
+        moment = sum(Rational(k, sites)**2 for k in point)**2
+        if max(map(abs, point)) <= 1:
+            assert stencil == 0
+        else:
+            assert stencil >= 4*moment/3
+        direct += weight*stencil
+    outside = {point: weight for point, weight in weights.items() if max(map(abs, point)) > 1}
+    assert difference(weights) == difference(outside) == simplify(direct)
+
+    radius_squared = Rational(3, sites)**2
+    squared_distances = {point: sum(Rational(k, sites)**2 for k in point) for point in weights}
+    levels = sorted({0, radius_squared, *(d for d in squared_distances.values() if d < radius_squared)})
+    layers = sum((high-low)*sum(weight for point, weight in weights.items()
+                               if squared_distances[point] >= high)
+                 for low, high in zip(levels, levels[1:]))
+    assert layers == sum(min(radius_squared, squared_distances[p])*w for p, w in weights.items())
+    interior_moment = sum(d*weights[p] for p, d in squared_distances.items() if d <= radius_squared)
+    assert layers > interior_moment
+    for order in (1, 2, 3, 6):
+        for cosine in (Rational(1, 2), Rational(3, 5), Rational(-4, 5), 1):
+            diff = order**2*(1-cosine)-(1-chebyshevt(order, cosine))
+            assert 0 <= diff <= Rational(order**2*(order**2-1), 6)*(1-cosine)**2
+    assert Rational(3, 4)/9/2 == Rational(1, 24)
+    assert (Rational(1, 2)-Rational(1, 9))/2 == Rational(7, 36)
+
+    phases = (1, I, Rational(3, 5)+I*Rational(4, 5))
+    character = diag(*phases)
+    block = Matrix([[2, 3, 1], [1, 0, 2], [0, 2, 4]])
+    first_commutator = character*block-block*character
+    second_commutator = character*first_commutator-first_commutator*character
+    weighted = sum(abs(phases[i]-phases[j])**4*abs(block[i, j])**2
+                   for i in range(3) for j in range(3))
+    assert simplify(second_commutator.norm()**2-weighted) == 0
+
+
 if __name__ == '__main__':
     check_sphere_charge()
     gap = check_rank_and_graph()
     check_mass_transform()
     check_massless_endpoint()
     check_disjoint_ball_compression()
+    check_fourier_subtraction()
     print('Bott curvature trace -3 at the pole; integrated charge +1 and adjoint index shift +3.')
     print(f'Rank, polar kernel and original chiral graph verified at singular value {gap}.')
     print('Mass Jacobian and both chiral integrands agree as rational functions.')
     print('Separated two-site contraction: 0 at zero valence mass and 1/25 at unit mass.')
     print('Four compressed channels give one lost channel and six surviving chiral spin modes.')
+    print('Fourier lower-bound factors 1/24 and 7/36; the two-mode test kills the unit-cell cube.')
