@@ -18,12 +18,14 @@ establish missing volume or cutoff uniformity.
 The score is calculated separately for each regulator. The maximum of
 those totals is the coherent headline. The union is only research
 coverage. The initial roadmap publication added no scientific points.
-The later proof contribution closes C10 and E06 separately on each
-native route under the same acceptance criteria.
+The second assessment closes C10 and E06 separately on each native
+route. The third closes native four-corner C09 and fifteen independently
+reviewed Wilson milestones, under those same acceptance criteria.
 
-For the current strongest route, the 25 points consist of 10 finite
-definition points, one microscopic-locality point, eight ultraviolet
-preparatory points, and six current/source/classification/contact points.
+For the current strongest route, Wilson--Majorana, the 30 points consist
+of 10 finite-definition points, seven physical-interface points, nine
+ultraviolet preparatory points, and four current/source/classification
+points. The native original and four-corner totals are 24 and 26.
 No interacting continuum or supercharge-operator milestone is complete.
 The detailed arithmetic is generated in [assessment.json](assessment.json).
 
@@ -52,7 +54,8 @@ its zero-expectation conclusion or the E02–E05 results. See the
 [norm review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md)
 and [Ward review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/ward_independent_review.md).
 
-Every credited Wilson item uses the open transfer/source contribution.
+The first fifteen Wilson points use the open transfer/source contribution;
+the next fifteen use the reviewed stage-30 proof packet in PR8.
 The map does not represent those proofs as merged. The earlier PR4 free
 covariance audit is retained only with its restricted negative conclusion.
 The catalog labels every evidence link by its publication location.
@@ -176,7 +179,7 @@ and [the source-locality proof](https://github.com/lbotao399-stack/AI-attempts-o
 | B01, C02 | B01 is locality of the complete microscopic action/site operator. C02 is locality and trace-ideal control of the stabilized fine inverse, including the stated link variations. Neither is locality of the massless physical inverse. |
 | C05–C06, C15–C17 | The first pair supplies exact integration and composition identities. The later milestones require uniform quantitative output bounds that allow indefinite repetition. Exact composition alone earns no induction point. |
 | C17–C18, D01–D04 | C17–C18 establish uniform scale and normalized-source estimates. D01–D04 prove convergence and compatibility of the physical distributional hierarchy on one common limiting sequence. |
-| A06, C08, B08 | A06 removes an auxiliary regulator at fixed physical gauge spacing. C08 removes a temporary mass for fixed native source families with the stated constants. B08 constructs a renormalized massless physical parameter trajectory. |
+| A06, C08, B08 | A06 removes an auxiliary regulator at fixed physical gauge spacing. C08 removes a temporary mass for fixed source families separately on each route, with its stated constants and thermal prescription. B08 constructs a renormalized massless physical parameter trajectory. |
 | B03, D08 | B03 supplies the prelimit time/source interface. D08 reconstructs the whole-space continuum physical theory after its Euclidean hypotheses hold. |
 | E03, E12–E13 | One bare spectator contact and its vacuum subtraction are not the renormalized collision rules for every observable and overlapping current product. |
 | D08, E14, F08 | D08 constructs translations in the physical state space. E14 identifies their normalized local stress tensor. F08 identifies the charge anticommutator with those same physical generators on a common domain. |
@@ -247,3 +250,120 @@ The map is explicitly revisable under [workflow.md](workflow.md). A
 counterexample changes the route or its acceptance conditions and is
 preserved in history; it never becomes completion credit for the false
 statement.
+
+## 8. Third assessment: a coherent Wilson thirty-point route
+
+The new proofs were published first at
+[`8dacbdc8b7edef99362347318f66de3fa810fbcd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8dacbdc8b7edef99362347318f66de3fa810fbcd),
+before their evidence was entered into this ledger. The remote proof
+tree equals the locally reviewed tree
+`f495f76de96bc3385fda07e89ee2dde7f5218d64`. The
+[research overview](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/README.md)
+links the proofs and their separate acceptance reviews.
+
+The newly complete Wilson gates are A08, A09, C01--C06, C08--C10,
+E01, E02, E04 and E06, one point each. Native four-corner C09 is
+the only newly complete native gate. Thus the same map gives
+`24`, `25+1=26`, and `15+15=30`. Main-only totals remain `20`,
+`21`, and `0`; the new research proofs are still in open PR8.
+Cross-route coverage is `32`, a separate inventory.
+
+The common Wilson model retains the entire compact group domain,
+one full adjoint Majorana field, antiperiodic thermal time,
+spatially cubic boxes and the exact hopping/canonical source
+conversion. The mass interval `|m|<=1/2592` is common to the
+new finite statements. The operator gap applies to the actual
+normalized physical block on every gauge configuration. It is
+not a physical mass gap or proof that the interacting critical
+trajectory lies in that interval.
+
+The source and determinant modules have one common complex
+radius; review corrected the source constants there. Review also
+made the canonical/oriented Berezin conversion and equal spatial
+periods explicit. The thermal group has 96 elements, so extra
+electric/magnetic and cubic-gluino channels remain in the
+classification. The full odd Ward variation retains the temporal
+seam and every finite action and source defect.
+
+A further correction separates a generic skew-matrix example from
+the actual bare-zero Wilson kernel. At zero bare mass, both the
+two-source coefficient and its first link derivative vanish on
+the physical kernel strata. The complete minor identity still
+retains all four-position terms. An actual positive-mass Wilson
+example has zero coefficient and derivative `i/2` times its full
+thermal Pfaffian, meeting the nonzero-response clause without
+misrepresenting the zero-mass kernel.
+
+Both accepted C09 proofs retain the difference of finite
+regulator matching constants and distinguish their fixed-volume
+compact-fiber expansion from a uniform multiscale theorem. The
+coefficient six is calculated on the massless perturbative
+branch. None of these statements closes the interacting mass
+trajectory, C11--C18, a D gate, or a supercharge gate.
+
+The native full-fiber variance and bad-link results, nonconvexity
+counterexample, thin-edge covariance and complete-source positive
+mass identity are preserved as partial progress or unscored
+obstructions. The source identity still needs its physical
+partition-ratio bound. The original and corner actions have
+separate normalized expectations.
+
+Main was additionally assessed through
+[`58662c2ce8138f5fac997b37a116c6de782aa406`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/58662c2ce8138f5fac997b37a116c6de782aa406).
+Its local charge and constructed neutral-pair probability results
+are preserved with their exact scope. They do not determine the
+unrestricted paired-mode probability or supply a uniform complete
+physical source bound. The upstream changes add no completion
+points.
+
+Eight exact verification scripts were replayed. Every output
+agrees with its stored certificate, and
+[the verification record](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/verification_summary.json)
+pins the executed script and certificate hashes. These are finite
+checks; the analytic conclusions depend on the written proofs and
+their independent scope reviews.
+
+## 9. Completed independent ledger comparison
+
+After the immutable proof commit existed and the ledger was updated,
+the separate gauge/fine-operator reviewer compared the actual ledger
+against local baseline `68717fa9894e251a1a54a05420e1c99e1ee53187`,
+whose tree is the published prior assessment. This completes the
+machine checks deliberately left pending in the pinned proof-scope
+review. The reviewer did not edit the ledger or its scoring code.
+
+The comparison checked the following:
+
+* All 75 milestones retain their order. All 450 protected values
+  for identifier, title, acceptance statements, weight, dependencies
+  and category are unchanged. All 75 per-milestone route-key lists
+  are unchanged.
+* All six category definitions, three route definitions, schema and
+  map versions, completion target and scoring rules are unchanged.
+* Across all 225 route-status cells, exactly native four-corner C09
+  and the fifteen declared Wilson gates become complete. No earlier
+  completion is removed and no extra completion appears.
+* Every complete milestone has every declared dependency complete
+  on that same route. Independent arithmetic matches all eighteen
+  category-score cells, route totals `24/26/30`, main-only totals
+  `20/21/0`, headline `30`, coverage `32`, and total `75/100`.
+* The sixteen new route completions use 54 closure-reference
+  occurrences and 28 distinct proof sources. All 28 blobs match
+  the immutable local proof commit and current files. All 61
+  evidence entries pinned to remote proof commit
+  `8dacbdc8b7edef99362347318f66de3fa810fbcd` also match their
+  local proof-tree blobs and current files.
+* The reviewer independently fetched the remote Git commit. Its
+  tree is `f495f76de96bc3385fda07e89ee2dde7f5218d64`, equal to
+  local proof commit `98680f8b72d4badb11879b10132d51f5d804974c`.
+  The separately fetched final-accounting-review blob is
+  `2cfdd4f901327db99fd2509fe383212249852b5c`, matching local.
+* Every new closing proof is labeled open PR8 evidence. None is
+  mislabeled as assessed-main evidence. The generated-document
+  validator passes.
+
+The exact audited `ledger.json` has SHA-256
+`1c3516ca6cd8fdbaed10c39175d63cd7c0974bbe6c5ae82c5ead327291e40a33`.
+These checks certify the accounting and reviewed text identities.
+They do not replace the analytic proofs or constitute external
+human refereeing.

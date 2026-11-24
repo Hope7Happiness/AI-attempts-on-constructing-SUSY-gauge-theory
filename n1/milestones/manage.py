@@ -265,11 +265,11 @@ def render_readme(ledger, result):
             '| Evidence included | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|',
             '| Assessed main only | ' + ' | '.join(str(result['main_only_route_scores'][r]) for r in routes) + ' |',
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(str(result['route_scores'][r]) for r in routes) + ' |', '',
-            f'The cross-route inventory covers **{result["cross_route_coverage"]}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface currently lives in the open transfer/source contributions. Every route-level closure in the catalog identifies its sources.', '',
+            f'The cross-route inventory covers **{result["cross_route_coverage"]}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.', '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
             '**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
             '## The next work packets', '',
-            'Each item below specifies a concrete deliverable. The first three develop the native analytic construction; the symmetry and positivity items test its missing inputs. The Wilson mass item is an alternative route. Work on distinct routes is not added into one completion total.', '',
+            'Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.', '',
             '| Milestone and route | Next deliverable | Why it comes next |', '|---|---|---|']
     for task in ledger['priority_queue']:
         mid = task['milestone']

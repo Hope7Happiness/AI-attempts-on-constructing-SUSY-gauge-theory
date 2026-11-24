@@ -14,24 +14,24 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route: 25/100, including scoped proof evidence in open pull requests. Main-only strongest route: 21/100.**
+**Strongest coherent route: 30/100, including scoped proof evidence in open pull requests. Main-only strongest route: 21/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana |
 |---|---:|---:|---:|---:|---:|
-| [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 8 |
+| [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 10 |
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 1 | 1 | 7 |
-| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 8 | 8 | 0 |
+| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 8 | 9 | 9 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 0 | 0 | 0 |
-| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 0 |
+| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 4 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 0 |
-| **Total** | **75** | **100** | **24** | **25** | **15** |
+| **Total** | **75** | **100** | **24** | **26** | **30** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana |
 |---|---:|---:|---:|
 | Assessed main only | 20 | 21 | 0 |
-| Assessed main plus reviewed open pull requests | 24 | 25 | 15 |
+| Assessed main plus reviewed open pull requests | 24 | 26 | 30 |
 
-The cross-route inventory covers **31/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C10, E06. Wilson’s credited interface currently lives in the open transfer/source contributions. Every route-level closure in the catalog identifies its sources.
+The cross-route inventory covers **32/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
 
 These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.
 
@@ -39,17 +39,19 @@ These are declared weights of proof obligations. They do not estimate a probabil
 
 ## The next work packets
 
-Each item below specifies a concrete deliverable. The first three develop the native analytic construction; the symmetry and positivity items test its missing inputs. The Wilson mass item is an alternative route. Work on distinct routes is not added into one completion total.
+Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.
 
 | Milestone and route | Next deliverable | Why it comes next |
 |---|---|---|
-| [C11](catalog.md#c11) — Native four-corner | An exact treatment of the massless quadratic and weak-coupling gauge backgrounds, a valid local interaction domain, and one conditional gauge-integration estimate for the entire source density with explicit volume and step constants. | C10 now supplies the full-density norm and exact block bounds, but its extensive loss and conditional local radius do not establish the critical induction domain. |
-| [C07](catalog.md#c07) — Native four-corner | A full lifted-law covariance or equivalent connected-source bound for separated Dirac responses, including the finite-coupling remainder and general coarse-background complement in one rooted norm. | The complete leading kernel is local, but fixed-volume leading convergence and a contracted variance do not control the actual finite-coupling vertex. |
-| [C14](catalog.md#c14) — Native four-corner | A cutoff-uniform bound for the complete retained massless physical source functional under this route's own gauge law, including its exceptional configurations and normalization. | Fine gaps and source reductions leave the actual low-energy endpoint uncontrolled. New original-route results cannot be transferred merely from a shared free Hessian. |
-| [E07](catalog.md#e07) — Native four-corner | A vanishing physical-limit estimate for the full defect in equation (17), including physically rescaled source rows, collar terms, reconstruction discrepancy, and normalization. | E06 now identifies every term of the exact Ward functional. Establishing the identity supplies no estimate that its defect vanishes. |
-| [B02](catalog.md#b02) — Native four-corner | A precise reflected-source form and a normalized spacing-dependent reflected lower bound whose negative error vanishes for every tested finite physical source family. | A positive physical reconstruction remains necessary. The native free obstruction and the Wilson positivity result do not supply this theorem. |
-| [E01](catalog.md#e01) — Native original | The complete dimension-nine-halves anisotropic current-breaking basis under the actual original-action permutation group, including cubic-gluino channels. | This is a separate original-route obligation; the four-corner classification cannot be imported. |
-| [B08](catalog.md#b08) — Wilson–Majorana | A nonperturbative renormalized zero-gluino-mass condition with existence and control of a compatible interacting parameter trajectory. | The Wilson route retains its positive source interface and unchanged score, but no massless critical trajectory is established. |
+| [B08](catalog.md#b08) — Wilson–Majorana | Define a gauge-invariant renormalized gluino-mass condition and prove existence of the interacting tuned bare trajectory within a common domain of the transfer and blocking estimates. | The strongest coherent route now has the full finite blocking and Ward apparatus, but its additive mass correction remains untuned. |
+| [C07](catalog.md#c07) — Wilson–Majorana | Derive the full induced connected quartic kernel and bound all its spin/color/position entries under the actual compact conditional gauge law in a rooted local norm. | Exact all-source blocking retains this interaction; the fine gap does not estimate its gauge covariance. |
+| [C11](catalog.md#c11) — Wilson–Majorana | Construct a critical joint local domain around the complete non-small fermion quadratic and prove actual small-field gauge integration with volume- and step-independent constants. | C10 has an explicit extensive envelope and a conditional small-activity bound; neither pays for the critical induction. |
+| [C12](catalog.md#c12) — Wilson–Majorana | Bound the complementary compact gauge configurations with all required source coefficients in the same connected norm, including spatial combinatorics and accumulated scale losses. | The all-field fine inverse exists even on rough links, but their interacting gauge/source weight still needs control. |
+| [C14](catalog.md#c14) — Wilson–Majorana | Prove a physically normalized bound for the complete retained near-zero source sectors under the actual interacting gauge law and tuned mass trajectory. | Thermal positivity and the same-cutoff temporary-mass theorem do not control the continuum low-energy source hierarchy. |
+| [E07](catalog.md#e07) — Wilson–Majorana | Bound the entire physically rescaled Wilson current defect, including point-split cubic terms, source derivatives, mass insertion and thermal-boundary prescription, by a quantity tending to zero or its required signed cancellation. | E06 now fixes every term; a finite exact identity supplies no restoration estimate. |
+| [C07](catalog.md#c07) — Native four-corner | Extend the restricted-domain spatial covariance estimate to the actual nonconvex lifted fiber with its complement and general coarse backgrounds in one rooted norm. | The complete-domain Poincare estimate controls full-spinor variance but loses the separation needed for the complete quartic. |
+| [C14](catalog.md#c14) — Native four-corner | Bound the exact finite-rank positive-mass probe partition ratio uniformly at fixed physical source resolution under this route's own gauge law. | The new identity packages every source coefficient and saturation sector into one positive ratio, whose endpoint bound remains open. |
+| [B02](catalog.md#b02) — Native four-corner | Prove a normalized reflected-source lower bound with negative error tending to zero for the declared finite physical source family. | Native positivity still requires its own theorem; the Wilson transfer result contributes no native points. |
 
 C11–C18 organize the critical local domain, actual small-field and complementary-field integration, parameter extraction, massless source control, and full scale induction. A norm theorem retains its declared extensive losses and local hypotheses. E07 must use physical source estimates to control the full exact current defect. D and F remain the construction and operator targets, with their own acceptance statements.
 
@@ -61,11 +63,11 @@ Complete milestones have a scoped proof and route-specific closure evidence. Par
 
 ## Evidence baseline and maintenance
 
-- Main: [`0680103e15cc6f5703fedf3ab9899c3a4b94a151`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0680103e15cc6f5703fedf3ab9899c3a4b94a151).
+- Main: [`58662c2ce8138f5fac997b37a116c6de782aa406`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/58662c2ce8138f5fac997b37a116c6de782aa406).
 - Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
-- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`f8a949eb8410ecba2ff8633ac152ba785ae45e4f`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f8a949eb8410ecba2ff8633ac152ba785ae45e4f).
+- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`8dacbdc8b7edef99362347318f66de3fa810fbcd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8dacbdc8b7edef99362347318f66de3fa810fbcd).
 
 Proof notes may remain pinned to an earlier assessed ancestor of main when their contents are unchanged. Each stored blob hash identifies the exact reviewed text.
 
@@ -75,7 +77,13 @@ Proof notes may remain pinned to an earlier assessed ancestor of main when their
 
 **Assessment update:** The independently reviewed complete density norm (C10) and exact regulated supersymmetry source functional (E06) close one point each on both native routes. The norm retains its explicit extensive loss and conditional local-polymer hypotheses; the Ward functional retains its entire defect. A parity-sign error was corrected before acceptance. No weights, acceptance criteria, dependencies, or routes change: original native 22 to 24, native four-corner 23 to 25, Wilson 15 unchanged.
 
-Scope review of pinned repository arguments and their hypotheses, including separate route-transfer reviews and independent acceptance reviews of the new complete density norm and full regulated Ward identity. The parity-sign and source-radius issues found in review were corrected before credit. External analytic/reconstruction inputs remain recorded in the proof notes; they were not all re-proved. No external human refereeing or formal proof checking is claimed.
+**Assessment update:** Four upstream commits add physical-spacing mass bounds, growing-radius separated sources, finite-spacing errors and localized chiral Dirac spectra. They strengthen partial native-original inputs without completing a new milestone.
+
+**Assessment update:** The further main commit proves local axial-charge comparisons, raw local Hodge-energy bounds and the probability of a constructed neutral paired-mode set. The unrestricted paired-mode probability and normalized complete physical source estimates remain undetermined. No additional completion point is assigned.
+
+**Assessment update:** The reviewed stage-30 proof packet closes C09 on native four-corner (25 to 26) and fifteen fixed milestones on the separate Wilson route: A08, A09, C01-C06, C08-C10, E01, E02, E04 and E06 (15 to 30). Original native stays 24. All weights, acceptance statements, titles, dependencies and routes remain unchanged. Native full-domain variance, bad-link tails and the complete-source mass envelope remain partial and earn zero additional points. The coherent headline is Wilson 30, with no cross-route pooling and no D or F completion.
+
+Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed.
 
 Edit the ledger, record a versioned change when the obligations change, then regenerate and validate:
 

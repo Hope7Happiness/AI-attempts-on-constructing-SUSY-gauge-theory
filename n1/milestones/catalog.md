@@ -545,7 +545,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -554,13 +554,13 @@ Closure evidence:
 
 **Dependencies:** [A02](#a02), [A06](#a06)
 
-**Current gap or scope boundary:** The explicit Wilson analogue with its exact source convention is not assembled in the reviewed Wilson notes. The native bounded-test identity does not control fermionic spectator boundary terms.
+**Current gap or scope boundary:** The finite Haar identities are now established separately on all three routes. Physically normalized summed source derivatives still require E07.
 
 **Next concrete action:** Write the exact Wilson full-density Haar identity, or reference a proved identical one in the chosen route; leave source-weighted physical-limit estimates to the Ward gate.
 
 **Difficulty:** finite-definition and exact-algebra gate.
 
-**Scope restriction:** The native-corners identity is obtained directly with its own smooth gauge action and the same collar, not by equating normalized measures.
+**Scope restriction:** The finite Haar identities are now established separately on all three routes. Physically normalized summed source derivatives still require E07.
 
 **Native original assessment.** Extend the full differentiated density by zero across a specified smooth collar of the admissibility boundary and apply exact left invariance of link Haar measure. The lifted determinant and finite Pfaffian are differentiable before division, including at zeros.
 
@@ -589,12 +589,29 @@ Closure evidence:
 - [n1/gluino_gauge_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_gauge_response.md), sections 1-2 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** No Wilson proof of this milestone is credited.
+**Wilson–Majorana assessment.** Left Haar invariance is applied to the full compact Wilson gauge/Majorana source polynomial before normalization. The gauge action, Pfaffian minors and every gauge-dependent row are differentiated. The domain is the whole compact group product, so no admissibility boundary term exists.
+
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+
+Outside this credit: No cutoff-uniform bound on normalized differentiated sources.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/haar_identity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/haar_identity.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 5 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/haar_identity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/haar_identity.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
 ### A09
 
@@ -604,7 +621,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -614,13 +631,13 @@ Closure evidence:
 
 **Dependencies:** [A03](#a03), [A04](#a04)
 
-**Current gap or scope boundary:** Wilson has no imported native exact axial selection law. Its regulated axial breaking and background response must be written for its own measure.
+**Current gap or scope boundary:** Each route now has its own exact finite axial/center law. The Wilson law retains explicit breaking; its removal is a distinct interacting mass and Ward problem.
 
 **Next concrete action:** For Wilson–Majorana, derive the exact regulated axial identity including mass and Wilson-term breaking, and its response to each allowed center background; retain all physical source coefficients.
 
 **Difficulty:** finite-definition and exact-algebra gate.
 
-**Scope restriction:** An exact native finite-cutoff chiral-center sign is not imposed as a Wilson finite-spacing requirement; the Wilson alternative requires its correct explicit breaking law.
+**Scope restriction:** Each route now has its own exact finite axial/center law. The Wilson law retains explicit breaking; its removal is a distinct interacting mass and Ward problem.
 
 **Native original assessment.** The actual finite source law follows from the adjoint index and complete zero-mode saturation. The closed center-plaquette background admits an exact edge-sign change of variables, and its bundle obstruction fixes the negative/positive mass ratio by the parity b12 b34-b13 b24+b14 b23.
 
@@ -655,7 +672,22 @@ Closure evidence:
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 2 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** No Wilson proof of this milestone is credited.
+**Wilson–Majorana assessment.** The closed Z2 plaquette background and one-form change of fundamental links have an exact Haar/action/source covariance law. The full finite axial change has unit Berezin Jacobian and retains the mass and Wilson anticommutator insertion. Local axial parameters retain their derivative terms. No native index selection or exact finite Wilson axial symmetry is imported.
+
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- External center backgrounds are permitted for the covariance law; physical positivity and normalization statements use background one.
+
+Outside this credit: No quantized native mixed anomaly is asserted for the chirality-breaking Wilson regulator.; No removal of the axial breaking or interacting critical-mass theorem.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
+- [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
 **Supporting or partial evidence:**
 
@@ -663,6 +695,9 @@ Closure evidence:
 - [n1/center_axial_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/center_axial_response.md) (assessed main; proof note)
 - [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/chiral_pair.md) (assessed main; proof note)
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 2 (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/center_axial_law.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
+- [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
 ## B
 
@@ -1133,7 +1168,7 @@ Control actual gauge-and-gluino blocking, every induced interaction, and an arbi
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1143,9 +1178,9 @@ Control actual gauge-and-gluino blocking, every induced interaction, and an arbi
 
 **Dependencies:** [A05](#a05)
 
-**Current gap or scope boundary:** The Wilson spatial transfer matrix bound is not a proof of the native fine-fluctuation gap for a Wilson joint blocking map.
+**Current gap or scope boundary:** The complete fine gap is proved on each route within its own integration domain. No fine gap is a physical massless gluino gap.
 
-**Next concrete action:** For the Wilson blocking route, specify a complete fine/coarse integration and prove a gap for the actual fine operator on its declared domain while retaining every coarse source degree.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1180,13 +1215,33 @@ Closure evidence:
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 1 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** No Wilson proof of this milestone is credited.
+**Wilson–Majorana assessment.** The transported 81-site cell variance gives ||lambda||^2 <= 648 sum||(T_mu-1)lambda||^2 + ||Q lambda||^2. The actual normalized precision-3C kernel adds exactly Q^dagger Q, so Re(D_W+Q^dagger Q) >= 1/2592 throughout the common bare-mass interval. Both full fine inverse norms are at most 2592 on every compact gauge field, with no exceptional region or physical Dirac inverse.
+
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- Every cell uses all 81 transported spinors with coefficient 1/9; QQ^dagger=1. The canonical and oriented coarse measures are explicitly reconciled.
+
+Outside this credit: No physical gluino gap or interacting critical-mass trajectory.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 1-3 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
+- [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/flat_background_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/flat_background_block.md), sections 3 (assessed main; proof note)
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 3 (assessed main; proof note)
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 1 (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 1-3 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
+- [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
 
 ### C02
 
@@ -1196,7 +1251,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1205,9 +1260,9 @@ Closure evidence:
 
 **Dependencies:** [C01](#c01)
 
-**Current gap or scope boundary:** Wilson source-transfer locality is a different operator statement; a Wilson physical blocking inverse needs its own proof.
+**Current gap or scope boundary:** Each route has its own fine locality and trace-ideal theorem. These do not control the retained physical infrared source hierarchy.
 
-**Next concrete action:** For the Wilson fine operator from C01, prove the required off-diagonal inverse and trace-ideal bounds with actual link/source variations and declared uniform constants.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1240,13 +1295,30 @@ Closure evidence:
 - [n1/gluino_gauge_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_gauge_response.md), sections 1-2 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** No Wilson proof of this milestone is credited.
+**Wilson–Majorana assessment.** Algebraic continuation of every inverse path gives a common complex link neighborhood. Finite hopping and average ranges yield an exponentially weighted full inverse with explicit volume-independent rate. Separated Hilbert-Schmidt and finite-rank link-response bounds include all nonlinear average derivatives and coincident responses.
+
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+
+Outside this credit: No locality bound for an inverse of a singular physical coarse operator.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 4-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 **Supporting or partial evidence:**
 
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 5 (assessed main; proof note)
 - [n1/gluino_gauge_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_gauge_response.md), sections 1 (assessed main; proof note)
 - [n1/research/stage25_20261124/full_native_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/full_native_determinant.md), sections 3 (open pull request #7; proof note)
+- [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 4-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 ### C03
 
@@ -1256,7 +1328,7 @@ Closure evidence:
 |---|---|---:|---|
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1266,13 +1338,13 @@ Closure evidence:
 
 **Dependencies:** [C01](#c01), [C02](#c02), [A05](#a05)
 
-**Current gap or scope boundary:** The native scope is complete. The complete Wilson fine determinant has not been controlled in the local interaction norm required by its own joint physical block; the native heat-subtracted theorem does not supply this conclusion.
+**Current gap or scope boundary:** The complete fine determinant is locally controlled on each route with its actual normalization. Subsequent fluctuating gauge integration remains C11-C13.
 
-**Next concrete action:** For Wilson–Majorana, normalize the complete fine determinant in its own finite-matrix scheme and prove an all-order local interaction bound; include the coincident low-degree terms and normalization shifts.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Scope restriction:** PR7 is unmerged research evidence. The theorem is within controlled link charts and does not integrate fluctuating gauge variables.
+**Scope restriction:** The complete fine determinant is locally controlled on each route with its actual normalization. Subsequent fluctuating gauge integration remains C11-C13.
 
 **Native original assessment.** The full determinant theorem derives the complex-chart gap by bounded perturbation of the proved real gap, proves short- and long-time local heat comparison, then obtains rooted derivatives through order six and the complete degree-four Taylor part with controlled degree-five remainder. No low link degree or average derivative is discarded.
 
@@ -1307,14 +1379,30 @@ Closure evidence:
 - [n1/gluino_gauge_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_gauge_response.md), sections 1-2 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** The complete Wilson fine determinant has not been controlled in the local interaction norm required by its own joint physical block; the native heat-subtracted theorem does not supply this conclusion.
+**Wilson–Majorana assessment.** The entire normalized fine Pfaffian is positive with its fixed orientation by accretivity, charge conjugation and gamma-five Hermiticity. Its finite-matrix prescription has no heat subtraction. A submultiplicative connected-network Taylor norm bounds every nonlinear path coefficient, all first four complete logarithmic vertices, every higher rooted derivative and the degree-five remainder on one volume-independent radius.
 
-Remaining condition: The complete Wilson fine determinant has not been controlled in the local interaction norm required by its own joint physical block; the native heat-subtracted theorem does not supply this conclusion.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- The physical unlifted Pfaffian is not assumed positive; its scalar normalization and all retained coarse fields remain in the exact block.
+
+Outside this credit: No complete fluctuating gauge integration or normalized physical source-ratio bound.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/full_native_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/full_native_determinant.md), sections 1–6 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/independent_review.md), sections 3 (open pull request #7; scope review)
+- [n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 ### C04
 
@@ -1324,7 +1412,7 @@ Remaining condition: The complete Wilson fine determinant has not been controlle
 |---|---|---:|---|
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1334,9 +1422,9 @@ Remaining condition: The complete Wilson fine determinant has not been controlle
 
 **Dependencies:** [C03](#c03), [A04](#a04)
 
-**Current gap or scope boundary:** The native scope is complete. A Wilson source-inclusive physical fine-integration output with the required all-degree local bounds has not been constructed; the positive time-source map is a different statement.
+**Current gap or scope boundary:** The complete source-inclusive fine output is established on each route. Physical gauge integration and normalized retained-source bounds remain open.
 
-**Next concrete action:** For Wilson–Majorana, derive and bound every retained source coefficient after exact fine integration, including singular-site minors, in a local source norm compatible with its determinant bound.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1375,14 +1463,30 @@ Closure evidence:
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 3,5 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** A Wilson source-inclusive physical fine-integration output with the required all-degree local bounds has not been constructed; the positive time-source map is a different statement.
+**Wilson–Majorana assessment.** The normalized full fine Gaussian gives every original source mean and contraction. Pfaffian Gram estimates give factorial-free bounds for every source degree. The coarse quadratic, mixed and covariance kernels obey rooted all-order coefficient bounds on the determinant module's same radius. Complete skew borders transport all physical zeros without a coarse inverse.
 
-Remaining condition: A Wilson source-inclusive physical fine-integration output with the required all-degree local bounds has not been constructed; the positive time-source map is a different statement.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- Real inverse constants are replaced by the stated larger complex constants throughout the same complex chart.
+
+Outside this credit: No cutoff-uniform normalized low-energy source hierarchy after gauge integration.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/fine/source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/source_module.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/native_source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/native_source_module.md), sections 1–4 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/native_sources_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/native_sources_certificate.json) (open pull request #7; finite certificate)
+- [n1/research/stage30_20261124/wilson/fine/source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/source_module.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
+- [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
 ### C05
 
@@ -1392,7 +1496,7 @@ Remaining condition: A Wilson source-inclusive physical fine-integration output 
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1402,9 +1506,9 @@ Remaining condition: A Wilson source-inclusive physical fine-integration output 
 
 **Dependencies:** [A04](#a04), [A06](#a06), [C01](#c01)
 
-**Current gap or scope boundary:** The native scope is complete. No exact Wilson joint physical coarse density and complete source transport on the whole coarse image are supplied by the assessed Wilson notes.
+**Current gap or scope boundary:** The exact joint physical block is established separately on every route. Useful uniform bounds for its non-Gaussian output remain open.
 
-**Next concrete action:** Construct the exact Wilson gauge-and-Majorana physical block on the whole coarse image, retaining the full induced Grassmann density and all source coefficients.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
@@ -1441,14 +1545,29 @@ Closure evidence:
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md), sections 1 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** No exact Wilson joint physical coarse density and complete source transport on the whole coarse image are supplied by the assessed Wilson notes.
+**Wilson–Majorana assessment.** Solving one original link in each ordered length-three coarse edge gives exact probability Haar disintegration with unit Jacobian and the full coarse SU(2) image. The normalized Majorana kernel has mean Q lambda/sqrt(3), precision 3C and oriented prefactor 3^(-6 Vc). Its full fine Gaussian source formula retains the original action, all field-rescaling constants, conditional contractions, uncontracted coarse means and zero-mode-saturating coefficients.
 
-Remaining condition: No exact Wilson joint physical coarse density and complete source transport on the whole coarse image are supplied by the assessed Wilson notes.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+
+Outside this credit: No assumption that the fine reference Haar fibers are independent under the physical conditional weight.; No closure of the physical blocked density within quadratic fermion actions.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/exact_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/gauge_spacing.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_spacing.md), sections 2,3 (assessed main; proof note)
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 1 (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/exact_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 ### C06
 
@@ -1458,7 +1577,7 @@ Remaining condition: No exact Wilson joint physical coarse density and complete 
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1468,13 +1587,13 @@ Remaining condition: No exact Wilson joint physical coarse density and complete 
 
 **Dependencies:** [C05](#c05), [A09](#a09)
 
-**Current gap or scope boundary:** The native scope is complete. The Wilson route lacks the exact repeated physical blocking/source composition theorem with its own axial-breaking and contact insertions.
+**Current gap or scope boundary:** All routes have exact all-source composition with their own axial or breaking law. This is not a uniform analytic multiscale induction.
 
-**Next concrete action:** Compose the exact Wilson physical block and its source map, including all contact signs and its actual axial-breaking insertion, without discarding induced interactions.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Scope restriction:** This is an exact multiscale identity, not a uniform analytic induction. Wilson needs its own composition and breaking-law version.
+**Scope restriction:** All routes have exact all-source composition with their own axial or breaking law. This is not a uniform analytic multiscale induction.
 
 **Native original assessment.** Each finite site block uses the exact coisometry built from all 81 transported site values and the normalized Pf(3C) kernel. Berezin integration gives the source substitution and geometric contact covariance (1-3^(-j)) C^(-1)/2. Haar disintegration composes the identities, and spin-independent transport preserves the sector axial law.
 
@@ -1505,14 +1624,29 @@ Closure evidence:
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 2,5 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** The Wilson route lacks the exact repeated physical blocking/source composition theorem with its own axial-breaking and contact insertions.
+**Wilson–Majorana assessment.** Exact Berezin composition at b=3^j gives mean b^(-1/2) Q_b lambda, contact coefficient (1-b^(-1))/2 and its full normalization. The identity holds for arbitrary non-Gaussian input densities and every original spectator coefficient, even with zero scalar coefficient. Its exact density intertwiner transports the original explicit Wilson axial-breaking law and every source derivative through each scale.
 
-Remaining condition: The Wilson route lacks the exact repeated physical blocking/source composition theorem with its own axial-breaking and contact insertions.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+
+Outside this credit: No resetting of the effective action to a Gaussian.; No analytic uniform induction through arbitrarily many scales.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/exact_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking.md), sections 6-8 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 2,5 (assessed main; proof note)
 - [n1/physical_gluino_block.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.py) (assessed main; finite certificate)
+- [n1/research/stage30_20261124/wilson/exact_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking.md), sections 6-8 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 ### C07
 
@@ -1532,15 +1666,23 @@ Remaining condition: The Wilson route lacks the exact repeated physical blocking
 
 **Dependencies:** [C05](#c05), [C04](#c04)
 
-**Current gap or scope boundary:** The complete density and logarithmic fourth coefficients are known. At the coarse identity the full leading lifted-law weak-coupling kernel has a rooted exponential bound on each native route. A volume-uniform finite-coupling remainder, general coarse-background control, and the required actual conditional covariance estimate remain missing. The physical-Pfaffian law cannot replace the lifted law defining the action vertex.
+**Current gap or scope boundary:** Full-fiber operator variance and restricted-domain spatial covariance are now proved on the stated native lifted laws, but the complete actual-law rooted quartic bound remains open. Wilson exact blocking also retains a generated quartic without supplying its full gauge covariance estimate.
 
 **Next concrete action:** Prove an actual lifted-law covariance or equivalent cumulant estimate connecting separated fine neighborhoods, then sum the complete spin/color/position kernel in the rooted norm. Include general coarse links and a controlled complementary-background contribution; keep the disconnected density products separate.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Native original assessment.** The new calculation gives every fourth-degree density and logarithmic coefficient. On this route's own coarse-identity fiber, fixed-volume weak-coupling convergence and the constrained Hessian gap give a rooted exponential bound for the full leading coefficient. The full finite-coupling locality theorem is still unproved, so this remains partial and earns zero.
+**Native original assessment.** The complete lifted-fiber Poincare estimate now controls full-spinor variance under its stated small coarse-background hypotheses. A weighted covariance theorem controls the full quartic on a product-ball subset. The actual admissible fiber is nonconvex, and the comparison with its complement loses volume and spatial separation. No complete finite-coupling rooted local quartic bound on the full conditional law is established.
 
-**Native four-corner assessment.** The new calculation gives every fourth-degree density and logarithmic coefficient. On this route's own coarse-identity fiber, fixed-volume weak-coupling convergence and the constrained Hessian gap give a rooted exponential bound for the full leading coefficient. The full finite-coupling locality theorem is still unproved, so this remains partial and earns zero.
+Remaining condition: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+
+Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+
+**Native four-corner assessment.** The complete lifted-fiber Poincare estimate now controls full-spinor variance under its stated small coarse-background hypotheses. A weighted covariance theorem controls the full quartic on a product-ball subset. The actual admissible fiber is nonconvex, and the comparison with its complement loses volume and spatial separation. No complete finite-coupling rooted local quartic bound on the full conditional law is established.
+
+Remaining condition: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
+
+Next route action: Control separated complete response pairs on the actual nonconvex fiber, including the complementary contribution, in one rooted norm with constants independent of volume.
 
 **Wilson–Majorana assessment.** Exact quartic generation and a conditional-variance estimate with proved two-sided bounds in the squared coupling are established. The complete rooted local four-field kernel bound sufficient for iteration is missing.
 
@@ -1556,6 +1698,11 @@ Next route action: Upgrade the conditional variance statement to a rooted four-f
 - [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (open pull request #8; proof note) — Complete coefficient identities and leading local theorem; no finite-coupling completion. The physical-law correction is a fixed-volume leading-coefficient statement, not a theorem on the running trajectory.
 - [n1/research/milestone25_20261124/verify_quartic_obstruction.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_quartic_obstruction.py) (open pull request #8; finite certificate) — 70,026 complete quartic coefficient checks and 144 determinant-weighted mean covariance entries.
 - [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/stage30_20261124/gauge/actual_fiber_poincare.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/actual_fiber_poincare.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/product_ball_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/product_ball_covariance.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/perturbative/quartic_finite_coupling_bridge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/quartic_finite_coupling_bridge.md) (open pull request #8; proof note)
 
 ### C08
 
@@ -1565,7 +1712,7 @@ Next route action: Upgrade the conditional variance statement to a rooted four-f
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1575,13 +1722,13 @@ Next route action: Upgrade the conditional variance statement to a rooted four-f
 
 **Dependencies:** [A04](#a04), [A07](#a07), [C01](#c01)
 
-**Current gap or scope boundary:** The native scope is complete. The assessed Wilson proof does not supply the stated normalized temporary-mass endpoint theorem for every fixed physical source family along its declared finite-spacing construction.
+**Current gap or scope boundary:** Same-cutoff temporary-mass endpoints are established separately on all routes. They do not identify an interacting renormalized massless trajectory or compare different physical spacings.
 
 **Next concrete action:** For Wilson–Majorana, prove temporary-mass removal for every fixed physical source family in its stated finite-spacing parameter and boundary domain, with explicit normalized bounds; do not identify this with B08 critical-mass tuning.
 
 **Difficulty:** uniform finite-scale analytic gate.
 
-**Scope restriction:** Native-original has the proved bounds m exp(CV), or m² exp(CV) for axial invariants, and the common trajectory m=N^(-V). For native-corners the proof reruns with its own measure because the explicit corner-action coercivity/sector trial bounds supply the only gauge inputs. This is not the Wilson interacting critical-mass problem.
+**Scope restriction:** Same-cutoff temporary-mass endpoints are established separately on all routes. They do not identify an interacting renormalized massless trajectory or compare different physical spacings.
 
 **Native original assessment.** A common mass disk with a proved lifted gap bounds the complete bordered coefficient by exp(C_F V). Cauchy estimates give linear mass error, improved to quadratic for axially invariant insertions. The independent-plaquette upper bound and rooted massless trial lower bound control normalization. The one trajectory m=N^(-N^4) then works for every fixed finite source list.
 
@@ -1618,15 +1765,32 @@ Closure evidence:
 - [n1/supercurrent_source_integrals.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_source_integrals.md), sections 5 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 
-**Wilson–Majorana assessment.** The assessed Wilson proof does not supply the stated normalized temporary-mass endpoint theorem for every fixed physical source family along its declared finite-spacing construction.
+**Wilson–Majorana assessment.** The positive physical transfer operator and ordinary thermal trace give Z_m >= exp(-12 beta V) (m+1)^(6V). Complete complementary-minor and Cauchy bounds then give an explicit same-cutoff normalized source variation including every kernel stratum and gauge-dependent bounded tests. On beta_N=4 log N/K, one trajectory m_N=N^(-N^5) gives error at most N^(-N^5/2) for each fixed polynomially bounded source family beyond its explicit family-dependent threshold. The physical auxiliary mass also tends to zero.
 
-Remaining condition: The assessed Wilson proof does not supply the stated normalized temporary-mass endpoint theorem for every fixed physical source family along its declared finite-spacing construction.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- The thermal lower bound is integrated; no positive background Pfaffian or native topological selection is assumed.
+- The same-cutoff comparison also permits the stated central bare-mass sequences inside the common interval.
+
+Outside this credit: No interacting renormalized zero-gluino-mass trajectory.; No convergence between different spacings or uniform zero-temperature mass endpoint.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
+- [n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md), sections 1–3 (assessed main; proof note)
 - [n1/supercurrent_source_integrals.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_source_integrals.md), sections 5 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
+- [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
+- [n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json) (open pull request #8; finite certificate)
 
 ### C09
 
@@ -1635,8 +1799,8 @@ Remaining condition: The assessed Wilson proof does not supply the stated normal
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1646,11 +1810,53 @@ Remaining condition: The assessed Wilson proof does not supply the stated normal
 
 **Dependencies:** [A05](#a05), [C05](#c05)
 
-**Current gap or scope boundary:** The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.
+**Current gap or scope boundary:** The complete compact one-loop match is established for native four-corner and Wilson routes, including finite matching terms and fixed-volume bridges. The original anisotropic action still needs its own matching analysis. No route has a uniform nonperturbative running-parameter remainder.
 
-**Next concrete action:** Expand the actual physical fiber integral with the same normalization and identify its relevant/marginal gauge coefficient.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** uniform finite-scale analytic gate.
+
+**Native original assessment.** The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.
+
+Remaining condition: The joint stationary gauge/ghost/Majorana block has coefficient six and its fine/coarse determinant cancellation. A proof matching that perturbative background calculation to the exact physical compact blocking map is not supplied by this fact alone.
+
+Next route action: Expand the actual physical fiber integral with the same normalization and identify its relevant/marginal gauge coefficient.
+
+**Native four-corner assessment.** The actual four-corner compact gauge and native Majorana vertices satisfy the one-loop hypotheses, giving gauge/ghost coefficient -22/3 and adjoint Majorana coefficient +4/3. Positive physical infrared masses retain every mode. The exact full native heat/Pfaffian factor and the actual compact fiber have a coefficientwise fixed-volume Laplace bridge. Stationary coarse symbols and vertices, Haar/Schur composition and physical source normalization identify the first-step logarithm while retaining both finite matching constants. Relevant and marginal bare and blocked channels are distinguished.
+
+Hypothesis checks:
+
+- The four-corner measure is used with its own actual action; the original anisotropic action is not identified with it.
+- Actual nonlinear reconstructed vertices and average derivatives are checked, and physical zero modes are retained under an explicitly auxiliary infrared prescription.
+- The finite massless full-torus integral is not replaced by an ordinary Gaussian saddle expansion.
+
+Outside this credit: No value assigned to the finite scheme matching constant.; No uniform multiscale remainder or interacting running trajectory.; No original-native completion transfer.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md), sections full note (open pull request #8; scope review)
+- [n1/research/stage30_20261124/perturbative/matching_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/matching_certificate.json) (open pull request #8; finite certificate)
+
+**Wilson–Majorana assessment.** Actual Wilson gauge/ghost and full adjoint Majorana symbols and vertices satisfy the one-loop lattice theorem on the massless perturbative branch. Their complete coefficients are -22/3 and +4/3, totaling -6 in the inverse-coupling logarithm. The actual compact Haar fiber has a unique flat minimum at coarse identity, an explicit constrained Hessian gap, and a coefficientwise fixed-volume Laplace expansion with the full normalized fine Pfaffian and sources. Exact Schur composition identifies the first-step coefficient, including the difference of finite matching constants. All symmetry-allowed relevant and marginal terms are identified.
+
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- Positive physical infrared masses retain every gauge, ghost and fermion mode; thermal winding terms belong to the finite continuum response.
+- The logarithmic coefficient is not claimed for a fixed nonzero dimensionless mass as spacing vanishes.
+- The fixed-ratio coarse symbols and their interaction vertices are checked, not inferred solely from a determinant identity.
+
+Outside this credit: The finite matching constant is not set to zero or evaluated numerically.; No fixed-volume Laplace remainder is promoted to a uniform scale induction.; No nonperturbative critical mass or full coupling trajectory.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md), sections full note (open pull request #8; scope review)
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
@@ -1658,6 +1864,13 @@ Remaining condition: The assessed Wilson proof does not supply the stated normal
 - [n1/smooth_gluino_force.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/smooth_gluino_force.md) (assessed main; proof note)
 - [n1/smooth_gauge_force.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/smooth_gauge_force.md) (assessed main; proof note)
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md), sections 1-5 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md), sections full note (open pull request #8; scope review)
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/compact_one_loop_independent_review.md), sections full note (open pull request #8; scope review)
+- [n1/research/stage30_20261124/perturbative/matching_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/matching_certificate.json) (open pull request #8; finite certificate)
 
 ### C10
 
@@ -1667,7 +1880,7 @@ Remaining condition: The assessed Wilson proof does not supply the stated normal
 |---|---|---:|---|
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -1677,9 +1890,9 @@ Remaining condition: The assessed Wilson proof does not supply the stated normal
 
 **Dependencies:** [C04](#c04), [C05](#c05)
 
-**Current gap or scope boundary:** The complete native density/operator norm is established, including the actual massless input and all source coefficients. Its extensive envelope grows by 81 per block, and its local-polymer companion has a conditional smallness radius. A critical local domain for the actual massless trajectory and the estimates paying those losses remain C11-C12; the Wilson kernel/source application is not established.
+**Current gap or scope boundary:** All routes have a complete density/source norm and exact block estimates with explicit extensive losses and conditional local hypotheses. The critical local domain and the bounds paying those losses remain C11-C12 and C18.
 
-**Next concrete action:** Use the native unconditional density bounds and exact physical rescaling to construct a critical local domain and actual conditional gauge-integration estimate in C11. Do not assume the massless free Gaussian lies in the contact-reference small-polymer radius. Derive a separate application for the Wilson route before crediting it.
+**Next concrete action:** Develop the actual critical gauge/source integration and running-parameter construction in C07 and C11-C18, preserving this milestone's normalization and stated scope.
 
 **Difficulty:** norm design constrained by counterexamples.
 
@@ -1719,11 +1932,21 @@ Closure evidence:
 - [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 1-4, 6-10; equations (9)-(13b), (18), (21), (24), (26)-(29) (open pull request #8; proof note) — Unconditional full-density norm and actual native input; conditional local companion; exact physical source scaling and explicit extensive loss.
 - [n1/research/milestone25_20261124/density_norm_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md), sections 1-6 (open pull request #8; scope review) — Independent review against every unchanged C10 acceptance condition, including the massless-background and source-radius corrections.
 
-**Wilson–Majorana assessment.** The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.
+**Wilson–Majorana assessment.** An independently defined exterior decomposition norm retains every gauge-dependent Grassmann degree and local source tag. Concatenation, Pfaffian Gram contraction, actual conditional Haar/Berezin integration and physical dilation have proved bounds. The full contact-reference conditional covariance has eigenvalues one third and one half. Radius two is contractive. The actual Wilson density has a stated extensive envelope, and the local-polymer companion verifies its Wilson reference hypotheses while retaining its explicit smallness condition.
 
-Remaining condition: The existing fine Gaussian source norms and fixed-family mass endpoint do not give closure for the full non-Gaussian joint density.
+Hypothesis checks:
 
-Next route action: Specify a weighted source-density/Grassmann-degree norm; prove its first contraction and rescaling bounds without assuming finite sixth inverse moments.
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+
+Outside this credit: The extensive exponent grows by 81 per physical block.; The actual massless Wilson input is not shown to satisfy the conditional small-activity domain.; No uniform normalized physical source ratio follows from unnormalized contractivity.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/joint_density_norm.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
@@ -1734,6 +1957,9 @@ Next route action: Specify a weighted source-density/Grassmann-degree norm; prov
 - [n1/research/milestone25_20261124/density_norm_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/density_norm_scope_review.md), sections 1-6 (open pull request #8; scope review) — Independent review against every unchanged C10 acceptance condition, including the massless-background and source-radius corrections.
 - [n1/research/milestone25_20261124/verify_joint_density_norm.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/verify_joint_density_norm.py) (open pull request #8; finite certificate) — Exact finite identities only.
 - [n1/research/milestone25_20261124/norm_certificate_results.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/norm_certificate_results.json) (open pull request #8; finite certificate) — Executed complete finite Gaussian, reblocking, product, and noncommutative fiber checks.
+- [n1/research/stage30_20261124/wilson/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/joint_density_norm.md), sections full note (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
+- [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
 ### C11
 
@@ -1742,7 +1968,7 @@ Next route action: Specify a weighted source-density/Grassmann-degree norm; prov
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
 | Native original | partial | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
+| Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
 
 **Full credit requires:**
@@ -1753,15 +1979,23 @@ Next route action: Specify a weighted source-density/Grassmann-degree norm; prov
 
 **Dependencies:** [C05](#c05), [C10](#c10)
 
-**Current gap or scope boundary:** The original-measure fixed-volume weak-coupling asymptotics are partial inputs. C10 now supplies unconditional density/source operator bounds with an explicit extensive envelope and a conditional local-polymer companion. Missing are a critical local domain adapted to the actual massless quadratic and weak-coupling gauge backgrounds, and volume- and step-independent control of their complete conditional source density. The contact-reference smallness condition cannot be assumed for the native free Gaussian.
+**Current gap or scope boundary:** Native complete-domain variance and critical Gaussian extraction are partial inputs. No route has the full all-degree actual small-field gauge integration theorem with volume- and step-independent constants.
 
 **Next concrete action:** Carry the non-small massless quadratic and weak-coupling gauge backgrounds exactly, establish a valid local interaction domain, and prove one actual conditional gauge-integration estimate for the complete source density with every determinant and induced interaction retained.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
-**Native original assessment.** The newest original-measure result gives exact fixed-lattice weak-coupling partition asymptotics and a signed leading Ward cancellation. Its constants depend on the fixed lattice size; it does not provide the required uniform interaction/source norm or scale-induction estimate.
+**Native original assessment.** The actual complete lifted fiber has a volume-uniform Poincare bound under the recorded small coarse-background conditions. A local critical Gaussian extraction retains the non-small Majorana quadratic and bounds the local Taylor corrections. This does not supply the full connected source interaction norm under actual gauge integration or uniform step constants.
 
-**Native four-corner assessment.** The linearized curl bound, fixed-volume vacuum calculation, and conditional variance estimates are inputs; they do not establish this source-inclusive small-field integration theorem.
+Remaining condition: Integrate all fine gauge fluctuations in a critical joint source domain with connected local bounds uniform in volume and scale number, including every nonlinear correction.
+
+Next route action: Integrate all fine gauge fluctuations in a critical joint source domain with connected local bounds uniform in volume and scale number, including every nonlinear correction.
+
+**Native four-corner assessment.** The actual complete lifted fiber has a volume-uniform Poincare bound under the recorded small coarse-background conditions. A local critical Gaussian extraction retains the non-small Majorana quadratic and bounds the local Taylor corrections. This does not supply the full connected source interaction norm under actual gauge integration or uniform step constants.
+
+Remaining condition: Integrate all fine gauge fluctuations in a critical joint source domain with connected local bounds uniform in volume and scale number, including every nonlinear correction.
+
+Next route action: Integrate all fine gauge fluctuations in a critical joint source domain with connected local bounds uniform in volume and scale number, including every nonlinear correction.
 
 **Wilson–Majorana assessment.** The linearized curl bound, fixed-volume vacuum calculation, and conditional variance estimates are inputs; they do not establish this source-inclusive small-field integration theorem.
 
@@ -1776,6 +2010,11 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md) (assessed main; proof note)
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
 - [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 3-4, 10 (open pull request #8; proof note) — Available unconditional input and block bounds; the massless critical local domain and its useful uniform estimates remain unproved.
+- [n1/research/stage30_20261124/gauge/actual_fiber_poincare.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/actual_fiber_poincare.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/product_ball_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/product_ball_covariance.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/critical_gaussian_extraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/critical_gaussian_extraction.md) (open pull request #8; proof note)
 
 ### C12
 
@@ -1783,8 +2022,8 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 
 | Route | Status | Earned | Closure evidence availability |
 |---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
+| Native original | partial | 0/2 | Not closed |
+| Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
 
 **Full credit requires:**
@@ -1795,15 +2034,23 @@ Next route action: Prove one conditional small-field gauge-integration estimate 
 
 **Dependencies:** [C10](#c10), [C11](#c11)
 
-**Current gap or scope boundary:** Current plaquette probabilities and smooth/static-neighborhood suppression do not bound all source-weighted large-field contributions. The C10 unconditional norm retains every coefficient, but its extensive envelope and the unproved native critical local domain leave the required spatial combinatorics and scale accumulation uncontrolled.
+**Current gap or scope boundary:** Native simultaneous lifted-law tails give partial source-weighted control at the vacuum fiber. No complete actual joint-norm complement estimate and scale accumulation theorem is established.
 
 **Next concrete action:** After fixing the actual massless local domain in C11, bound a connected complementary-field contribution in that domain, including its full physical source weight, the entire coarse image, topology, and the spatial combinatorics needed to sum scales.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
-**Native original assessment.** Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.
+**Native original assessment.** A simultaneous bad-link estimate and rooted animal sum hold for the stated vacuum lifted law, and each fixed finite source coefficient has a Gram-weighted bound. General coarse-background centering, physical normalization, all-degree interaction support and scale accumulation remain uncontrolled.
 
-**Native four-corner assessment.** Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.
+Remaining condition: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
+
+Next route action: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
+
+**Native four-corner assessment.** A simultaneous bad-link estimate and rooted animal sum hold for the stated vacuum lifted law, and each fixed finite source coefficient has a Gram-weighted bound. General coarse-background centering, physical normalization, all-degree interaction support and scale accumulation remain uncontrolled.
+
+Remaining condition: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
+
+Next route action: Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained.
 
 **Wilson–Majorana assessment.** Current plaquette probabilities and smooth/static-neighborhood suppression constrain possible arguments; they do not bound all source-weighted large-field contributions.
 
@@ -1818,6 +2065,8 @@ Next route action: Bound one connected complementary-field contribution in the C
 - [n1/supercurrent_source_integrals.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_source_integrals.md) (assessed main; proof note)
 - [n1/gluino_kernel_tails.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_kernel_tails.md) (assessed main; proof note)
 - [n1/research/milestone25_20261124/joint_density_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/joint_density_norm.md), sections 10 (open pull request #8; proof note) — The explicit extensive loss and conditional local radius identify requirements for large-field induction; no C12 estimate is proved.
+- [n1/research/stage30_20261124/gauge/joint_bad_link_tail.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/joint_bad_link_tail.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/gauge/poincare_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/poincare_independent_review.md) (open pull request #8; scope review)
 
 ### C13
 
@@ -1867,15 +2116,23 @@ Next route action: Bound one connected complementary-field contribution in the C
 
 **Dependencies:** [C08](#c08), [C10](#c10)
 
-**Current gap or scope boundary:** The latest original-native result controls a separated propagation lower bound and an absolute curvature-row reduction. The retained low-energy source expectation under the full gauge law, its normalization, and cutoff-uniform endpoint criterion remain unresolved. The scalar inverse and gapped fine operator alone do not control that criterion.
+**Current gap or scope boundary:** The native complete-source finite-rank-mass identity makes the remaining partition ratio explicit; its cutoff-uniform bound is open. Same-cutoff auxiliary mass removal and finite thermal positivity do not close the physical infrared hierarchy on the Wilson route.
 
 **Next concrete action:** Use the existing two-sided site/continuum resolvent comparison and the physical source weights to prove one explicit normalized infrared criterion.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
-**Native four-corner assessment.** Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.
+**Native original assessment.** The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
 
-Remaining condition: Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.
+Remaining condition: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
+
+Next route action: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
+
+**Native four-corner assessment.** The complete native exterior source norm equals a positive finite-rank-mass weight, including every exact kernel and saturated coefficient. Integration reduces the desired bound to a ratio of that probe partition function and this route's own massless partition. The strictly positive probe-mass comparison degenerates at the zero endpoint; no cutoff-uniform ratio bound is proved.
+
+Remaining condition: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
+
+Next route action: Bound the complete finite-rank probe partition ratio uniformly at physical resolution, or supply another full-source endpoint estimate under this route's own normalized law.
 
 **Wilson–Majorana assessment.** Mass removal, eigenvalue counts, finite-resolution transfer identities, and conditional resampling estimates do not yet prove the required global cutoff-uniform physical infrared criterion.
 
@@ -1892,6 +2149,16 @@ Remaining condition: Mass removal, eigenvalue counts, finite-resolution transfer
 - [n1/separated_spin_curvature.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.md), sections 1-3 (assessed main; proof note) — Additional partial input at assessed main; no completion credit.
 - [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_pair.md), sections 6 (assessed main; proof note) — Additional partial input at assessed main; no completion credit.
 - [n1/research/milestone25_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md) (open pull request #8; scope review) — Scope assessment of the upstream advance; no full reproof or added completion point.
+- [n1/research/stage30_20261124/infrared/full_source_mass_envelope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_mass_envelope.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/full_source_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/infrared/full_source_mass_envelope_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_mass_envelope_verification.json) (open pull request #8; finite certificate)
+- [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/chiral_pair.md), sections 7-8 (assessed main; proof note) — Updated finite-spacing bare mass bounds and complex mass zeros; no complete upper source control.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/localized_site_mass_pair.md), sections 1-5 (assessed main; proof note) — Local paired-mode/action alternative, retaining its unrestricted-probability gap.
+- [n1/research/stage30_20261124/infrared/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_scope.md) (open pull request #8; scope review)
+- [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Actual original-law local charge/index and raw Hodge-energy estimates.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/localized_site_mass_pair.md), sections 6 (assessed main; proof note) — Exact probability for a constructed neutral-pair set, not the unrestricted event.
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 
 ### C15
 
@@ -2070,6 +2337,12 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/separated_spin_curvature.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.md), sections 1-3 (assessed main; proof note) — Additional partial input at assessed main; no completion credit.
 - [n1/research/milestone25_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md) (open pull request #8; scope review) — Scope assessment of the upstream advance; no full reproof or added completion point.
 - [n1/separated_spin_curvature.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/separated_spin_curvature.py) (assessed main; finite certificate) — Finite normalization and noncommuting resolvent checks only.
+- [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/chiral_pair.md), sections 7-8 (assessed main; proof note) — Updated finite-spacing bare mass bounds and complex mass zeros; no complete upper source control.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/localized_site_mass_pair.md), sections 1-5 (assessed main; proof note) — Local paired-mode/action alternative, retaining its unrestricted-probability gap.
+- [n1/research/stage30_20261124/infrared/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_scope.md) (open pull request #8; scope review)
+- [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Actual original-law local charge/index and raw Hodge-energy estimates.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/localized_site_mass_pair.md), sections 6 (assessed main; proof note) — Exact probability for a constructed neutral-pair set, not the unrestricted event.
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 
 ### D02
 
@@ -2197,6 +2470,12 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
 - [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_pair.md), sections 6 (assessed main; proof note) — Additional partial input at assessed main; no completion credit.
 - [n1/research/milestone25_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md) (open pull request #8; scope review) — Scope assessment of the upstream advance; no full reproof or added completion point.
+- [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/chiral_pair.md), sections 7-8 (assessed main; proof note) — Updated finite-spacing bare mass bounds and complex mass zeros; no complete upper source control.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/localized_site_mass_pair.md), sections 1-5 (assessed main; proof note) — Local paired-mode/action alternative, retaining its unrestricted-probability gap.
+- [n1/research/stage30_20261124/infrared/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_scope.md) (open pull request #8; scope review)
+- [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Actual original-law local charge/index and raw Hodge-energy estimates.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/localized_site_mass_pair.md), sections 6 (assessed main; proof note) — Exact probability for a constructed neutral-pair set, not the unrestricted event.
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 
 ### D06
 
@@ -2406,7 +2685,7 @@ Remove regulator defects and establish the complete local Ward identities, colli
 |---|---|---:|---|
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2418,9 +2697,9 @@ Remove regulator defects and establish the complete local Ward identities, colli
 
 **Additional hypotheses to track:** The exact regulator symmetry group; The source-level axial selection law from gate A.
 
-**Current gap or scope boundary:** Conditional elimination of two relevant channels is not a proof of nonperturbative restoration.
+**Current gap or scope boundary:** The actual four-corner and thermal Wilson channel bases are established. The original anisotropic classification remains partial. None of these classifications proves a renormalized quantum breaking expansion.
 
-**Next concrete action:** Enumerate all dimension-nine-halves original-action anisotropic contractions under its actual permutation group, including possible three-gluino channels, without using the stronger repaired-action symmetry.
+**Next concrete action:** Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.
 
 **Difficulty:** technical.
 
@@ -2434,6 +2713,8 @@ Closure evidence:
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 6 (assessed main; proof note) — Two relevant spinors and their explicitly conditional consistency exclusion.
 
 Remaining condition: Enumerate the complete local basis through dimension nine halves for the actual original-action symmetry, retaining its anisotropic contractions and all possible cubic-gluino channels.
+
+Next route action: Enumerate all dimension-nine-halves original-action anisotropic contractions under its actual permutation group, including possible three-gluino channels, without using the stronger repaired-action symmetry.
 
 **Native four-corner assessment.** The four-corner action is exactly invariant under signed coordinate permutations for arbitrary admissible, noncommuting links. The same reconstructed fermion geometry transforms covariantly under proper rotations, and the exact axial source law holds before either gauge integration. Consequently the proper-hypercubic local spinor classification applies to this action: the cubic-gluino multiplicity vanishes, the relevant curvature-gluino channels have the wrong axial character, and the dimension-nine-halves derivative channels reduce to the displayed divergences, gauge equation, and Bianchi identity. This closes only the finite local operator-basis problem.
 
@@ -2450,16 +2731,33 @@ Closure evidence:
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 1,2 (assessed main; proof note) — Reconstruction covariance and exact four-corner rotation symmetry.
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 1-3 (assessed main; proof note) — Axial law, cubic-gluino character count, and complete stated proper-hypercubic local basis.
 
-**Wilson–Majorana assessment.** The native axial-source classification cannot be imported into the Wilson action, whose mass and Wilson terms have their own explicit chiral breaking. The assessed Wilson transfer/source documents do not supply the complete matching current-breaking basis.
+**Wilson–Majorana assessment.** The actual spatially cubic antiperiodic thermal model has 96 signed coordinate transformations. Exact character averages and the full Clifford/Fierz calculation give two dimension-seven-halves channels, twelve dimension-nine-halves derivative channels, one independent cubic gluino channel, and two mass descendants at nonzero mass. All divergences, Bianchi relations and full variational equations are recorded separately. The thirteen derivative/cubic channels have relation rank eleven in the stated continuum-jet quotient, leaving two possible obstruction classes without declaring either an actual anomaly.
 
-Remaining condition: Classify the local breaking and mixing channels for the actual Wilson action and its stated discrete symmetries.
+Hypothesis checks:
 
-Next route action: Classify all current-breaking and mixing channels through dimension nine halves for the actual Wilson action, including its explicit axial breaking and its exact discrete symmetries.
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- Time-space exchanges are not symmetries of this spin structure. Electric/magnetic and temporal/spatial channels remain independent.
+- Continuum-jet quotient relations are not imposed on the finite clover/difference identity.
+
+Outside this credit: No nonperturbative renormalized insertion expansion or anomaly cancellation.; No restored rotation or supersymmetry statement.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/thermal_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/thermal_channels.md), sections 1-6 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 1-3,6 (assessed main; proof note) — Complete proper-hypercubic basis for the repaired action; two dimension-seven-halves channels for the original action with only conditional consistency elimination.
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2-3 (assessed main; proof note) — Four-corner symmetry and exact smaller symmetry group of the original action.
+- [n1/research/stage30_20261124/wilson/ward/thermal_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/thermal_channels.md), sections 1-6 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 ### E02
 
@@ -2469,7 +2767,7 @@ Next route action: Classify all current-breaking and mixing channels through dim
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2481,9 +2779,9 @@ Next route action: Classify all current-breaking and mixing channels through dim
 
 **Additional hypotheses to track:** Complete finite source functional and positive vacuum normalization from gate A.
 
-**Current gap or scope boundary:** This identity does not show that its gauge-force right side vanishes.
+**Current gap or scope boundary:** Each route has its own exact separated current defect on the joint measure. None of these finite identities proves disappearance of the dynamical defect.
 
-**Next concrete action:** Use the exact defect as the input to E07 rather than replacing the gauge field by a smooth classical background.
+**Next concrete action:** Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.
 
 **Difficulty:** technical.
 
@@ -2514,13 +2812,29 @@ Closure evidence:
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note) — Explicit corner action, two-sided comparison inputs, and transfer of sector trial bounds to corner expectations.
 - [n1/sector_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/sector_normalization.md), sections 1-3 (assessed main; proof note) — The normalization argument whose stated gauge hypotheses are supplied for corners.
 
-**Wilson–Majorana assessment.** The native physical Dirac/Bianchi source identity is not the Wilson regulated Ward identity. The Wilson route needs its own exact divergence/defect identity with its Wilson-term contribution and source contacts.
+**Wilson–Majorana assessment.** The full clover current has an exact central divergence with gauge-force coefficient minus one in full color normalization, equivalently plus two in trace normalization. The actual Wilson force, product/Bianchi/force-mismatch defects, scalar mass, Wilson term and every ordered source contact are explicit. Complete source minors and the positive thermal partition justify the fixed-cutoff zero-mass limit on all kernel strata. There is no imported native topological selection rule.
 
-Remaining condition: Derive the exact separated current identity for the Wilson joint gauge/Majorana source functional.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- At bare mass zero the kernel is the complete four-spinor tensor parallel-color space. The two-source coefficient and its first link derivative vanish on the actual nontrivial zero-mass kernel strata; the full polynomial formula remains valid.
+
+Outside this credit: No conservation of the bare current or disappearance of its dynamical defect.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 1-4 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 4 (assessed main; proof note) — Charge-zero numerator and denominator, exact coefficient plus two, and massless source domination at fixed cutoff.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 1-4 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 
 ### E03
 
@@ -2593,7 +2907,7 @@ Remaining condition: Compute and normalize the Wilson current-spectator collisio
 |---|---|---:|---|
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2605,9 +2919,9 @@ Remaining condition: Compute and normalize the Wilson current-spectator collisio
 
 **Additional hypotheses to track:** Differentiability of the finite source functional and local reconstruction.
 
-**Current gap or scope boundary:** A finite-cutoff differentiation identity is not a cutoff-uniform bound on its summed terms.
+**Current gap or scope boundary:** The full source-minor derivative and actual Haar identity are established separately on all routes. Their physically rescaled normalized sums remain E07.
 
-**Next concrete action:** Bound the normalized sum of the resulting source-weighted terms in physical units, as specified in E07.
+**Next concrete action:** Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.
 
 **Difficulty:** technical.
 
@@ -2639,13 +2953,32 @@ Closure evidence:
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note) — Explicit four-corner gauge energy and its own normalization inputs.
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 5 (assessed main; proof note) — Admissibility collar and the underlying finite-link Haar argument.
 
-**Wilson–Majorana assessment.** Compact-link differentiation is available in principle, but the assessed Wilson source/transfer documents do not supply the corresponding complete differentiated current-source functional, all moving source terms, and the regulated current-force decomposition. A generic Haar identity does not close this source-inclusive milestone.
+**Wilson–Majorana assessment.** Differentiating the full normalized fine block yields every moving source/average row, the lifted scalar derivative, the complete coarse matrix derivative and all zero-, two- and four-position minors. The formula is polynomial through physical zeros and gives the actual full-domain Haar identity. A positive-mass full-lattice Wilson example has a vanishing two-source coefficient with nonzero link derivative i/2 times its full thermal Pfaffian, so value-zero coefficients cannot be discarded. This is distinguished from the stronger actual bare-zero kernel vanishing and the generic skew corank-four example.
 
-Remaining condition: Derive the Wilson current-source differentiation identity directly from its complete finite Grassmann source polynomial.
+Hypothesis checks:
+
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- Only the gapped fine inverse enters the global formula. A physical inverse is used solely to verify the explicit positive-mass example.
+- The example is a covariant external source tensor, not a claim of a nonzero gauge-averaged colored observable.
+
+Outside this credit: No volume- or cutoff-uniform normalized differentiated-source estimate.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/source_link_derivative.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md), sections 1-4; (8a)-(8d) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_link_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_link_variation.md), sections 1-2,6 (assessed main; proof note) — Bordered Pfaffian derivative, exact source Haar identity, gauge-force decomposition, and the rank-four derivative example.
+- [n1/research/stage30_20261124/wilson/ward/source_link_derivative.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md), sections 1-4; (8a)-(8d) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 ### E05
 
@@ -2720,7 +3053,7 @@ Remaining condition: Construct the corresponding local subtraction for the Wilso
 |---|---|---:|---|
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | open | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -2732,13 +3065,13 @@ Remaining condition: Construct the corresponding local subtraction for the Wilso
 
 **Additional hypotheses to track:** Complete regulated source functional.
 
-**Current gap or scope boundary:** The exact full physical-source Ward defect is established at fixed cutoff for both native routes, after correcting the odd-parameter relative sign. Its complete renormalized physical limit, including collar and reconstruction terms, remains E07-E08. No corresponding full Wilson identity is supplied.
+**Current gap or scope boundary:** Every route now has its own complete finite-regulator supersymmetry source functional, retaining all actual defects. Physical restoration and the renormalized insertion theorem remain E07-E08.
 
-**Next concrete action:** Use the complete defect in equation (17) as the input to E07 and E08, retaining every source, conditional covariance, frame/averaging derivative, collar term, and zero-mode coefficient. Prove source-weighted physical bounds before asserting restoration.
+**Next concrete action:** Use the complete actual-regulator identities and channel basis in the source-weighted physical estimates of E07-E08; do not infer restoration from the finite identity.
 
 **Difficulty:** major.
 
-**Scope restriction:** The completed statement is an exact identity on arbitrary finite smooth smeared physical source polynomials, with the entire regulator defect retained. It is neither finite-spacing supersymmetry of the measure nor a continuum current or charge-algebra theorem.
+**Scope restriction:** Every route now has its own complete finite-regulator supersymmetry source functional, retaining all actual defects. Physical restoration and the renormalized insertion theorem remain E07-E08.
 
 **Native original assessment.** The full commuting spinor parameter defines a left odd derivation with Q A=+g lambda^T C gamma xi and Q lambda=-gamma(F)xi/g, obtained by converting the established even variation with an odd parameter. Haar integration by parts is applied to the complete unnormalized physical insertion, including its fine covariance. Equation (17) retains gauge, heat, site, fermion/mass, odd-divergence, source, bundle, averaging, and collar contributions. Gapped source minors and the fixed-cutoff heat derivative give the massless identity through every kernel stratum. The calculation uses this route's own gauge-action derivative and positive integrated partition function.
 
@@ -2776,11 +3109,25 @@ Closure evidence:
 - [n1/research/milestone25_20261124/regulated_ward_functional.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md), sections 1-6; equations (1)-(21), especially (17) (open pull request #8; proof note) — Complete supersymmetry-normalized finite-cutoff source identity and coefficientwise massless continuation.
 - [n1/research/milestone25_20261124/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/ward_independent_review.md), sections 1-5 (open pull request #8; scope review) — Independent review, including the caught parity error and its corrected continuum action cancellation.
 
-**Wilson–Majorana assessment.** A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.
+**Wilson–Majorana assessment.** A full four-component antiperiodic commuting spinor parameter defines an actual odd variation of all compact links and original Majorana variables. Its endpoint gauge tangent and gluino change have the correct physical normalization and thermal continuation. The Haar/Berezin divergence is zero; the complete action variation retains its point-split cubic term. The exact arbitrary-source identity includes the displayed current defect, every graded source/contact term and the temporal seam. The complete block derivatives transport it through all conditional integrations without dividing out a physical Pfaffian.
 
-Remaining condition: A nilpotent twisted subcharge or a chosen-density local quantum master action is not the requested physical Ward functional.
+Hypothesis checks:
 
-Next route action: Extend the exact two-source change-of-variables calculation to a general source polynomial, retaining its moving-row terms and full Majorana grading.
+- All compact SU(2) links, one complete adjoint Majorana field, Wilson parameter one, periodic gauge fields and antiperiodic temporal fermions on spatially cubic thermal boxes.
+- The common bare-mass interval is |m| <= 1/2592. Hopping and canonical field normalizations, including every source factor, are retained.
+- No native result is credited to this route without a separate proof. Every fine and coarse field and all original source coefficients remain present.
+- A nonzero constant spinor is incompatible with the thermal spin structure; its continued seam difference is retained.
+- Original fields have a fixed site frame and the full compact domain, so no moving-bundle or admissibility-boundary term is omitted.
+
+Outside this credit: No exact unbroken finite thermal supersymmetry.; No vanishing renormalized defect, conserved current, charge operator or supercharge algebra.
+
+Closure evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 5-7 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/ward/source_link_derivative.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md), sections 2-4 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 **Supporting or partial evidence:**
 
@@ -2795,6 +3142,11 @@ Next route action: Extend the exact two-source change-of-variables calculation t
 - [n1/research/milestone25_20261124/continuum_sign_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/continuum_sign_verification.json) (open pull request #8; finite certificate)
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.md), sections 7 (open pull request #8; proof note) — Consistent correction of the odd-derivation square sign; the zero-expectation conclusion is unchanged.
 - [n1/supercurrent_channels.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/supercurrent_channels.py) (open pull request #8; finite certificate)
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 5-7 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/ward/source_link_derivative.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/source_link_derivative.md), sections 2-4 (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
+- [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
 ### E07
 
@@ -2843,6 +3195,12 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/chiral_curvature_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0680103e15cc6f5703fedf3ab9899c3a4b94a151/n1/chiral_curvature_response.md), sections 1-3 (assessed main; proof note) — Additional partial input at assessed main; no completion credit.
 - [n1/research/milestone25_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/upstream_scope.md) (open pull request #8; scope review) — Scope assessment of the upstream advance; no full reproof or added completion point.
 - [n1/research/milestone25_20261124/regulated_ward_functional.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/regulated_ward_functional.md), sections 5-7 (open pull request #8; proof note) — The complete exact defect to be estimated; its vanishing limit remains open.
+- [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/chiral_pair.md), sections 7-8 (assessed main; proof note) — Updated finite-spacing bare mass bounds and complex mass zeros; no complete upper source control.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8996ab7a3c8f15fce8c03bd686449d415038c09c/n1/localized_site_mass_pair.md), sections 1-5 (assessed main; proof note) — Local paired-mode/action alternative, retaining its unrestricted-probability gap.
+- [n1/research/stage30_20261124/infrared/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_scope.md) (open pull request #8; scope review)
+- [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Actual original-law local charge/index and raw Hodge-energy estimates.
+- [n1/localized_site_mass_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/localized_site_mass_pair.md), sections 6 (assessed main; proof note) — Exact probability for a constructed neutral-pair set, not the unrestricted event.
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)
 
 ### E08
 

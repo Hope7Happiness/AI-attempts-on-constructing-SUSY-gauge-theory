@@ -243,3 +243,96 @@ Evidence:
 
 - [n1/research/milestone25_20261124/quartic_analysis.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_analysis.md), sections 1-6 (open pull request #8; proof note)
 - [n1/research/milestone25_20261124/quartic_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a949eb8410ecba2ff8633ac152ba785ae45e4f/n1/research/milestone25_20261124/quartic_certificate.json) (open pull request #8; finite certificate)
+
+## G20
+
+**Do not infer admissible-fiber convexity from a small plaquette threshold.**
+
+An explicit two-link configuration proves nonconvexity of the actual logarithmic fiber at arbitrarily small thresholds. The accepted Poincare proof controls its actual boundary; a bulk Hessian estimate alone does not supply weighted covariance on that domain.
+
+Related milestones: [C07](catalog.md#c07), [C11](catalog.md#c11), [C12](catalog.md#c12).
+
+Evidence:
+
+- [n1/research/stage30_20261124/admissible_fiber_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/admissible_fiber_geometry.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/admissible_geometry_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/gauge/actual_fiber_poincare.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/gauge/actual_fiber_poincare.md) (open pull request #8; proof note)
+
+## G21
+
+**Do not identify repeated thin-edge coarse variables with stationary cell averages.**
+
+The full free transverse covariance of the actual ordered-edge block grows at least linearly with its blocking ratio at fixed nonzero coarse momentum. All aliases contribute. This obstructs a proposed uniform reference comparison, while leaving the fixed-ratio one-loop pole and finite matching intact.
+
+Related milestones: [C05](catalog.md#c05), [C09](catalog.md#c09), [C11](catalog.md#c11), [C17](catalog.md#c17).
+
+Evidence:
+
+- [n1/research/stage30_20261124/perturbative/thin_edge_covariance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/thin_edge_covariance.md) (open pull request #8; proof note)
+
+## G22
+
+**A positive complete-source mass envelope still needs its physical partition-ratio bound.**
+
+The exact exterior norm identity retains all source coefficients and kernel saturation. A finite-rank positive-mass polynomial or an extensive source-free estimate does not bound its ratio to the massless partition uniformly in the cutoff. Comparing two positive probe masses degenerates at zero.
+
+Related milestones: [C14](catalog.md#c14), [C18](catalog.md#c18), [D01](catalog.md#d01), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/research/stage30_20261124/infrared/full_source_mass_envelope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_mass_envelope.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/mass_probe_endpoint_attempt.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/full_source_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/full_source_independent_review.md) (open pull request #8; scope review)
+
+## G23
+
+**Use the actual thermal coordinate group and keep the temporal source seam.**
+
+Antiperiodic temporal fermions and periodic spatial fermions leave the 96-element spatial-cubic group with independent time reflection. They permit separate electric/magnetic channels and a cubic gluino channel. A globally constant nonzero supersymmetry spinor is incompatible with that finite thermal spin structure; its seam term remains in the exact identity.
+
+Related milestones: [B09](catalog.md#b09), [E01](catalog.md#e01), [E06](catalog.md#e06), [E08](catalog.md#e08).
+
+Evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/thermal_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/thermal_channels.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md) (open pull request #8; scope review)
+
+## G24
+
+**The Wilson temporary-mass endpoint is distinct from interacting critical-mass tuning.**
+
+The all-field fine gap and positive thermal normalization hold on an interval around zero bare mass. A very small auxiliary mass gives a controlled same-cutoff comparison. The scalar mass is nevertheless symmetry allowed and receives additive renormalization. No interacting critical trajectory follows from setting the bare mass to zero.
+
+Related milestones: [B08](catalog.md#b08), [B09](catalog.md#b09), [C08](catalog.md#c08), [C16](catalog.md#c16).
+
+Evidence:
+
+- [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (open pull request #8; proof note)
+
+## G25
+
+**Keep finite matching constants and the order of limits in a one-loop compact match.**
+
+The coefficient six fixes the logarithm on the massless perturbative branch. An exact first step also has the difference of finite regulator constants. Auxiliary physical infrared masses retain zero modes; thermal winding terms are finite continuum responses. Fixed-volume Laplace bounds do not supply uniform physical scale induction.
+
+Related milestones: [C09](catalog.md#c09), [C11](catalog.md#c11), [C16](catalog.md#c16), [C17](catalog.md#c17).
+
+Evidence:
+
+- [n1/research/stage30_20261124/wilson/ward/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/compact_one_loop.md) (open pull request #8; proof note)
+- [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md) (open pull request #8; scope review)
+- [n1/research/stage30_20261124/perturbative/compact_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/perturbative/compact_one_loop.md) (open pull request #8; proof note)
+
+## G26
+
+**A local charge bound or a calculated neutral trial probability does not exclude unrestricted paired modes.**
+
+The latest original-native result determines the probability of its constructed neutral-pair set. It gives only a lower bound for the unrestricted paired-mode event, whose total probability is undetermined. Raw local chiral energy balancing supplies no normalized full-source integrability or vanishing current defect.
+
+Related milestones: [C14](catalog.md#c14), [D01](catalog.md#d01), [D05](catalog.md#d05), [E07](catalog.md#e07).
+
+Evidence:
+
+- [n1/research/stage30_20261124/infrared/upstream_second_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/upstream_second_scope.md) (open pull request #8; scope review)

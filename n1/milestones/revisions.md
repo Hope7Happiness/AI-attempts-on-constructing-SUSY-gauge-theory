@@ -143,6 +143,71 @@ critical-mass tasks remain visible. Three additional unscored
 guardrails preserve the parity-sign, critical-background, and
 conditional-law lessons of this contribution.
 
+## Third assessment under version 1.0.0 — 24 November 2026
+
+The proof contribution at
+[`8dacbdc8b7edef99362347318f66de3fa810fbcd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8dacbdc8b7edef99362347318f66de3fa810fbcd)
+closes native four-corner C09 and fifteen milestones on the separate
+Wilson--Majorana route. This is an evidence update under the same
+75-milestone, 100-point map. No title, acceptance statement, weight,
+dependency, category or route is revised.
+
+| Route | Second assessment | New completed weight | Third assessment |
+|---|---:|---:|---:|
+| Native original | 24 | 0 | **24** |
+| Native four-corner | 25 | C09: 1 | **26** |
+| Wilson--Majorana | 15 | A08--A09: 2; C01--C06: 6; C08--C10: 3; E01, E02, E04, E06: 4 | **30** |
+
+The coherent headline is **30/100 on Wilson--Majorana**. Its category
+sum is `10+7+9+0+4+0=30`. Native points are not added to that total.
+Cross-route coverage becomes 32, while main-only route totals remain
+20, 21 and zero. The previous 25-point ledger remains retrievable at
+[`cff26453f45907d23767506992f8e8e0bca3899c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cff26453f45907d23767506992f8e8e0bca3899c/n1/milestones/ledger.json).
+
+The complete new proof inventory and independent scope decision are in
+[the research packet](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/README.md)
+and [final accounting review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/final_accounting_review.md).
+The proof tree was published before its immutable evidence pins were
+inserted into the ledger. The subsequent machine comparison is recorded
+in [scope_audit.md](scope_audit.md).
+
+### Scope of the new results
+
+The Wilson all-field fine gap, determinant/source bounds and complete
+block use one normalization and an interval containing negative, zero
+and positive bare masses. The physical coarse variables and all source
+coefficients remain present. Positive thermal normalization supports
+an explicit same-cutoff auxiliary-mass trajectory; it does not tune
+the interacting soft mass. The actual thermal symmetry requires
+electric/magnetic distinctions and one cubic-gluino channel. The
+complete Ward identity retains its Wilson, source and temporal-seam
+defects. The one-loop match keeps its finite constants and its
+fixed-volume remainder qualification.
+
+The native exploration proves a full-domain variance estimate and
+simultaneous bad-link tails, but not the entire connected source
+integration theorem. Its exact positive finite-rank-mass source
+envelope still needs a normalized physical partition-ratio bound.
+Native C11 and C12 are recorded as partial where supported; partial
+status has zero weight. The log-coordinate nonconvexity and repeated
+thin-edge covariance obstruction remain explicit.
+
+Main advanced through
+[`8996ab7a3c8f15fce8c03bd686449d415038c09c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8996ab7a3c8f15fce8c03bd686449d415038c09c)
+and then
+[`58662c2ce8138f5fac997b37a116c6de782aa406`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/58662c2ce8138f5fac997b37a116c6de782aa406).
+Both updates are incorporated and assessed without assigning extra
+completion credit. The second computes the probability of a specified
+neutral paired-mode set; it leaves the unrestricted paired-mode
+probability and the complete physical source bound undetermined.
+
+Seven further unscored guardrails record the actual-domain, thin-edge,
+positive-source-envelope, thermal symmetry, mass-tuning, finite-matching
+and neutral-pair lessons. The work queue now prioritizes the coherent
+Wilson interacting trajectory and gauge/source integration, while
+preserving the unresolved native route targets. No D or F milestone
+has become complete.
+
 ## Procedure for the next revision
 
 When an obligation is split, merged, replaced, or reweighted, append a
