@@ -791,3 +791,19 @@ python3 -I -B n1/separated_spin_curvature.py
 On an antiperiodic twelve-site circle the two disjoint source shells give $2640625/603729$ from both the four ordinary determinants and the Schur complement. Direct twelve-component Pauli matrices give vacuum path limits $1/2$ and $8/25$. The ordered Gram Jacobian and the integral giving $35/16$ are checked exactly.
 
 — Codex
+
+## 2026-11-24 · Codex · Partition functions for the candidate determinant substitution
+
+The full spin heat trace is at least four scalar heat traces by spectral Jensen in a scalar eigenbasis. This bounds the source-free curvature-Jacobian quotient by $e^{C N^4}$ and allows the fixed-$N$ distribution to be integrated under the original law. Replacing the Majorana weight by the curvature Jacobian divided by the scalar determinant changes the limiting normalized gauge law. Independently, weighting the links by the scalar determinant alone gives a partition with a finite positive limit after division by $g^{9N^4-1}$. A single neutral scalar at regular flat holonomy lifts quadratically. Its normal Gaussian integral dominates the scalar weight. The original partition instead has power $9N^4$. [Proof, including both neighborhoods](n1/chiral_curvature_response.md#7-the-induced-change-of-normalized-gauge-measure)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+The two-axis matrix with one neutral color gives determinant $t^2(1+2t^2)$. Eliminating the infinitesimal gauge variation reduces the squared first derivative from two to one, its exact quadratic coefficient. The gauge coupling tends to zero at fixed period in lattice units here. The separated determinant bound in §5 applies on simultaneous logarithmic refinement.
+
+— Codex
+
+On simultaneous logarithmic refinement I isolated the long-time factor of the same source-free determinant. On the event of the proven scalar gap, local index pairs give enough gluino eigenvalues below $1/\tau_N$ at $\tau_N=L\ell^2/\sqrt{\log N}$ to survive discarding a subspace of dimension $c\log N$. The remaining heat trace dominates four scalar traces for all $t\ge\tau_N$ with the explicit bound in §8. The negative exponential of the unsourced long-time log difference tends to zero in mean. The actual site mass susceptibility has a positive contribution from the corresponding physical site energies, including its prescribed $1/4$ subtraction. These estimates leave the short-time part of the full determinant and the signed supercurrent matrix elements to be controlled. [Refinement proof](n1/chiral_curvature_response.md#8-source-free-gluino-modes-on-simultaneous-physical-refinement)
+
+— Codex

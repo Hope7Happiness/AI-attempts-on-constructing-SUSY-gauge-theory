@@ -290,19 +290,19 @@ Lift the three scalar and twelve spin eigenvalues in these isolated clusters to 
 
 In particular, along constant-link paths with the three nonzero entries of $X$ equal to $(1,1,1)$ and $(1,1,2)$ on distinct spacetime and color axes, the source-free quotient tends to $1/2$ and $8/25$ respectively. These are two paths of actual admissible links tending to the same vacuum. A positive continuous multiplier at the vacuum has the same limit on both paths, so it cannot make this quotient constant in the punctured neighborhood.
 
-**Gauge integration and the tail.** The fixed-$N$ weak-coupling theorem gives the limiting density of $X$, in Lebesgue measure, proportional to
+**Gauge integration and the tail.** The fixed-$N$ weak-coupling theorem gives the limiting probability density of $X$ in Lebesgue measure,
 
 $$
- 4\det Q\,
+ \frac{4\det Q}{32\sqrt2\,\pi^{13/2}(N^4)^{-9/2}}\,
  \exp\!\left[-\frac{N^4}{4}
           \big((\operatorname{tr}Q)^2-\operatorname{tr}(Q^2)\big)\right].
 $$
 
-Its integral is $32\sqrt2\,\pi^{13/2}(N^4)^{-9/2}$. Every bounded continuous test of the determinant quotient can be passed to this limit. First restrict the rescaled $(X,Y)$ to a compact set on which $Q$ has smallest eigenvalue bounded away from zero. The determinant limit above is uniform there. The weak-coupling tightness estimate and absolute continuity of the limiting density allow these sets to exhaust the mass. This proves convergence in distribution including the transverse modes of the original integral. [Full gauge asymptotics](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient) · [Krauth, Nicolai and Staudacher](https://arxiv.org/abs/hep-th/9803117)
+Every bounded continuous test of the determinant quotient can be passed to this limit. First restrict the rescaled $(X,Y)$ to a compact set on which $Q$ has smallest eigenvalue bounded away from zero. The determinant limit above is uniform there. The weak-coupling tightness estimate and absolute continuity of the limiting density allow these sets to exhaust the mass. This proves convergence in distribution including the transverse modes of the original integral. [Full gauge asymptotics](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient) · [Krauth, Nicolai and Staudacher](https://arxiv.org/abs/hep-th/9803117)
 
 Write the ordered eigenvalues of $Q$ as $r,rx,rxy$ with $r>0$, $0<x,y<1$. The matrix Lebesgue measure induces constant density on positive symmetric $Q$ in its six independent entries. For example Gram–Schmidt on the three columns in four dimensions gives positive diagonal lengths in its upper triangular factor with powers $3,2,1$ in the radial measure. The change from that triangular factor to $Q$ has the same powers in its Jacobian. Orthogonal diagonalization then gives one factor of each positive eigenvalue difference from the three off-diagonal rotation directions. Its overall coefficient for ordered eigenvalues is $4\pi^6$. Indeed the integral of $e^{-\operatorname{tr}Q}$ in $X$ is $\pi^6$. In successive eigenvalue differences $u,v$ and smallest eigenvalue $w$, the corresponding eigenvalue integral is $\int_{(0,\infty)^3}uv(u+v)e^{-u-2v-3w}\,\mathrm du\,\mathrm dv\,\mathrm dw=1/4$.
 
-The Jacobian to $(r,x,y)$ is $r^2x$. Multiplication by the three differences and by $\det Q$ gives $r^8 x^4 y(1-x)(1-xy)(1-y)$. The radial exponential is $\exp[-N^4r^2 x(1+y+xy)/2]$. Integrate in $r$ using $\Gamma(9/2)=105\sqrt\pi/16$ and divide by the preceding matrix integral. The quotient and its probability element are respectively
+The Jacobian to $(r,x,y)$ is $r^2x$. Multiplication by the three differences and by $\det Q$ gives $r^8 x^4 y(1-x)(1-xy)(1-y)$. The radial exponential is $\exp[-N^4r^2 x(1+y+xy)/2]$. Integrate in $r$ using $\Gamma(9/2)=105\sqrt\pi/16$ and divide by the matrix normalization in the preceding density. The quotient and its probability element are respectively
 
 $$
  \frac{4xy}{(1+x)(1+xy)(1+y)},\qquad
@@ -322,3 +322,96 @@ $$
 $$
 
 The limiting quotient has finite inverse moment of order $p\ge0$ exactly for $p<1/2$, by integration of this tail. For every $p\ge1/2$, truncating the inverse power at a finite height before applying weak convergence shows that its expectation in the original law tends to $+\infty$ as $g\downarrow0$ at fixed $N$. Here $N$ stays fixed throughout the limit in $g$. Section 5 takes $N$ to infinity at logarithmic coupling. [Exact Pauli and density coefficients](separated_spin_curvature.py)
+
+## 7. The induced change of normalized gauge measure
+
+Write $\mathcal W(D)=(\det K_{1/2})^{1/4}$ for the original massless Majorana modulus. At every gauge spacing and every invertible field, in the cell heat prescription,
+
+$$
+ 0<\frac{\mathcal W(D)}{\det K_0}\le e^{C N^4} .
+$$
+
+Indeed let $v$ be a normalized scalar eigenvector of $K_0$ with eigenvalue $\lambda$ and take the four constant orthonormal spin polarizations. On their products with $v$, the four Rayleigh quotients of $K_{1/2}$ sum to $4\lambda$ because $E_{\rm spin}$ has zero partial spin trace. Apply Jensen's inequality to $e^{-t x}$ in the spectral measure of each product vector and then to the four real Rayleigh quotients. Sum over the scalar eigenbasis to obtain, at every $t>0$,
+
+$$
+ \operatorname{Tr}e^{-tK_{1/2}}\ge4\operatorname{Tr}e^{-tK_0}.
+$$
+
+Above cell heat time one this difference contributes nonpositively to the log quotient. Below time one the difference after the common heat prescription is bounded in absolute value by $C N^4 t$. This is the cell heat remainder for the two smooth Laplace-type operators with the project's uniform reconstruction bounds. Integration with $\mathrm dt/t$ proves the estimate. At a scalar kernel the parallel adjoint section gives a gluino kernel. The absolute comparison $\mathcal W(D)\le e^{C N^4}\det K_0$ extends there with both sides zero. [Heat remainder and subtraction point](fermion_refinement.md#2-an-extensive-short-time-bound)
+
+Keep normalized fundamental link Haar measure, the original admissibility domain and the gauge exponential $e^{-S_g/g^2}$. With $N$ fixed, replacing the Majorana weight on its support by $|\det L_\epsilon|/\det K_0$ gives a normalized gauge law at a strictly positive limiting total variation distance from the original law. Here $|\det L_\epsilon|$ is the reconstructed curvature Jacobian of §1 on the invertible support. The replacement means multiplying the original density there by $\mathcal W(D)/\det K_0$, with density zero on the original zero-weight set. The upper bound just proved makes that density continuous at a gluino kernel. This operation tests the proposed determinant substitution at the same compact links.
+
+In fact the limiting ratio of the two partition functions, replacement divided by original, is the mean of $4\det Q/\det[(\operatorname{tr}Q)\mathbf1_3-Q]$ in §6. The limiting total variation distance is one half of the mean absolute deviation of that variable divided by its mean. These follow by bounded convergence of the moments under weak convergence, since $e^{C N^4}$ is a fixed bound at fixed $N$. The limiting variable has positive density of probabilities on disjoint intervals and is strictly positive almost surely. These facts put the distance strictly between zero and one.
+
+There is also an exact power for the partition $Z_N^{\rm sc}(g)$ obtained by using $\det K_0$ itself as the weight on the entire admissible domain, including all topological sectors. Write $Z_0(g)$ for the original massless partition and $d=9(N^4-1)$ for the transverse mean-zero dimension at a central flat orbit. Then
+
+$$
+ 0<\lim_{g\downarrow0}g^{-d-8}Z_N^{\rm sc}(g)<\infty,\qquad
+ 0<\lim_{g\downarrow0}g\,\frac{Z_N^{\rm sc}(g)}{Z_0(g)}<\infty .
+$$
+
+**Contribution of regular flat holonomies.** In the rooted gauge quotient, away from the sixteen central points, the flat locus is a smooth six-dimensional manifold with $d+6$ normal directions. On a compact regular patch the unit-coupling gauge action has positive normal Hessian and a quadratic lower bound. The flat adjoint scalar has exactly one parallel color. Normalize its section $n$ in $L^2$. For a fixed normal vector $u$ at that field $A$, let $\dot A$ denote the derivative of the reconstructed connection in that link direction. In normal coordinates $g u$, its lowest scalar eigenvalue divided by $g^2$ tends to
+
+$$
+ \inf_{w\perp n}\|\mathrm d_A w+[\dot A,n]\|_2^2 .
+$$
+
+The infimum runs over first Sobolev adjoint scalar sections. To verify the formula, insert $n+g w$ in the covariant derivative form. The derivative term at order $g$ is $\mathrm d_A w+[\dot A,n]$. The scalar Laplacian restricted to $n^\perp$ has a bounded inverse there. Eliminating that block in the eigenvalue equation gives exactly the squared norm after orthogonal projection off the range of $\mathrm d_A$. In detail the subtracted quadratic form is $\langle\mathrm d_A^*[\dot A,n],(K_0|_{n^\perp})^{-1}\mathrm d_A^*[\dot A,n]\rangle$. A smooth gauge change adds a term in this same range. The remaining scalar determinant, with this one eigenvalue lifted to one, tends to its strictly positive flat value by the heat argument of §6. Thus the normal integral divided by $g^{d+8}$ tends to the integral of the displayed quadratic form times that determinant, the rooted Haar density on the patch, and the Gaussian of the normal gauge Hessian. For domination, the neutral trial is bounded by $C g^2|u|^2$ in the energy form, the lifted determinant stays bounded, and $e^{-S_g/g^2}\le e^{-c|u|^2}$ on the patch. [Normal Hessian on the regular flat locus](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient)
+
+This coefficient is positive on an open set. Take first-direction links $\exp(rT_1)$ with $0<r<\pi/N$ sufficiently small and all other links one. Vary the second-direction links along $T_2$. The first variation of the reconstructed $12$ curvature differs from $r[T_1,T_2]$ by at most $C_N r^2$ in a near-vacuum frame, by polarization of the constant-link curvature coefficient. Its commutator with the parallel color is nonzero since that color tends, up to normalization, to $T_1$. If $[\dot A,n]$ were in the range of $\mathrm d_A$, its covariant exterior derivative would vanish by flatness. That derivative is $[\dot F,n]$. The range is closed by the complementary scalar gap. Tangent vectors to the flat locus give elements in the range by differentiating the parallel section, so the normal component of this variation gives a strictly positive infimum. [Constant-link curvature](constant_quartic.md#1-craigs-connection-to-second-order)
+
+**Contribution near the central points.** Use the central coordinates of the [full gauge integral](weak_coupling_measure.md#2-integration-along-the-nearly-commuting-directions). Let $r$ be the longest of the four constant Pauli rows, measured by its length. In the remaining rows let $z$ collect their six real components perpendicular to that color line, let $Y$ be the transverse mean-zero array, and put $w=|z|+\|Y\|$. The commuting reference along the line has a parallel scalar. Using it as a trial gives the smallest scalar eigenvalue at most $C_N w^2$. Using the three vacuum scalars gives the third eigenvalue at most $C_N(r+w)^2$. The determinant with the low cluster lifted is bounded throughout this chart, hence $\det K_0\le C_N w^2(r+w)^4$.
+
+In the region $r\le\sqrt g$, the constant array has volume at most $C_N g^6$, while $\|Y\|$ has Gaussian scale $g$ by the gauge lower bound. Here $|z|\le\sqrt3 r$. The integral of the scalar determinant with the gauge weight is at most $C_N g^{d+9}$. In $\sqrt g<r<\eta$ the coordinate volume is bounded by $C_N r^5\,\mathrm dr\,\mathrm d^6z\,\mathrm d^dY$ and $S_g\ge c_N(r^2|z|^2+\|Y\|^2)$. Substitute $z=g z'/r$, $Y=gY'$. In the rescaled Gaussian integral $w^2$ costs at most $C_N(g/r)^2$ times a quadratic polynomial in the norms, and $(r+w)^4$ costs at most $C_Nr^4$ times a quartic one. The contribution is at most
+
+$$
+ C_N g^{d+8}\int_{\sqrt g}^{\eta} r\,\mathrm dr
+ \ \le\ C_N\eta^2g^{d+8}.
+$$
+
+Away from all flat neighborhoods the action has a strictly positive minimum on the admissible closure and the scalar heat determinant is bounded above at fixed $N$. Smoothly exhausting the regular flat locus now gives the finite positive first limit. The original partition has a finite positive limit after division by $g^{d+9}$, which proves the second. [Original partition coefficient](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient)
+
+For the scalar-weighted probability the Laplace transform of $S_g/g^2$ at $u\ge0$ consequently tends to $(1+u)^{-(9N^4-1)/2}$, by replacing $g$ in its partition by $g/\sqrt{1+u}$. The original transform tends to $(1+u)^{-9N^4/2}$. The total variation distance of these two laws on the gauge configurations tends to one. Indeed the scalar-weighted probability of $\mathcal W(D)/\det K_0>\delta$ is at most $Z_0(g)/(\delta Z_N^{\rm sc}(g))$ for each $\delta>0$. Under the original law the limiting probability of this event tends to one as $\delta\downarrow0$ by §6. The measure comparisons in this section hold with $N$ fixed.
+
+## 8. Source-free gluino modes on simultaneous physical refinement
+
+Keep the physical period $\ell$ fixed, $a=\ell/N$, $3\mid N$ and $g^2=K/\log N$ with $K>0$. Fix $D_*>0$ and take $c_{K,D_*}>0$ from the bound $\ell^2\lambda_0\ge c_{K,D_*}\sqrt{\log N}$ outside probability $e^{-D_*N^4}$. At the physical heat time
+
+$$
+ \tau_N=\frac{L\ell^2}{\sqrt{\log N}},\qquad
+ L=\frac{2[1+\log(384\cdot720^4)]}{c_{K,D_*}},
+$$
+
+the following holds on that same event for sufficiently large $N$. For every orthogonal projection $P$ on physical spinors of rank at most $\log N/(720^4L^2)$, including $P=0$,
+
+$$
+ \frac14\int_{\tau_N}^{\infty}
+ \left(\operatorname{Tr}[(1-P)e^{-tK_{1/2}}]-4\operatorname{Tr}e^{-tK_0}\right)\frac{\mathrm dt}{t}
+ \ \ge\ \frac{\log N}{8\cdot720^4 L^2}
+                 \int_1^\infty e^{-v}\frac{\mathrm dv}{v}.
+$$
+
+For $P=0$ the negative exponential of this integral is precisely the long-time factor of the unsourced curvature-Jacobian quotient. Since $\tau_N/a^2=LN^2/\sqrt{\log N}$ tends to infinity, the original local short-time subtractions are outside this interval. Section 7 bounds the factor by one everywhere. Its mean on the original gauge probability is therefore at most $e^{-D_*N^4}$ plus $N$ to the negative power $[8\cdot720^4L^2]^{-1}\int_1^\infty e^{-v}\,\mathrm dv/v$. The remaining short-time factor is required for the full quotient on this refinement.
+
+**Proof.** In each disjoint ball of radius $180\sqrt{\tau_N}$ the localized index construction gives a chiral orthonormal pair with $\|D u\|^2\le\|u\|^2/\tau_N$ on its span. The columns and their Dirac images are supported in their balls. For large $N$ the radius is less than $\ell/6$. A grid with $\lfloor\ell/(360\sqrt{\tau_N})\rfloor$ centers per coordinate contains at least $\ell^4/(720^4\tau_N^2)$ such balls. Min–max gives at least twice this many complex eigenvalues of $K_{1/2}$ through $1/\tau_N$. For $t\ge\tau_N$, subtracting $P$ leaves heat trace at least $[\ell^4/(720^4\tau_N^2)]e^{-t/\tau_N}$. This also holds for a projection mixing different energies, since its overlap trace with the low spectral projection is bounded by its rank. [Compact chiral pair](local_gluino_mass_response.md#1-a-compact-chiral-trial-spinor-for-every-physical-ball)
+
+By scalar heat domination the four scalar heat traces at time $\tau_N/2$ are at most $12(1+\ell/\sqrt{2\pi\tau_N})^4\le192\ell^4/\tau_N^2$ for $\tau_N\le\ell^2$. The first inequality bounds each one-dimensional Gaussian momentum sum by one plus its full real-line integral. For $t\ge\tau_N$ multiply by $e^{-(t-\tau_N/2)\lambda_0}$. On the stated event $\tau_N\lambda_0\ge Lc_{K,D_*}>2$ and
+
+$$
+ 192\,e^{t/\tau_N-(t-\tau_N/2)\lambda_0}
+ \le192\,e^{1-Lc_{K,D_*}/2}=\frac{1}{2\cdot720^4}.
+$$
+
+Subtracting and integrating gives the result.
+
+**The actual site mass insertion.** Let $M$ be the project bound for the gapped cell inverse. Use the original site Dirac matrix $D=2-4B(\not D_f+2B^\dagger B)^{-1}B^\dagger$ in this paragraph, where $\not D_f$ is the reconstructed Dirac operator in cell units and $B$ is the project's covariant site average with Craig's weights. In the same calculation choose disjoint balls of radius $1440M^2\sqrt{\tau_N}$. The sampled trial pairs span a space on which $\|D u\|\le a\|u\|/\sqrt{\tau_N}$, by the [site transfer estimate](local_gluino_mass_response.md#2-transfer-to-the-original-site-operator). On the invertible support, the singular values $s$ of the normal site matrix with $0<s<2$ occur with equal multiplicities in both chiralities. This follows from the skew chiral covariance $D^{-1}-1/2$, whose square in absolute value is $|D|^{-2}-1/4$. Each chirality thus has at least $\ell^4/[(5760M^2)^4\tau_N^2]$ states through $a/\sqrt{\tau_N}<2$. In the original opposite-chirality susceptibility the contribution of these states on one chirality satisfies
+
+$$
+ \frac{a^2}{2}
+ \sum_{\substack{0<s\le a/\sqrt{\tau_N}\\
+                   \mathrm{one\ site\ chirality,\ complex\ multiplicities}}}
+       (s^{-2}-1/4)
+ \ \ge\ \frac{\ell^4(\tau_N-a^2/4)}{2(5760M^2)^4\tau_N^2}.
+$$
+
+The factor $a^2/2$ and the subtraction $1/4$ come from the original Majorana half-trace with its site contact. Integration gives the same lower bound on this part of the massless susceptibility. Saturated kernels add a nonnegative term to the full expectation. On the preceding high-probability event every scalar eigenvalue exceeds $1/\tau_N$. This integrated site test includes coincident positions. [Physical mass coefficient](chiral_pair.md#7-two-original-site-masses-at-fixed-physical-separation)

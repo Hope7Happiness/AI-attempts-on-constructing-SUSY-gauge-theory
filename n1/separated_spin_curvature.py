@@ -248,6 +248,42 @@ def check_vacuum_jacobian():
     assert density_factor * (primitive.subs(z, 1) - primitive.subs(z, 0)) == Rational(35, 16)
 
 
+def check_regular_flat_scalar():
+    # A first-axis change of color direction contains a pure gauge variation.
+    # The second-axis component lifts the parallel color at quadratic order.
+    generators = [Matrix(3, 3, lambda j, k: LeviCivita(i, k, j)) for i in (0, 1)]
+    t = symbols("t", real=True)
+    gradient = Matrix.vstack(generators[0] + t * generators[1], t * generators[1])
+    laplacian = gradient.T * gradient
+    assert factor(laplacian.det() - t**2 * (1 + 2*t**2)) == 0
+    neutral = eye(3)[:, 0]
+    complement = gradient.subs(t, 0)[:, 1:]
+    normal_derivative = gradient.diff(t) * neutral
+    tangent_projection = complement * (complement.T * complement).inv() * complement.T
+    projected = normal_derivative - tangent_projection * normal_derivative
+    assert normal_derivative.dot(normal_derivative) == 2
+    assert projected.dot(projected) == 1
+    # The six coordinates perpendicular to the Cartan color line rescale as g/r.
+    r, coupling = symbols("r g", positive=True)
+    radial_measure = r**5 * (coupling / r)**6
+    determinant_bound = (coupling / r)**2 * r**4
+    assert factor(radial_measure * determinant_bound) == coupling**8 * r
+
+
+def check_physical_heat_interval():
+    # The discarded space may mix low and high energies.
+    column = Matrix([1, 0, 1])
+    discarded = column * column.T / column.dot(column)
+    low = diag(1, 1, 0)
+    assert low * discarded != discarded * low
+    retained_trace = ((eye(3) - discarded) * low).trace()
+    assert retained_trace == Rational(3, 2) >= low.rank() - discarded.rank()
+    # exp(1 - L*c/2) is the reciprocal of the integer in the logarithm.
+    assert 192 * Rational(1, 384 * 720**4) == Rational(1, 2 * 720**4)
+    assert Rational(1, 4) * Rational(1, 2 * 720**4) == Rational(1, 8 * 720**4)
+    assert 4 * 180 == 720 and 4 * 1440 == 5760
+
+
 if __name__ == "__main__":
     check_spatial_cutoff()
     check_resolvent_correction()
@@ -256,6 +292,8 @@ if __name__ == "__main__":
     relative_trace = check_spin_resolvent_square()
     determinant_quotient = check_separated_determinants()
     check_vacuum_jacobian()
+    check_regular_flat_scalar()
+    check_physical_heat_interval()
     print("81 translated cubes and the separated circle inverse of norm ell/6 checked.")
     print("A rank-one kinetic change gives correction ranks 1, 2, 3, 4 at the first four orders.")
     print("Both real chiral maps intertwine all twelve columns and have the full Dirac-square spectrum.")
@@ -264,3 +302,5 @@ if __name__ == "__main__":
     print(f"The noncommuting spin-resolvent difference is positive with trace {relative_trace}, equal to the log determinant derivative.")
     print(f"Two disjoint source shells give determinant quotient {determinant_quotient} by both formulas.")
     print("The massless Jacobian ratios are 1/2 and 8/25; the limiting square-root tail coefficient is 35/16.")
+    print("A regular flat scalar determinant is t**2*(1+2*t**2); the surviving projected quadratic form is 1.")
+    print("Physical heat and site packing constants checked with a projection mixing low and high energies.")
