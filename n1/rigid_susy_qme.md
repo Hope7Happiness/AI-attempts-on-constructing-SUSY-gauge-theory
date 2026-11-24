@@ -328,3 +328,55 @@ $$
                  \le \tfrac32 T^{5/2}.
 $$
 The extra $N^4$ in the full action is absorbed into the exponential bound from §9. This estimate is for the coefficient of the master equation in the identity chart. Summability of the higher orders, local supercurrents on the compact field space and the limiting physical correlations remain open.
+
+## 11. A relative fourth-order obstruction for the rigid supersymmetry QME
+
+Fix the identity chart of the periodic four-corner regulator at odd $N\ge3$. Fix the **complete** coefficients $W^{(0)},W^{(1)},W^{(2)},W^{(3)}$ in the construction of §10 of the rigid SUSY calculation, including their antifield, residual conjugation-ghost, translation-ghost and quantum terms. Allow an arbitrary ghost-number-zero coefficient $W^{(4)}$ regular in the fields, antifields and ghosts at the origin and formal in nonnegative powers of $\hbar$. Its physical boundary at zero ghosts and antifields is the prescribed order-four coefficient of the native action minus $\hbar\log\rho_{\rm nat}$, up to a field-independent normalization. The rigid ghosts and their differential are those of §2.
+
+**Proposition.** A choice of $W^{(4)}$ with this boundary satisfies the full rigid QME through $g^4$ if and only if $C_N=0$, where $C_N$ is the constant-density coefficient of §9. In its flat determinant notation,
+
+$$
+C_N=\sum_{\substack{k\in(2\pi/N)\{0,\ldots,N-1\}^4\\
+                       \mathrm{lattice\ momenta}}}\partial_{k_1}^2 r(k).
+$$
+
+**Proof.** For the fourth coefficient constructed in §10, the complete QME defect is
+
+$$
+-\frac{N^4 C_N}{5}\,d(TV),\qquad
+d=(W^{(0)},\,\cdot\,)-2(\epsilon\sigma^\mu\bar\epsilon)\partial_{\xi^\mu}.
+$$
+
+Here the four Pauli rows of the constant link logarithms form $A_0$, $Q=A_0^TA_0$, $T=\operatorname{tr}Q$ and $V=[T^2-\operatorname{tr}(Q^2)]/4$ per cell. For all constant rows and mean gluinos $\chi_0$, the component in the mean fields is explicitly
+
+$$
+d(TV)=\operatorname{tr}\!\left[
+  \bigl(2VA_0+T(TA_0-A_0Q)\bigr)^T\,dA_0
+\right].
+$$
+
+If $C_N=0$, the constructed coefficient satisfies the equation at every antifield, ghost and quantum degree.
+
+Change this coefficient by $D$, keeping all four lower coefficients fixed. The complete change in the $g^4$ equation is $(d-\hbar\Delta)D$. Remove the field-independent boundary constant of $D$. Take the tree coefficient, put the nonconstant physical variables $z$, all antifields, $c_0$ and $\xi$ equal to zero, and retain total degree one in the two commuting Weyl ghosts $\epsilon,\bar\epsilon$. In this projection $(d-\hbar\Delta)D$ vanishes. Indeed:
+
+1. The tree Laplacian contribution vanishes because $D$ contains no negative powers of $\hbar$. At zero ghosts and antifields the Gaussian physical equations on the nonconstant fields are their Hessian applied to $z$, and the Gaussian physical action is independent of the mean fields. The term obtained by differentiating $D$ in a physical antifield thus has zero ghost-independent coefficient on the stated locus. At one rigid ghost, differentiating $W^{(0)}$ in a physical field introduces an antifield in the variation term, which is also zero on this locus.
+2. The remaining physical-field derivative of $D$ can multiply a free one-rigid-ghost variation only through the ghost-free, antifield-free tree boundary of $D$. That boundary vanishes identically for all physical fields, hence so do all its physical derivatives. The Gaussian action has no physical variation of ghost degree zero on the locus.
+3. At free order the gauge variation $\partial c_0$ of a constant ghost is zero, and the Gaussian physical variations are independent of $c_0$. The derivative of the Gaussian master action in $c_0$ therefore contributes nothing there. Its variation of $c_0$ is $-2\mathrm i(\epsilon\sigma^\mu\bar\epsilon)(A_0)_\mu$ on the locus. The variation of $\xi^\mu$ is $-2\epsilon\sigma^\mu\bar\epsilon$. Both have rigid-ghost degree two; the variations of the commuting Weyl ghosts vanish. The physical translation term is proportional to $\xi^\mu$ and the derivative of a constant field is zero. These statements also account for the quadratic gluino-antifield closure term, whose differentiated contributions retain an antifield or at least two rigid ghosts.
+
+Thus every admissible completion has the same projected tree defect. To test it take $A_0=(e_1,e_2,0,0)$, with $e_1,e_2$ the first two orthonormal Pauli rows. Then $Q=\operatorname{diag}(1,1,0)$, $T=2$, $V=1/2$ and $A_0Q=A_0$. The gradient in the displayed trace is $3A_0$. In the complexified MPW Weyl frame the free mean-link variation of color $i$ is
+
+$$
+(dA_0)_\mu^{\,i}
+=\epsilon^a(\sigma_\mu)_{a\dot b}\bar\lambda^{i\dot b}
++\lambda^{ia}(\sigma_\mu)_{a\dot b}\bar\epsilon^{\dot b},
+$$
+
+where $\lambda,\bar\lambda$ are the Weyl components of the mean gluino. Put $\bar\epsilon=0$, select the coefficient of the first component of $\epsilon$, and use only the color-one dotted gluino. In the chosen Weyl frame set that dotted column to $\sigma_1^{-1}(\vartheta,0)^T$ for a single odd generator $\vartheta$; all other gluino components vanish. The Euclidean spatial Weyl matrix $\sigma_1$ is invertible. The selected coefficient of $(dA_0)_1^{\,1}$ is exactly $\vartheta$, and $(dA_0)_2^{\,2}=0$. The projected defect on this test is therefore
+
+$$
+-\frac{3N^4 C_N}{5}\,\vartheta.
+$$
+
+Its vanishing requires $C_N=0$, proving necessity. For a formal germ one may put a scalar parameter times the displayed rank-two array and extract its fifth power, giving the same coefficient without evaluation away from the origin.
+
+The criterion fixes the complete lower master action and the physical fourth-order boundary. Section 9 proves an exponential bound on $C_N$ and leaves its exact vanishing at a given period undetermined. [Native rigid QME, §§2, 7, 9–10](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d8649ee/n1/rigid_susy_qme.md) · [Maggiore–Piguet–Wolf, §2](https://arxiv.org/abs/hep-th/9507045)

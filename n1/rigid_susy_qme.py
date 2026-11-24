@@ -386,6 +386,17 @@ def check_sextic_holonomy():
         assert (diff(trace*potential, variable)-entry).expand() == 0
     sample = Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0]])
     assert (trace*potential).subs(dict(zip(fields, sample))) == 1
+    # The relative obstruction is a fifth-degree germ in the constant links.
+    scale = symbols("scale")
+    at_rank_two = dict(zip(fields, scale * sample))
+    assert gradient.subs(at_rank_two) == 3 * scale**5 * sample
+    # Select one Weyl ghost and one color. Invertibility makes the test
+    # independent of the common phase of the Euclidean spatial Weyl block.
+    spatial_weyl = gamma[0][:2, 2:]
+    first_component = Matrix([1, 0])
+    dotted_component = spatial_weyl.inv() * first_component
+    link_coefficient = (first_component.T * spatial_weyl * dotted_component)[0]
+    assert gradient[0, 0].subs(at_rank_two) * link_coefficient == 3 * scale**5
 
 
 if __name__ == "__main__":
@@ -406,3 +417,4 @@ if __name__ == "__main__":
     print("Paired native reciprocal images, cubic gauge and physical BV primitives, compact orbit coefficient -1/4, and 12|12 density flow passed.")
     print("Sextic constant-field evaluation determinant 48, Pfaffian condition, and divergences 20T and 10T passed.")
     print("Low/high Schur cubic, finite-grid winding coefficient, rank-two normalization, chiral Berezin flow, and fourth-order defect gradient passed.")
+    print("Rank-two fifth-degree coefficient of the projected rigid variation: 3.")
