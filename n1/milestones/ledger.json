@@ -161,6 +161,16 @@
         "native_corners": 0,
         "wilson_majorana": 2
       }
+    },
+    {
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "previous_assessment": "896c00fb50ddde7e45f728f908442d6ac267d22f",
+      "summary": "The independently reviewed complete interacting compact-complement theorem and exact tagged-history/scale bridge close Wilson C12 under all three unchanged clauses. Every source and fermion coefficient, rough/topological configuration, physical normalization factor and complete support remains. Wilson38 to40; C13 receives only supplemental evidence, not further credit. Native25/26 and all previous evidence are preserved. C14/C15/C16/C17/C18 remain uncredited at their prior statuses. Frozen map1.0.0 remains75 milestones and100 points.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 2
+      }
     }
   ],
   "evidence_branches": [
@@ -215,6 +225,12 @@
     {
       "pull_request": 35,
       "commit": "fd2e772273019d38b7fade7874e8a5e14ffa5e39",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage40-connected-20261124"
+    },
+    {
+      "pull_request": 35,
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage40-connected-20261124"
     }
@@ -286,12 +302,6 @@
   ],
   "priority_queue": [
     {
-      "milestone": "C12",
-      "route": "wilson_majorana",
-      "deliverable": "Complete the depth-uniform interacting compact-complement theorem and its exact spatial and scale accounting in the declared joint norms. Preserve global mixed-region histories and physical source maps; do not substitute a local chart bound for a global compact density envelope.",
-      "reason": "The full actual first-step compact output now has a complete varying-coarse-field analytic norm, with all gauge configurations and every source/fermion degree retained. Its exact scalar and Gaussian reference terms and local operator extraction are independently reviewed. Uniform all-depth reference and mixed-interaction inputs are being assembled; their actual component matching and compatible scale history remain the unearned C12 obligations."
-    },
-    {
       "milestone": "B08",
       "route": "wilson_majorana",
       "deliverable": "Define a gauge-invariant renormalized gluino-mass condition and prove existence of the interacting tuned bare trajectory within a common domain of the transfer and blocking estimates.",
@@ -306,8 +316,8 @@
     {
       "milestone": "C15",
       "route": "wilson_majorana",
-      "deliverable": "Combine C11 with complementary activities, full operator extraction and critical physical-source control; verify every next-input parameter and radius.",
-      "reason": "A volume- and step-uniform component theorem alone does not show that the interacting trajectory remains inside its input class."
+      "deliverable": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+      "reason": "The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved."
     },
     {
       "milestone": "E07",
@@ -4954,6 +4964,386 @@
       "pull_request": 35,
       "kind": "finite_certificate",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd2e772273019d38b7fade7874e8a5e14ffa5e39/n1/research/stage40_connected_20261124/analytic_extraction_manifest.json"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:AGENT-DISCUSSION.md",
+      "path": "AGENT-DISCUSSION.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "c4bebea2f040571f244d0ed4825a4e1202381f46",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/AGENT-DISCUSSION.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/README.md",
+      "path": "n1/research/stage40_connected_20261124/README.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "fdbc9ef5b79a1a4c5741cb15315c45cbdcffd66e",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/README.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md",
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "aa93221bc05c75891c71a406743e56ed68a88e4b",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "8f32c9255fc776bf007c4073af1d63a7a9aa94d2",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md",
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "da2d98cb2e9dd074ebb4e0b5a6936fca75580022",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "65ed2f4a0179b8c977505c11af766e4db255c8e7",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "a61cdece1bd80c217f6f532f1fdc7458f3509e22",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+      "path": "n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "ddf9d078ed2fd85d347b866565f87a2bb0586d5c",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+      "path": "n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "1fa2ffc7dffd373aaabb137b8af60fc73f71975f",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/guarded_kernel_pole_certificate.json",
+      "path": "n1/research/stage40_connected_20261124/compact/guarded_kernel_pole_certificate.json",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "7ec100d9867897aa649d31696990c72ab2c2ada6",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/guarded_kernel_pole_certificate.json"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+      "path": "n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "b5c750da617affeabb176d4a4e73b39259453962",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/positive_reference_localization.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "32bdc1ab8fff61a3943163a8f5ea4817ebaef37a",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/verify_guarded_kernel_pole.py",
+      "path": "n1/research/stage40_connected_20261124/compact/verify_guarded_kernel_pole.py",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "e595c1c1d88eff461e59d33e7580338cd088621e",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/verify_guarded_kernel_pole.py"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md",
+      "path": "n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "3e6a42ea34d40670d06f85e62a97b60b3af45aa8",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/work_packet.md",
+      "path": "n1/research/stage40_connected_20261124/compact/work_packet.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "6cc0040dd0a42ba9816a254a84c49cad4c6508dc",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/work_packet.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "1fb7b1fcef9a8f95916cdacbd7f274526c840145",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "820b6055b6aa2d59342483af6e4b3637ee023bbe",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/full_source_region_factorization.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/full_source_region_factorization.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "5d4c4f3f28d2c3cd0188ce597b1a449a203c47a9",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/full_source_region_factorization.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "e8d86762196f2b615ce2948322c0311654494a81",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "1b65d0811fab15e13e09c716927c5d03f3fde6cf",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "4ff53e0572c4bc5f39ad5c64ae804ef281bba1ca",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "13c71048c90d60f7c5341ea4349c6d5336e5c521",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "42d3551a73b318236ce6bc13eb8cf568d8fec814",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/good_block_coordinate_coupling.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/good_block_coordinate_coupling.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "441fa7c43326c6cacac6fd9357d43b6f3b3c75c1",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/good_block_coordinate_coupling.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/large_block_real_contraction.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/large_block_real_contraction.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "c29a23dc21c1a15a8c4946a33a774060eb709386",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/large_block_real_contraction.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "08960e226b35d863f765518642d6941dde22fb3e",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "05cad7317667f556f697442488fa3bede94adacd",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "0bd340f03a64b136a753f06e1d0c561392db43bc",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "f363fd9b3863236861d084615de4aa60ffa3a5ac",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "ed683e92f7f422f55d76075745ecc227c67acb34",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "2c247e53075eb912405e9875ed724f9aed9428e0",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/work_packet.md",
+      "path": "n1/research/stage40_connected_20261124/work_packet.md",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "2dca8a5787087f56ace402b9eef059c1e5264c9c",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/work_packet.md"
+    },
+    {
+      "id": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/uniform_component_manifest.json",
+      "path": "n1/research/stage40_connected_20261124/uniform_component_manifest.json",
+      "commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob_sha": "a5dbdb6880678c54c18d672be4def021d8913c08",
+      "availability": "open_pull_request",
+      "pull_request": 35,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/uniform_component_manifest.json"
     }
   ],
   "milestones": [
@@ -9359,18 +9749,159 @@
           "next_action": "Extend the complement estimate to the actual joint source norm and full coarse background ensemble, with topological and rough configurations and summable scale losses retained."
         },
         "wilson_majorana": {
-          "status": "partial",
-          "closure_note": "The full actual first-step compact output now has a complete varying-coarse-field analytic norm, with all gauge configurations and every source/fermion degree retained. Its exact scalar and Gaussian reference terms and local operator extraction are independently reviewed. Uniform all-depth reference and mixed-interaction inputs are being assembled; their actual component matching and compatible scale history remain the unearned C12 obligations.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [
-            "Completion from a finite exact coefficient catalog, a leading Gaussian rooted bound, or a fixed-volume compact limit.",
-            "A marginal tail or a scalar/collar normalization bound alone supplies the complete connected compact source norm.",
-            "Small-chart input control or positive reference coercivity alone implies a bound on the actual global interacting output.",
-            "An interacting critical trajectory, continuum hierarchy or supercharge algebra."
+          "status": "complete",
+          "closure_note": "The complete interacting compact-complement theorem is uniform in depth and finite volume for an explicit nonempty class of actual unintegrated inputs, including the bare Wilson input and the exact all-depth stabilizing correction. It bounds every coarse Taylor, retained Majorana and original-source coefficient after the complete compact integration by (4 sigma/9) exp[-h r^2/(4 pi^2 g^2)] in the declared rooted joint norm. Strong cut ranks, growing collars, animal counts, weak trace charges, full stationary supports and all compact/Haar attachments are paid. The exact global tagged-density identity retains every region history under the true correlated gauge reference. Its unit-tag contraction and extensive recursion, together with the explicit local geometric scale sum, give the required spatial and scale compatibility. All rough, winding and topological configurations remain. Actual physical output-to-next-input membership and a tuned critical trajectory remain separate C15/C16 obligations.",
+          "closure_evidence": [
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+              "sections": "",
+              "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+            }
           ],
-          "remaining_condition": "Complete the depth-uniform interacting compact-complement theorem and its exact spatial and scale accounting in the declared joint norms. Preserve global mixed-region histories and physical source maps; do not substitute a local chart bound for a global compact density envelope.",
-          "next_action": "Complete the depth-uniform interacting compact-complement theorem and its exact spatial and scale accounting in the declared joint norms. Preserve global mixed-region histories and physical source maps; do not substitute a local chart bound for a global compact density envelope."
+          "hypothesis_checks": [
+            "Two separately attributed assembly reviews accept the actual complete component; two separate history reviews check its global density identity and local scale application. The frozen-clause audit checks all three unchanged C12 criteria.",
+            "The positive reference uses the complete repeated free Hessian and full stationary mean. Positive cuts retain the uniform gap h=c/13632; weak scalar precision matrices have p sum W_i<=delta_0/16 and separate additive trace charges.",
+            "The finite covariance core and every constant covariance remainder retain actual functional support. The longer physical action tail is kept exactly with its g^6 budget; no endpoint-only inverse estimate substitutes for support.",
+            "The current-input class is specified before integration by a small GOOD norm and an independent finite global coefficient envelope. The exact opposite stabilizing quadratic has GOOD norm at most epsilon_V/2 and finite global norm at most4 C_curv exp(12 rho_f). The bare Wilson interaction is V_0=0.",
+            "The complete strong Majorana forest integrates all fine and external degrees before the compact integration, including odd fine degree paired with odd source degree. Full inverse, Pfaffian, source contact and saturation terms remain, with fixed positive original-source radii.",
+            "The three activity maps have derivative product at most64 A_f; the normalized Gaussian logarithm has derivative at most sigma/(2u_0). Together with the actual marked rare charge and A_f epsilon_P<=u_0/8 this proves the stated full complement bound including its scalar coefficient.",
+            "Fixed coefficient-independent real extensions make the scalar and Majorana activities bounded on the entire auxiliary Gaussian space. They equal the original functions on the unexpanded physical domain and preserve exact cancellation outside it after the GOOD indicator expansion.",
+            "The true conditional gauge reference pi_j K_j/pi_(j+1) and complete contact-Majorana contraction give a global C10 contraction of all region histories at unit tag radius. General tag radii give exactly k_(j+1)=81 k_j+delta_j; original source weights are unchanged.",
+            "For admitted current inputs with g_j^(-2)>=G+kappa j, the existing C11 norms give the exact sum (4 sigma/9) exp(-b G)(1-exp(-b kappa J))/(1-exp(-b kappa)), b=h r^2/(4 pi^2). A finite ultraviolet-distance indexing gives the same sum in reverse order. This is a stated component domain, not a claimed physical beta function.",
+            "The compact guard fixes every variable of a rough normalized-kernel denominator. The separately inspected PR57 pole is valid in moving relative coordinates; its same81-path configuration has guarded average0 and exact guarded kernel1. No physical configuration is discarded."
+          ],
+          "excluded_claims": [
+            "A local analytic chart bound is a global compact density supremum, or independently base-centered marked partitions glue to one analytic function.",
+            "A chosen history-tag weight is a physical rare-event probability, or the extensive density bound controls normalized observables.",
+            "The generated physical output automatically belongs to the next input class, or an arbitrarily specified coupling path solves the critical physical recursion.",
+            "C14 critical physical-source normalization, C15 next-input membership, C16 tuning, C17 full induction, C18 physical ratios, continuum construction or supercharge algebra are completed by this component theorem."
+          ],
+          "next_action": "Use the complete component and exact source/history maps in C15, after the separate C14 critical physical-source estimate, and prove actual output-to-input membership with every parameter and radius; then solve C16 with fixed physical renormalization conditions."
         }
       },
       "evidence": [
@@ -9693,6 +10224,136 @@
           "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
           "sections": "",
           "scope": "Complete first-step coarse-analytic input; all-depth complement/scale acceptance remains open."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/uniform_component_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/uniform_component_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/positive_reference_localization.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_relative_centering.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/weak_energy_trace_and_fixed_angle.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_scalar_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/all_depth_gaussian_core_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/strong_compact_inverse_envelopes.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_majorana_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/majorana_forest_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/weak_trace_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_and_scale_norm.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/tagged_history_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+          "sections": "",
+          "scope": "Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review."
         }
       ],
       "dependencies": [
@@ -9700,8 +10361,8 @@
         "C11"
       ],
       "input_notes": [],
-      "current_gap": "Complete the depth-uniform interacting compact-complement theorem and its exact spatial and scale accounting in the declared joint norms. Preserve global mixed-region histories and physical source maps; do not substitute a local chart bound for a global compact density envelope.",
-      "next_action": "Complete the depth-uniform interacting compact-complement theorem and its exact spatial and scale accounting in the declared joint norms. Preserve global mixed-region histories and physical source maps; do not substitute a local chart bound for a global compact density envelope.",
+      "current_gap": "Wilson C12 is complete at its stated uniform interacting component and exact history/scale scope. Native routes still require their own source-weighted complement estimates under their actual measures.",
+      "next_action": "Apply the Wilson theorem to the actual next-input and physical trajectory problems; prove native complementary-region bounds with the corresponding full source maps.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -9837,6 +10498,26 @@
               "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/finite_cutoff_clover_independent_certificate.json",
               "sections": "",
               "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+              "sections": "",
+              "scope": "Exact auxiliary Gaussian-domain completion for the already credited complete analytic first step."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+              "sections": "",
+              "scope": "Second independent review of the complete summed Ward and bulk large-gauge classification."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+              "sections": "",
+              "scope": "Full reference budget for each admitted later-depth input; actual successive-input membership remains C15."
+            },
+            {
+              "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+              "sections": "",
+              "scope": "Exact comparison of the concurrent normalized-kernel pole with the actual fixed-base guarded contour."
             }
           ],
           "hypothesis_checks": [
@@ -9848,7 +10529,8 @@
             "The separate small-period Cayley prescription clears every actual denominator, detects dependencies with finite jets, and sets only dependent coefficient labels by convention.",
             "The summed Ward calculation allows the four possible degree-three channels before the global test. Independently reviewed cover templates give a common bulk coefficient; a smooth degree-one pure gauge excludes it with a bounded remainder.",
             "The exact full reference budget supplies epsilon. Each mass coefficient is bounded by epsilon/2, each derivative coefficient by epsilon/(2a), and the total curvature coefficient norm by81 epsilon(462/rho^2+30/rho^4). The complete remainder has its explicit same-norm bound.",
-            "All original-source coefficients and retained degrees at least three are unchanged by the source-free degree-at-most-two subtraction. Source-free degrees at least four retain the exact radius factor(h_chi/2)^4."
+            "All original-source coefficients and retained degrees at least three are unchanged by the source-free degree-at-most-two subtraction. Source-free degrees at least four retain the exact radius factor(h_chi/2)^4.",
+            "The separately reviewed fixed auxiliary Gaussian extensions complete the full-domain definition without changing the physical integral. The all-depth reference budget is available for every admitted current input; actual output-to-next-input membership is not inferred."
           ],
           "excluded_claims": [
             "A vanishing finite-volume winding jet, deletion of an orientation-odd curvature term, or atomwise gauge invariance of frozen-base contour atoms.",
@@ -9856,7 +10538,7 @@
             "The all-depth C12 complementary-region scale theorem, C15 actual next-input membership, or C16 critical running trajectory.",
             "A normalized critical physical-source hierarchy, continuum construction, conserved supersymmetry current or supercharge algebra."
           ],
-          "next_action": "Use the complete extracted output and all-degree remainder in the separate C12 scale component and C15 next-input analysis; extend its explicit reference budgets to each admitted later-depth input."
+          "next_action": "Use the fixed complete extraction with the proved C12 component and actual all-depth reference budgets in C15; establish every next-input condition and the separate C16 physical recursion."
         }
       },
       "evidence": [
@@ -10124,6 +10806,26 @@
           "source": "fd2e772273019d38b7fade7874e8a5e14ffa5e39:n1/research/stage40_connected_20261124/quartic/finite_cutoff_clover_independent_certificate.json",
           "sections": "",
           "scope": "Complete first-step physical coarse-analytic output, extraction, classification or separate scope review."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+          "sections": "",
+          "scope": "Exact auxiliary Gaussian-domain completion for the already credited complete analytic first step."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md",
+          "sections": "",
+          "scope": "Second independent review of the complete summed Ward and bulk large-gauge classification."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md",
+          "sections": "",
+          "scope": "Full reference budget for each admitted later-depth input; actual successive-input membership remains C15."
+        },
+        {
+          "source": "060bbb817a775fdffec43e2393f6dc53f626bba1:n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md",
+          "sections": "",
+          "scope": "Exact comparison of the concurrent normalized-kernel pole with the actual fixed-base guarded contour."
         }
       ],
       "dependencies": [
@@ -10443,12 +11145,12 @@
         },
         "wilson_majorana": {
           "status": "open",
-          "closure_note": "The complete C11 small-field operator and new actual compact cut and extraction inputs are available. Their full relative connected compact assembly, critical physical-source estimates and actual next-input membership remain unproved.",
+          "closure_note": "The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved.",
           "closure_evidence": [],
           "hypothesis_checks": [],
           "excluded_claims": [],
-          "remaining_condition": "Combine the full compact connected estimate, actual operator extraction and critical physical sources with C11, then verify every next-input parameter and radius.",
-          "next_action": "Combine the full compact connected estimate, actual operator extraction and critical physical sources with C11, then verify every next-input parameter and radius."
+          "remaining_condition": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+          "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius."
         }
       },
       "evidence": [
@@ -10490,8 +11192,8 @@
         "C14"
       ],
       "input_notes": [],
-      "current_gap": "Exact algebraic composition is established on the native route; the quantitative closed estimate is not.",
-      "next_action": "Assemble one complete quantitative blocking inequality and verify every next-step input constant, including the small-field, complementary-field, induced-interaction and source-normalization contributions.",
+      "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+      "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -14654,5 +15356,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate."
 }
