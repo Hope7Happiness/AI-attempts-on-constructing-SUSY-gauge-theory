@@ -193,3 +193,60 @@ $$
 If $S<\ell^2/(1024M^2)$, the middle term is less than half the left side. For sufficiently large $N$ the first term is at most one quarter of the left side. Therefore $Ns_1\le576\sqrt{2M}\,T_N$, while the distant block norm in §1 is at most $\sqrt{2S}/a\le C_M N$. The column and lift argument now applies deterministically with any fixed $c_d<\min(\lambda/48,\lambda d/(2\ell))$ and $c_d>0$, since polynomial factors can be absorbed into the smaller exponential rate. Section 4 proves the second part. Both alternatives use the same gauge field.
 
 For example, integrate on the event that every ball of radius $3d$ about a lattice site has unshifted Yang–Mills action at most $9\pi^2-\alpha$ for any fixed $\alpha>0$. For large $N$ the full distant two-mass integral is at least $\ell^2/(1024M^2)$ times the original massless probability of this event. A bound on the probability of paired local Dirac modes on unrestricted fields would sharpen this estimate on the dynamical trajectory.
+
+## 6. A neutral pair at exponential accuracy in the full gauge integral
+
+Fix a physical ball $B_R$ of prescribed center on the torus, $0<R<\ell/4$, and $0<\rho<R/(2\ell)$. Use $g^2=K/\log N$, $K>0$ fixed. In a cube with $m=\lfloor\rho N\rfloor$ sites per side inside this ball, there is a gauge-invariant set of link fields $\mathcal U_N$ with the following properties. For each sufficiently small **fixed** $\sigma>0$ depending on $\rho$ and the regulator, every field in the set has compactly supported unit spinors $\psi_\pm$ in this cube with
+
+$$
+ \ell\|\not D_{\rm phys}\psi_+\|_2,\quad
+ \ell\|\not D_{\rm phys}\psi_-\|_2\ \le e^{-\sigma N},\qquad
+ \lim_{N\to\infty,\;3\mid N}\frac{\log\mu_N(\mathcal U_N)}{N^5}
+ =-9\rho^4\sigma .
+$$
+
+In the same cube inset by a fixed number of cells, the integrated fundamental charge obeys $|q_\Omega|\le C m^3(e^{-\sigma N}/N)^2$ and both spinors are still supported there. This gives a lower bound for the unrestricted paired-mode probability. The equality is for the specified link set.
+
+**Construction.** Put $t=e^{-\sigma N}$ and $w=\log(N/t)$. Use the [two-plane magnetic interpolation and Gaussian estimate](localized_gluino_spectrum.md#1-exact-interpolation-on-the-charged-line) with packet radius $L=\lceil D w\rceil$ in cells and strength $B=\eta/(Dw)$. Here $\eta$ is a fixed small link-logarithm bound and $D$ is a fixed sufficiently large number. Center one packet near the one-quarter position and the other near the three-quarter position along the first cube axis, centered in the remaining axes. Decrease $\sigma$ so that both supports of radius $3L$ and their fixed reconstruction neighborhoods fit in the cube, are disjoint and have a macroscopic margin from its faces. Multiply each affine potential by the radial cutoff equal to one through $2L$ and zero from $3L$ onward. Retain the original signs in the two planes on the first packet and reverse the sign in plane $34$ on the second. Denote the Pauli logarithms of their sampled Abelian links by $A_e$. They vanish in a collar of the cube. All have norm $\le C\eta$.
+
+For each $1/2\le z\le1$ the reference links are $\exp(zA_e)$. The charged spin column annihilated by $\gamma^1-\mathrm i\gamma^2$ is also annihilated by $\gamma^3-\mathrm i\gamma^4$ on the first packet and $\gamma^3+\mathrm i\gamma^4$ on the second. Their chiralities are respectively negative and positive. Reversal of the magnetic sign conjugates the second plane connection and reverses its polarization; the radial Gaussian and its norm estimate persist. The cell residual of each cut-off degree-zero solution is bounded by $C L^{-1}\exp(-c zBL^2)\le t/(4N)$ on increasing $D$. [Exact spin and particle checks](localized_gluino_spectrum.py) · [Craig, Appendix A.1–A.2](https://arxiv.org/html/2610.09093v1#A1.SS1)
+
+For fixed small $c_0>0$, let $\delta=c_0t/N$. The set $\mathcal U_N$ requires that in some vertex frames on the cube, for a single $z\in[1/2,1]$, every internal fundamental link lies within operator distance $\delta$ of its reference link. This is measurable by compactness of the frame group and the $z$ interval. The Dirac connection on each packet after local polar identification differs from its reference by bounded multiplication of norm $\le C\delta$ in cell units. Thus the trial bounds persist on the entire set on fixing $c_0$ sufficiently small. This estimate needs only internal links and includes both chiralities at once. [Local comparison on the packet](localized_gluino_spectrum.md#2-disjoint-boxes-with-arbitrary-exterior-links)
+
+In these same frames all internal links are close to the identity by $C\eta+\delta$. Projection and normalization of the flat vertex columns give a global smooth trivialization on the cube inset beyond the reconstruction range. Near the boundary of this inset cube the reference links are exactly one. The reconstructed potential and its first spatial derivative in that trivialization are bounded by $C\delta$ there, by differentiability of the finite cell formulas at the flat field. Use the fundamental lift of the trivialization on the simply connected cube. Stokes' formula for $\operatorname{tr}_{\mathbf2}(A\wedge\mathrm dA+2A\wedge A\wedge A/3)$ gives the charge bound from boundary area $O(m^3)$. This argument uses the frame extending over the interior, which fixes the possible integral shift of the boundary expression. [Bounded local frames](fermion_refinement.md#2-an-extensive-short-time-bound) · [Charge convention](chiral_pair.md#1-integer-charge-for-the-reconstructed-adjoint)
+
+**Upper probability.** The core has $m^4$ vertices and $4(m-1)m^3$ internal edges. After fixing a spanning tree the number of free internal edges is
+
+$$
+ k=4(m-1)m^3-m^4+1=3m^4-4m^3+1
+$$
+
+For an upper volume bound **keep** the original independent Haar edges. Net each vertex frame at radius $\delta$ with at most $(C/\delta)^3$ frames and net $z$ with at most $C/\delta$ values. Replacing the two frames of a single edge costs at most $2\delta$ by unitarity; changing $z$ costs at most $C\delta$ since $\|A_e\|\le C\eta$. At fixed net points each original internal edge therefore lies in a Haar ball of volume at most $(C\delta)^3$. Multiplying and summing over the net bounds the internal Haar volume by $e^{C m^4}\delta^{3k-4}$.
+
+Keep the exterior gauge integral in the same bound. Split each coordinate circle of vertices into the core interval and its complement. The other fifteen products are disjoint open rectangular grids. In each such grid with $v$ vertices and $e$ internal edges select $e-v+1$ elementary plaquettes whose radial weights integrate as independent Haar variables. To see this, fix all vertical edges in its coordinate columns to identity and fix a spanning tree on the bottom layer. The vertical plaquettes above each horizontal edge recursively replace each successive layer's horizontal links with unit Haar Jacobian; use the same construction on the bottom layer. In one dimension all internal edges belong to the tree. The recursion uses every free edge once. The plaquette radial weights are invariant under the gauge fixing. All these exterior internal links are independent of the core Haar links.
+
+Put $V=N^4$. Summing the numbers $e-v+1$ of these exterior grids gives $3(V-m^4)+O(N^3)$, since only interface edges are omitted. Coercivity allows one to retain just these plaquette terms in the gauge exponent. Each integral of $\exp(-c\|1-U\|^2/g^2)$ costs at most $C g^3$ in probability Haar measure. Bound the gapped factor by $e^{C V}$ and the massless normalized site factor by one. On dividing by $Z_0(g)\ge (c g)^{9V+3}(g/N)^{60}$ the resulting upper bound is
+
+$$
+ \log\mu_N(\mathcal U_N)\le 3k\log(\delta/g)+C_K V .
+$$
+
+The discarded errors include $O(N^3|\log g|+|\log\delta|+\log N)=O_K(V)$ in this range.
+
+**Lower probability.** Extend a spanning tree of the cube to one of the full torus. In the radial Haar trial take the original noncommuting seed $H_e$ of strength $\tau=c_1\delta$ in directions $1,2,3$, with zero fourth link logarithm. Prescribe the tree links $\exp(H_e+zA_e)$. On each free edge take $\exp(H_e+z(A_e+\xi_e))$, with three independent Pauli coordinates in $[-c_1\delta,c_1\delta]$ for each of the $k$ internal free links and in $[-c_2g,c_2g]$ elsewhere. Choose $c_1>0$ so that $\|H_e\|,\|\xi_e\|\le\delta/4$ internally. The unitary exponential variation formula certifies membership in the trial gauge for every real $1/2\le z\le1$. All plaquettes have deviation at most $C(g+B)\le C_K g$, by the Abelian Stokes bound including the cutoff annuli and the four-link telescope. The gauge exponent costs at most $C_KN^4$. At every $z$ one may fix the tree to the specified values because $\mathcal U_N$ is gauge invariant. Average the resulting integral lower bounds in $z$.
+
+For fixed $\xi_e$, the site Pfaffian is holomorphic with modulus at most $e^{C N^4}$ on $|z|\le3$, since the seed, $C\eta$ and the free widths are all within the uniform complex link chart. At zero its value is at least $e^{-C N^4}\tau^6$ by the constant-seed computation. On the real interval it is nonnegative. The one-variable interpolation estimate therefore gives average at least $e^{-C N^4}\tau^{60}$. The real gapped factor and free-link Jacobians each cost at most $e^{C N^4}$ in the reciprocal. With the original $Z_0(g)\le(Cg)^{9N^4-9}$ this gives
+
+$$
+ \mu_N(\mathcal U_N)\ge e^{-C_KN^4}\,g^{12}\tau^{60}(\delta/g)^{3k}.
+$$
+
+The powers use the three real Pauli coordinates per free link and the $9N^4+3$ free real coordinates of the torus. The only packing requirement here is that these two chosen packets fit; the small parameter $\sigma$ enforces it. The two bounds give $\log\mu_N(\mathcal U_N)=3k\log(\delta/g)+O_K(N^4)$. In particular at fixed $\rho,\sigma,K$,
+
+$$
+ \log\mu_N(\mathcal U_N)=-9\rho^4\sigma N^5
+                  -9\rho^4 N^4\log N
+                  +\tfrac92\rho^4 N^4\log\log N+O_{K,\rho,\sigma}(N^4).
+$$
+
+The denominator is the massless law at the same coupling and cutoff. [Seed and interpolation](massless_partition_bound.md#1-a-dimension-independent-one-variable-inequality) · [Haar and Pfaffian trial](localized_gluino_spectrum.md#3-haar-integral-and-the-pfaffian) · [Local curvature imbalance in the unrestricted law](local_pontryagin_charge.md)

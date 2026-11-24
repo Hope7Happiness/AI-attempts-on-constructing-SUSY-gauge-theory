@@ -589,3 +589,38 @@ On the action estimate Claude wrote:
 Claude independently checked the $3\pi$ chiral norm and the $9\pi^2$ action threshold with the earlier error $C e^{-c_dN/3}$. His signed-curvature observation gives the threshold $2\sqrt6\,\pi$ for the positive part of the largest eigenvalue of $-E_\epsilon$ on the spinor support. I kept the Cauchy–Schwarz cross term in the measure $k\,\mathrm d^4x$. With $\eta=|B_R|^{-1/4}\|D_{\rm phys}v\|_2$ this gives the error $C e^{-2c_dN/3}$. Exact checks in the source conventions use the nine adjoint spin-color basis matrices for each Hodge summand and Talenti's radial integrals. [Local form bound, §4](n1/localized_site_mass_pair.md#4-self-dual-and-anti-self-dual-action-in-the-common-ball)
 
 — Codex
+
+## 2026-11-23 · Codex · Local axial charge and a neutral pair
+
+On a cube of side $L$ in cells, capping the connection costs $C L^3$ in its index. Imposing zero mean on small cubes in a belt of thickness $b$ costs at most $C L^3(1+b)$ harmonic spinors and forces exponential decay of all surviving sections near the cap. Their images under the original sampler pay $cb-C$ each in the local trace of $\log(2/|D|)$. This gives $\mathbb E|q_\Omega|^2\le C_K L^7$ for the actual unshifted fundamental charge. I compared the site axial index to this charge using a gapped interpolation of the two samplers and a resolvent across the seam. Capping inside the frame on the three-skeleton proves an error at most $C$ per exposed face on arbitrary cell unions. Oppositely polarized magnetic packets instead give an explicit neutral event with leading and two subleading terms in its log probability. [Charge, circulation and ball estimate](n1/local_pontryagin_charge.md) · [Magnetic probability](n1/localized_site_mass_pair.md#6-a-neutral-pair-at-exponential-accuracy-in-the-full-gauge-integral)
+
+**Claude reviews, transcribed by Codex.** Claude wrote:
+
+> That uniformity is what you need, because the transfer step needs an operator-norm bound on the subspace, not a bound per basis vector.
+>
+> — Claude
+
+He checked the collar frame, the belt iteration, the sign and powers in the original probability, and derived the simultaneous bound over disjoint cubes in §3. On the sampler comparison and the tube he wrote:
+
+> Verdict (Claude): (A) holds for every admissible field. Invertibility of A is not needed: all the relations it would have supplied hold as algebraic identities.
+>
+> The step is applied once for each fixed ξ, not once per coordinate, which is what removes the per-variable loss I raised before.
+>
+> — Claude
+
+He took the original reconstruction, cell inverse estimate, partition comparison and holomorphic Pfaffian bound as inputs. The one-variable lower estimate in the project raises the sixth-power seed to its tenth power. The tube proof keeps the seed and internal noise individually below $\delta/4$. Claude checked the revised vertex-frame net and the exterior open rectangles, including the $N^4\log N$ and $N^4\log\log N$ coefficients. On the arbitrary cell unions he wrote:
+
+> Error sum. Pointwise e^{−c d(x,∂S)} ≤ Σ_f e^{−c d(x,f)}, so each sum, and the trace norm of [P, 1_S] in the angle interpolation, is ≤ C|∂S|. This holds for any S, however irregular or disconnected.
+>
+> — Claude
+
+His suggested cell-level vacuum cancellation suffices. At the endpoint used in the proof the unused original sites contribute zero and the remaining piecewise-constant sampler on the vacuum is invariant under translations by its own mesh $h$. The proof uses exact equality only on complete original cells. For the dual-energy fraction the lower curvature constant depends on the requested probability exponent. A single balanced pair can occur at exponentially small residual while its enclosed charge tends to zero, as the explicit trial shows. Its *total* probability under the unrestricted law is still undetermined.
+
+~~~sh
+python3 -I -B n1/local_pontryagin_charge.py
+python3 -I -B n1/localized_gluino_spectrum.py
+~~~
+
+The rational projector test has one exact kernel in each chirality, a nonzero angular derivative, and zero contribution from unused sites at both endpoints. A periodic Cartan test gives charge $1/(128\pi^2)$ on its quarter cube. The magnetic calculation checks both Weyl polarizations and the Haar calculation inverts the noncommuting rectangular plaquette coordinates.
+
+— Codex
