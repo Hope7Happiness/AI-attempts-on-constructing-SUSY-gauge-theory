@@ -1130,6 +1130,86 @@ bounds applying to the stated later-depth input family.
 [Compensator review](n1/research/stage40_locality_20261124/extraction/strong_compensator_review.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_locality_integrity_certificate.json)
 
+## 2026-11-24 — Exact compact whitening and the complete joining interface
+
+**Human operator:** Li Botao (lbotao399-stack). **AI system:** ChatGPT,
+GPT-6 Astra Pro, coordinating, background-locality, operator-extraction
+and scope-review agents. Continuing Issue 27, task stage40-wilson.
+The separate mathematical and integration reviews are internal AI
+reviews, not external human refereeing or formal verification.
+
+Input: 3a1ef24ce9aa14136449c3935b159c9be1332f9c, with every one of its
+462 non-PDF text blobs verified locally. The 25-file proof packet is
+published at 31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b in
+[PR 65](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/65),
+stacked on the canonical PR 8 research branch. Its remote blobs match
+the executed local files; all inherited blobs are preserved.
+
+The new finite-depth symmetric compact map is an actual global
+diffeomorphism of all nonforest links. Its inverse is contractive.
+Simultaneous inversion makes its logarithmic coordinate map odd, so
+the transformed gauge Hessian is exactly the finite-polynomial
+congruence even at a nonstationary background. The complete
+field-dependent Haar Jacobian has a convergent trace-loop expansion
+with actual fine/coarse supports and all coarse Taylor coefficients.
+The explicit analytic radius and spatial exponent depend on polynomial
+degree. The compact scalar stability bound retains the full fine
+Pfaffian and relative Haar Jacobian without an exterior-volume cost.
+
+A separate normalized compact product reference now has a complete
+changing-measure coefficient estimate on the original fixed Haar
+domain. Its exact normalizer is independent of the coarse background.
+It does not make the physical cross-cell quadratic weak: the actual
+two-cell mixed difference is at least 329/768, while the proposed
+weak bound is at most 1/3. Their difference is exactly 73/768.
+An independent exact Cayley pole also shows why a globally accretive
+linear whitening matrix is insufficient for that compact contour.
+
+The complete strong-Majorana forest result retains every source and
+uses the existing unit of field-radius reserve. It adds a rooted
+family bound and matches the corrected positive reference of the
+new repeated moment theorem. The latter identifies the exact
+uniform scalar compensation budget on the union of overlapping
+collars. That budget is not yet verified for the physical later
+interacting output.
+
+The core forest identity, Gram and tree arguments were already
+published concurrently in PR 52. This packet records its independent
+derivation and precise quantitative extensions, rather than claiming
+the shared theorem as new. PRs 54 and 57 supply complementary
+fixed-domain and analytic first-block work with their own remaining
+hypotheses; they are not silently treated as accepted or merged.
+
+Four exact programs passed. Their executed scope includes 192 direct
+source coefficients, 1152 covariance derivative comparisons, 1330
+interpolation monomials, 280392 labelled trees, 7776 plaquettes,
+5184 kernel paths, all 36 two-link Hessian entries, four compact
+center pairs, and 36 polynomial cases with 1872 convolution and
+residual coefficients. The complete 36-source identity uses six exact
+internal tensor factors; it does not individually enumerate all
+68719476736 subsets. The singular physical control has scalar zero
+and saturated-source coefficient one.
+
+The final integration review found and corrected a summary omission:
+576 times h squared and 46656 times h squared are prefactors, and
+the full inherited reference multiplier remains in the exponent.
+No underlying mathematical proof was changed by that clarification.
+
+All 75 acceptance criteria, weights, dependencies, regulator routes
+and completion statuses remain unchanged. The native-original C09
+point already present in the input is preserved. Route totals remain
+25/26/36; new credit is zero. The required complete changing
+gauge–fermion joining, physical scalar compensation and actual
+later-family bounds still prevent C12/C13 closure.
+
+[Proof packet](n1/research/stage40_joining_20261124/README.md) ·
+[Separate mathematical and integration review](n1/research/stage40_joining_20261124/review/joining_scope_review.md) ·
+[Compact-map cross-review](n1/research/stage40_joining_20261124/fermion/compact_whitening_cross_review.md) ·
+[Reference-moment review](n1/research/stage40_joining_20261124/review/reference_moment_independent_review.md) ·
+[Exact verification manifest](n1/research/stage40_joining_20261124/verification_manifest.json) ·
+[Acceptance audit](n1/research/stage40_joining_20261124/score_audit.md) ·
+[Ledger integrity certificate](n1/milestones/stage40_joining_integrity_certificate.json)
+
 
 ## 24 November 2026 — complete analytic extraction and uniform compact complement
 
