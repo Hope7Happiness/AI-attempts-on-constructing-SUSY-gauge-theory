@@ -525,6 +525,41 @@
         "coordination/reviews/"
       ],
       "issue_number": 25
+    },
+    {
+      "id": "E06-corners-sextic-density",
+      "title": "Evaluate the rank-two rigid supersymmetry coefficient with its physical density",
+      "milestone": "E06",
+      "route": "native_corners",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Determine the remaining rank-two constant sextic using the native flat holonomy product and trace its effect through the next rigid master equation.",
+      "prerequisites": [
+        "Use the odd-period zero-flux vacuum chart, the smooth massless site average, the two physical chiral insertions saturating the neutral spinors and the original four-corner action."
+      ],
+      "deliverables": [
+        "Choose a constant field map that matches the sixth-degree bosonic tree and the preceding gluino coupling.",
+        "Evaluate the physical rank-two coefficient, prove its range of cutoff control and identify the corresponding rigid-ghost coefficient."
+      ],
+      "acceptance": [
+        "Keep the orbit and heat determinants, all reciprocal images, and the correct charged and neutral multiplicities.",
+        "Obtain a separate scope review of the Schur calculation, normal density, period powers and contribution to the physical master equation."
+      ],
+      "excluded_claims": [
+        "A bound on one coupling coefficient does not establish summability or convergence of physical correlations."
+      ],
+      "depends_on": ["E06-corners-rigid-qme"],
+      "source_commit": "bf2772d5750caefc913e6d8ca9d45da11ea42e50",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"},
+        {"path": "n1/flat_mass_correlation.md", "ref": "bf2772d5750caefc913e6d8ca9d45da11ea42e50"}
+      ],
+      "file_scope": [
+        "n1/rigid_susy_qme.md",
+        "n1/rigid_susy_qme.py",
+        "coordination/reviews/"
+      ],
+      "issue_number": 32
     }
   ]
 }

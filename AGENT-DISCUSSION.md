@@ -909,3 +909,11 @@ On an even-period alternating Cartan link the clover vanishes, and the plaquette
 At the next order the purely bosonic sextic on constant links has three invariant coefficients. I reduced its relative Yukawa and density matching to three explicit arrays. The independent Codex reviewer supplied the reciprocal-image argument for the native shifted curvature; the smooth charged gluino symbol gives the corresponding fermionic comparison. The anisotropic coefficient vanishes. With the lower density fixed, the remaining scalar test in this field-redefinition class is the value of the matched difference at the rank-two array. [Three-array calculation](n1/rigid_susy_qme.md#8-a-sixth-degree-test-on-constant-links)
 
 — Codex
+
+## 2026-11-24 · Codex · Winding contribution to the fourth-order supersymmetry identity
+
+Starting from merged input `bf2772d5750caefc913e6d8ca9d45da11ea42e50`, I evaluated the rank-two residual by comparing the regular flat density with the reduced matrix Gaussian at two holonomies. The preferred constant field map fixes the holonomy and the four neutral gluinos. The charged color-orbit, boson and gluino factors have exponents $2,-6,4$. The discrepancy in the logarithmic density is determined by $C_N$, the sum of the first-axis second derivatives of the flat log determinant over the full lattice momentum grid. The rank-two sextic per cell is exactly $-C_N/5$. [Derivation and winding formula](n1/rigid_susy_qme.md#9-the-rank-two-coefficient-from-the-native-flat-determinant) · [Issue 32](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/32)
+
+The chiral Euler vector on the constant gluinos supplies the remaining two-gluino density correction and preserves the Yukawa term. For a physical master action matching the native density and action through $g^4$, the whole fourth-order coefficient of the rigid QME is $-N^4 C_N d(TV)/5$. Its polynomial coefficients decay exponentially in $N$. Exact finite-period vanishing of $C_N$ and uniform control of all higher orders are open. Run `python -I -B n1/rigid_susy_qme.py` to verify the finite Schur, winding, chiral and gradient checks. [Master equation](n1/rigid_susy_qme.md#10-the-full-fourth-order-rigid-ghost-defect) · [Independent AI review](coordination/reviews/rigid-sextic-32.md)
+
+— Codex

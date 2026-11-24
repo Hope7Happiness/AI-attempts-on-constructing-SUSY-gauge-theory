@@ -5,8 +5,8 @@ from pathlib import Path
 from runpy import run_path
 
 from sympy import (
-    Function, I, LeviCivita, Matrix, Rational, conjugate, cos, diag, diff, eye,
-    factor, pi, simplify, sin,
+    Function, I, LeviCivita, Matrix, Rational, cancel, conjugate, cos, diag,
+    diff, eye, factor, pi, simplify, sin,
     sqrt, symbols, zeros,
 )
 
@@ -326,6 +326,68 @@ def check_sextic_constant_tests():
         assert maxwell*shifted == zeros(4) and shifted*momentum == momentum
 
 
+def check_sextic_holonomy():
+    t = symbols("t")
+    # A Schur expansion with a noncommuting low sampler and two independent
+    # off-diagonal Dirac blocks. The high covariance contribution starts at t².
+    low = t*Matrix([[0, 1], [-1, 0]]) + t**3*diag(1, -2)
+    high_column = t**3*Matrix([1, 2])
+    high_row = t**3*Matrix([[2, -1]])
+    fine = low.row_join(high_column).col_join(high_row.row_join(Matrix([[1+t]])))
+    low_sampler = Matrix([[1, t**2], [2*t**2, 1]])
+    sampler = low_sampler.row_join(t*Matrix([1, 2]))
+    dressed = (sampler*fine.inv()*sampler.T).inv()
+    reference = low_sampler.inv().T*low*low_sampler.inv()
+    differences = [cancel(coefficient) for coefficient in dressed-reference]
+    for coefficient in differences:
+        numerator, denominator = coefficient.as_numer_denom()
+        assert denominator.subs(t, 0) != 0
+        assert all(numerator.expand().coeff(t, j) == 0 for j in range(4))
+    assert any(coefficient != 0 for coefficient in differences)
+
+    # Compare a finite-grid second derivative with exact selection of winding
+    # modes. These finite harmonics are test data, not a model for the native r.
+    spectrum = {1: 1, 3: 2, 6: -Rational(1, 3)}
+    for period in (3, 5):
+        grid = 0
+        winding = 0
+        for frequency, amplitude in spectrum.items():
+            grid += -period**3*frequency**2*amplitude*sum(
+                cos(2*pi*frequency*j/period) for j in range(period))
+            if frequency % period == 0:
+                winding -= period**6*(frequency//period)**2*amplitude
+        assert simplify(grid-winding) == 0
+        assert winding == (-486 if period == 3 else 0)
+    magnitude = symbols("r", positive=True)
+    assert magnitude**2 / magnitude**6 * magnitude**4 == 1
+
+    # Divergence of fR in the six positive and six negative chiral components.
+    chiralities = (1,)*6 + (-1,)*6
+    odd = [{1 << i: 1} for i in range(12)]
+    for indices, weight in (((0, 1), 2), ((6, 7), -2)):
+        quadratic = {sum(1 << i for i in indices): 1}
+        divergence = combine([
+            (-sign, exterior_derivative(wedge(quadratic, odd[i]), i))
+            for i, sign in enumerate(chiralities)
+        ])
+        assert combine([(Rational(1, weight), divergence), (-1, quadratic)]) == {}
+    yukawa = wedge(odd[0], odd[6])
+    assert combine([(sign, wedge(odd[i], exterior_derivative(yukawa, i)))
+                    for i, sign in enumerate(chiralities)]) == {}
+
+    # The full-volume sign uses native minus transported. Check the polynomial
+    # gradient on all twelve Pauli entries and the rank-two normalization.
+    fields = Matrix(4, 3, symbols("u0:12"))
+    gram = fields.T*fields
+    trace = gram.trace()
+    potential = (trace**2-(gram**2).trace())/4
+    gradient = 2*potential*fields + trace*(trace*fields-fields*gram)
+    for variable, entry in zip(fields, gradient):
+        assert (diff(trace*potential, variable)-entry).expand() == 0
+    sample = Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0]])
+    assert (trace*potential).subs(dict(zip(fields, sample))) == 1
+
+
 if __name__ == "__main__":
     check_majorana_congruence()
     check_gauge_frames()
@@ -337,8 +399,10 @@ if __name__ == "__main__":
     check_compact_orbit_density()
     check_constant_density_flow()
     check_sextic_constant_tests()
+    check_sextic_holonomy()
     print("Opposite-momentum Majorana congruences, transverse link frames, and four rigid generators passed.")
     print("Berezin elimination, colored tadpole, graded cubic-to-quintic corrections, and constant gluino dressing passed.")
     print("Compact clover vanishes, plaquette action 32 sin(t)^2 per site, Hessian lower bound 64, and seam winding passed.")
     print("Paired native reciprocal images, cubic gauge and physical BV primitives, compact orbit coefficient -1/4, and 12|12 density flow passed.")
     print("Sextic constant-field evaluation determinant 48, Pfaffian condition, and divergences 20T and 10T passed.")
+    print("Low/high Schur cubic, finite-grid winding coefficient, rank-two normalization, chiral Berezin flow, and fourth-order defect gradient passed.")
