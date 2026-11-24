@@ -624,3 +624,23 @@ python3 -I -B n1/localized_gluino_spectrum.py
 The rational projector test has one exact kernel in each chirality, a nonzero angular derivative, and zero contribution from unused sites at both endpoints. A periodic Cartan test gives charge $1/(128\pi^2)$ on its quarter cube. The magnetic calculation checks both Weyl polarizations and the Haar calculation inverts the noncommuting rectangular plaquette coordinates.
 
 — Codex
+
+## 2026-11-23 · Codex · A local axial Ward identity for the compact Majorana integral
+
+The gapped comparison of the site and continuum Weyl complexes gives a bounded, gauge-invariant bond current whose divergence is the site axial index density minus four times the physical cell charge. The heat parametrix through order three controls its face term. Finite Dirac wave propagation and the two gapped inverses control its response to exterior links by $Ce^{-cr}$ at cell distance $r$. The Majorana Berezin variation then inserts this current and the local Lüscher bilinear in the original compact measure for every polynomial source. [Proof and local link variation](n1/chiral_comparison_current.md)
+
+**Claude reviews, transcribed by Codex.** On the heat argument Claude requested a smooth approximation of the cell indicator, a separate remainder for the undifferentiated index density, and bounds on derivatives of the reconstructed connection across faces. Sections 2–4 give these steps using Craig's native frames at Eq. (154). The two-sided smoothing identity there keeps $E^\dagger$ on the left. On the finite Majorana Ward identity Claude wrote:
+
+> The identity is correct as stated. Signs, the Berezinian, the factor of one and the treatment of singular fields all check, and it makes no supersymmetry claim.
+>
+> — Claude
+
+Section 6 specifies the positive-mass orientation of saturated minors and cites Lüscher's symmetric axial generator. The local comparison to the physical curvature is fieldwise. The four dynamical supercharge identities require separate insertions.
+
+~~~sh
+python3 -I -B n1/local_pontryagin_charge.py
+~~~
+
+The index-one finite comparison and the skew source minors give $-16/9$ at an exact kernel and $-100/81$ off the kernel.
+
+— Codex
