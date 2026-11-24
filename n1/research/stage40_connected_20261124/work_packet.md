@@ -44,3 +44,44 @@ saturation and physical source terms remain. No score, criterion, weight or
 route changes before the full acceptance statement has a separately
 attributed scope review. Each failed mechanism and each remaining hypothesis
 must be recorded explicitly.
+
+## Reviewed full compact checkpoint
+
+The complete first-step compact connected expansion is now proved at each
+fixed real coarse background in the explicit intrinsic curvature domain.
+The proof retains all compact configurations, all original and retained
+source coefficients, the actual normalized averaged kernel and its scalar
+normalizer. Its main chain is:
+
+1. [Global complete Majorana atoms](extraction/global_compact_majorana_atoms.md),
+   with coefficientwise compact envelopes and two independent scope reviews.
+2. [Positive-cut Gaussian stability](curved/positive_cut_gaussian_stability.md),
+   paying each removed quadratic form by its actual rank.
+3. [Coordinate-factorial Gaussian convergence](quartic/gaussian_activity_convergence.md),
+   retaining arbitrary extended supports and simultaneous hard cutoff events.
+4. [Exact compact identity](compact/exact_gaussian_rough_identity.md),
+   [rough support sum](compact/rough_support_summation.md) and
+   [actual physical matching](compact/complete_overlap_and_first_step.md).
+5. [Full compact quartic](quartic/full_compact_quartic.md) and
+   [unchanged C07 criterion review](quartic/c07_criterion_review.md).
+
+The C07 review accepts one new Wilson point after the evidence is pinned:
+35 becomes 36. The scientific score is updated only in a subsequent ledger
+commit, with the map, weights and all other route closures unchanged.
+
+The real small-field covariance, marginal ratio and two-rough-region notes
+are intermediate bounds. The tensor Hilbert--Schmidt Gaussian note is a
+valid conditional estimate; its excessive extended-support dimension cost
+is removed by the coordinate-factorial theorem actually used in the
+physical matching. Intermediate approaches are retained with their scope.
+
+## Remaining work toward 40
+
+C12 and C13 remain partial. The fixed-real result does not yet supply the
+full analytic functional norm as the coarse gauge field varies. Current
+work addresses an exact compact contour deformation that keeps normalized
+kernel poles outside the cycle, complete local stationary-mean composition,
+complex Gaussian covariance, and the actual covariant extraction. A
+conditional extraction statement alone earns no credit. Later-step input
+membership and the critical trajectory remain their separately named
+milestones.
