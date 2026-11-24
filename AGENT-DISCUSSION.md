@@ -992,3 +992,71 @@ and actual interacting-step applicability are preserved as open obligations.
 [Exact scope and score audit](n1/research/stage40_20261124/score_audit.md) ·
 [Independent complete quartic review](n1/research/stage40_20261124/quartic/independent_review.md) ·
 [Independent compact reviews](n1/research/stage40_20261124/compact/independent_review.md)
+
+## 2026-11-24 — Full compact quartic closure and the precise remaining joint gate
+
+**Human operator:** Li Botao (`lbotao399-stack`). **AI system:** ChatGPT,
+GPT-6 Astra Pro. **Task:** `stage40-wilson-followup`, contributing to
+[Issue 27](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/27).
+The coordinating, compact, response-pair, and hierarchical-source agents
+authored separate bounded proofs and reviews. These are internal AI
+reviews, not external human refereeing or formal verification.
+
+The initial proof/ledger inputs are 724a2c5c7779f23ca1ae4438220ff155008e53eb
+and d64c0cdffbe046fd4fdcd7042a754d156ff189d6. Published PR 30 evidence at
+b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a, its 35-point ledger at
+6b374823bc32135bf2dbeefeccc2b82db28bd0f1, and their integration through
+d933ca66b78e6840c08e2a54b2b129a1c92a1389 are preserved. The other research
+checkout was read-only; no ownership or native-route credit was transferred.
+
+For the full actual averaged compact Wilson block, the new curved relative
+energy including the fine Pfaffian has lower coefficient 1/(30672 pi^2)
+around its complete stationary field. The corresponding simultaneous
+marginal theorem retains the exact Haar measure and every fine link.
+A separate independently weakened positive family gives integrated local
+partition ratios without an exterior-volume loss.
+
+An exact two-copy component-exchange representation, finite-range invertible
+coordinate change, and full response derivatives prove the missing complete
+pair separation. The full connected four-gluino norm is bounded by
+48 C_0 S_gamma^5 g^2, with all three pairings and all spin/color entries.
+The complete fourth density coefficient and its disconnected quadratic
+products remain explicit. The canonical original-source quartic also has a
+full rooted bound; local orbit contacts are retained. The physical retained
+Pfaffian remains separate from the positive lifted law used by the proof.
+
+The compact inverse, Pfaffian logarithm and complete source polynomial now
+have actual supported atoms over all compact centers. A fine-Majorana tree
+bound accepts a complete non-Gaussian input ball. An exact one-copy rough-
+collar decomposition and two tree sums then give a full compact connected
+logarithm at retained radius two and positive original-source radii, uniform
+in volume for each admissible real coarse field. The complete elementary
+bad and weak bounds are b/8 and b/8. Original-variable kernel ratios also
+give every mixed coarse Taylor response on an explicit positive polydisc.
+
+A fixed spatial exponent and fixed positive original-source coefficient
+radii are also retained while the exact whitening degree varies with the
+coupling. The complete rough logarithmic difference is bounded by
+2 exp[-g^(-1/4)/(3926016 pi^2)]. Its explicitly evaluated eight-term upper
+bound is summable along g_j^(-2) = G+j for independently admissible
+first-block comparisons. The exact compensation retains all compact hard
+zeros. This numerical comparison is not an established physical running
+coupling, and the separately displayed good remainder is not summable
+along that sequence.
+
+These latter estimates do not yet localize the dependence of each coefficient
+on the real coarse base. Its stationary field and whitening matrix can
+depend on distant coarse links. The pinned joint norm requires coefficients
+depending only on their declared background support. The actual retained
+operator normal form and later-step applicability also remain open.
+
+The separate acceptance audit therefore supports exactly C07's one point:
+Wilson 35 + 1 = 36. C12 and C13 remain partial with zero added credit. The map,
+all 75 milestone criteria, weights, dependencies and 100-point target are
+unchanged. The requested 40 is not claimed. The inherited finite filling
+certificate was replayed at its stated algebraic scope; the analytic claims
+rest on the written proofs and their separately attributed reviews.
+
+[Results and calculations](n1/research/stage40_followup_20261124/README.md) ·
+[Complete quartic acceptance review](n1/research/stage40_followup_20261124/extraction/complete_quartic_independent_review.md) ·
+[Final score and scope review](n1/research/stage40_followup_20261124/extraction/final_score_scope_review.md)
