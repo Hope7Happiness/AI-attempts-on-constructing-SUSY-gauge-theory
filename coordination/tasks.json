@@ -588,6 +588,43 @@
         "n1/research/wilson_low_band/"
       ],
       "issue_number": 56
+    },
+    {
+      "id": "wilson-bare-coupling-window",
+      "title": "Thermal Wilson low band at a fixed multiple of the squared bare coupling",
+      "milestone": "E07",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Bound the low-energy probability for the full absolute Wilson vacuum Pfaffian and fixed-degree saturated source minors in a bare-mass window of size c_d g².",
+      "prerequisites": [
+        "Signed low-band estimate and finite-range approximation for Wilson source minors."
+      ],
+      "deliverables": [
+        "Explicit finite-coupling and running-coupling estimates using the directional Haar marginal and localized covariant scalar energy.",
+        "Proof of the signed-source consequence, separate mathematical review and exact constant replay."
+      ],
+      "acceptance": [
+        "Use the actual thermal Wilson mass and source conventions.",
+        "Specify the fixed degree and the mass window, and retain the ambiguity in the interacting critical bare mass."
+      ],
+      "excluded_claims": [
+        "No value of the critical mass coefficient, conservation of a supercurrent, or E07 or B08 completion."
+      ],
+      "depends_on": [
+        "wilson-low-band"
+      ],
+      "source_commit": "423f209b3da61b0d2bc6c7872f147e52259a3e99",
+      "sources": [
+        {
+          "path": "n1/research/wilson_low_band/README.md",
+          "ref": "423f209b3da61b0d2bc6c7872f147e52259a3e99"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_bare_coupling_window/"
+      ],
+      "issue_number": 58
     }
   ]
 }
