@@ -181,14 +181,62 @@ def check_maxwell_adjugate():
     assert transverse.adjugate() == z**2 * k * k.T
 
 
+def check_separated_site_minors():
+    # Two sites on a circle with adjoint holonomy diag(-1, -1, 1).
+    # Each real chiral matrix is repeated on a symplectic spin pair, so
+    # the oriented Majorana polynomial is the determinant for one copy.
+    shift_periodic = Matrix([[0, 1], [1, 0]])
+    shift_charged = Matrix([[0, -1], [1, 0]])
+    charged = eye(2) - shift_charged
+    neutral = eye(2) - shift_periodic
+    flat = diag(charged, charged, neutral)
+    at_first = (0, 2, 4)
+    at_second = (1, 3, 5)
+    first_profile = diag(1, 0)
+    second_profile = diag(0, 1)
+    left_mass, right_mass, lift = symbols("left_mass right_mass lift", real=True)
+    lifted_neutral = neutral + diag(lift, 0)
+
+    def spin_pair_polynomial(chiral):
+        top = (left_mass * first_profile).row_join(chiral)
+        bottom = (-chiral.T).row_join(right_mass * second_profile)
+        return top.col_join(bottom).det(method="domain-ge")
+
+    polynomial = (spin_pair_polynomial(charged)**2
+                  * spin_pair_polynomial(lifted_neutral)).expand()
+    coefficient = polynomial.coeff(left_mass, 1).coeff(right_mass, 1)
+    # At the flat field the sole neutral null vector is constant at the
+    # two sites. Each profile therefore supplies half the scalar mass.
+    uniform_mass = symbols("uniform_mass")
+    uniform = flat.row_join(uniform_mass * eye(6))
+    uniform = uniform.col_join((-uniform_mass * eye(6)).row_join(flat.T))
+    prime = uniform.det(method="domain-ge").expand().coeff(uniform_mass, 2)
+    assert prime == 64 and coefficient.subs(lift, 0) == prime / 4
+
+    # Independent minor and inverse calculations use different color frames
+    # at the two sites. The inverse swaps source and target indices.
+    frame = eye(6)
+    frame[1, 1], frame[1, 3], frame[3, 1], frame[3, 3] = 0, -1, 1, 0
+    for amplitude in (0, Rational(2, 5), Rational(-3, 7)):
+        chiral = frame * diag(charged, charged, lifted_neutral.subs(lift, amplitude)) * frame.T
+        minors = sum(chiral.minor_submatrix(i, j).det()**2
+                     for i in at_first for j in at_second)
+        assert minors == coefficient.subs(lift, amplitude)
+        if amplitude:
+            transfer = chiral.inv().extract(at_second, at_first)
+            assert minors == chiral.det()**2 * (transfer.T * transfer).trace()
+
+
 if __name__ == "__main__":
     check_rooted_density()
     check_neutral_quartet()
     check_powers()
     check_flat_mass_coefficient()
     check_maxwell_adjugate()
+    check_separated_site_minors()
     print("3^4 rooted cofactor, normalized SU(2) Haar density and noncommuting plaquette checked.")
     print("Neutral Schur square 4*u^2*v^2/r^2; the two-row Pfaffian minor changes sign exactly.")
     print("Central tail g^(d+9)/M^2, Ward annular powers and gamma shape 9V/2 checked.")
     print("Mixed neutral mass minor r^4, Cartan and Weyl volumes, and 4*sqrt(2)*pi^(3/2)*ell^2 checked.")
     print("Rank-three Maxwell adjugate with a complex gradient factor and four-axis phase sampling checked.")
+    print("Separated site masses give 16 from the primed weight 64; minors agree at three lifts.")

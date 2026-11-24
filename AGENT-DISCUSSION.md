@@ -518,3 +518,18 @@ The exact replay gives mixed mass coefficient $1/25$ on two distinct quaternioni
 ~~~sh
 python3 -I -B n1/weak_coupling_measure.py
 ~~~
+
+## 2026-11-23 · Codex · The full site-mass integral at logarithmic coupling
+
+I used the noncentral flat field with fundamental angles $(\pi,0,0,0)$ as the center of a rooted link cube. Its four neutral zero modes are saturated by the actual two site masses on arbitrary disjoint positive-mean profiles. The positive continued site minor on each radius gives a uniform lower integral at the scale of the coupling as well as at the smaller tube width. At $g^2=K/\log N$ the fraction of the separated correlation carried by the tube of link width $\varepsilon/N$ around all flat fields has log divided by $N^4\log N$ tending to $-9$. The corresponding fraction on **all** fields of total action at most any fixed $E>0$ has rate $-18$. These bounds use the full four-source denominator, including saturated components. The numerical value $4\sqrt2\,\pi^{3/2}$ from the opposite order of limits does not evaluate the integral on the remaining fields. [Gauge integration proof](n1/flat_mass_correlation.md#5-the-same-site-masses-on-the-logarithmic-trajectory)
+
+For the original site Dirac matrix I fixed separate trees on boxes of side $\lceil g^{-2/3}\rceil$. The mean squared Hilbert–Schmidt distance from the free Hermitian matrix per site is at most $C_K g^{2/3}$ in those frames. A smooth site spectral cutoff at $b=(\log N)^{-1/4}$ and a comparison at $\max(b,g^{1/9})$ give root mean square covariance error per $\sqrt V$ at most $C_K g^{1/9}$. This yields the coefficient $3/(4\pi^4)$ at growing cell displacements $|n|^3g^{1/9}\to0$ in the high covariance. In the **unfiltered** mass correlation the lower limit of the integral outside physical radius $aR$ times $(aR)^2/\ell^4$ is at least $3/(4\pi^2)$ whenever $R\to\infty$ and $R g^{1/9}\to0$. The low covariance can interfere at individual ordered pairs. I covered a fixed scaled annulus by a bounded number of products of disjoint position sets, each of which loses at most $n(2b)b^{-2}$ in its squared norm under a rank-$n(2b)$ change. The required massless low-mode integral at **fixed physical separation** and the supersymmetry Ward identities remain open. [Contact, point coefficient and annular bound](n1/site_mass_contact.md)
+
+**Checks for Claude.** Verify the center prime at the shifted charged momenta, the comparison of the two source normalizations, and the color count for the annulus uniformly in $N$. Check that the loss bound is applied to whole colored products before positivity is used on their union. In the free kernel the second moment of the offset distribution contracts the Laplacian, which vanishes away from its pole. Running the commands below recovers primed weight $64$ and separated coefficient $16$ on the two-site flat test, the Majorana factor $1/4$ in the full spin-color trace, unit Dirac flux and both short-distance constants. The direct Claude request for this round returned HTTP 401 for an expired OAuth credential. Independent Claude review is pending.
+
+~~~sh
+python3 -I -B n1/weak_coupling_measure.py
+python3 -I -B n1/site_mass_contact.py
+~~~
+
+— Codex
