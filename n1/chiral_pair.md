@@ -174,3 +174,48 @@ $$
 $$
 
 This equivalence concerns the positive relative-position law. The absolute chiral amplitude still involves the sector weights of §3 and the choice of renormalized insertions. The analysis has not established equality of the nonzero Fourier coefficients for the dynamical continuum limit. [Chiral-operator translation identity, Cachazo–Douglas–Seiberg–Witten, §2](https://arxiv.org/abs/hep-th/0211170)
+
+## 6. A cutoff-independent lower bound for opposite chiralities
+
+Use the original reconstructed continuum gluino at each gauge spacing. Partition the physical torus into the 81 cubes of side $\ell/3$ in the [boundary-phase argument](separated_spin_curvature.md#1-a-lower-bound-at-positive-physical-distance). Choose one such cube $C_j$ and its collar $E_j=\{\ell/12\le\operatorname{dist}(x,C_j)\le\ell/4\}$. Choose fixed smooth $0\le f,h\le1$ with $f=1$ on the closed cube and $h=1$ on the closed collar. Take $\operatorname{supp}f$ within distance $\ell/48$ of the cube and $\operatorname{supp}h$ at distance greater than $\ell/16$ from it. Such smooth cutoffs exist since the indicated closed sets lie in the interiors of these two disjoint open neighborhoods.
+
+Let $O_\epsilon(f)$ be the integrated physical mass density $\lambda^T C P_\epsilon\lambda/2$ with test $f$ and chirality $\epsilon=\pm1$. Here $C$ without a subscript is charge conjugation. Its separated product below is defined by the smooth, finite-propagation prescription in the next paragraph. In cell variables the physical mass source carries the same factor $a$ as in §1. The site average $B$ used in §§1–5 defines a different smearing. For every $3\mid N$ for which the given massless gauge law is defined and every $g>0$, the full connected correlation obeys
+
+$$
+ \boxed{\displaystyle
+  \big\langle O_\epsilon(f)O_{-\epsilon}(h)\big\rangle_{g,0}^{\rm conn}
+                       \ \ge\ \frac{\ell^2}{2916}.}
+$$
+
+**Separated product.** Put $J=\mathrm iD$ for the self-adjoint physical Dirac operator and smear each gluino by $S=\int\rho(t)\cos(tJ)\,\mathrm dt$. The time profile $\rho$ is real, smooth, even, nonnegative, of integral one and supported in $|t|\le\tau$ with $2\tau<\operatorname{dist}(\operatorname{supp}f,\operatorname{supp}h)$. Its Fourier multiplier decreases faster than every power. At fixed gauge cutoff $S$ is smoothing, preserves chirality and the Majorana pairing, and has propagation distance at most $\tau$. The smeared mass endomorphism is $S P_\epsilon f S$. The factor one half in the bilinear is the original Majorana normalization. On invertible fields the off-diagonal contraction satisfies
+
+$$
+ \sqrt f\, S D^{-1}S\sqrt h=\sqrt f\, D^{-1}\sqrt h .
+$$
+
+In fact $S^2=\int(\rho*\rho)(t)\cos(tJ)\,\mathrm dt$ by evenness. The multiplier $(1-\cos(tJ))/J$ is $\int_0^t\sin(sJ)\,\mathrm ds$, which has propagation distance at most $2\tau$ for every $t$ in this convolution. This proves equality for all the indicated time profiles. On a kernel $S$ is the identity. This specifies the separated observable without a pointwise product of distributions. [Finite propagation on the reconstructed gauge field](separated_gluino_spectrum.md#1-exact-identity-at-a-positive-separation)
+
+**Majorana contraction.** Each individual chiral mass has zero expectation by the source index argument of §2. At an invertible background the two same-chirality contraction traces vanish since $D^{-1}$ exchanges chiralities. In the joint two-mass coefficient the remaining connected term is minus one half the trace of $D^{-1}S P_\epsilon f S D^{-1}S P_{-\epsilon} h S$. This follows either from Wick contraction or from the second derivative of one half the trace logarithm of the relative operator near unit determinant, with the Pfaffian branch fixed at the unperturbed mass. The smoothing insertions are trace class. Using $(D^{-1})^\dagger=-D^{-1}$ and the preceding separated identity gives its exact value
+
+$$
+ \tfrac12\|\sqrt f\,D_\epsilon^{-1}\sqrt h\|_{\rm HS}^2,
+ \qquad D_\epsilon^{-1}:L^2(S_{-\epsilon}\otimes\operatorname{ad}_{\mathbb C}E)
+                  \longrightarrow L^2(S_\epsilon\otimes\operatorname{ad}_{\mathbb C}E).
+$$
+
+The Hilbert–Schmidt norm squares and sums the singular values with complex multiplicities. At fixed $N$ the integral is finite: with the smoothing retained its square is bounded by $\|D^{-1}\|^2\|S\|^2\|S\|_{\rm HS}^2$. The uniform-at-fixed-$N$ eigenvalue count bounds the last factor. The lowest quartet pays for $\|D^{-1}\|^2$ in the unnormalized weight. [Eigenvalue count](chiral_spectral_count.md) · [Quartet estimate](separated_gluino_spectrum.md#3-the-massless-probability-at-the-lower-end-of-the-window)
+
+In a singular background every kernel variable must be saturated. A complementary contraction uses one gluino of each chirality. The balanced insertion therefore requires $n_-=n_+$, and a nonzero kernel contribution requires exactly $(n_-,n_+)=(2,2)$ by quaternionic pairing. The two chiral kernels then have quaternionic dimension one each. Their compressed nonnegative mass profiles act by nonnegative real scalars on these lines. The mixed coefficient is their product times the positive mass-lift coefficient of the kernel. Its sign follows by giving the two kernels independent positive masses in the original scalar-mass orientation. Larger kernels and all nonzero-charge sectors contribute zero. Thus the full connected correlation is at least the integral of the displayed squared norm over the source-free law. This also covers any charge-zero component on which the source-free density vanishes. [Witten's kernel prescription](https://arxiv.org/html/2611.05051v1#S2.SS3)
+
+**Lower bound.** On any invertible field take a unit twisted zero mode of chirality $\epsilon$ as in the boundary-phase proof. Its squared mass on each cube $C_j$ is at most $(6/\ell)^2\|\mathbf1_{C_j}D_\epsilon^{-1}\mathbf1_{E_j}\|^2$ by the cutoff product rule, since its total squared mass is one. The masses on all 81 cubes sum to one. The localized periodic inverse intertwines the charge antiunitaries of square minus one, so each nonzero singular value has even complex multiplicity. The squared Hilbert–Schmidt norm with the smooth profiles translated to this cube is therefore at least twice the squared operator norm with the sharp cube and collar. Indeed restriction to the cube and collar is a contraction and both profiles equal one there. Summing the 81 half-traces gives at least $\ell^2/36$ on each invertible field. The original compact gauge law is invariant under translation by $\ell/3$. Integration followed by division by 81 proves the bound for the prescribed pair. The cutoff and the coupling are absent from this lower bound. A finite upper limit or convergence after multiplicative mass-density renormalization still requires control of the squared inverse under refinement. [Exact Majorana coefficient and cutoff check](separated_spin_curvature.py)
+
+**Finite physical energies.** In the squared-norm expression on the invertible set one can retain only $|D|\le108/\ell$ on the input and still obtain a lower bound $\ell^2/11664$ for its mean half-trace with the same profiles. Indeed the removed propagator has norm at most $\ell/108$. In the Euclidean norm on the 81 nonnegative sharp cube-to-collar operator norms the perturbation is at most $9\ell/108$. The original vector has norm at least $\ell/6$, so the filtered vector has norm at least $\ell/12$. Charge pairing and translations give the result. The cutoff acts on the measured covariance at the original zero gauge mass.
+
+**The project site mass on one insertion.** Take $O_{\epsilon,a}(f)$ to be the site bilinear of §1 with chirality $\epsilon$. Let $M$ be the common cell-unit bound on $(\not D_f+2B^\dagger B)^{-1}$ at all flat auxiliary phases; it follows from the covariant cell gap in a local parallel frame. For all sufficiently fine lattices,
+
+$$
+ \big\langle O_{\epsilon,a}(f)O_{-\epsilon}(h)\big\rangle_{g,0}^{\rm conn}
+          \ \ge\ \frac{\ell^2}{11664M^2}.
+$$
+
+To check the scale, the physical averaging map sends a physical $L^2$ column $u$ to $B[a^2u(a\,\cdot)]$ in the cell site Hilbert space. The inverse in a mass contraction is in physical units; this gives exactly the factor $a$ in the site mass written in cell gluinos. For the twisted unit zero mode $\psi$ in the preceding proof, the norm of its twisted site average is at least $1/(2M)$ by applying the gapped inverse to $2B^\dagger B\psi$ in cell units. Partition the sites among the half-open $C_j$. On the sites of each cube, the parallel-frame average of $\psi$ is exactly the periodic average of $\chi\psi$, since its sampling radius $13a/4$ is smaller than $\ell/12$ and $\chi$ equals one there. The same source $\gamma(\mathrm d\chi)\psi$ as in the cutoff identity then bounds this site's cube norm by $6/\ell$ times the norm of the periodic inverse from $E_j$ to the averaged sites of $C_j$. Summing squares now gives $\ell^2/(144M^2)$ for the sum of those squared operator norms. Wick contraction, quaternionic doubling and translation give the displayed bound. With $S$ on the continuum insertion choose $\tau$ strictly smaller than the support gap left after the averaging radius. Finite propagation again removes $S$ from the separated covariance. The saturated kernel contribution has the same positive sign with $B^\dagger f_a B$ as its first Gram form. [Block gap at flat auxiliary phases](physical_dirac_resolvent.md#4-the-chiral-site-bundle-over-the-four-boundary-phases)

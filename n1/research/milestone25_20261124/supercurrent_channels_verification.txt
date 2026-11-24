@@ -1,0 +1,7 @@
+Rotation coefficients at degrees eight, nine and ten: 0, 0, 1/2.
+Inversion at degree nine: -15-8+24=1. Two permutation spinors, Ward tests (8,4).
+Squared gauge variation: all 24 components give positive translation modulo gauge.
+36 curvature Clifford pairs and nine color trace factors give the zero-momentum contact.
+192 proper rotations: 0 cubic spinor maps, 2 derivative contractions.
+All 24 signed plane corners occur sixteen times in the full group.
+Forty curvature jets give +2. Both covariances and the Haar contact passed.

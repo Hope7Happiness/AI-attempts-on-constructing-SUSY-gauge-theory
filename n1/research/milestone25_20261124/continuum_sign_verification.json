@@ -1,0 +1,44 @@
+{
+  "result": "pass",
+  "correct_left_odd_parameter_variation": {
+    "gauge": "+g lambda^T C gamma_mu xi",
+    "gluino": "-g^(-1) gamma(F) xi"
+  },
+  "mixed_action_jet_checks": 40,
+  "four_spinor_Fierz_tensor_entries_checked": 256,
+  "full_twelve_component_cubic_coefficients_checked": 880,
+  "wrong_relative_sign_rejected_by": {
+    "potential_axis": 0,
+    "second_derivative_axes": [
+      0,
+      1
+    ],
+    "nonzero_residual_matrix": [
+      [
+        "0",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      [
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "scope": "Exact Clifford, Grassmann and color identities in the continuum normalization check; no lattice algebra or continuum-limit claim."
+}
