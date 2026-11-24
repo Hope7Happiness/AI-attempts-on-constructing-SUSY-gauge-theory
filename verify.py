@@ -28,6 +28,7 @@ if __name__ == "__main__":
         "n1/infrared_gluino_sources.py",
         "n1/physical_dirac_resolvent.py",
         "n1/position_space_index.py",
+        "n1/gluino_source_determinant.py",
         "n1/vacuum_gauge_integral.py",
         "n1/weak_coupling_measure.py",
         "n1/site_mass_contact.py",

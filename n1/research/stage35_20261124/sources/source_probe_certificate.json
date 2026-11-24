@@ -1,0 +1,86 @@
+{
+  "scope": "Exact finite matrix/source identities only; not a uniform analytic proof.",
+  "source_constant_squared": "18145/81",
+  "cases": [
+    {
+      "name": "nonnormal_positive_mass",
+      "physical_dimension": 12,
+      "source_rows": 8,
+      "complete_even_coefficients_checked": 128,
+      "nonzero_coefficients": 36,
+      "source_norm_squared": "12138848455500295428358896027016353817689613346028001/35923612331767291584139537798068279705600000000",
+      "real_probe_squared_minus_source_norm_squared": "75053408292812531366618066635596810785661888361/1039456375340488761115148663138549760000000",
+      "twisted_probe_absolute_square_identity": true,
+      "original_pfaffian_zero": false
+    },
+    {
+      "name": "nonnormal_zero_mass",
+      "physical_dimension": 12,
+      "source_rows": 8,
+      "complete_even_coefficients_checked": 128,
+      "nonzero_coefficients": 36,
+      "source_norm_squared": "864749064571456/2562890625",
+      "real_probe_squared_minus_source_norm_squared": "4106711791616/56953125",
+      "twisted_probe_absolute_square_identity": true,
+      "original_pfaffian_zero": false
+    },
+    {
+      "name": "complete_eight_mode_saturation",
+      "physical_dimension": 12,
+      "source_rows": 8,
+      "complete_even_coefficients_checked": 128,
+      "nonzero_coefficients": 1,
+      "source_norm_squared": "16/2562890625",
+      "real_probe_squared_minus_source_norm_squared": "0",
+      "twisted_probe_absolute_square_identity": true,
+      "original_pfaffian_zero": true
+    },
+    {
+      "name": "unsaturated_kernel",
+      "physical_dimension": 12,
+      "source_rows": 4,
+      "complete_even_coefficients_checked": 8,
+      "nonzero_coefficients": 0,
+      "source_norm_squared": "0",
+      "real_probe_squared_minus_source_norm_squared": "0",
+      "twisted_probe_absolute_square_identity": true,
+      "original_pfaffian_zero": true
+    }
+  ],
+  "negative_mass_full_lattice_counterexample": {
+    "lattice": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "physical_matrix_dimension": 972,
+    "physical_pfaffian_degree": 486,
+    "all_color_momenta": 243,
+    "bare_mass": "-1/2592",
+    "probe_parameter": "1/864",
+    "complete_source_output_dimension": 12,
+    "source_gram_on_parallel_spinors": "1/3",
+    "exhibited_probe_kernel_dimension": 8,
+    "original_matrix_invertible": true,
+    "original_pfaffian_strictly_positive": true,
+    "real_probe_pfaffian": "0",
+    "positive_probe_domination_fails": true,
+    "full_positive_pfaffian_rational_sha256": "995ab770990207de303bd07686dce173e50a437f4dcfc73b5465ca957699413c",
+    "factor_multiplicities": [
+      2,
+      16,
+      48,
+      64,
+      32,
+      2,
+      1,
+      12,
+      6,
+      24,
+      12,
+      16,
+      8
+    ]
+  }
+}

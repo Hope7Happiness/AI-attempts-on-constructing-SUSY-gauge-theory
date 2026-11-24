@@ -5,7 +5,8 @@ from pathlib import Path
 from runpy import run_path
 
 from sympy import I, LeviCivita, Matrix, Rational, diag, eye, factor
-from sympy import kronecker_product, symbols, zeros
+from sympy import gamma as gamma_function
+from sympy import kronecker_product, pi, sqrt, symbols, zeros
 
 
 def check_spatial_cutoff():
@@ -150,13 +151,156 @@ def check_mixed_mass_pfaffian():
     return half_trace
 
 
+def check_spin_resolvent_square():
+    scalar = Matrix([[4, 1], [1, 5]])
+    color = diag(1, -1)
+    assert scalar * color != color * scalar
+    curvature = zeros(2).row_join(color).col_join(color.row_join(zeros(2)))
+    kinetic = diag(scalar, scalar) + curvature
+    scalar_resolvent = (scalar + eye(2)).inv()
+    lifted = diag(scalar_resolvent, scalar_resolvent)
+    spin_resolvent = (kinetic + eye(4)).inv()
+
+    def spin_trace(matrix):
+        return matrix[:2, :2] + matrix[2:, 2:]
+
+    remainder = spin_trace(spin_resolvent) - 2 * scalar_resolvent
+    assert spin_trace(lifted * curvature * lifted) == zeros(2)
+    assert remainder == spin_trace(lifted * curvature * spin_resolvent * curvature * lifted)
+    assert remainder[0, 0] > 0 and remainder.det() > 0
+    assert remainder.trace() == Rational(22, 783)
+    u = symbols('u', positive=True)
+    quotient = (kinetic + u * eye(4)).det() / (scalar + u * eye(2)).det()**2
+    assert (quotient.diff(u) / quotient).subs(u, 1) == remainder.trace()
+    assert Rational(180, 720)**2 == Rational(1, 16)
+    assert 1 / (Rational(1, 16) + Rational(1, 16)) - 4 == 4
+    return remainder.trace()
+
+
+def check_separated_determinants():
+    # The centered derivative on an antiperiodic circle is invertible here.
+    # The extra flat line removes the antiperiodic sign for the constant trial.
+    size = 12
+    shift = zeros(size)
+    for j in range(size - 1):
+        shift[j, j + 1] = 1
+    shift[-1, 0] = -1
+    dirac = (shift - shift.T) / 2
+    kinetic = dirac.T * dirac
+    inverse = kinetic.inv()
+    inner = Matrix([int(5 <= j <= 6) for j in range(size)])
+    outer = Matrix([int(2 <= j <= 9) for j in range(size)])
+    first = dirac * inner
+    second = dirac * outer
+    first_sites = [j for j, value in enumerate(first) if value]
+    second_sites = [j for j, value in enumerate(second) if value]
+    assert set(first_sites).isdisjoint(second_sites)
+    assert (first.T * inverse * second)[0] == inner.dot(outer) == 2
+    assert (first.T * inverse * first)[0] == inner.dot(inner)
+    assert (second.T * inverse * second)[0] == outer.dot(outer)
+
+    f, h = eye(size)[first_sites, :], eye(size)[second_sites, :]
+    s, t = 2, 3
+    first_shift = s * f.T * f
+    second_shift = t * h.T * h
+    quotient = ((kinetic + first_shift).det() * (kinetic + second_shift).det()
+                / (kinetic.det() * (kinetic + first_shift + second_shift).det()))
+    first_block = eye(f.rows) + s * f * inverse * f.T
+    second_block = eye(h.rows) + t * h * inverse * h.T
+    off_diagonal = f * inverse * h.T
+    # This product is similar to T T^dagger and has rational entries.
+    product_matrix = s * t * first_block.inv() * off_diagonal * second_block.inv() * off_diagonal.T
+    assert quotient == 1 / (eye(f.rows) - product_matrix).det() == Rational(2640625, 603729)
+    assert product_matrix.trace() == Rational(13408, 11375)
+    witness = (inner.dot(outer)**2 / ((first.dot(first) / s + inner.dot(inner))
+                                      * (second.dot(second) / t + outer.dot(outer))))
+    assert witness == Rational(24, 125)
+    assert product_matrix.trace() > witness
+    assert 81 * 2**4 * (1 + 24**2 // 576) * (1 + 6**2 // 36) == 5184
+    return quotient
+
+
+def check_vacuum_jacobian():
+    gamma = run_path(str(Path(__file__).with_name("mixed_ward.py")))["gamma"]
+    for amplitudes, expected in [((1, 1, 1), Rational(1, 2)), ((1, 1, 2), Rational(8, 25))]:
+        color = [value * Matrix(3, 3, lambda j, k: LeviCivita(i, k, j))
+                 for i, value in enumerate(amplitudes)]
+        dirac = sum((kronecker_product(matrix, spin) for matrix, spin in zip(color, gamma)), zeros(12))
+        scalar = -sum((matrix**2 for matrix in color), zeros(3))
+        gram = diag(*(value**2 for value in amplitudes))
+        assert scalar == gram.trace() * eye(3) - gram
+        assert sqrt(dirac.det()) == 4 * gram.det()
+        assert sqrt(dirac.det()) / scalar.det() == expected
+
+    r, x, y, z = symbols("r x y z", positive=True)
+    eigenvalues = Matrix([r, r*x, r*x*y])
+    jacobian = eigenvalues.jacobian([r, x, y]).det()
+    assert jacobian == r**2*x
+    differences = (r-r*x)*(r-r*x*y)*(r*x-r*x*y)
+    weighted_volume = jacobian * differences * r**3 * x**2*y
+    assert factor(weighted_volume - r**8*x**4*y*(1-x)*(1-x*y)*(1-y)) == 0
+    assert factor(r*r*x + r*r*x*y + r*x*r*x*y - r**2*x*(1+y+x*y)) == 0
+    radial_factor = 2**Rational(7, 2) * gamma_function(Rational(9, 2))
+    density_factor = 16*pi**6 * radial_factor / (32*sqrt(2)*pi**Rational(13, 2))
+    assert density_factor == Rational(105, 4)
+    primitive = Rational(2, 3)*z**3/(1+z**2)**3
+    assert factor(primitive.diff(z) - 2*z**2*(1-z**2)/(1+z**2)**4) == 0
+    assert density_factor * (primitive.subs(z, 1) - primitive.subs(z, 0)) == Rational(35, 16)
+
+
+def check_regular_flat_scalar():
+    # A first-axis change of color direction contains a pure gauge variation.
+    # The second-axis component lifts the parallel color at quadratic order.
+    generators = [Matrix(3, 3, lambda j, k: LeviCivita(i, k, j)) for i in (0, 1)]
+    t = symbols("t", real=True)
+    gradient = Matrix.vstack(generators[0] + t * generators[1], t * generators[1])
+    laplacian = gradient.T * gradient
+    assert factor(laplacian.det() - t**2 * (1 + 2*t**2)) == 0
+    neutral = eye(3)[:, 0]
+    complement = gradient.subs(t, 0)[:, 1:]
+    normal_derivative = gradient.diff(t) * neutral
+    tangent_projection = complement * (complement.T * complement).inv() * complement.T
+    projected = normal_derivative - tangent_projection * normal_derivative
+    assert normal_derivative.dot(normal_derivative) == 2
+    assert projected.dot(projected) == 1
+    # The six coordinates perpendicular to the Cartan color line rescale as g/r.
+    r, coupling = symbols("r g", positive=True)
+    radial_measure = r**5 * (coupling / r)**6
+    determinant_bound = (coupling / r)**2 * r**4
+    assert factor(radial_measure * determinant_bound) == coupling**8 * r
+
+
+def check_physical_heat_interval():
+    # The discarded space may mix low and high energies.
+    column = Matrix([1, 0, 1])
+    discarded = column * column.T / column.dot(column)
+    low = diag(1, 1, 0)
+    assert low * discarded != discarded * low
+    retained_trace = ((eye(3) - discarded) * low).trace()
+    assert retained_trace == Rational(3, 2) >= low.rank() - discarded.rank()
+    # exp(1 - L*c/2) is the reciprocal of the integer in the logarithm.
+    assert 192 * Rational(1, 384 * 720**4) == Rational(1, 2 * 720**4)
+    assert Rational(1, 4) * Rational(1, 2 * 720**4) == Rational(1, 8 * 720**4)
+    assert 4 * 180 == 720 and 4 * 1440 == 5760
+
+
 if __name__ == "__main__":
     check_spatial_cutoff()
     check_resolvent_correction()
     check_chiral_curvature()
     half_trace = check_mixed_mass_pfaffian()
+    relative_trace = check_spin_resolvent_square()
+    determinant_quotient = check_separated_determinants()
+    check_vacuum_jacobian()
+    check_regular_flat_scalar()
+    check_physical_heat_interval()
     print("81 translated cubes and the separated circle inverse of norm ell/6 checked.")
     print("A rank-one kinetic change gives correction ranks 1, 2, 3, 4 at the first four orders.")
     print("Both real chiral maps intertwine all twelve columns and have the full Dirac-square spectrum.")
     print("Temporal signed multiplier -12*tau**6/(p**2+4*tau**2) and the constant curvature variation checked.")
     print(f"Separated opposite-chirality mass coefficient {half_trace} and saturated kernel coefficient 2/5 checked.")
+    print(f"The noncommuting spin-resolvent difference is positive with trace {relative_trace}, equal to the log determinant derivative.")
+    print(f"Two disjoint source shells give determinant quotient {determinant_quotient} by both formulas.")
+    print("The massless Jacobian ratios are 1/2 and 8/25; the limiting square-root tail coefficient is 35/16.")
+    print("A regular flat scalar determinant is t**2*(1+2*t**2); the surviving projected quadratic form is 1.")
+    print("Physical heat and site packing constants checked with a projection mixing low and high energies.")

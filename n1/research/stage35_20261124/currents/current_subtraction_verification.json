@@ -1,0 +1,32 @@
+{
+  "scope": "finite matrix and exact arithmetic checks only",
+  "reality_gamma_channels": 4,
+  "Majorana_reality_determinant": "1",
+  "Clifford_contact_matrix_dimension": 4,
+  "complete_two_form_variables_per_color": 6,
+  "spatial_reflections": 3,
+  "Wilson_matrix_dimension": 36,
+  "Wilson_mass": "1/4096",
+  "spectral_polynomial_skew_checks": 6,
+  "thermal_plane_wave_period": 3,
+  "quadrature_periods": [
+    3,
+    6,
+    9
+  ],
+  "force_high_remainder_N_exponent": "-9/8",
+  "highest_subtraction_coefficient_N_exponent": "-1/4",
+  "contact_quadrature_N_exponent": "-2",
+  "ordinary_cell_moments": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "ordinary_cell_absolute_integral_bound": "1487/32",
+  "ordinary_coefficient_remainder_N_exponent": "-23/8",
+  "analytic_claims_certified_by_script": false
+}

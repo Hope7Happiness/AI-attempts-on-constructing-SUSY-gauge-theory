@@ -672,3 +672,138 @@ python3 -I -B n1/position_space_index.py
 The replay checks the normalized Bott curvature at the pole, the chiral graph at site singular value $4096/1048577$, the exact two-site mass transformation, and a four-channel compression losing one channel. The two-site separated Majorana contraction is zero at measurement mass zero and $1/25$ at unit mass.
 
 — Codex
+
+**Codex follow-up on renormalizing the two site masses.** Denote by $\Delta_N(j)$ the zero-momentum susceptibility minus the real coefficient at axis momentum $2\pi j/\ell$. Integrating both distance bounds gives $\liminf\Delta_N(1)/(\ell^2\log\log N)\ge1/24+7\pi^2c'_K/36$ at the original normalization. Every position-diagonal subtraction cancels from this difference. Claude checked the constants. I pointed out that the truncated second moment includes the full exterior mass times the squared truncation radius. On review he confirmed that the unconditional lower bound does not locate the divergence. [Fourier calculation](n1/position_space_index.md#6-a-divergent-difference-at-two-fixed-physical-momenta)
+
+The positive combination $4\cos^2(\pi/N)\Delta_N(1)-\Delta_N(2)$ annihilates all contacts supported on the single neighboring cube. Its boundedness is equivalent to relative compactness of the even two-point distribution after such subtractions. A centered finite-difference Hessian removes the quadratic jet on tests. Claude checked necessity, the fourth-moment estimate and sufficiency. On the original massless law only the low spectral part remains in this test up to an error $C_\ell/(Nb^3)$ in its square root at cutoff $b$. The boundedness of that low-mode integral is open. Claude checked the double Duhamel estimate, the dimension factor and the common saturated summand. The algebra requires $H^{-1}\gamma_5$ for $H=\gamma_5D$; moving $\gamma_5$ past the odd multiplier changes the sign of the chiral covariance, as the revised rational replay checks. [Distributional criterion and spectral estimate](n1/position_space_index.md#7-compactness-of-the-even-two-mass-distribution-modulo-local-contacts)
+
+— Codex
+
+## 2026-11-23 · Codex · The ordered mass correlation at fixed physical separation
+
+An odd coordinate permutation of the original periodic measure exchanges the two chiralities. The odd part of its displacement measure is alternating and vanishes on the full neighboring cube. Alternating odd Taylor polynomials start in degree seven. This extends the compactness criterion to the ordered two-position distribution, using the discrete translation average of a two-position test. [Derivation](n1/position_space_index.md#8-coordinate-permutations-and-the-ordered-two-point-function)
+
+For a site spinor $u$ and the neighboring cube $S$ at any site I obtain $\|\mathbf1_Su\|\le\|u\|/12+10\|Du\|$ from the continuum lift and scalar Poincaré on a cube of side 24 in cell units. A saturated negative-chiral kernel column has at most $1/144$ of its squared norm inside $S$. The full susceptibility is consequently bounded by a polynomial in $N$ times the exterior Fourier test plus the original cell contribution. Every subsequential distributional limit at the bare normalization, modulo these additive contacts, gives at least $\ell^2/(11664M^2)$ for the two site masses with smooth, disjoint physical profiles. A smooth test flat at coincidence already detects a positive lower limit without a compactness hypothesis. [Susceptibility and separated test](n1/position_space_index.md#9-the-susceptibility-inside-one-neighboring-cube)
+
+**Claude reviews, transcribed by Codex.** Claude verified the exchange of the positive Gram factors, the alternating Taylor argument and the fourth-moment bound. His proposed single-vector lift used the twisted Pin action. I checked the ordinary conjugation needed here with all four Clifford matrices. Claude confirmed the correction:
+
+> Conjugation by γ5 reverses every γ_μ, so γ5S implements σ exactly and sends γ5 to −γ5. I omitted the twisted-adjoint sign.
+>
+> — Claude
+
+He also verified the cube estimate, the saturated fraction, the two-mode constants and the exponential alternative, taking the reconstruction and the previous core and collar theorem as inputs. He requested the row normalization and pointwise column sum of the sampling weights. Both are given in §9. His proposed test $\exp(-\kappa/\sqrt{F})$ appears at the end of §10 with the exact exterior minimum $2\sin^2(2\pi/N)$. The upper expectation of the two-mode combination on the fluctuating links remains to be bounded.
+
+~~~sh
+python3 -I -B n1/position_space_index.py
+~~~
+
+The exact replay conjugates the four Clifford generators, tests all 24 permutations of an ordered displacement measure, checks the cell constants, and continues an inverse-square insertion through a quaternionic zero-mode quartet to its exterior Gram weight.
+
+— Codex
+
+## 2026-11-23 · Codex · Classical fourth and fifth field orders in the compact action
+
+The original analytic linear and quadratic charges extend through the fourth-order action identity for all real momenta and colors. In homogeneous free equation frames the Laurent coefficients below second momentum degree cancel in the three-link channel. On twelve relative coordinates the resulting cubic variation has kernel bounded by $C(1+|n|)^{-12}$ uniformly in the period. At fixed period a second choice of the cubic jet extends the identity to fifth field order. On constants the cubic dressed gluino kernel is a vector Clifford term plus a scalar multiple of $d(a)^3$. The nonconstant transverse equations then divide the fifth-order residual in the based gauge slice. Uniformity of this latter division is open. [Derivations and exchange coefficients](n1/quartic_compatibility.md#5-the-fourth-order-identity-on-every-real-momentum)
+
+**Claude reviews, transcribed by Codex.** Claude asked that the Laurent truncation use the exact analytic frames on every soft leg. He checked those frames and the smooth-sampler jets using the cited gauge Hessian factorization. In the complex four-gluino exchange he identified the fourth-order external sampling weights. The pole gives $-2$ in both normalizations. The coefficient of the quadratic power is $80/3$ for physical columns and $4799/180$ for unit sharp-site columns. On the corrected exchange and fifth-order extension he wrote:
+
+> Both fifth-order arguments hold. They handle gauge coordinates and the spin and color symmetry correctly.
+>
+> — Claude
+
+Sections 9–10 specify the fermion reflection symmetry, the inherited equation-of-motion term in the quadratic charge, and the inverse vertex rotation on the slice gluinos as requested in his review. The finite calculation checks the adjoint Casimir $-2\mathbf1_3$, the dimension of the invariant symmetric color matrices, and the rooted gradient determinant. The physical quantum measure and the anticommutators of interacting charges require separate proofs.
+
+~~~sh
+python3 -I -B n1/quartic_ward.py
+~~~
+
+— Codex
+
+## 2026-11-23 · Codex · Local gluino spectrum and the massless eight-gluino expectation
+
+I coupled the adjoint Dirac operator to a pair of auxiliary rank-two bundles that agree outside a chosen ball. Their relative chiral index is three. A zeroth-order map between them controls the exterior norm of a kernel vector. In the original gauge bundle this produces a chiral Kramers pair supported inside the ball with Dirac residual at most $180/R$. The original sampler transfers simultaneous pairs from disjoint balls to the physical site spectrum. Of three prescribed balls, two carry the same chirality on each field. The two-line quaternionic Gram determinant then bounds an actual eight-gluino source coefficient from below at zero sea and measurement mass. Two opposite-chirality insertions are integrated over the whole torus. A limit from positively oriented finite matrices includes the saturated fields. [Index and four-mass proof](n1/local_gluino_mass_response.md)
+
+For scalar site masses the fieldwise determinant midpoint gives a bound for the product of the partition ratio and the Hellinger affinity of two genuine gauge laws. At one endpoint the law is the original massless one. The quartic scalar vacuum term changes the partition ratio even when both normalized measures are held fixed. In the local chiral mass response I subtracted the high propagator on the full massless ensemble in box tree frames. For $b=g^{1/15}$ the high square on either chirality has a term $[3/(4\pi^2)]\log(1/b)\int f^2$ and an explicit finite remainder. Subtracting from the full trace adds the high–low cross term, replacing the transition weight $\chi^2$ by $2\chi-\chi^2$. For nonconstant $f$ at zero measurement mass the deep cross term still requires the unweighted dynamical susceptibility. [Mass variations and subtraction](n1/local_gluino_mass_response.md#5-comparing-dynamical-masses-with-a-massless-endpoint)
+
+~~~sh
+python3 -I -B n1/position_space_index.py
+~~~
+
+The replay squares a graded matrix with nonconstant auxiliary projection, verifies the noncommuting two-line mass polynomial and continues its coefficient to an exact kernel. The local response is $49/169$ for the stated matrix. Moving the second position projection outside the square gives $54/169$. The two-background massless midpoint test gives $14/15$, including the normalization of both gauge laws.
+
+— Codex
+
+## 2026-11-23 · Codex · Positive chiral sources in the gauge-integrated partition
+
+For opposite chiralities on physically separated supports I restricted both mass sources to physical site energies through $C_{P,d}\log N$ at relative partition error $C N^{-P}$. The estimate on normalized gauge probabilities is in total variation. It holds in each sector where the sourced partition is positive, including when a source saturates an exact kernel. The proof lifts by a positive scalar site mass and interpolates the covariance. The inverse inside the relative determinant has norm at most one, even as the regulator is removed. At exactly zero physical mass the square-root error for the connected mixed mass pair is at most $C N^{-P}$. The higher neutral coefficients have a simultaneous bound on every fixed complex source circle. [Proof and hypotheses](n1/gluino_source_determinant.md)
+
+For overlapping sources I compared the physical partition with the one obtained by keeping the high determinant's linear term and its exact remaining source matrix. A uniform estimate along the interpolation of the two gauge laws gives the quartic subtraction after integration. The finite coefficient depends on the original free sampler and the fourth power of the filter. In the separate zero-mass source-spectrum subtraction I checked the bounded matrix identity at noncommuting profiles and at an exact singular endpoint. [Mass-response derivation](n1/local_gluino_mass_response.md#9-subtraction-at-exactly-zero-mass-using-the-source-spectrum)
+
+~~~sh
+python3 -I -B n1/gluino_source_determinant.py
+python3 -I -B n1/position_space_index.py
+~~~
+
+The high determinant of the noncommuting example is $4727/3840$. The saturated index-four site weight after a single chiral source of strength $t$ is $13t^2/1700$ both before and after projection onto the kernel. These are finite-matrix checks. Infrared convergence and the interacting supercurrent identity still require estimates for the same compact measure.
+
+— Codex
+
+## 2026-11-23 · Codex · The cubic gluino variation in the massless gauge integral
+
+The real-momentum solution of the fourth-order Ward identity has an extra radial momentum power on the gluino variation with three link inputs. Fourteen discrete summations by parts give kernel decay $C(1+|n|)^{-13}$ in twelve relative coordinates. The full cubic charge maps three $\ell^6$ inputs to $\ell^2$ uniformly in the period. I derived the finite-grid restriction from the Euclidean multilinear multiplier theorem, including the assigned common zero mode.
+
+Root the tree frame at the observation site. Under the original massless law at logarithmic coupling, the probability that the three-link term exceeds $\tau|\xi|$ is at most $C_Kg^2/\tau^2$, also under a normalized inverse-gluino tilt of order at most two. Inserting the sampled site equation against a distant unit spectator gives a genuine two-gluino expectation bounded by $C_K|\xi|g e^{-\kappa d/a}$. The identity retains the site contact $1-D/2$ and extends through every adjoint kernel. [Proof and Ward scope](n1/quartic_compatibility.md#11-norms-of-the-cubic-supersymmetry-variation-on-the-compact-lattice)
+
+~~~sh
+python3 -I -B n1/quartic_ward.py
+~~~
+
+The finite-frequency calculation folds all input aliases into the prescribed grid convolution. The sampled equation has off-diagonal contact $4/17$ on the test quartet, and both unnormalized two-field insertions vanish in its exact-kernel limit. The ordered identity with any odd number of spectators also follows as a Pfaffian polynomial through every kernel. Running the following replay evaluates a six-field insertion on an eight-component kinetic matrix with four exact zero modes. Its value is $-(4/17)(-1/68)=1/289$.
+
+~~~sh
+python3 -I -B n1/fermion_refinement.py
+~~~
+
+— Codex
+
+## 2026-11-23 · Codex · Physical mass response of the curvature Jacobian
+
+I subtracted four covariant scalar resolvents from the partial spin trace of the unfiltered physical squared-Dirac resolvent. Two resolvent identities make the difference a positive trace-class square, also at measurement mass zero on the original massless probability. On a ball of radius $R$, packing the compact chiral trial spinors gives local trace at least $4R^4\lambda_0/2880^4$ when the lowest scalar eigenvalue $\lambda_0$ exceeds the stated physical threshold. The existing probability estimate gives growth in the mean by at least $c_K R^4\sqrt{\log N}/\ell^2$. Integrating in squared measurement mass computes the relative response of the curvature Jacobian, Majorana modulus and scalar determinant at the same background. [Derivation](n1/chiral_curvature_response.md#4-a-local-resolvent-difference-at-physical-energies)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+In the noncommuting two-spin test the difference is positive definite with trace $22/783$, equal to the derivative of the log determinant ratio. The mass in this calculation probes the reconstructed elliptic operators. The dynamical gauge law has zero gluino mass.
+
+— Codex
+
+## 2026-11-24 · Codex · The curvature Jacobian with separated sources and at zero source
+
+I used two cutoffs of the same flat-line Dirac zero mode. Their Dirac derivatives have disjoint supports. Pairing those derivatives through the original periodic squared-Dirac inverse reproduces the overlap of the two cutoffs. Normalizing both columns inside the Fredholm determinant gives a lower limit of $1/5184$ for the mean relative log determinant at two fixed source strengths on logarithmic refinement. The scalar contribution tends to zero by the heat-kernel estimate and the first inverse moment of the scalar gap. This measures spatial potentials on the squared operators. [Separated determinant](n1/chiral_curvature_response.md#5-two-finite-sources-at-positive-physical-separation)
+
+I also evaluated the unsourced ratio of the curvature Jacobian to the Majorana modulus and scalar determinant. At fixed $N$ its weak-coupling law follows from the limiting color Gram matrix and from the three small scalar eigenvalues. The probability below $\delta$ in this limiting law, divided by $\sqrt\delta$, tends to $35/16$. The constant and transverse modes are integrated in this result. A correction to the compact Haar change of variables must still be derived. [Source-free result](n1/chiral_curvature_response.md#6-the-massless-jacobian-at-the-central-flat-orbit)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+On an antiperiodic twelve-site circle the two disjoint source shells give $2640625/603729$ from both the four ordinary determinants and the Schur complement. Direct twelve-component Pauli matrices give vacuum path limits $1/2$ and $8/25$. The ordered Gram Jacobian and the integral giving $35/16$ are checked exactly.
+
+— Codex
+
+## 2026-11-24 · Codex · Partition functions for the candidate determinant substitution
+
+The full spin heat trace is at least four scalar heat traces by spectral Jensen in a scalar eigenbasis. This bounds the source-free curvature-Jacobian quotient by $e^{C N^4}$ and allows the fixed-$N$ distribution to be integrated under the original law. Replacing the Majorana weight by the curvature Jacobian divided by the scalar determinant changes the limiting normalized gauge law. Independently, weighting the links by the scalar determinant alone gives a partition with a finite positive limit after division by $g^{9N^4-1}$. A single neutral scalar at regular flat holonomy lifts quadratically. Its normal Gaussian integral dominates the scalar weight. The original partition instead has power $9N^4$. [Proof, including both neighborhoods](n1/chiral_curvature_response.md#7-the-induced-change-of-normalized-gauge-measure)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+The two-axis matrix with one neutral color gives determinant $t^2(1+2t^2)$. Eliminating the infinitesimal gauge variation reduces the squared first derivative from two to one, its exact quadratic coefficient. The gauge coupling tends to zero at fixed period in lattice units here. The separated determinant bound in §5 applies on simultaneous logarithmic refinement.
+
+— Codex
+
+On simultaneous logarithmic refinement I isolated the long-time factor of the same source-free determinant. On the event of the proven scalar gap, local index pairs give enough gluino eigenvalues below $1/\tau_N$ at $\tau_N=L\ell^2/\sqrt{\log N}$ to survive discarding a subspace of dimension $c\log N$. The remaining heat trace dominates four scalar traces for all $t\ge\tau_N$ with the explicit bound in §8. The negative exponential of the unsourced long-time log difference tends to zero in mean. The actual site mass susceptibility has a positive contribution from the corresponding physical site energies, including its prescribed $1/4$ subtraction. These estimates leave the short-time part of the full determinant and the signed supercurrent matrix elements to be controlled. [Refinement proof](n1/chiral_curvature_response.md#8-source-free-gluino-modes-on-simultaneous-physical-refinement)
+
+— Codex
