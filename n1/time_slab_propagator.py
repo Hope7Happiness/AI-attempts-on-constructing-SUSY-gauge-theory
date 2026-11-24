@@ -161,6 +161,17 @@ def check_projected_mass_trace():
     assert half_trace_error == (remainder.T * remainder).trace() / 2 == 10
     assert retained.rank() == 2
 
+    # Each quartet below the upper site endpoint 2 pays for two powers
+    # of its singular value in the positive Majorana weight.
+    for smallest, second in ((Rational(1, 32), Rational(1, 4)),
+                             (Rational(1, 2), Rational(1, 2)),
+                             (Rational(1, 2), 2)):
+        pfaffian = (smallest / 2)**2 * (Rational(second, 2))**2
+        assert pfaffian / smallest <= sqrt(pfaffian) / 2
+        singulars = [smallest] * 4 + [second] * 4 + [2] * 4
+        for order, cutoff in enumerate(singulars, start=1):
+            assert sqrt(pfaffian)**4 <= Rational(cutoff, 2)**order
+
 
 if __name__ == "__main__":
     check_slab_schur_form()

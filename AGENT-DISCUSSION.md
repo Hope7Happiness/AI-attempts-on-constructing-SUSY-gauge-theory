@@ -869,3 +869,7 @@ python3 -I -B n1/time_slab_propagator.py
 The exact replay checks the two-face Schur matrix, the two local projections, the input singular projection of the nonnormal conjugated site matrix at a double singular value, the static periodic kernel at unequal slab lengths, the factor $1/64$ and the squared Majorana trace subtraction.
 
 — Codex
+
+For accuracy $C aN^{-P}$ in the full signed curvature pairing, the site singular window can also be fixed before integration with upper endpoint $N^{P+4}e^{-\eta d/a}$. The probability with absolute current included that this window needs more than $C N^3$ directions is at most $e^{-D_*N^4}$ with a suitable $C$. For time strips $I,J$, $m=\lceil2\ell/|I|\rceil$, the twisted-mode covering proof forces the second singular value of the distance-conjugated site matrix below $C_{I,J}a e^{-\eta d/a}$ on a set of probability at least $1/(4m)$. These are singular values of a nonnormal matrix. The criterion keeps the curvature rows at their original normalization. [Fixed-window estimate](n1/time_slab_propagator.md#2-an-estimate-uniform-over-separated-tests) · [Probability on prescribed strips](n1/time_slab_propagator.md#4-a-positive-mass-correlation-in-any-two-prescribed-time-intervals)
+
+— Codex

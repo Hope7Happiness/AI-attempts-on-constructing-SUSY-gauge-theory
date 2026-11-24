@@ -73,6 +73,22 @@ $$
 
 The constants are independent of $j,q,N$ and of the supports at distance at least $d$. For fixed $d>0$ choose $j=\lceil 2C'V/(\eta R)\rceil+2$. For large $N$ it is at most $12V$. The exponent is at most $-\eta d/(2a)$, with $V/R=(\ell/d)N^3$. For the two actual curvature rows the product of their physical $L^2$ norms is at most $C_{f,h,\ell}N^4$ by admissibility, simultaneously for all unit polarizations. The absolute mean error in the signed spin matrix, also after any gauge insertion of modulus at most one, is therefore at most $C_{f,h,\ell}N^4 a e^{-\eta d/(2a)}$. This estimates the full unfiltered massless covariance. Its retained singular vectors depend on the fluctuating field. [Site Pfaffian](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino) · [Original numerator and denominator bounds](infrared_gluino_sources.md#2-suppression-at-a-fixed-cutoff-and-a-quantitative-shrinking-window)
 
+One can prescribe the singular-value interval **before** seeing the links. For any $P>0$ use the upper endpoint $\delta_N=N^{P+4}e^{-\eta R}$ in the projection of §2. At every invertible field the error in the curvature-row pairing is at most
+
+$$
+C_{f,h,\ell}N^4 a e^{-\eta R}(1+\delta_N^{-1})
+\le C'_{P,f,h,\ell}a N^{-P}
+$$
+
+for large $N$. In particular this bounds the absolute force itself on the entire event $\sigma_1\ge\delta_N$. To bound the cost of using more than $j-1$ directions, write $s_1$ for the smallest singular value of the *unweighted* site matrix. Its lowest quaternionic quartet gives $p_N\le(s_1/2)^2$ when $s_1<2$, with the same inequality at $s_1=2$. The block inverse therefore bounds $\|\mathcal I\|$ for the full separated force by $C N^4a(1+p_N^{-1/2})$. If $\sigma_j<\delta_N$ the determinant inequality above gives $p_N\le(M/2)^{6V}(\delta_N/M)^{j/2}$. Keep one half-power of $p_N$ after paying for the insertion and integrate the gapped weight against the gauge exponential. This gives
+
+$$
+\mathbb E_{\mu_N}\!\left[\mathbf1_{\{\sigma_j<\delta_N\}}(1+\|\mathcal I\|)\right]
+\le e^{C_K V}(\delta_N/M)^{j/4}.
+$$
+
+For any fixed $D_*>0$, taking $j$ of order $V/R$ with a sufficiently large constant makes this at most $e^{-D_*V}$ since $\log(M/\delta_N)\ge\eta R/2$ for large $N$. Thus one may set the retained pairing to zero on this event and still control its absolute mean error. Both the interval and the maximum number of directions can be fixed on simultaneous refinement. The $\sigma_j$ here are singular values after the spatial weighting.
+
 ## 3. An extensive part of the prescribed rows has zero pairing
 
 Choose disjoint open slabs $\Omega_f,\Omega_h$ containing the respective supports and leaving a positive distance between their closures. On either slab $\Omega$, let $P_\Omega$ be orthogonal projection in $L^2(\Omega)$ onto the distributional solutions of $\not D_{\rm phys}\psi=0$. Extend its output by zero when using it as a global source. This space is closed and its orthogonal complement is the closure of $\not D_{\rm phys}C_c^\infty(\Omega)$, by the definition of the distributional adjoint. The projection is measurable in the links. For instance, in local smooth bundle identifications its complementary projection is obtained by least squares against $\not D_{\rm phys}H^1_0(\Omega)$. The torus inverse bound applied to zero extensions makes the Dirichlet normal equation coercive at each invertible field, locally uniformly near that field.
@@ -144,6 +160,15 @@ $$
 \mu_N\!\left\{\tfrac12\|\sqrt f\,D_\epsilon^{-1}\sqrt h\|_{\rm HS}^2
       \ge \frac{f_I h_J\,|J|^2}{64m^4}\right\}\ge\frac1{4m}.
 $$
+
+For the distance weight built from these sharp time strips, this forces at least **two** exponentially small singular values of $H_\rho$ with positive probability. On the first event the sharp chiral strip inverse has second singular value at least $|J|/(8m^2)$ by quaternionic pairing. The rank-one approximation in §2, with $j=2$ and fixed-field error bound $Ca e^{-\eta R}(1+\sigma_2^{-1})$, bounds that second singular value from above. Comparing the two and absorbing $Ca e^{-\eta R}$ into half the lower bound gives, for all sufficiently large $N$ and every bare coupling admitting the probability,
+
+$$
+\mu_N\!\left\{\sigma_2\le \frac{16C m^2}{|J|}\,a e^{-\eta d/a}\right\}
+\ge\frac1{4m},\qquad d=\operatorname{dist}(I,J).
+$$
+
+The weighted matrix thus has a quantitative source of small singular values on the actual measure. This argument tests arbitrary spinor inputs in the prescribed strips. The curvature-row overlaps in the signed force still have to be evaluated.
 
 The estimate also locates propagation at finite physical energy. Project the input of $D_\epsilon^{-1}$ onto $|\not D_{\rm phys}|\le B$ before the strip pairing. For the omitted input the operator norm is at most $1/B$ at every field. The mean squared norm of the retained strip block is therefore at least
 
