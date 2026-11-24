@@ -124,6 +124,33 @@ def check_probability_bound():
     assert total_variation == (3-Rational(1,3))/(3+Rational(1,3))
 
 
+def check_saturated_equation_insertion():
+    skew = Matrix([[0, 1], [-1, 0]])
+    charge = diag(skew, -skew, skew, -skew)
+    regular_inverse = kronecker_product(2 * skew, eye(2))
+    site = diag(zeros(4), (eye(4) / 2 + regular_inverse).inv())
+    kinetic = charge * site
+    assert kinetic.rank() == 4 and kinetic.T == -kinetic
+    test = eye(8)
+    variation = test[:, 4]
+    test_columns = [test[:, j] for j in (0, 7, 1, 2, 3)]
+    spectators = [(charge * column).T for column in test_columns]
+    normalization = pfaffian_minors(2 * charge)(tuple(range(8)))
+
+    def sampled_coefficient(rows):
+        row_matrix = Matrix.vstack(*rows)
+        contact = -row_matrix * charge.inv() * row_matrix.T / 2
+        bordered = append_sources(kinetic, row_matrix, contact)
+        return pfaffian_minors(bordered)(tuple(range(bordered.rows))) / normalization
+
+    contacts = [(variation.T * charge * (eye(8) - site / 2) * u)[0] for u in test_columns]
+    assert contacts == [0, Rational(4, 17), 0, 0, 0]
+    saturated_four = sampled_coefficient(spectators[:1] + spectators[2:])
+    saturated_six = sampled_coefficient([variation.T * kinetic] + spectators)
+    assert saturated_four == -Rational(1, 68)
+    assert saturated_six == -contacts[1] * saturated_four == Rational(1, 289)
+
+
 if __name__ == "__main__":
     massive = check_majorana_sources(Rational(1, 3))
     massless = check_majorana_sources(0)
@@ -132,7 +159,9 @@ if __name__ == "__main__":
     check_arbitrary_source_rows()
     check_connected_response()
     check_probability_bound()
+    check_saturated_equation_insertion()
     print("128 even source minors at each mass agree with the continuum/coarse Schur factorization.")
     print("Four zero modes: first surviving source labels and signed augmented Pfaffian", massless)
     print("Gapped two-source response and sharp two-point total-variation bound 4/5 passed.")
     print("All 32 even subsets of six independent test rows match at masses 0 and +/-1/5, with axial mass parity.")
+    print("With four exact zero modes the ordered six-field equation gives -(4/17)*(-1/68) = 1/289.")

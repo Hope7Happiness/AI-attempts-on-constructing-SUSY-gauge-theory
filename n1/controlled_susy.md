@@ -20,10 +20,12 @@ auxiliary estimates; they do not change the action normalization.
 | The actual constant SU(2) joint-block sector | One Picard step has an explicit polynomial error bound for every field in the stated norm ball, with no unknown localization constant. | Control outside that field region and of nonconstant modes. |
 | A specified nonconstant joint-block lift | A transverse sharp Fourier-band lift has a complete residual/response identity and normalized classical Ward bound $1/1229312$ on its stated coefficient-norm ball, uniformly in the periods. | A local gauge-compatible prescription, general BV data and comparison to the exact stationary action. |
 | Full-mode physical stationary iteration | All Craig aliases are retained; contraction is below $1/3$. Field, tangent-response and stationary-action errors have explicit geometric bounds, uniform in periods and finite Grassmann algebras. | General BV data, large-field control and a local implementation; the physical gauge-fixing Ward term remains. |
+| Finite computation of the actual smooth stationary block | Certified Craig multipliers, rational momentum enclosures, finite nonlinear products and all omitted aliases give a terminating field/action algorithm. The generic response accuracy schedule holds on the stated smaller coarse ball; full residual and directional response certificates remain available on the original ball. | General BV responses, large fields and a spatially local, gauge-compatible implementation; finite Fourier truncation does not supply these properties. |
 | Normalized quantum expectations | The exact Ward identity and a sufficient uniform insertion criterion include measure and boundary contributions. | Those insertion and boundary bounds along a specified continuum trajectory, and existence of the limiting correlations. |
 | The actual reduced quantum Gaussian block | Cutting the fine integral at radius 8 has complete physical-action coefficient error at most $2\,10^{-10}$, uniformly for $s\ge1$ and coarse gauge norm at most 1. Quadratic insertion, body-force and one normalized SUSY boundary estimate are included. | Retained-domain quadrature, BV source coefficients and derivatives, and nonconstant quantum modes. |
 | The reduced SYM integral with only its bosonic coefficient perturbed | Its partition ratio, a genuine nonzero SUSY Ward response and a global bounded-observable error are exactly computed. | Transfer to a four-dimensional changed measure; this is not the approximate stationary coarse action. |
 | Full massless-measure numerical sources | Residuals of the uniformly gapped fine operator give absolute Pfaffian and bordered-source errors through physical kernels, then normalized errors using a positive partition lower bound. | Certified full residuals and gauge quadrature errors; the theorem does not evaluate the Haar integral or prove a continuum Ward limit. |
+| Separated curvature insertions with positive chiral mass sources | In the actual sourced probability, a rank-$\le C N^3$ covariance has current error at most $C N^4a e^{-\eta d/(2a)}$. A doubled Pfaffian retains saturated kernels when a site floor is removed, adding at most $N^{-N^4}e^{C'N^4}$. | The retained signed integral, the complete Ward hierarchy, contacts as the separation vanishes, and continuum reconstruction. |
 | Nonzero quantum Fourier modes on a specified curved background | Exact gauge/ghost/Majorana determinants and the quartic logarithm give a rationally certified infinite-mode higher-order remainder and cutoff tail. | General backgrounds, higher loops and full fluctuating-measure control; the finite marginal counterterm is a separate matching question. |
 
 These rows concern different approximations. Their numerical constants
@@ -312,7 +314,45 @@ hierarchy and reconstruction. This audit identifies those obligations;
 it does not claim an independent replay of the external Lean proof or a
 matter-coupled extension of it.
 
-## 7. The implementation target
+## 8. Finite stationary computation and sourced quantum errors
+
+The [finite stationary construction](stationary_ward_convergence.md) removes
+the infinite-inverse oracle in the earlier Picard theorem. The actual Craig
+bump is enclosed by rational quadrature, including its normalization
+denominator. Pi, all retained Fourier multipliers and all omitted block
+aliases have separate error bounds. An explicit Galerkin estimate, a
+coefficient perturbation bound and a geometric iteration bound give a
+terminating accuracy schedule. Freezing that schedule before varying the
+coarse data preserves the differentiable map required in the Ward identity.
+The response proof states its smaller uniform coarse domain explicitly.
+The two-step nonconstant non-Abelian replay checks an actual nonzero omitted
+alias and retains the cubic gauge and quadratic gluino terms.
+
+The [sourced curvature theorem](curvature_source_control.md) controls the
+separated physical covariance in the gauge law changed by the original
+nonnegative chiral mass sources. Its inverse-determinant moment is proved
+with that law's own partition function. A doubled finite Pfaffian formula
+extends every fixed ordered source coefficient through a remaining kernel.
+The positive site floor is removed from the unnormalized polynomial before
+normalization is compared. This yields
+
+$$
+C_{f,h,\ell,K}N^4a e^{-\eta d/(2a)}
+  +N^{-N^4}e^{C_{K,F}N^4},\qquad a=\ell/N,
+$$
+
+for the complete separated curvature coefficient, including saturated
+sectors, on the stated logarithmic bare-coupling trajectories. The retained
+operator has rank at most $C_{d,\ell,K}N^3$ and is evaluated in the actual
+sourced law with the displayed site floor. This is a controlled reduction;
+it does not evaluate the retained gauge integral or prove its Ward limit.
+
+The [fixed construction scorecard](construction_scorecard.md) distinguishes
+these scopes from the full quantum Ward, common continuum hierarchy and
+reconstruction obligations. Its points count explicit evidence milestones,
+not equal fractions of the mathematical difficulty.
+
+## 9. The implementation target
 
 A nonconstant implementation should report the approximation it actually
 uses, its full Euler or Ward residual, the tangent-response bound, and
@@ -332,6 +372,9 @@ virtual modes along a specified renormalization trajectory. Neither task
 is supplied by shrinking a constant-field test ball or relabeling a
 twelve-mode integral as a four-dimensional measure.
 
-The eight controlled-error replay programs are integrated in the complete
-37-program [verify.py](../verify.py). Their source hashes, output and limitations are
-recorded in the [verification receipt](interacting_certificate.json).
+All controlled-error replay programs are integrated in the complete
+75-program [verify.py](../verify.py). The
+[verification receipt](interacting_certificate.json) records the executed
+73-program snapshot and three supplementary replays (two new programs and
+one updated upstream program), their exact 75-program union, source hashes,
+output and limitations.

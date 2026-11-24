@@ -174,3 +174,203 @@ $$
 $$
 
 This equivalence concerns the positive relative-position law. The absolute chiral amplitude still involves the sector weights of §3 and the choice of renormalized insertions. The analysis has not established equality of the nonzero Fourier coefficients for the dynamical continuum limit. [Chiral-operator translation identity, Cachazo–Douglas–Seiberg–Witten, §2](https://arxiv.org/abs/hep-th/0211170)
+
+## 6. A cutoff-independent lower bound for opposite chiralities
+
+Use the original reconstructed continuum gluino at each gauge spacing. Partition the physical torus into the 81 cubes of side $\ell/3$ in the [boundary-phase argument](separated_spin_curvature.md#1-a-lower-bound-at-positive-physical-distance). Choose one such cube $C_j$ and its collar $E_j=\{\ell/12\le\operatorname{dist}(x,C_j)\le\ell/4\}$. Choose fixed smooth $0\le f,h\le1$ with $f=1$ on the closed cube and $h=1$ on the closed collar. Take $\operatorname{supp}f$ within distance $\ell/48$ of the cube and $\operatorname{supp}h$ at distance greater than $\ell/16$ from it. Such smooth cutoffs exist since the indicated closed sets lie in the interiors of these two disjoint open neighborhoods.
+
+Let $O_\epsilon(f)$ be the integrated physical mass density $\lambda^T C P_\epsilon\lambda/2$ with test $f$ and chirality $\epsilon=\pm1$. Here $C$ without a subscript is charge conjugation. Its separated product below is defined by the smooth, finite-propagation prescription in the next paragraph. In cell variables the physical mass source carries the same factor $a$ as in §1. The site average $B$ used in §§1–5 defines a different smearing. For every $3\mid N$ for which the given massless gauge law is defined and every $g>0$, the full connected correlation obeys
+
+$$
+ \boxed{\displaystyle
+  \big\langle O_\epsilon(f)O_{-\epsilon}(h)\big\rangle_{g,0}^{\rm conn}
+                       \ \ge\ \frac{\ell^2}{2916}.}
+$$
+
+**Separated product.** Put $J=\mathrm iD$ for the self-adjoint physical Dirac operator and smear each gluino by $S=\int\rho(t)\cos(tJ)\,\mathrm dt$. The time profile $\rho$ is real, smooth, even, nonnegative, of integral one and supported in $|t|\le\tau$ with $2\tau<\operatorname{dist}(\operatorname{supp}f,\operatorname{supp}h)$. Its Fourier multiplier decreases faster than every power. At fixed gauge cutoff $S$ is smoothing, preserves chirality and the Majorana pairing, and has propagation distance at most $\tau$. The smeared mass endomorphism is $S P_\epsilon f S$. The factor one half in the bilinear is the original Majorana normalization. On invertible fields the off-diagonal contraction satisfies
+
+$$
+ \sqrt f\, S D^{-1}S\sqrt h=\sqrt f\, D^{-1}\sqrt h .
+$$
+
+In fact $S^2=\int(\rho*\rho)(t)\cos(tJ)\,\mathrm dt$ by evenness. The multiplier $(1-\cos(tJ))/J$ is $\int_0^t\sin(sJ)\,\mathrm ds$, which has propagation distance at most $2\tau$ for every $t$ in this convolution. This proves equality for all the indicated time profiles. On a kernel $S$ is the identity. This specifies the separated observable without a pointwise product of distributions. [Finite propagation on the reconstructed gauge field](separated_gluino_spectrum.md#1-exact-identity-at-a-positive-separation)
+
+**Majorana contraction.** Each individual chiral mass has zero expectation by the source index argument of §2. At an invertible background the two same-chirality contraction traces vanish since $D^{-1}$ exchanges chiralities. In the joint two-mass coefficient the remaining connected term is minus one half the trace of $D^{-1}S P_\epsilon f S D^{-1}S P_{-\epsilon} h S$. This follows either from Wick contraction or from the second derivative of one half the trace logarithm of the relative operator near unit determinant, with the Pfaffian branch fixed at the unperturbed mass. The smoothing insertions are trace class. Using $(D^{-1})^\dagger=-D^{-1}$ and the preceding separated identity gives its exact value
+
+$$
+ \tfrac12\|\sqrt f\,D_\epsilon^{-1}\sqrt h\|_{\rm HS}^2,
+ \qquad D_\epsilon^{-1}:L^2(S_{-\epsilon}\otimes\operatorname{ad}_{\mathbb C}E)
+                  \longrightarrow L^2(S_\epsilon\otimes\operatorname{ad}_{\mathbb C}E).
+$$
+
+The Hilbert–Schmidt norm squares and sums the singular values with complex multiplicities. At fixed $N$ the integral is finite: with the smoothing retained its square is bounded by $\|D^{-1}\|^2\|S\|^2\|S\|_{\rm HS}^2$. The uniform-at-fixed-$N$ eigenvalue count bounds the last factor. The lowest quartet pays for $\|D^{-1}\|^2$ in the unnormalized weight. [Eigenvalue count](chiral_spectral_count.md) · [Quartet estimate](separated_gluino_spectrum.md#3-the-massless-probability-at-the-lower-end-of-the-window)
+
+In a singular background every kernel variable must be saturated. A complementary contraction uses one gluino of each chirality. The balanced insertion therefore requires $n_-=n_+$, and a nonzero kernel contribution requires exactly $(n_-,n_+)=(2,2)$ by quaternionic pairing. The two chiral kernels then have quaternionic dimension one each. Their compressed nonnegative mass profiles act by nonnegative real scalars on these lines. The mixed coefficient is their product times the positive mass-lift coefficient of the kernel. Its sign follows by giving the two kernels independent positive masses in the original scalar-mass orientation. Larger kernels and all nonzero-charge sectors contribute zero. Thus the full connected correlation is at least the integral of the displayed squared norm over the source-free law. This also covers any charge-zero component on which the source-free density vanishes. [Witten's kernel prescription](https://arxiv.org/html/2611.05051v1#S2.SS3)
+
+**Lower bound.** On any invertible field take a unit twisted zero mode of chirality $\epsilon$ as in the boundary-phase proof. Its squared mass on each cube $C_j$ is at most $(6/\ell)^2\|\mathbf1_{C_j}D_\epsilon^{-1}\mathbf1_{E_j}\|^2$ by the cutoff product rule, since its total squared mass is one. The masses on all 81 cubes sum to one. The localized periodic inverse intertwines the charge antiunitaries of square minus one, so each nonzero singular value has even complex multiplicity. The squared Hilbert–Schmidt norm with the smooth profiles translated to this cube is therefore at least twice the squared operator norm with the sharp cube and collar. Indeed restriction to the cube and collar is a contraction and both profiles equal one there. Summing the 81 half-traces gives at least $\ell^2/36$ on each invertible field. The original compact gauge law is invariant under translation by $\ell/3$. Integration followed by division by 81 proves the bound for the prescribed pair. The cutoff and the coupling are absent from this lower bound. A finite upper limit or convergence after multiplicative mass-density renormalization still requires control of the squared inverse under refinement. [Exact Majorana coefficient and cutoff check](separated_spin_curvature.py)
+
+**Finite physical energies.** In the squared-norm expression on the invertible set one can retain only $|D|\le108/\ell$ on the input and still obtain a lower bound $\ell^2/11664$ for its mean half-trace with the same profiles. Indeed the removed propagator has norm at most $\ell/108$. In the Euclidean norm on the 81 nonnegative sharp cube-to-collar operator norms the perturbation is at most $9\ell/108$. The original vector has norm at least $\ell/6$, so the filtered vector has norm at least $\ell/12$. Charge pairing and translations give the result. The cutoff acts on the measured covariance at the original zero gauge mass.
+
+More generally, integrate the fieldwise sum on any gauge event invariant under the 81 translations. Both lower bounds for the source-free contribution are multiplied by the probability of that event. For $g^2=K/\log N$ take the event that the physical scalar covariant Laplacian has ground eigenvalue at least $c_{K,D_*}\sqrt{\log N}/\ell^2$. Its probability is at least $1-e^{-D_*N^4}$ for every fixed $D_*>0$ and sufficiently large $N$. Thus the prescribed separated mass correlation already has its positive lower bound, up to this factor, on the fields with large scalar kinetic energy. [Gauge probability estimate](local_color_direction.md#4-the-scalar-laplacian-of-the-physical-gluino-connection)
+
+**The project site mass on one insertion.** Take $O_{\epsilon,a}(f)$ to be the site bilinear of §1 with chirality $\epsilon$. Let $M$ be the common cell-unit bound on $(\not D_f+2B^\dagger B)^{-1}$ at all flat auxiliary phases; it follows from the covariant cell gap in a local parallel frame. For all sufficiently fine lattices,
+
+$$
+ \big\langle O_{\epsilon,a}(f)O_{-\epsilon}(h)\big\rangle_{g,0}^{\rm conn}
+          \ \ge\ \frac{\ell^2}{11664M^2}.
+$$
+
+To check the scale, the physical averaging map sends a physical $L^2$ column $u$ to $B[a^2u(a\,\cdot)]$ in the cell site Hilbert space. The inverse in a mass contraction is in physical units; this gives exactly the factor $a$ in the site mass written in cell gluinos. For the twisted unit zero mode $\psi$ in the preceding proof, the norm of its twisted site average is at least $1/(2M)$ by applying the gapped inverse to $2B^\dagger B\psi$ in cell units. Partition the sites among the half-open $C_j$. On the sites of each cube, the parallel-frame average of $\psi$ is exactly the periodic average of $\chi\psi$, since its sampling radius $13a/4$ is smaller than $\ell/12$ and $\chi$ equals one there. The same source $\gamma(\mathrm d\chi)\psi$ as in the cutoff identity then bounds this site's cube norm by $6/\ell$ times the norm of the periodic inverse from $E_j$ to the averaged sites of $C_j$. Summing squares now gives $\ell^2/(144M^2)$ for the sum of those squared operator norms. Wick contraction, quaternionic doubling and translation give the displayed bound. With $S$ on the continuum insertion choose $\tau$ strictly smaller than the support gap left after the averaging radius. Finite propagation again removes $S$ from the separated covariance. The saturated kernel contribution has the same positive sign with $B^\dagger f_a B$ as its first Gram form. [Block gap at flat auxiliary phases](physical_dirac_resolvent.md#4-the-chiral-site-bundle-over-the-four-boundary-phases)
+
+## 7. Two original site masses at fixed physical separation
+
+Keep the two profiles of §6. For either choice of chirality, every $g>0$ and all sufficiently large $3\mid N$, there are regulator constants $c,C>0$ independent of $N,g$ such that
+
+$$
+ \langle O_{\epsilon,a}(f)O_{-\epsilon,a}(h)\rangle^{\rm conn}_{g,0}
+ +C e^{-cN}\langle O_{\epsilon,a}(1)O_{-\epsilon,a}(1)\rangle^{\rm conn}_{g,0}
+ \ \ge\ c\,\ell^2 .
+$$
+
+The second expectation is the susceptibility integrated over both sites on the entire torus. A second estimate below bounds the first expectation alone using the probability of an exponentially small periodic singular value.
+
+**The two sampling maps.** In cell units let $\not D_f$ be the periodic reconstructed Dirac operator, $B$ the site average, $L=\not D_f+2B^\dagger B$ and $D=2-4BL^{-1}B^\dagger$. Write $M\ge1$ for the uniform bound on $\|L^{-1}\|$ at every auxiliary phase. At an invertible periodic field the site mass covariance with the contact removed is $G=D^{-1}-\mathbf1/2=B\not D_f^{-1}B^\dagger$. Multiplication by $\not D_f$ on the right gives $DB=2BL^{-1}\not D_f$. Also $L+L^\dagger=4B^\dagger B$. Multiplying this last identity by the inverse and inverse adjoint in the two orders gives
+
+$$
+ B\not D_f^{-1}=(1+2G)BL^{-1},\qquad
+ (2BL^{-1})^\dagger(2BL^{-1})
+ =(2L^{-1}B^\dagger)(2L^{-1}B^\dagger)^\dagger
+ =L^{-1}+L^{-\dagger}.
+$$
+
+Both sampling maps in parentheses have norm at most $\sqrt{2M}$, also for the twisted operators in the norm identity. The degree-four family index in §6 supplies a twisted normalized zero mode $\psi$ of the chosen chirality at each invertible periodic field. In its flat boundary line of phase $\theta$, $\psi=2L_\theta^{-1}B_\theta^\dagger B_\theta\psi$, so $\|B_\theta\psi\|\ge 1/\sqrt{2M}$. All propagators below use the original periodic boundary condition. [Craig's local interpolation](https://arxiv.org/html/2610.09093v1#A1) · [Adjoint family index and block identities](physical_dirac_resolvent.md#3-a-deterministic-bound-on-the-lowest-periodic-quartet)
+
+**Localizing the second insertion.** Choose $0<\delta<1/12$. In cell coordinates take the cutoff $\chi_j$ equal to one up to distance $N(1/12+\delta)$ from $C_j$, decreasing linearly to zero at $N(1/4-\delta)$. Within the local parallel frame of §6, $\eta_j=\not D_f(\chi_j\psi)=\gamma(\mathrm d\chi_j)\psi$ has opposite chirality and norm at most $1/[N(1/6-2\delta)]$. Its support has distance at least $\delta N$ from the complement of the original collar $E_j$. The periodized site averages of $\chi_j\psi$ on $C_j$ are $B_\theta\psi$ there in this frame. The sampling radius $13/4$ and the contractible frame leave room for all sufficiently large $N$.
+
+Choose $\lambda>0$ with $M[\lambda+2(e^{13\lambda/2}-1)]\le1/2$. For the distance function $\phi$ from the support of $\eta_j$, the norm of $e^{\lambda\phi}L^{-1}e^{-\lambda\phi}$ is at most $2M$. Assign $\phi$ its value at each site center on the output of $B$. Conjugation then gives $\|e^{\lambda\phi}B e^{-\lambda\phi}\|\le e^{13\lambda/4}$ by the row and column integral bounds on the averaging weights. Write $\mathbf1_{E_j}$ and $\mathbf1_{C_j}$ for projections onto the sites with centers in those sets, assigning cube faces by the half-open partition. It follows that
+
+$$
+ \|(1-\mathbf1_{E_j})BL^{-1}\eta_j\|
+ \le T_N\|\eta_j\|,\qquad T_N=2M e^{13\lambda/4-\lambda\delta N}.
+$$
+
+This bound holds for the entire exterior in operator norm, independently of its number of sites. [Weighted inverse for the smooth average](gluino_gauge_response.md#1-local-variations-and-a-trace-norm-bound)
+
+Apply the one-sided identity to $\eta_j$ and compress the output to $\mathbf1_{C_j}P_\epsilon$. The contact term $BL^{-1}\eta_j$ on this cube is bounded by the same $T_N\|\eta_j\|$. In the term containing $G$, split the input at $\mathbf1_{E_j}$. This gives the fieldwise inequality
+
+$$
+\begin{aligned}
+ N(1/6-2\delta)\|\mathbf1_{C_j} B_\theta\psi\|
+ \ \le\ T_N
+ &+\sqrt{2M}\,\|\mathbf1_{C_j} P_\epsilon G\mathbf1_{E_j}\|\\
+ &+2T_N\|\mathbf1_{C_j}P_\epsilon G\| .
+\end{aligned}
+$$
+
+On the untwisted periodic fibers these two compressed covariances intertwine the charge antiunitaries of square $-1$. Their squared operator norms are at most half their squared complex Hilbert–Schmidt norms. On the first block the latter norm is bounded by its counterpart with $\sqrt{f_a},\sqrt{h_a}$ translated to this cube, since each profile equals one on the respective set. On the second block summing the squared Hilbert–Schmidt norms over the disjoint cores gives exactly $\|P_\epsilon G\|_{\rm HS}^2$. Take the Euclidean norm over the 81 inequalities, multiply by $a$, and then take the $L^2$ norm under the massless gauge probability. Translations by $N/3$ sites preserve this law. For each of the four-source integrals the Majorana coefficient on invertible fields is $a^2/2$ times the squared Hilbert–Schmidt norm. At $(n_-,n_+)=(2,2)$ the full coefficient adds the product of the two nonnegative kernel Gram forms with positive orientation, as in §6. Each single mean vanishes. Consequently
+
+$$
+\boxed{\displaystyle
+ \frac{\ell(1/6-2\delta)}{\sqrt{2M}}
+ \ \le\ 9aT_N
+ +9\sqrt{2M}\,\sqrt{\langle O_{\epsilon,a}(f)O_{-\epsilon,a}(h)\rangle^{\rm conn}_{g,0}}
+ +2T_N\sqrt{\langle O_{\epsilon,a}(1)O_{-\epsilon,a}(1)\rangle^{\rm conn}_{g,0}} .}
+$$
+
+At $\delta=1/48$ the first term on the right tends to zero uniformly in $g$ at fixed $\ell$. Absorb it into half the left side and square with $(x+y)^2\le 2x^2+2y^2$ to obtain the opening inequality. If the logarithm of one plus the susceptibility divided by $\ell^2$ is $o(N)$ along a refinement, first take the lower limit at each fixed $\delta$, then let $\delta\downarrow0$. The separated site correlation has lower limit at least $\ell^2/(11664M^2)$ on that refinement. [Witten's treatment of obligatory zero modes](https://arxiv.org/html/2611.05051v1#S2.SS3) · [Site Majorana half-trace](site_mass_contact.md)
+
+**A probability criterion.** Write $s_1$ for the least singular value of the periodic site $D$ on the support of the source-free law $\mu_N$. At each such field $\|G\|=\sqrt{s_1^{-2}-1/4}\le s_1^{-1}$. For $0<\omega<\lambda\delta$ restrict the fieldwise inequality to $Ns_1\ge e^{-\omega N}$. In its Euclidean norm over cubes the last term, after multiplication by $a$, is now at most $18\ell T_N e^{\omega N}$. Integrate the squared lower bound for the middle term only on this translation-invariant event. For $[x]_+=\max(x,0)$ this yields
+
+$$
+ \langle O_{\epsilon,a}(f)O_{-\epsilon,a}(h)\rangle^{\rm conn}_{g,0}
+ \ \ge\ \frac{\ell^2}{324M^2}
+ \left[\,\frac16-2\delta
+       -\sqrt{2M}\,T_N(9/N+18e^{\omega N})\,\right]_+^2
+ \,\mu_N\{Ns_1\ge e^{-\omega N}\}.
+$$
+
+In particular, if the separated correlation tends to zero on any sequence of couplings and spacings, then for every $0<\omega<\lambda/12$,
+
+$$
+ \mu_N\{Ns_1<e^{-\omega N}\}\longrightarrow1 .
+$$
+
+Indeed choose $\omega/\lambda<\delta<1/12$. The bracket tends to $1/6-2\delta>0$. The least continuum energy $r_1$ in torus units satisfies $r_1\le Ns_1/\sqrt{1-s_1^2/4}$ at $s_1<2$, so the same implication gives $\mu_N\{r_1<2e^{-\omega N}\}\to1$. Conversely, if $\mu_N\{Ns_1\ge e^{-\omega N}\}\to1$ for every $\omega>0$, the lower limit $\ell^2/(11664M^2)$ follows without any inverse moment assumption. The available $e^{C_KN^4}$ inverse-square bound on $g^2=K/\log N$ does not decide this probability. [Continuum–site min–max comparison](physical_dirac_resolvent.md#3-a-deterministic-bound-on-the-lowest-periodic-quartet) · [Dynamical inverse estimate](infrared_gluino_sources.md#4-a-joint-bound-on-the-action-and-the-low-spectrum-in-the-full-gauge-law)
+
+**The charge-zero partition function with a constant site mass.** Denote by $Z^{\rm site}_{N,0}(m)$ the original integral restricted to charge zero with $\not D_f$ replaced by $\not D_f+am B^\dagger B$, for physical mass $m\ge0$. Thus $Z^{\rm site}_{N,0}(0)=Z_0(g)$. The added operator has smooth finite rank and the same heat subtractions apply. At positive $t=am$, accretivity and injectivity of $B$ on the Dirac kernel give an invertible operator, by the same kernel argument for its adjoint and elliptic Fredholmness. Integrating the finite-rank heat variation from $L$ gives
+
+$$
+ \frac{\mathcal W(\not D_f+t B^\dagger B)}{\mathcal W(L)}
+ =\left|\det_{\mathbb C}\!\left(\frac{t+(1-t/2)D}{2}\right)\right|^{1/2}
+ =\prod_{\substack{s<2\\\mathrm{site\ quartets}}}
+       \left[\frac{s^2}{4}+\frac{t^2}{4}\left(1-\frac{s^2}{4}\right)\right].
+$$
+
+Indeed $1+(t-2)BL^{-1}B^\dagger=[t+(1-t/2)D]/2$. An eigenvalue $z$ of the normal $D$ has $2\operatorname{Re}z=|z|^2=s^2$. At $0<s<2$ the conjugate pair with its quaternionic multiplicity contributes the displayed factor. The eigenvalue $2$ contributes one. Zero eigenvalues in charge zero occur in multiples of four and each such quartet contributes $t^2/4$. Continuity gives the original kernel prescription at $t=0$. In particular every coefficient of this polynomial in $t^2$ is nonnegative. [Finite-rank heat variation](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino) · [Site quartet multiplicities](infrared_gluino_sources.md#2-suppression-at-a-fixed-cutoff-and-a-quantitative-shrinking-window)
+
+The coefficient of $m^2$ under the normalized integral is exactly $\langle O_{\epsilon,a}(1)O_{-\epsilon,a}(1)\rangle^{\rm conn}_{g,0}$. Expand the exponential of the sum of the two chiral site masses. The equal-chirality squares require charge $+1$ or $-1$ by §2, so only the mixed term remains in charge zero, with coefficient one. The balanced source also receives its entire numerator from charge zero. Hence for all $m>0$,
+
+$$
+ m^2\langle O_{\epsilon,a}(1)O_{-\epsilon,a}(1)\rangle^{\rm conn}_{g,0}
+ \le \frac{Z^{\rm site}_{N,0}(m)}{Z_0(g)}-1 .
+$$
+
+The probability criterion forces a measurable change of this partition function if the separated correlation vanishes. For $0<\rho<\lambda/12$ set $m=\ell^{-1}e^{-\rho N}$. On $Ns_1<e^{-\omega N}$ with $\rho<\omega<\lambda/12$, the ratio of massive to massless weights on an invertible field is at least its least-quartet factor
+$1+e^{2(\omega-\rho)N}-e^{-2\rho N}/(4N^2)$, since the other relative factors are at least one. The singular fields add nonnegative weight. Under the vanishing hypothesis the event has probability tending to one, giving
+
+$$
+ \liminf_{N\to\infty}\frac1N\log
+     \frac{Z^{\rm site}_{N,0}(\ell^{-1}e^{-\rho N})}{Z_0(g)}
+ \ \ge\ 2(\lambda/12-\rho)
+$$
+
+by taking $\omega\uparrow\lambda/12$. These inequalities use the same gauge exponent at both masses. For instance an upper bound $o(N)$ on the logarithm of the ratio at $m=1/(\ell N)$ would imply the subexponential susceptibility criterion above, including all $(2,2)$ kernel contributions.
+
+**Check of the localization error.** The following finite matrices isolate the step where a small tail enters a massless inverse. In each chirality use three continuum coordinates, sample the first two, and double each coordinate by the identity on a quaternionic spin pair. In the ordered chiral splitting let the upper-right block of the skew continuum inverse be
+
+$$
+ \begin{pmatrix}1/t&0&1\\0&1&0\\0&0&1\end{pmatrix},\qquad t>0 ,
+$$
+
+with the lower-left block its negative adjoint. Take the unsampled third input in the collar and the first output in the core. Its mixed site–continuum column is the first site unit vector, while the original site-to-site entry from the second site to the first vanishes. The column $BL^{-1}\eta$ at the two sites in the two chiralities is $(t^2,0,2t,0)^T/(t^2+4)$, suppressing the paired spin copy. Its squared norm is $t^2/(t^2+4)$. The site covariance has a chiral entry $1/t$ in the core, and the exact transfer gives the unit column. The fine kinetic matrix extends to $t=0$ and $L$ there is invertible. This tests the block argument only. The family index used for the torus enters separately in the proof. [Exact rational calculation](site_mass_contact.py)
+
+## 8. Complex zeros of the charge-zero mass partition function
+
+For $u=(m\ell)^2$ let $P_N(u)=Z^{\rm site}_{N,0}(m)/Z_0(g)$, using the polynomial continuation from §7. Its coefficients are real and nonnegative. There are at most $3N^4$ site quartets, so its degree is at most $3N^4$. Write $u_k$ for its complex zeros counted with multiplicity. There are no zeros on the nonnegative real axis since $P_N(0)=1$. Factorization and the mass coefficient give
+
+$$
+ 0\le \frac{\langle O_{\epsilon,a}(1)O_{-\epsilon,a}(1)\rangle^{\rm conn}_{g,0}}{\ell^2}
+  =P_N'(0)
+  =-\sum_{\substack{k\\\mathrm{polynomial\ zeros}}}\frac1{u_k}
+  \le \frac{3N^4}{\min_k|u_k|}.
+$$
+
+For the last inequality use the absolute value of the sum. The sum is real by conjugation. For sufficiently fine lattices $P_N'(0)>0$, since the periodic least site singular value is strictly below two on the source-free support by the boundary-phase bound. If the separated site correlation vanishes along a refinement, the event $Ns_1<e^{-\omega N}$ of §7 gives $P_N'(0)\ge\mu_N\{Ns_1<e^{-\omega N}\}(e^{2\omega N}-1/(4N^2))$ for each $0<\omega<\lambda/12$. Consequently
+
+$$
+ \limsup_{N\to\infty}\frac1N\log\sqrt{\min_k|u_k|}\ \le\ -\lambda/12 .
+$$
+
+Conversely, a disk free of mass zeros with $\ell|m|<e^{-o(N)}$ along a refinement suffices for the lower limit $\ell^2/(11664M^2)$ in §7. More explicitly, if $b_N\ge0$, $b_N/N\to0$ and every zero satisfies $|u_k|\ge e^{-2b_N}$, then $P_N'(0)\le3N^4 e^{2b_N}$. The conclusion follows from the susceptibility inequality at every fixed collar margin $\delta>0$. These are zeros after integrating the gauge fields. The proof uses their moduli and allows nonreal $u_k$.
+
+The probability criterion in §7 can hold even when the susceptibility grows exponentially. For example, in a two-background algebraic check take the one-quartet mass factors $1+u$ and $1+e^{4N}u$ with source-free probabilities $1-e^{-N}$ and $e^{-N}$. The averaged polynomial is $1+(1-e^{-N}+e^{3N})u$. The probability of the large inverse tends to zero while $N^{-1}\log\sqrt{|u_1|}\to-3/2$. This distinguishes the two sufficient conditions at the level of positive mass polynomials.
+
+At $g^2=K/\log N$ the number of these zeros in a fixed exponential window is bounded by a constant times $N^3$. At $u=4N^2$ the cell mass is two and the gapped factor $\mathcal W(L)$ is the whole gluino weight. The [pure-gauge to massless normalization estimate](infrared_gluino_sources.md#2-suppression-at-a-fixed-cutoff-and-a-quantitative-shrinking-window) gives $P_N(4N^2)\le e^{C_KN^4}$, also after restricting this numerator to charge zero. Nonnegative coefficients give $|P_N(u)|\le P_N(4N^2)$ on the circle $|u|=4N^2$. Averaging the logarithm of each factor $|1-u/u_k|$ around the circle gives $\max(0,\log(4N^2/|u_k|))$ by the mean-value property, with boundary zeros handled by a radial limit. Therefore, for each $\omega>0$,
+
+$$
+ \#\{k:|u_k|\le e^{-2\omega N}\}
+ \ \le\ \frac{C_KN^4}{2\omega N+\log(4N^2)} .
+$$
+
+For $\rho>\omega>0$ set $u=e^{-2\rho N}$. On the omitted zeros $|u/u_k|<e^{-2(\rho-\omega)N}$. The power series for the logarithm gives $|\log|1-u/u_k||\le2|u/u_k|$ for all sufficiently large $N$. It follows that
+
+$$
+ \left|\log P_N(e^{-2\rho N})-
+  \sum_{\substack{k:\ |u_k|\le e^{-2\omega N}\\\mathrm{polynomial\ zeros}}}
+       \log\left|1-\frac{e^{-2\rho N}}{u_k}\right|\right|
+ \ \le\ 6N^4 e^{-2(\rho-\omega)N}.
+$$
+
+This controls the contribution from all other zeros to the log partition ratio. Locating the innermost zeros on the logarithmic gauge trajectory remains necessary to apply the zero-free disk criterion. [Exact polynomial and nonreal-root check](site_mass_contact.py)
+
+If the cube–collar correlation vanishes and the total mass correlation beyond a fixed distance grows subexponentially in torus units, both chiralities have exponentially small local Dirichlet trial energies in the same physical ball. [Local proof and the curvature bound](localized_site_mass_pair.md)

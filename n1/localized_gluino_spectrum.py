@@ -61,20 +61,23 @@ def check_plane_projections():
 def check_dirac_zero():
     library = run_path(str(Path(__file__).with_name("joint_bv.py")))
     gamma, _, color, _ = library["current_matrices"]()
-    polarized = Matrix.vstack(gamma[0] - I * gamma[1], gamma[2] - I * gamma[3]).nullspace()
-    assert len(polarized) == 1
-    spin = polarized[0]
-    assert gamma[0] * gamma[1] * gamma[2] * gamma[3] * spin == -spin
     charged = Matrix([1, -I, 0])
     assert color[2] * charged == I * charged
     x = symbols("x1:5", real=True)
     derivatives = symbols("v1:5", real=True)
-    magnetic = (-derivatives[1], derivatives[0], -derivatives[3], derivatives[2])
-    polynomial = (x[0] - I * x[1])**3 * (x[2] - I * x[3])**2 + 2 * (x[2] - I * x[3])
-    result = zeros(4, 1)
-    for coordinate, potential_derivative, potential, vector in zip(x, derivatives, magnetic, gamma):
-        result += (diff(polynomial, coordinate) + (I * potential - potential_derivative) * polynomial) * vector * spin
-    assert result.applyfunc(lambda entry: entry.expand()) == zeros(4, 1)
+    gamma5 = gamma[0] * gamma[1] * gamma[2] * gamma[3]
+    for orientation in (1, -1):
+        polarized = Matrix.vstack(gamma[0] - I*gamma[1], gamma[2] - orientation*I*gamma[3]).nullspace()
+        assert len(polarized) == 1
+        spin = polarized[0]
+        assert gamma5*spin == -orientation*spin
+        magnetic = (-derivatives[1], derivatives[0], -orientation*derivatives[3], orientation*derivatives[2])
+        second_plane = x[2] - orientation*I*x[3]
+        polynomial = (x[0] - I*x[1])**3*second_plane**2 + 2*second_plane
+        result = zeros(4, 1)
+        for coordinate, potential_derivative, potential, vector in zip(x, derivatives, magnetic, gamma):
+            result += (diff(polynomial, coordinate) + (I*potential - potential_derivative)*polynomial)*vector*spin
+        assert result.applyfunc(lambda entry: entry.expand()) == zeros(4, 1)
 
 
 def check_radial_tail():
@@ -122,7 +125,7 @@ if __name__ == "__main__":
     check_radial_tail()
     check_root_overlap()
     print("All 24 coordinate paths give six of each two-plane sign pair, including degenerate displacements.")
-    print("Charged tensor projection has rank one; joint polarized spin has chirality -1.")
+    print("Charged tensor projection has rank one; reversing the second plane reverses the Weyl chirality.")
     print("Exact zero residual for mixed antiholomorphic polynomial of degrees (3,2) and (0,1).")
     print("Gaussian tail derivative and multiplicities verified through the degree-11 case (78 complex monomials).")
     print("All 9^4 rooted paths satisfy the area bound; Gaussian mean bound 4/pi, lower real fraction 1-3/pi.")
