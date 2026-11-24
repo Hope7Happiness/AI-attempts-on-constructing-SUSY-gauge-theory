@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "proof_commit": "a17623e1385b2f2634f499d38a7436eecc551010",
+  "integration_base_commit": "3a1ef24ce9aa14136449c3935b159c9be1332f9c",
+  "pull_request": 52,
+  "evidence_blob_hashes_checked": 19,
+  "milestone_count": 75,
+  "unchanged": [
+    "map_version",
+    "criteria",
+    "weights",
+    "dependencies",
+    "routes",
+    "statuses"
+  ],
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 36
+  },
+  "scope": "Mechanical accounting/provenance verification, not proof certification. Independent mathematical reviews are pinned in the proof commit."
+}
