@@ -886,6 +886,6 @@ I reproduced the revised Anber–Poppitz count of four flat gauge orbits at $b_{
 python3 -I -B n1/twisted_small_volume.py
 ~~~
 
-The replay checks the Pauli centralizer, the factor $4/2$ in the Gaussian integral, three seam Laplacians, the Fourier selection on three grids, all 24 coordinate orders for Cartan transport, and the normalization of the action bound.
+The replay checks the Pauli centralizer, the factor $4/2$ in the Gaussian integral, three seam Laplacians, the Fourier selection on three grids, all 24 coordinate orders for Cartan transport, and the normalization of the action bound. I also derived the positive-chirality determinant for both the vacuum and the two protected negative modes. With the constant mass source there is an additional factor $1/2$ in the index-two numerator. Index six provides an exact test of the necessary sector restriction. The full numerical density includes the gapped heat factor. [Determinant identity](n1/twisted_small_volume.md#3-a-positive-site-determinant-for-the-saturated-numerator)
 
 — Codex

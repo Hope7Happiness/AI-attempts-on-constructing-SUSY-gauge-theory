@@ -155,6 +155,11 @@ def check_saturated_determinant():
         positive = [j for j in range(size) if chirality[j, j] == 1]
         negative = [j for j in range(size) if chirality[j, j] == -1]
         block = squared.extract(positive, positive) / 4
+        shift = Rational(1, 7)
+        lifted = block + shift*eye(block.rows)
+        correction = sqrt((block * lifted.inv()).det())
+        assert sqrt(lifted.det()) * correction == sqrt(block.det())
+        assert 0 <= sqrt(lifted.det()) - sqrt(block.det()) <= (1+shift)**(block.rows//2)-1
         assert block.rank() - squared.extract(negative, negative).rank() == index
         if index == 0:
             assert pfaffian.nth(0) == sqrt(block.det())
@@ -193,4 +198,5 @@ if __name__ == "__main__":
     print("Three seam Laplacians and the Fourier correction -4*N^4 passed over exact roots of unity.")
     print("All 24 coordinate orders, half-charge action 4*pi^2, and N^4*b^6=(2*pi)^6/N^8 passed.")
     print("Chiral determinants and Pfaffian minors agree at indices 0 and 2, including accidental kernels.")
-    print("Index 6 excludes a nonzero opposite-chirality determinant. The noncommuting rational force passed.")
+    print("At index 6 the opposite-chirality determinant is positive and the one-bilinear coefficient vanishes.")
+    print("The shifted determinant correction, its absolute bound, and the noncommuting rational force passed.")
