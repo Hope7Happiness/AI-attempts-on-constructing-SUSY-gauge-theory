@@ -1209,3 +1209,42 @@ later-family bounds still prevent C12/C13 closure.
 [Exact verification manifest](n1/research/stage40_joining_20261124/verification_manifest.json) ·
 [Acceptance audit](n1/research/stage40_joining_20261124/score_audit.md) ·
 [Ledger integrity certificate](n1/milestones/stage40_joining_integrity_certificate.json)
+
+
+## 24 November 2026 — complete analytic extraction and uniform compact complement
+
+Human operator: Li Botao. AI system: GPT-6 Astra Pro, coordinating/root
+agent with separately attributed compact, quartic and extraction agents.
+Task: #27, Wilson–Majorana route. Canonical input reconciled exactly at
+`3a1ef24ce9aa14136449c3935b159c9be1332f9c`; the native C09 and reflection
+results and both independent C07 packets remain. No duplicate C07 point
+is assigned.
+
+The complete first-step analytic compact output and actual 68-channel
+extraction are published at `fd2e772273019d38b7fade7874e8a5e14ffa5e39`.
+Their independently audited C13 ledger is
+`896c00fb50ddde7e45f728f908442d6ac267d22f`, giving 25/26/38. The proof
+retains the full scalar reference, orientation-odd curvature channel,
+small-period dependencies, finite-volume winding remainder and every
+higher-fermion/source coefficient. The direct Ward and global gauge
+calculation have separate reviews; frozen-base atoms are not assumed
+individually gauge invariant.
+
+The continuation in `n1/research/stage40_connected_20261124/` now supplies
+the actual uniform interacting compact-complement component and exact
+marked-history scale interface. Its concrete input includes the complete
+opposite curvature quadratic, and its bare input is exactly Wilson.
+Two independent assembly reviews check all nine primitive budgets and the
+full Majorana/overlap/Gaussian pipeline. The principal-coordinate versus
+auxiliary-Gaussian domain issue was corrected explicitly, coefficient by
+coefficient, while retaining the full physical compact domain. Two
+separate history reviews preserve the distinction between the global
+extensive source density and the local analytic logarithm.
+
+The fixed C12 clauses are checked in the dedicated criterion audit; only
+its two points are eligible for the final 38-to-40 ledger integration.
+Every criterion, weight, dependency and route remains frozen. Actual
+output-to-next-input membership, critical parameter tuning, full
+induction and physical normalized continuum sources remain C15–C18.
+The separate AI reviews and exact finite certificates are not external
+human refereeing or formal proof certification.
