@@ -599,6 +599,23 @@
       ],
       "file_scope": ["n1/research/based_one_loop/", "coordination/reviews/"],
       "issue_number": 37
+    },
+    {
+      "id": "E06-corners-relative-obstruction",
+      "title": "Determine the relative fourth-order obstruction for the rigid ghosts",
+      "milestone": "E06", "route": "native_corners", "priority": 1, "entry_level": false,
+      "summary": "Identify the invariant one-rigid-ghost projection when the complete lower master action is fixed.",
+      "prerequisites": ["Use the native odd-period vacuum chart, the original physical boundary and nonnegative quantum powers."],
+      "deliverables": ["Test arbitrary fourth-order antifield corrections and derive a necessary and sufficient criterion at fixed lower orders."],
+      "acceptance": ["Check the free physical equations, the residual and translation ghosts, and the rank-two Weyl coefficient."],
+      "excluded_claims": ["The determinant coefficient may vanish; changing lower antifield coefficients is a different extension problem."],
+      "depends_on": ["E06-corners-sextic-density"],
+      "source_commit": "f614c19aa8f0f8ce9a736af55cea694f46f2d597",
+      "sources": [
+        {"path": "n1/rigid_susy_qme.md", "ref": "d8649ee02bad01a3fa28f358ae58857c7c99c3b5"}
+      ],
+      "file_scope": ["n1/rigid_susy_qme.md", "n1/rigid_susy_qme.py", "coordination/reviews/"],
+      "issue_number": 49
     }
   ]
 }
