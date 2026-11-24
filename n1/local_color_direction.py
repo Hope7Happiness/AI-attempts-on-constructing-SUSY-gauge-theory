@@ -5,7 +5,8 @@ from itertools import product
 from pathlib import Path
 from runpy import run_path
 
-from sympy import Matrix, diag, diff, eye, factor, integrate, symbols, zeros
+from sympy import I, Matrix, Rational, diag, diff, eye, factor, integrate
+from sympy import kronecker_product, simplify, sqrt, symbols, zeros
 
 
 def check_column_coordinates():
@@ -78,10 +79,44 @@ def check_translated_loops():
     assert diff(2*(4*volume-volume+1), volume) == 6
 
 
+def check_scalar_trial_and_polar_inverse():
+    gamma = run_path(str(Path(__file__).with_name("mixed_ward.py")))["gamma"]
+    # Three color components of the four real covariant derivatives of a scalar.
+    gradient = Matrix([[2, -1, 4], [-3, 1, 2], [0, 2, -1], [3, 5, 1]])
+    trial = sum((kronecker_product(gradient.row(mu).T, gamma[mu]) for mu in range(4)),
+                zeros(12, 4))
+    assert (trial.H * trial).applyfunc(simplify) == (gradient.T * gradient).trace() * eye(4)
+
+    # A noncommuting square-root factor and anti-Hermitian inverse.
+    kinetic_root = Matrix([[3, 1], [1, 2]])
+    dirac = I * diag(1, 3)
+    normalized_dirac = dirac * kinetic_root.inv()
+    square = normalized_dirac.H * normalized_dirac
+    assert kinetic_root * square != square * kinetic_root
+    positive_root = (square + sqrt(square.det()) * eye(2)) / sqrt(square.trace() + 2*sqrt(square.det()))
+    polar = normalized_dirac * positive_root.inv()
+    assert (positive_root**2 - square).applyfunc(simplify) == zeros(2)
+    assert (polar.H * polar).applyfunc(simplify) == eye(2)
+
+    lower, upper = (Rational(19, 5)-sqrt(13))/2, (Rational(19, 5)+sqrt(13))/2
+    assert 0 < lower < Rational(1, 2) < upper < 4
+    retained = (upper*eye(2) - square) / (upper-lower)
+    assert (square*retained - lower*retained).applyfunc(simplify) == zeros(2)
+    assert (retained**2 - retained).applyfunc(simplify) == zeros(2)
+    kept = kinetic_root.inv() * retained * positive_root.inv() * polar.H
+    omitted = kinetic_root.inv() * (eye(2)-retained) * positive_root.inv() * polar.H
+    assert (kept + omitted - dirac.inv()).applyfunc(simplify) == zeros(2)
+    # The omitted map has rank one, so its squared norm is the Gram trace.
+    error_squared = simplify((omitted.H * omitted).trace())
+    assert 0 < error_squared <= 2*max((kinetic_root.inv()**2).eigenvals())
+
+
 if __name__ == "__main__":
     check_column_coordinates()
     check_common_color()
     check_translated_loops()
+    check_scalar_trial_and_polar_inverse()
     print("Disjoint tree-frame column groups checked on the 6^4 torus.")
     print("Adjoint chord, optimal common color and anchored squared cost 58/5 checked.")
     print("Translated rectangle derivative, stem cancellation and internal cycle powers checked.")
+    print("Four scalar-spin trial norms and the noncommuting projected polar inverse checked.")

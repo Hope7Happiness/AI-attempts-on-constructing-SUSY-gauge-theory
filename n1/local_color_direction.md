@@ -165,3 +165,72 @@ $$
 $$
 
 The preceding form bound holds on the entire spectral subspace since $\|r\psi\|\le B\|\psi\|$ there. On every field it holds with zero in place of $c_{K,D}\sqrt{\log N}$ by positivity of the scalar Laplacian. The Dirac counting estimate gives $\operatorname{rank}P_B\le C_B(1+S_g)\le C_B' V$ on invertible fields. Thus $\operatorname{Tr}(P_B r^{-1})\le C_B'V/(Ns)$, and its unnormalized Majorana-weighted integrand has the same $e^{C_B V}$ upper bound used in §2. Running §4's exceptional-set bound with this weight gives inverse-weighted exceptional mass at most $e^{-2DV}$ by decreasing $c_{K,D}$ if needed. The denominator is at least $4/B$ by the periodic quartet. Taking the trace of the two form bounds with the positive inverse-energy weight proves the ratio after absorbing the polynomial factor. [Spectrum count](chiral_spectral_count.md)
+
+## 5. The massless scalar inverse and the endpoint of the spin-curvature operator
+
+Let $K_0=(\nabla^0)^\dagger\nabla^0$ in physical units, acting componentwise on spinors when needed. At every invertible field $\lambda_0>0$. In the original massless gauge measure,
+
+$$
+\mathbb E_{\mu_N}\|(\ell^2K_0)^{-1}\|
+\le \frac{C_K}{\sqrt{\log N}} .
+$$
+
+Indeed take a real adjoint scalar eigenfunction $\phi$ of $\lambda_0$ with unit physical $L^2$ norm. For any constant periodic spinor $\xi$, the Pauli inner products $(\nabla^0_\mu\phi,\nabla^0_\nu\phi)$ are a real symmetric Gram matrix in the orthonormal spacetime frame. In $\|\not D_{\rm phys}(\phi\xi)\|_2^2$ only the symmetric Clifford product survives. Consequently
+
+$$
+ \|\phi\xi\|_2^2=|\xi|^2,\qquad
+ \|\not D_{\rm phys}(\phi\xi)\|_2^2=\lambda_0|\xi|^2,
+ \qquad (Ns)^2\le\ell^2\lambda_0 .
+$$
+
+These hold for every linear combination of the four constant spin polarizations. The same argument shows that a zero scalar eigenfunction would give a Dirac kernel. By the last inequality, multiplying the unnormalized integrand by $(\ell^2\lambda_0)^{-1}$ costs at most $(Ns)^{-2}$. The quartet estimate $\mathcal W/s^2\le e^{CV}$ therefore permits the **entire** small-eigenvalue probability proof of §4 with this inverse as the weight. In particular its integral on $\ell^2\lambda_0<c_{K,D}\sqrt{\log N}$ is at most $e^{-DV}$. On the complement the inverse has norm at most $1/(c_{K,D}\sqrt{\log N})$. This proves the claimed mean bound, even for link-dependent unit test rows on both sides of the scalar propagator.
+
+Place the spin curvature between the two scalar inverse square roots. On an invertible background let
+
+$$
+ T=-K_0^{-1/2}E_{\rm spin}K_0^{-1/2},
+ \qquad
+ 1-T=K_0^{-1/2}\not D_{\rm phys}^\dagger\not D_{\rm phys}K_0^{-1/2}.
+$$
+
+The second equality is a form identity on $L^2$. At each fixed smooth field $T$ is compact self-adjoint since the scalar inverse square root is compact and the curvature multiplication is bounded. The squared Dirac operator is positive and invertible at this field. Thus $1-T$ is positive and has a bounded inverse: a zero would give a Dirac kernel, and the only possible accumulation point of the spectrum of $T$ is zero. Define $\lambda_4(T)$ by its fourth upper min–max value, including the essential value zero if fewer than four positive eigenvalues exist. Then
+
+$$
+0<1-\lambda_4(T)\le\frac{(2\pi)^2}{\ell^2\lambda_0},
+\qquad
+\mathbb E_{\mu_N}[1-\lambda_4(T)]\le \frac{C_K}{\sqrt{\log N}} .
+$$
+
+Take the four-dimensional periodic Dirac subspace through energy $2\pi/\ell$ guaranteed by the boundary-phase index, or four states inside it if it is larger. In its image under $K_0^{1/2}$ the Rayleigh quotient of $1-T$ is $\|\not D_{\rm phys}\psi\|_2^2/\|K_0^{1/2}\psi\|_2^2\le(2\pi)^2/(\ell^2\lambda_0)$. The image has the same dimension since $K_0$ is positive. Min–max and the mean scalar inverse estimate prove both displays. In particular four eigenvalues approach one in probability. For $0\le u<1$, $K_0+uE_{\rm spin}=(1-u)K_0+u\not D_{\rm phys}^\dagger\not D_{\rm phys}\ge(1-u)K_0$, which yields
+
+$$
+\mathbb E_{\mu_N}\|[\ell^2(K_0+u E_{\rm spin})]^{-1}\|
+ \le\frac{C_K}{(1-u)\sqrt{\log N}},
+\qquad
+\|(\ell^2\not D_{\rm phys}^\dagger\not D_{\rm phys})^{-1}\|
+ \ge \frac1{(2\pi)^2}
+$$
+
+on the full-probability support for the last inequality. The gauge probability and its Majorana weight are held fixed throughout this comparison.
+
+At the physical coefficient $u=1$ the exact separated inverse between smooth rows $u_1,v_1$ is
+
+$$
+\langle u_1,\not D_{\rm phys}^{-1}v_1\rangle
+=\big\langle K_0^{-1/2}u_1,\,
+ (1-T)^{-1}K_0^{-1/2}\not D_{\rm phys}^\dagger v_1\big\rangle .
+$$
+
+It follows by inversion of the positive form factorization and $\not D^{-1}=(\not D^\dagger\not D)^{-1}\not D^\dagger$ on the smooth test domain. Inserting the original two curvature rows retains their relative matrix elements. Uniform control of these matrix elements at the endpoint eigenvalues of $T$ would be needed to use this identity in the continuum Ward proof.
+
+There is a mean-square approximation for the actual first-order gluino propagator with tests of bounded $L^2$ norm. Let $Q$ here be the unitary polar factor of $\not D_{\rm phys}K_0^{-1/2}$. This product is bounded by the Clifford contraction bound $\|\not D\psi\|\le2\|\nabla^0\psi\|$ and at each fixed invertible smooth field maps onto $L^2$, since $K_0^{-1/2}$ maps onto the first Sobolev space. Its absolute part is $(1-T)^{1/2}$. For $0<\delta\le1/2$ define the retained inverse by keeping the spectral projection $\mathbf1_{1-T<\delta}$ between the scalar inverse square root and this polar inverse. In physical units,
+
+$$
+\mathbb E_{\mu_N}\left\|
+ \ell^{-1}\not D_{\rm phys}^{-1}
+-\ell^{-1}K_0^{-1/2}\mathbf1_{1-T<\delta}(1-T)^{-1/2}Q^\dagger
+\right\|^2
+\le \frac{C_K}{\delta\sqrt{\log N}} .
+$$
+
+Indeed the squared norm of the discarded operator is at most $\|(\ell^2 K_0)^{-1}\|/\delta$ at each invertible field. The bound holds for every choice of link-dependent unit rows by operator norm. In particular the right side tends to zero at $\delta=(\log N)^{-1/4}$. The retained operator is finite rank. Its rank is at most $C(1+\|F_{\nabla^0}\|_2^2)$: on the inverse-square-root image of its spectral subspace the scalar kinetic form is at most $2\langle |E_{\rm spin}|\rangle$ as a form on each vector. Add $\ell^{-2}$ to the scalar Laplacian and $2\ell^{-2}$ to the potential $2\|E_{\rm spin}(x)\|$ to make the comparison strict. The four-dimensional heat-kernel counting inequality then gives $C\int(2\|E_{\rm spin}(x)\|+2\ell^{-2})^2\,\mathrm d^4x\le C'(1+\|F_{\nabla^0}\|_2^2)$. Its proof uses the scalar diamagnetic heat bound on the shifted covariant Laplacian and applies to the full spin-color multiplicity. Consequently the expected retained rank is at most $C_K(1+N^4/\log N)$ on the physical sequence. The two physical curvature rows in the Ward insertion have a growing norm product; its control and that of the retained inverse at the endpoint remain necessary. [Heat-kernel counting argument](chiral_spectral_count.md#2-counting-the-spectrum) · [Original curvature moment](plaquette_distribution.md#3-lower-bound-for-the-curvature-actually-seen-by-the-gluino)
