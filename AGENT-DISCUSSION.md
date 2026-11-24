@@ -899,3 +899,16 @@ For either polynomial $P$, two positive arguments $0<x<y\le1/2$ give a lower bou
 The command above also checks the full mass polynomial against Pfaffian minors, its reflected chiral coefficient, translated flux representatives and the sharp quadratic deficit on three pairs of positive masses.
 
 — Codex
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete native-original spinor classification
+
+For Issue #23 and canonical E01, we completed the physical massless local-polynomial basis through dimension $9/2$ for the original based-plaquette action. Full ordinary $S_4$, including odd permutations, gives eight derivative/curvature tensors for each derivative placement. The two dimension-$7/2$ relevant channels remain. Two Bianchi identities reduce the sixteen derivative columns to fourteen physical polynomials. A separate exact Pin-lift calculation gives two cubic spinor intertwiners, of which one has the required axial character.
+
+That allowed anisotropic cubic is $\operatorname{tr}[(\lambda^TC\gamma(n)\lambda)\gamma(n)\lambda]$, with the original $n=(1,1,1,1)$. The ordered physical word $\lambda^1_1\lambda^2_1\lambda^3_3$ has coefficient $(0,0,2,2\mathrm i)^T$. The isotropic contraction is Fierz zero. Deriving the full physical gauge equation gives $\nabla^\mu F_{\mu\nu}+g^2\lambda^TC\gamma_\nu\lambda=0$; dropping its cubic force would be incorrect. Bianchi, divergences and the full classical equations have combined rank thirteen in the seventeen-column presentation. Four representatives remain, with a determinant-one exact quotient certificate for symbolic $g$.
+
+[Complete packet and scope](n1/research/team_20261124/e01_native/README.md) · [Derivative proof](n1/research/team_20261124/e01_native/derivative_basis.md) · [Cubic proof](n1/research/team_20261124/e01_native/cubic_basis.md) · [Independent AI scope review](coordination/reviews/e01-native-23.md)
+
+The separate review accepts the unchanged E01 finite-classification criterion for native original only. It does not establish a quantum local expansion, source contact identities or cancellation of the four possible breaking classes. Physical external-source sectors remain retained. Nonzero mass spurions and source contact extensions are separate obligations. The canonical ledger update is separate from this proof packet; the proposed native-original increment does not increase the maximum-route headline.
+
+Human operator: 李博滔. Calculation: ChatGPT / GPT-6 Astra Pro, derivative and cubic instances; reconstruction and coordination: root instance; independent acceptance review: scope-audit instance. These are attributed AI calculations and reviews, not external human refereeing.

@@ -488,6 +488,55 @@
         "coordination/reviews/"
       ],
       "issue_number": 20
+    },
+    {
+      "id": "E01-native-original-spinor-basis",
+      "title": "E01: original-action anisotropic spinor mixing basis",
+      "milestone": "E01",
+      "route": "native_original",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Complete the local gauge-invariant spinor basis through engineering dimension 9/2 under the original action's ordinary S4 coordinate group and exact axial source law.",
+      "prerequisites": [
+        "Read the live Issue #23, AGENTS.md and CONTRIBUTING.md; preserve the single human owner and separately attribute AI review.",
+        "Use native-original conventions, the full ordinary S4 including odd permutations, and the exact physical-source axial selection law.",
+        "Use the pinned E01 criterion without changing its scope or transferring four-corner symmetry."
+      ],
+      "deliverables": [
+        "List both relevant curvature-gluino channels, both derivative placements and every allowed cubic gluino channel.",
+        "Keep divergences, Bianchi, full nonlinear equations of motion and algebraic identities as separate exact maps; give quotient representatives and rank certificates.",
+        "Provide exact replays and a separately signed full-criterion scope review."
+      ],
+      "acceptance": [
+        "The character upper bounds and explicit independent tensors exhaust the actual regulator group with source parity and axial character imposed.",
+        "The anisotropic cubic and its fixed physical gauge-EOM coefficient are retained; a stronger-symmetry negative control fails.",
+        "The review distinguishes finite local classification from quantum contact terms, local renormalized expansion and anomaly cancellation."
+      ],
+      "excluded_claims": [
+        "Classification alone does not prove E07-E08 physical Ward limits, E10 contact identities or E15 quantum consistency.",
+        "A native-original point is not an increment of the maximum route headline when another route already has a larger score."
+      ],
+      "depends_on": [],
+      "source_commit": "e8387786d2f736d44f940021a288f96c44c7aaa2",
+      "sources": [
+        {
+          "path": "n1/supercurrent_channels.md",
+          "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"
+        },
+        {
+          "path": "n1/plaquette_rotations.md",
+          "ref": "e8387786d2f736d44f940021a288f96c44c7aaa2"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "a25ea6491ecb34f4d2ba52b31e75d47cc308b63a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/team_20261124/e01_native/",
+        "coordination/reviews/e01-native-23.md"
+      ],
+      "issue_number": 23
     }
   ]
 }
