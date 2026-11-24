@@ -362,8 +362,47 @@ The comparison checked the following:
   mislabeled as assessed-main evidence. The generated-document
   validator passes.
 
-The exact audited `ledger.json` has SHA-256
+The audited `ledger.json` in the first thirty-point publication,
+commit `06360d4d3b37d5ea715cac05debc5dcbf40d243b`, has SHA-256
 `1c3516ca6cd8fdbaed10c39175d63cd7c0974bbe6c5ae82c5ead327291e40a33`.
 These checks certify the accounting and reviewed text identities.
 They do not replace the analytic proofs or constitute external
 human refereeing.
+
+## 10. Final upstream synchronization without score changes
+
+Main advanced once more during publication, to
+[`2e481fa5653aebfe6736e47b9dfef44e2fb295e7`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e481fa5653aebfe6736e47b9dfef44e2fb295e7).
+Its six changed files were fetched at that exact commit and
+verified against their Git blob hashes. The mathematical content
+is preserved verbatim; the two README merges retain the existing
+construction-roadmap paragraphs alongside the new upstream text.
+
+The new bounded exponentially local comparison current identifies
+the native site axial density with the reconstructed cell charge
+up to a divergence. Its full polynomial Majorana axial Ward
+identity strengthens the already complete A09 statement. It does
+not control the whole supersymmetry defect in physical units or
+the coincident multi-supercurrent products. The separate
+[upstream review](../research/stage30_20261124/infrared/upstream_third_scope.md)
+records the exact distinction and assigns no additional point.
+
+Only three new pinned supporting sources and the assessed-main
+metadata are added to the ledger. A direct comparison with the
+audited first thirty-point ledger verifies that all 75 milestone
+records are identical except for their supporting evidence lists.
+In particular all 225 route-state records, every acceptance
+condition, weight, dependency, route and priority entry are
+unchanged. The generated totals remain `24/26/30`, with main-only
+totals `20/21/0` and cross-route inventory `32`.
+
+The updated upstream `local_pontryagin_charge.py` was also replayed
+successfully, including its exact comparison-cone and finite
+Majorana axial-source identities. This is additional to the eight
+stage-30 packet checks. Neither test is a certification of the
+analytic comparison-current proof.
+
+The final synchronized ledger has SHA-256
+`4233605e3b3635fce4c3428ded9cceacbfd48cfc0ce601149a48487ca0ccd35e`.
+The original closing-proof commit and its 61 pinned evidence
+blobs remain unchanged.

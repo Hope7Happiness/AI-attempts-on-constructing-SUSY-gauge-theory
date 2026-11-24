@@ -5,7 +5,7 @@ from pathlib import Path
 from random import Random
 from runpy import run_path
 
-from sympy import Matrix, Rational, Symbol, cos, diag, eye, integrate, pi, simplify, zeros
+from sympy import Matrix, Rational, Symbol, cos, diag, eye, integrate, kronecker_product, pi, simplify, zeros
 
 
 def check_fundamental_charge():
@@ -97,6 +97,80 @@ def check_box_geometry():
     assert real_coordinates.expand().coeff(side, 4) == 9
 
 
+def check_chiral_cone():
+    # A rectangular Weyl matrix has index one and kernels of dimensions two and one.
+    weyl = Matrix([[1, 2, 0, 1], [0, 1, -1, 2], [1, 3, -1, 3]])
+    assert weyl.rank() == 2
+    fine = zeros(4).row_join(-weyl.T).col_join(weyl.row_join(zeros(3)))
+    sampler = diag(eye(4).extract((0, 1, 3), range(4)), eye(3))
+    inverse = (fine + 2*sampler.T*sampler).inv()
+    site = 2*eye(6) - 4*sampler*inverse*sampler.T
+    gamma5 = diag(-eye(3), eye(3))
+    projector = (eye(6) - gamma5*(eye(6) - site))/2
+    assert projector.rank() - 3 == 1 and site.rank() == 3
+    source_map = projector*sampler[:, :4]
+    target_map = (2*sampler*inverse)[3:, 4:]
+    restricted_adjoint = site.T[:, 3:]
+    assert restricted_adjoint.T*source_map == target_map*weyl
+
+    cone = weyl.row_join(target_map.T).col_join(source_map.row_join(-restricted_adjoint))
+    square = cone.T*cone
+    assert square == diag(weyl.T*weyl + source_map.T*source_map,
+                          target_map*target_map.T + restricted_adjoint.T*restricted_adjoint)
+    assert square.det() > 0 and cone*square.inv()*cone.T == diag(eye(3), projector)
+    doubled = zeros(7).row_join(cone.T).col_join(cone.row_join(zeros(9)))
+    active = diag(eye(7), eye(3), projector)
+    green = (doubled + eye(16) - active).inv() - (eye(16) - active)
+    assert doubled*green == green*doubled == active
+
+    # Replace the unit-time continuum heat multiplier by the rational resolvent:
+    # both obey S0 P = I_cont - H, which is all the trace algebra requires.
+    baseline = zeros(16)
+    baseline[7:10, 0:4] = weyl
+    baseline[0:4, 7:10] = weyl.T
+    continuum = diag(eye(4), zeros(3), eye(3), zeros(6))
+    heat = continuum*(eye(16) + baseline**2).inv()
+    short_inverse = baseline*heat
+    error = active - doubled*short_inverse
+    smooth = green - short_inverse
+    assert smooth == error.T*green*error + short_inverse*error
+    test = diag(1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0)
+    grading = diag(eye(7), -eye(9))
+    local = (grading*test*(active-continuum+heat)).trace()
+    boundary = (grading*(test*doubled-doubled*test)*smooth).trace()/2
+    assert local == boundary and local != 0
+    return square.det(), local
+
+
+def check_axial_ward():
+    majorana = run_path(str(Path(__file__).with_name('supercurrent_link_variation.py')))
+    pfaffian, variation = majorana['pfaffian'], majorana['pfaffian_variation']
+    chirality = diag(-1, -1, 1, 1)
+    charge = kronecker_product(chirality, Matrix([[0, 1], [-1, 0]]))
+    gamma5 = kronecker_product(chirality, eye(2))
+    profile = kronecker_product(diag(1, 0, 1, 0), eye(2))
+    sources = eye(8)[:, [0, 1, 6, 7]]
+    for parameter, expected in ((0, -Rational(16, 9)), (3, -Rational(100, 81))):
+        weyl = Matrix([[1, 2], [0, parameter]])
+        fine = kronecker_product(zeros(2).row_join(-weyl.T).col_join(weyl.row_join(zeros(2))), eye(2))
+        site = 2*eye(8) - 4*(fine + 2*eye(8)).inv()
+        generator = -gamma5*(eye(8) - site/2)
+        row_generator = charge.inv()*generator.T*charge
+        assert row_generator*site + site*generator == zeros(8)
+        tangent = profile*generator
+        commutators = row_generator*(profile*site-site*profile) + site*(profile*generator-generator*profile)
+        # The exponential contains minus the Majorana action.
+        kinetic = -charge*site
+        change = tangent.T*kinetic + kinetic*tangent
+        assert change == -charge*commutators and change != zeros(8)
+        augmented = kinetic.row_join(sources).col_join((-sources.T).row_join(zeros(4)))
+        varied_sources = tangent.T*sources
+        insertion = zeros(8).row_join(varied_sources).col_join((-varied_sources.T).row_join(zeros(4)))
+        assert (pfaffian(kinetic) == 0) == (parameter == 0)
+        assert pfaffian(augmented) == expected and tangent.trace() != 0
+        assert variation(augmented, insertion) + variation(augmented, diag(change, zeros(4))) == tangent.trace()*expected
+
+
 def check_open_rectangle():
     group = run_path(str(Path(__file__).with_name('sector_normalization.py')))
     multiply, inverse, identity = group['multiply'], group['inverse'], group['IDENTITY']
@@ -158,9 +232,13 @@ if __name__ == '__main__':
     check_fundamental_charge()
     local_traces, derivative = check_sampler_interpolation()
     check_box_geometry()
+    cone_determinant, current = check_chiral_cone()
+    check_axial_ward()
     check_open_rectangle()
     check_cut_identity()
     print('Fundamental charge 1/(128*pi^2) on a quarter cube, zero on the full torus.')
     print('Local stabilized projector traces:', local_traces, 'with angular derivative', derivative)
     print('Belt counts, internal tree cycles and the nine real coordinates per bulk site checked.')
+    print('Index-one cone squared determinant', cone_determinant, 'and exact graded current', current)
+    print('Local Majorana Ward identity with four-source Pfaffians -16/9 at the kernel and -100/81 off it.')
     print('Open noncommuting plaquette coordinates inverted; all 512 cuts have the signed boundary flux.')

@@ -208,6 +208,21 @@ Wilson interacting trajectory and gauge/source integration, while
 preserving the unresolved native route targets. No D or F milestone
 has become complete.
 
+### Publication synchronization, with no score change
+
+During final publication main advanced to
+[`2e481fa5653aebfe6736e47b9dfef44e2fb295e7`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e481fa5653aebfe6736e47b9dfef44e2fb295e7).
+Its six changed files are incorporated with exact blob checks and
+the roadmap paragraphs preserved. The new local axial comparison
+current and polynomial Majorana axial Ward identity strengthen
+the already complete native A09 and partial E07--E08 inputs.
+They do not close the physical supersymmetry defect or multi-current
+contact problem. All 75 milestone records, including all 225
+route-state records, are unchanged except for supporting evidence
+lists. The assessed-main pin and three source pins are updated;
+scores remain **24/26/30**. The scope review and verification are
+recorded in [scope_audit.md, section 10](scope_audit.md#10-final-upstream-synchronization-without-score-changes).
+
 ## Procedure for the next revision
 
 When an obligation is split, merged, replaced, or reweighted, append a

@@ -188,7 +188,7 @@ $$
  \qquad J_{ji}=-J_{ij},\qquad |J_{ij}|\le C .
 $$
 
-Give every oriented edge capacity $C$. Join a source to sites with $r_i>0$ by edges of capacity $r_i$ and join sites with $r_i<0$ to a sink by edges of capacity $-r_i$. A cut with $S$ on the source side has capacity equal to the total positive supply plus $C|\partial S|-\sum_{i\in S}r_i$. The cut bound above and the max-flow min-cut theorem saturate the entire supply. Subtract the opposing directed flows on each bond to obtain $J_{ij}$. The unique minimizer of the sum of squared bond currents among these feasible currents gives a gauge-invariant and translation-covariant choice because the densities have these symmetries. This construction is global in the link field. It yields an exact divergence with a uniform bond bound; locality in the gauge variables would require a further estimate.
+Give every oriented edge capacity $C$. Join a source to sites with $r_i>0$ by edges of capacity $r_i$ and join sites with $r_i<0$ to a sink by edges of capacity $-r_i$. A cut with $S$ on the source side has capacity equal to the total positive supply plus $C|\partial S|-\sum_{\substack{i\in S\\\mathrm{sites}}}r_i$. The cut bound above and the max-flow min-cut theorem saturate the entire supply. Subtract the opposing directed flows on each bond to obtain $J_{ij}$. The unique minimizer of the sum of squared bond currents among these feasible currents gives a gauge-invariant and translation-covariant choice because the densities have these symmetries. This construction is global in the link field. A second construction provides exponential insensitivity to distant links using the smooth site sampler. [Explicit current](chiral_comparison_current.md)
 
 ## 7. The probability bound on the prescribed ball
 

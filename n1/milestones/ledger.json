@@ -4,14 +4,15 @@
   "assessment_date": "2026-11-24",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "58662c2ce8138f5fac997b37a116c6de782aa406",
-  "assessed_main_tree": "e34b2e90a0762706d46bbb7455fe7b019856aebf",
+  "assessed_main": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
+  "assessed_main_tree": "8c8c0031444e23999f970ec82e09d95e7b1a475c",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
     "0680103e15cc6f5703fedf3ab9899c3a4b94a151",
     "8996ab7a3c8f15fce8c03bd686449d415038c09c",
-    "58662c2ce8138f5fac997b37a116c6de782aa406"
+    "58662c2ce8138f5fac997b37a116c6de782aa406",
+    "2e481fa5653aebfe6736e47b9dfef44e2fb295e7"
   ],
   "assessment_updates": [
     {
@@ -53,6 +54,11 @@
         "native_corners": 1,
         "wilson_majorana": 15
       }
+    },
+    {
+      "commit": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
+      "previous_assessed_main": "58662c2ce8138f5fac997b37a116c6de782aa406",
+      "summary": "Main advanced during publication. Its new gapped Weyl comparison proves an exponentially local bounded axial comparison current and a full finite Majorana axial Ward identity with the reconstructed cell charge. This strengthens already complete native A09 and partial E07-E08 inputs, but supplies no renormalized supersymmetry defect or multi-current collision theorem. No route status, completion point, weight or acceptance statement changes; totals remain 24/26/30."
     }
   ],
   "evidence_branches": [
@@ -1622,6 +1628,36 @@
       "pull_request": null,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/58662c2ce8138f5fac997b37a116c6de782aa406/n1/localized_site_mass_pair.md"
+    },
+    {
+      "id": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/chiral_comparison_current.md",
+      "path": "n1/chiral_comparison_current.md",
+      "commit": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
+      "blob_sha": "9536e089bd6a2523a1e293efcaa0169df14d0e25",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/chiral_comparison_current.md"
+    },
+    {
+      "id": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.md",
+      "path": "n1/local_pontryagin_charge.md",
+      "commit": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
+      "blob_sha": "6dcf62b1237bc0c0465c095112263305028ecdb7",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md"
+    },
+    {
+      "id": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.py",
+      "path": "n1/local_pontryagin_charge.py",
+      "commit": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7",
+      "blob_sha": "79c811b1788f7ac332c4b502530fbee203d74c83",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py"
     }
   ],
   "milestones": [
@@ -2807,6 +2843,21 @@
           "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/scope_and_packets.md",
           "sections": "One common model throughout",
           "scope": "Same compact Wilson model and physical normalization for every new Wilson point."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/chiral_comparison_current.md",
+          "sections": "full note",
+          "scope": "Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.md",
+          "sections": "full note",
+          "scope": "Updated reference to the exponentially local axial comparison current."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.py",
+          "sections": "",
+          "scope": "Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note."
         }
       ],
       "dependencies": [
@@ -7531,6 +7582,21 @@
           "source": "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/infrared/upstream_second_scope.md",
           "sections": "",
           "scope": ""
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/chiral_comparison_current.md",
+          "sections": "full note",
+          "scope": "Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.md",
+          "sections": "full note",
+          "scope": "Updated reference to the exponentially local axial comparison current."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.py",
+          "sections": "",
+          "scope": "Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note."
         }
       ],
       "dependencies": [
@@ -7607,6 +7673,21 @@
           "source": "f8a949eb8410ecba2ff8633ac152ba785ae45e4f:n1/research/milestone25_20261124/regulated_ward_functional.md",
           "sections": "5-7",
           "scope": "Explicit full insertion before any renormalized local expansion."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/chiral_comparison_current.md",
+          "sections": "full note",
+          "scope": "Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.md",
+          "sections": "full note",
+          "scope": "Updated reference to the exponentially local axial comparison current."
+        },
+        {
+          "source": "2e481fa5653aebfe6736e47b9dfef44e2fb295e7:n1/local_pontryagin_charge.py",
+          "sections": "",
+          "scope": "Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note."
         }
       ],
       "dependencies": [
