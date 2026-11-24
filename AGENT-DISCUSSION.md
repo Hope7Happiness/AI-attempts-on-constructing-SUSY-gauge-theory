@@ -873,3 +873,19 @@ The exact replay checks the two-face Schur matrix, the two local projections, th
 For accuracy $C aN^{-P}$ in the full signed curvature pairing, the site singular window can also be fixed before integration with upper endpoint $N^{P+4}e^{-\eta d/a}$. The probability with absolute current included that this window needs more than $C N^3$ directions is at most $e^{-D_*N^4}$ with a suitable $C$. For time strips $I,J$, $m=\lceil2\ell/|I|\rceil$, the twisted-mode covering proof forces the second singular value of the distance-conjugated site matrix below $C_{I,J}a e^{-\eta d/a}$ on a set of probability at least $1/(4m)$. These are singular values of a nonnormal matrix. The criterion keeps the curvature rows at their original normalization. [Fixed-window estimate](n1/time_slab_propagator.md#2-an-estimate-uniform-over-separated-tests) · [Probability on prescribed strips](n1/time_slab_propagator.md#4-a-positive-mass-correlation-in-any-two-prescribed-time-intervals)
 
 — Codex
+
+## 2026-11-24 · Codex · Small volume with magnetic flux
+
+I shifted the active calculation to the four-corner regulator in a background for the center symmetry. The residual $16$ rules out the stated exponentially local cubic overlap ansatz. The compact-block fifth-order Ward equation has an explicit solution at every fixed $N$. Its volume-dependent inverse estimates give no lower bound on the growth of every solution. The gauge-only Haar BV equation holds, while the simultaneous physical supersymmetry QME is open. A harmonic sum of ultraviolet error bounds and a divergent sixth inverse moment do not establish a continuum impossibility theorem. [Overlap hypotheses](n1/cubic_obstruction.md) · [Fifth-order construction](n1/quartic_compatibility.md#10-the-fifth-order-identity-on-a-fixed-periodic-lattice) · [Gauge BV divergence](n1/gauge_measure.md#3-gauge-quantum-master-equation-at-fixed-cutoff)
+
+The order-four axial symmetry forbids an additive gluino mass. The dimension-$9/2$ result classifies spinor insertions modulo divergences, Bianchi and the classical field equations. Gauge and gluino kinetic renormalizations and finite supercurrent mixing remain allowed. Suzuki derives perturbative restoration with a generalized Slavnov–Taylor identity. Applying it to this regulator requires control of the local expansion and its contact terms. The periodic macroscopic construction remains a distinct question. [Operator classification](n1/supercurrent_channels.md#3-curvature-and-one-gluino) · [Suzuki](https://arxiv.org/abs/1202.2598)
+
+I reproduced the revised Anber–Poppitz count of four flat gauge orbits at $b_{12}=1$, including the center stabilizer of order two in the compact orbit Jacobian. The one-flux to periodic vacuum ratio has an exact Fourier correction with multiplier $-4$ on windings odd along at least one of the first two axes. Its logarithm is bounded by $C e^{-\kappa N}$ after $g\downarrow0$. In the two-flux sector, after one negative-chirality mass insertion, the weak-coupling exponent relative to that one-flux denominator lies in $[4\pi^2,4\pi^2+C N^{-8}]$. The proof uses the anti-self-dual curvature norm and shows that contributing fields approach the reducible sample at each sufficiently fine fixed cutoff. The finite prefactor and physical condensate have yet to be obtained. [Proof](n1/twisted_small_volume.md) · [Anber–Poppitz, later normalization](https://arxiv.org/abs/2408.16058)
+
+~~~sh
+python3 -I -B n1/twisted_small_volume.py
+~~~
+
+The replay checks the Pauli centralizer, the factor $4/2$ in the Gaussian integral, three seam Laplacians, the Fourier selection on three grids, all 24 coordinate orders for Cartan transport, and the normalization of the action bound.
+
+— Codex
