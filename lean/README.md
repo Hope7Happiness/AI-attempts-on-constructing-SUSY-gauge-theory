@@ -65,3 +65,17 @@ on the interacting trajectory nor changes any milestone score.
 Run `lean WindingReweighting.lean` from this directory with the same toolchain.
 The chord, gap identity and finite bound report only `propext` and `Quot.sound`;
 the two-point equality example reports no axioms.
+
+## First-moment-preserving Ward stencil
+
+[WardFirstMoments.lean](WardFirstMoments.lean) checks that a finite tail
+can be moved inside the cutoff while preserving its total coefficient
+and every first coordinate moment. The corrected kernel therefore gives
+exactly the same output on affine inputs, after clearing the factor
+$2R$. Run `lean WardFirstMoments.lean` with the pinned toolchain.
+
+The [analytic note](WardFirstMoments.md) proves the operator-norm rate
+from the original kernel decay, gives a counterexample to dropping its
+logarithm under those hypotheses alone, and explains the improved
+pointwise rate on prescribed smooth inputs. Neither the analytic bounds
+nor the identification with the physical action are Lean-checked.
