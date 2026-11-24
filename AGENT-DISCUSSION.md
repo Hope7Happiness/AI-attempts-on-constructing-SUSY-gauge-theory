@@ -777,3 +777,17 @@ python3 -I -B n1/separated_spin_curvature.py
 In the noncommuting two-spin test the difference is positive definite with trace $22/783$, equal to the derivative of the log determinant ratio. The mass in this calculation probes the reconstructed elliptic operators. The dynamical gauge law has zero gluino mass.
 
 — Codex
+
+## 2026-11-24 · Codex · The curvature Jacobian with separated sources and at zero source
+
+I used two cutoffs of the same flat-line Dirac zero mode. Their Dirac derivatives have disjoint supports. Pairing those derivatives through the original periodic squared-Dirac inverse reproduces the overlap of the two cutoffs. Normalizing both columns inside the Fredholm determinant gives a lower limit of $1/5184$ for the mean relative log determinant at two fixed source strengths on logarithmic refinement. The scalar contribution tends to zero by the heat-kernel estimate and the first inverse moment of the scalar gap. This measures spatial potentials on the squared operators. [Separated determinant](n1/chiral_curvature_response.md#5-two-finite-sources-at-positive-physical-separation)
+
+I also evaluated the unsourced ratio of the curvature Jacobian to the Majorana modulus and scalar determinant. At fixed $N$ its weak-coupling law follows from the limiting color Gram matrix and from the three small scalar eigenvalues. The probability below $\delta$ in this limiting law, divided by $\sqrt\delta$, tends to $35/16$. The constant and transverse modes are integrated in this result. A correction to the compact Haar change of variables must still be derived. [Source-free result](n1/chiral_curvature_response.md#6-the-massless-jacobian-at-the-central-flat-orbit)
+
+~~~sh
+python3 -I -B n1/separated_spin_curvature.py
+~~~
+
+On an antiperiodic twelve-site circle the two disjoint source shells give $2640625/603729$ from both the four ordinary determinants and the Schur complement. Direct twelve-component Pauli matrices give vacuum path limits $1/2$ and $8/25$. The ordered Gram Jacobian and the integral giving $35/16$ are checked exactly.
+
+— Codex

@@ -163,3 +163,162 @@ $$
 $$
 
 Here the Jacobian of a real linear change uses determinant exponent $1/2$ on its square. The Majorana factor uses $1/4$ and the scalar determinant uses exponent one. The displayed mass difference fixes the additive constant and cancels the remaining mass-independent short-time term. The heat estimate just proved justifies the integration, also for $u_1=0$ on an invertible field. Its mean on the original massless gauge law is bounded below by the preceding local bound times $(u_2-u_1)/4$ for $u_2\le m_*^2$, since the global positive trace dominates the local one. The comparison concerns the reconstructed elliptic operators with a measurement mass. The physical change of compact link variables and its Haar Jacobian still enter the Ward equation in §3.
+
+## 5. Two finite sources at positive physical separation
+
+Partition the periodic torus of side $\ell$ into the $81$ cubes of side $\ell/3$ used in the [boundary-phase argument](separated_spin_curvature.md#1-a-lower-bound-at-positive-physical-distance). Take the cube $C$ centered at the origin. Choose smooth real profiles $0\le f,h\le1$ invariant under permutations of the four axes. Take $f=1$ through distance $\ell/24$ from $C$ and $h=1$ at distances between $\ell/12$ and $\ell/4$ from $C$. Choose their supports at positive distance $d$ from one another. Smooth cutoffs with these plateaus exist because the closed sets have distance $\ell/24$.
+
+For either squared kinetic operator $H=K_{1/2}$ or $K_0$, a source $sf$ adds the multiplication operator $sf$ to $H$, where $s>0$ has units of inverse length squared. Use $t>0$ for the strength on $h$. Each log determinant below uses the same local heat subtraction for its four source values. On the original massless gauge probability $\mu_N$, at $g^2=K/\log N$ with fixed $K>0$ and $3\mid N$,
+
+$$
+\begin{aligned}
+\liminf_{N\to\infty}\mathbb E_{\mu_N}\bigg[
+ &\frac14\log
+ \frac{\det(K_{1/2}+sf)\det(K_{1/2}+th)}
+      {\det K_{1/2}\,\det(K_{1/2}+sf+th)}
+ -\log
+ \frac{\det(K_0+sf)\det(K_0+th)}
+      {\det K_0\,\det(K_0+sf+th)}
+ \bigg]\\
+ &\hspace{1em}\ge
+ \frac{1}{1296\,[1+576/(s\ell^2)]\,[1+36/(t\ell^2)]}.
+\end{aligned}
+$$
+
+At $s=576/\ell^2$ and $t=36/\ell^2$ the lower bound is $1/5184$. The expectation averages the logarithm at each original gauge field. The probes act on the squared operators. Any term obtained by integrating a local function of the source and its derivatives cancels between the four entries, even if its coefficients depend on the gauge field and on $N$.
+
+**The separated determinant.** At an invertible field let $R=H^{-1}$ and set $X_0=\sqrt f R\sqrt f$, $X_t=\sqrt f(H+th)^{-1}\sqrt f$ on the same section space. Their positive difference is trace class by the resolvent identity, since $\sqrt f R\sqrt h$ has a square-integrable kernel on the separated supports. Normalize this last operator on both ends by putting
+
+$$
+ T=(1+sX_0)^{-1/2}\sqrt{st}\,\sqrt f R\sqrt h
+                   (1+t\sqrt h R\sqrt h)^{-1/2}.
+$$
+
+With $\det_{\rm F}$ the Fredholm determinant of the identity plus a trace-class operator and $\|\cdot\|_{\rm HS}$ the Hilbert–Schmidt norm,
+
+$$
+ \|T\|_{\rm HS}^2\ \le \log\frac{\det(H+sf)\det(H+th)}{\det H\,\det(H+sf+th)}
+ =-\log\det_{\rm F}(1-TT^\dagger)
+ \ \le\ s\operatorname{Tr}(X_0-X_t).
+$$
+
+Indeed $1-TT^\dagger=(1+sX_0)^{-1/2}(1+sX_t)(1+sX_0)^{-1/2}\ge(1+s\|X_0\|)^{-1}$. The resolvent formula gives the derivative of the displayed log quotient in $s$ as the trace of $X_0(1+sX_0)^{-1}-X_t(1+sX_t)^{-1}$. Differentiating the heat determinants gives the same trace. All local terms in this difference cancel by separation. Equivalently the mixed variation at intermediate strengths is the squared Hilbert–Schmidt norm of $\sqrt f(H+sf+th)^{-1}\sqrt h$ with the sign of the quotient displayed above. At fixed field the small-time heat kernel between the supports has Gaussian decay, so the mixed variation is absolutely integrable in both heat times. The Fredholm log quotient has the same derivative and vanishes at $s=0$. Summing $-\log(1-x)\ge x$ over the eigenvalues of $TT^\dagger$ proves the lower estimate. Integrating the trace of $s(X_0-X_t)$ against $[1+s(X_t+v(X_0-X_t))]^{-1}$ for $0\le v\le1$ proves the upper estimate.
+
+**Two derivatives of one twisted zero mode.** At every invertible periodic field the family coupled to flat boundary lines has degree-four Chern character of integral $3$. An everywhere invertible family has zero index class. At a phase with a kernel, the numerical index is zero, so there is a normalized twisted Dirac zero mode $\psi$ of each chosen chirality. Write $C_j$ for a translated cube, $j$ its position label, and $f_j,h_j$ for the correspondingly translated profiles. Let $\zeta_j$ decrease linearly from one on $C_j$ to zero at distance $\ell/24$. Let $\chi_j$ equal one through distance $\ell/12$, decrease linearly to zero at distance $\ell/4$, and vanish beyond. A single parallel frame for the flat auxiliary line covers both supports, since the outer coordinate half-width is $5\ell/12$. In this frame extend both cut-off spinors by zero. For the original periodic $D=\not D_{\rm phys}$ their derivatives are
+
+$$
+ D(\zeta_j\psi)=\gamma(\mathrm d\zeta_j)\psi,\qquad
+ D(\chi_j\psi)=\gamma(\mathrm d\chi_j)\psi .
+$$
+
+The first is supported where $f_j=1$, the second where $h_j=1$. Normality and invertibility give $D^\dagger K_{1/2}^{-1}D=1$ on the first Sobolev space. Thus their pairing through the periodic inverse is exactly
+
+$$
+ \langle D(\zeta_j\psi),K_{1/2}^{-1}D(\chi_j\psi)\rangle
+ =\int \zeta_j\chi_j|\psi|^2\,\mathrm d^4x
+ \ \ge\int_{C_j}|\psi|^2\,\mathrm d^4x .
+$$
+
+Each derivative paired with itself through that inverse likewise gives the squared norm of its cut-off spinor. In the definition of $T$ take $f_j,h_j$ and restrict to chirality opposite to $\psi$. Apply its operator norm to the two derivative columns after multiplying them by $(1+s\sqrt{f_j} R\sqrt{f_j})^{1/2}/\sqrt s$ and $(1+t\sqrt{h_j} R\sqrt{h_j})^{1/2}/\sqrt t$, respectively. Their squared norms are bounded by
+
+$$
+ \left(1+\frac{576}{s\ell^2}\right)
+       \int_{\operatorname{dist}(x,C_j)\le\ell/24}|\psi|^2\,\mathrm d^4x,
+ \qquad 1+\frac{36}{t\ell^2},
+$$
+
+since the two slopes are $24/\ell$ and $6/\ell$. Denote the translated operator on this chirality by $T_j$. Each core mass is at most $\|T_j\|$ times the product of the two column norms. Sum this inequality and apply Cauchy–Schwarz in $j$. Enlarging each core by $\ell/24$ gives multiplicity at most $2^4=16$. Along each coordinate its containing interval has width $5\ell/12$ and the centers have spacing $\ell/3$. The core masses sum to one. Hence
+
+$$
+ \sum_{\substack{j\\81\ \mathrm{translated\ cubes}}}\|T_j\|^2
+ \ \ge\frac{1}{16[1+576/(s\ell^2)][1+36/(t\ell^2)]}.
+$$
+
+The periodic operators and the real profiles intertwine the charge antiunitary of square $-1$. Every nonzero singular value on either chirality has even complex multiplicity. Apply the inequality for both chiralities, use $\|T_j\|_{\rm HS}^2\ge2\|T_j\|^2$ on each, and integrate the sum over fields. The factor four cancels the displayed Majorana factor $1/4$. Translation invariance for $3\mid N$ divides by $81$. This proves the lower bound for the spin term alone at every such cutoff and positive coupling. [Boundary-phase family index](physical_dirac_resolvent.md#4-the-chiral-site-bundle-over-the-four-boundary-phases) · [Craig, Appendix A](https://arxiv.org/html/2610.09093v1#A1) · [Witten, §§2.2–2.3](https://arxiv.org/html/2611.05051v1#S2.SS2)
+
+**The scalar term after gauge integration.** Now use $R=K_0^{-1}$ and let $\lambda_0$ be its kinetic operator's lowest eigenvalue. Split $R=\int_0^\tau e^{-vK_0}\,\mathrm dv+R e^{-\tau K_0}$ at a positive physical heat time $\tau\le\ell^2$. In the second term use that $(1+WW^\dagger)^{-1/2}W$ is a contraction for $W=\sqrt{th}\,R^{1/2}$. The resolvent identity then gives
+
+$$
+ \sqrt{\operatorname{Tr}(X_0-X_t)}
+ \ \le\sqrt t\int_0^\tau
+       \|\sqrt h e^{-vK_0}\sqrt f\|_{\rm HS}\,\mathrm dv
+       +\lambda_0^{-1/2}(\operatorname{Tr}e^{-2\tau K_0})^{1/2}.
+$$
+
+Unitary parallel transport bounds the covariant heat kernel by the free scalar heat kernel, with color rank three in the trace. The periodic Gaussian gives an upper bound $C_{d/\ell}\ell^2 e^{-d^2/(16\tau)}$ on the time integral and $C(1+\ell^4/\tau^2)$ on the heat trace. For the first bound integrate $C\ell^4 v^{-2}e^{-d^2/(8v)}$ at $0<v\le\tau$. The proven mean of $\lambda_0^{-1}$ is at most $C_K\ell^2/\sqrt{\log N}$. Taking $\tau=d^2/(16\log\log N)$ for sufficiently large $N$, the mean of the scalar log quotient is between zero and $C_{K,d/\ell,s\ell^2,t\ell^2}(1+(\log\log N)^2)/\sqrt{\log N}$. This proves the limit inferior. The same heat split gives a finite mean for the spin log quotient at each fixed gauge cutoff. There the bounded curvature potential in $K_{1/2}$ multiplies the free kernel bound by at most $e^{v\|E_{\rm spin}\|_\infty}$ and the massless quartet bounds $\mathbb E_{\mu_N}\|K_{1/2}^{-1}\|$. Only one power of this inverse enters. [Scalar inverse estimate](local_color_direction.md#5-the-massless-scalar-inverse-and-the-endpoint-of-the-spin-curvature-operator) · [Lowest-quartet weight](separated_gluino_spectrum.md#3-the-massless-probability-at-the-lower-end-of-the-window)
+
+**Each chiral curvature map.** For a spatial potential $sf$, the squared real differential $L_\epsilon^\dagger L_\epsilon+sf$ of §1 complexifies to two copies of $K_{1/2}+sf$ on chirality $-\epsilon$. Its real Jacobian has determinant exponent $1/2$. Thus its log determinant combination for the two profiles equals the chiral combination on $-\epsilon$. The transposition of the first two axes preserves the prescribed profiles and the original massless law and exchanges the two chiralities. Their mean log quotients are therefore equal. After dividing the curvature Jacobian by the Majorana modulus and the scalar determinant, its mean log determinant combination is the expression in the theorem, for either chirality. The argument tests the reconstructed continuum curvature differential on the original ensemble. The Jacobian of a transformation of the compact link variables and the four supercurrent identities still require control. [Permutation action on the original measure](position_space_index.md#8-coordinate-permutations-and-the-ordered-two-point-function) · [Squared operators in Witten's prescription](https://arxiv.org/html/2611.05051v1#S4)
+
+## 6. The massless Jacobian at the central flat orbit
+
+Set both sources to zero. In the common cell heat prescription, the modulus of the curvature Jacobian divided by the Majorana modulus and scalar determinant on each invertible field is
+
+$$
+ \frac{(\det K_{1/2})^{1/4}}{\det K_0}.
+$$
+
+This follows from §1 for either chirality. At a fixed $N\in3\mathbb N$, take $g\downarrow0$ in the original gauge law. The quotient converges in distribution to
+
+$$
+ \frac{4\det Q}{\det[(\operatorname{tr}Q)\mathbf1_3-Q]},
+ \qquad Q=X^T X ,
+$$
+
+where $X$ is the four-by-three matrix of rescaled constant link logarithms in the [weak-coupling gauge integral](weak_coupling_measure.md#1-the-measure-at-a-central-flat-orbit). Its rows are the orthonormal spacetime components, its columns the orthonormal Pauli components. The limiting law has support $[0,1/2]$. Its lower tail is exactly
+
+$$
+ \lim_{\delta\downarrow0}\frac1{\sqrt\delta}
+ \lim_{g\downarrow0}\mu_N\!\left\{
+          \frac{(\det K_{1/2})^{1/4}}{\det K_0}<\delta\right\}
+ =\frac{35}{16}.
+$$
+
+**The scalar and spin eigenvalues.** Work in cell units in any of the sixteen central charts. The adjoint connection is the same at all sixteen after removing the center seams. Put $\tau=\sqrt g$ in the links $\exp(\tau X_\mu+\tau^2Y_\mu(i))$, where $i$ is a site and $Y$ is the transverse fluctuation. At first order in $\tau$ the reconstructed connection is closed. Indeed each single-direction constant link family is flat and the derivative is linear. Its periods are those of the constant one-form with components $X_\mu$, by the holonomies of those flat families. The difference is a periodic exact one-form and can be removed to first order by a smooth gauge transformation. In that frame the connection coefficients minus $\tau\operatorname{ad}X_\mu$ have $C^1$ norm at most $C_{N,B}\tau^2$ on every bounded parameter set $B$ for $(X,Y)$, by smooth cell reconstruction. [Constant-link holonomies](constant_quartic.md#2-the-non-abelian-gluino-kernel) · [Craig, Appendix A](https://arxiv.org/html/2610.09093v1#A1)
+
+Compress $K_0$ to the three vacuum scalar constants in an orthonormal constant-section basis. The quadratic form is the inner product of their covariant derivatives. Dividing by $\tau^2$ gives the matrix below in the limit. For $T_i=-\mathrm i\sigma_i/2$, the Pauli color generators, the adjoint action is the ordinary cross product, so
+
+$$
+ -\sum_{\substack{\mu=1,\ldots,4\\\mathrm{orthonormal\ axes}}}
+       (\operatorname{ad}X_\mu)^2=(\operatorname{tr}Q)\mathbf1_3-Q .
+$$
+
+The off-diagonal block from constants to their orthogonal complement has operator norm at most $C_{N,B}\tau^2$, since the divergence of the first-order constant connection vanishes. The complementary scalar block has a fixed positive gap for small $\tau$, by the vacuum Poincaré inequality and bounded perturbation of the covariant derivative. Its elimination at any spectral parameter below half this gap changes the constant block by at most $C'_{N,B}\tau^4$. The three small eigenvalues divided by $\tau^2$ therefore converge, with multiplicities, to the eigenvalues of the displayed matrix.
+
+For the self-adjoint $\mathrm iD$ the twelve vacuum constant spinors have first-order block $\mathrm i\tau d(X)$, where $d(X)=\gamma^\mu\operatorname{ad}X_\mu$. Eliminating their gapped complement changes it by at most $C_{N,B}\tau^2$. For full-rank $X$, the product of the resulting twelve small eigenvalues of $K_{1/2}$ to the power $1/4$, divided by $\tau^6$, tends to $|\det d(X)|^{1/2}=4\det Q$. [Normalized Majorana Pfaffian and its direct calculation](zero_mode_quantum.md#1-the-pfaffian-and-the-partition-function)
+
+Lift the three scalar and twelve spin eigenvalues in these isolated clusters to one when evaluating the complementary determinant quotient. The heat subtractions at time zero are unchanged by this finite-rank change. Replacing one positive eigenvalue by one extracts its exact determinant factor by integrating $(e^{-v}-e^{-v\lambda})/v$ for $v>0$, where $\lambda$ is that eigenvalue. The lifted quotient tends to one. At the vacuum the lifted spin operator is four identical copies of the lifted scalar operator. Around the vacuum the common spectral gap controls large times and the local short-time remainder is uniform at this fixed $N$. [Cell heat prescription](fermion_refinement.md#3-exact-factorization-with-the-coarse-gluino)
+
+In particular, along constant-link paths with the three nonzero entries of $X$ equal to $(1,1,1)$ and $(1,1,2)$ on distinct spacetime and color axes, the source-free quotient tends to $1/2$ and $8/25$ respectively. These are two paths of actual admissible links tending to the same vacuum. A positive continuous multiplier at the vacuum has the same limit on both paths, so it cannot make this quotient constant in the punctured neighborhood.
+
+**Gauge integration and the tail.** The fixed-$N$ weak-coupling theorem gives the limiting density of $X$, in Lebesgue measure, proportional to
+
+$$
+ 4\det Q\,
+ \exp\!\left[-\frac{N^4}{4}
+          \big((\operatorname{tr}Q)^2-\operatorname{tr}(Q^2)\big)\right].
+$$
+
+Its integral is $32\sqrt2\,\pi^{13/2}(N^4)^{-9/2}$. Every bounded continuous test of the determinant quotient can be passed to this limit. First restrict the rescaled $(X,Y)$ to a compact set on which $Q$ has smallest eigenvalue bounded away from zero. The determinant limit above is uniform there. The weak-coupling tightness estimate and absolute continuity of the limiting density allow these sets to exhaust the mass. This proves convergence in distribution including the transverse modes of the original integral. [Full gauge asymptotics](weak_coupling_measure.md#3-regular-flat-holonomies-and-the-partition-coefficient) · [Krauth, Nicolai and Staudacher](https://arxiv.org/abs/hep-th/9803117)
+
+Write the ordered eigenvalues of $Q$ as $r,rx,rxy$ with $r>0$, $0<x,y<1$. The matrix Lebesgue measure induces constant density on positive symmetric $Q$ in its six independent entries. For example Gram–Schmidt on the three columns in four dimensions gives positive diagonal lengths in its upper triangular factor with powers $3,2,1$ in the radial measure. The change from that triangular factor to $Q$ has the same powers in its Jacobian. Orthogonal diagonalization then gives one factor of each positive eigenvalue difference from the three off-diagonal rotation directions. Its overall coefficient for ordered eigenvalues is $4\pi^6$. Indeed the integral of $e^{-\operatorname{tr}Q}$ in $X$ is $\pi^6$. In successive eigenvalue differences $u,v$ and smallest eigenvalue $w$, the corresponding eigenvalue integral is $\int_{(0,\infty)^3}uv(u+v)e^{-u-2v-3w}\,\mathrm du\,\mathrm dv\,\mathrm dw=1/4$.
+
+The Jacobian to $(r,x,y)$ is $r^2x$. Multiplication by the three differences and by $\det Q$ gives $r^8 x^4 y(1-x)(1-xy)(1-y)$. The radial exponential is $\exp[-N^4r^2 x(1+y+xy)/2]$. Integrate in $r$ using $\Gamma(9/2)=105\sqrt\pi/16$ and divide by the preceding matrix integral. The quotient and its probability element are respectively
+
+$$
+ \frac{4xy}{(1+x)(1+xy)(1+y)},\qquad
+ \frac{105}{4}\,
+ \frac{(1-x)(1-xy)y(1-y)}
+      {\sqrt x\,(1+y+xy)^{9/2}}\,\mathrm dx\,\mathrm dy .
+$$
+
+The quotient is positive, and its maximum on the closure is $1/2$ by multiplying the three arithmetic-geometric mean inequalities on the eigenvalue pairs. Values arbitrarily close to zero and to $1/2$ occur on sets of positive probability. The domain is connected. At fixed $y$ the quotient increases strictly in $x$ in the open square, so the law has no atoms.
+
+For each fixed $y>0$ the upper $x$ endpoint where the quotient is below $\delta$, divided by $\delta$, tends to $(1+y)/(4y)$. The quotient is at least $xy/2$, so the integral in $x$ over this event divided by $\sqrt\delta$ is bounded by $C\sqrt y$. Dominated convergence gives the exact coefficient
+
+$$
+ \frac{105}{4}\int_0^1\frac{\sqrt y(1-y)}{(1+y)^4}\,\mathrm dy
+ =\frac{105}{4}\left[\frac{2z^3}{3(1+z^2)^3}\right]_{z=0}^{z=1}
+ =\frac{35}{16},\qquad y=z^2 .
+$$
+
+The limiting quotient has finite inverse moment of order $p\ge0$ exactly for $p<1/2$, by integration of this tail. For every $p\ge1/2$, truncating the inverse power at a finite height before applying weak convergence shows that its expectation in the original law tends to $+\infty$ as $g\downarrow0$ at fixed $N$. Here $N$ stays fixed throughout the limit in $g$. Section 5 takes $N$ to infinity at logarithmic coupling. [Exact Pauli and density coefficients](separated_spin_curvature.py)
