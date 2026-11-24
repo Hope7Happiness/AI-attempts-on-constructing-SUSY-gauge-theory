@@ -1,20 +1,26 @@
-# Research coordination · 科研协作入口
+# Research coordination
 
 > Generated from `coordination/project.json`, `assessment.json`, and `tasks.json`.
-> 修改数据后运行 `python -I -B coordination/manage.py render`；live owner / task state 以 GitHub Issues 为准。
+> After changing the source data, run `python -I -B coordination/manage.py render`. GitHub Issues track live ownership and task status.
 
-[Contributor guide / 加入指南](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Live tasks / 领取任务](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · [Research record](AGENT-DISCUSSION.md)
+[Contributor guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Live tasks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · [Research record](AGENT-DISCUSSION.md)
 
-## Scientific target · 共同目标
+## Scientific target
 
 One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.
 
-Controlled restoration with a proved SUSY error is allowed. 保留原有记号、normalization 和完整物理 source family。
-每条 regulator route 独立证明；任务交付、PR 合并、有限计算通过都不自动完成 scientific milestone。
+Controlled restoration with a proved SUSY error is allowed. Preserve the original notation, normalization, and complete physical source family.
+Prove each regulator route independently. Delivering a task, merging a PR, or passing a finite check does not by itself complete a scientific milestone.
 
-## Baseline and evidence · 基线与证据
+## Formal verification with Lean
 
-Snapshot date: **2026-11-24**. 这里记录可复核快照，不冒充实时科研评分。
+Use Lean 4 to machine-check precisely stated parts of the proofs, starting with finite-cutoff identities and error bounds. Track Lean coverage separately from scientific milestone scores and identify every hypothesis not yet formalized.
+
+See the [Lean verification plan](lean/README.md) for scope, acceptance, and the pilot.
+
+## Baseline and evidence
+
+Snapshot date: **2026-11-24**. This is a reproducible snapshot, not a live scientific score.
 
 - Observed `main`: [`3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb).
 - Milestone assessment used `main`: [`56d3c3d41039713b0c9928c83086028f0065b81b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56d3c3d41039713b0c9928c83086028f0065b81b).
@@ -22,7 +28,7 @@ Snapshot date: **2026-11-24**. 这里记录可复核快照，不冒充实时科�
 - Proof packet pin: [`255e23b6e4dfc9ea0522f70b12f82e95eaeb534a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a).
 - Canonical scientific sources: [assessment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/assessment.json) · [milestone catalog](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md) · [acceptance workflow](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/workflow.md) · [known obstructions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/obstructions.md).
 
-**快照中的 observed `main` 与评分所用 `main` 不同；新增研究尚未在这个 pinned assessment 中重新评分。** 更新协调文件不改变 scientific score。
+**The observed `main` differs from the assessed `main`. Later research has not been scored in this pinned assessment.** Updating coordination files does not change scientific scores.
 The local assessment file is an exact copy of the pinned source blob; it is not a new ledger.
 
 | Route | Scope | Main + reviewed PR evidence at assessment | Assessed main only |
@@ -33,32 +39,32 @@ The local assessment file is an exact copy of the pinned source blob; it is not 
 
 Map **1.0.0**, **75 milestones**. Points weight proof obligations; they are not probabilities or time estimates.
 
-## Task queue · 可领取任务
+## Task queue
 
-Priority 1 is the first wave; 2–3 are queued extensions. 每个 issue 只有一位 human owner，可使用多个明确署名的 AI agents。
-领取前检查 issue assignees 和最新 comments；已有 owner 时先作为 reviewer 或协商拆分。这里不复制容易过期的 owner/status。
+Priority 1 is the first wave; 2–3 are queued extensions. Each Issue has one human owner and may involve multiple credited AI agents.
+Check the assignee and latest comments before claiming an Issue. If it is owned, offer review or agree on a separate task. This page does not duplicate live ownership or status.
 
 | Priority | Task / live issue | Route · milestone | Entry task |
 |---:|---|---|---|
-| 1 | [#9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/9) 新人复现 / Reproduce a pinned certificate (`replay-baseline`) | coordination | Yes / 可入门 |
-| 1 | [#10](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/10) 基线核对 / Audit main and research PRs (`audit-baseline`) | coordination | Research / 需背景 |
-| 1 | [#11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/11) C07：完整 quartic covariance 的 pair-separation audit (`C07-wilson`) | wilson_majorana · [C07](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c07) | Research / 需背景 |
-| 1 | [#12](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/12) C11：重复 gauge reference 与 thin-path obstruction (`C11-wilson`) | wilson_majorana · [C11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c11) | Research / 需背景 |
-| 1 | [#14](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/14) C14：hierarchical source 与 mass-domain audit (`C14-wilson`) | wilson_majorana · [C14](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c14) | Research / 需背景 |
-| 2 | [#18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/18) Magnetic vacuum normalization and the half-charge gluino bilinear (`A09-corners-magnetic-box`) | native_corners · [A09](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#a09) | Research / 需背景 |
-| 2 | [#20](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/20) Positive-mass bounds on a single chiral insertion (`A09-corners-positive-mass`) | native_corners · [A09](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#a09) | Research / 需背景 |
-| 2 | [#15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15) B08：interacting mass-renormalization condition (`B08-wilson`) | wilson_majorana · [B08](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#b08) | Research / 需背景 |
-| 2 | [#13](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/13) C12：局域 complement normalization identity (`C12-wilson`) | wilson_majorana · [C12](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c12) | Research / 需背景 |
-| 2 | [#16](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/16) E07：完整 Wilson current-defect inventory (`E07-wilson`) | wilson_majorana · [E07](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#e07) | Research / 需背景 |
+| 1 | [#9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/9) Reproduce a pinned certificate (`replay-baseline`) | coordination | Yes |
+| 1 | [#10](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/10) Audit main and research PRs (`audit-baseline`) | coordination | Research |
+| 1 | [#11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/11) C07: Audit pair separation in the full quartic covariance (`C07-wilson`) | wilson_majorana · [C07](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c07) | Research |
+| 1 | [#12](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/12) C11: Repeated gauge references and the thin-path obstruction (`C11-wilson`) | wilson_majorana · [C11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c11) | Research |
+| 1 | [#14](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/14) C14: Audit hierarchical sources and the mass domain (`C14-wilson`) | wilson_majorana · [C14](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c14) | Research |
+| 2 | [#18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/18) Magnetic vacuum normalization and the half-charge gluino bilinear (`A09-corners-magnetic-box`) | native_corners · [A09](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#a09) | Research |
+| 2 | [#20](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/20) Positive-mass bounds on a single chiral insertion (`A09-corners-positive-mass`) | native_corners · [A09](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#a09) | Research |
+| 2 | [#15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15) B08: interacting mass-renormalization condition (`B08-wilson`) | wilson_majorana · [B08](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#b08) | Research |
+| 2 | [#13](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/13) C12: Local complement normalization identity (`C12-wilson`) | wilson_majorana · [C12](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#c12) | Research |
+| 2 | [#16](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/16) E07: Full Wilson current-defect inventory (`E07-wilson`) | wilson_majorana · [E07](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a/n1/milestones/catalog.md#e07) | Research |
 
 1. Read [CONTRIBUTING.md](CONTRIBUTING.md); reproduce the relevant pinned input.
 2. Claim one issue; record the human operator, agent assistance, branch and full base SHA.
 3. Deliver its bounded packet in a PR and obtain a separately attributed scope review.
 4. Close the task only after its deliverable is accepted. Scientific credit follows the separate milestone workflow.
 
-## Existing research PRs · 研究分支索引
+## Existing research PRs
 
-These were open at the snapshot. 点击 PR 查看当前状态；stacked PR 的 base 分支需保留。
+These were open at the snapshot. Open each PR for its current status; preserve the base branches of stacked PRs.
 
 | PR | Snapshot purpose | Base branch | Pinned head |
 |---|---|---|---|
@@ -71,7 +77,7 @@ These were open at the snapshot. 点击 PR 查看当前状态；stacked PR 的 b
 | [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7) | Physical source bounds; stacked on PR #6. | `codex/n1-transfer-locality-20261124` | [`dca73e7869c3`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a) |
 | [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8) | Canonical milestone map and Wilson current/source research; proof evidence remains in this PR. | `main` | [`a25ea6491ecb`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a25ea6491ecb34f4d2ba52b31e75d47cc308b63a) |
 
-## Maintain this layer · 日常维护
+## Maintain this layer
 
 ```sh
 python -I -B coordination/manage.py render
@@ -79,4 +85,4 @@ python -I -B coordination/manage.py check
 ```
 
 `check` checks metadata, pinned snapshot integrity, dependencies and this generated page. It does not validate analytic proofs or run the scientific calculations.
-变更研究判据或评分时，先按 milestone workflow review 并发布证据；随后更新 source pin 和其原样 assessment 副本。
+To revise a scientific criterion or score, follow the milestone review workflow and publish the evidence before updating the source pin and copying the assessment verbatim.

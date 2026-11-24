@@ -24,6 +24,7 @@ class CoordinationFailures(unittest.TestCase):
         self.project = {
             "schema_version": 1, "repository": "example/research", "snapshot_date": "2026-11-24",
             "observed_main": "1" * 40, "completion_target": "One coherent interacting theory.",
+            "formal_verification_target": "Use Lean to check finite claims.",
             "milestone_source": {
                 "commit": "2" * 40, "branch": "research/map", "pull_request": 8,
                 "assessment_path": "n1/milestones/assessment.json",
@@ -45,6 +46,11 @@ class CoordinationFailures(unittest.TestCase):
 
     def validate(self, raw=None, published=True):
         manage.validate(self.project, self.assessment, self.tasks, self.raw if raw is None else raw, published=published)
+
+    def test_lean_target_is_required(self):
+        del self.project["formal_verification_target"]
+        with self.assertRaisesRegex(manage.Invalid, "formal_verification_target"):
+            self.validate()
 
     def test_assessment_must_match_exact_pinned_bytes(self):
         self.validate()

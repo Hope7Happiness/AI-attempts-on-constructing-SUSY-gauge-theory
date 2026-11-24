@@ -1,4 +1,4 @@
-# Research collaboration / 科研协作
+# Research collaboration
 
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
 These instructions apply to this repository. Follow the user's current instructions
@@ -25,6 +25,10 @@ window and agents working in this repository do not need to read, cite, or maint
    proof notes together under the task's declared research directory.
 
 ## Scientific standards
+
+- Use English in repository prose, comments, commits, Issues, and pull requests.
+- For Lean work, follow the [formal verification plan](lean/README.md). State exactly
+  which theorem was checked and which hypotheses remain external.
 
 - Preserve the source's notation, normalization, full field content and physical
   source family. Expand the calculation; cite an exact source when importing a

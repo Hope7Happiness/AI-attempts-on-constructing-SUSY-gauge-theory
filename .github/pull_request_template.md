@@ -1,8 +1,8 @@
-## Problem and result / 问题与结果
+## Problem and result
 
 What was missing, what changed, and the exact resulting claim.
 
-## Coordination / 协调记录
+## Coordination
 
 - Linked task Issue:
 - Task ID and route:
@@ -11,7 +11,7 @@ What was missing, what changed, and the exact resulting claim.
 - Human author/operator and AI contribution:
 - Independent reviewer and review type (human / AI):
 
-## Scientific scope / 科研边界
+## Scientific scope
 
 - Actual regulator, source family, boundary conditions and mass domain:
 - Inherited notation and normalization:
@@ -21,13 +21,13 @@ What was missing, what changed, and the exact resulting claim.
 - Milestone status change requested? If yes, link the full criterion and review.
   Task completion alone grants no scientific credit.
 
-## Evidence and validation / 证据与验证
+## Evidence and validation
 
 Commands actually run, input revision, environment, result and logs.
 Distinguish finite checks from written analytic proofs and uniformity estimates.
 For coordination-only changes, state that no scientific claim was changed.
 
-## Integration and handoff / 合并与交接
+## Integration and handoff
 
 Changed file scope, stacked PR dependencies, conflicts resolved, and next action.
 Link the separate review and any obstruction or counterexample retained.

@@ -3,7 +3,7 @@
   "tasks": [
     {
       "id": "replay-baseline",
-      "title": "新人复现 / Reproduce a pinned certificate",
+      "title": "Reproduce a pinned certificate",
       "milestone": null,
       "route": "coordination",
       "priority": 1,
@@ -48,7 +48,7 @@
     },
     {
       "id": "audit-baseline",
-      "title": "基线核对 / Audit main and research PRs",
+      "title": "Audit main and research PRs",
       "milestone": null,
       "route": "coordination",
       "priority": 1,
@@ -93,7 +93,7 @@
     },
     {
       "id": "C07-wilson",
-      "title": "C07：完整 quartic covariance 的 pair-separation audit",
+      "title": "C07: Audit pair separation in the full quartic covariance",
       "milestone": "C07",
       "route": "wilson_majorana",
       "priority": 1,
@@ -144,7 +144,7 @@
     },
     {
       "id": "C11-wilson",
-      "title": "C11：重复 gauge reference 与 thin-path obstruction",
+      "title": "C11: Repeated gauge references and the thin-path obstruction",
       "milestone": "C11",
       "route": "wilson_majorana",
       "priority": 1,
@@ -199,7 +199,7 @@
     },
     {
       "id": "C12-wilson",
-      "title": "C12：局域 complement normalization identity",
+      "title": "C12: Local complement normalization identity",
       "milestone": "C12",
       "route": "wilson_majorana",
       "priority": 2,
@@ -246,7 +246,7 @@
     },
     {
       "id": "C14-wilson",
-      "title": "C14：hierarchical source 与 mass-domain audit",
+      "title": "C14: Audit hierarchical sources and the mass domain",
       "milestone": "C14",
       "route": "wilson_majorana",
       "priority": 1,
@@ -301,7 +301,7 @@
     },
     {
       "id": "B08-wilson",
-      "title": "B08：interacting mass-renormalization condition",
+      "title": "B08: interacting mass-renormalization condition",
       "milestone": "B08",
       "route": "wilson_majorana",
       "priority": 2,
@@ -352,7 +352,7 @@
     },
     {
       "id": "E07-wilson",
-      "title": "E07：完整 Wilson current-defect inventory",
+      "title": "E07: Full Wilson current-defect inventory",
       "milestone": "E07",
       "route": "wilson_majorana",
       "priority": 2,

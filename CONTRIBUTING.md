@@ -1,10 +1,12 @@
-# Join the research / 加入科研协作
+# Join the research
 
 Start at **[COORDINATION.md](COORDINATION.md)**. It is the shared entry point for
 people and AI agents. We are developing one interacting untwisted four-dimensional
 N=1 SU(2) theory. The three regulator routes retain separate evidence and scores.
+Use English for all contributions. See the [Lean verification plan](lean/README.md)
+for the machine-checked proof track.
 
-## 1. Your first session / 第一次加入
+## 1. Your first session
 
 After accepting the repository invitation, clone it and open the hub:
 
@@ -29,7 +31,7 @@ choose one that matches your expertise. Running all of `verify.py` is useful
 when assessing a complete scientific revision; a focused replay can be your
 first contribution. Record failures as well as successes.
 
-## 2. Claim a task / 领取任务
+## 2. Claim a task
 
 **GitHub Issues are the live ownership record.** JSON and the hub keep the task
 specifications and links; they do not mirror assignees or live progress.
@@ -56,7 +58,7 @@ known, the initial task queue remains unassigned.
 These are starting suggestions, not assignments or a permanent division of
 scientific authority. Rebalance as the first missing estimate becomes clearer.
 
-## 3. Branches and pinned inputs / 分支与证据
+## 3. Branches and pinned inputs
 
 The hub records **observed main** separately from **assessed main**.
 The historical score does not silently become an assessment of later commits.
@@ -88,7 +90,7 @@ Put new results in the packet's declared directory. Shared proof changes,
 `README.md`, the milestone ledger and `verify.py` need an explicit integration
 step, so simultaneous tasks do not overwrite one another.
 
-## 4. Lightweight state and handoff / 状态与交接
+## 4. Lightweight state and handoff
 
 | Live state | Where to see it |
 |---|---|
@@ -104,7 +106,7 @@ SHA; evidence and commands; unresolved estimate; next step/reviewer**.
 Release ownership explicitly when abandoning a task. A closed Issue can record
 a proved obstruction; it need not report a successful theorem.
 
-## 5. Review and scientific credit / 审核与科研进度
+## 5. Review and scientific credit
 
 A research PR names the exact route, unchanged milestone criterion, input pin,
 full claim, assumptions, finite checks, analytic uniformities, known
@@ -120,7 +122,7 @@ and reproduction alone receive no construction points.
 Preserve explicit author and reviewer attribution. Do not describe one model's
 self-check as independent review or an AI review as external human refereeing.
 
-## 6. Maintain one coordination layer / 维护统一入口
+## 6. Maintain one coordination layer
 
 - `coordination/project.json`: repository, fixed evidence pins, routes and a dated
   inventory of open research PRs.

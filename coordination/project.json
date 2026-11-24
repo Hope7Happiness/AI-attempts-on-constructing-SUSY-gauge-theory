@@ -95,6 +95,6 @@
       "base_ref": "main",
       "role": "Canonical milestone map and Wilson current/source research; proof evidence remains in this PR."
     }
-  ]
+  ],
+  "formal_verification_target": "Use Lean 4 to machine-check precisely stated parts of the proofs, starting with finite-cutoff identities and error bounds. Track Lean coverage separately from scientific milestone scores and identify every hypothesis not yet formalized."
 }
-

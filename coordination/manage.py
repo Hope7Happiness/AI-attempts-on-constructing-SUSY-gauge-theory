@@ -69,7 +69,7 @@ def git_blob_sha(data):
 
 def validate(project, assessment, task_document, assessment_bytes, published=False):
     fields(project, ("schema_version", "repository", "snapshot_date", "observed_main",
-                     "completion_target", "milestone_source", "routes", "pull_requests"), "project")
+                     "completion_target", "formal_verification_target", "milestone_source", "routes", "pull_requests"), "project")
     require(project["schema_version"] == 1, "project: unsupported schema_version")
     require(re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", project["repository"]), "project.repository: expected owner/repository")
     try:
@@ -78,6 +78,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         raise Invalid("project.snapshot_date: expected YYYY-MM-DD")
     sha(project["observed_main"], "project.observed_main")
     string(project["completion_target"], "project.completion_target")
+    string(project["formal_verification_target"], "project.formal_verification_target")
 
     source = project["milestone_source"]
     fields(source, ("commit", "branch", "pull_request", "assessment_path", "assessment_blob",
@@ -213,21 +214,24 @@ def render(project, assessment, task_document):
     source = project["milestone_source"]
     catalog = url + "/blob/" + source["commit"] + "/n1/milestones/catalog.md"
     baseline_note = (
-        "**快照中的 observed `main` 与评分所用 `main` 不同；新增研究尚未在这个 pinned assessment 中重新评分。**"
+        "**The observed `main` differs from the assessed `main`. Later research has not been scored in this pinned assessment.**"
         if project["observed_main"] != source["assessed_main"] else
-        "**快照中的 observed `main` 与评分所用 `main` 一致。** 这不表示当前远程分支仍停留在该版本。"
+        "**The observed and assessed `main` agree in this snapshot.** The remote branch may have moved since then."
     )
     lines = [
-        "# Research coordination · 科研协作入口", "",
+        "# Research coordination", "",
         "> Generated from `coordination/project.json`, `assessment.json`, and `tasks.json`.",
-        "> 修改数据后运行 `python -I -B coordination/manage.py render`；live owner / task state 以 GitHub Issues 为准。", "",
-        "[Contributor guide / 加入指南](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · "
-        "[Live tasks / 领取任务](" + url + "/issues) · [Research record](AGENT-DISCUSSION.md)", "",
-        "## Scientific target · 共同目标", "", project["completion_target"], "",
-        "Controlled restoration with a proved SUSY error is allowed. 保留原有记号、normalization 和完整物理 source family。",
-        "每条 regulator route 独立证明；任务交付、PR 合并、有限计算通过都不自动完成 scientific milestone。", "",
-        "## Baseline and evidence · 基线与证据", "",
-        "Snapshot date: **" + project["snapshot_date"] + "**. 这里记录可复核快照，不冒充实时科研评分。", "",
+        "> After changing the source data, run `python -I -B coordination/manage.py render`. GitHub Issues track live ownership and task status.", "",
+        "[Contributor guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · "
+        "[Live tasks](" + url + "/issues) · [Research record](AGENT-DISCUSSION.md)", "",
+        "## Scientific target", "", project["completion_target"], "",
+        "Controlled restoration with a proved SUSY error is allowed. Preserve the original notation, normalization, and complete physical source family.",
+        "Prove each regulator route independently. Delivering a task, merging a PR, or passing a finite check does not by itself complete a scientific milestone.", "",
+        "## Formal verification with Lean", "",
+        project["formal_verification_target"], "",
+        "See the [Lean verification plan](lean/README.md) for scope, acceptance, and the pilot.", "",
+        "## Baseline and evidence", "",
+        "Snapshot date: **" + project["snapshot_date"] + "**. This is a reproducible snapshot, not a live scientific score.", "",
         "- Observed `main`: [`" + project["observed_main"] + "`](" + url + "/commit/" + project["observed_main"] + ").",
         "- Milestone assessment used `main`: [`" + source["assessed_main"] + "`](" + url + "/commit/" + source["assessed_main"] + ").",
         "- Milestone ledger: [PR #" + str(source["pull_request"]) + "](" + url + "/pull/" + str(source["pull_request"]) + "), pin [`" + source["commit"] + "`](" + url + "/commit/" + source["commit"] + ").",
@@ -235,7 +239,7 @@ def render(project, assessment, task_document):
         "- Canonical scientific sources: " + file_link(project, source["assessment_path"], source["commit"], "assessment")
         + " · [milestone catalog](" + catalog + ") · " + file_link(project, "n1/milestones/workflow.md", source["commit"], "acceptance workflow")
         + " · " + file_link(project, "n1/milestones/obstructions.md", source["commit"], "known obstructions") + ".", "",
-        baseline_note + " 更新协调文件不改变 scientific score。",
+        baseline_note + " Updating coordination files does not change scientific scores.",
         "The local assessment file is an exact copy of the pinned source blob; it is not a new ledger.", "",
         "| Route | Scope | Main + reviewed PR evidence at assessment | Assessed main only |",
         "|---|---|---:|---:|",
@@ -246,9 +250,9 @@ def render(project, assessment, task_document):
             assessment["total_points"], assessment["main_only_route_scores"][route["id"]], assessment["total_points"]))
     lines += ["", "Map **{}**, **{} milestones**. Points weight proof obligations; they are not probabilities or time estimates.".format(
         assessment["map_version"], assessment["milestone_count"]), "",
-        "## Task queue · 可领取任务", "",
-        "Priority 1 is the first wave; 2–3 are queued extensions. 每个 issue 只有一位 human owner，可使用多个明确署名的 AI agents。",
-        "领取前检查 issue assignees 和最新 comments；已有 owner 时先作为 reviewer 或协商拆分。这里不复制容易过期的 owner/status。", "",
+        "## Task queue", "",
+        "Priority 1 is the first wave; 2–3 are queued extensions. Each Issue has one human owner and may involve multiple credited AI agents.",
+        "Check the assignee and latest comments before claiming an Issue. If it is owned, offer review or agree on a separate task. This page does not duplicate live ownership or status.", "",
         "| Priority | Task / live issue | Route · milestone | Entry task |",
         "|---:|---|---|---|"
     ]
@@ -256,44 +260,44 @@ def render(project, assessment, task_document):
             item["priority"], not item["entry_level"], item["route"] != "coordination", item["id"])):
         issue = "[#{0}]({1}/issues/{0})".format(task["issue_number"], url) if task["issue_number"] else "unpublished"
         scope = task["route"] + (" · [" + task["milestone"] + "](" + catalog + "#" + task["milestone"].lower() + ")" if task["milestone"] else "")
-        lines.append("| {} | {} {} (`{}`) | {} | {} |".format(task["priority"], issue, table_text(task["title"]), task["id"], scope, "Yes / 可入门" if task["entry_level"] else "Research / 需背景"))
+        lines.append("| {} | {} {} (`{}`) | {} | {} |".format(task["priority"], issue, table_text(task["title"]), task["id"], scope, "Yes" if task["entry_level"] else "Research"))
     lines += ["", "1. Read [CONTRIBUTING.md](CONTRIBUTING.md); reproduce the relevant pinned input.",
               "2. Claim one issue; record the human operator, agent assistance, branch and full base SHA.",
               "3. Deliver its bounded packet in a PR and obtain a separately attributed scope review.",
               "4. Close the task only after its deliverable is accepted. Scientific credit follows the separate milestone workflow.", "",
-              "## Existing research PRs · 研究分支索引", "",
-              "These were open at the snapshot. 点击 PR 查看当前状态；stacked PR 的 base 分支需保留。", "",
+              "## Existing research PRs", "",
+              "These were open at the snapshot. Open each PR for its current status; preserve the base branches of stacked PRs.", "",
               "| PR | Snapshot purpose | Base branch | Pinned head |", "|---|---|---|---|" ]
     for pr in sorted(project["pull_requests"], key=lambda item: item["number"]):
         lines.append("| [#{0}]({1}/pull/{0}) | {2} | `{3}` | [`{4}`]({1}/commit/{5}) |".format(
             pr["number"], url, table_text(pr["role"]), pr["base_ref"], pr["head_sha"][:12], pr["head_sha"]))
-    lines += ["", "## Maintain this layer · 日常维护", "", "```sh",
+    lines += ["", "## Maintain this layer", "", "```sh",
               "python -I -B coordination/manage.py render", "python -I -B coordination/manage.py check", "```", "",
               "`check` checks metadata, pinned snapshot integrity, dependencies and this generated page. It does not validate analytic proofs or run the scientific calculations.",
-              "变更研究判据或评分时，先按 milestone workflow review 并发布证据；随后更新 source pin 和其原样 assessment 副本。", ""]
+              "To revise a scientific criterion or score, follow the milestone review workflow and publish the evidence before updating the source pin and copying the assessment verbatim.", ""]
     return "\n".join(lines)
 
 
 def issue_body(project, task_document, task):
     url = repo_url(project)
-    lines = ["## Scope / 任务范围", "", task["summary"], "",
+    lines = ["## Scope", "", task["summary"], "",
              "- Task ID: `" + task["id"] + "`.",
              "- Route: `" + task["route"] + "`.",
              "- Milestone: `" + (task["milestone"] or "none — coordination only") + "`.",
              "- Priority: " + str(task["priority"]) + "; entry task: " + ("yes" if task["entry_level"] else "no") + ".",
              "- Input baseline: [`" + task["source_commit"] + "`](" + url + "/commit/" + task["source_commit"] + ").", "",
-             "## Claim and review / 领取与署名", "",
+             "## Claim and review", "",
              "GitHub assignee is the live human owner. Claim only if unassigned; re-read after assigning to detect concurrent claims. If another owner is present, agree a split or offer review before work.",
-             "领取时记录 human operator、使用的 AI agent、branch、完整 base SHA、预期修改文件和下一份交付。Reviewer 必须与作者分别署名；AI review 要明确标注，不能冒充 external human refereeing。", "",
+             "When claiming, record the human operator, AI system, branch, full base SHA, intended files, and next deliverable. Credit authors and reviewers separately. Label AI review and do not present it as external human refereeing.", "",
              "Keep live progress, blockers and handoff notes in this issue. Ownership/status are not duplicated in the JSON registry.", ""]
-    headings = (("Prerequisites / 输入", "prerequisites"), ("Deliverables / 交付物", "deliverables"),
-                ("Task acceptance / 本任务验收", "acceptance"), ("Excluded claims / 不由此推出", "excluded_claims"))
+    headings = (("Prerequisites", "prerequisites"), ("Deliverables", "deliverables"),
+                ("Task acceptance", "acceptance"), ("Excluded claims", "excluded_claims"))
     for heading, key in headings:
         lines += ["## " + heading, ""]
         lines += ["- " + item for item in task[key]] or ["No additional prerequisite recorded."]
         lines.append("")
-    lines += ["## File scope / 修改范围", ""] + ["- `" + item + "`" for item in task["file_scope"]] + ["",
-              "## Pinned sources / 固定版本证据", ""]
+    lines += ["## File scope", ""] + ["- `" + item + "`" for item in task["file_scope"]] + ["",
+              "## Pinned sources", ""]
     lines += ["- " + file_link(project, item["path"], item["ref"]) + " (`" + item["ref"] + "`)." for item in task["sources"]]
     if task["depends_on"]:
         index = {item["id"]: item for item in task_document["tasks"]}
