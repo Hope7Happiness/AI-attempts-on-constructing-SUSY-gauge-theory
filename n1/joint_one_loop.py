@@ -2,7 +2,7 @@
 
 from itertools import combinations, product
 
-from sympy import I, Matrix, Rational, diag, eye, kronecker_product, symbols, zeros
+from sympy import I, Matrix, Rational, diag, diff, eye, kronecker_product, log, pi, simplify, symbols, zeros
 from sympy.physics.matrices import msigma
 
 
@@ -82,6 +82,22 @@ def check_cutoff_ghost_bracket():
         assert terms == [(cutoff, zeros(3, 1)), (cutoff, -basis[:, 1]), (cutoff, zeros(3, 1))]
 
 
+def check_canonical_running():
+    adjoint_casimir = 2
+    one_loop = 3*adjoint_casimir/(16*pi**2)
+    two_loop = 6*adjoint_casimir**2/(16*pi**2)**2
+    reciprocal, bare_constant = symbols("u K", positive=True)
+    log_coefficient = two_loop/one_loop
+    primitive = reciprocal - log_coefficient*log(reciprocal + log_coefficient)
+    reciprocal_beta = 2*one_loop + 2*two_loop/reciprocal
+    assert simplify(diff(primitive, reciprocal)*reciprocal_beta) == 2*one_loop
+    assert 2*one_loop == 3/(4*pi**2)
+    assert log_coefficient == 1/(4*pi**2)
+    assert log_coefficient/(2*one_loop) == Rational(1, 3)
+    inferred_power = 1-1/(2*one_loop*bare_constant)
+    assert simplify(inferred_power - (1-4*pi**2/(3*bare_constant))) == 0
+
+
 if __name__ == "__main__":
     gamma = [kronecker_product(msigma(2), msigma(i)) for i in (1, 2, 3)]
     gamma.append(kronecker_product(msigma(1), eye(2)))
@@ -92,3 +108,5 @@ if __name__ == "__main__":
     print("Pure SU(2) one-loop beta coefficient = 6.")
     check_cutoff_ghost_bracket()
     print("Fine Fourier Jacobi defect = -T2 at the cutoff mode; 27 local anomaly traces vanish.")
+    check_canonical_running()
+    print("Published pure SU(2) two-loop running: reciprocal log log coefficient 1/(4 pi^2), scale exponent 1/3.")

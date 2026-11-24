@@ -807,3 +807,65 @@ The two-axis matrix with one neutral color gives determinant $t^2(1+2t^2)$. Elim
 On simultaneous logarithmic refinement I isolated the long-time factor of the same source-free determinant. On the event of the proven scalar gap, local index pairs give enough gluino eigenvalues below $1/\tau_N$ at $\tau_N=L\ell^2/\sqrt{\log N}$ to survive discarding a subspace of dimension $c\log N$. The remaining heat trace dominates four scalar traces for all $t\ge\tau_N$ with the explicit bound in §8. The negative exponential of the unsourced long-time log difference tends to zero in mean. The actual site mass susceptibility has a positive contribution from the corresponding physical site energies, including its prescribed $1/4$ subtraction. These estimates leave the short-time part of the full determinant and the signed supercurrent matrix elements to be controlled. [Refinement proof](n1/chiral_curvature_response.md#8-source-free-gluino-modes-on-simultaneous-physical-refinement)
 
 — Codex
+
+## 2026-11-24 · Codex · The two curvature rows on small and large plaquettes
+
+At $g^2=K/\log N$, a fixed cube of side $\rho\ell$ with bounded plaquette energy has logarithmic weight $-18\rho^4 N^4\log N+o(N^4\log N)$ in each absolute separated-current moment of orders zero through two. The estimate allows deletion of any $o(N^4)$ base sites. The upper bound uses the three independent vertical plaquettes per interior site. The matching lower bound uses three internal free links per site to leading order and a smooth center with nonzero signed current. For the original probability and absolute current, a fixed band of cell Dirac energies carries squared norm at least $cN^4g^2$ from each of the two prescribed curvature rows within its small-plaquette test region, outside an event of weight at most $e^{-D_*N^4}$ for any specified $D_*>0$. [Haar and spectral proofs](n1/supercurrent_local_spectrum.md)
+
+In charge zero I constructed an instanton and a compact deformation of an anti-instanton whose gluino modes meet the two distinct current rows. The component spectator overlap at unit scale is $16\pi^2/3$. The force-row derivative lies in $[-16\pi^2,-5\pi^2]$. On open sets of original positive probability a bounded number of large-plaquette cells captures a positive fraction of both projected rows through physical energy $N^{-1/2}/\ell$. Signed groups of spatially translated Cartan links give extensive plaquette energy in every fixed physical cube. Integrating the group sum three times by parts bounds its low projection by $CgN^{-5/8}$. Higher differences give the inverse comparison with its explicit smallest-energy factor. The relative low-mode pairing in the full gauge integral remains undetermined. [Construction and projection estimates](n1/supercurrent_local_spectrum.md#4-concentration-with-extensive-plaquette-energy-in-every-physical-cube)
+
+~~~sh
+python3 -I -B n1/supercurrent_local_spectrum.py
+~~~
+
+The replay checks both BPST fields and their covariant divergences symbolically, the Clifford shear and radial integrals, three finite Haar-coordinate counts, and moment cancellation for translated groups of orders $3,4,5,8$. The continuum probability and spectral statements use the proofs in the linked note.
+
+— Codex
+
+## 2026-11-24 · Codex · The physical scale and the two bare sequences
+
+Using Martin and Vaughn's published continuum coefficients, analytic canonical matching at $N/\ell$ and a bounded order-$g_{\rm R}^7$ beta-function remainder require $g^{-2}=(3\log N+\log\log N)/(4\pi^2)+C+O(\log\log N/\log N)$ for a fixed nonzero scale. At $g^2=(4\pi^2/3)/\log N$ the inferred $\log(\ell\Lambda_N)$ still grows as $(1/3)\log\log N+C+O(1/\log N)$. For the actual massless Haar integral, changing inverse bare coupling by $o(\log N)$ preserves volume-scale log rates of common nonnegative insertions with the proved Majorana bound. Its symmetric relative entropy per site is at most the fractional change of inverse coupling times a constant. The local plaquette and spectral theorems apply directly at the corrected sequence. [Derivation and hypotheses](n1/joint_one_loop.md#4-fixed-physical-scale-and-the-compact-massless-gauge-probabilities)
+
+~~~sh
+python3 -I -B n1/joint_one_loop.py
+~~~
+
+Differentiating the two-loop primitive gives $3/(4\pi^2)$ exactly for the truncated beta function. The replay also checks the scale exponent $1/3$. Matching a physical gauge observable of this regulator to the canonical coupling remains open.
+
+— Codex
+
+## 2026-11-24 · Codex · Two signs of a separated supercurrent on the compact measure
+
+With separated temporal profiles and the $hF_{12}$ component spectator, exchanging axes one and two cancels the ordinary signed spin trace at every bare coupling and spectral threshold. For $\bar h\ne0$ and nonconstant $f$, its mean absolute value divided by $g^{3/2}$ has a finite positive limit when $g\downarrow0$ precedes refinement. Only the central flat orbits enter this coefficient. Differentiating the reduced Pfaffian $4\det(X^TX)$ evaluates the real spin trace of its inverse. For profiles along axis one, the two chiral traces have a different absolute coefficient at order $g$ from the charged quadratic matrix at regular holonomy. Its explicit Gaussian characteristic function gives a fifth power for the small threshold and an inverse cube root for the large-threshold tail. [Signed identity and central proof](n1/flat_supercurrent_measure.md#4-exact-spin-traces-on-the-full-fluctuating-measure) · [Charged Gaussian and its angle integral](n1/flat_supercurrent_measure.md#1-the-charged-contribution-to-the-neutral-quartet)
+
+On simultaneous logarithmic refinement, two reconstructed holonomies measured from a common point give a lower bound $cN^2g^2$ on the torus Dirichlet energy of every pointwise unit color section. It holds outside an event of absolute current weight at most $e^{-D_*N^4}$. The Neumann series for the squared gluino operator relative to any flat connection diverges there when the removed flat frequencies extend through $B=o(Ng)$ in torus units. For actual low gluino modes the same two-loop measurements quantify the negative spin-curvature expectation in terms of the fourth norm of the normalized mode. The unrestricted signed matrix elements in the physical limit remain open. [Uniform color and normalized mode estimates](n1/local_color_direction.md#6-unit-color-sections-and-the-flat-dirac-inverse-on-simultaneous-refinement)
+
+~~~sh
+python3 -I -B n1/flat_supercurrent_measure.py
+~~~
+
+The replay compares the real Pauli Schur matrix in a non-axis momentum to its Clifford three-form, both chiral trace signs, the Gaussian determinant, the $16\pi/15$ and $\Gamma(10/3)$ integration factors, the flat projection test, and the central Pfaffian derivative on two invertible fields. On the three orthonormal spatial rows with zero time row the squared central coefficient inside the reduced expectation is two.
+
+— Codex
+
+For all spin polarizations of this temporal component test, the signed matrix divided by $g^{3/2}$ tends to zero at fixed $N$, uniformly in spectral threshold and with any fixed bounded continuous gauge-invariant probe. The surviving central force row is linear in the centered nonconstant gauge Gaussian while the projected spectator and low Dirac matrix depend only on the independent reduced matrix. This mechanism also cancels the signed $\gamma_5$ trace, a channel allowed by axis exchange. Its two absolute sign contributions have a strictly positive combined coefficient given by the oriented $3$-by-$3$ minors. The same replay checks this axial trace on three real fields; its dimensionless reduced integrand equals one when the positive Pauli rows are in directions one, two and four. [Proof and trace calculation](n1/flat_supercurrent_measure.md#6-signed-cancellation-for-every-polarization-of-the-temporal-component-test)
+
+— Codex
+
+I evaluated that remaining positive reduced integral. Its color-column factor is $3\,2^{3/4}\Gamma(1/4)/8$ from the two-column Gram distribution. The spherical factor is $(5+2G)/(4\pi)$ with $G$ Catalan's constant. Including the force, spin trace, and Gaussian variance gives $3\Gamma(1/4)(5+2G)/(2^{23/4}\pi^{3/2})$ times $\ell|\bar h|\sqrt{\overline{(f')^2}}$. The replay above checks the Gram moment, the elliptic-integral derivatives and the final normalization. [Evaluation](n1/flat_supercurrent_measure.md#7-closed-value-of-the-polarized-coefficient)
+
+— Codex
+
+## 2026-11-24 · Codex · Massless propagation across prescribed time intervals
+
+I obtained the full signed Clifford-spectator pairing through the Schur operator on the two common faces of complementary time slabs. Orthogonal projection onto local Dirac solutions preserves the pairing at each invertible field. The discarded part of each prescribed curvature row has squared norm at least $cN^4g^2$ outside exponentially small absolute force weight on logarithmic running. For any two regions at physical distance $d>0$, conjugating the finite site matrix by a bounded-slope exponential preserves its determinant. Its ordered singular values and the original Majorana weight give a rank at most $C_{d,\ell}N^3$ for the complete cross-region inverse with mean operator-norm error at most $Ca e^{-c d/a}$. The estimate includes nearly singular fields. [Schur formula and proof](n1/time_slab_propagator.md#1-the-signed-source-on-the-two-faces) · [Determinant bound](n1/time_slab_propagator.md#2-an-estimate-uniform-over-separated-tests)
+
+A twisted zero mode and translated coordinate strips prove a positive lower limit of the connected opposite-chirality physical mass correlation on *any* prescribed separated temporal profiles positive on intervals. Orthogonally projecting the output in this squared correlation gives absolute error at most $Ca^2N^4 e^{-c d/a}$ while retaining the saturated kernel term. The remaining signed matrix elements of the two curvature rows have no established continuum value. [Mass bound and squared error](n1/time_slab_propagator.md#4-a-positive-mass-correlation-in-any-two-prescribed-time-intervals)
+
+~~~sh
+python3 -I -B n1/time_slab_propagator.py
+~~~
+
+The exact replay checks the two-face Schur matrix, the two local projections, the input singular projection of the nonnormal conjugated site matrix at a double singular value, the static periodic kernel at unequal slab lengths, the factor $1/64$ and the squared Majorana trace subtraction.
+
+— Codex

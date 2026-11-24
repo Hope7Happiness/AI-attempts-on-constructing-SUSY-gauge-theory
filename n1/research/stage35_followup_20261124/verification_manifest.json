@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-24",
+  "executed_scripts": [
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_relative_collar.py",
+      "sha256": "a5bafca7071f9b8f2ba6514ad51625f35f7c3b5b1127fba602bc3bdc84677b3e",
+      "execution": "python -I -B n1/research/stage35_followup_20261124/compact/verify_relative_collar.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_rough_exterior.py",
+      "sha256": "be74cc13551aaebacefd813f76173120fe3a1a2c476ed9fdfad3b7e24becab3d",
+      "execution": "python -I -B n1/research/stage35_followup_20261124/compact/verify_rough_exterior.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/verify_local_source_bounds.py",
+      "sha256": "1da62050464bf2a6a86034adb9b6f17cf746adda314b55ace48aaa009dd52cf8",
+      "execution": "python -I -B n1/research/stage35_followup_20261124/sources/verify_local_source_bounds.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/verify_averaged_block.py",
+      "sha256": "6305094ee9233d4fc18efbf7fe173faa77cc1c595dec2a6af462a21a211d17e9",
+      "execution": "python -I -B n1/research/stage35_followup_20261124/gauge/verify_averaged_block.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only.",
+      "executed_sha256": "64f8532cd858dbb193106ece81299f3c893d49b53ad3a8ca9dc9a85446dc1fed",
+      "post_execution_edit": "Removed one final empty line; program statements are unchanged."
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/compact/verify_staircase_reconstruction.py",
+      "sha256": "5509aa6111bcf32344ecb974189e8aa1da0aca7f9bae96070371c9d64e871fa5",
+      "execution": "python -I -B n1/research/stage35_followup_20261124/compact/verify_staircase_reconstruction.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/time_slab_propagator.py",
+      "sha256": "e1690d30fa9d0e17c0321570da769ed69fef45c384a2b7a46b8653a94a84bd55",
+      "execution": "python -I -B n1/time_slab_propagator.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/flat_supercurrent_measure.py",
+      "sha256": "64b5ea74333decb9f537e737fa103db43329bab1564906ac29dea7c8f548c42a",
+      "execution": "python -I -B n1/flat_supercurrent_measure.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/supercurrent_local_spectrum.py",
+      "sha256": "d8308989fc497a88f4111a6b943246d7f542ad9cd8fb9192e5a7ba4dd3491e34",
+      "execution": "python -I -B n1/supercurrent_local_spectrum.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    },
+    {
+      "path": "n1/joint_one_loop.py",
+      "sha256": "026388f126926e520057ad61d7fc63afca8606bd744437784c1e073356fdbafe",
+      "execution": "python -I -B n1/joint_one_loop.py",
+      "exit_code": 0,
+      "scope": "Executed during this follow-up for the script's declared finite claims only."
+    }
+  ],
+  "markdown_local_links": "pass",
+  "nonprinting_control_characters": "none",
+  "native_main_pin": "a3eea9cfaed4185718b40d410fa59f5ce72e2090",
+  "native_non_readme_blobs_match_pin": true,
+  "scope": "Finite execution and file integrity record. Analytic arguments and milestone acceptance have separate written reviews; this is not a mathematical proof certificate."
+}

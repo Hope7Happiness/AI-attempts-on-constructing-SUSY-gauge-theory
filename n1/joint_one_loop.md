@@ -119,3 +119,72 @@ $$
 Only the smooth block contributes on the right. The omitted tail of smooth $u$ in any fixed Sobolev norm is bounded by $C_M(1+N)^{-M}$ for each positive integer $M$, by the Fourier norm with $M$ extra derivatives. At the first tree vertex the sources are smooth Craig weights. At every subsequent vertex the sources are products and derivatives of lower-order lifts. Induction in all fixed Sobolev norms, using the uniform compressed inverse also on the source error, gives the same rate for every tree coefficient and its coarse derivatives. The finite contractions in the coarse bracket inherit the rate because the limiting stationary action satisfies the master equation exactly. The constants here can depend on the field order, derivative order and torus.
 
 At loop order the coincident contractions are present. Section 2 gives an explicit logarithm from them. In the continuum local anomaly classification of Maggiore–Piguet–Wolf, with its auxiliary Ward identities and quantum action principle, the supersymmetric gauge-anomaly candidate carries the tensor $\operatorname{tr}_{\rm ad}(\operatorname{ad}T_i\{\operatorname{ad}T_j,\operatorname{ad}T_k\})$. It vanishes since an adjoint generator is skew and the anticommutator is symmetric. The nonperturbative cutoff limit of the integrated fine defect on the right-hand side above remains undetermined for general sources. [Local cohomology, §3.2](https://arxiv.org/abs/hep-th/9507045) · [Projected Jacobi and adjoint color calculation](joint_one_loop.py)
+
+## 4. Fixed physical scale and the compact massless gauge probabilities
+
+**Perturbative matching condition.** The published canonical continuum beta function in pure supersymmetric Yang–Mills has $-3C(G)g^3$ and $-6C(G)^2g^5$ as its one- and two-loop numerators. In the source notation $C(G)$ is the adjoint quadratic Casimir. There are no chiral matter multiplets or Yukawa couplings. With the Pauli metric of §2, $C(SU(2))=2$. Write $g_{\rm R}$ for the canonical renormalized coupling at energy $\mu_{\rm R}$. With the loop-counting parameter set to one, the two coefficients are
+
+$$
+\frac{\mathrm d g_{\rm R}}{\mathrm d\log\mu_{\rm R}}
+=-\frac{6}{16\pi^2}g_{\rm R}^3
+ -\frac{24}{(16\pi^2)^2}g_{\rm R}^5+O(g_{\rm R}^7).
+$$
+
+The one-loop value agrees with the background computation in §2. The two-loop input here is the published continuum result. [Martin and Vaughn, §II](https://arxiv.org/abs/hep-ph/9311340)
+
+Suppose the weak-coupling running has the displayed remainder bounded in magnitude by $C g_{\rm R}^7$, and the bare lattice parameter at spacing $a=\ell/N$ matches $g_{\rm R}(1/a)$ by a scale-independent analytic change $g=g_{\rm R}+c_1 g_{\rm R}^3+O(g_{\rm R}^5)$. For a fixed finite nonzero physical scale a necessary tuning is
+
+$$
+\frac{1}{g^2}
+=\frac{3}{4\pi^2}\log N+\frac{1}{4\pi^2}\log\log N
++C+O\!\left(\frac{\log\log N}{\log N}\right).
+$$
+
+Indeed for $u=1/g_{\rm R}^2$ the preceding equation gives
+
+$$
+\frac{\mathrm du}{\mathrm d\log\mu_{\rm R}}
+=\frac{3}{4\pi^2}\left(1+\frac{1}{4\pi^2u}\right)+O(u^{-2}).
+$$
+
+Along the asymptotically free branch $u$ eventually grows at least linearly in $\log(\ell\mu_{\rm R})$. Multiplying by $u/(u+1/(4\pi^2))$ integrates the two-loop terms exactly. The integrated remainder from $\mu_{\rm R}$ to infinity is bounded by $C/\log(\ell\mu_{\rm R})$. Thus at $\mu_{\rm R}=1/a$,
+
+$$
+u-\frac{1}{4\pi^2}\log\!\left(u+\frac{1}{4\pi^2}\right)
+=\frac{3}{4\pi^2}\log N+C+O(1/\log N).
+$$
+
+First this gives $u=(3/(4\pi^2))\log N+O(\log\log N)$. Inserting it into the logarithm gives the claimed second term. The analytic redefinition shifts the reciprocal coupling by $-2c_1+O(1/u)$. Each occurrence of $C$ denotes the finite integration or scheme constant appropriate to its equation.
+
+Equivalently, let $\Lambda_N$ be the continuum invariant energy inferred from the bare coupling at $N/\ell$ under this matching hypothesis, in one fixed scheme. For the exact sequence $g^2=K/\log N$ with fixed $K>0$, the same primitive gives
+
+$$
+\log(\ell\Lambda_N)
+=\left(1-\frac{4\pi^2}{3K}\right)\log N
++\frac13\log\log N+C_K+O(1/\log N).
+$$
+
+At $K=4\pi^2/3$ the first logarithm cancels and the second diverges to $+\infty$. Obtaining the analytic matching of this compact regulator from one of its renormalized gauge-invariant observables remains a separate dynamical problem.
+
+**Comparison proved for the original lattice integral.** Write $\mu_t$ for the massless probability at inverse bare coupling $t=1/g^2$. In this notation $S_g$ is the project's *unit-coupling* gauge action and the exponent is $-tS_g$. The gluino determinant is independent of $t$. For any sequence with $0<c_-\le t/\log N\le c_+<\infty$, the local plaquette rate and both curvature-row spectral estimates hold at that bare coupling, including the displayed two-loop tuning for every fixed $C$. Indeed the partition comparison in the proof costs at most $e^{C'V}$ uniformly in this interval, where $V=N^4$. The only additional factors from its lower bound are powers of $g$ and $N$. The local rate uses $\log(Vg^2)/\log N\to4$, the band uses $\mathbb E_{\mu_t}S_g\le C'V/t$, and the fixed core and pulse estimates use $g\to0$. Each of these bounds is uniform in the stated interval. [Independent plaquettes and massless partition](sector_normalization.md) · [Local rate, both curvature rows and their projections](supercurrent_local_spectrum.md)
+
+There is also a comparison across bare sequences for **all fixed exponential rates on the volume scale**. Let $t'=t+d$ with $|d|/t\to0$. Let $Y_N\ge0$ be any common field observable for which $\mathcal W(\not D_f)Y_N\le e^{C_0V}$, extended by zero off the massless support. It may include an arbitrary gauge event and the absolute value or squared modulus of a spectrally or spatially restricted Ward pairing of polynomially bounded rows. Whenever $V^{-1}\log\mathbb E_{\mu_t}Y_N$ has a limit in $[-\infty,\infty)$, the same limit holds at $t'$. Both expectations test the same $Y_N$ at each $N$.
+
+For $d\ge0$ the exact density ratio is
+
+$$
+\frac{\mathrm d\mu_{t'}}{\mathrm d\mu_t}
+=\frac{e^{-d S_g}}{\mathbb E_{\mu_t} e^{-d S_g}},
+\qquad
+e^{-d\mathbb E_{\mu_t} S_g}\le\mathbb E_{\mu_t}e^{-dS_g}\le1 .
+$$
+
+On $S_g\le BV/t$ its logarithm therefore has absolute value at most $C_B Vd/t=o(V)$ for every fixed $B$. For $d<0$ exchange the two couplings and use $t'/t\to1$. At either coupling the integral of $Y_N$ on $S_g>BV/t$ is at most $e^{-D_*V}$ for any prescribed $D_*>0$ after choosing $B$. To see this, keep half of the gauge exponential on the event and compare the rest to the independent-plaquette Gaussian integral at half the inverse coupling, using the pointwise bound on $\mathcal W Y_N$ and the original partition lower bound. A finite log rate follows by choosing $D_*$ larger than its absolute value, comparing on the common action interval and adding the tails. For rate $-\infty$ take $D_*$ arbitrarily large. The proof also yields, for relative entropy $D(\nu\Vert\mu)=\int\log(\mathrm d\nu/\mathrm d\mu)\,\mathrm d\nu$,
+
+$$
+\frac{D(\mu_t\Vert\mu_{t'})+D(\mu_{t'}\Vert\mu_t)}{V}
+=\frac{d}{V}\big(\mathbb E_{\mu_t}S_g-\mathbb E_{\mu_{t'}}S_g\big)
+\le C'\frac{|d|}{t}.
+$$
+
+In particular the correction $d=(4\pi^2)^{-1}\log\log N+O(1)$ changes the relative entropy per site by at most $C'(\log\log N)/\log N$. Convergence of a signed current at its physical normalization requires finer control than this per-site bound.

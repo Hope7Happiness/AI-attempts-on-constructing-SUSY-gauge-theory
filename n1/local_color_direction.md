@@ -234,3 +234,74 @@ $$
 $$
 
 Indeed the squared norm of the discarded operator is at most $\|(\ell^2 K_0)^{-1}\|/\delta$ at each invertible field. The bound holds for every choice of link-dependent unit rows by operator norm. In particular the right side tends to zero at $\delta=(\log N)^{-1/4}$. The retained operator is finite rank. Its rank is at most $C(1+\|F_{\nabla^0}\|_2^2)$: on the inverse-square-root image of its spectral subspace the scalar kinetic form is at most $2\langle |E_{\rm spin}|\rangle$ as a form on each vector. Add $\ell^{-2}$ to the scalar Laplacian and $2\ell^{-2}$ to the potential $2\|E_{\rm spin}(x)\|$ to make the comparison strict. The four-dimensional heat-kernel counting inequality then gives $C\int(2\|E_{\rm spin}(x)\|+2\ell^{-2})^2\,\mathrm d^4x\le C'(1+\|F_{\nabla^0}\|_2^2)$. Its proof uses the scalar diamagnetic heat bound on the shifted covariant Laplacian and applies to the full spin-color multiplicity. Consequently the expected retained rank is at most $C_K(1+N^4/\log N)$ on the physical sequence. The two physical curvature rows in the Ward insertion have a growing norm product; its control and that of the retained inverse at the endpoint remain necessary. [Heat-kernel counting argument](chiral_spectral_count.md#2-counting-the-spectrum) · [Original curvature moment](plaquette_distribution.md#3-lower-bound-for-the-curvature-actually-seen-by-the-gluino)
+
+## 6. Unit color sections and the flat Dirac inverse on simultaneous refinement
+
+Fix positive upper and lower bounds on $g^{-2}/\log N$, $3\mid N$, and keep the physical period $\ell$ fixed. For every $D_*>0$ there is $c>0$ independent of $N$ and an event on which every smooth real adjoint section $n$ of pointwise Pauli norm one obeys
+
+$$
+ \ell^{-2}\int_{\mathbb T_\ell^4}|\nabla^0 n|^2\,\mathrm d^4x
+ \ \ge\ c N^2 g^2 .
+$$
+
+The expectation of $1+\sup_{0<t\le\infty}\|\mathcal I_{<t}(f,h)\|$ on the exceptional set is at most $e^{-D_*N^4}$ for all sufficiently large $N$. The two physical profiles are fixed, smooth and separated. The unit-length condition requires the section to occupy the whole torus. The lowest scalar eigenvalue in §4 permits localization.
+
+**The two loop measurements in cell units.** Use the disjoint cubes of §4, each with the two small reconstructed loop holonomies based at the same variable point. There are at least $c_0 V$ cubes for a fixed $c_0>0$, where $V=N^4$. Their enlargements have bounded overlap. The exceptional weighted expectation on $S_g>B_0 Vg^2$ is bounded by $\exp[(C-B_0/2)V]$. Indeed keep half the gauge exponential for the independent-plaquette integral of §2, using the same uniform Majorana bound with a single inverse. Choose $B_0$ large in terms of $D_*$. On the complement at most $C B_0 V/M^2$ cubes have any enlarged plaquette of distance exceeding $Mg$, by coercivity. Fix $M$ so this removes fewer than $c_0 V/4$ cubes. In the others all local tree logs are bounded by $CMg$. On the base-point ball of §4 the two principal rotation vectors have lengths at most $CMg$ by smoothness at the identity. Section 4 bounds the inverse of their joint Jacobian in the six distinguished edge coordinates.
+
+Suppose some unit section has cell energy $\int_{\mathbb T_N^4}|\nabla^0 n|^2\le c_1 V\delta^2$, where $0<\delta\le g$. With $c_1$ fixed sufficiently small at most $c_0 V/4$ cubes have energy exceeding $\delta^2$. In each remaining cube §4's transport inequality averaged over the base-point ball gives a set of at least half its volume on which both holonomies move the *same unit vector* by at most $C\delta$. In fact one inserts $n(x)$ in both inequalities and uses $|n(x)|=1$ everywhere.
+
+At any chosen base point in a good cube, order the rotation vectors by length. The shorter vector has perpendicular component at most $C\delta$ relative to the longer one's axis, by the two-rotation estimate in §4. The longer vector has volume at most $C(Mg)^3$. The shorter vector has at most $CMg$ of parallel length and perpendicular disk area at most $C\delta^2$. The conditional Haar comparison density costs at most $C g^{-6}$ in the two distinguished coordinates. Thus the small-motion condition together with goodness costs at most $C_M(\delta/g)^2$ per specified cube. The estimate includes either length ordering. Independently average one base point per cube. For any specified selection whose good fraction is at least one half in every cube, this averaging costs at most two per cube. As in §4 the disjoint distinguished coordinates give a product conditional bound. After eliminating $n(x)$, the condition depends only on the two rotations and the preceding probability bound covers all sections simultaneously.
+
+At least $c_0 V/2$ cubes must pass both tests. Their possible selections and the original normalized Haar density comparison together cost at most $e^{C'V}$. Take $\delta/g$ a sufficiently small fixed positive constant to give an upper bound $e^{-(D_*+1)V}$, and use the same margin in the action tail. Off the resulting exceptional set all unit sections have cell energy greater than $c_1 V\delta^2$. Conversion to physical energy multiplies by $(\ell/N)^2$, proving the result including the absolute current weight. [Two reconstructed loops and conditional coordinates](#4-the-scalar-laplacian-of-the-physical-gluino-connection) · [Couplings in this range](joint_one_loop.md#4-fixed-physical-scale-and-the-compact-massless-gauge-probabilities)
+
+**The complementary inverse.** In any smooth isometric adjoint bundle identification with any flat periodic $SU(2)$ reference, let $Q$ now project onto $\ell|\not D_{\rm flat}|>B$ at that reference, for $B\ge0$. Write $G_Q$ for its Dirac inverse on this subspace, extended by zero elsewhere. On the event just proved, simultaneously in the reference, its gauge and $B$,
+
+$$
+\begin{aligned}
+ \|Q(\not D_{\rm phys}-\not D_{\rm flat})QG_Q\|
+ &\ge\frac{\sqrt c\,Ng}{\sqrt2(B+2\pi)},\\
+ \sup\sigma\!\left(
+ |G_Q|Q(\not D_{\rm phys}^\dagger\not D_{\rm phys}
+        -\not D_{\rm flat}^\dagger\not D_{\rm flat})Q|G_Q|
+                       \big|_{\operatorname{ran}Q}\right)
+ &\ge\frac{c N^2g^2}{(B+2\pi)^2}.
+\end{aligned}
+$$
+
+The second operator is defined by its bounded quadratic form at each fixed smooth link field. Here $\sup\sigma$ denotes its largest spectral value, and $|G_Q|=(G_Q^\dagger G_Q)^{1/2}$. All comparisons act on the original physical spinors. The massless measure is supported on charge zero. [Domain and original two-source density](supercurrent_link_variation.md#1-differentiate-the-source-before-removing-the-mass)
+
+To prove these estimates, take a parallel flat unit color $n$ and a constant spinor $\eta$ of norm one. Their normalized product is $\ell^{-2}n\eta$. Put $p=2\pi(\lfloor B/(2\pi)\rfloor+1)$ and multiply this product by each of the phases $\exp(\pm\mathrm i p x^1/\ell)$. Both columns belong to $Q$ and have flat Dirac norm $p/\ell$. On either, the Dirac difference is the same phase times $\ell^{-2}\gamma(\nabla^0 n)\eta$. Its squared norm is $\ell^{-4}\int|\nabla^0 n|^2$. Indeed the Pauli Gram matrix of the four real derivatives of $n$ is symmetric, and the Clifford anticommutator contracts it with the Euclidean metric. The output is pointwise perpendicular in color to $n$, so it is orthogonal to the flat Dirac output.
+
+In every flat color Fourier sector the two phase conjugates of $1-Q$ select balls of radius $B$ with centers separated by $2p>2B$ in torus momentum. These are orthogonal projections with orthogonal ranges, including at central holonomy. At least one of the two modulated Dirac differences therefore retains half of its squared norm after projection by $Q$. Testing $Q(\not D_{\rm phys}-\not D_{\rm flat})QG_Q$ on the flat Dirac image of that column proves the first bound. For the second, test its quadratic form on the normalized column itself. Its $|G_Q|$ eigenvalue is $\ell/p$. The cross term vanishes by color orthogonality, leaving exactly $\ell^{-2}\int|\nabla^0 n|^2/p^2$. Use $p\le B+2\pi$.
+
+In particular for $B/(Ng)\to0$ the latter self-adjoint relative perturbation has norm tending to infinity on these events. The powers of this operator in the Neumann inverse expansion have norms equal to the corresponding powers of its norm. The flat expansion of the relative squared inverse therefore diverges there even after removing the flat modes through $B$. This includes the logarithms required by analytic two-loop scale matching. The absolute signed-current weight on the exceptional set is bounded above independently of any expansion. The signed expectation on its complement is the remaining physical integral. [Coefficient in the opposite order of limits](flat_supercurrent_measure.md#2-the-absolute-coefficient-in-the-original-haar-integral)
+
+## 7. Concentration or large spin-curvature cancellation for an actual low mode
+
+For a nonzero adjoint field $\phi$ on the physical torus let $R=\ell^4\|\phi\|_4^4/\|\phi\|_2^4$, its dimensionless inverse participation ratio. It equals one for pointwise constant norm. Under the hypotheses of §6, outside an exceptional set with the same absolute-current bound $e^{-D_*V}$, **all** smooth real adjoint scalars satisfy
+
+$$
+ \frac{\ell^2\|\nabla^0\phi\|_2^2}{\|\phi\|_2^2}
+ \ \ge\ cN^2g^2 e^{-C R}.
+$$
+
+The constants are independent of $N,\phi,R$. The same estimate holds for complex adjoint spinors with adjusted constants. In particular, for $P_t=\mathbf1_{(0,t]}(\ell|\not D_{\rm phys}|)$, every normalized $\psi\in\operatorname{ran}P_t$ on that event satisfies
+
+$$
+ -\ell^2\langle\psi,E_{\rm spin}\psi\rangle
+ \ \ge\ c N^2g^2\exp[-C\ell^4\|\psi\|_4^4]-t^2,\qquad
+ E_{\rm spin}=\not D_{\rm phys}^\dagger\not D_{\rm phys}
+                         -(\nabla^0)^\dagger\nabla^0 .
+$$
+
+This applies to either projected curvature row, and to their linear combinations whenever nonzero, after $L^2$ normalization. For bounded $R,t$ the required negative spin-curvature matrix element grows at least as $c_R N^2g^2-t^2$. Conversely a normalized field with $\ell\|\nabla^0\phi\|_2\le N^\eta$ for fixed $\eta<1$ must have $CR\ge 2(1-\eta)\log N+\log(cg^2)$.
+
+**Proof.** Rescale to cell coordinates with $\int|\phi|^2=V$ and first suppose $\int|\phi|^4\le mV$ for an integer $1\le m\le c_2/g^2$. The $O(N^3)$ omitted cells in the cube packing carry at most $C V\sqrt{m/N}$ of the squared norm, by Cauchy–Schwarz. Cubes of mass $\int_{\rm cube}|\phi|^2$ below a sufficiently small fixed number carry at most $V/4$ in total. The sum of squared cube masses is at most $CmV$ since their volumes are fixed. Thus at least $c_3 V/m$ cubes have mass above the fixed number.
+
+Keep the action cutoff of §6. Use the good plaquette threshold $M g$ with $M=M_0\sqrt m$. Choose $M_0$ sufficiently large that fewer than $c_3 V/(4m)$ cubes are bad, and then $c_2$ sufficiently small that $M_0\sqrt m\,g$ is inside the common invertibility chart for the loop derivatives. If $\int|\nabla^0\phi|^2\le c_4 V\delta^2/m$ with sufficiently small $c_4$, fewer than $c_3 V/(4m)$ cubes have gradient energy exceeding $\delta^2$. On each remaining cube of mass above threshold the scalar inequality $|\mathrm d|\phi||\le|\nabla^0\phi|$ and Poincaré give $\||\phi|-\overline{|\phi|}_{\rm cube}\|_2\le C\delta$. The mean is bounded below by a positive constant since the cube mass is bounded below. Hence $|\phi(x)|$ exceeds a fixed positive threshold on at least three quarters of the base-point ball when $\delta$ is sufficiently small. The averaged transport inequality of §4 now gives some fixed positive fraction of the ball on which both rotations move $\phi(x)/|\phi(x)|$ by at most $C\delta$.
+
+With $M=M_0\sqrt m$, the six-dimensional rotation-volume estimate of §6 costs $C m^2(\delta/g)^2$ per specified cube. The independent base-point factors, the selections and the density comparison cost in total at most $e^{C'V}$. There are at least $c_3 V/(2m)$ required cubes. Choose $\delta=g e^{-A m}/m$ with $A$ large in terms of $D_*$. The resulting upper bound is $e^{-(D_*+2)V}$, uniformly in these integers $m$. The action tail can be made at most this small as well. Summing over the $O(g^{-2})$ choices and taking $m=\lceil R\rceil$ gives the claimed lower bound since $m^{-3}e^{-2Am}\ge c e^{-C R}$.
+
+For $\lceil R\rceil> c_2/g^2$ use §4's independent bound $\ell^2\lambda_0\ge c'\sqrt{\log N}$ on its corresponding event. Its Haar proof uses only the upper and lower bounds on $g^{-2}/\log N$. Choose $C$ so $N^2g^2 e^{-C R}\le1$ throughout this remaining range for sufficiently large $N$. Combining the two events with a margin in their exponential rates proves the simultaneous scalar assertion.
+
+In a parallel spin frame the four complex spin components give eight real adjoint scalar fields. One has squared norm at least $\|\psi\|_2^2/8$ and fourth norm to the fourth power at most $\|\psi\|_4^4$. Its participation ratio is at most $64$ times that of $\psi$, and its gradient energy is bounded by the total. This proves the spinor estimate. For $\psi\in\operatorname{ran}P_t$, insert $\ell^2\|\not D_{\rm phys}\psi\|_2^2\le t^2$ in the defining quadratic form of $E_{\rm spin}$ to obtain the displayed sign and coefficient. [Lichnerowicz form in the original measure](#4-the-scalar-laplacian-of-the-physical-gluino-connection) · [Both projected current rows](supercurrent_local_spectrum.md#4-concentration-with-extensive-plaquette-energy-in-every-physical-cube)
