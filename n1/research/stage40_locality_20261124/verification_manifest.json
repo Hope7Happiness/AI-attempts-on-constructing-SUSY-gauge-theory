@@ -74,9 +74,9 @@
     },
     {
       "path": "n1/research/stage40_locality_20261124/background/weighted_product_contraction.md",
-      "bytes": 11748,
-      "sha256": "999d6966d7ff952f5d350662b9df2afe4ab7421b2f177850b01aa609b53bfe77",
-      "git_blob_sha": "16a91de8f0368ec1888a2f525ba82d531d508311"
+      "bytes": 11764,
+      "sha256": "ed58458be5a573857584270cb88701c081908360c90dba98adf32747e93b2d7f",
+      "git_blob_sha": "a600234fc2bcdffc583e22b4b77d756c374c7e17"
     },
     {
       "path": "n1/research/stage40_locality_20261124/background/zero_centered_compact_support.md",
@@ -156,5 +156,6 @@
       "sha256": "8c347390a5754e7c7fa16adbff27423fb3b2bc6b7c5449148612696140d0ba9d",
       "git_blob_sha": "47b56a17ead95087a22d69bef42092458a1901b5"
     }
-  ]
+  ],
+  "publication_correction": "An independent provenance review found four carriage-return bytes in the selected-label TeX, which normalized to linefeeds during the first GitHub publication. They are replaced by explicit TeX mathrm tokens and the exact byte hashes are regenerated. This is a notation and provenance correction; the statement, proof, source coefficients and score are unchanged."
 }

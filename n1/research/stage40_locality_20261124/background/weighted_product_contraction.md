@@ -84,14 +84,11 @@ union let `d_x` be the number of selected incident labels. Then
 
 \[
  \begin{split}
- \left\|\int\prod_xd\nu_x\prod_{A\ {
-m selected}}w_A\right\|
- &\le\left(\prod_{A\ {
-m selected}}m_A\right)
+ \left\|\int\prod_xd\nu_x\prod_{A\ \mathrm{selected}}w_A\right\|
+ &\le\left(\prod_{A\ \mathrm{selected}}m_A\right)
    \prod_{x\in\cup A}
     \frac{\int G_x^{1-d_x/(2M)}\,d\mu_x}{Z_x(1)}\\
- &\le\left(\prod_{A\ {
-m selected}}m_A\right)
+ &\le\left(\prod_{A\ \mathrm{selected}}m_A\right)
    \prod_{x\in\cup A}\frac{Z_x(1/2)}{Z_x(1)}.
  \end{split}                                                   \tag{5}
 \]
@@ -112,8 +109,7 @@ Suppose, uniformly in all cell parameters,
 Because `|union A| <= sum_A |A|`, (5) is bounded by
 
 \[
-                   \prod_{A\ {
-m selected}}e^{\nu|A|}m_A.
+                   \prod_{A\ \mathrm{selected}}e^{\nu|A|}m_A.
  \tag{7}
 \]
 
