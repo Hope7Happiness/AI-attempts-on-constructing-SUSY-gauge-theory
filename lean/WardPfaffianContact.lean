@@ -46,10 +46,8 @@ theorem paired_eom_entry (e f v w : V)
   omega
 end EntryIdentities
 
-abbrev Entries := Nat → Nat → Int
-
 /-- Ordered recursion with a fuel guard and zero branches pruned. -/
-def pf (m : Entries) : Nat → List Nat → Int
+def pf {V : Type} (m : V → V → Int) : Nat → List V → Int
   | _, [] => 1
   | 0, _ :: _ => 0
   | fuel+1, i :: js =>
@@ -57,7 +55,7 @@ def pf (m : Entries) : Nat → List Nat → Int
       if m i j = 0 then 0 else
         ((-1 : Int)^k) * m i j * pf m fuel (js.eraseIdx k)).sum
 
-theorem ordered_expansion (m : Entries) (fuel i : Nat) (js : List Nat) :
+theorem ordered_expansion {V : Type} (m : V → V → Int) (fuel : Nat) (i : V) (js : List V) :
     pf m (fuel+1) (i :: js) =
       ((js.zipIdx).map fun (j,k) =>
         ((-1 : Int)^k) * m i j * pf m fuel (js.eraseIdx k)).sum := by

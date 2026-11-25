@@ -6,7 +6,7 @@ Formal verification is a separate project goal, not a fourth regulator route or 
 |---|---|---|
 | 1 | Finite Ward-kernel truncation: restore the zero constant-field moment by compensating the removed coefficients at the origin. | Kernel-checked over finite integer coefficients |
 | 2 | Formalize the norm estimate for the compensation and the finite lattice shell-counting bound behind the truncation error. | Planned |
-| 3 | Formalize a specified sampled Majorana equation-of-motion insertion, including the contact term and singular kinetic matrices. | Planned |
+| 3 | Formalize a specified sampled Majorana equation-of-motion insertion, including the contact term and singular kinetic matrices. | Generic integer shear and fixtures checked; physical specialization open |
 
 The pilot also checks the exact centered-tail formula and the bound by twice the signal bound times the sum of absolute omitted coefficients. This is a scalar integer model, not yet the real multilinear Ward kernel.
 
@@ -85,9 +85,12 @@ nor the identification with the physical action are Lean-checked.
 The [finite Pfaffian contact note](WardPfaffianContact.md) derives the ordered
 contact at singular or invertible kinetic matrices and includes mutual contacts
 between equation-of-motion insertions. Lean checks the conditional shear lemma,
-entry formulas, ordered recursion, and exact corank-four fixtures. It does not
-yet establish alternation of the recursive Pfaffian for arbitrary matrices.
+entry formulas, ordered recursion, and exact corank-four fixtures.
+[PfaffianAlternation.lean](PfaffianAlternation.lean) proves the arbitrary-fuel
+ordered evaluator alternates for skew pairings. With an additive pairing it
+proves the single-slot shear over integer values without a rank hypothesis.
+This does not formalize the physical specialization or the saturation theorem.
 
 The [singular derivative note](PfaffianThreshold.md) isolates the two-source
 link derivative at corank four. Lean checks the order-counting equality case
-and two ordered-list lemmas needed by the unfinished generic alternation proof.
+and two ordered-list lemmas for the leading exchange.

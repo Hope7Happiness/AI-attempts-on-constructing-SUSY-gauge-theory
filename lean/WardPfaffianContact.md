@@ -59,15 +59,16 @@ the equation-of-motion test vectors are site basis indices 4 and 5
 [WardPfaffianContact.lean](WardPfaffianContact.lean) checks the single
 shear assuming additivity and repeat-vector vanishing, the contact-entry
 algebra, the ordered recursion, and all three concrete corank-four
-fixtures before and after the shear. It does **not** yet prove that the
-recursive Pfaffian has the assumed alternating multilinear properties,
-or formally verify the universal physical specialization and saturation
-claim. Their proofs above are analytic finite algebra. In particular,
+fixtures before and after the shear. [PfaffianAlternation.lean](PfaffianAlternation.lean) verifies the
+recursive integer-valued evaluator's adjacent-swap and slot-additivity
+properties and their generic shear consequence. The universal physical
+specialization and saturation claim above remain analytic finite algebra. In particular,
 this check does not control an interacting measure or a continuum limit.
 
 Run the following from the repository root with Lean 4.19.0 and SymPy:
 
-    lean lean/WardPfaffianContact.lean
+    (cd lean && lean -o WardPfaffianContact.olean WardPfaffianContact.lean && \
+      LEAN_PATH=. lean PfaffianAlternation.lean)
     python -B lean/check_ward_pfaffian_fixtures.py
 
 The Python check regenerates both versions of each integer matrix from

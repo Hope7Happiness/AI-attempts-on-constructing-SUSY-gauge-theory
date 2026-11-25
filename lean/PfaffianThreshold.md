@@ -89,8 +89,9 @@ or a uniform control of the full link variation.
 capacity inequality and its sharp equality classification for any
 finite list of classified matching edges. It also checks the deletion
 exchange and opposite signs for the pair exchange in the leading
-adjacent swap. The reindexing of the full recursive Pfaffian is not
-yet formalized. Neither the matching-to-Pfaffian bridge nor the
+adjacent swap. The full recursive alternation is now checked by a different signed-removal
+argument in [PfaffianAlternation.lean](PfaffianAlternation.lean).
+Neither the matching-to-Pfaffian bridge for this threshold result nor the
 physical Schur projection above is claimed as a Lean theorem.
 
 The [exact SymPy check](check_projected_majorana_derivative.py)
