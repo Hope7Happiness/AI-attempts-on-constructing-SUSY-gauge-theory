@@ -1255,3 +1255,116 @@ The coordination check still passes with 18 tasks, eight PR snapshots and
 the pinned assessment intact. Earlier discussion bytes, task ownership and
 the supersymmetric assessments are preserved. The source registries and
 internal AI reviews do not certify the still-running complete formal replay.
+
+
+## 25 November 2026 · October whole-field analytic payments and mixed-cell limits
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input: `682f6360f0271a86f725d44f710d76970e974520`.
+Previous published checkpoint: `ad1277c9774f325ace955f3e8ce4e3ca5b1c3e57`.
+The priority remains complete reproduction and understanding of the
+28 October pure Yang–Mills construction before further supersymmetric work.
+
+### Four separately reviewed source derivations
+
+The seventh checkpoint binds 36 accepted units and 32 overlapping source
+registries. Their deduplicated coverage is 602 original source files and
+5,682 exact declaration locations. Those are source-identity/read-scope
+counts, not a count of independently proved theorems or completed formal
+verification. All 32 prior unit/review bindings remain unchanged.
+
+| Added unit | Author | Distinct mathematical reviewer |
+|---|---|---|
+| E01/E03/E04 analytic producers | `identify_october_source` | `ym_proof_understanding` |
+| Physical Taylor analytic payments | `ym_proof_understanding` | `identify_october_source` |
+| Character derivative and stress transfer | `pure_ym_replay` | `/root` |
+| Complete mixed-cell continuum bound | `/root` | `pure_ym_replay` |
+
+All four are in `research/october_ym_reproduction_20261125/understanding/`;
+their exact accepted note, registry, receipt and review hashes are bound
+by `review/checkpoint_7_manifest.json` and the distinct review files.
+
+The E01 proof retains actual cover multiplicities and gives its exact
+native count `25(2P.j+17)^4+P.j+15008`. E03 keeps every lifted source type
+and all periodized displacements: the lifted row price is
+`12P.C/L.val²` and its column price is `12P.C L.val²`. E04 keeps every
+natural path label even when several land at the same torus point.
+Both branches of the cutoff and every witness of the global selector
+remain in the argument. The fixed price is
+`2*(capacity P.top+capacity P.below)*(1+C)`, with the source
+`capacity a=7*a.paths+sqrt(a.clip.direct)`. This closes the direct
+E01/E03/E04 producers under their literal Funds; it does not silently
+supply the remaining analytic feeds, crosses or nonlinear planting input.
+
+The Taylor analytic unit expands all six actual Lapis payments, the full
+matrix inverse and logarithm recursion, the complete inherited atom
+family, and every original Jacobian factor. Its exact width recursion is
+`weakLine a k=a/(4^k*((k+1)!)²)`. It keeps all extensive cardinality
+factors and the complete affine dependence on the inherited loop budget.
+The single Pigment purchase supplies all eleven conditions on the same
+eventual tail before the coupling is chosen. Its independent review
+caught and corrected three missing addition signs and specified the
+full atom ball centered at the actual physical configuration. The
+accepted hashes include these corrections.
+
+The B09 unit establishes equality of complete bounded operators by
+testing both complete exterior words before applying a continuous
+character evaluator. Inclusion and derivative labels remain in the
+original S fields. The shift and width are fixed in a neighborhood;
+the same placement contains the entire compact window. The shell
+weight vanishes near every potential collision, so the weighted
+operator is continuous with compact support and is genuinely Bochner
+integrable. Both complete signed stress identities then pass to each
+receiving table. The existing atom map is retained explicitly; no new
+field reduction, positivity of the extension, reverse null equality,
+or unique-heat assumption is introduced.
+
+The mixed-cell unit prices each complete exterior group by applying the
+fine chessboard inequality to every coarse-cell copy of that group.
+All main fields and all exterior groups then enter a single expectation
+in the coarse tiling. Its exact perturbation reserve is `5d−d−d=3d`.
+Only the fixed residue-pattern representatives pay the main margin count;
+the number of replicas does not enlarge that cost. The proof takes the
+cutoff limit at each fixed period, then the selected period limit, then
+continuity in the full configuration tuple. The perturbed generic tuples
+need not retain the original residue equations. The whole train has
+exactly `4*q` main copies and the complete doubled exterior, with exterior
+price independent of the replica count. The review corrected a
+non-strict distance-bound wording before acceptance.
+
+### Dated unchanged-replay status
+
+The frozen status receipt is `replay/bootstrap/status_1540.json`,
+25 November 2026, 15:40:18 UTC. The official source command remained the
+original `lake build WilsonReference WilsonConstruction`, started at
+11:32:14 UTC. It had compiled 2,760 fresh project modules, including
+2,754 YM modules, with zero source error lines and 47 original warning
+lines. The project-only source closure remains 9,470 modules, including
+9,457 YM and 13 public/bridge modules. External packages are excluded.
+No completion estimate is inferred from Lake's dynamic job count.
+
+The unchanged official all run is still running. The complete source
+build, fresh 43-module review, all required axiom reports, pinned native
+tools, four Comparator controls, three substantive Comparator endpoints
+and closing integrity remain pending. Both supplementary queues had
+issued zero commands at the frozen observation. Successful initial
+integrity, lexical registry checks and distinct source reviews are kept
+separate from those formal acceptance gates.
+
+### Next explicit proof-reading frontier
+
+Continue the actual physical Receipt and stationary implicit branch;
+full weighted derivative-envelope and Green estimates; the analytic
+Funds and nonlinear inputs behind the direct gauge producers; complete
+covariance transport and Renewed certification, with Captain's analytic
+smoothness; the physical centered CellHyp producer and common
+PointLimits existence; and the remaining complete character hierarchy
+and relativistic continuation/realization.
+
+The in-progress density covariance, stationary-branch, character-hierarchy
+and relativistic-continuation units are excluded from this checkpoint.
+No source mutation, additional Lean invocation, build restart,
+concurrency change, proof-object deletion, supersymmetric score change,
+mass-gap claim or infrared-uniqueness claim is part of these four units.
+The complete reproduction task and issue #112 remain open.

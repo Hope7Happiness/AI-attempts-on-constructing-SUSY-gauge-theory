@@ -17,8 +17,8 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 15:05:13 UTC on 25 November, 2,641 project modules had compiled freshly,
-including 2,635 `YM` modules, without a source-build error. The log contained
+At 15:40:18 UTC on 25 November, 2,760 project modules had compiled freshly,
+including 2,754 `YM` modules, without a source-build error. The log contained
 47 warning lines, including the expected reference-challenge `sorry` and
 original linter warnings. The exact submitted-target import closure contains
 9,470 project modules, of which 9,457 are `YM`; cached external package
@@ -29,7 +29,7 @@ Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the sixth mathematical checkpoint |
+| Acceptance gate | This run's status at the seventh mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -110,8 +110,9 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     all four bubble factors and both tadpoles give the error
     `D/flay(k)^3 + D*μ²/flay(k)^6`. The family proof supplies common
     constants before choosing `μ = 1/L.val`. Its universal metric input
-    is constructed in unit 19; the upstream physical Taylor matching
-    remains an identified input.
+    is constructed in unit 19. Physical Taylor extraction and its immediate
+    analytic payments are expanded in units 27 and 34; deeper branch and
+    inverse suppliers remain explicit.
 14. [Joint large-field and packet producer](understanding/large_field_packet_producer_derivation.md):
     the common energy grant, correlated Gaussian estimate with shared
     warning witnesses, chart normalization, all six inherited logarithmic
@@ -138,7 +139,8 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     The original gauge-field arguments, whole path lengths and the
     distinct `fiery`, `largeT`, `temp` and `till` scales are retained.
     The unhit small-link gauges are constructed in unit 21; the remaining
-    E01/E04 and analytic local-field suppliers retain their stated scope.
+    E01/E03/E04 direct producers are expanded in unit 33; their analytic
+    Funds and nonlinear-field suppliers retain their stated scope.
 18. [Repeated Mayer logarithm](understanding/repeated_mayer_log_derivation.md):
     the full repeated-label series keeps `1/(m+1)!`. Parent counting
     gives `binomial(2m,m)*m! ≤ 4^m*m!`; graph cancellation precedes
@@ -201,7 +203,8 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     the full stationary third/fourth tensors, all three negative inverse-Hessian
     exchange terms, exact 1/6 and 1/24 normalizations, and successive whole-activity
     subtraction. The actual nonlinear/loop payments retain every rate and the
-    strict exponent reserve 1/160; their deeper analytic producers remain explicit.
+    strict exponent reserve 1/160. The immediate analytic payments are
+    expanded in unit 34; deeper stationary and weighted inverse inputs remain.
 28. [Common countable word horizon and heat selection](understanding/countable_phase_heat_selection_derivation.md):
     one horizon is chosen before the character tables and chambers. Full-word
     continuity and the complete second-moment identity give a common
@@ -226,6 +229,30 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     equality gives one operator bounded by the original norm, including
     zero, and preserves the same all-copy constants for every character.
 
+
+33. [Actual E01/E03/E04 analytic producers](understanding/gauge_analytic_producers_derivation.md):
+    complete cover multiplicities, all kernel rows and columns, every natural
+    path label, both cutoff branches and the global selector give the actual
+    field bounds. The exact count is `25(2P.j+17)^4+P.j+15008`.
+    Complete column sums retain their positive block-size power.
+34. [Analytic physical Taylor payments](understanding/physical_taylor_analytic_producer_derivation.md):
+    all six Lapis receipts retain the full stationary graph, Hessian,
+    inverse/logdet recursion, complete atom family and every Jacobian factor.
+    One simultaneous radius purchase supplies all eleven Pigment conditions
+    before choosing the coupling; extensive cardinality costs stay explicit.
+35. [Full character derivatives and stress laws](understanding/character_derivative_stress_transfer_derivation.md):
+    one continuous character evaluator acts after complete operator identities
+    have been established with both exterior words. A single placement contains
+    the whole window; its shell weight excludes every collision and gives
+    full operator-valued integrability. Original derivative/stress labels and
+    both signed shell identities pass to every receiving table.
+36. [Complete mixed-cell estimate and continuum passage](understanding/mixed_cell_continuum_derivation.md):
+    the root of each entire exterior group is bounded using all fine-cell
+    copies, then all groups and main fields enter one coarse expectation.
+    Exact `5d−d−d=3d` margins price finitely many residue patterns.
+    Fixed-period cutoff convergence, the selected period limit and full
+    configuration continuity preserve the whole bound and replica exponents.
+
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
 from the same actual output construction. `Return.physical_shape` supplies
@@ -235,8 +262,8 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The twenty-eight source registries under [understanding/](understanding/) cover
-546 distinct source files and 4,975 distinct declaration locations. They record exact
+The thirty-two source registries under [understanding/](understanding/) cover
+602 distinct source files and 5,682 distinct declaration locations. They record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -276,16 +303,19 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: the analytic
-implicit-branch, Green and matrix-logdet suppliers behind the Taylor payments;
-the remaining E01/E03/E04 local-field suppliers; the analytic production of
-Cash/Renewed/Captain and local covariance; centered and mixed-cell bounds;
-the all-character hierarchy, derivative and stress producers; and the
-remaining chamber and relativistic reconstruction. The common countable
-horizon, almost-everywhere heat selection, norm-dense algebra, full Theme,
-operator-norm differentiation and sharp character-slab transfer now have
-their own bounded derivations and distinct reviews. The [sixth acceptance
-manifest](review/checkpoint_6_manifest.json) binds these 32 accepted units.
+reading frontier recorded separately in each derivation: the actual physical
+stationary Receipt and implicit branch; full weighted derivative-envelope and
+Green estimates; Funds and nonlinear-field inputs behind E01/E03/E04;
+Cash/Renewed certification, local covariance and Captain's smoothness;
+the physical centered CellHyp producer and common PointLimits existence;
+the remaining all-character hierarchy and chamber/relativistic reconstruction.
+The direct E01/E03/E04 producers, six analytic Lapis payments, exact matrix-logdet
+recursion, complete mixed-cell passage, and all-character derivative/stress
+transfer now have their own bounded derivations and distinct reviews.
+The [seventh acceptance manifest](review/checkpoint_7_manifest.json) binds
+these 36 accepted units. Ongoing density covariance, stationary-branch,
+character-hierarchy and relativistic-continuation units remain outside this
+checkpoint.
 Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
@@ -327,6 +357,10 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Operator-norm slab derivatives | Root | `pure_ym_replay` |
 | Complete-word Theme producer | `pure_ym_replay` | Root |
 | Sharp slabs in every character chamber | Root | `pure_ym_replay` |
+| E01/E03/E04 analytic producers | `identify_october_source` | `ym_proof_understanding` |
+| Analytic physical Taylor payments | `ym_proof_understanding` | `identify_october_source` |
+| Full character derivatives and stress laws | `pure_ym_replay` | Root |
+| Complete mixed-cell estimate and continuum passage | Root | `pure_ym_replay` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 
