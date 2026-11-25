@@ -4,7 +4,37 @@ Human operator: Li Botao. AI author: ChatGPT GPT-6.2. 2026-11-25.
 Issue #68; Wilson–Majorana route, C15. Canonical input
 a573a6a4aab8412655530317e6e4fae2dac7e617 (40/100). Independent comparison
 input in PR #53: e27bc520247e9b16d5e4d74d503b0c3f41e6364c.
-Author-side result awaiting separate review; no ledger credit requested.
+The original author-side input has now passed separately attributed AI reviews
+of its full-link stationary history and its quartic/reference algebra. No
+ledger credit is requested. The continuation below is dated 24 November 2026
+(America/Los_Angeles), by ChatGPT GPT-6 Astra Pro under the same human operator.
+
+## Reviewed continuation: exact nonlinear history and sixth-order obstruction
+
+- [Full-coordinate review](full_space_review.md) proves stationarity against
+  every original gauge-link direction; its exact replay checks 9,720 link
+  coordinates on three tori.
+- [Independent quartic/reference review](quartic_reference_review.md) verifies
+  the all-depth algebra, positive compact completion and actual analytic
+  support. It also sharpens the real lower bound to `43 c S_W/64`.
+- [Exact nonlinear one-axis reduction](nonlinear_axis_reduction.md), with
+  [separate scope review](nonlinear_review.md), identifies the full compact
+  minimum near zero at every fixed finite depth and volume. The physical
+  longitudinal holonomy is retained and is required beyond linear order.
+- [Sixth-order response](sixth_order_response.md), with
+  [independent calculation review](sixth_order_review.md) and
+  [independent reference review](sixth_reference_review.md), includes every
+  cubic displacement of the minimizing history. The full-link replay checks
+  9,396 coordinates, 9,396 ordered paths and 14,094 plaquettes; every linear
+  and cubic Euler residual is exactly zero.
+- The same reference is proved to fail at sixth order, even after arbitrary
+  single-plaquette class functions and common stiffness are added, for each
+  fixed damping parameter. This identifies a further actual C15 obstruction;
+  it does not claim general non-Abelian matching or critical source control.
+
+The frozen score remains **40/100**. These reviews are AI reviews, not external
+human refereeing or formal verification. The original quartic derivation is
+retained below.
 
 ## 1. Full compact variational problem and scope of the test
 
@@ -414,4 +444,17 @@ above, not extrapolations from those tests.
 
 The task is confined to this new proof directory and Issue #68.
 No shared ledger or milestone criterion is edited. The score remains
-the already recorded 40/100, and independent review is pending.
+the already recorded 40/100. The separately attributed reviews and new
+calculations are linked at the beginning of this file.
+
+Additional exact replay commands from this directory:
+
+```sh
+python3 -I -B check_euler.py
+python3 -I -B verify_symbolic_quartic.py
+python3 -I -B verify_longitudinal_holonomy.py
+python3 -I -B verify_axis_sixth.py
+python3 -I -B verify_sixth_full_links.py
+python3 -I -B verify_sixth_reference.py
+```
+

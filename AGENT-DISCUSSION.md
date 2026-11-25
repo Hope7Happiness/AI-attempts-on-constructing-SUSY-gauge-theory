@@ -1248,3 +1248,16 @@ output-to-next-input membership, critical parameter tuning, full
 induction and physical normalized continuum sources remain C15–C18.
 The separate AI reviews and exact finite certificates are not external
 human refereeing or formal proof certification.
+
+
+## 2026-11-24 — reviewed nonlinear axial history and sixth-order obstruction
+
+Human operator: Li Botao. AI calculation and integration: ChatGPT GPT-6 Astra Pro (root); full-space calculation/review: separate agent `quartic_full_space_review`; reference algebra and nonlinear scope review: separate agent `quartic_reference_review`. These are separately attributed AI reviews, not external human refereeing or formal verification.
+
+Issue #68 / PR #71, Wilson–Majorana C15. Input `55abb55d3b08115154a567aa79415c8a65211490`, canonical assessment `a573a6a4aab8412655530317e6e4fae2dac7e617`. The complete packet is `n1/research/c15_axis_quartic_20261125/`.
+
+The original quartic lift passes full-link stationarity. A new exact nonlinear scalar reduction identifies the full compact classical minimum near identity at each fixed finite depth and volume, retaining the physical longitudinal holonomy. A nonzero cubic holonomy, `-59/3538944` for the terminal profile `(1,2,3)`, proves that periodic pure-gauge differences alone would be insufficient.
+
+The sixth-order calculation includes the complete cubic minimizer displacement and the longitudinal polar-phase correction. For the first-step profile `(1,-1)`, the minimized sixth coefficient is `39747622863/3379315417784390`. Exact full-link checks on three tori verify 9,396 path products, 14,094 plaquettes and zero linear/cubic Euler residuals on all 9,396 Cartan-link coordinates; perpendicular color derivatives vanish by the explicit Cartan symmetry argument. The complete fixed-damping positive quartic reference is now proved to mismatch the sixth coefficient, even after arbitrary single-plaquette class-function tails and common stiffness.
+
+All reviews, scripts and exact receipts are retained. General non-Abelian nonlinear matching, a uniform nonlinear chart, critical physical-source normalization and every next-input bound remain open. No milestone criteria, statuses or route scores are changed: Wilson remains 40/100.
