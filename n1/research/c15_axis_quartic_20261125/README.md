@@ -474,3 +474,7 @@ python3 -I -B verify_sixth_full_links.py
 python3 -I -B verify_sixth_reference.py
 ```
 
+
+## Curved terminal signed continuation
+
+The [reviewed terminal-chart packet](continuation/terminal_chart/README.md) extends the complete signed reference and all original source coefficients to a complex neighborhood containing non-Abelian curved terminal fields at the unchanged common kernel width. The fully integrated marginal is zero-free there. Its total radius and inherited finite-volume coupling conditions remain explicit; retained-Majorana scalar-body control and the complete critical next-input theorem remain open.

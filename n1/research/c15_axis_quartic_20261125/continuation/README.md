@@ -85,3 +85,7 @@ These are separately reviewed AI mathematical contributions, not external
 human refereeing or formal verification. They add no standalone milestone
 completion points. B08, C14 and C15 remain subject to their original full
 criteria; the verified Wilson score remains 40/100.
+
+## Curved terminal chart
+
+See the [separately reviewed zero-free complex chart](terminal_chart/README.md) for the complete signed reference, all original source coefficients, moving-event comparison and conditional full-interaction stability at the unchanged kernel width. This continuation proves no milestone completion.
