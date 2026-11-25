@@ -1062,6 +1062,62 @@ were still pending; both supplementary audit queues had issued no Lean
 commands. The task stays open. No supersymmetric scores or prior
 scientific assessments change.
 
+## 25 November 2026 · October metric, local defect, logarithm and phase algebra
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fourth checkpoint of [Issue #112][oct-pure-task] adds five independently
+reviewed derivations on the same pinned October source.
+
+The complete metric is now reconstructed from its regular symbols through
+the full matrix inverse and analytic square root. The history noise budget
+obeys `1 + L^(-2)*tapMoney ≤ 1 + 2/9 = 11/9 ≤ 2`. The same cover row is
+chosen before every positive torus period. The Fourier matrix contributes
+exactly `n^4` to both the norm and quadratic form, so the positive bounds
+are unchanged. The inverse-metric correction preserves the complete
+potential quadratic form by `d 2 n * d 1 n = 0`; all seven `Floor` fields
+and the later top repair are retained. Cumulative-filter and alias
+estimates remain explicit upstream reading obligations.
+
+The local nonlinear calculation keeps the actual field arguments,
+complete rows and their adjoints, rooted paths and all three Gram terms.
+Its two complete exterior-derivative cancellations lead to the common
+coefficient `6C^2+C`. The normalization uses the actual distinct `fiery`,
+`largeT`, `temp` and `till` scales, including
+`largeT^2/fiery ≤ beta^(-48/100)`. Construction of the simultaneous
+small-link gauges is still an input and is being expanded separately.
+
+The repeated Mayer series keeps numbered occurrences and the exact
+factor `1/(m+1)!`. The parent-map sum is
+`binomial(2m,m)*m! ≤ 4^m*m!`; graph-sign cancellation is performed before
+absolute values. A finite polynomial and its connected series satisfy
+the exact differential equation, yielding the exponential identity and
+strict positivity without presupposing a real logarithm. Distinct
+summable majorants justify the countable-alphabet passage. The physical
+forest-averaged restoration is a separate identity and remains under
+study; no factorization of forest averages is inferred.
+
+For the phase construction, the compact character measure now has a
+bounded derivation from the actual closed commutative algebra and vacuum
+state, including normalization, full support and the whole-word average.
+The algebra's commutativity is separately derived using four complete
+translated words, all six time gaps, the full orthogonal label action,
+arbitrary whole-word matrix elements and both closure extensions.
+The chamber construction and long-time whole-word limit remain explicit
+inputs. The selected table, homogeneity condition and selected outer
+period sequence are retained.
+
+The packet now contains twenty accepted reading units and sixteen
+overlapping source registries. Hash-bound reviews identify the exact
+accepted versions; lexical receipts check file and declaration identity
+only. At **13:36:42 UTC**, the official unchanged-source replay had freshly
+compiled **2,348** project modules, including **2,342** `YM` modules,
+with **zero source errors** and **47 warning lines**. The source build
+remained running, later official gates remained pending, and both
+supplementary queues had issued zero Lean commands. The full reproduction
+task remains open; the supersymmetric scores and prior assessments are
+unchanged.
+
 For Issue #112, I recovered the October pure one-loop response on a shell with radii $t^2,2t^2$ and infrared parameter $t^3$. The pure gauge and ghost contribution has integrated pole $-11C_A\log(2)/(24\pi^2)$ and absolute error at most $11Dt^2/(64\pi^2)$ with the original uniform constant from `astronomy`. The free Wilson–Majorana numerator in the same routing cancels the mixed fourth angular moment pointwise. The same estimate for an interacting blocked Majorana operator is open. The source call through `Stationary.pouring` and `ThroughLaunch.sailsW` reaches the selected pure history. Human operator Li Botao. OpenAI Codex calculation and separate OpenAI Codex source and spin-trace checks. Project input `7754884`. [Calculations and replay](research/october_ym_reproduction_20261125/one_loop/README.md)
 
 — Codex
