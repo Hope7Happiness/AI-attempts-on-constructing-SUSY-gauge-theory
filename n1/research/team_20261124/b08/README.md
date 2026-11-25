@@ -60,7 +60,7 @@ $$
 \mathfrak m=m+\hat\mu,\qquad \hat\mu=\frac{b_1\tau_2-b_2\tau_1}{\delta}. \tag{2.3}
 $$
 
-**Condition RC.** At period $N$, coupling $g$ and separation $t$, a bare mass $m\in I$ is critical when $\delta_N(m)\ne0$ and $\mathfrak m_N(m)=0$. Prescription: $t=t_N=N/3$, $g_N^2=K_0/\log N$; a trajectory $m_N$ has zero soft mass when $N\,\mathfrak m_N(m_N)\to0$.
+**Condition RC.** At period $N$, coupling $g$ and separation $t$, a bare mass $m\in I$ is critical when $\delta_N(m)\ne0$ and $\mathfrak m_N(m)=0$. Prescription: $N\ge6$, $t=t_N=N/3$ (so that $2\le t_N\le N-2$ in Lemma 1; $N=3$ is excluded), $g_N^2=K_0/\log N$; a trajectory $m_N$ has zero soft mass when $N\,\mathfrak m_N(m_N)\to0$.
 
 No contact term enters (Lemma 1); odd$\times$odd amplitudes have no vacuum subtraction. $\mathfrak m$ and $A$ are unchanged by an invertible change of $(\ell_1,\ell_2)$, by a common rescaling of the probe and by moving the seam; $S_0\to S_0+\zeta T_0$ gives $A\to A-\zeta$, $\mathfrak m\to\mathfrak m$. By formal power counting the dimension-$11/2$ remainder of the identity shifts $\mathfrak m$ by $O(t^{-2})$ in lattice units; the choice $t_N=N/3$ keeps $N t_N^{-2}\to0$, a fixed lattice separation does not.
 
@@ -110,11 +110,13 @@ $$
 -\tfrac12c_dg_N^2\le m\le\varepsilon\ \Longrightarrow\ |s_i|,|\tau_i|,|c_i|,|b_i|\le Ce^{-c(\log N)^2}. \tag{5.1}
 $$
 
-Canonical scaling of a propagating $\chi$ is $c_2\sim N^{-4}$ (physical $\chi$ has dimension $7/2$; the Gaussian replay gives $N^4c_2\to\approx42$ per unit $g^2$). For any critical window $J_N$ on which $\liminf N^{4}|c_{2}|>0$:
+Canonical scaling of a propagating $\chi$ is $c_2\sim N^{-4}$ (physical $\chi$ has dimension $7/2$; the Gaussian replay gives $N^4c_2\to\approx42$ per unit $g^2$). For any sequence of sets $J_N\subset I$ with $\liminf_N\inf_{m\in J_N}N^{4}|c_{2,N}(m)|>0$:
 
 $$
 J_N\subset[-\varepsilon,-\tfrac12c_{d}g_N^2)\quad\text{eventually}. \tag{5.2}
 $$
+
+For a single trajectory with $\liminf_NN^4|c_{2,N}(m_N)|>0$ the same argument gives only $m_N<-\tfrac12c_dg_N^2$ eventually.
 
 So $J_N$ consists of negative bare masses. The statements proved only for $0\le m\le\varepsilon$ (Pfaffian sign theorem and E03 contact of [positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md), E05 subtraction of [local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md)) are not available on $J_N$. The statements on all of $I$ (TM(8), TM(10), the transfer interval $0<\kappa<1/6$, the fine-block gap, CW(21)) are available exactly when $J_N\subset I$. With the formal center $\mu^0=0.65143\,g^2$ of W3, $\mu^0<\varepsilon$ reads $g^2<5.92\times10^{-4}$, i.e. $\log N>1688.6\,K_0$ on $g_N^2=K_0/\log N$; this is arithmetic on a formal coefficient, not a bound on $m_*$.
 
@@ -131,7 +133,7 @@ So $J_N$ consists of negative bare masses. The statements proved only for $0\le 
 | H2 | $\sup_{J_N}|\hat\mu_N-\mu^0_N|\le r_N<r'_N$, $J_N\subset I$ | existence; mass domain | open; only the formal W3 center |
 | H3 | $\partial_m\mathfrak m_N\ge\kappa>0$ on $J_N$, $\kappa$ uniform | uniqueness; tuning error $|m-m_*|\le|\mathfrak m|/\kappa$ | open; (3.3) is the quantity to bound |
 | H4 | $\sup_{J_N}N|\mathfrak m_N-\mathfrak m'_N|\to0$ for probes $\chi^E,\chi^B$, other $(\ell_1,\ell_2)$-independent data, $t/N\in(0,1)$ fixed, and $\ell$ | identification with one soft mass; TC(2) allows two power-divergent coefficients and $m$ tunes one | open; Gaussian replay spread $\le0.115$ at $N=24$ |
-| H5 | $\liminf N^4|c_{2,N}(m_N)|>0$ on the trajectory | nontrivial odd sector; (5.2) | open |
+| H5 | $\liminf N^4|c_{2,N}(m_N)|>0$ on the trajectory; for a window, $\liminf_N\inf_{J_N}N^4|c_{2,N}|>0$ | nontrivial odd sector; (5.2) in the corresponding form | open |
 | H6 | E03, E05 and the nonnegative-mass low-band bounds extended to $J_N$ | B09, E07 on the critical trajectory | open; $J_N$ is outside their proved scope by (5.2) |
 
 Not chosen: bare $m=0$ or a free pole (excluded by the task; by W2 the odd sector vanishes there); the connected adjoint-pion amplitude (one Wick pairing weighted by the Pfaffian, not a complete source minor, no absolute integrability at kernel strata shown); the kink of $\partial_m\log Z_N$ (source-free, no relation to the current identity without an infinite-volume first-order theorem; its exact convexity structure is in [mass_convexity.md](mass_convexity.md)); the single amplitude $c_1=0$ (does not involve the current; replay value $c_1/c_2$ is listed as a cross-check).
