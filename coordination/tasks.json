@@ -980,6 +980,67 @@
         "n1/research/stage41_ward_20261124/"
       ],
       "issue_number": 104
+    },
+    {
+      "id": "stage41-physical-20261125",
+      "title": "Complete physical source, Ward and scalar bounds toward Wilson score 41",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Issue 107 continues Issue 104 and the accepted Wilson score 40 toward the requested complete point 41. The bounded packet improves the actual complete source functional, physical Ward mass response and full scalar first-output component, with a durable continuation record. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
+      "prerequisites": [
+        "Read live Issue 107, parent Issue 104, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
+        "Use canonical input 2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb, tree 31587ec76d6ec217afda33809b1576a5ffdf16d3, and the unchanged B08/C14/C15/C18 criteria. Preserve the separately pinned concurrent PR75/80/81/93/94/97/100/102/105 scopes and histories.",
+        "Retain the original Wilson regulator, all 12 Majorana coordinates per site, every source degree, contacts, saturation, original clovers and thermal seam, exact scalar vacuum and opposite reference compensation."
+      ],
+      "deliverables": [
+        "A bound for the entire original canonical source functional at h=2 with arbitrary joint gauge coefficients, exact original curvature powers, every mass mark and the physical zero-free disk.",
+        "The original full physical Ward reflection and signed mixed spectral determinant, with the actual transfer-state mass response on the fixed complete physical Hilbert space.",
+        "A complete first-output scalar theorem with frozen Gaussian and stationary fermion factors, Haar/guard density, full interacting logarithm, exact vacuum/holonomies, and unequal-coupling force and pair costs.",
+        "Distinct internal AI mathematical reviews and independent exact finite replays, a full unchanged-criterion audit, and a persistent continuation file specifying the next missing actual theorem."
+      ],
+      "acceptance": [
+        "Keep the complete physical source polynomial, original signed normalization and all mass/coupling/volume/reference domains. Additional physical-resolution source factors pay their actual primal norms.",
+        "Separate the proved shallow or nonnegative mass windows from the displaced critical window; retain the original t=N/3 prescription and all source jets and contacts.",
+        "Distinguish the entire scalar component on its stated flat-background link tube from the intrinsic curved domain, global compact envelope, and every actual repeated-input condition.",
+        "Preserve all 75 criteria, 225 complete route objects, 622 previous evidence records, both assessment files and map version unless an entire unchanged criterion is separately proved and reviewed.",
+        "A finite certificate, bounded component theorem, evidence append or publication adds no completion points. Keep the 41-point continuation open until the full unchanged criterion is established."
+      ],
+      "excluded_claims": [
+        "No score 41 from an upper bound, positive partition or transfer, shallow mass window, scalar component or exact finite replay.",
+        "No interacting critical trajectory, physical separated determinant lower bound, complete critical conditional/composite source estimate, actual repeated output inclusion or continuum theory is claimed."
+      ],
+      "depends_on": [
+        "stage41-ward-20261124"
+      ],
+      "source_commit": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/README.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/CONTINUE.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/final_criterion_review.md",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_physical_20261125/verification_manifest.json",
+          "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage41_physical_20261125/"
+      ],
+      "issue_number": 107
     }
   ]
 }

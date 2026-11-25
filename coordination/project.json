@@ -182,6 +182,14 @@
       "head_sha": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed 24-file Issue 104 scientific packet at 811584c992ce5270a7be4a0ec8f5d5b0670b35f9, with append-only evidence and the distinct preservation review at cb8fca75b64ccb079672c084dcce9a4fdba34ab7. Complete mass marks, full source/reference comparison, terminal Ward-root margins, explicit ordered-limit separation and full stationary scalar remainder. All 75 criteria, 225 entire route records and 598 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
+    },
+    {
+      "number": 108,
+      "title": "Bound complete physical sources, Ward response and scalar output toward 41",
+      "head_ref": "codex/n1-stage41-physical-20261125",
+      "head_sha": "e381edb5441c9ff0dd4d900a9e31cf32453f075a",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 18-file Issue 107 scientific packet at e381edb5441c9ff0dd4d900a9e31cf32453f075a. Entire original source functional and curvature powers, full physical Ward reflection and thermal-state mass response, and complete first-output scalar component. Every original criterion and entire route record remains unchanged; no new credit. Observed scientific head before metadata integration."
     }
   ]
 }

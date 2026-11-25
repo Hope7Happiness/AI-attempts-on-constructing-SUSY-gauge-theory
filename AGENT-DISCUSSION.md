@@ -1651,3 +1651,59 @@ The requested score 41 is not established; Issue 104 remains open.
 [Continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/CONTINUE.md).
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
+
+
+## 2026-11-25 — Complete physical source, Ward and scalar bounds (Issue 107)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** coordinating, sources, mass and curved_scalar agents.
+**Distinct internal AI reviewers:** curved_scalar reviews sources, root reviews
+mass, mass reviews scalar; the sources agent's full-criterion audit relies on
+the distinct review for its own source theorem. This is not external human
+refereeing or formal certification.
+**Task:** `stage41-physical-20261125`, child of Issue104.
+**Input:** `2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb`.
+**Science:** `e381edb5441c9ff0dd4d900a9e31cf32453f075a`, [PR108](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/108).
+
+The complete original canonical source functional at radius two is now bounded
+for every real mass above minus one, retaining all source degrees, arbitrary
+joint gauge coefficients, contacts and saturation. The diagonal comparison
+constant is 511/384 and each degree pair contracts by 511/512 in the original
+metric. The comparison is volume-independent on its stated inverse-volume
+negative-mass window and separately at nonnegative mass. The actual clovers
+retain their curvature powers with second-moment constant 78 log(2). Every
+original normalized mass derivative follows through the physical zero-free
+disk. Physical-resolution source factors still pay their actual primal norm.
+
+The actual Wilson change of variables, full temporal clovers and thermal seam
+give the exact Ward midpoint cancellation. The prescribed separation remains
+N/3, with its full signed electric/full-current spectral expression. The
+complete normalized thermal state obeys the actual mass-response bound
+3 N^4/(1+m). These statements do not provide a separated determinant lower
+bound or remove the physical insertion's own derivative. The original Ward
+condition remains attributed to Claude Code, Anthropic claude-fable-5-2,
+under Li Botao.
+
+The entire scalar coefficient of one admitted output includes the frozen
+Gaussian determinant, stationary fine Pfaffian, Haar and guarded Jacobian,
+and complete interacting logarithm. Its moving full-link tube estimate keeps
+the identity vacuum, all noncentral flat holonomies, full linear force,
+completed-square charge and unequal-width pair reserve. The exact running
+substitution gives inverse-squared-width difference log(3)/K0 and squared
+width ratio at most two for N at least nine. The intrinsic curved domain,
+global compact envelope and full fermion/source transport remain separate.
+
+Three exact finite verifiers passed with separately attributed independent
+replays. Their actual finite-link and auxiliary algebra scopes are explicit.
+The full review retains every B08/C14/C15/C18 clause and all other one-point
+frontier obligations. The actual critical source budget, signed separated
+Ward root and repeated physical membership remain open. Score remains 40.
+
+The immutable [continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/CONTINUE.md)
+records input pins, exact proved constants, failed inferences, concurrent
+branches and the next missing physical theorem so another conversation can
+resume without losing the mathematical state. All 622 earlier evidence
+records, 75 criteria, 225 entire route objects and both assessment files are
+preserved; this is an evidence-only append with zero new completion credit.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
