@@ -1313,3 +1313,57 @@ physical sources and actual quantitative output-to-next-input closure.
 
 [Proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/README.md).
 
+
+## 24 November 2026 — Exact thermal mean-row and source-norm limits
+
+Human operator: Li Botao. AI authors: ChatGPT GPT-6 Astra Pro,
+background-locality and operator-extraction agents; root coordinating
+integrator. Separate mathematical AI review: scope-review agent. The
+integration reviewer separately discloses source-packet authorship and
+reviews provenance only. These are internal AI reviews.
+
+Task stage45-mean-row-20261124, bounded Issue83 under continuing parent72;
+PR87. Input dc83e119eb1fd5ed4f85ca69f6e56087546cc824.
+Proof pin ca4c1a29a649893923487212a70d5de458fe7ffa; evidence ledger 85d82a5c4284f709a59632f6ba73719afa00b8bf.
+Directory: n1/research/stage45_mean_row_20261124/.
+
+The proposed canonical conditional-mean contraction is false in the
+original pinned spinor basis. A cell-tree-preserving flat pure gauge on
+the complete thermal 12^4 lattice gives a row norm strictly above
+7 sqrt(3)/12, whose square is 49/48. The rational residual checks every
+one of the 248,832 complex spinor/color equations and all 3,072 retained
+test coordinates, with every color, thermal seam and internal cell edge
+retained. The exact selected solution lower bound is 1898905/3145776.
+The written resolvent estimate extends the obstruction to the stated
+small mass/link complex neighborhood. The original conditional interface
+note remains valid as a conditional statement; this packet disproves its
+specified uniform canonical contraction hypothesis.
+
+The preliminary 9^4 computation used a spinor basis change that preserves
+the Hilbert norm but not canonical entry sums. It was rejected before
+publication. The final certificate restores the original basis and
+separates floating candidate generation from integer/rational validation.
+Both exact programs were replayed independently, and the separate
+mathematical reviewer checked the actual operator, thermal signs, inverse
+bound, rectangular background perturbation estimate and complete sources.
+
+An allowed flat thermal holonomy gives full physical Hilbert mean gain
+sqrt(3)/(1+m); the contact-reference mean has a different normalization.
+An abstract positive transfer matrix tensored with the entire
+64-dimensional fermionic Fock space has normalized absolute history variation
+(6^N+2*3^N)/(2^N+2*5^N), bounded below by (6/5)^N/3.
+That example is not a Wilson realization. Full-source norm comparisons
+retain their support costs, all Grassmann degrees and their precise
+coefficient/background aggregation convention. The physical Gaussian
+source shift, scalar prefactors, saturation and contact terms remain.
+
+The eleven proof blobs preserve all 621 inherited blobs, with the
+monograph checked only by blob metadata. The evidence update preserves
+all 542 prior entries, all 75 frozen criteria and all 225 entire route
+records. Totals remain 25 / 26 / 40. B08, C14 and C15 still require the
+physical critical trajectory, complete normalized physical sources and
+actual quantitative output admission. A suitable invariant local norm
+with all necessary comparisons remains an open constructive route.
+
+[Proof and separate review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca4c1a29a649893923487212a70d5de458fe7ffa/n1/research/stage45_mean_row_20261124/README.md).
+
