@@ -1,0 +1,20 @@
+{
+  "input_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "proof_commit": "fdc55663f45e6f1feea66f5111ce6cdde95d063e",
+  "proof_tree": "4d28d711bb57f2dc3e28c33a2d4595338e58d656",
+  "pull_request": 94,
+  "map_version": "1.0.0",
+  "scoring_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "unchanged_milestone_criteria": 75,
+  "unchanged_entire_route_records": 225,
+  "unchanged_previous_evidence_records": 553,
+  "added_evidence_records": 41,
+  "total_evidence_records": 594,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "new_points": 0,
+  "scope": "Structural evidence/accounting check, not analytic proof certification."
+}
