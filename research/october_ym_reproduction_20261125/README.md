@@ -17,15 +17,17 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 12:09:45 UTC on 25 November, 1,388 project modules had compiled freshly,
-including 1,382 `YM` modules, without a source-build error. The expected
-reference-challenge `sorry` warning and two original linter warnings are
-recorded. This is progress evidence, not successful completion of the build.
+At 12:57:51 UTC on 25 November, 2,194 project modules had compiled freshly,
+including 2,188 `YM` modules, without a source-build error. The log contained
+45 warning lines, including the expected reference-challenge `sorry` and
+original linter warnings. This is progress evidence, not successful completion
+of the build. Both supplementary audit queues were still waiting and had
+issued no Lean commands.
 Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the second mathematical checkpoint |
+| Acceptance gate | This run's status at the third mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -90,6 +92,36 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     reflection-positive finite sums, compact-cutoff estimate and
     cluster domination are derived with their complete hypotheses.
     The four-dimensional center-weight integral is exactly `16`.
+11. [Complete one-loop coefficient](understanding/one_loop_coefficient_derivation.md):
+    the full determinant variation, vector and ghost factors, raw second
+    derivative, invariant color form, angular moments, radial measure and
+    Fourier normalization give `-11*G.casimir/(24π²)` for the coefficient
+    of the kinetic `log L` term. The three momentum regions retain the
+    full error `A + A/(32π²) + 3D/(16π²)`.
+12. [One-loop physical supplier and history passage](understanding/one_loop_supplier_provenance.md):
+    the complete Ward and symmetry argument identifies the kinetic jet;
+    finite-volume Hessian matching, the paid fluctuation bound and actual
+    history constructors retain the same coefficient. Fixed strip and
+    budget choices precede the block and later shell parameters.
+13. [Uniform matrix remainder](understanding/one_loop_uniform_remainder_derivation.md):
+    complete inverse derivatives, the full vector coercivity identity,
+    all four bubble factors and both tadpoles give the error
+    `D/flay(k)^3 + D*μ²/flay(k)^6`. The family proof supplies common
+    constants before choosing `μ = 1/L.val`. The universal metric and
+    upstream physical Taylor matching remain identified inputs.
+14. [Joint large-field and packet producer](understanding/large_field_packet_producer_derivation.md):
+    the common energy grant, correlated Gaussian estimate with shared
+    warning witnesses, chart normalization, all six inherited logarithmic
+    channels, determinant chains and local factors give the complete
+    fixed-sector integral bound. Every factor reads the same Haar and
+    Gaussian variables; no independent-warning factorization is assumed.
+15. [Ordered infrared extraction](understanding/ordered_ir_extraction_derivation.md):
+    the two compactness steps, exact cell measure, distinct dominating
+    functions and reflection-positive limit retain one common table.
+    Full ultraviolet convergence identifies the old fixed-period limits
+    on the full mesh. The outer period sequence stays selected. The
+    phase-average identity is derived under its actual representation
+    and homogeneity hypotheses.
 
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
@@ -100,7 +132,7 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The six source registries under [understanding/](understanding/) record exact
+The eleven source registries under [understanding/](understanding/) record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -140,15 +172,16 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: the actual
-one-loop coefficient and its pre-block constants, nonlinear fluctuation
-estimates, the joint large-field probability and activity bounds supplied
-by `Target.issue`, repeating Mayer-log summation, resource-order assembly,
-and infrared compactness and phase/reconstruction internals. The stationary
-quadratic identities, physical root selection, calibrated history, source
-forest bound, ultraviolet Cauchy argument and scalar OS bridge now have
-their own derivations and scope reviews. Each completed reading unit
-must give its exact hypotheses, formula, estimate, supplier and source.
+reading frontier recorded separately in each derivation: the universal
+all-period metric lower bound and upstream physical Taylor matching,
+nonlinear local fluctuation and annulus estimates, repeating Mayer-log
+summation, and the actual character representation and reconstruction
+internals. The one-loop coefficient and uniform remainder, complete
+large-field invoice, and ordered infrared limit now have their own bounded
+derivations and reviews. Each completed reading unit must give its exact
+hypotheses, formula, estimate, supplier and source. The checkpoint manifest
+binds the reviewed note hashes; it does not convert the remaining imported
+estimates into completed derivations.
 
 Source pointers and successful compiler checks do not by themselves constitute
 an independent human-readable derivation of every analytic estimate. These
@@ -165,6 +198,10 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Stationary quadratic energy | `identify_october_source` | `ym_proof_understanding` |
 | Coupling reset, calibrated history and scalar OS bridge | Root | `identify_october_source` |
 | Ultraviolet Cauchy and connected-source propagation | `ym_proof_understanding` | `identify_october_source` |
+| Complete one-loop coefficient | Root | `ym_proof_understanding` |
+| Physical one-loop supplier and uniform matrix remainder | `ym_proof_understanding` | Root |
+| Joint large-field and packet producer | `identify_october_source` | `ym_proof_understanding` |
+| Ordered infrared extraction | Root | `identify_october_source` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 

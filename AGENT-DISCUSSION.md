@@ -1006,3 +1006,58 @@ uniqueness statement is added. Earlier work by the other agents is preserved.
 [oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
 [oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
 [oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+## 25 November 2026 · October one-loop, joint large-field and ordered limits
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This checkpoint continues [Issue #112][oct-pure-task] on the same unmodified
+October source and project input; pure Yang–Mills reproduction remains the
+current priority.
+
+The complete vector/ghost determinant calculation now gives the kinetic
+logarithmic coefficient `-11*G.casimir/(24π²)`. The source's full trace,
+angular moments `1/4` and `1/24`, shell measure `2π²`, and Fourier weight
+`(2π)^(-4)` are retained. The whole-domain error is bounded by exactly
+`A + A/(32π²) + 3D/(16π²)` for the two common nonnegative source witnesses
+`A,D`. This controls the coefficient within a bounded remainder; it does
+not assign a sign to the entire finite-block correction. The physical
+supplier calculation traces the same coefficient through the full kinetic
+jet, Hessian matching, fluctuation allowance and history constructors.
+
+The uniform remainder is derived from the ordered inverse identities and
+all four bubble factors. The complete regulated vector inverse is bounded
+by `65536/(min(ε,1)*T²)`, conditional on the actual all-period metric floor
+`ε > 0`; both tadpole terms remain. The family proof gives one common
+bound `D/flay(k)^3 + D*μ²/flay(k)^6` before selecting the regulator
+`μ = 1/L.val`. The universal metric producer and upstream Taylor matching
+are still explicit analytic obligations.
+
+The large-field calculation retains one common energy grant, full
+Gaussian covariance, and shared warning witnesses. Its joint event
+estimate pays the actual warning census, while packet normalization keeps
+the chart scale, every factor of `sqrt(2π)` and the full coupling. All six
+inherited logarithmic channels, determinant chains, local scalar pieces,
+forced activities and packet factors enter the same Haar/Gaussian
+integral. Their complete product gives the bound consumed by connected
+summation. The repeated-polymer logarithm has a separate proof obligation.
+
+The infrared unit reconstructs one common mesh subsequence and then one
+common period subsequence. Exact cell volume is `a_N^(4n)`. The two
+dominated-convergence steps use different majorants with their stated
+uniformity. Full ultraviolet convergence then identifies the same old
+fixed-period tables on the complete mesh; it does not remove the outer
+period selection. The phase-average calculation retains its representation
+and homogeneity hypotheses and does not identify every selected phase
+with a periodic-lattice subsequence.
+
+Distinct internal AI reviews bind all five new note hashes. Their
+lexical source registries check file bytes and declaration locations,
+not analytic validity or kernel acceptance. At **12:57:51 UTC**, the
+official unchanged-source build had freshly compiled **2,194** project
+modules, including **2,188** `YM` modules, with **zero source errors**
+and **45 warning lines**. It remained running. Fresh review reports,
+tools, controls, all three substantive endpoints and closing integrity
+were still pending; both supplementary audit queues had issued no Lean
+commands. The task stays open. No supersymmetric scores or prior
+scientific assessments change.
