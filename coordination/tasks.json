@@ -1062,6 +1062,55 @@
         "n1/research/stage41_domain_20261125/"
       ],
       "issue_number": 107
+    },
+    {
+      "id": "october-route-w2-fermion-block",
+      "title": "W2: covariant ratio-3 Majorana block, uniform decay and covariance",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Review note 15 and complete the covariant centred ratio-3 fermion block: composition over sub-steps, decay of (D+aQ^TQ)^{-1} uniform in sub-steps, level and volume on every compact field, and its covariance group under the antiperiodic seam compatible with the October BlockControl.",
+      "prerequisites": [
+        "Read Issue 85, ROUTE.md (Proposition P, Theorem T, work packages) and the live work-package Issue; claim by assignment and comment.",
+        "Use the canonical Wilson packets on codex/n1-milestone-map-20261124 and the October source yang-mills-group/YM@b379615 read-only; cite October statements by path, declaration and line."
+      ],
+      "deliverables": [
+        "Independent review and replay of note 15.",
+        "Uniform exponential decay of the fluctuation propagator in coarse units.",
+        "Covariance group under thermal boundary conditions and compatibility with Calendar.BlockControl."
+      ],
+      "acceptance": [
+        "Constants independent of the number of sub-steps, the level and the volume.",
+        "Separately attributed review."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows; the packet supplies one interface of Theorem T of ROUTE.md."
+      ],
+      "depends_on": [],
+      "source_commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "sources": [
+        {
+          "path": "n1/research/october_recovery_20261125/ROUTE.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/verify_majorana_block.py",
+          "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_route_20261125/w2_fermion_block/"
+      ],
+      "issue_number": 116
     }
   ]
 }
