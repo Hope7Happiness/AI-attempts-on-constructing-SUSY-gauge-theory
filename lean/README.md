@@ -94,3 +94,35 @@ This does not formalize the physical specialization or the saturation theorem.
 The [singular derivative note](PfaffianThreshold.md) isolates the two-source
 link derivative at corank four. Lean checks the order-counting equality case
 and two ordered-list lemmas for the leading exchange.
+
+## Witnessed Pfaffian blocking
+
+[PfaffianBlocking.lean](PfaffianBlocking.lean) proves that the ordered
+integer-valued Pfaffian factors if trailing vectors can be shifted to
+be orthogonal to the leading block. The leading list has even length.
+The shifts are arbitrary integer combinations of its vectors, furnished
+as witnesses. No determinant or invertibility hypothesis is used. The
+generic theorem reports only `propext` and `Quot.sound`.
+
+For an alternating block matrix `[[R,Y],[-Y^T,K]]`, the matrix-level
+witness equation is `R W = -Y`. The shifted trailing block is
+`K + W^T Y`. This is the analytic route to the two elimination
+orders of the [sampled-source identity](../n1/fermion_refinement.md):
+eliminate the site normalizer or the lifted fine kinetic block in the
+same augmented array. It avoids taking an inverse of either unlifted
+kinetic matrix.
+
+Two exact corank-two finite fixtures check the corresponding ordered
+Pfaffian values, after clearing the site denominator. The four-source
+fixture becomes zero if its last induced contact is deleted. These
+fixtures test the algebra, not reconstruction from gauge links. The
+general physical matrix specialization, scalar extension beyond
+integer values, and interacting-measure estimates are not formalized.
+
+Reproduce from this directory with the pinned Lean toolchain:
+
+```sh
+lean -o WardPfaffianContact.olean WardPfaffianContact.lean
+LEAN_PATH=. lean -o PfaffianAlternation.olean PfaffianAlternation.lean
+LEAN_PATH=. lean PfaffianBlocking.lean
+```
