@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-24",
+  "scope": "Eight executed exact finite checks. These verify their finite algebra and inequalities, not the analytic theorem or continuum limit.",
+  "runs": [
+    {
+      "script": "verify_admissible_fiber_geometry.py",
+      "script_sha256": "dfc130cef840afa1cad59ad9db3b527302bbc4330d7e355dda8a0404c6a1d143",
+      "exit_code": 0,
+      "certificate": "admissible_fiber_geometry_certificate.json",
+      "certificate_sha256": "b4822d6b0cdb264a29c3ed1a5bf4bbbc1fbd98f637fb6b752672b0737d56a114",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "gauge/verify_boundary_constants.py",
+      "script_sha256": "70f9ad9361e03ca052362f426ea17ec435e0bb3b8341320cdc3ce27c42601065",
+      "exit_code": 0,
+      "certificate": "gauge/boundary_certificate.json",
+      "certificate_sha256": "91927ac5f1f24117c95ea3f8f8bfc4a3039e831e9a24f43d63344b798604afa1",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "infrared/verify_full_source_mass_envelope.py",
+      "script_sha256": "30de89b43eeccd1f184232d5acaee5931854d7228c2b1e3755a5a30113ca6ba9",
+      "exit_code": 0,
+      "certificate": "infrared/full_source_mass_envelope_verification.json",
+      "certificate_sha256": "0a3226d76acc6fe4bf8e782c1769c634b5bb7d3571ea8be0142f6cdeb29b5521",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "perturbative/verify_compact_matching.py",
+      "script_sha256": "14db7730985afa8068f4aefde621a21ce6f0d52640e8a441e5f2da646185df46",
+      "exit_code": 0,
+      "certificate": "perturbative/matching_certificate.json",
+      "certificate_sha256": "fb3864bd92f1a13c6a3b33dcaabfc317337119d152ed6b9fc11ff1941b09471d",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "wilson/verify_exact_blocking.py",
+      "script_sha256": "db4e841ecfca2491df9996466069d8721bb99acafb96b8bbac3f692b17438aeb",
+      "exit_code": 0,
+      "certificate": "wilson/exact_blocking_verification.json",
+      "certificate_sha256": "e27a837d029e7ed7c802f8dbd2baa55bef13a9ccdd94c419207350d0956804f1",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "wilson/fine/verify_fine_block.py",
+      "script_sha256": "987c31bd7127946d608ca4e145d74416c7912cf68d4d762b47a524ce93bc923a",
+      "exit_code": 0,
+      "certificate": "wilson/fine/fine_certificate.json",
+      "certificate_sha256": "715e369c1ab55662ccc74b1d366b98de9c23638b597ef1cc0193cac5d51b4257",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "wilson/axial_mass/verify_axial_mass.py",
+      "script_sha256": "705655aeea8cd7b5c62ff76c16dd80a7d586e5d805fbdfec870f4ceba9787fd4",
+      "exit_code": 0,
+      "certificate": "wilson/axial_mass/axial_mass_verification.json",
+      "certificate_sha256": "f9419cba61c874f1472ad319299c60a501398ae4ac94c4645548414b9222ce03",
+      "replayed_output_matches_certificate": true
+    },
+    {
+      "script": "wilson/ward/verify_wilson_ward.py",
+      "script_sha256": "2d722ccbda0497d001a94faa5a1bcaaa582d559d701004260a112516d3e96d14",
+      "exit_code": 0,
+      "certificate": "wilson/ward/wilson_ward_certificate.json",
+      "certificate_sha256": "726c7fad80682700bc7fff3a78056dd69453449298db8aa1221e5af19cff884c",
+      "replayed_output_matches_certificate": true
+    }
+  ]
+}

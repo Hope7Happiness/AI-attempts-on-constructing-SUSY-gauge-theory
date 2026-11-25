@@ -129,9 +129,11 @@ def check_inversion_and_consistency():
     for first, second in combinations(range(4), 2):
         spin = gamma[first] * gamma[second]
         for axis in range(4):
-            square = spin.T * charge_conjugation * gamma[axis]
+            # The commuting-parameter odd derivation has Q A positive and
+            # Q lambda negative after the physical odd parameter is moved left.
+            square = -spin.T * charge_conjugation * gamma[axis]
             translation = charge_conjugation * (
-                int(axis == first)*gamma[second] - int(axis == second)*gamma[first])
+                -int(axis == first)*gamma[second] + int(axis == second)*gamma[first])
             assert (square + square.T)/2 == translation
 
     # Polarize the squared curvature Clifford matrix in every pair of planes.
@@ -211,7 +213,7 @@ if __name__ == "__main__":
     check_gauge_contact()
     print("Rotation coefficients at degrees eight, nine and ten: 0, 0, 1/2.")
     print("Inversion at degree nine: -15-8+24=1. Two permutation spinors, Ward tests (8,4).")
-    print("Squared gauge variation: all 24 coordinate/curvature components equal covariant translation.")
+    print("Squared gauge variation: all 24 components give positive translation modulo gauge.")
     print("36 curvature Clifford pairs and nine color trace factors give the zero-momentum contact.")
     print("192 proper rotations: 0 cubic spinor maps, 2 derivative contractions.")
     print("All 24 signed plane corners occur sixteen times in the full group.")

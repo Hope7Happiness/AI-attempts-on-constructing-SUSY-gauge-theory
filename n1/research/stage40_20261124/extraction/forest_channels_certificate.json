@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-24",
+  "human_operator": "Li Botao",
+  "ai_system": "GPT-6 Astra Pro",
+  "input_proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+  "exact_arithmetic": "SymPy rational complex matrices",
+  "local_channels": {
+    "complex_local_tensor_span": {
+      "vacuum": 1,
+      "mass": 6,
+      "one_derivative_majorana": 40,
+      "curvature_square": 21,
+      "total": 68
+    },
+    "mass_clifford_index_sets": [
+      [],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "one_derivative_clifford_index_sets": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "microscopic_thermal_group_order": 96,
+    "microscopic_invariant_dimensions": {
+      "vacuum": 1,
+      "mass": 1,
+      "one_derivative_majorana": 2,
+      "curvature_square": 2,
+      "total": 6
+    },
+    "claim": "The 68-dimensional family is a conservative complex span; the six-dimensional family requires the ordinary thermal coordinate action."
+  },
+  "forest_counterexample": {
+    "all_sites_in_cell": 81,
+    "all_fine_majorana_coordinates": 972,
+    "all_coarse_majorana_coordinates": 12,
+    "coisometry_identity": "both Q Q^dagger are exactly identity",
+    "root_block": "identity/9 in all four spinor copies for both forests",
+    "endpoint": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "endpoint_adjoint_difference": [
+      [
+        "-288/169",
+        "0",
+        "120/169"
+      ],
+      [
+        "576/845",
+        "-32/25",
+        "2856/4225"
+      ],
+      [
+        "168/845",
+        "24/25",
+        "-3392/4225"
+      ]
+    ],
+    "full_spin_color_frobenius_difference_squared": "429056/114075",
+    "changed_endpoint_count": 12,
+    "changed_endpoints": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        2
+      ]
+    ],
+    "fine_quadratic_kernel_changes": true,
+    "claim": "The two full normalized Majorana kernels are distinct; the root block forces any putative pointwise coarse intertwiner to identity, contradicted at the displayed endpoint."
+  },
+  "excluded_claims": [
+    "No claim that every allowed tensor coefficient is generated.",
+    "No claim that the integrated physical theory loses microscopic symmetry.",
+    "No connected compact complement bound or milestone completion."
+  ]
+}

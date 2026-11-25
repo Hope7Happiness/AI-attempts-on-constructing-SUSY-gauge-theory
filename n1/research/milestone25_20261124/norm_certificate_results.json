@@ -1,0 +1,47 @@
+{
+  "gaussian": {
+    "old_monomials_checked": 16,
+    "conditional_covariance_factors": {
+      "1/3": 2,
+      "1/2": 2
+    },
+    "singular_relative_density": "1+2*x0*x1; D=diag(0,0,2,2)",
+    "vacuum_coefficient": "0",
+    "saturated_integral": "-1/2",
+    "left_source_eta0_eta1_coefficient": "1/2",
+    "nonzero_coarse_density_with_zero_vacuum": {
+      "()": "3/50"
+    }
+  },
+  "reblocking": {
+    "fine_sites": 6,
+    "coarse_cells": 2,
+    "fine_polymers": 21,
+    "disjoint_fine_families": 233,
+    "connected_coarse_image_families": 88,
+    "exact_formal_coefficients_checked": 233,
+    "nonmultiplicative_same_cell_witness": [
+      0,
+      6
+    ]
+  },
+  "colored_product": {
+    "fine_sites": 4,
+    "polymers_per_color": 10,
+    "families_per_color": 34,
+    "connected_colored_families": 228,
+    "exact_formal_coefficients_checked": 1156
+  },
+  "conditional_haar": {
+    "group_order": 8,
+    "fiber_size_per_path": 64,
+    "ordered_coarse_products": [
+      "i",
+      "j"
+    ],
+    "cross_block_weight_average": "5/2",
+    "reweighted_joint_probability": "1/36",
+    "product_of_reweighted_marginals": "1/64",
+    "reweighted_covariance": "7/576"
+  }
+}

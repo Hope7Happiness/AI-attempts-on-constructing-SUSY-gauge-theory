@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "Exact finite identities only; analytic uniform estimates require the proof notes.",
+  "full_cell_sites": 81,
+  "adjoint_transport_group_size": 24,
+  "noncommuting_transports": true,
+  "forest_telescoping_identities": 81,
+  "maximum_path_length": 8,
+  "maximum_path_incidence": 54,
+  "coisometry_raw_gram": "81 times the 3-dimensional identity",
+  "full_source_schur_checks": 24,
+  "nonzero_saturated_coefficients_at_physical_zero": 7,
+  "physical_vacuum_pfaffians": [
+    "2",
+    "0",
+    "-1/5"
+  ],
+  "fine_gap": "1/2592",
+  "complex_chart_radius": "1/2654208",
+  "locality_rate": "1/1327104",
+  "analytic_neumann_bound": "1/8",
+  "physical_retained_inverse_used": false
+}

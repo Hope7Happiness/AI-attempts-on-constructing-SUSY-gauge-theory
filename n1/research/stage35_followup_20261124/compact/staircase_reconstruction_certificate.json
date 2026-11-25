@@ -1,0 +1,45 @@
+{
+  "method": "exact reduction of noncommuting free-group words",
+  "scope": "all side-three offsets, links and plaquettes on three complete periodic lattices",
+  "results": [
+    {
+      "coarse_side": 1,
+      "fine_side": 3,
+      "all_offset_paths_checked": 324,
+      "seam_offset_paths_checked": 324,
+      "all_fine_plaquettes_checked": 486,
+      "seam_fine_plaquettes_checked": 270,
+      "copies_of_each_coarse_plaquette": 9,
+      "forest_links_per_cell": 80,
+      "nonforest_links_per_cell": 244,
+      "boundary_links_per_cell": 108,
+      "all_noncommuting_word_equalities_passed": true
+    },
+    {
+      "coarse_side": 2,
+      "fine_side": 6,
+      "all_offset_paths_checked": 5184,
+      "seam_offset_paths_checked": 2592,
+      "all_fine_plaquettes_checked": 7776,
+      "seam_fine_plaquettes_checked": 2376,
+      "copies_of_each_coarse_plaquette": 9,
+      "forest_links_per_cell": 80,
+      "nonforest_links_per_cell": 244,
+      "boundary_links_per_cell": 108,
+      "all_noncommuting_word_equalities_passed": true
+    },
+    {
+      "coarse_side": 3,
+      "fine_side": 9,
+      "all_offset_paths_checked": 26244,
+      "seam_offset_paths_checked": 8748,
+      "all_fine_plaquettes_checked": 39366,
+      "seam_fine_plaquettes_checked": 8262,
+      "copies_of_each_coarse_plaquette": 9,
+      "forest_links_per_cell": 80,
+      "nonforest_links_per_cell": 244,
+      "boundary_links_per_cell": 108,
+      "all_noncommuting_word_equalities_passed": true
+    }
+  ]
+}

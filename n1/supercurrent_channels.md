@@ -136,16 +136,16 @@ The symmetric matrix $C\gamma(n)$ is invertible, so the polynomial $\xi^T C\gamm
 
 ## 7. The squared continuum variation on bosonic probes of the original measure
 
-Let $Q_\xi$ act as the odd continuum supersymmetry derivation on field expressions, with commuting parameter $\xi$ and $\delta A_\mu=-\lambda^TC\gamma_\mu\xi$, $\delta\lambda=-\gamma(F)\xi$ in each Pauli color component. On the gauge potential its square is
+Let $Q_\xi$ act as the odd continuum supersymmetry derivation on field expressions, with commuting parameter $\xi$ and $Q_\xi A_\mu=+\lambda^TC\gamma_\mu\xi$, $Q_\xi\lambda=-\gamma(F)\xi$ in each Pauli color component. The relative sign follows by moving the physical odd parameter to the left; the [regulated physical source identity, Section 2](research/milestone25_20261124/regulated_ward_functional.md) gives the parity conversion and checks cancellation of the continuum action variation. On the gauge potential its square is
 $$
-Q_\xi^2 A_\mu=-\xi^T C\gamma(F)\gamma_\mu\xi
-=v^\nu F_{\mu\nu}
-=\nabla_\mu(v^\nu A_\nu)-v^\nu\partial_\nu A_\mu,
+Q_\xi^2 A_\mu=+\xi^T C\gamma(F)\gamma_\mu\xi
+=-v^\nu F_{\mu\nu}
+=-\nabla_\mu(v^\nu A_\nu)+v^\nu\partial_\nu A_\mu,
 \qquad v^\nu=\xi^T C\gamma^\nu\xi.
 $$
-Indeed $\gamma(F)^T C=-C\gamma(F)$. The three-form Clifford part of $C\gamma(F)\gamma_\mu$ is antisymmetric in the two commuting ghost slots. The vector part is $-C\gamma^\nu F_{\mu\nu}$. Locally the first term of the last expression is an infinitesimal gauge transformation. On a gauge-invariant bosonic local polynomial $Q_\xi^2$ is therefore minus the translation by $v$ at the level of its differential operator. This can equivalently be checked on the curvature and its covariant jets, so it applies on every bundle. The square of an odd derivation is an even derivation.
+Indeed $\gamma(F)^T C=-C\gamma(F)$. The three-form Clifford part of $C\gamma(F)\gamma_\mu$ is antisymmetric in the two commuting ghost slots. The vector part is $-C\gamma^\nu F_{\mu\nu}$. Locally the first term of the last expression is an infinitesimal gauge transformation. On a gauge-invariant bosonic local polynomial $Q_\xi^2$ is therefore the translation by $v$ at the level of its differential operator. This can equivalently be checked on the curvature and its covariant jets, so it applies on every bundle. The square of an odd derivation is an even derivation.
 
-For example form $\mathcal O(y)$ as a product of gauge-invariant curvature polynomials at $y$ plus fixed displacements, evaluated on $\nabla^0[U]$. Take its physical Fourier component $\mathcal O_p=\int_{T^4}e^{-\mathrm i p\cdot y}\mathcal O(y)\,\mathrm d^4 y$ with $p=(2\pi/\ell)j$ and $j\in\mathbb Z^4$. First take the algebraic square on the field expression, then evaluate its resulting bosonic polynomial. Integration by parts gives $Q_\xi^2\mathcal O_p=-\mathrm i(v\cdot p)\mathcal O_p$. By invariance of the original Haar, action and Majorana density under one-site translations,
+For example form $\mathcal O(y)$ as a product of gauge-invariant curvature polynomials at $y$ plus fixed displacements, evaluated on $\nabla^0[U]$. Take its physical Fourier component $\mathcal O_p=\int_{T^4}e^{-\mathrm i p\cdot y}\mathcal O(y)\,\mathrm d^4 y$ with $p=(2\pi/\ell)j$ and $j\in\mathbb Z^4$. First take the algebraic square on the field expression, then evaluate its resulting bosonic polynomial. Integration by parts gives $Q_\xi^2\mathcal O_p=+\mathrm i(v\cdot p)\mathcal O_p$. By invariance of the original Haar, action and Majorana density under one-site translations,
 $$
 (1-e^{\mathrm i a p_\mu})\langle\mathcal O_p\rangle_{g,0}=0
 \quad\text{for each axis }\mu,\qquad

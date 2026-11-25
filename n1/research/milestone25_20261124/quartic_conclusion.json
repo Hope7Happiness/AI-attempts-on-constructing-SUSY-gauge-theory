@@ -1,0 +1,73 @@
+{
+  "milestone": "C07",
+  "weight": 1,
+  "recommended_status": {
+    "native_original": "partial",
+    "native_corners": "partial",
+    "wilson_majorana": "open"
+  },
+  "earned_points": 0,
+  "decision": "Do not close C07. The exact density coefficient is known, and the full leading lifted-law quartic has a rooted bound at the coarse identity; the actual finite-coupling kernel still lacks a normalized conditional gauge-covariance/mixing bound and a volume-uniform remainder estimate.",
+  "fixed_criteria_preserved": true,
+  "new_derivations": [
+    "All fourth density coefficients equal the expected four-by-four Pfaffian of the complete Majorana matrix; the action coefficient is its connected covariance after subtracting the quadratic product.",
+    "For the correct lifted law at coarse identity, the full leading g^2 interaction kernel is the contraction of two complete Dirac derivatives with the inverse constrained gauge Hessian. Its rooted exponential norm is bounded uniformly in size by explicit geometric sums.",
+    "The preceding leading-coefficient statement is proved separately for the original and four-corner actions using their own measures; their equal free Hessian makes the two leading coefficients identical.",
+    "For the actual physical conditional weak-coupling law, the complete vacuum Pfaffian weights the twelve fine-mean Gaussian coordinates by 4 det(M^T M). Their covariance is exactly multiplied by 3/2, giving an additional one-half Gaussian-regression covariance and a 1/V_c contribution between translates of a suitable local response.",
+    "That physical-law leading covariance is not the logarithmic action vertex, and its fixed-volume weak-coupling statement cannot be promoted to the logarithmic physical sequence without uniform remainder control."
+  ],
+  "missing_to_close": [
+    "A rooted bound on the actual, not only leading, connected fourth kernel under the normalized lifted conditional gauge measure.",
+    "Uniform control in the spatial volume and on the required external coarse backgrounds, including a sufficient estimate for exceptional backgrounds.",
+    "A conditional covariance/mixing bridge between separated gauge neighborhoods, compatible with the actual admissibility domain, Haar Jacobian, gauge action and gapped heat factor.",
+    "If the physical source-free law is used for any claim, include its physical Pfaffian and recompute the mean/covariance; do not equate it with the action coefficient."
+  ],
+  "counterexample_scope": "The full-spin/color matrix model proves that deterministic fermion locality, a gapped lift, Ginsparg-Wilson identities, physical Pfaffian inclusion, a g^2 trace variance and global volume-exponential Gaussian comparisons do not imply rooted quartic locality. It is not asserted to be the specified SU(2) gauge model.",
+  "verification": {
+    "command": "python stage25-new/quartic/verify_quartic_obstruction.py",
+    "result": "passed",
+    "exact_quartic_entries": 70026,
+    "exact_gaussian_covariance_entries": 144,
+    "certificate": "quartic_certificate.json",
+    "no_spectral_deletion_or_physical_mode_restriction": true
+  },
+  "review": {
+    "reviewer": "separate symmetry audit agent in the same session",
+    "reviewed_claim": "3/2 determinant-weighted Gaussian covariance, regression correction, and the conditional locality implication",
+    "result": "confirmed, with the precision that one may select a fixed-range response from a finite list and then pass to a volume subsequence; the draft includes this qualification",
+    "not_claimed": "external refereeing or independent reproof of every repository input"
+  },
+  "other_milestone_credit": "None established by this lane. The partial leading-coefficient theorem should not be reassigned to an unrelated existing point to reach the target score.",
+  "artifacts": [
+    "quartic_analysis.md",
+    "verify_quartic_obstruction.py",
+    "quartic_certificate.json",
+    "quartic_conclusion.json"
+  ],
+  "source_snapshot": {
+    "ref": "a0807675f124c27be485c4fbb7f84976ba4956c5",
+    "files": [
+      {
+        "path": "n1/physical_gluino_block.md",
+        "sha256": "42951235de2887bb4ab301be7f9ccc3a6faa938ac1d08ddefe2b4c622c15205e"
+      },
+      {
+        "path": "n1/physical_block_fluctuations.md",
+        "sha256": "f15cdf3262d29beb6bc63a986f96204b4f1fc9e5573684b92c88891b74a9984d"
+      },
+      {
+        "path": "n1/projected_gluino_fluctuations.md",
+        "sha256": "ff99492949a0977441d072f0dd8212596f7462ac9013b3f58ddafed824e350ed"
+      },
+      {
+        "path": "n1/vacuum_gauge_integral.md",
+        "sha256": "2926750ee9bcecf01caefb6d0d716687518d79de1fd3177b8dd7c326886d69f3"
+      },
+      {
+        "path": "n1/plaquette_rotations.md",
+        "sha256": "7a3202dd23fb54033aa3fc88f66e5de753b7cb1f1a2b92e5c0fb201ed3ddfb51"
+      }
+    ]
+  },
+  "repository_modified": false
+}

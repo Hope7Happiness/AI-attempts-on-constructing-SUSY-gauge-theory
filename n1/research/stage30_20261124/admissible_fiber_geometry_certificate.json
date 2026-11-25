@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational bounds; no floating-point tolerance",
+  "amplitude": "1/16",
+  "threshold": "4095/65536",
+  "endpoint_upper_bound": "10482347/167772160",
+  "midpoint_lower_bound": "6143/98304",
+  "endpoint_admissibility_margin_lower_bound": "853/167772160",
+  "midpoint_violation_margin_lower_bound": "1/196608",
+  "fine_period": 6,
+  "plaquettes_enumerated": 7776,
+  "plaquette_counts": {
+    "identity": 7765,
+    "single_link": 10,
+    "two_links": 1
+  },
+  "tree_edges_enumerated": 1280,
+  "chosen_edges_are_free_forest_coordinates": true,
+  "chosen_edges_leave_every_coarse_link_identity": true,
+  "scope": "Finite certificate for the analytic nonconvexity proof; no correlation bound or milestone completion is certified."
+}

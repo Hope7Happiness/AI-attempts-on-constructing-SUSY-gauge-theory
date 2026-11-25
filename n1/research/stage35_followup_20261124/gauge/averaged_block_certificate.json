@@ -1,0 +1,87 @@
+{
+  "scope": "Exact finite identities only. Analytic uniform bounds are in the proof notes.",
+  "full_gauge_matrix_dimension_six": 15552,
+  "full_gauge_matrix_dimension_eighteen": 1259712,
+  "all_color_multiplicity": 3,
+  "planes": [
+    {
+      "plane": [
+        0,
+        1
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    },
+    {
+      "plane": [
+        0,
+        2
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    },
+    {
+      "plane": [
+        0,
+        3
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    },
+    {
+      "plane": [
+        1,
+        2
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    },
+    {
+      "plane": [
+        1,
+        3
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    },
+    {
+      "plane": [
+        2,
+        3
+      ],
+      "variance_direct_and_all_aliases": "370206691/2579260320",
+      "source_normalization": "per unit color and per g^2",
+      "zero_mode_numerators_exactly_zero": 1,
+      "alias_summands_checked": 4860,
+      "connector_cancelled": true,
+      "composition_b9_exact": true,
+      "lifted_noise_square_norm": "76/243"
+    }
+  ],
+  "status": "passed"
+}
