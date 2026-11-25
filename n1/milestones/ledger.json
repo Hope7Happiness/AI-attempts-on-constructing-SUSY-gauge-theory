@@ -6972,6 +6972,226 @@
       "pull_request": 109,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/README.md",
+      "path": "n1/research/cliff40_20261126/03/README.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "974a344b62920b4afc94f290ceb19d5e94412506",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/README.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/admitted_curved_history.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/exact_certificate.json",
+      "path": "n1/research/cliff40_20261126/03/exact_certificate.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "c26ca0215f0a29b93ebcecf388b3f640c1bbcb93",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/exact_certificate.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/review_by_forced142.md",
+      "path": "n1/research/cliff40_20261126/03/review_by_forced142.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "3e6129dfcd7b6b9a688231f4e188b0264c56470e",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/review_by_forced142.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/source_registry.json",
+      "path": "n1/research/cliff40_20261126/03/source_registry.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "2a5344281cc79e54fdf008ffd8b394851fa4d454",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/source_registry.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/verify_admitted_history.py",
+      "path": "n1/research/cliff40_20261126/03/verify_admitted_history.py",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "0b4ee15314f97ba1e584c4e7951cc8988ade0d76",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/verify_admitted_history.py"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/README.md",
+      "path": "n1/research/cliff40_20261126/08/README.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "ba05d49e67ae1ea0831e3a8fdfb52e7171516839",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/README.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/interacting_forced_invoices.md",
+      "path": "n1/research/cliff40_20261126/08/interacting_forced_invoices.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "41e53f050ebd49a5559ef6700b36e7c8818f73fb",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/interacting_forced_invoices.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/moving_majorana_certificate.json",
+      "path": "n1/research/cliff40_20261126/08/moving_majorana_certificate.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "c530b71baa633cc4a665bb7fdb834208914c9ef6",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/moving_majorana_certificate.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/review_by_cumulant144.md",
+      "path": "n1/research/cliff40_20261126/08/review_by_cumulant144.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "d0d2629385bb0e56deac485ba9d92998e5258e68",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/review_by_cumulant144.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/source_registry.json",
+      "path": "n1/research/cliff40_20261126/08/source_registry.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "6c34d51dcb4ffd2bd38e93835361321525291cbf",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/source_registry.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/verify_moving_majorana_invoices.py",
+      "path": "n1/research/cliff40_20261126/08/verify_moving_majorana_invoices.py",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "b392833f96763a6b1103d5068d23b0aa45a71663",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/verify_moving_majorana_invoices.py"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/CONTINUE.md",
+      "path": "n1/research/cliff40_20261126/10/CONTINUE.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "490fd65d5a6098e689b24fae265f1955d7373e5c",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/CONTINUE.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/README.md",
+      "path": "n1/research/cliff40_20261126/10/README.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "102683a9313ebaea1dc631dc61637164103da032",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/README.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/marked_response_certificate.json",
+      "path": "n1/research/cliff40_20261126/10/marked_response_certificate.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "530ace5692defbec08ab922267b0e5669a906495",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/marked_response_certificate.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/review_by_gap137.md",
+      "path": "n1/research/cliff40_20261126/10/review_by_gap137.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "b9892e1b12163affda123a9fb489b5cb23ab7248",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/review_by_gap137.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/verify_marked_responses.py",
+      "path": "n1/research/cliff40_20261126/10/verify_marked_responses.py",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "8e3aec7d664ea0f573b3bc9b957c2dba3ea390cd",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/verify_marked_responses.py"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/README.md",
+      "path": "n1/research/cliff40_20261126/README.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "4c564bc03fd398380be21d67d7514dbffc7e49ff",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/README.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/integrated_replay_receipt.json",
+      "path": "n1/research/cliff40_20261126/integrated_replay_receipt.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "b68ac03e48b2c13c30664a01cd646c5f4cea1168",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/integrated_replay_receipt.json"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/reproduce.py",
+      "path": "n1/research/cliff40_20261126/reproduce.py",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "85f6d7c214b5306e1e0f0c52dbe34f8e1dd1f479",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/reproduce.py"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/review/integration_scope.md",
+      "path": "n1/research/cliff40_20261126/review/integration_scope.md",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "e84d0df4c748a18c4b71f991a9b792ed23d63707",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/review/integration_scope.md"
+    },
+    {
+      "id": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/verification_manifest.json",
+      "path": "n1/research/cliff40_20261126/verification_manifest.json",
+      "commit": "0e175ed47901ee45e0e6d9fbf9d54a6476915191",
+      "blob_sha": "379742e2b39486f999b74d7b7ac5e42ffad4cc03",
+      "availability": "open_pull_request",
+      "pull_request": 156,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -13727,6 +13947,51 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/admitted_curved_history.md",
+          "sections": "Changing-calendar free gap; actual curved-history admission; explicit finite-depth signed-mass tube",
+          "scope": "Bounded fluctuation-operator theorem. Actual conditional averaging, the complete generated quadratic residual and the complementary field region remain unproved. No C15 acceptance or route status closes."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/interacting_forced_invoices.md",
+          "sections": "Moving normalized Gaussian; exact source completion; complete local invoices and six original warning categories",
+          "scope": "Conditional local response and forced-invoice supplier, with explicit bare complete-source value bounds. Actual chart factorization, effective path admission and ordered source/jet budgets remain open. The failed uncompleted source budget is retained and repaired. No physical next-input closure."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/README.md",
+          "sections": "Coefficientwise marked-cluster theorem; affine responses; 8/3 local logarithm stability; nonlinear scores and direction budgets",
+          "scope": "Analytic activity-to-response implication. A source-stable chart identity and full local marked Hit prices for the actual modified conditional density remain unproved. No actual posterior mixing or coupled trajectory claim."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/03/review_by_forced142.md",
+          "sections": "Distinct-agent review of 03 and exact certificate comparison",
+          "scope": "Separately attributed internal same-family AI review of the bounded theorem; not external human refereeing or formal verification."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/08/review_by_cumulant144.md",
+          "sections": "Distinct-agent review of the complete-source corrected 08 proof",
+          "scope": "Internal same-family AI review with exact replay, normalization and source-completion checks; physical factorization and path suppliers remain open."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/10/review_by_gap137.md",
+          "sections": "Distinct-agent review of coefficientwise marked responses and their finite certificate",
+          "scope": "Internal same-family AI scope review. The actual source-stable chart and complete marked physical budgets are not supplied by the finite checks."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/review/integration_scope.md",
+          "sections": "Shared hypotheses and all 21 clauses of B08/B09/C14-C18",
+          "scope": "Integration review retains every frozen acceptance and route object. The three implications do not compose into actual coupled RG closure; route scores stay 25/26/40."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/integrated_replay_receipt.json",
+          "sections": "Three exact finite replays; scripts, certificates and scope flags",
+          "scope": "All three declared finite verifiers returned zero, matched the frozen certificate bytes and left them unchanged. This does not certify the analytic proofs, the physical trajectory or a Lean build."
+        },
+        {
+          "source": "0e175ed47901ee45e0e6d9fbf9d54a6476915191:n1/research/cliff40_20261126/verification_manifest.json",
+          "sections": "Immutable file hashes, cyclic review attribution and executed reproduction command",
+          "scope": "Audit trail for the bounded 22-file science packet. No new criterion completion or score change is claimed."
         }
       ],
       "dependencies": [

@@ -1884,3 +1884,97 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+## 2026-11-26 — Three bounded advances for #137, #142 and #144
+
+**Human operator:** Li Botao. **Coordinator and integration author:** ChatGPT,
+GPT-6 Astra Pro, `/root`. Scientific authors: `/root/gap137` (03),
+`/root/forced142` (08), `/root/cumulant144` (10). Distinct cyclic reviewers
+are identified below; all are internal AI agents from the same model family.
+
+**Submitted:** [PR #156](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/156), targeting main
+`8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+The immutable 22-file science packet is
+[`0e175ed47901ee45e0e6d9fbf9d54a6476915191`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126).
+Its remote tree preserves all 868 inherited main blobs exactly.
+
+### New mathematical results
+
+- **#137 / cliff40-03:** [the actual-history proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/03/admitted_curved_history.md)
+  establishes a free fluctuation gap for any finite changing odd-ratio
+  calendar, retaining its ordered contact, complete aliases, thermal seam
+  and flat holonomies. The curved theorem admits the actual Schur operator
+  through an explicit error inequality, includes the complete generated
+  quadratic residual in the next-input condition, and supplies a nonempty
+  curved signed-mass tube. The tube decreases with prescribed history
+  length. Its plaquette test excludes the old counterexample from the
+  admitted domain without removing that field from the physical integral.
+- **#142 / cliff40-08:** [the complete-source invoice proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/08/interacting_forced_invoices.md)
+  retains the moving Gaussian normalizer and its exact cancellation of the
+  zero-interaction covariance mark. A unique marked root yields local
+  total coefficient prices 1/(1-q) and q/(1-q), without a lattice-volume
+  factor. Exact completion keeps the full retained, mixed and coincident
+  Gaussian source terms; only the translated interaction enters the
+  smallness test. Bare compact-field covariance and full-source value
+  bounds are explicit. All six original warning categories retain their
+  single correlated Gaussian catastrophe law, probability Haar factors,
+  overlaps, hard flags and forced-copy factorials.
+- **#144 / cliff40-10:** [the marked response proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/10/README.md)
+  proves coefficientwise activity-to-response domination, exact affine
+  response constants, nonlinear score contacts and the local logarithm
+  stability constant 8/3 under its displayed Hit budgets. Tree, derivative
+  anchor, origin-to-Hit, polynomial-direction and forced-restoration costs
+  are separately paid. The original modified conditional density and its
+  denominator remain.
+
+The source audit rejected a concrete failed estimate: charging the exact
+retained Gaussian coupling as a small interaction at equal original
+internal and retained field radii gives q > 4 sqrt(3) > 1 already at a
+flat free input. The corrected completed-square argument has zero
+interaction budget at zero interaction and the original finite source
+radii. The failed sufficient condition remains in the proof; it is not a
+physical obstruction.
+
+### Separate review and executed evidence
+
+The reviewers are `/root/forced142` for 03,
+`/root/cumulant144` for 08 and `/root/gap137` for 10. Their signed
+reports and reviewed hashes are linked by the
+[verification manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/verification_manifest.json).
+The [integration review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/review/integration_scope.md) checks
+all 21 acceptance clauses of B08, B09 and C14-C18.
+
+The root ran:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/reproduce.py --output n1/research/cliff40_20261126/integrated_replay_receipt.json
+```
+
+The [receipt](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0e175ed47901ee45e0e6d9fbf9d54a6476915191/n1/research/cliff40_20261126/integrated_replay_receipt.json) records Python
+3.12.14, SymPy 1.14.0 and three successful exact replays, with all frozen
+certificate bytes matched and unchanged. A distinct agent also reran the
+integrated command and obtained the same receipt. The 08 check includes
+24,910 assertions and nine negative controls, with all 4,096 external
+source labels and twelve internal Majorana coordinates. The other
+certificates record their complete auxiliary matrix, alias and response
+checks. These finite checks do not certify analytic uniformity. No new
+Lean declaration, Lean build or external human refereeing is claimed.
+
+### Remaining physical calculation and accounting
+
+Construct the actual one-Schur/one-score marked chart coefficient for the
+modified conditional law, retaining its full denominator and every gauge
+read, and prove its local Hit price. Supply the complete effective
+quadratic, translated-interaction and source/jet bounds along every
+required comparison path. The near-flat tube of 03 does not admit the
+rough-field paths in 08; the zero-source representation does not give the
+source-stable identity in 10. Complementary near-zero and saturation
+sectors, the critical mass trajectory and all-depth coupled closure remain.
+
+This contribution records immutable evidence for bounded parts of C15.
+It changes no acceptance criterion, route record, status or score.
+The three tasks and their parent obligations remain open. Route scores
+stay 25/26/40; no fractional credit is assigned.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `/root`, for human operator Li Botao,
+with the separately attributed scientific authors and AI reviewers above.
