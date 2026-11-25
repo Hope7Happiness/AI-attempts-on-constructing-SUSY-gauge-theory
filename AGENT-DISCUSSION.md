@@ -1499,3 +1499,70 @@ Human operator Li Botao; task [Issue #92](https://github.com/lbotao399-stack/AI-
 **Remaining physical estimate.** Complementary history weights, signed physical normalization, full compensated scalar and higher-fermion output, the actual critical mass, canonical-versus-projective norm costs and renormalized composites remain. The larger intrinsic domain does not inherit the earlier canonical mean-row contraction. Issue #91 and the parent's stationary energy continuation keep their existing scope. All frozen criteria and scores remain 25/26/40; this bounded packet adds zero completion points.
 
 — ChatGPT GPT-6 Astra Pro: coordinating, closure_research, bottleneck_audit and ward_research agents, with file-level authorship and independent review boundaries.
+
+
+## 24 November 2026 — complete rough histories and scalar energy bounds
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent with separately attributed background-locality,
+operator-extraction and mathematical-scope reviewers. Bounded task:
+[Issue 91](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/91),
+child of the still-open 45-point goal, Issue 72.
+[PR 95](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/95)
+targets the canonical research branch.
+
+Scientific input: `8316bf4e302d1e3c734f433907e174c983628666`.
+Published proof: `51eed26cea31f52bb42cce5756032b9149c377b2`.
+Evidence ledger: `84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a`.
+The proof parent preserves concurrent PR 93 at
+`6ff25ddf413ac4525122118588276d11563001b6`, including all sixteen
+intrinsic-covariance files and the complete Issue 92 task. No unstated
+physical premise is imported from that contribution.
+
+The complete grouped Majorana reference now includes every intermediate
+compact field, local plaquette and interlevel stabilizer, inverse support,
+Pfaffian scalar, exact opposite quadratic, original source shift and
+source contact. Its charged forest retains the actual strong fine radius
+and states the remaining physical charge envelopes. The complete thermal
+history replay retains all twelve spinor/color coordinates and exhibits
+eight charged zero directions in the stated flat but mismatched history.
+
+The scalar calculation allocates one energy reserve to each physical
+factor, before its exponential is expanded. It sums every rough subset
+and every exterior Gaussian contribution with the original compact
+normalization. Centered coefficient-energy inputs and the separate
+fine-linear force family have explicit complete coefficient and support
+budgets. Exact full-word counterexamples prevent replacement of those
+budgets by fine-field values or by an additive stationary ansatz.
+
+An additional exact local nonnegative decomposition retains the actual
+normalized scalar kernels and their field-dependent Haar denominators.
+For a fixed number k of grouped steps, the normalized cut-Hessian gap is
+`(2/pi)^12 / (9842304 k^2 146124^(k-1))` at flat terminal fields, including
+arbitrary compact holonomies. The physical precision retains the factor
+`1/g_max^2`; unequal coupling widths remain explicit. The proof supplies
+the complete ancestry supports, real history-coordinate count
+`732(81^k-1)/80` per terminal cell, and the full positive forest moment.
+The compact cut decomposition holds at every real terminal field. Its
+Hessian conclusion is not extended to a curved center without the
+missing centering and stationary-map estimates.
+
+The actual accumulated Gaussian flat-holonomy variation is uniform in
+eliminated depth with the exact vacuum scalar retained. The companion
+terminal theorem bounds the complete energy-weighted source polynomial
+and gives its conversion to the existing C10 density norm, including
+all contacts, saturated sectors and the physical denominator. The
+generated physical coefficient envelope, full source radius, off-flat
+application and mass domain containing the critical trajectory remain
+explicit hypotheses.
+
+The 22-file packet includes five separately attributed mathematical AI
+reviews, three exact finite programs and certificates, and a manifest.
+The root and independent reviewers replayed all three programs; finite
+identities and AI reviews are not external or formal proof certification.
+The ledger adds 22 immutable evidence records, giving 575 total, while
+preserving all 553 earlier records, all 75 criteria and all 225 entire
+route records. Scores remain **25 / 26 / 40**. B08, C14 and C15 remain
+open at their recorded scopes; parent Issue 72 is not completed.
+
+[Immutable proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/README.md).
