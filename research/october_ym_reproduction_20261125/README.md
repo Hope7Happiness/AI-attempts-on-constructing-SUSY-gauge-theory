@@ -17,9 +17,9 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 12:57:51 UTC on 25 November, 2,194 project modules had compiled freshly,
-including 2,188 `YM` modules, without a source-build error. The log contained
-45 warning lines, including the expected reference-challenge `sorry` and
+At 13:36:42 UTC on 25 November, 2,348 project modules had compiled freshly,
+including 2,342 `YM` modules, without a source-build error. The log contained
+47 warning lines, including the expected reference-challenge `sorry` and
 original linter warnings. This is progress evidence, not successful completion
 of the build. Both supplementary audit queues were still waiting and had
 issued no Lean commands.
@@ -27,7 +27,7 @@ Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the third mathematical checkpoint |
+| Acceptance gate | This run's status at the fourth mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -80,7 +80,7 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
    the finite nonrepeating rooted-family recursion gives `exp(γ)-1` from
    the actual weighted activity budget. The source prefactor and both
    halves of the cover-exponent reserve are retained. The repeating
-   Mayer-log series has a different proof obligation.
+   Mayer-log series is derived separately in unit 18.
 9. [Full ultraviolet Cauchy argument](understanding/uv_cauchy_derivation.md):
    fix the physical data and coarse level before choosing the intermediate
    level and then the ultraviolet cutoff. The complete source tail,
@@ -107,8 +107,9 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     complete inverse derivatives, the full vector coercivity identity,
     all four bubble factors and both tadpoles give the error
     `D/flay(k)^3 + D*μ²/flay(k)^6`. The family proof supplies common
-    constants before choosing `μ = 1/L.val`. The universal metric and
-    upstream physical Taylor matching remain identified inputs.
+    constants before choosing `μ = 1/L.val`. Its universal metric input
+    is constructed in unit 19; the upstream physical Taylor matching
+    remains an identified input.
 14. [Joint large-field and packet producer](understanding/large_field_packet_producer_derivation.md):
     the common energy grant, correlated Gaussian estimate with shared
     warning witnesses, chart normalization, all six inherited logarithmic
@@ -122,6 +123,37 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     on the full mesh. The outer period sequence stays selected. The
     phase-average identity is derived under its actual representation
     and homogeneity hypotheses.
+16. [Compact character measure](understanding/compact_character_measure_derivation.md):
+    the complete commutative operator algebra, cyclic vacuum, Gelfand
+    transform and positive state produce the probability measure.
+    The separating vacuum and continuous test functions establish full
+    support. The whole-word phase average retains the same table and
+    its separate homogeneity hypothesis.
+17. [Local nonlinear defect](understanding/local_nonlinear_defect_derivation.md):
+    actual chart remainders, complete weighted rows and their adjoints,
+    exact exterior-derivative cancellation and simultaneous block gauges
+    give the nonlinear bounds with common coefficient `6C²+C`.
+    The original gauge-field arguments, whole path lengths and the
+    distinct `fiery`, `largeT`, `temp` and `till` scales are retained.
+    Construction of the small-link gauge bound remains an upstream input.
+18. [Repeated Mayer logarithm](understanding/repeated_mayer_log_derivation.md):
+    the full repeated-label series keeps `1/(m+1)!`. Parent counting
+    gives `binomial(2m,m)*m! ≤ 4^m*m!`; graph cancellation precedes
+    absolute values. The finite identity follows from the exact
+    differential equation, establishing positivity before taking a real
+    logarithm. Two summable majorants justify the countable limit.
+19. [Full metric at every period](understanding/all_period_metric_derivation.md):
+    all-history noise, regular harmonic values, the reciprocal collar,
+    full inverse and analytic matrix root produce one cover metric
+    before choosing a torus. Exact Fourier normalization retains the
+    same bounds for every positive period. All seven `Floor` fields,
+    physical installation and the full top replacement are retained.
+20. [Ground-algebra commutativity](understanding/ground_commutativity_derivation.md):
+    four complete translated words, all six time gaps and the full
+    orthogonal label action establish the middle exchange in vacuum
+    matrix elements. Dense whole-word vectors and two continuity
+    extensions give the commutativity of the actual closed algebra.
+    The long-time word limit and chamber construction remain inputs.
 
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
@@ -132,7 +164,7 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The eleven source registries under [understanding/](understanding/) record exact
+The sixteen source registries under [understanding/](understanding/) record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -172,13 +204,14 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: the universal
-all-period metric lower bound and upstream physical Taylor matching,
-nonlinear local fluctuation and annulus estimates, repeating Mayer-log
-summation, and the actual character representation and reconstruction
-internals. The one-loop coefficient and uniform remainder, complete
-large-field invoice, and ordered infrared limit now have their own bounded
-derivations and reviews. Each completed reading unit must give its exact
+reading frontier recorded separately in each derivation: cumulative-filter
+and alias estimates, upstream physical Taylor matching, construction of
+the unhit small-link gauges, the exact forced-density restoration after
+forest averaging, the long-time whole-word limit, and the chamber and
+relativistic reconstruction internals. The metric construction, local
+nonlinear estimate, repeated logarithm, character measure and ground
+commutativity now have their own bounded derivations and reviews.
+Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
 estimates into completed derivations.
@@ -202,6 +235,11 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Physical one-loop supplier and uniform matrix remainder | `ym_proof_understanding` | Root |
 | Joint large-field and packet producer | `identify_october_source` | `ym_proof_understanding` |
 | Ordered infrared extraction | Root | `identify_october_source` |
+| Compact character measure | `pure_ym_replay` | Root |
+| Local nonlinear defect | Root | `identify_october_source` |
+| Repeated Mayer logarithm | `identify_october_source` | Root |
+| Full metric at every period | `ym_proof_understanding` | Root |
+| Ground-algebra commutativity | `pure_ym_replay` | `ym_proof_understanding` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 
