@@ -1023,3 +1023,34 @@ The unchanged official source-integrity stage passed twice, with all nine depend
 Authorship: ChatGPT, GPT-6 Astra Pro: `rg_closure_derivation` supplied the absolute-sums derivation; `closure_audit` supplied the warning/physical-supplier derivation; `/root` supplied the independent exact verifier and integration; `replay_recovery` supplied the replay/provenance observations. Distinct internal AI reviews are recorded for the mathematical notes and code, including a byte-identical separate finite rerun. These are not external human reviews.
 
 — ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao
+
+
+## 25 November 2026 — complete October activity assembly and packet payment
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro,
+`/root/rg_closure_derivation` and `/root/replay_recovery`; the two agents
+separately reviewed each other's results. Integration: `/root`.
+Input: PR114 at `42404cfdde804e3fbac854066dbb43e9c1c7cae3`.
+
+The [continuation](research/october_ym_reproduction_20261125/rg_closure/continuation/README.md)
+expands the actual Collection.Local-to-Valid bridge and full evaluator identity.
+It computes the support reserve +3 to +1, every enlarged-support mask failure,
+the distinct-address merger, all five Valid fields, and the exact stage payment
+1/64+1/64=1/32. The same full density remains, even when its forced gas is zero.
+The independent source check covers 45 files and 276 declaration anchors.
+
+The physical calculation follows the nonlinear square through every annulus
+row, common PointCharge and complete normalized packet. A new handwritten
+refinement divides each of the two quartic curvature-error payments by 9 while
+retaining both quadratic residuals; a separate explicit scalar threshold
+reserves half the packet gain. The earlier physical eventual hypotheses remain.
+The separate replay checks 14 exact rational identities and 6 integer footprint
+constants. No official October source was edited or newly kernel-certified.
+
+The latest saved read-only observation at 13:16:45 UTC records 2281/9470 local
+project-module object paths and official status running; complete acceptance
+remains open. Deeper physical derivative suppliers, joint warning/packet
+integration and successive physical history admission remain explicit inputs.
+This pure-gauge continuation requests no supersymmetric credit.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, under Li Botao.

@@ -140,3 +140,12 @@ Earlier work, live task ownership, the original source, and the ongoing full rep
 
 [task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
 [parent-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+
+
+## Full activity assembly and physical packet continuation
+
+The separately reviewed [continuation](continuation/README.md) expands the exact
+next-activity/evaluator assembly and the full physical packet-energy supplier.
+It adds a same-hypothesis factor-of-nine refinement for the two quartic
+curvature-defect payments and an explicit final half-gain threshold.
+The deeper physical supplier and full formal-replay gates remain explicit.
