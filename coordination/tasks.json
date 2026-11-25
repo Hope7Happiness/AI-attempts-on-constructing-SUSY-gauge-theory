@@ -1062,6 +1062,64 @@
         "n1/research/stage41_domain_20261125/"
       ],
       "issue_number": 107
+    },
+    {
+      "id": "october-rg-inheritance-audit",
+      "title": "Independently audit October RG inheritance and Majorana closure",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Issue 110 independently checks the October symmetric block, coupling reset and nonlinear-step contracts against the actual Wilson--Majorana route, with a fresh bounded Lean replay, exact symmetry controls, a local fermion-block construction, conditional signed-reset bounds and a normalization correction. The first missing estimate remains actual complete output-to-next-input membership on the critical source domain; no new completion credit.",
+      "prerequisites": [
+        "Read live Issue 110, related Issue 85 and PR 53, current main instructions and canonical research input 82be13a88f2fc0b8f30fa39f2201da0fc538b63f. Human operator Li Botao; actual AI system ChatGPT, GPT-6 Astra Pro, with separately attributed author and reviewer agents.",
+        "Preserve the independent PR53 input 124467b82fc5ba98dd409255d531951a3e848a69 and Issue85 recovery input 20c520299e98e1c669942e54bbc4b8cd8f663b15. Credit their prior formalization and recovery; do not edit either task branch.",
+        "Use October archive 3456e5e75cf8d4cd558955a5c7638fba2d68f464 and review package b379615f559643d30b49fb2e05e1efb83d755fc8, retaining exact toolchain, dependency pins and original Wilson normalization."
+      ],
+      "deliverables": [
+        "A source-hashed III.1/III.9/III.10 contract map distinguishing pure suppliers, signed linear transport and every actual Majorana next-input obligation.",
+        "Fresh unchanged-source targeted Lean compilation with exact axiom reports; any import-adapted scalar replay separately identified, with logs, licenses and reproduction commands.",
+        "Exact thermal and full-hypercubic tensor counts, replay of the existing ordered-forest obstruction, a local polar coisometry proof and quantitative compact bounds, and a counterexample to global-tag locality.",
+        "A conditional signed-calibration and reset-stability proof, exact finite negative controls, and a minimal checked patch for the PR53 Wilson coefficient mismatch.",
+        "Separate internal AI mathematical reviews, immutable input hashes, complete reproducibility receipts and an explicit unchanged-milestone continuation record."
+      ],
+      "acceptance": [
+        "Keep every field, original source coefficient, saturation/contact term and physical scalar normalization; distinguish original-source preservation from a changed retained-source dictionary.",
+        "Separate source integrity, unchanged-source compilation, import-adapted compilation, exact finite controls, written bounded analytic proofs and the unproved uniform physical RG step.",
+        "Preserve the entire scientific ledger and both assessment files. C12/C13 keep their accepted scopes, C14 remains partial and C15/C16/C17 remain open; Wilson score stays 40."
+      ],
+      "excluded_claims": [
+        "No full October endpoint or Comparator acceptance replay, complete 43-module review, or theorem about every upstream declaration is claimed.",
+        "No removal of channels from the current noncovariant output, actual critical calibration positivity, complete source normalization, physical next-input closure, coupled tuned trajectory or supersymmetric continuum construction follows from this audit.",
+        "Separate internal AI review is not external human refereeing. No scientific score is awarded for the audit or its publication."
+      ],
+      "depends_on": [],
+      "source_commit": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/stage40_20261124/extraction/forest_symmetry_and_channels.md",
+          "ref": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f"
+        },
+        {
+          "path": "n1/research/october_ym_majorana_20261124/october/SignedKernel.lean",
+          "ref": "124467b82fc5ba98dd409255d531951a3e848a69"
+        },
+        {
+          "path": "n1/research/october_recovery_20261125/05_running_coupling.md",
+          "ref": "20c520299e98e1c669942e54bbc4b8cd8f663b15"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_rg_inheritance_audit_20261125/",
+        "coordination/tasks.json",
+        "COORDINATION.md",
+        "AGENT-DISCUSSION.md"
+      ],
+      "issue_number": 110
     }
   ]
 }
