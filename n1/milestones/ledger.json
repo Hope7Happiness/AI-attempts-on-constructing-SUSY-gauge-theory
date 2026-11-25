@@ -201,6 +201,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "previous_assessment": "8316bf4e302d1e3c734f433907e174c983628666",
+      "summary": "Reviewed PR71 at 9936bbf2469acf8295cfacbb925a3bef6c35e0a1 and PR80 at 886a879ad7a07f7212bc5e38cd73ebfa63436216 add the complete prior axial/canonical-source packets and their new nonlinear-reference, normalized-history, signed-source and quantitative Ward-certificate continuations. Separate AI reviews accept each stated fixed-depth or finite-volume theorem; exact noncommuting and complete-source controls pass. The physical Wilson mass compiler/certificate was not executed. The critical physical-resolution hierarchy and actual output-to-next-input trajectory remain open. All 75 criteria, all 225 complete route records and all 553 prior evidence records are preserved; totals remain 25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -281,6 +291,18 @@
       "commit": "ca4c1a29a649893923487212a70d5de458fe7ffa",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage45-mean-row-20261124"
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "state_at_assessment": "open",
+      "branch": "work/68-c15-axis-quartic-reference"
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "state_at_assessment": "open",
+      "branch": "work/14-canonical-source-metric"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -5922,6 +5944,736 @@
       "pull_request": 87,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca4c1a29a649893923487212a70d5de458fe7ffa/n1/research/stage45_mean_row_20261124/verification_manifest.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/README.md",
+      "path": "n1/research/c15_axis_quartic_20261125/README.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "b165ae43a8025cd1e9c83e9c39fa0833d113e0d2",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/README.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/axis_quartic_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/axis_quartic_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "9d3d9841c12dc356b07e4cc8ca4486c36965b2bb",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/axis_quartic_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/axis_sixth_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/axis_sixth_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "9ee067c975b7f4c2fd5e97a4d039225240c37385",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/axis_sixth_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/check_euler.py",
+      "path": "n1/research/c15_axis_quartic_20261125/check_euler.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "f2befd19d44b6c5f354af2a1ff3e7533b91c2663",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/check_euler.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/README.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/README.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "d4a69b4d7ca22f4ab44f57d173a06530f2370e4e",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "research_index",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/README.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "e4e6cd561ca68d2a642c1cd41bfc27dee841d8b1",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/grouped_history_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "3286c7d309082b252cb846b8f65bc83810c336e5",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/integration_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/integration_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "c62b4fd31eaf96abdb2cdb07b7aa63e2f732e9bf",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/integration_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nested_history_frames_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nested_history_frames_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "6ec092aaf44ef16718c0261a9e2d80730031400c",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nested_history_frames_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/README.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/README.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "31d7cfdd994ed3f8abaae09c63ceb5b85490d03f",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "research_index",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/README.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/finite_control_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/finite_control_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "013c8e84e5317c4408110370bfa6a65400421e93",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/finite_control_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/independent_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "ff4571243376abb94356bb3a71abaa9860181822",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/independent_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "f8fb9a64c1bc4e0d685a731d35a81d7a7fb13ada",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/source_manifest.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/source_manifest.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "67e51026f6e9862901b592756a059fe0a3a2de15",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/source_manifest.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/verify_nonlinear_reference.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/verify_nonlinear_reference.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "c93ef8eae4e0947ce70d532ed89e7be839b678bd",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/nonlinear/verify_nonlinear_reference.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/publication_manifest.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/publication_manifest.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "ce92f3953a4af7542b1e0af6c9bffae31c0ae644",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/publication_manifest.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "b8c87287c1b823318bc032c92e5e1958da97e252",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/verify_grouped_history_bounds.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/verify_grouped_history_bounds.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "3e6513f7fc6e741abaa8f494e504bf689fbae73c",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/verify_grouped_history_bounds.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/verify_nested_history_frames.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/verify_nested_history_frames.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "d4fa1672d1cf51aad3fdc0f03bfc02badde2b7bb",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/continuation/verify_nested_history_frames.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/full_space_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/full_space_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "b29537fa839f9b36470651a387b6832b1c0dedfe",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/full_space_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/full_space_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/full_space_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "782b97d9d868618a458360780c1ea032c226bfcc",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/full_space_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/longitudinal_holonomy_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/longitudinal_holonomy_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "6ed78052a0886074d891937a2b2451f32b7edc87",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/longitudinal_holonomy_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/nonlinear_axis_reduction.md",
+      "path": "n1/research/c15_axis_quartic_20261125/nonlinear_axis_reduction.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "8c92e10058d281b86ec2bc4b7cae87f8ce1bbb9d",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/nonlinear_axis_reduction.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/nonlinear_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/nonlinear_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "ac6affb8688dcde0063bc76fffc46bb498886a67",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/nonlinear_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/quartic_reference_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/quartic_reference_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "1a1f90095854f99109de0f95e9dd196462497349",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/quartic_reference_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_full_links_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_full_links_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "fb4806ce3c8d0b8573294fb56df47455c0d790da",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/sixth_full_links_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_order_response.md",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_order_response.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "005e8ecfb46484418b67b09baa3ae0f0129520bc",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/sixth_order_response.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_order_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_order_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "df3fb91fec2f5753a6a6e95cce97ac3a57b09443",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/sixth_order_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_reference_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_reference_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "b7b98ae7c60d3c1beb34715fcfd95a07bfc0acb2",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/sixth_reference_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_reference_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_reference_review.md",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "df4b3fb9c52cda7c35828f6eb046b8027c004899",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/sixth_reference_review.md"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/symbolic_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/symbolic_certificate.json",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "d624a2de56071836c32c3e5594e32e8274f85bce",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/symbolic_certificate.json"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_axis_quartic.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_axis_quartic.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "33ab9a1b066ff3f8c8bceaa272e830b641bee775",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_axis_quartic.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_axis_sixth.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_axis_sixth.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "a32e0357efbcf99931b6b3a2c8f13e282cf73ea6",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_axis_sixth.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_longitudinal_holonomy.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_longitudinal_holonomy.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "3f429acd90b2419efaa9567d166e7ab080807e33",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_longitudinal_holonomy.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_sixth_full_links.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_sixth_full_links.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "321ca768def4b47d633ba23d6a742d93829b950c",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_sixth_full_links.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_sixth_reference.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_sixth_reference.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "0442a152305b584084dece2ba2f3834942554967",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_sixth_reference.py"
+    },
+    {
+      "id": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_symbolic_quartic.py",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_symbolic_quartic.py",
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "blob_sha": "56d27c36d674babbdc34225e1161d9bf9cdc6919",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9936bbf2469acf8295cfacbb925a3bef6c35e0a1/n1/research/c15_axis_quartic_20261125/verify_symbolic_quartic.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "b77432944cc6371c8187a192b226f75458050153",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "e497ce759780448fe135f1a3682219f0ac510045",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "490da73f40fecac552c29921d7989c1c223335bb",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "research_index",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/integration_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/integration_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "c62b4fd31eaf96abdb2cdb07b7aa63e2f732e9bf",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/integration_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/new_slice_results_comparison.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/new_slice_results_comparison.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "75c544edad938c110da76cacff46371cef41f91c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/new_slice_results_comparison.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/publication_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/publication_manifest.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "9d54836812d7ddf67d76bc59983905bbe1f53957",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/publication_manifest.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "168b5726a41d19a323296584c6312f0d5cbd4a4b",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "51d819307e97743252ba08b46ed212fafa3d45fe",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "e80c3aa673adf68de24061b14360b38ce3462412",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_sources.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_sources.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "e29b8b1aa2db0716c10fbf26a81f84de660db1c5",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_sources.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/verify_signed_reference_kernel.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/verify_signed_reference_kernel.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "b468d010ba25fb950712e9bf8a3fa696014a3ce2",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/verify_signed_reference_kernel.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "599a9d8a59f795f81cb459fc69e3888999dd364a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "research_index",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "9325bfd78716b54f88eef7bbc6b4174f702eb8b3",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "2628c1e55377fa2bf81755aa003a9916ca8da662",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "3ab122388bbacaa1b38b89379dff869c8b18dccd",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "a20ba0d052bddfcf45eef9ad08e52f38037067ab",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "e1207afe2b6e60e2839f61c6e832effd4c6b9371",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "ef6eb39b391d9ad9192c2ab066ce3f0f706d455f",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "4a4ad4fb5ce28b1f0aee7c81ebd75f1e850328e6",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/independent_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "6740ca54da9931266b75dd5cf609ded75cbfc3d4",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/independent_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/composition_arithmetic_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/composition_arithmetic_certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "569a4c905ac58a4c31b7412ca34d0f17933dc160",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/composition_arithmetic_certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/integration_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/integration_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "a48d67e09f706c9dcba077e0f64729cba1923780",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/integration_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "9b0321994ac07538e11b2626d8378ca1a468ae8e",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_review.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "d8aed922209f83eacff7b0a1d2508af9b100df39",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_review.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/reference_mass_budget_audit.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/reference_mass_budget_audit.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "52de2f96bc657627639133f5f0a10e22ee0960bb",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/reference_mass_budget_audit.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/saturated_metric_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/saturated_metric_certificate.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "b8ec6f0d2531265175c9dd5ff33e016184c8eb4c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/saturated_metric_certificate.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "990151d2767456c1c24f0e327e3ee56901646f6e",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/sources_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/sources_manifest.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "75e04d3eb20ceb4c6e67c1a611ec3e8ef5f96991",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/sources_manifest.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_composition_arithmetic.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_composition_arithmetic.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "adc565abc8818c2ff09805c3f283454f436fab99",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_composition_arithmetic.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_saturated_metric.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_saturated_metric.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "29aacb1f844dedb266b101c2a3a9a9e91b374d6a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_saturated_metric.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/milestone_scope_snapshot.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/milestone_scope_snapshot.json",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "2e23f05a0a2997539ea6e44a422ce83c35bf5fca",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/milestone_scope_snapshot.json"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/scope_audit.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/scope_audit.md",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "bf62fc8acc6eb849f9206d2492424e42a35e722b",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/scope_audit.md"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_car.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_car.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "176aec802f64ad0558debf3880ee862143e80fb6",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_car.py"
+    },
+    {
+      "id": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_complex.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_complex.py",
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "blob_sha": "bd89b8afd066d950e423d9e7ff4f4eaaee3b7939",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/886a879ad7a07f7212bc5e38cd73ebfa63436216/n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_complex.py"
     }
   ],
   "milestones": [
@@ -7833,6 +8585,46 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Exact sufficient finite-volume Ward certificate and conditional fixed-period common-domain theorem. Full real-channel compilation is an input obligation; no four-dimensional Wilson-period certificate was executed. No required renormalized critical trajectory or B08 completion."
         }
       ],
       "dependencies": [
@@ -7840,7 +8632,9 @@
         "C13",
         "A09"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "PR80 at 886a879ad7a07f7212bc5e38cd73ebfa63436216 supplies a rational Haar/Bernstein certificate for the full six-amplitude Ward quotient and a positive coupling neighborhood. Under the strict fixed-period leading conditions of pinned PR81, fair search terminates after correct full real scalar-channel compilation. The ordered interval [-M/N^4,0] lies in the new signed-source domain exactly when N^2>=54M, with the thermal/first-block domains also available for N>=9. These inequalities alone do not verify the leading Ward conditions at a selected period. No physical Wilson compiler or period certificate was executed, and the required physical-resolution renormalized trajectory remains unproved."
+      ],
       "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
       "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
       "scope_note": "",
@@ -11880,6 +12674,201 @@
           "source": "ca4c1a29a649893923487212a70d5de458fe7ffa:n1/research/stage45_mean_row_20261124/reviews/scope_review.md",
           "sections": "full note or complete declared finite certificate",
           "scope": "Exact Wilson norm-obstruction and qualified source-comparison evidence, separately reviewed at the stated scope. No complete critical physical-source estimate, actual next-input closure or milestone points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Complete normalized source bounds on finite grouped reference histories, including signed flat-terminal normalization. Original-volume constants and restricted terminal domain remain explicit; no critical physical-resolution closure."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Complete normalized source bounds on finite grouped reference histories, including signed flat-terminal normalization. Original-volume constants and restricted terminal domain remain explicit; no critical physical-resolution closure."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/integration_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Complete normalized source bounds on finite grouped reference histories, including signed flat-terminal normalization. Original-volume constants and restricted terminal domain remain explicit; no critical physical-resolution closure."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Complete normalized source bounds on finite grouped reference histories, including signed flat-terminal normalization. Original-volume constants and restricted terminal domain remain explicit; no critical physical-resolution closure."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/integration_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/new_slice_results_comparison.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/publication_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_sources.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/verify_signed_reference_kernel.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/composition_arithmetic_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/integration_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/reference_mass_budget_audit.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/saturated_metric_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/sources_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_composition_arithmetic.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_saturated_metric.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/milestone_scope_snapshot.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/scope_audit.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_car.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_complex.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed canonical-source metric, signed reference normalization and complete complementary-minor bounds, original-Wilson static-charge comparison, and scoped mass/physical-observable interfaces. No complete critical physical-resolution source hierarchy or completion points."
         }
       ],
       "dependencies": [
@@ -11888,7 +12877,8 @@
       ],
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves explicit polynomial-spectator duality for all original source coefficients, quantitative convergence, full history and cross-level contacts. The scalar supremum-only norm still equals the absolute-to-signed partition ratio; uniform critical physical-word membership remains unproved. Concurrent PR73 smooth scalar duality is separately attributed.",
-        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open."
+        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open.",
+        "PR80 at 886a879ad7a07f7212bc5e38cd73ebfa63436216 proves an absolute-to-signed reference ratio at most three on an explicit finite-volume coupling/mass domain, complete complementary-Pfaffian source bounds through zeros, exact outgoing-kernel bounds and original-Wilson static-charge ratios at most 3^(r+1). PR71 at 9936bbf2469acf8295cfacbb925a3bef6c35e0a1 supplies complete normalized grouped-history source complements and signed conditional normalization at specified flat terminal fields. The source constants depend on the original volume; final-kernel positivity requires its explicit coupling relation. Particular physical magnetic/electric observables are controlled by the separately pinned concurrent sources, but the complete critical physical-resolution hierarchy remains open. A fully integrated gauge marginal is not the retained-fermion scalar body."
       ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
@@ -12034,6 +13024,216 @@
           "source": "ca4c1a29a649893923487212a70d5de458fe7ffa:n1/research/stage45_mean_row_20261124/verification_manifest.json",
           "sections": "full note or complete declared finite certificate",
           "scope": "Exact Wilson norm-obstruction and qualified source-comparison evidence, separately reviewed at the stated scope. No complete critical physical-source estimate, actual next-input closure or milestone points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/axis_quartic_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/axis_sixth_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/check_euler.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/integration_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nested_history_frames_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/README.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/finite_control_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/source_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/nonlinear/verify_nonlinear_reference.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/publication_manifest.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/verify_grouped_history_bounds.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/continuation/verify_nested_history_frames.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/full_space_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/full_space_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/longitudinal_holonomy_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/nonlinear_axis_reduction.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/nonlinear_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/quartic_reference_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_full_links_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_order_response.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_order_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_reference_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/sixth_reference_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/symbolic_certificate.json",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_axis_quartic.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_axis_sixth.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_longitudinal_holonomy.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_sixth_full_links.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_sixth_reference.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1:n1/research/c15_axis_quartic_20261125/verify_symbolic_quartic.py",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Reviewed full nonlinear classical reference at fixed depth, exact axial obstructions, and normalized complete-history reference estimates. All fields and source coefficients retained. No depth-uniform physical prefactor, critical-source hierarchy, actual next-input theorem or completion points."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Signed reference and mass-domain interface only. The actual full generated interaction, retained-fermion scalar body, critical sources and every next-input radius remain independent requirements."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Signed reference and mass-domain interface only. The actual full generated interaction, retained-fermion scalar body, critical sources and every next-input radius remain independent requirements."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Signed reference and mass-domain interface only. The actual full generated interaction, retained-fermion scalar body, critical sources and every next-input radius remain independent requirements."
+        },
+        {
+          "source": "886a879ad7a07f7212bc5e38cd73ebfa63436216:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+          "sections": "full note or complete declared finite certificate",
+          "scope": "Signed reference and mass-domain interface only. The actual full generated interaction, retained-fermion scalar body, critical sources and every next-input radius remain independent requirements."
         }
       ],
       "dependencies": [
@@ -12044,7 +13244,8 @@
       ],
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.",
-        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof."
+        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
+        "PR71 at 9936bbf2469acf8295cfacbb925a3bef6c35e0a1 proves an analytic exponentially local chart of the exact full non-Abelian compact classical minimum at each fixed finite depth, uniformly in volume and flat holonomies. It also proves complete normalized grouped-history estimates and improves the unshifted nested-forest constant to linear dependence on group length, while retaining the older curved relative-action comparison. The prior exact axial sixth-order obstruction remains. A depth-uniform nonlinear chart, physical prefactor and retained scalar-body control, actual full interaction/source radii and tuned next-input membership are still required; no C15 closure follows."
       ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
@@ -16210,5 +17411,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The PR71/PR80 continuation review preserves the distinction between a volume-uniform chart at fixed depth, a finite-volume signed reference/source bound, a conditional Ward-certificate algorithm, and the still-unproved uniform critical physical hierarchy. Every separately attributed review states its accepted scope; no new completion points are inferred from these partial results."
 }

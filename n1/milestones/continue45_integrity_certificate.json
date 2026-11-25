@@ -1,0 +1,836 @@
+{
+  "status": "PASS",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT, GPT-6 Astra Pro; /root/milestone_route_audit",
+  "review_kind": "Independent ledger/provenance audit, distinct from proof review",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "audited_at_utc": "2026-11-25 05:25:38 UTC",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "baseline_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+  "baseline_ledger": {
+    "bytes": 1039718,
+    "git_blob_sha1": "03127643a50d92eb1a24c614a22dd9025984aeef",
+    "sha256": "6e01af332a8c3c067a93c082a4c5cfdfabf4907b8f35ac3c85dbb84f49ec96bc"
+  },
+  "proposed_ledger": {
+    "bytes": 1144186,
+    "git_blob_sha1": "65dccee4725556a82cee7fa5c1392e81594d2c42",
+    "sha256": "3ed2254e8ff2f6c76467b95c086772db54fc4b56c149932cea60013cf309c66b"
+  },
+  "canonical_digest_encoding": "UTF-8 JSON, ensure_ascii=false, sort_keys=true, separators=comma/colon",
+  "frozen_criteria": {
+    "count": 75,
+    "fields": [
+      "id",
+      "category",
+      "title",
+      "weight",
+      "acceptance",
+      "dependencies"
+    ],
+    "all_unchanged": true,
+    "baseline_and_proposed_sha256": "d3872e85476d28be781bb0f25d6176e4fa48edb929d4fd756f98f4dbcd279def",
+    "total_weight": 100
+  },
+  "route_records": {
+    "count": 225,
+    "entire_objects_unchanged": true,
+    "baseline_and_proposed_sha256": "e86dab45e6785c43e824ecbc4d56157634252826e653c962480427260b919776"
+  },
+  "prior_evidence": {
+    "count": 553,
+    "entire_objects_and_order_unchanged": true,
+    "exact_prefix_of_proposed_evidence": true,
+    "baseline_and_proposed_prefix_sha256": "c7d5cb6cbc56e932dd5895588b818c15053dc279b70c1bca19beca95c5d99f1c"
+  },
+  "prior_milestone_evidence_references_unchanged": true,
+  "prior_input_notes_unchanged": true,
+  "other_milestone_fields_unchanged": true,
+  "global_map_scoring_routes_categories_queue_and_guardrails_unchanged": true,
+  "prior_assessment_updates_and_branch_records_preserved_as_prefixes": true,
+  "new_evidence_count": 73,
+  "total_evidence_count": 626,
+  "new_evidence_kinds": {
+    "finite_certificate": 16,
+    "proof_note": 12,
+    "research_index": 4,
+    "scope_review": 16,
+    "verification_record": 8,
+    "verification_script": 17
+  },
+  "milestone_append_only_changes": [
+    {
+      "id": "B08",
+      "new_evidence_references": 8,
+      "new_input_notes": 1,
+      "frozen_fields_and_complete_route_records_unchanged": true
+    },
+    {
+      "id": "C14",
+      "new_evidence_references": 39,
+      "new_input_notes": 1,
+      "frozen_fields_and_complete_route_records_unchanged": true
+    },
+    {
+      "id": "C15",
+      "new_evidence_references": 42,
+      "new_input_notes": 1,
+      "frozen_fields_and_complete_route_records_unchanged": true
+    }
+  ],
+  "independently_computed_route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "headline_score": 40,
+  "no_completed_D_or_F_milestone": true,
+  "assessment_snapshot": {
+    "byte_for_byte_unchanged": true,
+    "bytes": 2408,
+    "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+  },
+  "manage_and_obstructions_blobs_unchanged": true,
+  "validation_command": "python3 -I -B n1/milestones/manage.py check",
+  "validation_command_exit_code": 0,
+  "published_tree_checks": [
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "tree_query_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/trees/9936bbf2469acf8295cfacbb925a3bef6c35e0a1?recursive=1",
+      "recursive_tree_complete": true,
+      "tree_entries": 812,
+      "new_ledger_source_entries": 38,
+      "inherited_nondiscussion_blobs_checked": 698,
+      "inherited_blobs_modes_and_types_unchanged": true,
+      "observed_pr_state": "open",
+      "observed_pr_head_equals_pinned_commit": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "tree_query_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/git/trees/886a879ad7a07f7212bc5e38cd73ebfa63436216?recursive=1",
+      "recursive_tree_complete": true,
+      "tree_entries": 819,
+      "new_ledger_source_entries": 35,
+      "inherited_nondiscussion_blobs_checked": 698,
+      "inherited_blobs_modes_and_types_unchanged": true,
+      "observed_pr_state": "open",
+      "observed_pr_head_equals_pinned_commit": true
+    }
+  ],
+  "new_source_entries_verified_against_remote_trees": [
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/README.md",
+      "blob_sha": "b165ae43a8025cd1e9c83e9c39fa0833d113e0d2",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/axis_quartic_certificate.json",
+      "blob_sha": "9d3d9841c12dc356b07e4cc8ca4486c36965b2bb",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/axis_sixth_certificate.json",
+      "blob_sha": "9ee067c975b7f4c2fd5e97a4d039225240c37385",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/check_euler.py",
+      "blob_sha": "f2befd19d44b6c5f354af2a1ff3e7533b91c2663",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/README.md",
+      "blob_sha": "d4a69b4d7ca22f4ab44f57d173a06530f2370e4e",
+      "kind": "research_index",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_certificate.json",
+      "blob_sha": "e4e6cd561ca68d2a642c1cd41bfc27dee841d8b1",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_complement.md",
+      "blob_sha": "1a8c3ae8c26ab2b3ebcdd6bb74a28cb717da6775",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/grouped_history_independent_review.md",
+      "blob_sha": "3286c7d309082b252cb846b8f65bc83810c336e5",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/integration_review.md",
+      "blob_sha": "c62b4fd31eaf96abdb2cdb07b7aa63e2f732e9bf",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nested_history_frames_certificate.json",
+      "blob_sha": "6ec092aaf44ef16718c0261a9e2d80730031400c",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/README.md",
+      "blob_sha": "31d7cfdd994ed3f8abaae09c63ceb5b85490d03f",
+      "kind": "research_index",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/finite_control_certificate.json",
+      "blob_sha": "013c8e84e5317c4408110370bfa6a65400421e93",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/independent_review.md",
+      "blob_sha": "ff4571243376abb94356bb3a71abaa9860181822",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/nonlinear_variational_reference.md",
+      "blob_sha": "f8fb9a64c1bc4e0d685a731d35a81d7a7fb13ada",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/source_manifest.json",
+      "blob_sha": "67e51026f6e9862901b592756a059fe0a3a2de15",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/nonlinear/verify_nonlinear_reference.py",
+      "blob_sha": "c93ef8eae4e0947ce70d532ed89e7be839b678bd",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/publication_manifest.json",
+      "blob_sha": "ce92f3953a4af7542b1e0af6c9bffae31c0ae644",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/signed_flat_terminal_history.md",
+      "blob_sha": "b8c87287c1b823318bc032c92e5e1958da97e252",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/verify_grouped_history_bounds.py",
+      "blob_sha": "3e6513f7fc6e741abaa8f494e504bf689fbae73c",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/verify_nested_history_frames.py",
+      "blob_sha": "d4fa1672d1cf51aad3fdc0f03bfc02badde2b7bb",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/full_space_certificate.json",
+      "blob_sha": "b29537fa839f9b36470651a387b6832b1c0dedfe",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/full_space_review.md",
+      "blob_sha": "782b97d9d868618a458360780c1ea032c226bfcc",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/longitudinal_holonomy_certificate.json",
+      "blob_sha": "6ed78052a0886074d891937a2b2451f32b7edc87",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/nonlinear_axis_reduction.md",
+      "blob_sha": "8c92e10058d281b86ec2bc4b7cae87f8ce1bbb9d",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/nonlinear_review.md",
+      "blob_sha": "ac6affb8688dcde0063bc76fffc46bb498886a67",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/quartic_reference_review.md",
+      "blob_sha": "1a1f90095854f99109de0f95e9dd196462497349",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_full_links_certificate.json",
+      "blob_sha": "fb4806ce3c8d0b8573294fb56df47455c0d790da",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_order_response.md",
+      "blob_sha": "005e8ecfb46484418b67b09baa3ae0f0129520bc",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_order_review.md",
+      "blob_sha": "df3fb91fec2f5753a6a6e95cce97ac3a57b09443",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_reference_certificate.json",
+      "blob_sha": "b7b98ae7c60d3c1beb34715fcfd95a07bfc0acb2",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/sixth_reference_review.md",
+      "blob_sha": "df4b3fb9c52cda7c35828f6eb046b8027c004899",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/symbolic_certificate.json",
+      "blob_sha": "d624a2de56071836c32c3e5594e32e8274f85bce",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_axis_quartic.py",
+      "blob_sha": "33ab9a1b066ff3f8c8bceaa272e830b641bee775",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_axis_sixth.py",
+      "blob_sha": "a32e0357efbcf99931b6b3a2c8f13e282cf73ea6",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_longitudinal_holonomy.py",
+      "blob_sha": "3f429acd90b2419efaa9567d166e7ab080807e33",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_sixth_full_links.py",
+      "blob_sha": "321ca768def4b47d633ba23d6a742d93829b950c",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_sixth_reference.py",
+      "blob_sha": "0442a152305b584084dece2ba2f3834942554967",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 71,
+      "commit": "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+      "path": "n1/research/c15_axis_quartic_20261125/verify_symbolic_quartic.py",
+      "blob_sha": "56d27c36d674babbdc34225e1161d9bf9cdc6919",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+      "blob_sha": "b77432944cc6371c8187a192b226f75458050153",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/certificate.json",
+      "blob_sha": "e497ce759780448fe135f1a3682219f0ac510045",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+      "blob_sha": "490da73f40fecac552c29921d7989c1c223335bb",
+      "kind": "research_index",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/integration_review.md",
+      "blob_sha": "c62b4fd31eaf96abdb2cdb07b7aa63e2f732e9bf",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/new_slice_results_comparison.md",
+      "blob_sha": "75c544edad938c110da76cacff46371cef41f91c",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/publication_manifest.json",
+      "blob_sha": "9d54836812d7ddf67d76bc59983905bbe1f53957",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_certificate.json",
+      "blob_sha": "168b5726a41d19a323296584c6312f0d5cbd4a4b",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_normalization.md",
+      "blob_sha": "51d819307e97743252ba08b46ed212fafa3d45fe",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_kernel_review.md",
+      "blob_sha": "e80c3aa673adf68de24061b14360b38ce3462412",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/signed_reference_sources.json",
+      "blob_sha": "e29b8b1aa2db0716c10fbf26a81f84de660db1c5",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/verify_signed_reference_kernel.py",
+      "blob_sha": "b468d010ba25fb950712e9bf8a3fa696014a3ce2",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/README.md",
+      "blob_sha": "599a9d8a59f795f81cb459fc69e3888999dd364a",
+      "kind": "research_index",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certificate.json",
+      "blob_sha": "9325bfd78716b54f88eef7bbc6b4174f702eb8b3",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/certify_ward_root.py",
+      "blob_sha": "2628c1e55377fa2bf81755aa003a9916ca8da662",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/independent_review.md",
+      "blob_sha": "3ab122388bbacaa1b38b89379dff869c8b18dccd",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+      "blob_sha": "a20ba0d052bddfcf45eef9ad08e52f38037067ab",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/sources_manifest.json",
+      "blob_sha": "e1207afe2b6e60e2839f61c6e832effd4c6b9371",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verification_manifest.json",
+      "blob_sha": "ef6eb39b391d9ad9192c2ab066ce3f0f706d455f",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/verify_certificate.py",
+      "blob_sha": "4a4ad4fb5ce28b1f0aee7c81ebd75f1e850328e6",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/independent_review.md",
+      "blob_sha": "6740ca54da9931266b75dd5cf609ded75cbfc3d4",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/composition_arithmetic_certificate.json",
+      "blob_sha": "569a4c905ac58a4c31b7412ca34d0f17933dc160",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/integration_review.md",
+      "blob_sha": "a48d67e09f706c9dcba077e0f64729cba1923780",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_certificate.json",
+      "blob_sha": "9b0321994ac07538e11b2626d8378ca1a468ae8e",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/mass_integration_review.md",
+      "blob_sha": "d8aed922209f83eacff7b0a1d2508af9b100df39",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/reference_mass_budget_audit.md",
+      "blob_sha": "52de2f96bc657627639133f5f0a10e22ee0960bb",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/saturated_metric_certificate.json",
+      "blob_sha": "b8ec6f0d2531265175c9dd5ff33e016184c8eb4c",
+      "kind": "finite_certificate",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+      "blob_sha": "990151d2767456c1c24f0e327e3ee56901646f6e",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/sources_manifest.json",
+      "blob_sha": "75e04d3eb20ceb4c6e67c1a611ec3e8ef5f96991",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_composition_arithmetic.py",
+      "blob_sha": "adc565abc8818c2ff09805c3f283454f436fab99",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/verify_saturated_metric.py",
+      "blob_sha": "29aacb1f844dedb266b101c2a3a9a9e91b374d6a",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/milestone_scope_snapshot.json",
+      "blob_sha": "2e23f05a0a2997539ea6e44a422ce83c35bf5fca",
+      "kind": "verification_record",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "blob_sha": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "kind": "proof_note",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/scope_audit.md",
+      "blob_sha": "bf62fc8acc6eb849f9206d2492424e42a35e722b",
+      "kind": "scope_review",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_car.py",
+      "blob_sha": "176aec802f64ad0558debf3880ee862143e80fb6",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    },
+    {
+      "pull_request": 80,
+      "commit": "886a879ad7a07f7212bc5e38cd73ebfa63436216",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/verify_transfer_complex.py",
+      "blob_sha": "bd89b8afd066d950e423d9e7ff4f4eaaee3b7939",
+      "kind": "verification_script",
+      "availability": "open_pull_request",
+      "remote_blob_matches_ledger": true
+    }
+  ],
+  "physical_Wilson_mass_compiler_or_period_certificate_executed": false,
+  "mass_replay_scope": "Auxiliary complete twelve-Majorana SU(2) algebraic control",
+  "scientific_completion_points_added": 0,
+  "B08_C14_C15_completion_claimed": false,
+  "generated_artifacts": {
+    "README.md": {
+      "bytes": 31296,
+      "git_blob_sha1": "f914ef3b9ae6f40fa32d9ddb86708b1295b3050a",
+      "sha256": "5263711dd7dda15612c1a6d73fbdde3bd841dd74a44505a21c237410b4ad15bd"
+    },
+    "catalog.md": {
+      "bytes": 661937,
+      "git_blob_sha1": "26fc23f8562e731dd2e466f2ce8d61e7bf86d9c0",
+      "sha256": "dad45856c784dc0ec551d989cac56101259f6cd88d2bca044b5c8d069f8d1f36"
+    },
+    "assessment.json": {
+      "bytes": 2408,
+      "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    },
+    "obstructions.md": {
+      "bytes": 43674,
+      "git_blob_sha1": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    "manage.py": {
+      "bytes": 23094,
+      "git_blob_sha1": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "sha256": "b759edebac357665b01e0f1aca2a8ef96ab889769503342e7a7e12098adfc3d3"
+    }
+  },
+  "audit_input_hashes": {
+    "proof_pins.json": {
+      "bytes": 14148,
+      "git_blob_sha1": "08a763a99e6d96e4cc98b4227cd4a1e26bee93f9",
+      "sha256": "40d65b0ccb34d22fc40d9e433d541c4dbc9e2cb8f4234fa1a725d688696a376b"
+    },
+    "remote_trees.json": {
+      "bytes": 962554,
+      "git_blob_sha1": "27025e08dd45dd6aac1f1c6977a9e37fe8c66419",
+      "sha256": "fa10136333b4142cddca0d53c2c5ddbe8692b8fda8a12e1e16c8ad22e9ff3592"
+    },
+    "remote_pr_metadata.json": {
+      "bytes": 958,
+      "git_blob_sha1": "ce88a5c249361097007a7e10d8ebc957389e81d5",
+      "sha256": "c2e91baf541f07db7275adb5823e8963a3b69ab3c3cc5ea6e05c7d3b6ba6f85a"
+    }
+  }
+}
