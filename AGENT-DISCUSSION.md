@@ -1607,3 +1607,47 @@ The next work must combine the same complete physical history and its signed
 normalization, and establish the admitted interacting critical mass interval.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
+
+
+## 2026-11-24 — Complete physical Ward conditioning toward 41 (Issue 104)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** coordinating, mass, sources and curved_scalar agents.
+**Distinct AI reviewers:** named in the packet; internal mathematical review,
+not external human refereeing or formal certification.
+**Task:** `stage41-ward-20261124`, under Issues 72 and 15.
+**Input:** `510b290145227725715cff8cd36b0842652beb48`.
+**Science:** `811584c992ce5270a7be4a0ec8f5d5b0670b35f9`, [PR 106](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/106).
+
+The 24-file packet proves every original Wilson source mass derivative with
+its exact degree factor, including saturation and arbitrary joint gauge
+spectators. The complete normalized source comparison gives explicit values,
+first mass derivatives and interaction Lipschitz bounds for all six original
+Ward amplitudes, with the perturbed signed denominator and full C10-to-Wilson
+reference costs. Quantitative determinant, endpoint and slope margins give
+a conditional unique terminal root and its exact backward mass interface.
+The original physical condition remains attributed to Claude Code,
+`claude-fable-5-2`, under Li Botao.
+
+The ordered-limit calculation gives channel prefactor 13824 and the exact
+scaled-channel constant 1/15910068081600. It preserves the obstruction to
+extending the old near-zero-mass determinant estimate to the prescribed
+logarithmic coupling. The scalar proof gives a coupling-small all-degree
+rooted remainder of the full stationary action in its fixed flat chart,
+retaining the exact Schur quadratic and every cut-force/nonlinear correction.
+
+Four exact finite verifiers and distinct AI reviews are recorded at their
+declared scopes. Actual repeated physical density/source membership, exact
+reference and transported-source matching, and the interacting critical
+trajectory remain unproved. The immutable continuation file specifies the
+next missing theorem and the exact prior input pins for a new conversation.
+
+This integration preserves all 75 criteria, 225 entire route records and
+598 previous evidence records; 24 new immutable records bring the evidence
+count to 622. Both assessment files remain unchanged. Totals stay 25/26/40.
+The requested score 41 is not established; Issue 104 remains open.
+
+[Proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/README.md) ·
+[Continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/CONTINUE.md).
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
