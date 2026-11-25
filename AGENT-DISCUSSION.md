@@ -1480,3 +1480,117 @@ This entry changes no original source, replay command, concurrency,
 proof output, existing task owner or supersymmetric milestone/score.
 It makes no new mass-gap or infrared-uniqueness claim. Issue #112 and
 the complete reproduction task remain open.
+
+
+## 25 November 2026 · October weighted inverse, ordinary reflection, rotations and spectrum
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+Draft PR #113 continues the unchanged 28 October pure Yang–Mills reproduction.
+
+### Ninth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 44 accepted units and 40 source registries, covering
+708 distinct source files and 6,893 distinct declaration locations.
+Locations are deduplicated by source path, declaration kind, literal token
+and source line. These are source-reading counts, not formal target passes.
+Exact bindings are in
+`research/october_ym_reproduction_20261125/review/checkpoint_9_manifest.json`.
+All 40 earlier unit rows and 36 earlier registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Complete weighted inverse and shifted Green estimates | `ym_proof_understanding` | `identify_october_source` |
+| Ordinary reflection of full word operators | `pure_ym_replay` | Root |
+| Individual rotation and the full orthogonal group | `pure_ym_replay` | Root |
+| Full relativistic spectral support | Root | `pure_ym_replay` |
+
+The weighted-inverse unit computes the exact finite shell cost
+`11520*exp(2*a)/a^6`, its half-rate value `737280*exp(a)/a^6`,
+and the tilt payment `2949120*C*K*exp(a)/a^7`. Full invertible
+exponential conjugation retains half the gap without assuming the
+conjugated operator is Hermitian. The separate shifted Green argument
+keeps its bound for every nonnegative shift. The whole-field
+identity-embedding specialization and all original tensor legs retain
+one energy denominator. Receipt's actual charge `m/2` gives the weighted
+amplitude `4/m` and the distinct counting-norm bound `4/m^2`.
+Counter's actual same-parameter consumer and quantifier order are kept.
+Native inverse-column realization and later stationary derivative
+envelopes remain named analytic boundaries.
+
+The ordinary-reflection unit expands every term of the original
+finite-family square. A common large separation is chosen only after
+the precision, degree and family size; the ordered cutoff and period
+filters then precede the separation limit and finite-family contradiction.
+The exact square identity retains the diagonal term and all ordered
+off-diagonal pairs. The complete adjoint relation gives
+`norm(D(omega))^2 = -Re(inner(omega,D(D(omega))))`. Its nonnegative
+and nonpositive bounds give the full vacuum-vector identity, and the
+original commutative cyclic algebra makes the vacuum separating.
+Generic open configurations are reached by the actual complete-grid
+rounding and refined scales. Continuity extends to all configurations;
+the original full multilinearity extends from the real plot tests to
+every original complex label. B03, B04 and B05 retain one common Seed.
+The actual physical supplier of `Org.Grill` remains an explicit
+reading boundary; the note's `Next.UVStress.Furnace` route is an earlier
+conditional interface, not a claim that no actual supplier exists.
+
+The individual-rotation unit preserves whole words and ordinary
+reflection, with no order reversal or conjugation inserted into the
+geometric reflection. The positive, zero and negative time-orientation
+cases are all treated. Conjugating the second-factor reflection gives
+the full pair comparison. Complete Hilbert-vector identities and the
+same cyclic separating vacuum yield operator equality. The original
+finite hyperplane-reflection product gives the full orthogonal group
+before selecting characters. The native reflection producers were
+read at their pinned Mathlib source identities. No field directions
+or label sectors are discarded.
+
+The spectral-support unit retains the original full Fourier sign and
+inverse factor `(2*pi)^(-4*n)`. Compactly supported moving tests converge
+in every Schwartz seminorm. Their derivative cancels the distribution's
+height derivative exactly, giving the full damped identity. Exponential
+decay and support-preserving test approximation exclude each forbidden
+half-space. Full Lorentz transport uses inverse transpose, determinant
+one and the actual transformed labels. The explicit separating boost
+then gives the original full cone: total momentum is zero and every
+suffix momentum is future-directed. The finite telescoping converse is
+a manual derivation, not an additional Lean result. C07–C09 covariance
+and A16 group generation remain the named inputs of this bounded unit.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1716.json`, observed on
+25 November 2026 at 17:16:45 UTC. It records 2,943 freshly compiled
+project modules, including 2,937 YM modules, 60 original warning lines
+and zero source error lines. The earlier `status_1646.json` is retained
+because the frozen spectral review cites that observation.
+The original `lake build WilsonReference WilsonConstruction` command
+and its four threads are unchanged.
+
+The original all run remains running. The complete original build,
+fresh 43-module review, 13 required axiom reports, pinned native tools,
+four Comparator controls, three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues had issued
+zero commands. The project-only source closure remains 9,470 modules,
+including 9,457 YM modules; external packages are outside that count.
+No duration estimate follows from these counts.
+
+### Remaining explicit frontier
+
+Continue higher stationary derivative envelopes and full native
+inverse/tensor suppliers; Funds and nonlinear-field estimates;
+Captain's dominated derivatives; the actual physical centered CellHyp
+and common PointLimits producer; the actual physical Grill supplier;
+and C07–C29 covariance, full-tube continuation, locality, field domains
+and same-witness realization. The physical-centered-budget, covariance
+and full-tube notes are excluded from this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, task owner or supersymmetric milestone/score.
+The source readings, lexical receipts and internal AI reviews remain
+separate from the pending formal gates. No new mass-gap or infrared
+uniqueness claim is made. Issue #112 remains open.
+

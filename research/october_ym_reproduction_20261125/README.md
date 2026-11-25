@@ -17,9 +17,9 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 16:26:24 UTC on 25 November, 2,808 project modules had compiled freshly,
-including 2,802 `YM` modules, without a source-build error. The log contained
-56 warning lines, including the expected reference-challenge `sorry` and
+At 17:16:45 UTC on 25 November, 2,943 project modules had compiled freshly,
+including 2,937 `YM` modules, without a source-build error. The log contained
+60 warning lines, including the expected reference-challenge `sorry` and
 original linter warnings. The exact submitted-target import closure contains
 9,470 project modules, of which 9,457 are `YM`; cached external package
 modules are outside that count. These are source-closure and progress counts,
@@ -29,7 +29,7 @@ Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the eighth mathematical checkpoint |
+| Acceptance gate | This run's status at the ninth mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -280,6 +280,31 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     Uniqueness compares continuations of the same hierarchy; later spectrum,
     locality, field domains and selected-vacuum uniqueness remain separate.
 
+41. [Complete weighted inverse and shifted Green estimates](understanding/weighted_inverse_producer_derivation.md):
+    exact shell sums and full exponential conjugation retain half the
+    positive gap. The shifted Green estimate holds for every nonnegative
+    shift, and the original complete tensor recurrence retains one energy
+    denominator. Receipt's charge `m/2` gives weighted amplitude `4/m` and
+    the distinct counting bound `4/m^2`, on the same physical graph.
+42. [Ordinary reflection of complete word operators](understanding/ordinary_reflection_producer_derivation.md):
+    the full finite-family square, all four signed terms and the ordered
+    limits give a nonnegative vacuum square. The whole adjoint identity
+    and separating vacuum then give operator equality. Generic lattice
+    sampling, continuity and complete multilinearity extend it to every
+    configuration and original label; the actual physical Grill supplier remains explicit.
+43. [Individual rotations and the full orthogonal group](understanding/individual_rotation_producer_derivation.md):
+    common-translate identities and ordinary reflection handle both
+    time orientations and the zero-time case. Conjugated reflection gives
+    the complete pair identity; full cyclicity gives operator equality.
+    The finite hyperplane-reflection product yields every orthogonal
+    transformation before choosing any character.
+44. [Complete relativistic spectral support](understanding/relativistic_spectral_support_derivation.md):
+    the full Fourier normalization and moving-test cancellation give
+    the exact damped identity. Exponential decay and Schwartz approximation
+    exclude each forbidden half-space. The actual Lorentz-transformed
+    whole labels and separating boost then give zero total momentum and
+    every future-directed suffix momentum of the same boundary distribution.
+
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
 from the same actual output construction. `Return.physical_shape` supplies
@@ -289,8 +314,8 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The thirty-six source registries under [understanding/](understanding/) cover
-685 distinct source files and 6,518 distinct declaration locations. They record exact
+The forty source registries under [understanding/](understanding/) cover
+708 distinct source files and 6,893 distinct declaration locations. They record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -330,19 +355,18 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: full weighted
-inverse/Green and higher derivative-envelope estimates; the Funds and
+reading frontier recorded separately in each derivation: higher stationary
+derivative envelopes and native full inverse/tensor suppliers; the Funds and
 nonlinear-field inputs behind E01/E03/E04; dominated derivative suppliers
 behind Captain's analytic germ; the physical centered CellHyp producer and
-common PointLimits existence; ordinary reflection and complete rotation of
-the character algebra; and C05–C29 spectrum, covariance, locality and
+common PointLimits existence; the actual physical Grill supplier for ordinary
+reflection; and C07–C29 covariance, full-tube continuation, locality and
 field-domain reconstruction with the final same-witness assembly.
-The complete covariance/certification calculation, physical stationary
-branch, all-character hierarchy and C01–C04 continuation now have bounded
-derivations with distinct reviews.
-The [eighth acceptance manifest](review/checkpoint_8_manifest.json) binds
-these 40 accepted units. Ongoing weighted-inverse, individual-rotation and
-relativistic spectral-support units remain outside this checkpoint.
+Weighted inverse, ordinary reflection, individual rotation and C05–C06
+spectral support now have bounded derivations with distinct reviews.
+The [ninth acceptance manifest](review/checkpoint_9_manifest.json) binds
+these 44 accepted units. The physical-centered-budget, relativistic-covariance
+and full-tube units remain outside this checkpoint.
 Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
@@ -392,6 +416,10 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Actual physical stationary branch | `ym_proof_understanding` | `identify_october_source` |
 | Complete character hierarchy | `pure_ym_replay` | Root |
 | Strict-time continuation and complete joint boundary | Root | `pure_ym_replay` |
+| Complete weighted inverse and shifted Green producer | `ym_proof_understanding` | `identify_october_source` |
+| Ordinary reflection of complete word operators | `pure_ym_replay` | Root |
+| Individual rotation of the complete character algebra | `pure_ym_replay` | Root |
+| Relativistic spectral support of the same boundary | Root | `pure_ym_replay` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 
