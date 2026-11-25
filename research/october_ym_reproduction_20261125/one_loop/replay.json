@@ -84,10 +84,20 @@
       ]
     }
   ],
+  "su2_lie_projection": {
+    "original": "YM/Examples/SU2.lean",
+    "original_sha256": "3d9e140a0d1741287d742ecf5d85639c5ad5cb7b98bb294b3a7ccd6ed211a63c",
+    "projected_sha256": "8349ed84afd200401b13aa9f7001b8b575c7830d99414adadb435c7464ff7605",
+    "scope": "Lie algebra and simplicity up to the joint existence theorem; isolated namespace and 13 visibility changes."
+  },
   "project_sources": {
     "OctoberShell": "47be45367f09f6d36a3c79a079bae13066d2f54dc56f1f585b29c2b9922c17e7",
     "OctoberPhysicalShell": "8d160c6cc24596cee27ce09315419ea0a6dcb83444b297d729b84423f9ca8f6a",
-    "OctoberHessianGrid": "7c8cdd44b0f18a89d11288fed1fff37188afc4bc28d85ffd88730eb2c6cef1c3"
+    "OctoberHessianGrid": "7c8cdd44b0f18a89d11288fed1fff37188afc4bc28d85ffd88730eb2c6cef1c3",
+    "OctoberHessianLimit": "33ccffad3b3517c5809b9c4b3891c9bf0cd5f1ada9c0bb468aadce4ed0bcf6f6",
+    "OctoberSU2Slope": "0baf21fdca324b285ff6bf6b05c5a5af7e548ac2fe0448064212fc6a7e067465",
+    "OctoberHessianResponse": "2ba802f53f8813507e7c743bfb0f7cb2748e3ebf21817717acf309b21f394d7b",
+    "OctoberHessianWard": "2907479995178b4bd6b063a5a9b21835e0fbb5494cf35fecd96142720b12fbb3"
   },
   "axioms": {
     "pure_shell": [
@@ -179,9 +189,89 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "two_sample_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cofinal_hessian_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wilson_startup_hessian_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wilson_hessian_running": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_casimir": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_wilson_hessian_running": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mixed_hessian_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "averaged_hessian_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_response_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "invisible_internal_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "invisible_difference_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_response_symmetries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "curvature_of_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_curvature_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "su2_wilson_curvature_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "wilson_spin_check": "PASS: 16 Clifford relations, full Wilson spin trace, transverse Taylor coefficient, pointwise cancellation, three shell coefficients and five exact radial costs.",
-  "finite_hessian_grid_check": "Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.\nExact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.",
-  "scope": "Seven unchanged October one-loop modules and three project modules freshly compiled; other imports cached."
+  "finite_hessian_grid_check": "Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.\nExact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.\nExact four-dimensional DFT passed for all external residues at n=1..4, with internal windings.",
+  "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and seven project modules freshly compiled; other imports cached."
 }

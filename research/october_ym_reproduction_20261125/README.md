@@ -189,6 +189,8 @@ The [one-loop shell recovery](one_loop/README.md) follows the gauge and ghost ve
 
 The [finite determinant-Hessian derivation](one_loop/finite_hessian_recovery.md) recovers the pure coefficient from the zero and first axial momentum samples of the October gauge and ghost determinant. It also derives an exponentially convergent formula from all axial samples. The [Lean supplier](one_loop/OctoberHessianGrid.lean) gives the joint symbol, its common strip and the exact Hessians across each admitted period sequence.
 
+The [Wilson curvature theorem](one_loop/wilson_curvature_response.md) uses one pure $SU(2)$ starting record for all periods and block sizes. It recovers the mixed link Hessian at every real external momentum, both gauge Ward identities, an exponentially summable plaquette kernel at each block side, and the transverse logarithmic coefficient of the same tensor. The [full-grid interpolation](one_loop/mixed_hessian_recovery.md) gives the finite-period error and all fixed-momentum derivative errors. [Focused compiler receipt](one_loop/replay.json)
+
 ## How to replay the official construction
 
 From `submissions/openai-20261028/` of the pinned committee repository:

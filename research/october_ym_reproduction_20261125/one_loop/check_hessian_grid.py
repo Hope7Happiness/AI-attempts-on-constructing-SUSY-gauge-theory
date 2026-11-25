@@ -57,6 +57,45 @@ def check_tail(n):
         assert ell**2 - centered(ell, n)**2 == n * hinge_sum
 
 
+def check_full_grid(n):
+    sites = list(product(range(n), repeat=4))
+    modes = [
+        ((1, -2, 3, 0), (0, 0, 0, 0), 3),
+        ((1+n, -2, 3, -n), (0, 0, 0, 0), -1),
+        ((-1, 1, n//2, -3), (0, n, -n, 0), 5),
+        ((0, 1, 1, 2), (1, -1, 1, -1), -7),
+        ((-n//2, n, -2, 1), (0, 0, 0, 0), 2),
+    ]
+    def dot(x, y):
+        return sum(a*b for a, b in zip(x, y))
+
+    samples = {k: [0]*n for k in sites}
+    folded = {}
+    for external, internal, weight in modes:
+        counts = [0]*n
+        for q in sites:
+            counts[dot(q, internal) % n] += weight
+        for k, sample in samples.items():
+            shift = dot(k, external)
+            for s, count in enumerate(counts):
+                sample[(s + shift) % n] += count
+        if all(v % n == 0 for v in internal):
+            residue = tuple(centered(v, n) for v in external)
+            folded[residue] = folded.get(residue, 0) + weight
+    x = symbols("x")
+    modulus = Poly(cyclotomic_poly(n, x), x)
+    for freq in sites:
+        powers = [0]*n
+        for k, sample in samples.items():
+            shift = dot(k, freq)
+            for s, count in enumerate(sample):
+                powers[(s - shift) % n] += count
+        residue = tuple(centered(v, n) for v in freq)
+        constant = folded.get(residue, 0)*n**8
+        remainder = Poly.from_list(powers[::-1], x).rem(modulus)
+        assert remainder == Poly(constant, x), (n, freq, remainder, constant)
+
+
 def main():
     zero = (0, 0, 0, 0)
     for n in range(1, 9):
@@ -80,8 +119,11 @@ def main():
     assert check_transform(8, internal_winding) == (-2, 0)
     for n in range(1, 65):
         check_tail(n)
+    for n in range(1, 5):
+        check_full_grid(n)
     print("Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.")
     print("Exact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.")
+    print("Exact four-dimensional DFT passed for all external residues at n=1..4, with internal windings.")
 
 
 if __name__ == "__main__":

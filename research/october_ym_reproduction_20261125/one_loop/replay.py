@@ -16,7 +16,13 @@ TARGETS = {"pure_shell", "shell_error", "double_shell_error", "pure_records",
            "combined_integrand", "combined_shell_at_one", "sphere_error", "record_shell_integrable",
            "record_shell_difference", "pure_record_integrals", "hessian_sample",
            "grid_windings", "axial_mode", "hessian_alias", "pole_test_alias",
-           "common_hessian_supplier", "pole_opposite_sample", "alpha_stock_derivative"}
+           "common_hessian_supplier", "pole_opposite_sample", "alpha_stock_derivative",
+           "two_sample_limit", "cofinal_hessian_limit", "wilson_startup_hessian_limit",
+           "wilson_hessian_running", "su2_casimir", "su2_slope", "su2_wilson_hessian_running",
+           "mixed_hessian_response", "averaged_hessian_unique", "physical_response_unique",
+           "invisible_internal_difference", "invisible_difference_value",
+           "physical_response_symmetries", "curvature_of_response", "physical_curvature_supplier",
+           "su2_wilson_curvature_response"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -30,6 +36,25 @@ def run(command, cwd, env=None):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def write_lie_source(source, destination):
+    """Retain the pinned SU(2) algebra through simple, leaving its existence endpoint upstream."""
+    upstream = (source / "YM/Examples/SU2.lean").read_text()
+    opening = "import YM.Nonperturbative.Headlines\n"
+    closing = "/-- All joint conclusions for SU(2) at unit blocking-kernel penalty. -/"
+    if not upstream.startswith(opening) or upstream.count(closing) != 1:
+        raise ValueError("Unexpected October SU(2) example layout")
+    algebra, _ = upstream[len(opening):].split(closing)
+    algebra = algebra.replace("namespace YM.Examples.SU2", "namespace YM.OctoberSU2Lie")
+    for kind, names in (("abbrev", ("M", "G", "A", "B", "C", "comm")),
+                        ("lemma", ("a_in", "b_in", "c_in", "ab", "bc", "ca", "express"))):
+        for name in names:
+            before = f"private {kind} {name}"
+            if algebra.count(before) != 1:
+                raise ValueError(f"Expected exactly one {before}")
+            algebra = algebra.replace(before, f"{kind} {name}")
+    destination.write_text(algebra + "end YM.OctoberSU2Lie\n")
 
 
 def dependency_overlay(build, scratch):
@@ -91,7 +116,13 @@ def main():
             rebuilt.append({"unit": str(unit), "source_sha256": digest(source/unit),
                             "warnings": [line.split("warning: ", 1)[1] for line in log.splitlines()
                                          if "warning: " in line]})
-        project_units = ("OctoberShell", "OctoberPhysicalShell", "OctoberHessianGrid")
+        lie = tmp/"OctoberSU2Lie.lean"
+        write_lie_source(source, lie)
+        run([binary/"lean", "-j1", "--root="+str(tmp), "-o", objects/"OctoberSU2Lie.olean",
+             lie], source, env)
+        project_units = ("OctoberShell", "OctoberPhysicalShell", "OctoberHessianGrid",
+                         "OctoberHessianLimit", "OctoberSU2Slope", "OctoberHessianResponse",
+                         "OctoberHessianWard")
         review = ""
         for stem in project_units:
             review += run([binary/"lean", "-j1", "--root="+str(packet), "-o",
@@ -106,10 +137,14 @@ def main():
         return {"committee_commit": PIN, "toolchain": version, "dependency_pins_checked": dependencies,
                 "official_integrity": integrity["integrity_before"],
                 "upstream_modules": rebuilt,
+                "su2_lie_projection": {"original": "YM/Examples/SU2.lean",
+                                       "original_sha256": digest(source/"YM/Examples/SU2.lean"),
+                                       "projected_sha256": digest(lie),
+                                       "scope": "Lie algebra and simplicity up to the joint existence theorem; isolated namespace and 13 visibility changes."},
                 "project_sources": {stem: digest(packet/(stem+".lean")) for stem in project_units},
                 "axioms": {name: axioms.split(", ") for name, axioms in matches},
                 "wilson_spin_check": trace, "finite_hessian_grid_check": grid,
-                "scope": "Seven unchanged October one-loop modules and three project modules freshly compiled; other imports cached."}
+                "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and seven project modules freshly compiled; other imports cached."}
 
 
 if __name__ == "__main__":

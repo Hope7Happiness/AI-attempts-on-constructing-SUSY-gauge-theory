@@ -84,10 +84,25 @@ $$
  \left|\frac{\widehat\alpha_{n(L)}}{\log L}+\frac{11}{3\pi^2}\right|
  \le \frac{D+1}{\log L}.
 $$
-The same inequality holds with $\widehat\alpha_{n(L)}$ replaced by $\operatorname{Re}(A_1-A_0)/h^2$ at the chosen period. Thus along any unbounded sequence of such block sides with the fixed outer parameters, the finite Hessians recover $-11/(3\pi^2)$ in the limit. The choice of $n(L)$ is made after the strip and cap at $L$ are supplied. This proof gives no fixed aspect ratio for $n(L)/L$. Lean checks the residue identity, the common supplier, the physical opposite-frequency symmetry and the factor relating the second derivative to the source coefficient. The infinite moment expansion, both quantitative bounds and the final limit are analytic deductions. [Source pole coefficient and normalization](README.md)
+The same inequality holds with $\widehat\alpha_{n(L)}$ replaced by $\operatorname{Re}(A_1-A_0)/h^2$ at the chosen period. Thus along any unbounded sequence of such block sides with the fixed outer parameters, the finite Hessians recover $-11/(3\pi^2)$ in the limit. The choice of $n(L)$ is made after the strip and cap at $L$ are supplied. This proof gives no fixed aspect ratio for $n(L)/L$. Lean checks the residue identity, the physical opposite-frequency symmetry, the Taylor normalization, the two-value inner limit, and the diagonal limit with the source constant $-G.\mathrm{slopeConstant}$. The explicit error bounds for both estimators and the full-transform moment expansion are analytic deductions. [Source pole coefficient and normalization](README.md)
 
 In particular, for the two-sample error at most one, the actual finite Hessians obey
 $$
  \operatorname{Re}(A_1-A_0)\le h^2\left(D+1-\frac{11}{3\pi^2}\log L\right)<0
  \qquad\text{whenever }L>\exp\!\left(\frac{3\pi^2(D+1)}{11}\right).
 $$
+
+
+## Wilson starting action at every torus side
+
+The block-side threshold can be chosen for one Wilson starting action *before* a period schedule is specified. In `wilson_startup_hessian_limit`, choose the source penalty $k>0$, correction $l\ge0$, and smoothing index $j\ge4$. October's `strong_bed` supplies a direct-coupling cap $\gamma>0$, a strip, a strictly positive quadratic floor and an upper bound. At the top history its diagonal is the identity at every period. For each allowed clip $p$ with $p.\mathrm{direct}\le\gamma$, `launch` now supplies one path record $R$ attached to that same metric. Its action and the Wilson energy have identical derivatives of orders $0,1,2,3,4$ at the zero link perturbation at **every** torus side. This claim uses the `SameJet` conclusion from the original source. The clip condition has a witness with direct coefficient $\gamma/2$, linear coefficient $\gamma/64$, and relaxation radius $1$. [October metric and positivity](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/UVExtension/Free/Theater.lean#L15) · [Wilson starting action](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/Shape/Scaled.lean#L270)
+
+For general fixed data, assume just one divergent sequence of admissible periods $s_i$. At index $i$ choose side $i+1$ whenever admissible, and choose $s_i$ otherwise. The resulting sequence diverges and contains every admissible $n$ at index $n-1$. October's common symbol on this sequence therefore records the exact determinant Hessian at every admissible side. For the Wilson starting action, every positive side is admissible. The number of colors is finite, so taking the maximum of their convergence thresholds gives one threshold for all colors.
+
+Consequently there exists $N(L)\ge L$ such that for every $L_i\to\infty$, every sequence of torus sides $n_i$ eventually satisfying $n_i\ge N(L_i)$, and every sequence of unit basis color labels $b_i$,
+$$
+ \lim_{i\to\infty}
+ \frac{\operatorname{Re}(A_1(L_i,n_i,b_i)-A_0(L_i,n_i,b_i))}
+ {(2\pi/n_i)^2\log L_i}=-G.\mathrm{slopeConstant}.
+$$
+Here $A_j(L,n,b)$ is the normalized physical Hessian defined above at block side $L$, period $n$ and color $b$. In the proof $N(L)$ makes the two-value error at most one for all $n\ge N(L)$. The uniform source bound then leaves $(1+D)/\log L_i$, which tends to zero. No rate of growth for $N(L)$ relative to $L$ is supplied. [Four Lean theorems](OctoberHessianLimit.lean) · [Independent scope review](hessian_limit_review.md)
