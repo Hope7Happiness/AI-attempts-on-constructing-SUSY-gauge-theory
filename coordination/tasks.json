@@ -660,6 +660,45 @@
         "n1/research/wilson_local_gauge_marginal/"
       ],
       "issue_number": 63
+    },
+    {
+      "id": "B08-wilson-separated-thermal-root",
+      "title": "Locate separated two-gluino mass zeros in the interacting thermal Wilson integral",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Construct fixed-period simple mass zeros for two gauge-invariant scalar conditions and compare their weak-coupling displacements.",
+      "prerequisites": [
+        "Rooted flat-coordinate geometry, the Wilson–Majorana thermal matrix and its complete oriented source minors."
+      ],
+      "deliverables": [
+        "An actual mass zero at positive weak coupling, a flat-holonomy quadrature, an exact finite replay and an independent scope review."
+      ],
+      "acceptance": [
+        "Use the full compact measure, prove existence and local uniqueness, and specify the order of the mass, coupling and volume limits."
+      ],
+      "excluded_claims": [
+        "The simultaneous critical trajectory, identification with a local supersymmetry Ward mass, and B08 completion remain open."
+      ],
+      "depends_on": [
+        "C13-wilson-local-gauge-marginal"
+      ],
+      "source_commit": "ecf4bf18270a3bc73b8352c063baa08c694e0895",
+      "sources": [
+        {
+          "path": "n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md",
+          "ref": "ecf4bf18270a3bc73b8352c063baa08c694e0895"
+        },
+        {
+          "path": "n1/research/wilson_local_gauge_marginal/README.md",
+          "ref": "ecf4bf18270a3bc73b8352c063baa08c694e0895"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_thermal_mass_root/"
+      ],
+      "issue_number": 70
     }
   ]
 }
