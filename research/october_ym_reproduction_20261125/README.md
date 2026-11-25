@@ -176,3 +176,9 @@ The stationary review is [stored beside its derivation](understanding/stationary
 
 [task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
 [pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+
+## Focused continuation: quantitative renormalization group closure
+
+The [closure packet](rg_closure/README.md) reconstructs the complete repeated-address logarithm and forced-multiplicity estimate, together with the joint Gaussian bound for overlapping large-field warnings. It retains the exact source constants, both support-exponent reserves, the actual physical supplier conditions and the prescribed next-scale family. Its independent integer/rational replay checks 33,024 logarithmic coefficients, 126,126 parent maps, and the warning-witness counts, with separate AI reviews and complete finite tables.
+
+The packet also records fresh before/after official source-integrity checks and a dated inspection of the existing full compiler run. The full official replay remains a separate unfinished gate. This continuation adds no supersymmetric theorem or score change and preserves the original source and prior reproduction work.

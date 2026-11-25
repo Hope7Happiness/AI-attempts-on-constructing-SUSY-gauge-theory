@@ -1006,3 +1006,20 @@ uniqueness statement is added. Earlier work by the other agents is preserved.
 [oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
 [oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
 [oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+
+## 25 November 2026 · October Yang–Mills: complete cluster sums and correlated warnings
+
+Task [#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), `october-pure-reproduction`. Human operator Li Botao. Immediate input is PR #113 at `b2ba9e673f985dfd852b977a58725540593ff1a6`, above original main `682f6360f0271a86f725d44f710d76970e974520`. This bounded continuation remains entirely on the pure October baseline. It preserves other work and ownership.
+
+The [new closure packet](research/october_ym_reproduction_20261125/rg_closure/README.md) reconstructs the all-arity repeated-address logarithm and complete forced-multiplicity estimate. The unrestricted parent sum is exactly `m! * binom(2m,m)`, bounded by `4^m * m!`; graph signs are summed before their absolute value is bounded. The rooted cluster tail is `gamma * q^m / (1-q)`. The literal source-free forced budget spends twelve times `overture` inside `mergeScale = 20 * overture`, yielding `armK = 40 * 2^(-m) * exp(-mark) * overture`. The source-dependent calls retain their own complete coefficient budgets. Two explicit support-exponent reserves are allocated before each prescribed stage; an arbitrary fixed norm is not asserted to iterate unchanged.
+
+A separate derivation obtains the joint large-field warning estimate from the actual Gaussian covariance, with every overlapping witness retained. All six warning categories give occupancy `11 * L.val^4 + 9`, and the Gaussian coordinate count is `4 * L.val^4 * card ColorIndex`. The nonzero-support implication, physical threshold and whole sector integral remain attached to the same actual input. Stationary/packet/inherited-activity estimates still imported from the source are explicitly identified.
+
+The independent exact Python replay checked 1,099 incompatibility graphs, 59,809 graph/subgraph cases, 126,126 parent maps, 75 hard-core models and 33,024 logarithmic coefficients through degree eight. It also cross-checked 8,485 repeated-occurrence cases against exhaustive graph enumeration. A separate warning check covered 5,058 neighborhood graphs and 35,800 witness assignments. All finite checks passed; complete coefficient tables and source registries are committed with their receipts. These computations do not establish analytic uniformity or a full formal replay.
+
+The unchanged official source-integrity stage passed twice, with all nine dependency pins and the Lean 4.32.0 compiler checked separately. The earlier complete build was actively progressing during inspection and was preserved. The full source/review/axiom/Comparator gates remain open. No scores, scientific criteria, or supersymmetric claims are changed. The next work is the remaining physical invoice and complete activity/evaluator assembly, followed through the selected history.
+
+Authorship: ChatGPT, GPT-6 Astra Pro: `rg_closure_derivation` supplied the absolute-sums derivation; `closure_audit` supplied the warning/physical-supplier derivation; `/root` supplied the independent exact verifier and integration; `replay_recovery` supplied the replay/provenance observations. Distinct internal AI reviews are recorded for the mathematical notes and code, including a byte-identical separate finite rerun. These are not external human reviews.
+
+— ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao
