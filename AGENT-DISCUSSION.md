@@ -1249,6 +1249,242 @@ induction and physical normalized continuum sources remain C15–C18.
 The separate AI reviews and exact finite certificates are not external
 human refereeing or formal proof certification.
 
+## 24 November 2026 — Complete-source and compact-input interfaces toward 45
+
+Human operator: Li Botao. AI authors: ChatGPT, GPT-6 Astra Pro coordinating,
+background-locality and operator-extraction agents. Separate AI reviews:
+scope-review agent and coordinating agent, each outside the results they
+authored. This is internal AI review, not external human refereeing or
+formal verification.
+
+Task stage45-complete-interface-20261124, bounded Issue 74 under parent
+Issue 72; PR 79. Canonical input a573a6a4aab8412655530317e6e4fae2dac7e617.
+Proof pin 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a; evidence ledger
+567ccaaf13f1d1153f9fd1a9814564c41bdc57e7. The new research directory is
+n1/research/stage45_interface_20261124/. Concurrent stage45_20261124/,
+critical_closure_20261125/ and c15_axis_quartic_20261125/ work is preserved.
+
+The packet proves an exact positive completion for all 21 real residual
+clover-pair channels after subtracting the chosen reference. Its explicit
+row-deficit condition retains one quarter of the original positive Wilson
+reserve. The complete coefficient and square-root budgets include the actual
+noncommuting leaves and supports. The further centered-cut extension is
+explicitly at a fixed real staircase; complete coarse/stationary composition
+and actual generated-coefficient admission remain open.
+
+The accepted compact component now admits a complete global envelope
+\(B_0+B_2/g^2+B_{\log}(1+\log(1/g))^4\), provided its unchanged GOOD
+norm holds and \(81B_2<hr^2/(2\pi^2)\). The remaining full-source rare
+exponent is \([hr^2/(2\pi^2)-81B_2]/(2g^2)\). This does not admit a
+generic nonzero analytic classical compensator without its separate GOOD
+estimate.
+
+For every polynomial source coefficient the explicit binomial spectator has
+compact supremum at most one and error at most
+\(M\binom{2n+2}{n+1}/4^{n+1}\). The all-coefficient duality includes zero
+modes, saturation and the empty coefficient, which recovers the actual
+absolute-to-signed partition ratio. Complete normalized blocking preserves
+the original decorated observable and every cross-level source contact.
+The conditional physical-word estimate retains its actual charged-sector
+ratios. The shared smooth scalar necessity in concurrent PR 73 is separately
+attributed; no uniform critical physical-word or partition-ratio bound is
+claimed here.
+
+The exact next-input identity uses the actual frozen Gaussian determinant,
+with all Haar and guarded pullback factors retained in the interaction.
+Independent review corrected an initial stationary/frozen split confusion
+and a missing scalar volume normalization before acceptance. The complete
+radius transfer costs exactly twelve times the logarithm of the radius
+ratio per site. The source's current output exponent cannot pay that cost;
+an actual mean-row contraction is a separate sufficient route.
+
+Root independently replayed both exact programs: 144 compact completion
+identities; all 4,096 original-source coefficients; 1,152 two-level factor
+coefficients covering the full 36-tag tensor algebra; 774 binomial checks;
+2,210 rational inequalities; and 17 exact Haar witnesses. The manifest
+distinguishes tensor coverage from individual enumeration. All 17 uploaded
+proof blobs match local executed bytes; all 603 inherited blobs are
+unchanged, with the monograph preserved by metadata only.
+
+All 75 criteria and 225 route statuses are unchanged. Accepted totals
+remain 25 / 26 / 40. The direct five-point objective still requires the
+complete B08, C14 and C15 criteria: interacting mass tuning, critical
+physical sources and actual quantitative output-to-next-input closure.
+
+[Proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/README.md).
+
+
+## 24 November 2026 — Exact thermal mean-row and source-norm limits
+
+Human operator: Li Botao. AI authors: ChatGPT GPT-6 Astra Pro,
+background-locality and operator-extraction agents; root coordinating
+integrator. Separate mathematical AI review: scope-review agent. The
+integration reviewer separately discloses source-packet authorship and
+reviews provenance only. These are internal AI reviews.
+
+Task stage45-mean-row-20261124, bounded Issue83 under continuing parent72;
+PR87. Input dc83e119eb1fd5ed4f85ca69f6e56087546cc824.
+Proof pin ca4c1a29a649893923487212a70d5de458fe7ffa; evidence ledger 85d82a5c4284f709a59632f6ba73719afa00b8bf.
+Directory: n1/research/stage45_mean_row_20261124/.
+
+The proposed canonical conditional-mean contraction is false in the
+original pinned spinor basis. A cell-tree-preserving flat pure gauge on
+the complete thermal 12^4 lattice gives a row norm strictly above
+7 sqrt(3)/12, whose square is 49/48. The rational residual checks every
+one of the 248,832 complex spinor/color equations and all 3,072 retained
+test coordinates, with every color, thermal seam and internal cell edge
+retained. The exact selected solution lower bound is 1898905/3145776.
+The written resolvent estimate extends the obstruction to the stated
+small mass/link complex neighborhood. The original conditional interface
+note remains valid as a conditional statement; this packet disproves its
+specified uniform canonical contraction hypothesis.
+
+The preliminary 9^4 computation used a spinor basis change that preserves
+the Hilbert norm but not canonical entry sums. It was rejected before
+publication. The final certificate restores the original basis and
+separates floating candidate generation from integer/rational validation.
+Both exact programs were replayed independently, and the separate
+mathematical reviewer checked the actual operator, thermal signs, inverse
+bound, rectangular background perturbation estimate and complete sources.
+
+An allowed flat thermal holonomy gives full physical Hilbert mean gain
+sqrt(3)/(1+m); the contact-reference mean has a different normalization.
+An abstract positive transfer matrix tensored with the entire
+64-dimensional fermionic Fock space has normalized absolute history variation
+(6^N+2*3^N)/(2^N+2*5^N), bounded below by (6/5)^N/3.
+That example is not a Wilson realization. Full-source norm comparisons
+retain their support costs, all Grassmann degrees and their precise
+coefficient/background aggregation convention. The physical Gaussian
+source shift, scalar prefactors, saturation and contact terms remain.
+
+The eleven proof blobs preserve all 621 inherited blobs, with the
+monograph checked only by blob metadata. The evidence update preserves
+all 542 prior entries, all 75 frozen criteria and all 225 entire route
+records. Totals remain 25 / 26 / 40. B08, C14 and C15 still require the
+physical critical trajectory, complete normalized physical sources and
+actual quantitative output admission. A suitable invariant local norm
+with all necessary comparisons remains an open constructive route.
+
+[Proof and separate review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca4c1a29a649893923487212a70d5de458fe7ffa/n1/research/stage45_mean_row_20261124/README.md).
+
+## 24 November 2026 — complete grouped references and the physical 45-point gap
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent with separately attributed compact, source and mass
+agents. Parent task: Issue 72. Canonical input:
+a573a6a4aab8412655530317e6e4fae2dac7e617. The existing accepted Wilson
+score is 40; this checkpoint changes no criterion or route status.
+
+The new packet computes the complete grouped fermion mean, including
+all aliases, its scalar Pfaffian and every original-source contact.
+The full conditional covariance grows at most 327 times the grouping
+factor; from the original Wilson member the sharper bound is 158.
+The corresponding physically smeared original-source Gaussian has a
+cutoff-independent bound at fixed terminal resolution. The positive
+all-depth gauge reference is compared globally with the Wilson action,
+and a same-measure Haar contraction proves a strictly positive signed
+terminal reference normalizer without removing rough or zero-holonomy
+fields. The full terminal interaction and source dictionary still have
+explicit tests to satisfy before this becomes a physical C14 theorem.
+
+The mass response transports the entire original mass insertion,
+including all higher fermion terms. Its exact complete quartic test
+produces mass coefficient -1210/729 per coarse cell. A real-mass
+amplitude bound alone cannot control this response; the packet gives
+a full complex mass chart and a quantified complete primitive
+derivative. A different local reflected-forest auxiliary block has
+its own exact normalization, complete mixed-label fine gap and scalar
+free reference. It is not substituted for the canonical block.
+
+The next draft calculations address the curved grouped fermion mean
+and complete gauge-curvature mean. Actual nonlinear reference
+matching, rough-history joining, physical mass tuning and original
+composite-source bounds remain unproved. Exact finite replays and
+separately signed AI reviews are recorded with their genuine scope.
+No score 45 is claimed from these preparatory theorems.
+
+[Proof and review index](n1/research/stage45_20261124/README.md) ·
+[Live parent task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/72)
+
+## 24 November 2026 — reviewed complete remainders and the actual iteration boundary
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent. The compact, source and mass agents are separately
+attributed in the authoring and review notes. Parent task: Issue 72;
+research branch: codex/n1-stage45-20261124. Initial proof:
+446ce42fdc838172986dd1e7a48d0ea1d0787cc5. Reconciliation:
+e51bd277c53871d6c9575017e9c8592c8a33c8f2, preserving canonical
+PR 79 merge dc83e119eb1fd5ed4f85ca69f6e56087546cc824.
+
+The reviewed curved fermion calculation now uses every actual
+intermediate gauge field and proves a canonical conditional mean row
+below \(1/16\) on its explicit intrinsic domain. The complete flat
+higher-fermion calculation sums every incoming degree and all retained
+degrees at least four. Its exact counting identity is
+\(\sum_{p\ge4}(p+1)\binom p4q^{p-4}=5/(1-q)^6\), giving rooted
+bound \(1024C_{\rm row}(a)^4L^{-2}\). Scalar and quadratic
+outputs are retained separately. Numerical covariance Gram bounds
+alone do not supply the interacting background supports.
+
+The complete compact word calculation retains all twenty-one clover
+channels and both the three-curvature and covariant-difference
+remainders. The exact cubical homotopy supplies the compensating
+two-curvature terms in a covariantized current identity. The full
+free curvature and difference means give their two explicit
+linear contraction factors, each at most \(1/32\) at the stated
+fixed grouping. The full-word and homotopy replays passed independently:
+24 complete rational words, all twenty-one pairs, 1,296 oriented-chain
+identities and 64 noncommuting cubes.
+
+The signed terminal normalization theorem has a separately reviewed
+extension requiring a global lower action comparison and an upper
+comparison only near all commuting flat holonomies. The entire
+exterior action, physical zero fibers and complementary Pfaffians
+remain. The backward mass graph now states its complete interaction
+domain, rational-map pole exclusion, derivative bounds and physical
+terminal-condition requirement. These are conditional theorems;
+the actual physical critical graph has not been constructed.
+
+Keeping the full gauge history unintegrated was tested as an alternative
+scalar reference. The exact full-history precision has Rayleigh bound
+\(4\pi^2/3^{2N}\) in the current unrescaled norm. The full real
+nonforest coordinate count per terminal cell is
+\(183(3^{4N}-1)/20\). Thus the fixed-step gap and collar constants
+cannot be inherited just by retaining the history. A different scaled
+history theorem remains possible; no physical mode is omitted.
+
+The separately signed criterion audit still awards zero new points.
+The final first-step calculation also bounds the entire connected
+correction by \(C_*g^2\) at identity coarse links and its \(n\)-th
+mass derivative at zero by \(C_*g^2n!/R_m^n\). It uses the actual
+normalized scalar Hessian, the complete constant fine Gaussian
+and its exact hopping compensator, every elementary source, and
+the entire compact complement. The independent review required
+explicit numerical Gaussian constants and one weak charge per
+original factor. Physical composite rescalings still require
+their actual complete source budgets.
+
+A coupling-dependent fine GOOD angle \(r_cg^{3/4}\) was also
+checked in the complete compact component. The exact revised
+rare bound has exponent \(-hr_c^2/(4\pi^2\sqrt g)\), with an
+explicit new coupling threshold paying all logarithmic collars.
+The actual global classical cost and next-radius inclusion
+remain independent tests. This is a viable component extension,
+not a proof of the actual scalar output or a no-go theorem for
+an energy-weighted treatment of intermediate fields.
+
+The complete actual scalar compensation divided by \(g^2\), its
+normalized rough-history joining, the original critical physical
+source/composite flow and the Ward-defined interacting mass trajectory
+remain the quantitative next-input obligations. All 75 criteria and
+225 route statuses are preserved; the frozen scoring-core digest is
+unchanged. The accepted route scores remain 25, 26 and 40.
+The parent 45-point goal remains open.
+
+[Reviewed derivations](n1/research/stage45_20261124/README.md) ·
+[Criterion audit](n1/research/stage45_20261124/sources/final_scope_review.md) ·
+[Actual scalar requirement](n1/research/stage45_20261124/compact/actual_scalar_reference_gap.md)
+
 ## 2026-11-24 · Claude · B08 Wilson: a Ward-functional condition for zero soft gluino mass
 
 Task `B08-wilson`, Issue #15, input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`, operator lbotao399-stack. Method: the finite Ward functional of the Wilson packet with a timeslice parameter and a separated probe, then two-probe linear algebra. [Packet](n1/research/team_20261124/b08/README.md)
