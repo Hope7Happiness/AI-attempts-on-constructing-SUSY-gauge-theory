@@ -211,6 +211,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "previous_assessment": "84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a",
+      "summary": "The independently reviewed Issue 96 packet proves complete curved coherent scalar cuts, the exact physical-relative coarse coefficient-energy compensation and separate square-root moment, and the actual local connected stationary solution for the full canonical grouped scalar history. Every original field, normalized kernel denominator, coupling ratio, scalar affine term and source dictionary is retained. Explicit radius reductions put that stationary history inside the already proved intrinsic conditional covariance domain. The full multiplicative shifted compact joining, actual generated interacting input, critically normalized sources and Ward-defined trajectory remain open. All prior evidence, all 75 criteria and all 225 entire route records are preserved. Route totals stay 25 / 26 / 40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -297,6 +307,12 @@
       "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage45-energy-rough-20261124"
+    },
+    {
+      "pull_request": 102,
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage45-curved-history-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6158,6 +6174,106 @@
       "pull_request": 95,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/verification_manifest.json"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/README.md",
+      "path": "n1/research/stage45_curved_history_20261124/README.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "8ea4ec869f729a41abc3aa989088376d8eb6dff0",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/README.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+      "path": "n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "9c05f66ff1ab6bb792d6de39bcf94d41a881f674",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_history_certificate.json",
+      "path": "n1/research/stage45_curved_history_20261124/curved_history_certificate.json",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "d3ccb05988f6b7ead8da194dee8c92c36371481f",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/curved_history_certificate.json"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_relative_precision.md",
+      "path": "n1/research/stage45_curved_history_20261124/curved_relative_precision.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "36767d73fdf976705aa132fce336c2a27394d1d7",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/curved_relative_precision.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md",
+      "path": "n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "897d8991dac155acda6c736fd821a600ff18cfd3",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md",
+      "path": "n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "b68d8586b7ac0fb22948f243c3a595d667199874",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md",
+      "path": "n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "7d59d4e42c325da65a75f801c59baedb4f9121f7",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+      "path": "n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "bcb2dc384ea793330bc4e79db14d5755795067dc",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/verification_manifest.json",
+      "path": "n1/research/stage45_curved_history_20261124/verification_manifest.json",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "89ad1b6d27db2e3a007836f7dd88834fb7f02840",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/verification_manifest.json"
+    },
+    {
+      "id": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+      "path": "n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+      "commit": "95568bf24e48867125a8c0a8bd686191db74a1bb",
+      "blob_sha": "7fcbe511f7077cd096798a82712340a48333e299",
+      "availability": "open_pull_request",
+      "pull_request": 102,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/95568bf24e48867125a8c0a8bd686191db74a1bb/n1/research/stage45_curved_history_20261124/verify_curved_history.py"
     }
   ],
   "milestones": [
@@ -10521,13 +10637,25 @@
           "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md",
           "sections": "",
           "scope": "New Wilson C11 closure on the actual curved-background small-field domain."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
         }
       ],
       "dependencies": [
         "C05",
         "C10"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "Issue 96 at 95568bf24e48867125a8c0a8bd686191db74a1bb constructs the complete connected stationary map for the full canonical grouped scalar history, with explicit coarse analytic radius, all packed history coordinates and the full long-word inverse. Its local shifted Hessian is positive. The proof is not a global compact minimum or a full shifted-cut theorem; the existing C11 status and credit are unchanged."
+      ],
       "current_gap": "The Wilson small-field component is complete on its explicit intrinsic curved input class. Other routes remain partial. The compact complement, operator extraction, critical physical normalization and output-to-next-input induction remain separate unchanged obligations.",
       "next_action": "Combine this complete small-field component with relative complementary activities, operator extraction and critical physical-source control, then verify every next-step input in C15.",
       "scope_note": "",
@@ -11273,6 +11401,36 @@
           "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
           "sections": "full note",
           "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_history_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_relative_precision.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+          "sections": "",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
         }
       ],
       "dependencies": [
@@ -11280,7 +11438,8 @@
         "C11"
       ],
       "input_notes": [
-        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 adds centered and fine-linear classical coefficient-energy input families with one reserve per physical exponential, every exterior Gaussian contribution and the original compact normalization. These are additional admitted-class component estimates; their actual generated-input application and full grouped physical closure remain separate obligations. The existing C12 completion and its point credit are unchanged."
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 adds centered and fine-linear classical coefficient-energy input families with one reserve per physical exponential, every exterior Gaussian contribution and the original compact normalization. These are additional admitted-class component estimates; their actual generated-input application and full grouped physical closure remain separate obligations. The existing C12 completion and its point credit are unchanged.",
+        "Issue 96 at 95568bf24e48867125a8c0a8bd686191db74a1bb extends the fixed-group scalar positive cuts to curved coherent histories, with exact physical-relative compensation, complete background Taylor/support energy rows and the separate half-decay square-root moment. The fine-constant term remains a coarse-field function and the complete fine-linear force is retained. These are additional actual canonical-reference inputs; the existing C12 criterion and credit remain unchanged."
       ],
       "current_gap": "Wilson C12 is complete at its stated uniform interacting component and exact history/scale scope. Native routes still require their own source-weighted complement estimates under their actual measures.",
       "next_action": "Apply the Wilson theorem to the actual next-input and physical trajectory problems; prove native complementary-region bounds with the corresponding full source maps.",
@@ -12183,6 +12342,16 @@
           "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
           "sections": "",
           "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
         }
       ],
       "dependencies": [
@@ -12192,7 +12361,8 @@
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves explicit polynomial-spectator duality for all original source coefficients, quantitative convergence, full history and cross-level contacts. The scalar supremum-only norm still equals the absolute-to-signed partition ratio; uniform critical physical-word membership remains unproved. Concurrent PR73 smooth scalar duality is separately attributed.",
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open.",
-        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed."
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed.",
+        "Issue 96 at 95568bf24e48867125a8c0a8bd686191db74a1bb proves that an explicit smaller real domain of the actual canonical grouped stationary history satisfies the complete intrinsic covariance hypotheses, giving inverse bound 654L and conditional mean bound 1962 sqrt(L). This is a current-reference-mass Gaussian input, not the microscopic critical mass or a normalized interacting source/composite estimate. C14 remains partial."
       ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
@@ -12448,6 +12618,56 @@
           "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
           "sections": "",
           "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/README.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/complete_grouped_stationary_map.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_history_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/curved_relative_precision.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/physical_coefficient_energy.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/coefficient_energy_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/curved_precision_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/reviews/stationary_map_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
+        },
+        {
+          "source": "95568bf24e48867125a8c0a8bd686191db74a1bb:n1/research/stage45_curved_history_20261124/verify_curved_history.py",
+          "sections": "",
+          "scope": "Separately reviewed Issue 96 canonical-reference theorem or exact finite/support record at its stated scope. No generated interacting input, critical physical normalization or new milestone credit is inferred."
         }
       ],
       "dependencies": [
@@ -12459,7 +12679,8 @@
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.",
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
-        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred."
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred.",
+        "Issue 96 at 95568bf24e48867125a8c0a8bd686191db74a1bb proves the curved coherent grouped scalar positive decomposition, complete initial physical-relative coefficient-energy compensation, and the actual connected local stationary solution of the full canonical grouped action. Its smaller real domain explicitly enters the existing intrinsic conditional fermion covariance domain. The entire physical affine value/force, every normalized kernel, all history coordinates and source factors remain. Global positive cuts after the multiplicative stationary shift, normalized rough/source joining and every generated output-to-next-input test are still open. No C15 completion is claimed."
       ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
