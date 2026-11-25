@@ -251,6 +251,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "previous_assessment": "82be13a88f2fc0b8f30fa39f2201da0fc538b63f",
+      "summary": "Issue #116 applies the inherited October block/support/curvature interfaces to prove the actual bare Majorana gap and decay, complete physical matrix-contact/source composition, and a connected far determinant regular-activity budget. A distinct reviewed massless compact-history example proves that unrestricted all-compact substep admission cannot follow from the bare gap, even on the original even thermal lattices; the actual quantitative gauge domain and large-field complement remain essential. All 650 prior evidence records, 75 criteria and 225 complete route objects are preserved. New evidence and guardrails receive zero completion credit; totals remain 25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -361,6 +371,12 @@
       "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage41-domain-20261125"
+    },
+    {
+      "pull_request": 131,
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "state_at_assessment": "open",
+      "branch": "work/116-october-fermion-block"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6972,6 +6988,366 @@
       "pull_request": 109,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "51cd48092ea766cddad28858a88f7f72e42d0ca7",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "research_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/README.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/README.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "0bc0a81ab45038645f95770e81be53c757315991",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "research_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/README.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/determinant_rep_independent_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/determinant_rep_independent_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "41a3f3d8335d663a0f1772c167c143a6d9f54c47",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/determinant_rep_independent_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "46b114f10f44bcd16871c29b5e9f96cf2acb7509",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_sources_certificate.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_sources_certificate.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "fa460c1b80671148a9d66835fad95e3876017979",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_sources_certificate.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/uniform_block_independent_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/uniform_block_independent_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "4937db41446ffa6d560b54e8ce45e2c295744cbe",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/uniform_block_independent_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/verify_reality_sources.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/verify_reality_sources.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "5e65743c86011761751905af5875004bff2d7826",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/verify_reality_sources.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "4585f4e80ab336a51bb0b718da561bca852b6c7f",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_certificate.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/composition_certificate.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "f84251869a9d989b6e7e17d5cfdd2ab70f02301d",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_certificate.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "ab58a5285a737f49b526137c5055afdfab3f84d5",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "ea6c1c5978458baacf0437b678f389786e4ac5bb",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "b4fd3f275a6cc5cfa262884622a1cd7d53a2b080",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/certificate.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/certificate.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "d6951aeca0e94e1658e1a5944a2616343ea09a39",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/determinant_rep/certificate.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "2237933040d4873dd00d1b587eb9ef4227d3ed0a",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/review_reality_sources.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/review_reality_sources.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "98942eb4019f6bfe83fc8abdbb2c016bfc98e12a",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/determinant_rep/review_reality_sources.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/verify_connected_far.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/verify_connected_far.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "d128d3f41e7c32e060df67778923b0f6bc2cc258",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/determinant_rep/verify_connected_far.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/integrated_massless_replay_receipt.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/integrated_massless_replay_receipt.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "4ad90a236156973e215c5d9e6aed75d293535503",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/integrated_massless_replay_receipt.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/integrated_replay_receipt.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/integrated_replay_receipt.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "4f77f6e3e6ff26979d27f867152a7112d32e92e6",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/integrated_replay_receipt.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/integration_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/integration_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "0219f8ac734a8cc54d4570b94cfa6b695d3a1335",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/integration_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "ecfb61316ca1de145e8bb16c172e6b2c87ad97a0",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/publication_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/publication_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "07659d07437d5758a6e6d5a0a4f6dd06d0fd3a77",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/publication_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/reproduce.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/reproduce.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "46bdf14dded21b35e4d2af983b9b0246d64e23f8",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/reproduce.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/requirements-note15.txt",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/requirements-note15.txt",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "3c0c874195a120e774426eba26a8e12d62da0f83",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "research_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/requirements-note15.txt"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/requirements.txt",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/requirements.txt",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "research_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/requirements.txt"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "ecd339387ce8c08782bbe65f525ee5268305f856",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "review_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "c5843871e21c3fc71222225b8237d4f789627ac2",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_calendar_certificate.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_calendar_certificate.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "704a35d539011c2fff8a70b46b7178d3078ba83c",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_calendar_certificate.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/inputs/verify15.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/inputs/verify15.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "5f50e9fbfa458b56abd2bf696fdf4ca9313902a5",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/inputs/verify15.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/massless_calendar_certificate.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/massless_calendar_certificate.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "200f9002a042ff6196dde3dd973e6c3c6b5eef48",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/massless_calendar_certificate.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/prior_note15_replay.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/prior_note15_replay.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "8ba6e67e71a6e511d74cf7bdc58a9b53e04b3db5",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/prior_note15_replay.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/source_and_replay_receipt.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/source_and_replay_receipt.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "ea5b6ec6f7ca12321f92a416d77897c547fba855",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/source_and_replay_receipt.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_gap_calendar.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_gap_calendar.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "f43f1d7e6dbaf4c9b9768b036160480189959af1",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_gap_calendar.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_massless_calendar.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_massless_calendar.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "47482a08ce77db592905fa9bfab5738d7a6ae9d4",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_massless_calendar.py"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/verification_manifest.json",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/verification_manifest.json",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "bac01db83619990327c22c187cf164cc85a3d199",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/verification_manifest.json"
+    },
+    {
+      "id": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/verify_composition.py",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/verify_composition.py",
+      "commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "blob_sha": "15a00525df21eba458607640047bfed00bcc96d0",
+      "availability": "open_pull_request",
+      "pull_request": 131,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/verify_composition.py"
     }
   ],
   "milestones": [
@@ -9063,6 +9439,26 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+          "sections": "",
+          "scope": "The physical flat-mode mass map is 3m/(1+m), with exact backward calendars; it is not an interacting Ward-defined mass trajectory. The massless compact-history obstruction separately shows that mass tuning alone does not give unrestricted all-compact multistep admission. The gauge-invariant physical renormalization condition remains open. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/uniform_block_independent_review.md",
+          "sections": "",
+          "scope": "The physical flat-mode mass map is 3m/(1+m), with exact backward calendars; it is not an interacting Ward-defined mass trajectory. The massless compact-history obstruction separately shows that mass tuning alone does not give unrestricted all-compact multistep admission. The gauge-invariant physical renormalization condition remains open. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+          "sections": "",
+          "scope": "The physical flat-mode mass map is 3m/(1+m), with exact backward calendars; it is not an interacting Ward-defined mass trajectory. The massless compact-history obstruction separately shows that mass tuning alone does not give unrestricted all-compact multistep admission. The gauge-invariant physical renormalization condition remains open. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+          "sections": "",
+          "scope": "The physical flat-mode mass map is 3m/(1+m), with exact backward calendars; it is not an interacting Ward-defined mass trajectory. The massless compact-history obstruction separately shows that mass tuning alone does not give unrestricted all-compact multistep admission. The gauge-invariant physical renormalization condition remains open. Zero new completion credit."
         }
       ],
       "dependencies": [
@@ -9070,7 +9466,9 @@
         "C13",
         "A09"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "The exact physical flat-mode recursion is 3m/(1+m), with explicit depth-dependent backward admissibility intervals. This is a necessary calendar diagnostic, not an interacting critical-mass construction. Next prove the gauge-invariant Ward-defined mass trajectory lies in the same quantitative gauge/locality/source domain used by the step, with its complement estimate. Zero new credit."
+      ],
       "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
       "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
       "scope_note": "",
@@ -13292,6 +13690,21 @@
           "source": "e381edb5441c9ff0dd4d900a9e31cf32453f075a:n1/research/stage41_physical_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Entire original canonical h=2 source functional with arbitrary joint gauge coefficients, every Majorana degree, kernels, contacts and saturation. The constant is volume-independent on the stated shallow negative-mass window and separately at nonnegative mass, retaining original clover powers and all mass marks. Critical negative-g-squared normalization, physical-resolution primal source norms and retained conditional/composite membership remain open. Zero completion points."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+          "sections": "",
+          "scope": "W-Oct complete original/retained-source transport and finite moment identities preserve all coefficients, including physical zero-vacuum saturation. They do not prove critical physical IR/source integrability, topological saturation bounds or normalized-source estimates. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md",
+          "sections": "",
+          "scope": "W-Oct complete original/retained-source transport and finite moment identities preserve all coefficients, including physical zero-vacuum saturation. They do not prove critical physical IR/source integrability, topological saturation bounds or normalized-source estimates. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+          "sections": "",
+          "scope": "W-Oct complete original/retained-source transport and finite moment identities preserve all coefficients, including physical zero-vacuum saturation. They do not prove critical physical IR/source integrability, topological saturation bounds or normalized-source estimates. Zero new completion credit."
         }
       ],
       "dependencies": [
@@ -13301,7 +13714,8 @@
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves explicit polynomial-spectator duality for all original source coefficients, quantitative convergence, full history and cross-level contacts. The scalar supremum-only norm still equals the absolute-to-signed partition ratio; uniform critical physical-word membership remains unproved. Concurrent PR73 smooth scalar duality is separately attributed.",
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open.",
-        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed."
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed.",
+        "Issue #116 supplies complete algebraic source transport while the actual critical integrated source budgets remain open. Next bound the complete normalized source hierarchy on the same physically admissible history, including low modes and zero-mode saturation; auxiliary Gaussian normalization gives no replacement. Zero new credit."
       ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
@@ -13727,6 +14141,61 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/README.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/uniform_block_independent_review.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/determinant_rep_independent_review.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/verification_manifest.json",
+          "sections": "",
+          "scope": "The actual centered bare ratio-three gap and decay, exact physically normalized matrix-contact composition, complete source transport and connected far-determinant regular budget are supplied. The actual generated quadratic, interaction, gauge-dependence, full source and forced-family outputs have not been proved to lie in one common next-input domain. The massless compact-history obstruction rules out unrestricted all-field reuse of the bare gap. Zero new completion credit."
         }
       ],
       "dependencies": [
@@ -13738,7 +14207,8 @@
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.",
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
-        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred."
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred.",
+        "Issue #116 W-Oct supplies the actual centered bare ratio-three gap/decay, exact physically normalized raw-Q composition with matrix contact covariance, complete source transport, and a rooted far-determinant regular-family bound. Next prove that the actual generated quadratic and full interaction/source output obey the same accretive weighted-local input bounds on one admitted gauge and mass domain, with supported analytic gauge dependence and a paid large-field complement. Full Activities.Valid, local log-interaction and physical source normalization remain open. Zero new credit."
       ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
@@ -13846,13 +14316,40 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/physical_gluino_block.md",
           "sections": "5",
           "scope": ""
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+          "sections": "",
+          "scope": "Bare gap constants are uniform in compact field and volume. A separately reviewed massless example on even thermal lattices has all Schur steps defined but next fluctuation inverse exceeding 243*3^j/(8*pi^4). This rejects an unrestricted all-compact all-substep margin, not the conditional weighted-locality theorem or a restricted interacting trajectory. Full Calendar/Fits and selected-history membership are not asserted. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md",
+          "sections": "",
+          "scope": "Bare gap constants are uniform in compact field and volume. A separately reviewed massless example on even thermal lattices has all Schur steps defined but next fluctuation inverse exceeding 243*3^j/(8*pi^4). This rejects an unrestricted all-compact all-substep margin, not the conditional weighted-locality theorem or a restricted interacting trajectory. Full Calendar/Fits and selected-history membership are not asserted. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md",
+          "sections": "",
+          "scope": "Bare gap constants are uniform in compact field and volume. A separately reviewed massless example on even thermal lattices has all Schur steps defined but next fluctuation inverse exceeding 243*3^j/(8*pi^4). This rejects an unrestricted all-compact all-substep margin, not the conditional weighted-locality theorem or a restricted interacting trajectory. Full Calendar/Fits and selected-history membership are not asserted. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/massless_calendar_certificate.json",
+          "sections": "",
+          "scope": "Bare gap constants are uniform in compact field and volume. A separately reviewed massless example on even thermal lattices has all Schur steps defined but next fluctuation inverse exceeding 243*3^j/(8*pi^4). This rejects an unrestricted all-compact all-substep margin, not the conditional weighted-locality theorem or a restricted interacting trajectory. Full Calendar/Fits and selected-history membership are not asserted. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+          "sections": "",
+          "scope": "Bare gap constants are uniform in compact field and volume. A separately reviewed massless example on even thermal lattices has all Schur steps defined but next fluctuation inverse exceeding 243*3^j/(8*pi^4). This rejects an unrestricted all-compact all-substep margin, not the conditional weighted-locality theorem or a restricted interacting trajectory. Full Calendar/Fits and selected-history membership are not asserted. Zero new completion credit."
         }
       ],
       "dependencies": [
         "C15",
         "C16"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "Issue #116 proves that a bare all-compact margin cannot be reused uniformly at every substep, even at mass zero: the explicit straight-product compact history has inverse norm exceeding 243*3^j/(8*pi^4), on even thermal sides 12 H * 3^j with arbitrary H. Next preserve one common accretivity, exponential row/column, supported gauge-derivative and full source/activity budget on the selected physical history, and bound its complement. The conditional uniform decay theorem is unchanged. Zero new credit."
+      ],
       "current_gap": "An identity at every scale has been proved; its coefficient estimates are not uniformly closed as the number of scales grows.",
       "next_action": "Prove an induction with constants independent of the ultraviolet cutoff and summable remainders for the physically normalized source functionals.",
       "scope_note": "",
@@ -13987,13 +14484,35 @@
           "source": "e381edb5441c9ff0dd4d900a9e31cf32453f075a:n1/research/stage41_physical_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+          "sections": "",
+          "scope": "The complete Gaussian vacuum, matrix-contact determinant, far trace-log and every source coefficient are retained. The exact (17/16)^V local-interaction example invalidates inference of global near-one smallness from local smallness. A connected local interaction logarithm, physical partition control and normalized-source cancellation remain required. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+          "sections": "",
+          "scope": "The complete Gaussian vacuum, matrix-contact determinant, far trace-log and every source coefficient are retained. The exact (17/16)^V local-interaction example invalidates inference of global near-one smallness from local smallness. A connected local interaction logarithm, physical partition control and normalized-source cancellation remain required. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+          "sections": "",
+          "scope": "The complete Gaussian vacuum, matrix-contact determinant, far trace-log and every source coefficient are retained. The exact (17/16)^V local-interaction example invalidates inference of global near-one smallness from local smallness. A connected local interaction logarithm, physical partition control and normalized-source cancellation remain required. Zero new completion credit."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_scope_review.md",
+          "sections": "",
+          "scope": "The complete Gaussian vacuum, matrix-contact determinant, far trace-log and every source coefficient are retained. The exact (17/16)^V local-interaction example invalidates inference of global near-one smallness from local smallness. A connected local interaction logarithm, physical partition control and normalized-source cancellation remain required. Zero new completion credit."
         }
       ],
       "dependencies": [
         "C14",
         "C17"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "The W-Oct packet retains the complete Gaussian vacuum, matrix-contact determinant and every original/retained source coefficient. A real positive one-step Gaussian factor and a connected far determinant estimate do not bound physical normalized source ratios after gauge and interaction integration. Next control the connected local logarithm of the actual interaction expectation and its vacuum/source cancellation. Zero new credit."
+      ],
       "current_gap": "The leading weak-coupling partition coefficient is now exactly evaluated at every fixed lattice size on the original native route. Its size dependence, its remainder, and normalized physical source ratios remain uncontrolled along the multiscale refinement trajectory.",
       "next_action": "Prove the numerator/partition cancellation or ratio estimates that preserve normalized physical source bounds along the full scale induction.",
       "scope_note": "",
@@ -17971,6 +18490,77 @@
         "C12",
         "C15",
         "C17"
+      ]
+    },
+    {
+      "id": "october-w2-raw-contact-20261125",
+      "claim": "A raw noncoisometric centered block does not inherit the scalar contact formula without its matrix contact and determinant.",
+      "reason": "The full physical convolution has c_next=I/3+Q c Q^T/3. Exact 12-generator controls reject the scalar 4/9 contact for noncoisometric Q; all source and vacuum coefficients are retained. The existing scalar theorem still applies to the reviewed polar coisometry.",
+      "related_milestones": [
+        "C15",
+        "C17",
+        "C18"
+      ],
+      "evidence": [
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md",
+          "sections": "2--3",
+          "scope": "Complete algebraic composition, no physical trajectory or normalization bound."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md",
+          "sections": "",
+          "scope": "Distinct internal AI mathematical review and exact replay."
+        }
+      ]
+    },
+    {
+      "id": "october-w2-compact-massless-calendar-20261125",
+      "claim": "A bare all-compact gap, even at mass zero, cannot supply a uniform all-compact all-substep margin for the chosen physical ratio-three blocking.",
+      "reason": "On explicit even thermal straight-product compact gauge histories, all intermediate Schur steps exist but the next inverse norm is greater than 243*3^j/(8*pi^4). Fine plaquette chords are 2*sin(pi/(3b)) and the tested coarse chord is sqrt(3). Arbitrary period enlargement is permitted; a full Calendar/Fits instance or membership in a selected admissible coupled history is not claimed. Restricted-domain and large-field theorems remain possible and necessary.",
+      "related_milestones": [
+        "B08",
+        "C15",
+        "C17"
+      ],
+      "evidence": [
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md",
+          "sections": "1--3",
+          "scope": "Actual compact raw-block history, complete spin/color, original thermal prescription and normalization."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md",
+          "sections": "",
+          "scope": "Distinct mathematical review after even-calendar repair."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md",
+          "sections": "",
+          "scope": "No invalidation of the conditional effective-input theorem or claim against a restricted physical trajectory."
+        }
+      ]
+    },
+    {
+      "id": "october-w2-local-global-smallness-20261125",
+      "claim": "Uniformly small local Grassmann interactions do not imply a volume-uniform global expectation within distance one of unity.",
+      "reason": "Independent four-coordinate Gaussian copies with local quartic strength 1/16 have expectation (17/16)^V, positive for every V but greater than 2 at V=12. This invalidates that inference, not positivity of the physical Wilson theory. The actual connected local logarithm and normalized-source cancellation remain required.",
+      "related_milestones": [
+        "C15",
+        "C17",
+        "C18"
+      ],
+      "evidence": [
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+          "sections": "5",
+          "scope": "Exact local/global-smallness obstruction with a positive expectation."
+        },
+        {
+          "source": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4:n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md",
+          "sections": "",
+          "scope": "Distinct review and exact finite replay."
+        }
       ]
     }
   ],

@@ -469,3 +469,43 @@ Evidence:
 
 - [n1/research/stage40_20261124/reference/small_chart_global_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/small_chart_global_boundary.md) (open pull request #30; proof note) — Substantive partial Wilson evidence; zero completion points.
 - [n1/research/stage40_20261124/reference/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a/n1/research/stage40_20261124/reference/independent_review.md) (open pull request #30; scope review) — Substantive partial Wilson evidence; zero completion points.
+
+## october-w2-raw-contact-20261125
+
+**A raw noncoisometric centered block does not inherit the scalar contact formula without its matrix contact and determinant.**
+
+The full physical convolution has c_next=I/3+Q c Q^T/3. Exact 12-generator controls reject the scalar 4/9 contact for noncoisometric Q; all source and vacuum coefficients are retained. The existing scalar theorem still applies to the reviewed polar coisometry.
+
+Related milestones: [C15](catalog.md#c15), [C17](catalog.md#c17), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_and_normalization.md), sections 2--3 (open pull request #131; proof note) — Complete algebraic composition, no physical trajectory or normalization bound.
+- [n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/composition_independent_review.md) (open pull request #131; review note) — Distinct internal AI mathematical review and exact replay.
+
+## october-w2-compact-massless-calendar-20261125
+
+**A bare all-compact gap, even at mass zero, cannot supply a uniform all-compact all-substep margin for the chosen physical ratio-three blocking.**
+
+On explicit even thermal straight-product compact gauge histories, all intermediate Schur steps exist but the next inverse norm is greater than 243*3^j/(8*pi^4). Fine plaquette chords are 2*sin(pi/(3b)) and the tested coarse chord is sqrt(3). Arbitrary period enlargement is permitted; a full Calendar/Fits instance or membership in a selected admissible coupled history is not claimed. Restricted-domain and large-field theorems remain possible and necessary.
+
+Related milestones: [B08](catalog.md#b08), [C15](catalog.md#c15), [C17](catalog.md#c17).
+
+Evidence:
+
+- [n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/compact_massless_calendar_obstruction.md), sections 1--3 (open pull request #131; proof note) — Actual compact raw-block history, complete spin/color, original thermal prescription and normalization.
+- [n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/massless_calendar_independent_review.md) (open pull request #131; review note) — Distinct mathematical review after even-calendar repair.
+- [n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/criterion_massless_addendum.md) (open pull request #131; review note) — No invalidation of the conditional effective-input theorem or claim against a restricted physical trajectory.
+
+## october-w2-local-global-smallness-20261125
+
+**Uniformly small local Grassmann interactions do not imply a volume-uniform global expectation within distance one of unity.**
+
+Independent four-coordinate Gaussian copies with local quartic strength 1/16 have expectation (17/16)^V, positive for every V but greater than 2 at V=12. This invalidates that inference, not positivity of the physical Wilson theory. The actual connected local logarithm and normalized-source cancellation remain required.
+
+Related milestones: [C15](catalog.md#c15), [C17](catalog.md#c17), [C18](catalog.md#c18).
+
+Evidence:
+
+- [n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md), sections 5 (open pull request #131; proof note) — Exact local/global-smallness obstruction with a positive expectation.
+- [n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/uniform_block/body_soul_review.md) (open pull request #131; review note) — Distinct review and exact finite replay.

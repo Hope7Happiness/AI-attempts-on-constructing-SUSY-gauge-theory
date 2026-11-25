@@ -1755,3 +1755,62 @@ All 640 earlier evidence objects, 75 criteria, 225 whole route objects
 and both assessment files remain. No new completion points; score 40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 2026-11-25 — October Majorana block, connected determinant and actual iteration domain (Issue #116)
+
+**Human operator:** Li Botao. **AI:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** coordinating root, uniform_block, body_soul and determinant_rep.
+**Distinct internal AI reviews:** body_soul reviews the bare gap and far
+determinant; uniform_block reviews composition and complete sources;
+determinant_rep also reviews complete sources and independently reviews
+the massless obstruction after body_soul's even-calendar repair.
+These are not external human refereeing or Lean formalization.
+**Task:** october-route-w2-fermion-block, [Issue #116](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/116).
+**Scientific evidence:** [72cd7b4a952082f23555239bfa7ea9eef3b4bca4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/72cd7b4a952082f23555239bfa7ea9eef3b4bca4),
+[PR #131](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/131).
+**Inputs:** canonical 82be13a88f2fc0b8f30fa39f2201da0fc538b63f;
+PR #124 at 17afe8b9a789252b287ff4faab11af546ad16052;
+PR #111 at 0d6283ea26755b4393ee75194c68b03fc33a6427;
+October 3456e5e75cf8d4cd558955a5c7638fba2d68f464, read unchanged.
+
+For the actual centered ratio-three bare operator and abs(m)<=1/108,
+the compact-field accretivity margin is 1/108, inverse norm at most 108,
+and cell-distance decay 216 exp[-log(1729/1728)dist]. The physical kernel
+keeps Q lambda/sqrt(3). Raw repeated blocks have an exact matrix contact
+between I/3 and I/2, with its full determinant and all source coefficients;
+the polar choice applies the existing scalar composition theorem.
+Quaternionic reality squares to parity and closes on the even algebra.
+
+The new far determinant proof uses complete grouped matrix powers and
+every exponent residue. Connected support collars pay the literal October
+coverNumber weight. The inherited local affine-Hessian subtraction gives
+a rooted derivative budget with explicit entry constants, retaining every
+vacuum and curvature-quadratic term. This is a bare far regular supplier,
+not complete Rep membership, a coupling match or an interacting step.
+
+A further actual compact-history result has bare mass zero, even thermal
+sides 12 H * 3^j, and every intermediate Schur inverse defined. Nevertheless
+the next inverse norm exceeds 243*3^j/(8*pi^4). Fine plaquette chords are
+2 sin(pi/(3b)), while the tested coarse seam-spatial chord is sqrt(3).
+This rules out unrestricted reuse of the bare all-compact margin. The
+chosen straight-product histories are not asserted to lie in a selected
+admissible coupled history or to instantiate an entire Calendar/Fits.
+A quantitative gauge-domain invariant with a paid complement is required.
+
+The independent quartic example has positive expectation (17/16)^V,
+already farther than one from unity at V=12. Local smallness therefore
+does not establish the proposed global near-one condition. The actual
+connected interaction logarithm, physical normalized-source bounds,
+thermal Calendar compatibility and Ward-defined mass trajectory remain.
+
+Five exact verifiers passed with distinct reviews and independent replays;
+the unchanged note 15 numerical verifier completed all original assertions
+at its declared tolerances. The packet's
+[continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72cd7b4a952082f23555239bfa7ea9eef3b4bca4/n1/research/october_route_20261125/w2_fermion_block/CONTINUE.md)
+records the actual next operator, supported gauge-dependence and source
+estimates. W1 ownership on Issue #115 and all pure-recovery work are preserved.
+All 650 previous evidence records, 75 criteria and 225 entire route objects
+remain. This evidence-only update adds no completed criterion: 25/26/40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating root, under Li Botao.
