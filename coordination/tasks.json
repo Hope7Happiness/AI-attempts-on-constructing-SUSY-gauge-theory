@@ -863,6 +863,45 @@
         "n1/research/wilson_temporal_clover_sources/"
       ],
       "issue_number": 90
+    },
+    {
+      "id": "E03-wilson-spin-winding",
+      "title": "Isolate winding and low Wilson modes in the physical current comparison",
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Derive a signed spin free-energy bound, a gauge-action spectral count and the ordered compact holonomy correction.",
+      "prerequisites": [
+        "The full temporal-clover comparison, compact flat residue and canonical Wilson–Majorana transfer."
+      ],
+      "deliverables": [
+        "Finite-coupling and conditional critical bounds, explicit compact flux obstruction, first log coefficient and finite replays."
+      ],
+      "acceptance": [
+        "Keep the original thermal denominator, track singular values and orientation separately, and distinguish ordered from simultaneous limits."
+      ],
+      "excluded_claims": [
+        "The interacting critical-mass bound, renormalized global SUSY master equation and AQFT reconstruction remain open."
+      ],
+      "depends_on": [
+        "E03-wilson-temporal-clover-sources"
+      ],
+      "source_commit": "c409b8fa5bf52ef2bbd29daca1b1a30074f4010b",
+      "sources": [
+        {
+          "path": "n1/research/wilson_temporal_clover_sources/README.md",
+          "ref": "c409b8fa5bf52ef2bbd29daca1b1a30074f4010b"
+        },
+        {
+          "path": "n1/research/wilson_thermal_mass_root/README.md",
+          "ref": "c409b8fa5bf52ef2bbd29daca1b1a30074f4010b"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_spin_winding/"
+      ],
+      "issue_number": 98
     }
   ]
 }
