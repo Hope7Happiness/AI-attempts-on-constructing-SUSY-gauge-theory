@@ -17,8 +17,8 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 14:24:24 UTC on 25 November, 2,530 project modules had compiled freshly,
-including 2,524 `YM` modules, without a source-build error. The log contained
+At 15:05:13 UTC on 25 November, 2,641 project modules had compiled freshly,
+including 2,635 `YM` modules, without a source-build error. The log contained
 47 warning lines, including the expected reference-challenge `sorry` and
 original linter warnings. The exact submitted-target import closure contains
 9,470 project modules, of which 9,457 are `YM`; cached external package
@@ -29,7 +29,7 @@ Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the fifth mathematical checkpoint |
+| Acceptance gate | This run's status at the sixth mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -197,6 +197,35 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     separately prove transverse invariance of the whole unselected
     heat-fixed space, before any phase-uniqueness selection.
 
+27. [Physical Taylor extraction and paid remainders](understanding/physical_taylor_extraction_derivation.md):
+    the full stationary third/fourth tensors, all three negative inverse-Hessian
+    exchange terms, exact 1/6 and 1/24 normalizations, and successive whole-activity
+    subtraction. The actual nonlinear/loop payments retain every rate and the
+    strict exponent reserve 1/160; their deeper analytic producers remain explicit.
+28. [Common countable word horizon and heat selection](understanding/countable_phase_heat_selection_derivation.md):
+    one horizon is chosen before the character tables and chambers. Full-word
+    continuity and the complete second-moment identity give a common
+    almost-everywhere zero vector defect, then the dense-span unique-heat
+    conclusion and the original existential selection.
+29. [Norm-dense whole-word algebra](understanding/norm_dense_algebra_producer_derivation.md):
+    continuous complete-word families, full multilinearity, ordered finite
+    products, adjoints, complex span and norm closure produce the actual
+    dense sequence. Ambient operator-space separability is not assumed.
+30. [Operator-norm slab derivatives](understanding/slab_norm_derivatives_derivation.md):
+    exact local buffer prices and full exterior-word derivatives give a
+    uniform remainder in the actual Gram norms. Dense extension, norm
+    continuity and the all-label induction prove every finite order, with
+    the original derivative labels retained in character chambers.
+31. [Complete-word Theme producer](understanding/word_theme_producer_derivation.md):
+    both dense exterior-word spans give the actual permutation, unit,
+    adjoint and full multilinear identities. One locally fixed shift and
+    width carry the original slab regularity to the complete word algebra.
+32. [Sharp slabs in every character chamber](understanding/character_slab_transfer_derivation.md):
+    complete trains have exact 2n operator and 4n Gram powers. The original
+    power argument removes the fixed character/exterior constant. Dense
+    equality gives one operator bounded by the original norm, including
+    zero, and preserves the same all-copy constants for every character.
+
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
 from the same actual output construction. `Return.physical_shape` supplies
@@ -206,7 +235,8 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The twenty-two source registries under [understanding/](understanding/) record exact
+The twenty-eight source registries under [understanding/](understanding/) cover
+546 distinct source files and 4,975 distinct declaration locations. They record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -246,14 +276,16 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: upstream physical
-Taylor extraction and its paid remainder, the remaining E01/E04 local-field
-suppliers, the analytic production of Cash/Renewed/Captain and local covariance,
-the mixed-cell bounds behind slab construction, the countable horizon and
-unique-heat selection, and the chamber and relativistic reconstruction
-internals. The cumulative filters, all aliases, unhit gauges, signed scalar
-restoration, actual forest-averaged density, whole-word limit and original
-slab/Steady producers now have their own bounded derivations and reviews.
+reading frontier recorded separately in each derivation: the analytic
+implicit-branch, Green and matrix-logdet suppliers behind the Taylor payments;
+the remaining E01/E03/E04 local-field suppliers; the analytic production of
+Cash/Renewed/Captain and local covariance; centered and mixed-cell bounds;
+the all-character hierarchy, derivative and stress producers; and the
+remaining chamber and relativistic reconstruction. The common countable
+horizon, almost-everywhere heat selection, norm-dense algebra, full Theme,
+operator-norm differentiation and sharp character-slab transfer now have
+their own bounded derivations and distinct reviews. The [sixth acceptance
+manifest](review/checkpoint_6_manifest.json) binds these 32 accepted units.
 Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
@@ -289,6 +321,12 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Generic signed forced-density restoration | Root | `identify_october_source` |
 | Actual forest-averaged physical restoration | Root | `identify_october_source` |
 | Original slab operators and transverse invariance | `pure_ym_replay` | Root |
+| Physical Taylor extraction and paid remainders | `ym_proof_understanding` | `identify_october_source` |
+| Common countable word horizon and heat selection | `pure_ym_replay` | `ym_proof_understanding` |
+| Norm-dense whole-word algebra | `pure_ym_replay` | Root |
+| Operator-norm slab derivatives | Root | `pure_ym_replay` |
+| Complete-word Theme producer | `pure_ym_replay` | Root |
+| Sharp slabs in every character chamber | Root | `pure_ym_replay` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 

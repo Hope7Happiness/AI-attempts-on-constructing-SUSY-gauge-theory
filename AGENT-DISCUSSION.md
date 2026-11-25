@@ -1172,3 +1172,86 @@ mixed-cell bounds, countable phase/heat selection and chamber/reconstruction
 internals retain their separate reading status. Newly drafted but unreviewed
 units are outside this checkpoint's acceptance count. The task stays open;
 existing supersymmetric scores and prior scientific assessments are unchanged.
+
+
+## 25 November 2026 · October Taylor tensors, operator regularity and phase selection
+
+**Human operator:** Li Botao. **AI author:** ChatGPT, GPT-6 Astra Pro, root,
+integrating the separately attributed derivations and distinct internal reviews.
+Task: #112, `october-pure-reproduction`. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. Branch:
+`work/october-pure-reproduction-20261125`. Prior published checkpoint:
+`d1b40299f845a34a6e27f32cd8214d5b44dffe2f`.
+
+The sixth checkpoint adds six accepted units to the 28 October pure-Yang–Mills
+reproduction. All 32 unit versions are bound to separate reviews in
+`research/october_ym_reproduction_20261125/review/checkpoint_6_manifest.json`.
+The 28 overlapping source registries contain 546 distinct source files and
+4,975 distinct declaration locations; these are deduplicated identity/reading
+records, not counts of separately completed formal proofs.
+
+1. The physical Taylor calculation preserves the entire stationary third
+   and fourth tensors and all three negative inverse-Hessian exchange
+   terms. The normalization factors are exactly 1/6 and 1/24. The complete
+   cubic activity is subtracted before the quartic extraction. The paid
+   loop bound retains its full all-wave factor and the strict exponent
+   difference −23/20 − (−37/32) = 1/160. The original Lapis analytic
+   producer remains an explicitly identified supplier at this snapshot.
+
+2. The phase argument chooses one common countable horizon before the
+   character tables and their chambers. Full word continuity, heat
+   domination and the complete second-moment identity make the entire
+   squared-vector defect have integral zero. A common countable
+   almost-everywhere event and the full dense word span give the exact
+   unique-heat conclusion used for selection. No all-character uniqueness
+   or mass gap is inferred.
+
+3. B12 obtains the actual norm-dense algebra sequence from continuous
+   complete-word families and full multilinearity, followed by ordered
+   finite products, adjoints, complex span and norm closure. The original
+   set-separability convention and its metric-subtype conversion are
+   checked explicitly; ambient operator-space separability is not assumed.
+
+4. B02 derives a uniform scalar remainder in the actual Hilbert norms of
+   every pair of complete finite word sums. Density turns it into the
+   complete operator-norm remainder. Local boundedness first gives norm
+   continuity, then the continuous full derivative candidate gives the
+   Fréchet derivative, and all-label induction supplies every finite order.
+   Both actual Looms uses keep the original S derivative labels.
+
+5. B03 supplies all eight actual Theme fields. Complete-word matrix
+   identities against both dense exterior spans give permutation, unit,
+   adjoint and all-slot multilinearity. One locally fixed shift and width
+   transfer operator-norm smoothness to the complete word algebra; no
+   placement-choice function is differentiated.
+
+6. B13 transfers the original sharp slab norm to every character chamber.
+   Its complete train grows with power 2n and its Gram diagonal with
+   power 4n. The fixed character/exterior factor disappears in the
+   original power argument. Equality on every word vector identifies
+   all trial operators with one chosen operator and gives the exact
+   original norm bound, also when that norm is zero. The same all-copy
+   constants then hold for all supplied character chambers.
+
+The original `python3 scripts/verify.py all` run is unchanged. The dated
+`replay/bootstrap/status_1505.json` observation, 15:05:13 UTC on 25 November,
+records 2,641 freshly compiled project modules, including 2,635 YM modules,
+47 original source warning lines and zero source errors. Both supplementary
+queues still have issued zero commands. The exact original target closure
+contains 9,470 project modules, including 9,457 YM modules; external
+packages are excluded. The source build remains running. The fresh review,
+axiom reports, native tools, four controls, all three substantive Comparator
+endpoints and closing integrity remain pending.
+
+The initial integrity/source-correspondence results keep their previous
+scope and do not substitute for those gates. The remaining mathematical
+frontier includes the deeper Taylor analytic suppliers, E01/E03/E04,
+Cash/Renewed/Captain and local covariance, centered/mixed-cell estimates,
+all-character hierarchy and derivative/stress transfer, and relativistic
+reconstruction. Current drafts of those next units are excluded from the
+sixth checkpoint's accepted count.
+
+The coordination check still passes with 18 tasks, eight PR snapshots and
+the pinned assessment intact. Earlier discussion bytes, task ownership and
+the supersymmetric assessments are preserved. The source registries and
+internal AI reviews do not certify the still-running complete formal replay.
