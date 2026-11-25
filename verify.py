@@ -30,6 +30,7 @@ if __name__ == "__main__":
         "n1/research/wilson_compact_ward_root/verify_ward.py",
         "n1/research/wilson_signed_magnetic_contact/verify_contact.py",
         "n1/research/wilson_signed_electric_flux/verify_flux.py",
+        "n1/research/wilson_temporal_clover_sources/verify_sources.py",
         "n1/gauge_spacing.py",
         "n1/physical_gluino_block.py",
         "n1/infrared_gluino_sources.py",

@@ -820,6 +820,49 @@
         "n1/research/wilson_signed_electric_flux/"
       ],
       "issue_number": 88
+    },
+    {
+      "id": "E03-wilson-temporal-clover-sources",
+      "title": "Control the signed temporal clover and the actual curvature–gluino source minors",
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Derive temporal transfer insertions and canonical multi-source bounds in the signed physical Wilson measure, and isolate the missing spin free-energy comparison on a candidate critical trajectory.",
+      "prerequisites": [
+        "The signed kinetic plaquette derivative, physical canonical source map, common-spin good event and oriented Pfaffian conventions."
+      ],
+      "deliverables": [
+        "Exact clover contacts, complementary-minor estimate through kernels, local spectral bounds, all-order running-window curvature moments, reflected full-current estimates and independent scope checks."
+      ],
+      "acceptance": [
+        "Keep the actual thermal boundary condition in the claimed physical estimates, identify every auxiliary spin and mass shift, and distinguish source total variation, thermal correlators and renormalized continuum bounds."
+      ],
+      "excluded_claims": [
+        "The interacting critical mass, nonzero propagating supercurrent, global-SUSY master equation, and continuum AQFT net remain open."
+      ],
+      "depends_on": [
+        "E03-wilson-signed-electric-flux"
+      ],
+      "source_commit": "c1d537708042d4b96cd1ae297a070bdf06e07c67",
+      "sources": [
+        {
+          "path": "n1/research/wilson_signed_electric_flux/README.md",
+          "ref": "c1d537708042d4b96cd1ae297a070bdf06e07c67"
+        },
+        {
+          "path": "n1/research/wilson_compact_ward_root/README.md",
+          "ref": "c1d537708042d4b96cd1ae297a070bdf06e07c67"
+        },
+        {
+          "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+          "ref": "c1d537708042d4b96cd1ae297a070bdf06e07c67"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_temporal_clover_sources/"
+      ],
+      "issue_number": 90
     }
   ]
 }
