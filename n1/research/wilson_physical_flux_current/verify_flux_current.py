@@ -259,13 +259,19 @@ def rectangular_residue():
     multiplicities = Counter(sum(t*t for t in point)
                              for point in product(range(-radius, radius+1), repeat=3))
     value = iv.log(512*64/iv.sqrt(2*iv.pi))
+    green_sum = iv.mpf(0)
     for square, count in multiplicities.items():
         if square:
-            x = iv.exp(-iv.pi*iv.sqrt(square))
+            angle = iv.pi*iv.sqrt(square)
+            x = iv.exp(-angle)
             value += 6*count*(iv.log(1+2*x/(1+x*x))+iv.log((1+x)/(1-x)))
+            green_sum += count*4*angle*x/(1-x*x)
     first = radius+1
     tail = 38*(24*first**2+2)*iv.exp(-iv.pi*first)
     assert 1294154335 < iv.exp(value) and iv.exp(value+tail) < 1294154336
+    green_tail = 28*first*(24*first**2+2)*iv.exp(-iv.pi*first)
+    assert iv.mpf('68.006538588') < 1+6*((2+green_sum)/3)**2
+    assert 1+6*((2+green_sum+green_tail)/3)**2 < iv.mpf('68.006538590')
     print("Rectangular determinants, unequal-period curvature and ordered midpoint coefficient in (1294154335, 1294154336)")
 
 
@@ -300,6 +306,55 @@ def local_flux_measurement():
     print("Physical midpoint marginals and Schatten interpolation at five time splits")
 
 
+
+def joint_representation_law():
+    for n in (4, 6, 8):
+        momenta = 2*np.pi*np.indices((n,)*4)/n
+        s = 4*np.sin(momenta/2)**2
+        lap = s.sum(axis=0)
+        curl = np.divide(s[0]+s[1], lap, out=np.zeros_like(lap), where=lap>0)
+        volume = n**4
+        assert abs(curl.mean()-(volume-1)/(2*volume)) < 1e-15
+        k = s[1:,0]
+        energy = 2*np.arcsinh(np.sqrt(k.sum(axis=0))/2)
+        keep = energy > 0
+        for d in (1, n//2):
+            fourier = np.mean(np.cos(d*momenta[0])*curl)
+            e = energy[keep]
+            row = (n*k[1:].sum(axis=0)[keep]/(2*np.sinh(e))
+                   *(np.exp(-d*e)+np.exp(-(n-d)*e))/(-np.expm1(-n*e)))
+            assert abs(volume*fourier+1+sum(row)) < 2e-12
+            # Integrate conditional Gaussian square moments over the uniform angular variable.
+            # Two-point Gauss-Legendre integrates every polynomial here exactly.
+            radii, weights = np.polynomial.legendre.leggauss(2)
+            means, products = [], []
+            for angle in (radii+1)/2:
+                const = np.diag([angle, angle, 0])/volume
+                diag = (1-curl.mean())*np.eye(3)-const
+                cross = -fourier*np.eye(3)-const
+                block = np.block([[diag, cross], [cross, diag]])
+                assert np.linalg.eigvalsh(block).min() >= -1e-14
+                means.append(np.trace(diag))
+                products.append(np.trace(diag)**2+2*np.trace(cross@cross))
+            mean = np.dot(weights, means)/2
+            cov = np.dot(weights, products)/2-mean**2
+            assert abs(mean-(1.5+.5/volume)) < 1e-15
+            assert abs(cov-(6*(fourier+1/(3*volume))**2+1/volume**2)) < 2e-15
+
+    # Compare the translated Wilson kernel before and after the central character expansion.
+    with mp.workdps(55):
+        beta, angle = mp.mpf(6), mp.mpf('.43')
+        for rotation in (mp.mpf('.31'), mp.mpc(0,'.31')):
+            multipliers = mp.fsum(
+                2*mp.exp(-beta)*mp.besseli(l+1, beta)/beta
+                *mp.sin((l+1)*angle)/mp.sin(angle)
+                *mp.sin((l+1)*rotation)/mp.sin(rotation) for l in range(90))
+            tilted = mp.exp(beta*(mp.cos(angle)*mp.cos(rotation)-1))
+            x = beta*mp.sin(angle)*mp.sin(rotation)
+            assert abs(multipliers-tilted*mp.sinh(x)/x) < mp.mpf('1e-53')
+    print("Two-time electric Casimir covariance, rectangular time-row sum and real/imaginary class translations")
+
+
 if __name__ == "__main__":
     transfer_replay()
     wilson_weights()
@@ -310,3 +365,4 @@ if __name__ == "__main__":
     haar_entries()
     rectangular_residue()
     local_flux_measurement()
+    joint_representation_law()

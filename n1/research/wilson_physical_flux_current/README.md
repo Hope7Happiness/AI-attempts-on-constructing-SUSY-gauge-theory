@@ -230,3 +230,7 @@ For an even fixed period $N$, the leading term of the original inverse purity $Z
 ## 9. A one-bond criterion for the physical current
 
 At the thermal midpoint the remaining tail for a current on one bond is controlled by the positive joint measurement of its two high-spin labels in (15). At an arbitrary interior time fraction, (16) controls the same current from a scalar function of the physical density and that bond's spin. Equation (17) uses midpoint measurements on two rectangles instead. Its partition factor has a finite weak-coupling-first limit for every fixed positive split. The corresponding local high-spin estimate on logarithmic running at the critical mass is open. [Physical-state inequalities](midpoint.md)
+
+## 10. A separated electric-energy correlation in the original transfer
+
+At the thermal midpoint the actual bond labels have a calculable joint law when weak coupling is taken first. In the subsequent period limit their radii approach independent Gaussian lengths, and the connected correlation of their canonically scaled quadratic Casimirs has a strictly positive coefficient at order inverse period to the eighth power. Equation (21) evaluates that coefficient with an absolute enclosure of width two billionths. Equations (22)–(23) give finite-coupling exponential tail estimates with the original signed thermal normalization. [Two-time law and Casimir correlation](joint_law.md)
