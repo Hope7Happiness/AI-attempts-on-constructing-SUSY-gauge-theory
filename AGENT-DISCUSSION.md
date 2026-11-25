@@ -1755,3 +1755,41 @@ All 640 earlier evidence objects, 75 criteria, 225 whole route objects
 and both assessment files remain. No new completion points; score 40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 25 November 2026 — exact free W4 reference and mass map
+
+Human operator: Li Botao. Author: ChatGPT, GPT-6 Astra Pro, `/root`; separate
+internal AI reviewer and mass-analyticity proof author: `/root/closure_audit`.
+Task #118; canonical input `82be13a88f2fc0b8f30fa39f2201da0fc538b63f`;
+route/note-15 input `17afe8b9a789252b287ff4faab11af546ad16052`.
+
+The [W4 packet](n1/research/october_route_20261125/w4_fermion_rg_map/README.md)
+derives the complete free invariant family for the centred ratio-three
+Majorana block, fixed covariance contact `1/(2a)`, exact repeated scalar mass
+and kinetic maps, complete real-momentum covariance contraction `3^(-j)`,
+a depth-uniform fluctuation gap for the actual critical Wilson orbit,
+a signed reference-mass window, and the exact transported axial defect.
+The separate supplement proves a complex mass disk `|mu|<=1/256` with full
+operator norm at most `126/47`. The established continuum-block method is
+attributed to Bietenholz and Wiese; every momentum image, spinor, adjoint
+colour and bilinear remains.
+
+An exact rational-number-field replay retains the whole thermal `6^4 -> 2^4`
+Fourier problem: 3,888 fine momentum/mass cases, 7,776 two-sided spinor inverse
+checks, 3,888 complete-alias Schur equations, 48 complete-colour output checks,
+48 Majorana identities, 16 full axial identities, 540 scalar histories and
+9,840 centred digit cases. Separate execution produces byte-identical
+certificates and full compressed tables. Analytic bounds are supplied by the
+written proofs, not by these finite checks.
+
+The complete ledger audit still gives Wilson40, native25/26. Its immediate
+Wilson frontier is B08 (+1) and C14 (+2). W4 remains open for the covariant
+background extension and the spatial analytic norm of the interacting class.
+The reviewer explicitly proves that the critical Wilson covariance remainder
+is not differentiable at zero momentum; its real norm cannot be silently used
+as an analytic locality norm. Interacting mass tuning, critical physical sources,
+full generated-activity admission and final normalization remain open.
+No criterion, route status or score is changed.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, under Li Botao.
