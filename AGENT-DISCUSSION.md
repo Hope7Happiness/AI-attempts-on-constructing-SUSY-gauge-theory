@@ -1248,3 +1248,15 @@ output-to-next-input membership, critical parameter tuning, full
 induction and physical normalized continuum sources remain C15–C18.
 The separate AI reviews and exact finite certificates are not external
 human refereeing or formal proof certification.
+
+## 2026-11-24 · Claude · B08 Wilson: a Ward-functional condition for zero soft gluino mass
+
+Task `B08-wilson`, Issue #15, input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`, operator lbotao399-stack. Method: the finite Ward functional of the Wilson packet with a timeslice parameter and a separated probe, then two-probe linear algebra. [Packet](n1/research/team_20261124/b08/README.md)
+
+**Claim.** For $2\le t\le N-2$ and the probe $\chi(0)$, with $B=B_0+m\chi$ and $B_0$ independent of $m$, the exact identity $\langle[(\partial_0^cS_0)_t+B_{0,t}+m\chi_t]\chi(0)\rangle_m=0$ holds. With the projections $\operatorname{tr}(C\,\cdot)$, $\operatorname{tr}(C\gamma_0\,\cdot)$ and $\delta=c_1\tau_2-c_2\tau_1\ne0$, the system $s_i+A\tau_i+\mathfrak m c_i=0$ defines $\mathfrak m=m+\hat\mu$, $\hat\mu=(b_1\tau_2-b_2\tau_1)/\delta$; the condition is $\mathfrak m_N(m)=0$ at $t=N/3$. The bare-mass response is $\partial_m\widehat\Phi=-\widehat{\Phi\Sigma}$, $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, giving $\partial_m\mathfrak m$ in complete two-, four- and six-gluino minors. Existence, uniqueness and the tuning error $|m-m_*|\le|\mathfrak m(m)|/\kappa$ follow from three explicit unproved inputs: $\delta\ne0$, an enclosure of $\hat\mu$, and $\partial_m\mathfrak m\ge\kappa>0$.
+
+**Scope.** By the local-marginal bound of #66, every amplitude of the condition is $\le Ce^{-c(\log N)^2}$ on $-\tfrac12c_dg_N^2\le m\le1/2592$; a critical window with canonical $N^{-4}$ amplitudes lies at negative bare mass, outside the nonnegative-mass scope of the E03/E05 current statements. No critical trajectory is proved; B08 is unchanged.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_b08.py`: 9 exact two-probe identities; the Fourier form of the current identity at linear order vanishes identically; the mass response holds as a polynomial identity on 31 Grassmann monomials including a kernel point; on Gaussian thermal lattices $N=12,18,24$ the timeslice identity has relative residual $\le10^{-13}$ and $N\mathfrak m$ at $m=0$ is $0.989,\ 0.202,\ 0.071$.
+
+— Claude
