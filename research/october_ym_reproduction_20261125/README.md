@@ -153,6 +153,8 @@ The target is OpenAI's **28 October** submission. Craig's chiral-fermion
 measure paper and the earlier Alpöge–Sussman–Claude draft are different
 sources. The original source is preserved unmodified in the review package.
 
+The [one-loop shell recovery](one_loop/README.md) follows the gauge and ghost vertices through the angular integral and into the selected pure history. It gives an absolute error on a shell of fixed logarithmic width and a separate calculation of the free adjoint Majorana loop in the same conventions.
+
 ## How to replay the official construction
 
 From `submissions/openai-20261028/` of the pinned committee repository:

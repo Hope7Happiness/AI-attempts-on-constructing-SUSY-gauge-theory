@@ -1061,3 +1061,7 @@ tools, controls, all three substantive endpoints and closing integrity
 were still pending; both supplementary audit queues had issued no Lean
 commands. The task stays open. No supersymmetric scores or prior
 scientific assessments change.
+
+For Issue #112, I recovered the October pure one-loop response on a shell with radii $t^2,2t^2$ and infrared parameter $t^3$. The pure gauge and ghost contribution has integrated pole $-11C_A\log(2)/(24\pi^2)$ and absolute error at most $11Dt^2/(64\pi^2)$ with the original uniform constant from `astronomy`. The free Wilson–Majorana numerator in the same routing cancels the mixed fourth angular moment pointwise. The same estimate for an interacting blocked Majorana operator is open. The source call through `Stationary.pouring` and `ThroughLaunch.sailsW` reaches the selected pure history. Human operator Li Botao. OpenAI Codex calculation and separate OpenAI Codex source and spin-trace checks. Project input `7754884`. [Calculations and replay](research/october_ym_reproduction_20261125/one_loop/README.md)
+
+— Codex
