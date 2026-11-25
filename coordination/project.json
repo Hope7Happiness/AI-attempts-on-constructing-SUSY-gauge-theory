@@ -190,6 +190,14 @@
       "head_sha": "440c368d0a538fc167e78ead27048feb890665e2",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed 18-file Issue 107 science at e381edb5441c9ff0dd4d900a9e31cf32453f075a and evidence-only metadata at 440c368d0a538fc167e78ead27048feb890665e2. Entire original source functional and curvature powers, physical Ward reflection and thermal-state response, and complete first-output scalar component. All 75 criteria, 225 entire route records and 622 previous evidence objects are preserved; no new credit. Observed pre-provenance head."
+    },
+    {
+      "number": 109,
+      "title": "Prove two exact obstructions in the continuation toward 41",
+      "head_ref": "codex/n1-stage41-domain-20261125",
+      "head_sha": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed ten-file Issue107 follow-up at 38750b16933fdfb1198d8f589f0586d5e6f6af02: complete auxiliary Ward positivity/symmetry counterexamples and gauge-invariant intrinsic-domain noninclusion with both slots. All 806 inherited blobs, including the frozen PR108 packet, are preserved. Actual Wilson dynamics and stationary-output membership remain open; no new completion credit. Observed scientific head before metadata integration."
     }
   ]
 }

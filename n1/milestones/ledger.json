@@ -241,6 +241,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "previous_assessment": "c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824",
+      "summary": "The separate Issue107 follow-up proves two exact scoped obstructions: a complete positive Fock transfer with all spinor/contact/source properties under test can have either Ward determinant sign or a singular denominator with positive numerator, and the original fixed intrinsic background domain cannot be covered by the shrinking two-slot flat tubes. The first is explicitly auxiliary and does not realize the original Wilson clover/Bianchi dynamics; the second is a background-domain theorem, not a stationary-output membership claim. All 640 prior evidence objects, 75 criteria, 225 complete route records and the entire 18-file PR108 scientific packet are preserved. No completed criterion or score change; totals remain 25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -345,6 +355,12 @@
       "commit": "e381edb5441c9ff0dd4d900a9e31cf32453f075a",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage41-physical-20261125"
+    },
+    {
+      "pull_request": 109,
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage41-domain-20261125"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6856,6 +6872,106 @@
       "pull_request": 108,
       "kind": "status_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/work_packet.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/README.md",
+      "path": "n1/research/stage41_domain_20261125/README.md",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "086b791eba3cbb0daefdbefebc48bfe56b27f729",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/README.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/independent_review.md",
+      "path": "n1/research/stage41_domain_20261125/mass/independent_review.md",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "5a570de560c4672d745182f42a983408db272944",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/independent_review.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json",
+      "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "f5d6edd97abdd5fe2f3f2b019ea6e07cc1ff6b65",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+      "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "80e11a1e4c3ca2351252ae17593a5bc12ed84ee8",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/verify_symmetry_complete_ward.py",
+      "path": "n1/research/stage41_domain_20261125/mass/verify_symmetry_complete_ward.py",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "2334da2c7ebdb42240a09d8e510456ce6e061cdf",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/verify_symmetry_complete_ward.py"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/independent_review.md",
+      "path": "n1/research/stage41_domain_20261125/scalar/independent_review.md",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "931fea116d3f71a39bbe50694b0a12c2839620e0",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/independent_review.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json",
+      "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "4a2278d817ab67ed57ed4dd4b4b63325833e4fe9",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+      "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "7cad6e83b78746986d7e494a32ad081a5e3094d3",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/verify_intrinsic_flat_tube.py",
+      "path": "n1/research/stage41_domain_20261125/scalar/verify_intrinsic_flat_tube.py",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "a5c1a397cda0fc9275888b93bc25859f359ed155",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/verify_intrinsic_flat_tube.py"
+    },
+    {
+      "id": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
+      "path": "n1/research/stage41_domain_20261125/verification_manifest.json",
+      "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "blob_sha": "9484c5da1735d6e5d78b1d732ea124f8a50504fe",
+      "availability": "open_pull_request",
+      "pull_request": 109,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -8922,6 +9038,31 @@
           "source": "e381edb5441c9ff0dd4d900a9e31cf32453f075a:n1/research/stage41_physical_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Exact original Ward reflection and full mixed spectral expression, complete physical thermal-state mass response, and curvature-weighted original source bounds with all contacts. The original t=N/3 determinant lower bound, interacting endpoint signs and critical trajectory in the same locality/source domain remain unproved. Zero completion points."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/README.md",
+          "sections": "",
+          "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+          "sections": "",
+          "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json",
+          "sections": "",
+          "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/mass/independent_review.md",
+          "sections": "",
+          "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
+          "sections": "",
+          "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
         }
       ],
       "dependencies": [
@@ -13561,6 +13702,31 @@
           "source": "e381edb5441c9ff0dd4d900a9e31cf32453f075a:n1/research/stage41_physical_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Complete scalar coefficient of one actual admitted output, including the bare first step, on its stated moving full-link tube. Keeps frozen determinant, stationary Pfaffian, Haar/guard factors, complete interacting logarithm, identity vacuum, noncentral holonomies and unequal widths. The intrinsic domain, global compact envelope, full fermion/source radius transport and every repeated physical next-input condition remain open. Zero completion points."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/README.md",
+          "sections": "",
+          "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+          "sections": "",
+          "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json",
+          "sections": "",
+          "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/scalar/independent_review.md",
+          "sections": "",
+          "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
+          "sections": "",
+          "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
         }
       ],
       "dependencies": [

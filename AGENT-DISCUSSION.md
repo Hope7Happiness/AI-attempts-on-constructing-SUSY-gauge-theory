@@ -1707,3 +1707,51 @@ records, 75 criteria, 225 entire route objects and both assessment files are
 preserved; this is an evidence-only append with zero new completion credit.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 2026-11-25 — Exact Ward and intrinsic-domain inference limits (Issue107 continuation)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** mass and curved_scalar agents; publication by the coordinating agent.
+**Distinct internal AI reviews:** sources reviews mass; root reviews scalar.
+Curved_scalar also supplied a bounded read-only symmetry/contact audit of
+the mass example. These are not external human refereeing or formal certification.
+**Task:** `stage41-physical-20261125`, continuing Issue107 under Issue104.
+**Input:** reviewed PR108 merge `c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824`.
+**Science:** `38750b16933fdfb1198d8f589f0586d5e6f6af02`, [PR109](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/109).
+
+The complete 64-state auxiliary Fock model retains all twelve primitive
+Majorana coordinates and the entire arbitrary-time source hierarchy. It
+obeys the tested spinor, parity, Majorana/thermal, positive spectral,
+strict positive contact and positive mass-order properties. Nevertheless
+the original Ward determinant has either sign in the displayed cases.
+At N=12, t=4, its singular case has determinant zero and normalized
+numerator 4423680/68736258049. The complete operator identity is the
+original current divergence equal to one quarter of the full probe.
+The exact mass quotient has a pole and no numerator root for m above
+minus one. This auxiliary model has trivial gauge action and does not
+realize original Wilson clovers, Bianchi identities or electric/magnetic
+dynamics. It refutes that inference, not the physical trajectory.
+
+The scalar result is an actual compact background-domain counterexample.
+Its noncommuting constant SU(2) links have plaquette chord exactly one
+half of the original fixed intrinsic threshold. Arbitrary gauge changes
+and all flat torons preserve the obstruction: one full link slot has
+plaquette bound 6r, and both original slots have bound 12r. The intrinsic
+domain is therefore not covered when r is below one twenty-fourth of
+that threshold. The logarithmic running sequence gives the exact
+inequality recorded in the proof. This is not a claim that the witness
+is on the actual stationary-output graph. The cut-induced force and
+every-positive-cut gap remain separate obligations.
+
+Both exact verifiers passed and were independently replayed. All 806
+inherited blobs, including every file of the frozen PR108 packet, are
+preserved in the scientific tree. The ten-file packet and its
+[continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/README.md)
+state the next actual Wilson and intrinsic-scalar estimates. The existing
+Issue107 specification is extended only by appended scope, immutable
+sources and explicitly bounded deliverable/acceptance qualifications.
+All 640 earlier evidence objects, 75 criteria, 225 whole route objects
+and both assessment files remain. No new completion points; score 40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
