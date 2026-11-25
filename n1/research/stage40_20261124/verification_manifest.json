@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-24",
+  "human_operator": "Li Botao",
+  "ai_system": "GPT-6 Astra Pro",
+  "input_assessment": "d64c0cdffbe046fd4fdcd7042a754d156ff189d6",
+  "input_proof": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+  "integration_base": "76cceaa005b497bf3355ed6ad472d33e68477444",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "exact_finite_checks": [
+    {
+      "command": "python -I -B n1/research/stage40_20261124/compact/verify_averaged_compact_fillings.py",
+      "result": "passed",
+      "executed_by": [
+        "compact author",
+        "primary reviewer"
+      ],
+      "scope": "Noncommuting free-word identities and complete weighted filling counts.",
+      "script": "compact/verify_averaged_compact_fillings.py",
+      "script_sha256": "47a3b5387b856376d929f792113084a16fae2fd90c1f7f1e6fcbcef4c5cbc24f",
+      "certificate": "compact/averaged_compact_fillings_certificate.json",
+      "certificate_sha256": "6327c599afe7271d99ae7f7b88607c880c0bc29a3de6d945e945fe560f924588"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/compact/verify_averaged_rough_exterior.py",
+      "result": "passed",
+      "executed_by": [
+        "compact author",
+        "primary reviewer"
+      ],
+      "scope": "All 5184 actual averaged paths, six staples and exact distinguished-link occurrences.",
+      "script": "compact/verify_averaged_rough_exterior.py",
+      "script_sha256": "b02297c964efbed96e5300c464ae509f6e0829f13f7a7f2d09485bab3cfb507f",
+      "certificate": "compact/averaged_rough_exterior_certificate.json",
+      "certificate_sha256": "aeb9188765b29fa623bfa4dcb6901241371c768d4d283bc00ad9711f9d82da0b"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/quartic/verify_actual_gaussian_quartic.py",
+      "result": "passed",
+      "executed_by": [
+        "quartic author",
+        "extraction reviewer"
+      ],
+      "scope": "Complete two-prime quartic catalogs with all fine/retained coordinates.",
+      "script": "quartic/verify_actual_gaussian_quartic.py",
+      "script_sha256": "0f67b1858831b5dea8f0f3f4739bd1914acc654e2d033f4cc0bb9ea6ea220b7d",
+      "certificate": "quartic/actual_gaussian_quartic_certificate.json",
+      "certificate_sha256": "27cdf73b700b10868eda179f222ebfac0479e39d4c24cec957c2b1dc52f20cba"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/quartic/verify_rational_quartic.py",
+      "result": "passed",
+      "executed_by": [
+        "quartic author",
+        "extraction reviewer",
+        "primary reviewer"
+      ],
+      "scope": "All 495 rational coefficients, complete integer residuals and full color Ward checks.",
+      "script": "quartic/verify_rational_quartic.py",
+      "script_sha256": "ee4284f0d268639a85e6b7f72ff4a9cef9038a65190d79ead0d8ac91cd192ed9",
+      "certificate": "quartic/rational_quartic_certificate.json",
+      "certificate_sha256": "d45cd56bafaa7cf67185e271fa279a6ef2ca29e6da6328168453647cd4f44ad6"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/quartic/verify_independent_quartic.py",
+      "result": "passed",
+      "executed_by": [
+        "extraction independent author/reviewer",
+        "primary reviewer"
+      ],
+      "scope": "Different full 324-edge gauge integration reproduces all 495 rational coefficients.",
+      "script": "quartic/verify_independent_quartic.py",
+      "script_sha256": "c7992774a32a2eb19ba53507575fb30fbb39f700aa771f4f7cc70a42f08f4bd9",
+      "certificate": "quartic/independent_quartic_certificate.json",
+      "certificate_sha256": "d17b4b05bcddbf3113cbf9db966aaf5bca75eda8b5d1921c584dabbfceb554fd"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/quartic/verify_cut_supports.py",
+      "result": "passed",
+      "executed_by": [
+        "quartic independent reviewer",
+        "primary reviewer"
+      ],
+      "scope": "Complete geometric support of 244 residual rows, 324 averaging rows and 486 plaquettes.",
+      "script": "quartic/verify_cut_supports.py",
+      "script_sha256": "a5da9f705403e8c95e4b0bbd82be5003bab5155a103ec3993adc882ec6b13509",
+      "certificate": "quartic/cut_support_certificate.json",
+      "certificate_sha256": "5059ae0ba9f18df92e761ed6e24da6bc1f654b780d2e7d1e6253922de21f4355"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/extraction/verify_forest_channels.py",
+      "result": "passed",
+      "executed_by": [
+        "extraction author",
+        "quartic reviewer",
+        "primary reviewer"
+      ],
+      "scope": "Exact full-field forest difference, Majorana tensor family and 96-element thermal group.",
+      "script": "extraction/verify_forest_channels.py",
+      "script_sha256": "b91a0def2f0b79078a5d70dbfe6c32f11b6befbcbda19a3e2c34604caf74f170",
+      "certificate": "extraction/forest_channels_certificate.json",
+      "certificate_sha256": "24ae1b8434f68966868468145449be9919a0a559f942790271f18d69e4daee52"
+    },
+    {
+      "command": "python -I -B n1/research/stage40_20261124/reference/verify_positive_reference.py",
+      "result": "passed",
+      "executed_by": [
+        "primary author"
+      ],
+      "scope": "Complete rational compact reference identities, gauge covariance and 4608 flat matrix entries.",
+      "script": "reference/verify_positive_reference.py",
+      "script_sha256": "8a6ca98c3a5641272caaabb390c425951576db29bd6077ee8a7ab4f4e23678a6",
+      "certificate": "reference/positive_reference_certificate.json",
+      "certificate_sha256": "f447bd7f6b79ec39dc580eb7d4c58ffde3b159dde3a05e1a06390965738285f3"
+    }
+  ],
+  "analytic_review_files": [
+    "compact/independent_review.md",
+    "quartic/independent_review.md",
+    "extraction/independent_review.md",
+    "reference/independent_review.md"
+  ],
+  "scope": "Finite computations certify only the executed finite statements. Analytic uniformity comes from the separately reviewed written arguments. AI review is not external human refereeing or formal proof certification.",
+  "scoring": "Frozen map 1.0.0: route totals24/26/35; C13 open to partial, point delta0; no completed C07/C12/C13."
+}

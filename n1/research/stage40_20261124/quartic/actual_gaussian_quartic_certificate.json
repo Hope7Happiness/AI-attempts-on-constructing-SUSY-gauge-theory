@@ -1,0 +1,8994 @@
+{
+  "status": "passed",
+  "human_operator": "Li Botao",
+  "ai_author": "GPT-6 Astra Pro, quartic subagent",
+  "input_proof_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+  "scope": "Full one-step Gaussian coefficient on the 3^4 torus, not a compact-law clustering certificate.",
+  "parameters": {
+    "bare_mass": "0",
+    "gauge_kernel_kappa": "1",
+    "block_side": 3,
+    "fine_periods": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "temporal_fermion_boundary": "antiperiodic",
+    "spatial_fermion_boundary": "periodic",
+    "coarse_background": "identity"
+  },
+  "coordinate_counts": {
+    "fine_majorana": 972,
+    "retained_majorana": 12,
+    "fine_gauge_before_forest_change": 972,
+    "nonforest_gauge": 732,
+    "forest_haar": 240
+  },
+  "nonforest_edges_per_direction": {
+    "0": 79,
+    "1": 75,
+    "2": 63,
+    "3": 27
+  },
+  "retained_coordinate_order": "3 * spinor_index + color_index; spinor 0..3, color 0..2",
+  "sign_convention": "coefficient of -log[rho(chi)/rho(0)] at degree four divided by g^2",
+  "checks": [
+    {
+      "prime": 65537,
+      "imaginary_unit_residue": 256,
+      "complete_fermion_determinant_residue": 51158,
+      "complete_gauge_determinant_residue": 30701,
+      "spin_fermion_linear_system_residual": 0,
+      "scalar_gauge_linear_system_residual": 0,
+      "charge_antisymmetry_residual": 0,
+      "quartic_count": 495,
+      "nonzero_quartic_count": 78,
+      "first_nonzero": {
+        "coordinates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "residue": 3126
+      },
+      "quartic_coefficients_sha256": "5222e63fceac4c7606a2353692314eac0194e2dc3cee610a891daf01d7f9342c",
+      "complete_quartic_coefficients": [
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            10
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            9
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            9,
+            10
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            11
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            9
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            9,
+            11
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            10
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            8
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            11
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            10
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            11
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            10
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            9
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            11
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            9
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            10
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            11
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            9,
+            10
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            9,
+            11
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            11
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            7
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            10
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            10,
+            11
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            9
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            10
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            9
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            11
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            9
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            11
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            11
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            10
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            9
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            9,
+            10
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            11
+          ],
+          "residue": 35453
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            10,
+            11
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            1,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            9
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            11
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            7
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            10
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            11
+          ],
+          "residue": 65384
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            10
+          ],
+          "residue": 12116
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            9
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            10
+          ],
+          "residue": 53574
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            9
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            9,
+            11
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            10
+          ],
+          "residue": 30084
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            8
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            10
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            9,
+            10
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            9,
+            11
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "residue": 53268
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            9
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            9,
+            10
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            11
+          ],
+          "residue": 30973
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            10,
+            11
+          ],
+          "residue": 33675
+        },
+        {
+          "coordinates": [
+            4,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            9,
+            11
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            10
+          ],
+          "residue": 34564
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            10,
+            11
+          ],
+          "residue": 31862
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            9,
+            10
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            9,
+            11
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            10,
+            11
+          ],
+          "residue": 3126
+        },
+        {
+          "coordinates": [
+            7,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        }
+      ]
+    },
+    {
+      "prime": 1000033,
+      "imaginary_unit_residue": 350504,
+      "complete_fermion_determinant_residue": 300950,
+      "complete_gauge_determinant_residue": 177380,
+      "spin_fermion_linear_system_residual": 0,
+      "scalar_gauge_linear_system_residual": 0,
+      "charge_antisymmetry_residual": 0,
+      "quartic_count": 495,
+      "nonzero_quartic_count": 78,
+      "first_nonzero": {
+        "coordinates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "residue": 419614
+      },
+      "quartic_coefficients_sha256": "cc52e6d04f939cb17ba709f8b4f8c15ca583c9b069bd6cc94e4f77ddede2f9f5",
+      "complete_quartic_coefficients": [
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            10
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            3,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            6
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            9
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            9,
+            10
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            1,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            3,
+            11
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            6
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            9
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            9,
+            11
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            0,
+            2,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            10
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            8
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            5,
+            11
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            10
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            8,
+            11
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            10
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            9
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            6,
+            11
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            9
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            10
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            8,
+            11
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            9,
+            10
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            9,
+            11
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            0,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            0,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            3,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            4,
+            11
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            7
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            10
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            2,
+            10,
+            11
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            9
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            10
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            9
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            5,
+            11
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            9
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            8,
+            11
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            7,
+            11
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            10
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            9
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            9,
+            10
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            8,
+            11
+          ],
+          "residue": 568443
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            1,
+            8,
+            10,
+            11
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            1,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            4,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            9
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            6,
+            11
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            3,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            7
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            10
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            7,
+            11
+          ],
+          "residue": 462953
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            10
+          ],
+          "residue": 214844
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            9
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            10
+          ],
+          "residue": 322236
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            9
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            9,
+            11
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            10
+          ],
+          "residue": 431590
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            2,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            5,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            7
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            4,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            8
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            10
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            8,
+            11
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            9,
+            10
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            9,
+            11
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            3,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            3,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            6,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            8
+          ],
+          "residue": 248109
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            5,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            9
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            9,
+            10
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            8,
+            11
+          ],
+          "residue": 701070
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            4,
+            8,
+            10,
+            11
+          ],
+          "residue": 29483
+        },
+        {
+          "coordinates": [
+            4,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            7,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            9,
+            11
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            5,
+            6,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            10
+          ],
+          "residue": 298963
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            7,
+            10,
+            11
+          ],
+          "residue": 970550
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            5,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            8,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            9,
+            10
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            9,
+            11
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            6,
+            8,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            9,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            7,
+            8,
+            10,
+            11
+          ],
+          "residue": 419614
+        },
+        {
+          "coordinates": [
+            7,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        },
+        {
+          "coordinates": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "residue": 0
+        }
+      ]
+    }
+  ]
+}

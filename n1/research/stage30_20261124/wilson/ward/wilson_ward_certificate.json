@@ -1,0 +1,59 @@
+{
+  "scope": "Exact finite identities only; analytic theorem scope remains in the proof notes.",
+  "channels": {
+    "thermal_group_order": 96,
+    "F_lambda_multiplicity": 2,
+    "derivative_contractions_per_position": 6,
+    "cubic_tensor_shape": [
+      80,
+      4
+    ],
+    "cubic_tensor_rank": 1,
+    "massless_local_quotient_dimension": 2
+  },
+  "current_and_one_loop": {
+    "current_Clifford_products": 24,
+    "spin_trace_pairs": 36,
+    "color_trace_pairs": 9,
+    "gauge_log_coefficient": "-22/3",
+    "Majorana_log_coefficient": "4/3",
+    "total_log_coefficient": -6,
+    "Wilson_corner_masses": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6,
+      6,
+      8
+    ],
+    "AP_periods_checked": [
+      3,
+      6,
+      9
+    ],
+    "actual_Wilson_zero_source_derivative_over_Pfaffian": "I/2",
+    "constrained_gauge_bound": 167961600
+  },
+  "source_minors": {
+    "generic_two_source_derivative": "exact",
+    "corank_four_derivative": -1,
+    "normalized_3C_block_all_sources": "exact",
+    "normalized_3C_block_derivative": "exact"
+  },
+  "graded_Ward": {
+    "ordered_insertions_checked": 16,
+    "odd_action_gauge_term_sign": "+",
+    "source_left_placement_sign": "-",
+    "integrated_full_odd_Ward_identity": "exact"
+  }
+}

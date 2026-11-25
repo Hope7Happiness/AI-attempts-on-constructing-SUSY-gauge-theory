@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-24",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro; separately attributed author and review agents",
+  "publication_input": {
+    "commit": "d933ca66b78e6840c08e2a54b2b129a1c92a1389",
+    "tree": "88ccfdc08aab1e080fe1f1dc3e4a54d1b597283d",
+    "local_equivalent_commit": "79310c87bf62b8e4d3df36ed12da68da299feda4",
+    "prior_ledger": "6b374823bc32135bf2dbeefeccc2b82db28bd0f1"
+  },
+  "replayed_imported_check": {
+    "command": "python -I -B n1/research/stage40_followup_20261124/integration/verify_averaged_compact_fillings.py",
+    "exit_code": 0,
+    "proof_input": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a",
+    "scope": "Finite noncommuting filling identities and multiplicities; not analytic uniformity and not new completion credit."
+  },
+  "byte_checks": [
+    {
+      "file": "n1/research/stage40_followup_20261124/integration/verify_averaged_compact_fillings.py",
+      "sha256": "47a3b5387b856376d929f792113084a16fae2fd90c1f7f1e6fcbcef4c5cbc24f",
+      "published_input_byte_match": true
+    },
+    {
+      "file": "n1/research/stage40_followup_20261124/integration/averaged_compact_fillings_certificate.json",
+      "sha256": "6327c599afe7271d99ae7f7b88607c880c0bc29a3de6d945e945fe560f924588",
+      "published_input_byte_match": true
+    }
+  ],
+  "review_files": [
+    "compact/coarse_response_scope_review.md",
+    "compact/fixed_exponent_composition_independent_review.md",
+    "compact/fixed_exponent_rough_scale_independent_review.md",
+    "compact/global_interaction_independent_review.md",
+    "compact/one_copy_bad_block_independent_review.md",
+    "compact/one_copy_logarithm_independent_review.md",
+    "compact/replica_whitening_independent_review.md",
+    "extraction/compact_atom_independent_review.md",
+    "extraction/complete_quartic_independent_review.md",
+    "extraction/final_score_scope_review.md",
+    "extraction/finite_whitening_independent_review.md",
+    "extraction/fixed_exponent_scale_independent_review.md",
+    "extraction/one_copy_bad_block_independent_review.md",
+    "extraction/one_copy_parameter_independent_review.md",
+    "extraction/replica_swap_independent_review.md",
+    "integration/compact_interaction_independent_review.md",
+    "integration/curved_compact_marginals_independent_review.md",
+    "integration/curved_relative_independent_review.md",
+    "integration/deletion_family_independent_review.md"
+  ],
+  "analytic_review_type": "Separately tasked and attributed AI reviews; not external human refereeing or machine-checked formal verification.",
+  "scope_verdict": {
+    "wilson_before": 35,
+    "wilson_after": 36,
+    "C07": "complete, +1",
+    "C12": "partial, +0",
+    "C13": "partial, +0",
+    "native_original": 24,
+    "native_corners": 26
+  },
+  "bounded_scale_result": "Complete rough logarithm at fixed spatial exponent, retained radius two and fixed positive original-source radii is bounded by 2 exp[-g^(-1/4)/(3926016 pi^2)]. Its exact sum along g_j^(-2)=G+j is finite. This is a family of independently admissible first-block comparisons, not an established interacting trajectory.",
+  "remaining_obligations": [
+    "Intrinsic coarse-background-supported coefficients in the pinned joint norm.",
+    "Complete actual gauge-covariant retained operator extraction with all source contacts.",
+    "Later-depth admissible interacting-input application of the C12 summable joint estimate."
+  ],
+  "publication_validation": "After the proof commit: regenerate and check milestone catalog; compare all frozen map fields and native route states; pin and copy the exact assessment blob; render/check coordination and run its existing negative cases. Those receipts are recorded in the later publication review.",
+  "document_checks": {
+    "scope": "All files in this packet",
+    "utf8": true,
+    "control_bytes": false,
+    "broken_relative_file_links": false,
+    "trailing_whitespace": false
+  }
+}

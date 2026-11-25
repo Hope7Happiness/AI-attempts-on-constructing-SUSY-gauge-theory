@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational exterior algebra",
+  "complete_coarse_source_coefficients_checked": 768,
+  "physical_source_coefficients_checked": 48,
+  "axial_intertwining_basis_polynomials_checked": 16,
+  "two_step_kernel_coefficients_checked": 256,
+  "contact_recursion_steps_checked": 8,
+  "norm_radius_inequality_checked_exactly": true,
+  "physical_coarse_rescaling": "y=sqrt(3)chi; full Berezin Jacobian retained",
+  "cases": [
+    {
+      "physical_scalar_block": "1/7",
+      "fine_pfaffian": "10816/30625",
+      "physical_vacuum_coefficient": "1/49",
+      "physical_four_source_coefficient": "5246/5145"
+    },
+    {
+      "physical_scalar_block": "0",
+      "fine_pfaffian": "81/625",
+      "physical_vacuum_coefficient": "0",
+      "physical_four_source_coefficient": "1"
+    },
+    {
+      "physical_scalar_block": "-1/31",
+      "fine_pfaffian": "56644/600625",
+      "physical_vacuum_coefficient": "1/961",
+      "physical_four_source_coefficient": "6697/6727"
+    }
+  ],
+  "scope": "Finite Gaussian, source-sign, kernel-saturation and axial-composition identities; no analytic locality or continuum estimate is certified by this program."
+}

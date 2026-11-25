@@ -1,0 +1,73 @@
+{
+  "arithmetic": "Exact rational matrix/Grassmann arithmetic and integer Gaussian moments",
+  "status": "All assertions passed; this does not certify C07 completion",
+  "scope": "No physical modes are deleted. Full 12-coordinate site matrices are used. The globally correlated toy law refutes an inference, not the specified gauge regulator.",
+  "g": "1/4",
+  "alpha": "2/65",
+  "beta": "16/65",
+  "majorana_chirality_and_ginsparg_wilson_identities": true,
+  "volume_checks": [
+    {
+      "sites": 1,
+      "grassmann_coordinates": 12,
+      "all_quartic_entries_checked": 495,
+      "exact_log_quartic_matches_full_covariance": true,
+      "deterministic_gaussian_log_quartic_zero": true,
+      "physical_pfaffian_factor_each_sign": "1/274625",
+      "unordered_rooted_absolute_norm": "256/845",
+      "ordered_rooted_absolute_norm": "1536/845",
+      "rooted_norm_formula": "(6*sites-1)*beta^2; ordered version is six times this",
+      "variance_trace_per_site": "3072/4225"
+    },
+    {
+      "sites": 2,
+      "grassmann_coordinates": 24,
+      "all_quartic_entries_checked": 10626,
+      "exact_log_quartic_matches_full_covariance": true,
+      "deterministic_gaussian_log_quartic_zero": true,
+      "physical_pfaffian_factor_each_sign": "1/75418890625",
+      "unordered_rooted_absolute_norm": "2816/4225",
+      "ordered_rooted_absolute_norm": "16896/4225",
+      "rooted_norm_formula": "(6*sites-1)*beta^2; ordered version is six times this",
+      "variance_trace_per_site": "3072/4225"
+    },
+    {
+      "sites": 3,
+      "grassmann_coordinates": 36,
+      "all_quartic_entries_checked": 58905,
+      "exact_log_quartic_matches_full_covariance": true,
+      "deterministic_gaussian_log_quartic_zero": true,
+      "physical_pfaffian_factor_each_sign": "1/20711912837890625",
+      "unordered_rooted_absolute_norm": "4352/4225",
+      "ordered_rooted_absolute_norm": "26112/4225",
+      "rooted_norm_formula": "(6*sites-1)*beta^2; ordered version is six times this",
+      "variance_trace_per_site": "3072/4225"
+    }
+  ],
+  "physical_reweighting_check": {
+    "t_values": [
+      "1/4",
+      "1/2"
+    ],
+    "pfaffian_factors": [
+      "1/274625",
+      "1/4913"
+    ],
+    "physical_weights": [
+      "4913/279538",
+      "274625/279538"
+    ],
+    "lifted_log_quartic_0123": "16/1105",
+    "physical_reweighted_log_quartic_0123": "19536400/19535373361"
+  },
+  "actual_vacuum_pfaffian_gaussian_check": {
+    "all_mean_coordinates_retained": 12,
+    "all_covariance_entries_checked": 144,
+    "gaussian_det_gram_expectation_at_unit_variance": "24",
+    "gaussian_m00_squared_times_det_gram": "36",
+    "weighted_covariance_factor": "3/2",
+    "weighted_mean_squared_radius": "18 times the original coordinate variance",
+    "pfaffian_normalization_with_factor_four": "96 times the cube of the original coordinate variance",
+    "regression_covariance_correction": "one half of the original covariance of the conditional Gaussian mean given the twelve mean coordinates"
+  }
+}
