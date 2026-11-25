@@ -1368,3 +1368,115 @@ No source mutation, additional Lean invocation, build restart,
 concurrency change, proof-object deletion, supersymmetric score change,
 mass-gap claim or infrared-uniqueness claim is part of these four units.
 The complete reproduction task and issue #112 remain open.
+
+
+## 25 November 2026 · October full covariance, stationary branch and joint boundary
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+The work remains concentrated on the unchanged 28 October pure Yang–Mills
+construction. Draft PR #113 records the accumulating reproduction.
+
+### Eighth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 40 accepted units and 36 source registries, covering 685
+distinct source files and 6,518 distinct declaration locations. These
+counts are deduplicated; they do not count disjoint proof trees or
+completed formal targets. Exact note/review/registry/receipt bindings are
+in `research/october_ym_reproduction_20261125/review/checkpoint_8_manifest.json`.
+The prior 36 accepted unit rows and 32 registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Actual density covariance and certification | `identify_october_source` | `ym_proof_understanding` |
+| Actual physical stationary branch | `ym_proof_understanding` | `identify_october_source` |
+| Complete character hierarchy | `pure_ym_replay` | Root |
+| Strict-time continuation and full joint boundary | Root | `pure_ym_replay` |
+
+The density unit retains the full symmetrized padded covariance, actual
+affine mean, all Haar/Gaussian/tag normalizations and complete products.
+The fixed-forest gauge change conjugates the full covariance. A comparison
+between different forests instead proves equality of the whole required
+local marginal; it does not identify the global covariances. Renewal has
+exact mark `mu*fineMonitor^2/4`, root exponential
+`exp(-mu*fineMonitor^2/16)`, geometric factor `2` and expanded merge
+coefficient `40`. Its eventual threshold precedes all later periods and
+Cash witnesses. Captain's finite-period common analytic germ keeps the
+unmasked physical field and requires its separate derivative majorants.
+The review corrected filename-as-namespace attributions before freezing;
+no formula or hypothesis changed.
+
+The physical stationary unit starts with the full score and all signed
+rows. It keeps `|Signed|=4!*2^4=384`, the exact curl and probe shell costs,
+and the original all-leg derivative sums. The purchased reserve gives
+Hessian charge `m/2`; the weighted inverse amplitude is `4/m` and remains
+an explicitly imported supplier in this unit. The fixed inverse at zero
+gives contraction `1/4`, center bound `R/4` and full closed-zone image
+bound `R/2`. Banach uniqueness identifies each local analytic implicit
+germ with the selected branch throughout the same open horizon. The
+original full-space maps then give the same physical graph for every
+actual tag and kernel choice. Review restored the `ContDiffAt` premise
+before the derivative identities and clarified that address multiplicity
+is an upper bound. The accepted hashes include both corrections.
+
+The character-hierarchy unit reconstructs B07, B08, B10 and B11. The
+character is applied to the complete positive Gram element of its actual
+algebra. Its adjoint-square factorization may use maps between the two
+original Hilbert spaces; those maps need not themselves be elements of
+the character algebra. Point reflection positivity then passes to
+arbitrary compact joint tests and mixed arities through the same Gram
+realization. Norm smoothness is obtained before choosing a receiving
+chamber. Original derivative labels, whole-word caps and finite
+spacetime-direction estimates give every full multilinear derivative
+order. The actual Market order assembles all seven hierarchy fields
+before receiving chambers and before countable unique-heat selection.
+The one-way null relation is preserved.
+
+The continuation unit derives the heat contraction on the complete
+finite span before dense extension, then the positive complex-time
+functional calculus. C01–C04 preserve all original union labels and the
+whole padded insertion train. The exact width change cancels through
+heat-semigroup factors; no chosen width is differentiated. The tested
+Cauchy–Riemann sign is `-i` after integration by parts. Finite Taylor
+cancellation gives the boundary for every ordered-height approach on
+all joint Schwartz tests, with no prescribed ratios of gaps. Uniqueness
+compares continuations of the same Euclidean hierarchy. Selected vacuum
+uniqueness is a later step. Review distinguished the zero-width
+existence witness from the subsequent classical choice and restored
+the full Hilbert-vector conclusion of the operator identity.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1626.json`, observed on
+25 November 2026 at 16:26:24 UTC. The original source command remains
+`lake build WilsonReference WilsonConstruction`, started at 11:32:14 UTC.
+The receipt records 2,808 freshly compiled project modules, including
+2,802 YM modules, 56 original warning lines and zero source error lines.
+The separate project-only submitted-target closure remains 9,470 modules,
+including 9,457 YM and 13 public/bridge modules. External packages are
+outside these counts; no completion-time estimate is inferred.
+
+The original all run remains running. The complete source build, fresh
+43-module review, required axiom reports, pinned native tools, four
+Comparator controls, all three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues still had
+zero commands at this frozen observation. The initial integrity,
+source-body calculations, lexical receipts and distinct internal AI
+reviews do not advance those pending formal gates.
+
+### Remaining explicit frontier
+
+Continue the full weighted inverse and Green estimates; higher derivative
+envelopes; Funds and nonlinear-field suppliers; the dominated derivatives
+behind Captain; physical centered CellHyp and common PointLimits existence;
+ordinary reflection and full character-algebra rotation; and C05–C29
+spectrum, covariance, locality, field-domain and same-witness realization.
+The in-progress weighted-inverse, individual-rotation and relativistic
+spectral-support notes are not accepted in this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, existing task owner or supersymmetric milestone/score.
+It makes no new mass-gap or infrared-uniqueness claim. Issue #112 and
+the complete reproduction task remain open.

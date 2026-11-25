@@ -17,9 +17,9 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 15:40:18 UTC on 25 November, 2,760 project modules had compiled freshly,
-including 2,754 `YM` modules, without a source-build error. The log contained
-47 warning lines, including the expected reference-challenge `sorry` and
+At 16:26:24 UTC on 25 November, 2,808 project modules had compiled freshly,
+including 2,802 `YM` modules, without a source-build error. The log contained
+56 warning lines, including the expected reference-challenge `sorry` and
 original linter warnings. The exact submitted-target import closure contains
 9,470 project modules, of which 9,457 are `YM`; cached external package
 modules are outside that count. These are source-closure and progress counts,
@@ -29,7 +29,7 @@ Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the seventh mathematical checkpoint |
+| Acceptance gate | This run's status at the eighth mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -111,8 +111,9 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     `D/flay(k)^3 + D*μ²/flay(k)^6`. The family proof supplies common
     constants before choosing `μ = 1/L.val`. Its universal metric input
     is constructed in unit 19. Physical Taylor extraction and its immediate
-    analytic payments are expanded in units 27 and 34; deeper branch and
-    inverse suppliers remain explicit.
+    analytic payments are expanded in units 27 and 34; the actual stationary
+    branch is expanded in unit 38. Weighted inverse and remaining analytic
+    suppliers keep their stated boundaries.
 14. [Joint large-field and packet producer](understanding/large_field_packet_producer_derivation.md):
     the common energy grant, correlated Gaussian estimate with shared
     warning witnesses, chart normalization, all six inherited logarithmic
@@ -253,6 +254,32 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     Fixed-period cutoff convergence, the selected period limit and full
     configuration continuity preserve the whole bound and replica exponents.
 
+37. [Actual density covariance and certification](understanding/density_covariance_producer_derivation.md):
+    the complete covariance, affine mean, Haar/Gaussian measures and all tags
+    pass through the fixed-forest gauge change. Cross-forest comparison uses
+    the entire required local marginal. Exact renewal marks and tail factors
+    retain the threshold before all periods; Captain's finite-period analytic
+    germ and its remaining derivative suppliers keep their stated scope.
+38. [Actual physical stationary branch](understanding/physical_stationary_branch_derivation.md):
+    the complete signed score and all-leg payments give a common positive
+    Hessian on the purchased ball. A fixed inverse gives contraction `1/4`,
+    center bound `R/4` and image bound `R/2`. Local analytic germs agree by
+    uniqueness on the same closed zone, then the original physical graph
+    transports stationarity to every actual tag and kernel choice.
+39. [Complete character hierarchy](understanding/character_hierarchy_producer_derivation.md):
+    every character acts on whole words. A positive full Gram element gives
+    point and arbitrary joint-test reflection positivity. Original norm
+    smoothness, derivative identities and uniform complete-word caps give
+    every derivative order. All seven hierarchy fields are proved before
+    choosing the receiving chambers and before unique-heat selection.
+40. [Strict complex times and the full joint boundary](understanding/relativistic_continuation_derivation.md):
+    finite-span heat contraction and positive complex-time calculus give the
+    complete padded insertion train. Exact width cancellation supplies one
+    multilinear strict-time function; tested Cauchy–Riemann identities and
+    finite Taylor cancellation give every ordered-height boundary approach.
+    Uniqueness compares continuations of the same hierarchy; later spectrum,
+    locality, field domains and selected-vacuum uniqueness remain separate.
+
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
 from the same actual output construction. `Return.physical_shape` supplies
@@ -262,8 +289,8 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The thirty-two source registries under [understanding/](understanding/) cover
-602 distinct source files and 5,682 distinct declaration locations. They record exact
+The thirty-six source registries under [understanding/](understanding/) cover
+685 distinct source files and 6,518 distinct declaration locations. They record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -303,19 +330,19 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: the actual physical
-stationary Receipt and implicit branch; full weighted derivative-envelope and
-Green estimates; Funds and nonlinear-field inputs behind E01/E03/E04;
-Cash/Renewed certification, local covariance and Captain's smoothness;
-the physical centered CellHyp producer and common PointLimits existence;
-the remaining all-character hierarchy and chamber/relativistic reconstruction.
-The direct E01/E03/E04 producers, six analytic Lapis payments, exact matrix-logdet
-recursion, complete mixed-cell passage, and all-character derivative/stress
-transfer now have their own bounded derivations and distinct reviews.
-The [seventh acceptance manifest](review/checkpoint_7_manifest.json) binds
-these 36 accepted units. Ongoing density covariance, stationary-branch,
-character-hierarchy and relativistic-continuation units remain outside this
-checkpoint.
+reading frontier recorded separately in each derivation: full weighted
+inverse/Green and higher derivative-envelope estimates; the Funds and
+nonlinear-field inputs behind E01/E03/E04; dominated derivative suppliers
+behind Captain's analytic germ; the physical centered CellHyp producer and
+common PointLimits existence; ordinary reflection and complete rotation of
+the character algebra; and C05–C29 spectrum, covariance, locality and
+field-domain reconstruction with the final same-witness assembly.
+The complete covariance/certification calculation, physical stationary
+branch, all-character hierarchy and C01–C04 continuation now have bounded
+derivations with distinct reviews.
+The [eighth acceptance manifest](review/checkpoint_8_manifest.json) binds
+these 40 accepted units. Ongoing weighted-inverse, individual-rotation and
+relativistic spectral-support units remain outside this checkpoint.
 Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
@@ -361,6 +388,10 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Analytic physical Taylor payments | `ym_proof_understanding` | `identify_october_source` |
 | Full character derivatives and stress laws | `pure_ym_replay` | Root |
 | Complete mixed-cell estimate and continuum passage | Root | `pure_ym_replay` |
+| Density covariance, local marginal and certification producers | `identify_october_source` | `ym_proof_understanding` |
+| Actual physical stationary branch | `ym_proof_understanding` | `identify_october_source` |
+| Complete character hierarchy | `pure_ym_replay` | Root |
+| Strict-time continuation and complete joint boundary | Root | `pure_ym_replay` |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 
