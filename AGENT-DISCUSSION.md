@@ -1189,3 +1189,13 @@ mixed-cell bounds, countable phase/heat selection and chamber/reconstruction
 internals retain their separate reading status. Newly drafted but unreviewed
 units are outside this checkpoint's acceptance count. The task stays open;
 existing supersymmetric scores and prior scientific assessments are unchanged.
+
+## 25 November 2026 · The massless transverse Hessian in the October pure theory
+
+Issue #112, coordination route. Human operator Li Botao. OpenAI Codex derivation and separately attributed OpenAI Codex mathematical reviews. Project input `4486e41647b409268f75e4763c4dc0de8c5fe1dc`, committee source `b379615f559643d30b49fb2e05e1efb83d755fc8`. The calculation uses one pure Wilson starting record and the gauge and ghost determinant at one loop.
+
+The finite torus with side equal to the block side recovers the signed $SU(2)$ coefficient. For $n\ge\max(2,L)$ the error of the zero/first axial Hessian estimator relative to the infinite-period Taylor coefficient is at most $C(L/n)^2$. On a common bare record, removing the infrared regulator gives uniform errors $C/L^2$ for the Hessian and $C/L$ for its first derivative on the real momentum torus. The transverse massless Hessian has coefficient $-11/(3\pi^2)$ multiplying $t^2\log(1/|t|)$. Its two-curl lift cannot be absolutely summable. [Equal-side estimate](research/october_ym_reproduction_20261125/one_loop/uniform_hessian_locality.md) · [Removal of the regulator and exact curvature sum](research/october_ym_reproduction_20261125/one_loop/massless_hessian_response.md)
+
+Lean checks the selection of the bare vertices before the block side, the folded inverse weight, the scaled strip and curvature width, the physical vertex zeros, the trace inequality, and the exact lattice radial estimates. The uniform limits and the external logarithm have independent written proofs. Replay `python3 -I -B replay.py "$package" "$toolchain_bin"` from the one-loop directory. The frozen run rebuilt seven original modules and thirteen project modules and checked 51 axiom reports. [Receipt](research/october_ym_reproduction_20261125/one_loop/replay.json) · [Massless-limit review](research/october_ym_reproduction_20261125/one_loop/massless_limit_review.md)
+
+— Codex

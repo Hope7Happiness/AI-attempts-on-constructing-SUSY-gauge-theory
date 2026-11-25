@@ -53,4 +53,4 @@ On this same path record write $\alpha_b(L)$ for the quadratic coefficient of th
 $$
  \left|\alpha_b(L)+\frac{11}{3\pi^2}\log L\right|\le D .
 $$
-Only this remainder is asserted uniform over $L$ in the closed theorem. The two-link coefficient, its Ward identities, and the curvature kernel belong to the pure gauge and ghost determinant at one loop. [Measured coefficient](finite_hessian_recovery.md) · [Source metric and adjoint calculation](OctoberSU2Slope.lean) · [Independent scope review](hessian_ward_review.md)
+The strengthened theorem gives the joint width $c/L$ and the curvature weight $c/(65536L)$, with one $c>0$ before $L$. The polynomial price and the equal-period limit are derived in the [scale-dependent estimate](uniform_hessian_locality.md). The two-link coefficient, its Ward identities, and the curvature kernel belong to the pure gauge and ghost determinant at one loop. [Measured coefficient](finite_hessian_recovery.md) · [Source metric and adjoint calculation](OctoberSU2Slope.lean) · [Independent scope review](hessian_ward_review.md)

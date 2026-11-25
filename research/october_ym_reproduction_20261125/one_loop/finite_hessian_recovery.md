@@ -84,7 +84,7 @@ $$
  \left|\frac{\widehat\alpha_{n(L)}}{\log L}+\frac{11}{3\pi^2}\right|
  \le \frac{D+1}{\log L}.
 $$
-The same inequality holds with $\widehat\alpha_{n(L)}$ replaced by $\operatorname{Re}(A_1-A_0)/h^2$ at the chosen period. Thus along any unbounded sequence of such block sides with the fixed outer parameters, the finite Hessians recover $-11/(3\pi^2)$ in the limit. The choice of $n(L)$ is made after the strip and cap at $L$ are supplied. This proof gives no fixed aspect ratio for $n(L)/L$. Lean checks the residue identity, the physical opposite-frequency symmetry, the Taylor normalization, the two-value inner limit, and the diagonal limit with the source constant $-G.\mathrm{slopeConstant}$. The explicit error bounds for both estimators and the full-transform moment expansion are analytic deductions. [Source pole coefficient and normalization](README.md)
+The same inequality holds with $\widehat\alpha_{n(L)}$ replaced by $\operatorname{Re}(A_1-A_0)/h^2$ at the chosen period. Thus along any unbounded sequence of such block sides with the fixed outer parameters, the finite Hessians recover $-11/(3\pi^2)$ in the limit. The choice of $n(L)$ is made after the strip and cap at $L$ are supplied. The strip argument here chooses the period from the two supplied constants. The local momentum estimate below the Wilson starting-action discussion also covers $n=L$. Lean checks the residue identity, the physical opposite-frequency symmetry, the Taylor normalization, the two-value inner limit, and the diagonal limit with the source constant $-G.\mathrm{slopeConstant}$. The explicit error bounds for both estimators and the full-transform moment expansion are analytic deductions. [Source pole coefficient and normalization](README.md)
 
 In particular, for the two-sample error at most one, the actual finite Hessians obey
 $$
@@ -105,4 +105,4 @@ $$
  \frac{\operatorname{Re}(A_1(L_i,n_i,b_i)-A_0(L_i,n_i,b_i))}
  {(2\pi/n_i)^2\log L_i}=-G.\mathrm{slopeConstant}.
 $$
-Here $A_j(L,n,b)$ is the normalized physical Hessian defined above at block side $L$, period $n$ and color $b$. In the proof $N(L)$ makes the two-value error at most one for all $n\ge N(L)$. The uniform source bound then leaves $(1+D)/\log L_i$, which tends to zero. No rate of growth for $N(L)$ relative to $L$ is supplied. [Four Lean theorems](OctoberHessianLimit.lean) · [Independent scope review](hessian_limit_review.md)
+Here $A_j(L,n,b)$ is the normalized physical Hessian defined above at block side $L$, period $n$ and color $b$. In the proof $N(L)$ makes the two-value error at most one for all $n\ge N(L)$. The uniform source bound then leaves $(1+D)/\log L_i$, which tends to zero. The subsequent local loop-momentum estimate gives a uniform coefficient error $C(L/n)^2$ for $n\ge\max(2,L)$ on the Wilson starting record. [Equal-side estimate](uniform_hessian_locality.md) [Four Lean theorems](OctoberHessianLimit.lean) · [Independent scope review](hessian_limit_review.md)

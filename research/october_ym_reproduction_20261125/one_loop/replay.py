@@ -22,7 +22,12 @@ TARGETS = {"pure_shell", "shell_error", "double_shell_error", "pure_records",
            "mixed_hessian_response", "averaged_hessian_unique", "physical_response_unique",
            "invisible_internal_difference", "invisible_difference_value",
            "physical_response_symmetries", "curvature_of_response", "physical_curvature_supplier",
-           "su2_wilson_curvature_response"}
+           "su2_wilson_curvature_response", "unfolded_invertibility", "physical_fine_strip",
+           "common_bare_hessian_supplier", "common_hessian_supplier_on_strip", "curvature_of_response_at_width",
+           "su2_wilson_curvature_response_on_strip", "alias_inverse_price", "unfolded_inverse_price",
+           "bothleg_width", "veins_width", "bare_vertices_at_zero", "opposite_regulator_weights",
+           "figure_endpoint_bound", "radial_weight_bounds", "centered_lattice_weight_bounds",
+           "torus_weight_lipschitz", "torus_weight_comparable"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -120,7 +125,9 @@ def main():
         write_lie_source(source, lie)
         run([binary/"lean", "-j1", "--root="+str(tmp), "-o", objects/"OctoberSU2Lie.olean",
              lie], source, env)
-        project_units = ("OctoberShell", "OctoberPhysicalShell", "OctoberHessianGrid",
+        project_units = ("OctoberShell", "OctoberPhysicalShell", "OctoberFineStrip",
+                         "OctoberInversePrice", "OctoberContourBounds", "OctoberCurvatureWidth",
+                         "OctoberRadialWeights", "OctoberTorusWeight", "OctoberHessianGrid",
                          "OctoberHessianLimit", "OctoberSU2Slope", "OctoberHessianResponse",
                          "OctoberHessianWard")
         review = ""
@@ -144,7 +151,7 @@ def main():
                 "project_sources": {stem: digest(packet/(stem+".lean")) for stem in project_units},
                 "axioms": {name: axioms.split(", ") for name, axioms in matches},
                 "wilson_spin_check": trace, "finite_hessian_grid_check": grid,
-                "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and seven project modules freshly compiled; other imports cached."}
+                "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and thirteen project modules freshly compiled; other imports cached."}
 
 
 if __name__ == "__main__":

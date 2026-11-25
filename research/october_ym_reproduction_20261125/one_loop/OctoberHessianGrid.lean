@@ -1,5 +1,4 @@
-import YM.Next.STATIONARY.OneLoop.MomentumIntegral
-import YM.Next.STATIONARY.Level.Recurse
+import OctoberFineStrip
 
 set_option autoImplicit false
 noncomputable section
@@ -204,16 +203,19 @@ open scoped ContDiff InnerProductSpace ComplexConjugate
 (LICENSE-October.txt), FullPlanned.lean, theorem pouring. This version returns
 the common joint symbol and its exact physical Hessians prior to period limits.
 The remainder is chosen before the block side and the period sequence. -/
-theorem common_hessian_supplier (G : Gauge) (simple : G.Simple)
+theorem common_bare_hessian_supplier (G : Gauge) (simple : G.Simple)
     (σ ε C Z τ A : ℝ) (hs : 0 < σ) (he : 0 < ε) (hC : 0 ≤ C)
     (hZ : 0 ≤ Z) (hτ : 0 < τ) (hA : 0 ≤ A) :
-    ∃ D : ℝ, 0 ≤ D ∧ ∀ (L : Side) (m : ℕ → Side),
+    ∃ (c D w M E : ℝ) (H : Jar G), 0 < c ∧ 0 ≤ D ∧ 0 < w ∧ H.fees w E ∧ H.grey ∧
+      ∀ (m : ℕ → Side),
       Tendsto (fun j => (m j).val) atTop atTop →
       ∀ (B : Bed) (p : Clip) (R : PathData G) (Λ : ℝ), R.Bounds p τ A Λ →
       Attached B R → B.metric.strip σ C → p.direct ≤ Z →
       (∀ n, Floor B p n ε C) → (∀ j, Bid.Sworn B (m j) G) →
-      ∃ (F : Award G) (z K : ℝ), 0 < z ∧ 0 ≤ K ∧
-        (∀ i j, Firm z K (starTrack (F i j))) ∧
+      ∃ T : Jar G, T.fees w M ∧ T.soft 3 ∧ ∀ L : Side,
+        let F := amena (inch L) G (T.combine H).cast
+        ∃ K : ℝ, 0 ≤ K ∧
+        (∀ i j, Firm (inch L*c) K (starTrack (F i j))) ∧
         (∀ j, Awards F (PoleTest p R (inch L) (n:=m j))) ∧
         ∀ i, |alphaPay i (profitable F) + G.slopeConstant * Real.log L.val| ≤ D := by
   obtain ⟨k,E,hk,_,H,hH,hL⟩ := vintageWilson G
@@ -222,16 +224,22 @@ theorem common_hessian_supplier (G : Gauge) (simple : G.Simple)
   have hw : 0 < w := lt_min hk hv
   have fees : H.fees w E := hH.less hw (min_le_left ..) le_rfl
   obtain ⟨a,b,ha,hb,pole⟩ := astronomy fees hL he hw simple C M
-  refine ⟨cartWeight * costZone a b, mul_nonneg cart_weight_pos.le ?_, ?_⟩
+  let d := min σ (min w (1/128))
+  have hd : 0 < d := lt_min hs (lt_min hw (by norm_num))
+  have hds : d ≤ 1/128 := (min_le_right ..).trans (min_le_right ..)
+  obtain ⟨c,hc,_,fine⟩ := physical_fine_strip G d C ε hd hds hC he
+  refine ⟨c,cartWeight * costZone a b,w,M,E,H,hc,mul_nonneg cart_weight_pos.le ?_,hw,fees,hL,?_⟩
   · unfold costZone
     positivity
-  intro L m hm B p R Λ bounds attached metric direct floor sworn
+  intro m hm B p R Λ bounds attached metric direct floor sworn
   obtain ⟨T,hT,soft,book⟩ := Y m hm B p R Λ bounds attached metric direct floor sworn
+  have paid := hT.less hw (min_le_right ..) le_rfl
+  refine ⟨T,paid,soft,?_⟩
+  intro L
   let X := (T.combine H).cast
   let y := inch L
   have hy : 0 < y := inch_pos L
   have hy1 : y ≤ 1 := inch_le _
-  have paid := hT.less hw (min_le_right ..) le_rfl
   have combined : (T.combine H).fees w (M+E) := paid.pay fees
   have ticket j : Ticket X (fineFlare p R (m:=m j)) := by
     have actual := (strain p R bounds (m:=m j)).analytic
@@ -249,12 +257,60 @@ theorem common_hessian_supplier (G : Gauge) (simple : G.Simple)
     upper.trans (min_le_right ..), hk', massifTabs play hm ticket bounds (floor 1)
       (fun j => floor (m j)) attached sworn strip hy hy1 (upper.trans (min_le_right ..)) hk',
     floor, he⟩
-  obtain ⟨z,K,hz,hK,joint⟩ := house.done
-  refine ⟨amena y G X,z,K,hz,hK,joint,records,?_⟩
+  have yd : y*d ≤ d := mul_le_of_le_one_left hd.le hy1
+  have fits : y*d ≤ k' := le_min (yd.trans (min_le_left ..)) (le_min
+    (yd.trans ((min_le_right ..).trans (min_le_left ..)))
+    (mul_le_mul_of_nonneg_left hds hy.le))
+  obtain ⟨K,hK,joint⟩ := fine L B p C k' X house fits
+  refine ⟨K,hK,joint,records,?_⟩
   intro i
   obtain ⟨global,shell⟩ := pole (show Orion H w C ε M from ⟨k',y,i,B,p,T,house,paid,soft⟩)
   simpa only [y, inch, inv_inv] using
     (absoluteGeode i joint ha hb hy hy1 global shell)
+
+#print axioms common_bare_hessian_supplier
+
+/-- Retain the strip coefficient on the same physical symbol at each side. -/
+theorem common_hessian_supplier_on_strip (G : Gauge) (simple : G.Simple)
+    (σ ε C Z τ A : ℝ) (hs : 0 < σ) (he : 0 < ε) (hC : 0 ≤ C)
+    (hZ : 0 ≤ Z) (hτ : 0 < τ) (hA : 0 ≤ A) :
+    ∃ c D : ℝ, 0 < c ∧ 0 ≤ D ∧ ∀ (L : Side) (m : ℕ → Side),
+      Tendsto (fun j => (m j).val) atTop atTop →
+      ∀ (B : Bed) (p : Clip) (R : PathData G) (Λ : ℝ), R.Bounds p τ A Λ →
+      Attached B R → B.metric.strip σ C → p.direct ≤ Z →
+      (∀ n, Floor B p n ε C) → (∀ j, Bid.Sworn B (m j) G) →
+      ∃ (F : Award G) (K : ℝ), 0 ≤ K ∧
+        (∀ i j, Firm (inch L*c) K (starTrack (F i j))) ∧
+        (∀ j, Awards F (PoleTest p R (inch L) (n:=m j))) ∧
+        ∀ i, |alphaPay i (profitable F) + G.slopeConstant * Real.log L.val| ≤ D := by
+  obtain ⟨c,D,w,M,E,H,hc,hD,_,_,_,rows⟩ := common_bare_hessian_supplier G simple
+    σ ε C Z τ A hs he hC hZ hτ hA
+  refine ⟨c,D,hc,hD,?_⟩
+  intro L m hm B p R Λ bounds attached metric direct floor sworn
+  obtain ⟨T,_,_,allSides⟩ := rows m hm B p R Λ bounds attached metric direct floor sworn
+  obtain ⟨K,hK,joint,records,logBound⟩ := allSides L
+  exact ⟨amena (inch L) G (T.combine H).cast,K,hK,joint,records,logBound⟩
+
+#print axioms common_hessian_supplier_on_strip
+
+/-- Existential-width interface used by the finite-period limit theorems. -/
+theorem common_hessian_supplier (G : Gauge) (simple : G.Simple)
+    (σ ε C Z τ A : ℝ) (hs : 0 < σ) (he : 0 < ε) (hC : 0 ≤ C)
+    (hZ : 0 ≤ Z) (hτ : 0 < τ) (hA : 0 ≤ A) :
+    ∃ D : ℝ, 0 ≤ D ∧ ∀ (L : Side) (m : ℕ → Side),
+      Tendsto (fun j => (m j).val) atTop atTop →
+      ∀ (B : Bed) (p : Clip) (R : PathData G) (Λ : ℝ), R.Bounds p τ A Λ →
+      Attached B R → B.metric.strip σ C → p.direct ≤ Z →
+      (∀ n, Floor B p n ε C) → (∀ j, Bid.Sworn B (m j) G) →
+      ∃ (F : Award G) (z K : ℝ), 0 < z ∧ 0 ≤ K ∧
+        (∀ i j, Firm z K (starTrack (F i j))) ∧
+        (∀ j, Awards F (PoleTest p R (inch L) (n:=m j))) ∧
+        ∀ i, |alphaPay i (profitable F) + G.slopeConstant * Real.log L.val| ≤ D := by
+  obtain ⟨c,D,hc,hD,rows⟩ := common_hessian_supplier_on_strip G simple σ ε C Z τ A hs he hC hZ hτ hA
+  refine ⟨D,hD,?_⟩
+  intro L m hm B p R Λ bounds attached metric direct floor sworn
+  obtain ⟨F,K,hK,joint,records,logBound⟩ := rows L m hm B p R Λ bounds attached metric direct floor sworn
+  exact ⟨F,inch L*c,K,mul_pos (inch_pos L) hc,hK,joint,records,logBound⟩
 
 #print axioms common_hessian_supplier
 end YM.OctoberShell
