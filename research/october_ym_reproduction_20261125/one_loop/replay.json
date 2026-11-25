@@ -99,6 +99,9 @@
     "OctoberCurvatureWidth": "002a1d8d511bada6b34cb269ef7686163eef0bc87258920a0f8e2bb9461ee4b9",
     "OctoberRadialWeights": "45c6e843a78d1bc99c7d65ff1823b81d8e8afac6fda546bd64cf648ebd83896a",
     "OctoberTorusWeight": "30c7673df0d947fa96fadc67d00d9b1e40d6d685b74ec43916635bd0ffc3ed64",
+    "OctoberCenteredTabs": "bf2dbaafe1b65fb96a980314fa8805d7fe22c7f4ee620b8138027baa61fb22f2",
+    "OctoberFilmRegular": "ba4797fd919f6ed9c6cea3779093cad098831e998626f9d52bede68a6bb51274",
+    "OctoberMarkedRegulator": "4e703fb6d5819c45491c186219a1db08aaf378639b197faf989d166c4c22a5b4",
     "OctoberHessianGrid": "c4ae62b6dbd3d68d7aff0ed7ebc69412db5bf8e4808395a163c452e0a523ce14",
     "OctoberHessianLimit": "33ccffad3b3517c5809b9c4b3891c9bf0cd5f1ada9c0bb468aadce4ed0bcf6f6",
     "OctoberSU2Slope": "0baf21fdca324b285ff6bf6b05c5a5af7e548ac2fe0448064212fc6a7e067465",
@@ -217,6 +220,71 @@
       "Quot.sound"
     ],
     "torus_weight_comparable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "real_center_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centered_regulator_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centered_gauge_ghost_inverses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_inverse_germs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_propagator_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_joint_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "marked_ninth_regulator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bare_ghost_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "routed_regulator_prices": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ghost_tab_at_regular_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_on_centered_balls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_polydisc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "physical_ghost_figure_derivatives": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -364,5 +432,5 @@
   },
   "wilson_spin_check": "PASS: 16 Clifford relations, full Wilson spin trace, transverse Taylor coefficient, pointwise cancellation, three shell coefficients and five exact radial costs.",
   "finite_hessian_grid_check": "Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.\nExact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.\nExact four-dimensional DFT passed for all external residues at n=1..4, with internal windings.",
-  "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and thirteen project modules freshly compiled; other imports cached."
+  "scope": "Seven unchanged October one-loop modules, an isolated SU(2) Lie algebra projection and sixteen project modules freshly compiled; other imports cached."
 }

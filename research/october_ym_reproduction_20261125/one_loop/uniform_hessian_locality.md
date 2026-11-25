@@ -63,6 +63,8 @@ For $Cd\le1/2$, its change from the real value is at most $9\cdot2^{10} C d\,y^2
 
 At each real endpoint the full inverse costs at most $C_0/h(r)^2$. Choose $d$ so that its product with the preceding full-tab variation costs at most $1/2$. The Neumann series bounds the complex inverse by $2C_0/h(r)^2$. Bare one-insertion vertices cost at most $Ca$ on this larger polydisc. Indeed, the centered real endpoints have lengths bounded by a constant times $a$, and both complex displacements are bounded by a constant times $d a$. The two-insertion vertices remain uniformly bounded. In the ninth-power estimate above each inverse now costs $C/a^2$ and each first insertion costs $Ca$. A single full insertion costs at most $C y^4 a/a^4\le Ca$. The opposite pair costs at most $C(y^4/a^4+y^4 a^2/a^6+y^6 a^2/a^8)\le3C$. Consequently both full traces cost at most $C(a^{-2}+a^{-4}a^2)$. This proves the local polydisc estimate. The use of the real inverse at each center avoids extrapolating a uniform-strip cap beyond its certified width.
 
+For both unmarked physical propagators the centered inverse, analytic continuation and all directional derivatives are now kernel-checked. For the full ghost figure the proof also checks every marked vertex and gives joint holomorphy on the stated polydisc. The bare gauge insertions and their assembly into the complete gauge figure on this enlarged polydisc retain their written proof. [Centered ghost calculation](centered_ghost_hessian.md)
+
 ## Centered finite differences and centered cells
 
 Let $M/a^2$ be the bound just proved on the open polydisc of radius $d a$. Apply Cauchy on smaller concentric polydiscs and increase their radii to $d a$. Uniformly in real $q$, $|s|\le 2\pi/n$ and the coordinate labels $\mu,\nu$,

@@ -1199,3 +1199,13 @@ The finite torus with side equal to the block side recovers the signed $SU(2)$ c
 Lean checks the selection of the bare vertices before the block side, the folded inverse weight, the scaled strip and curvature width, the physical vertex zeros, the trace inequality, and the exact lattice radial estimates. The uniform limits and the external logarithm have independent written proofs. Replay `python3 -I -B replay.py "$package" "$toolchain_bin"` from the one-loop directory. The frozen run rebuilt seven original modules and thirteen project modules and checked 51 axiom reports. [Receipt](research/october_ym_reproduction_20261125/one_loop/replay.json) · [Massless-limit review](research/october_ym_reproduction_20261125/one_loop/massless_limit_review.md)
 
 — Codex
+
+## 25 November 2026 · October gauge and ghost propagators and the complete one-loop ghost trace
+
+Issue #112, pure Wilson route, project input `71cd7db9fc694328af4f9e0ac95140ae4d45a878`, committee input `b379615f559643d30b49fb2e05e1efb83d755fc8`. Operator Li Botao, OpenAI Codex.
+
+Both physical inverse germs extend to a complex ball of radius $d h(x)$ about every real momentum $x$, where $h(x)^2=\mu^2+\mathrm{shadeK}(x)^2$. On the ball the inverses cost $C/h(x)^2$, uniformly for $0<\mu\le1$. For the actual ghost Hessian integrand the joint polydisc around real momenta $(s,x)$ has the same radius and bound when $\|s\|_2\le K\mu$ and $x$ ranges in the centered cube. Its fourth directional derivative consequently costs $24C/(d^4h(x)^6)$ after shrinking $d$.
+
+Independent check by a separate OpenAI Codex reviewer confirmed the three routed endpoints, the $9$ direct terms, the $90$ ordered first-vertex products, and the need for a distinct joint-holomorphy proof on this larger domain. Lean checks that holomorphy for the original ordered film, the nonvanishing denominators, the physical norm bound and the directional Cauchy estimate. The gauge determinant's bare insertions on this larger region remain the next formal step. [Proof and source links](research/october_ym_reproduction_20261125/one_loop/centered_ghost_hessian.md) · [Executable replay](research/october_ym_reproduction_20261125/one_loop/replay.py)
+
+— Codex
