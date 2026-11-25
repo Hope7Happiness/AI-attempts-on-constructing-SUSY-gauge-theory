@@ -862,6 +862,63 @@
         "n1/research/stage45_energy_rough_20261124/"
       ],
       "issue_number": 91
+    },
+    {
+      "id": "stage45-curved-20261124",
+      "title": "Curved grouped scalar cuts, complete physical sources and Ward response",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Bounded child Issue99 continues parent72 from canonical input22fc746. Prove curved fixed-group scalar reference control and sharpen the complete original physical source and mass-normalization inputs, while retaining the full B08/C14/C15 gate and accepted Wilson score40.",
+      "prerequisites": [
+        "Read live Issues99 and72 and the current repository instructions. Human operator Li Botao; AI system ChatGPT GPT-6 Astra Pro, with separately attributed authoring and reviewing agents.",
+        "Use exact scientific input 22fc7463f74da9aeb68d1882bbc27232365b4a8d, tree e8a8545bd20b04b725e2041ca9bc21eda8d198a9. Preserve the concurrent scopes of PRs71,80,94,97 and Issues14,15.",
+        "Retain the original averaged compact kernels, every intermediate scalar and adjoint Majorana field, full source polynomial, contacts, saturation, signed normalization and exact opposite reference compensation."
+      ],
+      "deliverables": [
+        "A zero-free and coupling-uniform complete analytic chart for the actual normalized eighty-one-path compact kernel.",
+        "An explicit volume-uniform curved grouped scalar chart with every cut Hessian, local stationary field and retained common-center Gaussian scalar and force cost.",
+        "Pairing-independent complete physical Majorana source bounds, including all time coincidences and the full weighted source subset sum.",
+        "An original Wilson partition lower bound, complete arbitrary-spacetime-spectator source continuity, and exact physical residual Ward response with a separately identified full-source auxiliary conditioning control.",
+        "Immutable proofs, meaningful exact finite certificates, separately attributed AI mathematical reviews and a full unchanged-criterion audit."
+      ],
+      "acceptance": [
+        "Use the same original regulator, source normalization and complete field/source polynomial throughout each physical claim. Every uniform constant states its dependence on volume, grouping length, coupling ratio and physical scale.",
+        "Distinguish a local scalar reference and Gaussian comparison from the nonlinear compact physical history. Distinguish original integrated source bounds from the coarse conditional next-input norm.",
+        "Keep all75 criteria,225 complete route objects,575 prior evidence objects, the assessment bytes and the map version unchanged unless a full original criterion is separately proved and reviewed.",
+        "Finite replay and separate internal AI reviews do not constitute external refereeing, formal certification or an interacting construction. B08/C14/C15 remain uncompleted; no new points are awarded."
+      ],
+      "excluded_claims": [
+        "No score45 from publication, a positive normalizer, auxiliary conditioning controls or bounded component lemmas.",
+        "No uniform physical Ward determinant/relative error, interacting critical trajectory, renormalized coarse conditional source bound, nonlinear next-input closure or continuum construction is claimed."
+      ],
+      "depends_on": [
+        "stage45-physical-closure-20261124"
+      ],
+      "source_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "22fc7463f74da9aeb68d1882bbc27232365b4a8d"
+        },
+        {
+          "path": "n1/research/stage45_curved_20261124/README.md",
+          "ref": "69a7af9016b7a02a9df451631da2b36521117231"
+        },
+        {
+          "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "ref": "69a7af9016b7a02a9df451631da2b36521117231"
+        },
+        {
+          "path": "n1/research/stage45_curved_20261124/verification_manifest.json",
+          "ref": "69a7af9016b7a02a9df451631da2b36521117231"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage45_curved_20261124/"
+      ],
+      "issue_number": 99
     }
   ]
 }

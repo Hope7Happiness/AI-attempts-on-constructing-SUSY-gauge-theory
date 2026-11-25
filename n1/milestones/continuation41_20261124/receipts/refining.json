@@ -1,0 +1,147 @@
+{
+  "packet": "refining_original_ward",
+  "branch": "work/14-canonical-source-metric",
+  "pr": 80,
+  "parent": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+  "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+  "tree": "dceee854cd06710520ad5126b12b856ea1d0979d",
+  "files": [
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md",
+      "sha": "4d1211f32a351792e901dd6322733476d2a782ba"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py",
+      "sha": "d244fb7d1bb45e634053ae45aaf57ee6595fc627"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/all_compact_cell_gap.md",
+      "sha": "ff291e441416672ec4dea1d42301fc8ae18b6c9c"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/certify_separated_ward.py",
+      "sha": "6f140f1f354fbf6f95a3246b25a28bac8cf685f0"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/current_ward.md",
+      "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/original_b08.md",
+      "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/pr81_ward_root.md",
+      "sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/pr93_mass_sources.md",
+      "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/regular_ward_coefficient_refinement.md",
+      "sha": "de8947ea028a7535fd2483bd26c30dd5505c4a13"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/separated_point_split_ward_mass.md",
+      "sha": "9e33d79897832395e6b10bca4ea80ae714ef62f8"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/separated_ward_refinement.md",
+      "sha": "d1e731560dc229c9a76949717a23e679876dd00a"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/signed_reference_kernel_normalization.md",
+      "sha": "51d819307e97743252ba08b46ed212fafa3d45fe"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/simultaneous_free_hierarchy.md",
+      "sha": "616e557c96a716cde26fd09e705671b77601e3f1"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/simultaneous_signed_ward.md",
+      "sha": "d95577c0388ff770cb75d2c8694b1193a5a62b20"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/spatial_kernel_sources.md",
+      "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/thermal_curvature_covariance.md",
+      "sha": "78660ef0b2ac44ae17358003af91832cd066a2a1"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/verify_ward_time_sums.py",
+      "sha": "951195d609b8e26258fd6f3e5616cbcf0c361dad"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/ward_residual_and_conditioning.md",
+      "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/ward_scaling_series.py",
+      "sha": "5773790550f5a8bdde941d0285ffa99672f0f152"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/wilson_mass_normalization.md",
+      "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json",
+      "sha": "01f6924f5c5c3601e9a38019b5efda7b45d9966e"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json",
+      "sha": "61c66e8e111f4bc5bbc25730fd0278dc513036a4"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json",
+      "sha": "79caf9354a52cf0470bb167093a8d0ca45b7e21a"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json",
+      "sha": "3e7040ef47a7fbed710d9dbbffb42f99304cc140"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md",
+      "sha": "81d58761c4040b5eb3b83fe41916cf15d2def01c"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md",
+      "sha": "cc855ee5191e1f578d0ce9663eca1086461b225a"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json",
+      "sha": "5a5e0c0b888ecd0f67cd3ada3f0538e7debf25d4"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md",
+      "sha": "b8bfe9e1b732e60b145362065d1044b1f63c6c7c"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md",
+      "sha": "10ee25b5b1291687350b7f31ac753772e17fbfd6"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json",
+      "sha": "169da23b3eea2bfe37f9acdbbbfb234f52ce8b7a"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json",
+      "sha": "cfa939ac91f8f0a934eb028703cde8f2ce23cf34"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json",
+      "sha": "c52e873f0d6efc348914c20b18ed57dfcc4be0b5"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json",
+      "sha": "0b1a35fc29ebb305545ed9fe20a03241e9049833"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py",
+      "sha": "4403ce41e029f7de09a554a253ad6b6dd55e6c63"
+    }
+  ],
+  "score_change": 0
+}

@@ -1770,3 +1770,68 @@ chart, spatially rooted background coefficient bound, signed physical
 source hierarchy or actual compensated next-input membership. The
 concurrent PR #95 proof and all canonical evidence are preserved.
 All B08/C14/C15 criteria and scores remain unchanged at Wilson40/100.
+
+
+## 2026-11-24 — Curved grouped cuts, complete sources and physical mass response (Issue 99)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** root/kernel, curved_scalar, sources and mass agents.
+**Separate AI reviewers:** named in the packet; internal scope review, not human refereeing.
+**Task:** `stage45-curved-20261124`, child of Issue 72.
+**Input:** `22fc7463f74da9aeb68d1882bbc27232365b4a8d`.
+**Proof:** `69a7af9016b7a02a9df451631da2b36521117231`, [PR101](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/101).
+
+The new twenty-three-file packet proves a coupling-uniform complex chart for
+all eighty-one averaged paths and their exact normalized kernel; volume-uniform
+curved fixed-group scalar cut precision, local stationary maps and retained
+Gaussian force costs; complete physical source bounds independent of pairing;
+and the original Wilson inequality `Z_m >= (1+m)^(6V) Z_gauge > 0` for `m>-1`.
+The complete physical Ward mass derivative is reduced exactly to its residual
+correlator. PR75's Ward condition remains attributed to Claude Code,
+`claude-fable-5-2`. Its full-field auxiliary conditioning control is expressly
+separate from the Wilson model.
+
+All four exact finite verifiers passed at their declared scope. The 4,096
+original source coefficients, all contacts and saturation remain. The root
+agent's suggested full subset formula is reviewed by curved_scalar, not
+self-certified by root. The scalar author is not its own independent
+mathematical reviewer. All 738 inherited blobs are unchanged in the proof
+commit. The manifest pins the new proofs, programs, certificates and reviews.
+
+The full criterion audit keeps B08 open, C14 partial and C15 open. The relative
+physical Ward determinant/error, actual coarse conditional physical-source
+integrability and complete interacting output-to-input inclusion remain open.
+The rescaled scalar coefficient bound does not remove the physical inverse
+squared coupling. The arbitrary-spectator mass bound retains its exponential
+volume factor. No proof of45 or continuum construction is claimed.
+
+This integration appends evidence without changing any of the75 criteria,
+225 route records or575 prior evidence objects. Scores remain25/26/40.
+The next work must combine the same complete physical history and its signed
+normalization, and establish the admitted interacting critical mass interval.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
+
+
+## 2026-11-24 — Goal41: complete mass derivatives, cubic defect, and original Ward certificates (Issue14)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Task:** existing `C14-wilson`, own PR80 / `work/14-canonical-source-metric`.
+**Canonical input:** `510b290145227725715cff8cd36b0842652beb48`.
+**User target:** Wilson 41/100; verified score remains 40/100.
+
+The first separately reviewed packet, at `5336dd435de372115b568527d1f0ebf379cc97de`, controls the complete original signed source numerator on complex mass circles, including every exceptional gauge configuration and mass-pair contact. The physical thermal partition is zero-free for `|z| <= (1+m)/(48V)`, with inverse ratio at most `7/6`. The optimized fixed-order derivative multiplier is `(7r!/6)[6eV beta/(rc)]^r` under its displayed conditions. Every fixed derivative of the complete polynomially normalized separated Ward columns vanishes faster than every inverse power on each fixed strict-subpole interval. This remains an absolute theorem below the propagating endpoint. Author: `quartic_reference_review`; distinct AI reviewer: `milestone_route_audit`.
+
+The second packet, at `a39f8f3a430954a93ed774aadcbff27b9792d7e8`, explicitly retains the original linear and cubic Wilson defect and all local mass marks. Its complete-minor derivative inequality is the falling factorial `(6V-k)!/(6V-k-r)!` times `(m+8)^(6V-k-r)` and the full row-norm product, for `m>-1`. The original traced residual budgets per spatial sink are 9216,288,576 and 4032*g^2. All 15,552 Majorana coordinates and 7,776 mass pairs remain in the N6 coefficient program. Distinct replay retains 72 complete-source derivative identities and 559,848 contact zeros; a second complete noncommuting background checks 13,824 differentiated entries,24 fundamental gauge-force components and all four linear/cubic spinors across the thermal seam. Author: `/root`; distinct AI reviewer: `milestone_route_audit`.
+
+The third packet, at `0026f50474b004681839f3a75f8305cb3d27def9`, executes the original PR75 full electric-and-magnetic probe, local centered currents and `t=N/3`. It certifies limiting roots `-813 < N^4m_* < -809` at N48 and `-781 < N^4m_* < -777` at N96. Both brackets lie in the imported mass window. An independent error at most `1/(100N^8)` in each normalized coefficient and its first mass derivative preserves the root and response greater than one-half. The pinned compact C1 convergence supplies actual sufficiently-small-positive-coupling roots at each fixed period, with no numerical coupling threshold. The N24 result remains a displayed-formula certificate outside the imported mass window. All four replays regenerate their complete certificates, including 1,080 Clifford words and 36 rational coefficient/derivative results. Author: `quartic_full_space_review`; reviewer: `quartic_reference_review`.
+
+A new quantitative obstruction, separately authored by `quartic_reference_review` and reviewed by `/root`, shows that this shallow-window coefficient comparison fails on `g_N^2=K0/log N`. For bounded `N^4|m|`, the full limiting normalized c2 column is at least `3/(4N^4)`, while the actual signed column is eventually at most `3/(8N^4)` in modulus. Their discrepancy is at least `3/(8N^4)`, exceeding the sufficient tolerance by exactly `(75/2)N^4`. All harmonic and nonconstant temporal electric terms are retained. This does not disprove the correctly displaced physical critical trajectory; it identifies an invalid continuation hypothesis. The main reviewer excludes their own added lemma from their independent acceptance.
+
+The 67 scientific files contain33 new evidence records and their exact input archives. Reconciliation preserves all 693 earlier own records as an unchanged prefix and all 598 canonical records, adding the 23 canonical-only records before the 33 new entries:749 in total. All 75 frozen criteria and 225 entire route records are unchanged; the exact assessment remains `e28fe3f28260cc4fa3f0dbc7969bb96ac854e729`, scores 25/26/40. Mathematical reviews and ledger-preservation review are separately attributed; finite scripts and metadata checks are not external human or formal proof certification.
+
+Issue104 retains the separate physical relative-conditioning task and its branch/directory. Issue15/PR75 retains original condition authorship, Claude Code `claude-fable-5-2`, operated by Li Botao. The next missing result is a nonzero actual Ward determinant and a complete residual numerator bounded by `theta |delta|`, `theta<1`, around an admitted negatively displaced interacting mass interval, followed by the original endpoint/source/domain requirements. The new absolute bounds and fixed-period roots do not satisfy that full B08 gate. No score41 or continuum construction is claimed.
+
+The durable restart record is [CONTINUATION.md](n1/milestones/continuation41_20261124/CONTINUATION.md). It preserves exact science pins, scope reviews, the failed shallow-window inference and the next estimate across a conversation-length boundary.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.

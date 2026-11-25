@@ -1,0 +1,159 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "project_date": "2026-11-24 America/Los_Angeles",
+  "branch": "work/14-canonical-source-metric",
+  "own_parent": "0026f50474b004681839f3a75f8305cb3d27def9",
+  "own_tree": "dceee854cd06710520ad5126b12b856ea1d0979d",
+  "additional_parent": "510b290145227725715cff8cd36b0842652beb48",
+  "canonical_tree": "9d97f9168ab792f576f2e443339454315cbdbb07",
+  "common_input": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "canonical_nonconflicting_changes": [
+    {
+      "path": "COORDINATION.md",
+      "sha": "7ec1ed775de6c5c1891733a5a1572f67a6ba04e0"
+    },
+    {
+      "path": "coordination/project.json",
+      "sha": "b16c7b8e0e09c9bdaf5d67bf713b1a05777e505b"
+    },
+    {
+      "path": "coordination/reviews/stage45-curved-publication-20261124.md",
+      "sha": "2115ab6302603eedbe7b8b9280294fee72341502"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "sha": "89e8b425fb26fef1153756a82990b79e5abbdfe6"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/README.md",
+      "sha": "502173ff724037bb7157680a0bd35f99e122516f"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "sha": "ace12a8bb1de19e27f27c08d763688c3a75c1466"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "sha": "7fd1837f7fd929703f69c34b6886e409e936010b"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "sha": "590d54284ba320bf65ed18bbb604e863e0572535"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "sha": "c85cd7a17e086870da6760337818758b11d96188"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "sha": "80f7863ab4bd8a96fc9cc7a17819658ae48578e3"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "sha": "a933c980b21454e7307bb77b15e382f1da1cc57a"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "sha": "7b242927335a8303ecb0c85c0b5588dac043d4a4"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "sha": "4da2d0d0daabeff4304f2b009c359b460dc66e9e"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "sha": "a3834b7500e87194f9ae61eeab020dbdf595839c"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "sha": "f19fbdaeff5205820ddbcee4b321abb6aa6e18f7"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "sha": "d3d578c1889dd253dfcfa36c9bf3e9a93fce911f"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "sha": "927372b029b14397c0fc64e4dd0459a019147ee6"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "sha": "ee99708bbd7467f059ab7a35875fb2836272fd80"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/verification_manifest.json",
+      "sha": "8831104399b4df36058d95ed1fdae26876a75308"
+    },
+    {
+      "path": "n1/research/stage45_curved_20261124/work_packet.md",
+      "sha": "4d37f4fb13ef1c79f8fb66be39d448df36badff0"
+    }
+  ],
+  "merged_paths": [
+    {
+      "path": "AGENT-DISCUSSION.md",
+      "sha": "a0f676584ef1358a0de5e4214d8399f2c419530f",
+      "bytes": 213235
+    },
+    {
+      "path": "n1/milestones/ledger.json",
+      "sha": "0f9ead12df1a9c2914e8057c5200fc7534fa32b2",
+      "bytes": 1367126
+    },
+    {
+      "path": "n1/milestones/README.md",
+      "sha": "4f5d6309399cacfbb0df4a514f9164b598e64673",
+      "bytes": 38917
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "sha": "d40adfa0bf51a884eae3e3a823f20077f6957d15",
+      "bytes": 807808
+    }
+  ],
+  "discussion_composition": "own_discussion + canonical_discussion[len(base_discussion):] + discussion_append",
+  "input_discussion_blobs": {
+    "base": "97c9badd75cb1835a4dba716af1cbf8fb22731e7",
+    "own": "031af6758f622ecd11a6b2de5e18fcc1b843cc77",
+    "canonical": "286809066e2daf8386f2c2813b4c005edc375e93"
+  },
+  "prior_own_blobs": 904,
+  "canonical_blobs": 762,
+  "composed_core_blob_count": 928,
+  "canonical_nonmerged_paths_preserved": 758,
+  "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+  "coordination_blob": "7ec1ed775de6c5c1891733a5a1572f67a6ba04e0",
+  "new_audit_files_prefix": "n1/milestones/continuation41_20261124/",
+  "audit_append_scope": "New audit, exact input archives and restart files only. They do not replace any existing scientific path.",
+  "score_change": 0,
+  "remote_branch_mutations_performed_by_plan": false
+}

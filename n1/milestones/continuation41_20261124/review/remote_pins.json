@@ -1,0 +1,257 @@
+{
+  "retrieved_at_utc": "2026-11-25 08:43:28 UTC",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "file_receipts": [
+    {
+      "label": "base575",
+      "ref": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "path": "n1/milestones/ledger.json",
+      "file": "ledger.json",
+      "sha": "fb699eba7cd7d666fb4fd6b575b505843ac87d52",
+      "encoding": "utf-8",
+      "content_length": 0
+    },
+    {
+      "label": "base575",
+      "ref": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "path": "n1/milestones/manage.py",
+      "file": "manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "encoding": "utf-8",
+      "content_length": 23065
+    },
+    {
+      "label": "base575",
+      "ref": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "path": "n1/milestones/assessment.json",
+      "file": "assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "encoding": "utf-8",
+      "content_length": 2408
+    },
+    {
+      "label": "own693",
+      "ref": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+      "path": "n1/milestones/ledger.json",
+      "file": "ledger.json",
+      "sha": "cccaf8478f4964dc914879ff6bed8f3a2a506885",
+      "encoding": "utf-8",
+      "content_length": 0
+    },
+    {
+      "label": "own693",
+      "ref": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+      "path": "n1/milestones/manage.py",
+      "file": "manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "encoding": "utf-8",
+      "content_length": 23065
+    },
+    {
+      "label": "own693",
+      "ref": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+      "path": "n1/milestones/assessment.json",
+      "file": "assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "encoding": "utf-8",
+      "content_length": 2408
+    },
+    {
+      "label": "canonical598",
+      "ref": "510b290145227725715cff8cd36b0842652beb48",
+      "path": "n1/milestones/ledger.json",
+      "file": "ledger.json",
+      "sha": "31fbb957081002731fb73ab039fc95714fb9db8d",
+      "encoding": "utf-8",
+      "content_length": 0
+    },
+    {
+      "label": "canonical598",
+      "ref": "510b290145227725715cff8cd36b0842652beb48",
+      "path": "n1/milestones/manage.py",
+      "file": "manage.py",
+      "sha": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+      "encoding": "utf-8",
+      "content_length": 23065
+    },
+    {
+      "label": "canonical598",
+      "ref": "510b290145227725715cff8cd36b0842652beb48",
+      "path": "n1/milestones/assessment.json",
+      "file": "assessment.json",
+      "sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "encoding": "utf-8",
+      "content_length": 2408
+    }
+  ],
+  "new_canonical_evidence_tree": {
+    "requested_commit": "69a7af9016b7a02a9df451631da2b36521117231",
+    "reported_tree_ref": "69a7af9016b7a02a9df451631da2b36521117231",
+    "truncated": false,
+    "selected_prefix": "n1/research/stage45_curved_20261124/",
+    "entries": [
+      {
+        "path": "n1/research/stage45_curved_20261124/README.md",
+        "sha": "502173ff724037bb7157680a0bd35f99e122516f",
+        "size": 7084,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+        "sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea",
+        "size": 14119,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+        "sha": "ace12a8bb1de19e27f27c08d763688c3a75c1466",
+        "size": 12094,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+        "sha": "7fd1837f7fd929703f69c34b6886e409e936010b",
+        "size": 2184,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/kernel/independent_review.md",
+        "sha": "590d54284ba320bf65ed18bbb604e863e0572535",
+        "size": 6408,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+        "sha": "c85cd7a17e086870da6760337818758b11d96188",
+        "size": 6720,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+        "sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf",
+        "size": 5356,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+        "sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd",
+        "size": 12018,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+        "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+        "size": 13359,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+        "sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da",
+        "size": 5466,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+        "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+        "size": 9511,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+        "sha": "80f7863ab4bd8a96fc9cc7a17819658ae48578e3",
+        "size": 23171,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+        "sha": "a933c980b21454e7307bb77b15e382f1da1cc57a",
+        "size": 12615,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/scalar/independent_review.md",
+        "sha": "7b242927335a8303ecb0c85c0b5588dac043d4a4",
+        "size": 8702,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+        "sha": "4da2d0d0daabeff4304f2b009c359b460dc66e9e",
+        "size": 3405,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+        "sha": "a3834b7500e87194f9ae61eeab020dbdf595839c",
+        "size": 12294,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+        "sha": "f19fbdaeff5205820ddbcee4b321abb6aa6e18f7",
+        "size": 3517,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/sources/independent_review.md",
+        "sha": "d3d578c1889dd253dfcfa36c9bf3e9a93fce911f",
+        "size": 4638,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+        "sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+        "size": 16567,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+        "sha": "927372b029b14397c0fc64e4dd0459a019147ee6",
+        "size": 2408,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+        "sha": "ee99708bbd7467f059ab7a35875fb2836272fd80",
+        "size": 13698,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/verification_manifest.json",
+        "sha": "8831104399b4df36058d95ed1fdae26876a75308",
+        "size": 10327,
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "n1/research/stage45_curved_20261124/work_packet.md",
+        "sha": "4d37f4fb13ef1c79f8fb66be39d448df36badff0",
+        "size": 2326,
+        "mode": "100644",
+        "type": "blob"
+      }
+    ]
+  },
+  "scope": "Read-only remote file and Git-tree metadata. Local input bytes must hash to these Git blobs. Final proposed ledger is not yet reviewed."
+}

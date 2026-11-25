@@ -5,13 +5,13 @@
   "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a",
-    "branch": "codex/n1-stage45-energy-rough-20261124",
-    "pull_request": 95,
+    "commit": "592b345aa281c4e8cc6907972244556c49e24174",
+    "branch": "codex/n1-stage45-curved-20261124",
+    "pull_request": 101,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "51eed26cea31f52bb42cce5756032b9149c377b2"
+    "proof_commit": "69a7af9016b7a02a9df451631da2b36521117231"
   },
   "routes": [
     {
@@ -166,6 +166,14 @@
       "head_sha": "84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Separately reviewed 22-file Issue 91 packet at 51eed26cea31f52bb42cce5756032b9149c377b2 and evidence-only ledger at 84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a. Complete grouped fermion histories, centered and fine-linear coefficient-energy components, actual fixed-group flat-terminal scalar precision, and Gaussian/terminal source bounds. All 75 criteria, 225 entire route records and 553 previous evidence records are preserved; no new milestone credit. This is the observed pre-coordination head."
+    },
+    {
+      "number": 101,
+      "title": "Prove curved grouped scalar control and sharpen complete Wilson source bounds",
+      "head_ref": "codex/n1-stage45-curved-20261124",
+      "head_sha": "592b345aa281c4e8cc6907972244556c49e24174",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed 23-file Issue 99 scientific packet at 69a7af9016b7a02a9df451631da2b36521117231, with append-only evidence and independent preservation review at 592b345aa281c4e8cc6907972244556c49e24174. Coupling-uniform actual kernel chart, curved grouped scalar cuts and retained force costs, complete physical source bounds, original Wilson normalization and residual Ward response. All 75 criteria, 225 route records and 575 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "canonical_snapshot": "510b290145227725715cff8cd36b0842652beb48",
+  "own_snapshot": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+  "packets": [
+    {
+      "key": "strict_subpole_mass_derivatives",
+      "ready": true,
+      "receipt": "receipts/massjet.json",
+      "prefix": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/",
+      "expected_eligible_count": 5,
+      "milestones": [
+        "B08",
+        "C14"
+      ],
+      "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+      "summary": "PR80 proves complete signed-source mass derivatives on each fixed strict-subpole interval, including complex-circle exceptional-field control and the original thermal denominator. Every source degree, mass contact and kernel stratum remains. The result does not reach the propagating endpoint or establish a critical trajectory.",
+      "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion.",
+      "note": "The reviewed PR80 complex-mass continuation retains all original mass-pair contacts and undivided exceptional source minors. Its optimized fixed-order derivative bound and strict-subpole vanishing statement supply absolute source information only. The physical critical mass and relative Ward response remain open."
+    },
+    {
+      "key": "complete_ward_residual",
+      "ready": true,
+      "receipt": "receipts/residual.json",
+      "prefix": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/",
+      "expected_eligible_count": 12,
+      "milestones": [
+        "B08",
+        "C14"
+      ],
+      "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+      "summary": "PR80 makes the actual cubic Wilson defect and all mass marks explicit, proves an all-order complete-minor mass derivative inequality and gives full physical residual budgets. Distinct exact tests retain all original fields and gauge-covariant thermal-seam behavior. The absolute bound retains its volume loss and earns no point.",
+      "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed.",
+      "note": "PR80 now supplies the complete original B0 coefficient-evaluation program and all 7,776 local mass pairs at N6, plus analytic all-order complete-minor derivatives and explicit absolute residual constants. Separate mathematical and full-background exact reviews preserve all contacts and singular strata. Exponential original-volume growth and the missing physical determinant/relative response prevent B08 or C14 completion."
+    },
+    {
+      "key": "refining_original_ward",
+      "ready": true,
+      "receipt": "receipts/refining.json",
+      "prefix": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/",
+      "expected_eligible_count": 16,
+      "milestones": [
+        "B08"
+      ],
+      "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+      "summary": "PR80 certifies the original full-probe compact limiting Ward roots at N48 and N96, preserves all electric, magnetic, harmonic and temporal-frequency terms, and gives an explicit sufficient coefficientwise C1 error. A separately reviewed physical-source comparison proves that this shallow-window error condition fails at the prescribed logarithmic running. These bounded results preserve the missing negatively displaced critical trajectory.",
+      "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion.",
+      "note": "The separately reviewed original Ward packet gives exact N48 and N96 limiting-root brackets, complete interval stability, and a full N12 rational/Clifford verification. The original compact C1 convergence supplies qualitative finite-period positive-coupling roots. Its new quantitative full-source lower bound and the actual signed estimate show a discrepancy of at least 3/(8N^4) from the shallow compact reference along logarithmic running, exceeding the sufficient error by (75/2)N^4. A correctly negatively displaced physical critical mass remains unconstructed; B08 remains open."
+    }
+  ]
+}

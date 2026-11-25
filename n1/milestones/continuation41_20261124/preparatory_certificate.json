@@ -1,0 +1,53 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT, GPT-6 Astra Pro, /root",
+  "date": "2026-11-24 America/Los_Angeles",
+  "preparatory_only": true,
+  "source_ledgers": {
+    "base": {
+      "file": "base575.json",
+      "git_blob": "fb699eba7cd7d666fb4fd6b575b505843ac87d52"
+    },
+    "own": {
+      "file": "own693.json",
+      "git_blob": "cccaf8478f4964dc914879ff6bed8f3a2a506885"
+    },
+    "canonical": {
+      "file": "canonical598.json",
+      "git_blob": "31fbb957081002731fb73ab039fc95714fb9db8d"
+    }
+  },
+  "counts": {
+    "base": 575,
+    "preserved_own": 693,
+    "canonical": 598,
+    "canonical_appended": 23,
+    "union_before_new_science": 716,
+    "new_records": 0,
+    "total": 716,
+    "frozen_milestones": 75,
+    "entire_route_records": 225
+  },
+  "candidate": {
+    "bytes": 1286772,
+    "git_blob": "d791c7312bdce866c6339176bf6846bd65b5faa4",
+    "sha256": "1382333e84f4cfe8e1d882fefcbe2b2952fb7e6243ab228177f88f8e07f3d77e"
+  },
+  "assessment": {
+    "bytes": 2408,
+    "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+  },
+  "frozen_fields_sha256": "9e3eb8977a2db139afd1e9625c4584453f834e8f7b3308b9f140fb01cd12ba84",
+  "all_693_prior_records_unchanged_prefix": true,
+  "all_598_canonical_records_preserved": true,
+  "all_entire_route_records_unchanged": true,
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "new_scientific_packets": [],
+  "new_evidence": [],
+  "scope": "Author accounting assertions; distinct final preservation review is required. No mathematical theorem or score increase is certified by this program."
+}

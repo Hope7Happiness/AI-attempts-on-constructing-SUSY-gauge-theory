@@ -261,6 +261,46 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "previous_assessment": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "summary": "The separately reviewed Issue99 packet proves a coupling-uniform analytic chart for the actual normalized averaged compact kernel; curved fixed-group scalar cut precision, local stationary fields and complete common-center Gaussian force costs; pairing-independent complete original physical source bounds with all coincidence and subset terms; an original Wilson partition lower bound and sharper arbitrary-spectator mass continuity; and the complete residual form of the physical Ward response. Every original field, contact, saturated coefficient, kernel scalar and opposite compensator remains. The relative physical Ward determinant/error, renormalized coarse conditional source integrability and actual nonlinear next-input inclusion remain unproved. All 75 criteria, 225 entire route records and 575 prior evidence records are preserved. Totals remain 25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "previous_assessment": "510b290145227725715cff8cd36b0842652beb48",
+      "summary": "PR80 proves complete signed-source mass derivatives on each fixed strict-subpole interval, including complex-circle exceptional-field control and the original thermal denominator. Every source degree, mass contact and kernel stratum remains. The result does not reach the propagating endpoint or establish a critical trajectory. Every frozen criterion, entire route record and prior evidence object is preserved; scores remain25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "previous_assessment": "510b290145227725715cff8cd36b0842652beb48",
+      "summary": "PR80 makes the actual cubic Wilson defect and all mass marks explicit, proves an all-order complete-minor mass derivative inequality and gives full physical residual budgets. Distinct exact tests retain all original fields and gauge-covariant thermal-seam behavior. The absolute bound retains its volume loss and earns no point. Every frozen criterion, entire route record and prior evidence object is preserved; scores remain25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
+    },
+    {
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "previous_assessment": "510b290145227725715cff8cd36b0842652beb48",
+      "summary": "PR80 certifies the original full-probe compact limiting Ward roots at N48 and N96, preserves all electric, magnetic, harmonic and temporal-frequency terms, and gives an explicit sufficient coefficientwise C1 error. A separately reviewed physical-source comparison proves that this shallow-window error condition fails at the prescribed logarithmic running. These bounded results preserve the missing negatively displaced critical trajectory. Every frozen criterion, entire route record and prior evidence object is preserved; scores remain25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -383,6 +423,30 @@
       "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
       "state_at_assessment": "open",
       "branch": "work/68-c15-axis-quartic-reference"
+    },
+    {
+      "pull_request": 101,
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage45-curved-20261124"
+    },
+    {
+      "pull_request": 80,
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "state_at_assessment": "open",
+      "branch": "work/14-canonical-source-metric"
+    },
+    {
+      "pull_request": 80,
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "state_at_assessment": "open",
+      "branch": "work/14-canonical-source-metric"
+    },
+    {
+      "pull_request": 80,
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "state_at_assessment": "open",
+      "branch": "work/14-canonical-source-metric"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -7424,6 +7488,566 @@
       "pull_request": 71,
       "kind": "verification_script",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/README.md",
+      "path": "n1/research/stage45_curved_20261124/README.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "502173ff724037bb7157680a0bd35f99e122516f",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/README.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/final_criterion_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "ace12a8bb1de19e27f27c08d763688c3a75c1466",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7fd1837f7fd929703f69c34b6886e409e936010b",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "590d54284ba320bf65ed18bbb604e863e0572535",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "path": "n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "c85cd7a17e086870da6760337818758b11d96188",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/verify_ward_residual.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "80f7863ab4bd8a96fc9cc7a17819658ae48578e3",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "a933c980b21454e7307bb77b15e382f1da1cc57a",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7b242927335a8303ecb0c85c0b5588dac043d4a4",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4da2d0d0daabeff4304f2b009c359b460dc66e9e",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "path": "n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "a3834b7500e87194f9ae61eeab020dbdf595839c",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "path": "n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "f19fbdaeff5205820ddbcee4b321abb6aa6e18f7",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/complete_subset_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "d3d578c1889dd253dfcfa36c9bf3e9a93fce911f",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "927372b029b14397c0fc64e4dd0459a019147ee6",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "path": "n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "ee99708bbd7467f059ab7a35875fb2836272fd80",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/verification_manifest.json",
+      "path": "n1/research/stage45_curved_20261124/verification_manifest.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "8831104399b4df36058d95ed1fdae26876a75308",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/verification_manifest.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/work_packet.md",
+      "path": "n1/research/stage45_curved_20261124/work_packet.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4d37f4fb13ef1c79f8fb66be39d448df36badff0",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/work_packet.md"
+    },
+    {
+      "id": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "blob_sha": "5559d4e899a6ad8f73bd7c0669077ca0ca31185d",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5336dd435de372115b568527d1f0ebf379cc97de/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md"
+    },
+    {
+      "id": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "blob_sha": "07d7ec797306bae307854795da42a09ec565ec41",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5336dd435de372115b568527d1f0ebf379cc97de/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md"
+    },
+    {
+      "id": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "blob_sha": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5336dd435de372115b568527d1f0ebf379cc97de/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md"
+    },
+    {
+      "id": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "blob_sha": "3b08a976051925ae5720de17fc5e01efa772d409",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5336dd435de372115b568527d1f0ebf379cc97de/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json"
+    },
+    {
+      "id": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "blob_sha": "afb96dabe00b1c1e8dfe40b6792355c56872a37b",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5336dd435de372115b568527d1f0ebf379cc97de/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "a2deb978548a4d308379c102d42990e96511ee5a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "3db868d62392ada2c318c09919195b5d2bd607bf",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "6ae87f74043291652a1dcc3ab7d5a59d363a0b69",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "3564a23675a53b6560efdb0ec66e8758c20be6fb",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "caa9a9f1e03a39f9047eed7ff8376fa37c8b15e4",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "1c8d31747e3f56b3b6beea446656f55806f5de2f",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "937fd47ed2c437923902d5dd56daf698907a9910",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "3a197c8973cae899c9edcee745b7ae77c5dfe860",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "8e0fad07084dd779d62b952271a9c1f2868cc5cd",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "0082f56bd691ac74ad0c5c19422fd50099e0d9cb",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "eb283b57f39f6de72903d6ff8ea1e3b6f2c036b5",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py"
+    },
+    {
+      "id": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "blob_sha": "6d62e88257d1bb8727df7dc92c7831f5bf554b49",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a39f8f3a430954a93ed774aadcbff27b9792d7e8/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "4d1211f32a351792e901dd6322733476d2a782ba",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "d244fb7d1bb45e634053ae45aaf57ee6595fc627",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "01f6924f5c5c3601e9a38019b5efda7b45d9966e",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "61c66e8e111f4bc5bbc25730fd0278dc513036a4",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "79caf9354a52cf0470bb167093a8d0ca45b7e21a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "3e7040ef47a7fbed710d9dbbffb42f99304cc140",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "81d58761c4040b5eb3b83fe41916cf15d2def01c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "cc855ee5191e1f578d0ce9663eca1086461b225a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "5a5e0c0b888ecd0f67cd3ada3f0538e7debf25d4",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "b8bfe9e1b732e60b145362065d1044b1f63c6c7c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "10ee25b5b1291687350b7f31ac753772e17fbfd6",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "169da23b3eea2bfe37f9acdbbbfb234f52ce8b7a",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "cfa939ac91f8f0a934eb028703cde8f2ce23cf34",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "c52e873f0d6efc348914c20b18ed57dfcc4be0b5",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "0b1a35fc29ebb305545ed9fe20a03241e9049833",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json"
+    },
+    {
+      "id": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "blob_sha": "4403ce41e029f7de09a554a253ad6b6dd55e6c63",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0026f50474b004681839f3a75f8305cb3d27def9/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py"
     }
   ],
   "milestones": [
@@ -9450,6 +10074,201 @@
           "source": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py",
           "sections": "complete compiler and proof, exact physical-period replay, adapter and separate review",
           "scope": "Actual full N=6,t=2 Wilson Ward-source polynomial circuit and executable exact expansion/engine interface, with every original site, spinor, color, clover and thermal seam. Scalar reality holds before Haar integration and through kernel strata. Actual bounded full-period coefficients and singular-background checks were executed; the complete monomial expansion, physical gauge integral and root certificate were not. No required interacting critical trajectory or B08 completion."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
+        },
+        {
+          "source": "0026f50474b004681839f3a75f8305cb3d27def9:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py",
+          "sections": "original full-probe coefficient formulas, exact interval certificates, conditional stability, quantitative running-coupling incompatibility and separate reviews",
+          "scope": "The exact original PR75 condition with full chi probe, centered local currents and t=N/3. Original limiting roots at N48/N96 lie inside |m|<=1/2592 and persist for sufficiently small positive coupling at each fixed period by the pinned compact C1 limit. The tolerance 1/(100N^8) applies independently to every one of the six coefficients normalized by 12g^2 and its mass derivative. N24 is formula-only outside that domain. At physical g_N^2=K0/logN and bounded N^4|m|, an actual same-mass c2 discrepancy is at least 3/(8N^4), so the proposed shallow comparison fails. No numerical positive-coupling threshold, interacting Haar integral, physical running-coupling root or B08 completion."
         }
       ],
       "dependencies": [
@@ -9459,7 +10278,10 @@
       ],
       "input_notes": [
         "PR80 at 886a879ad7a07f7212bc5e38cd73ebfa63436216 supplies a rational Haar/Bernstein certificate for the full six-amplitude Ward quotient and a positive coupling neighborhood. Under the strict fixed-period leading conditions of pinned PR81, fair search terminates after correct full real scalar-channel compilation. The ordered interval [-M/N^4,0] lies in the new signed-source domain exactly when N^2>=54M, with the thermal/first-block domains also available for N>=9. These inequalities alone do not verify the leading Ward conditions at a selected period. No physical Wilson compiler or period certificate was executed, and the required physical-resolution renormalized trajectory remains unproved.",
-        "PR80 at a8af6b60d3882775820939d081c5f858db3c3177 supplies the full physical N=6,t=2 Ward-source circuit with 1296 sites, 5184 links and 15552 original Majorana coordinates, proves the six scalar channels are real rational polynomials before Haar integration, and gives an exact all-degree complementary-Pfaffian oracle and fail-closed Haar-engine adapter. This supplies the full-field representation and scalar-reality step previously left as compiler obligations. Exact full-period leading coefficients, all 31104 clover words, 311040 source-tensor entries and distinct singular-background tests passed. No complete physical monomial/Haar calculation, Ward denominator lower bound, quotient response sign, physical mass root or required trajectory has been certified; B08 remains open."
+        "PR80 at a8af6b60d3882775820939d081c5f858db3c3177 supplies the full physical N=6,t=2 Ward-source circuit with 1296 sites, 5184 links and 15552 original Majorana coordinates, proves the six scalar channels are real rational polynomials before Haar integration, and gives an exact all-degree complementary-Pfaffian oracle and fail-closed Haar-engine adapter. This supplies the full-field representation and scalar-reality step previously left as compiler obligations. Exact full-period leading coefficients, all 31104 clover words, 311040 source-tensor entries and distinct singular-background tests passed. No complete physical monomial/Haar calculation, Ward denominator lower bound, quotient response sign, physical mass root or required trajectory has been certified; B08 remains open.",
+        "The reviewed PR80 complex-mass continuation retains all original mass-pair contacts and undivided exceptional source minors. Its optimized fixed-order derivative bound and strict-subpole vanishing statement supply absolute source information only. The physical critical mass and relative Ward response remain open.",
+        "PR80 now supplies the complete original B0 coefficient-evaluation program and all 7,776 local mass pairs at N6, plus analytic all-order complete-minor derivatives and explicit absolute residual constants. Separate mathematical and full-background exact reviews preserve all contacts and singular strata. Exponential original-volume growth and the missing physical determinant/relative response prevent B08 or C14 completion.",
+        "The separately reviewed original Ward packet gives exact N48 and N96 limiting-root brackets, complete interval stability, and a full N12 rational/Clifford verification. The original compact C1 convergence supplies qualitative finite-period positive-coupling roots. Its new quantitative full-source lower bound and the actual signed estimate show a discrepancy of at least 3/(8N^4) from the shallow compact reference along logarithmic running, exceeding the sufficient error by (75/2)N^4. A correctly negatively displaced physical critical mass remains unconstructed; B08 remains open."
       ],
       "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
       "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
@@ -13827,6 +14649,131 @@
           "source": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verify_spatial_kernel_sources.py",
           "sections": "complete spatial-kernel theorem, full-spinor corollary, separate review and exact algebraic replay",
           "scope": "All-degree, arbitrary-time individually slice-physical spatial bilocal quadratic sources and the original physical linear insertions, at real m>-1 in the original signed Wilson thermal partition. Fixed physical L1-time/spatial trace-norm budgets are uniform. Local scalar composites, temporal clover words, joint spacetime gauge spectators and retained coarse conditional sources remain outside this theorem. The finite Fock replay is auxiliary algebra, not a Wilson gauge integral."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "5336dd435de372115b568527d1f0ebf379cc97de:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+          "sections": "complete complex-mass theorem, full contact derivative identities, source provenance and distinct AI mathematical review",
+          "scope": "The original complete signed Wilson functional, arbitrary bounded joint spacetime gauge spectators and separated odd source clusters. The inherited zero-free disk has radius (1+m)/(48V). All mass derivatives have exact Cauchy bounds; each fixed derivative of a polynomially normalized separated Ward family vanishes faster than every inverse power at the stated logarithmic running below the fixed subpole threshold. No Ward determinant lower bound, fitted-coefficient bound, critical endpoint, B08 or C14 completion."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
+        },
+        {
+          "source": "a39f8f3a430954a93ed774aadcbff27b9792d7e8:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py",
+          "sections": "complete original cubic defect, all-order source-minor derivative inequality, explicit residual budgets and distinct full-background review",
+          "scope": "Original full four-spinor SU(2) Wilson Majorana field, every source degree, coincident mass contact, physical background kernel and saturation sector. For m>-1 the r-th complete-minor derivative has the falling-factorial (6V-k) bound with (m+8)^(6V-k-r). Original residual budgets are 9216,288,576,4032*g^2 per spatial sink. Exact N6 checks cover the complete 15,552-generator source functional; no physical Haar integral, relative Ward bound or critical root was executed."
         }
       ],
       "dependencies": [
@@ -13839,7 +14786,9 @@
         "PR80 at 886a879ad7a07f7212bc5e38cd73ebfa63436216 proves an absolute-to-signed reference ratio at most three on an explicit finite-volume coupling/mass domain, complete complementary-Pfaffian source bounds through zeros, exact outgoing-kernel bounds and original-Wilson static-charge ratios at most 3^(r+1). PR71 at 9936bbf2469acf8295cfacbb925a3bef6c35e0a1 supplies complete normalized grouped-history source complements and signed conditional normalization at specified flat terminal fields. The source constants depend on the original volume; final-kernel positivity requires its explicit coupling relation. Particular physical magnetic/electric observables are controlled by the separately pinned concurrent sources, but the complete critical physical-resolution hierarchy remains open. A fully integrated gauge marginal is not the retained-fermion scalar body.",
         "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed.",
         "PR71 at d9bc7376aa24865459402e47ce8b0dbdf3a12d56 extends the complete signed flat-terminal reference to non-Abelian curved terminal fields at the original common kernel width. Total terminal Pauli radius at most g^2/32 gives partition deviation at most 12/59, inverse ratio at most 59/47, logarithm norm at most 12/47 and real absolute-to-signed ratio at most 189/47. Every original field, contact and saturated coefficient remains. The coupling threshold depends on the fixed initial volume; the full-field chart shrinks with its number of links. It does not prove the complete physical critical-source hierarchy or C14 completion.",
-        "PR80 at 516545e0043bc70a6a720ed11916fa3a50a08417 proves complete physical spatial bilocal quadratic source bounds, including arbitrary full-spinor skew C delta, all original exterior coefficients and contacts, on the original thermal Wilson measure for m>-1. The exponential trace-norm envelope is uniform at fixed physical L1-time/spatial trace-norm budgets. The positive scalar specialization has exact Gram-determinant coefficient norms. The local scalar mass source still costs 6 a^(-3) times its physical L1 budget; no local composite renormalization, arbitrary temporal/gauge-dressed hierarchy, critical trajectory or C14 completion follows. Its executed six-mode Fock control is explicitly auxiliary."
+        "PR80 at 516545e0043bc70a6a720ed11916fa3a50a08417 proves complete physical spatial bilocal quadratic source bounds, including arbitrary full-spinor skew C delta, all original exterior coefficients and contacts, on the original thermal Wilson measure for m>-1. The exponential trace-norm envelope is uniform at fixed physical L1-time/spatial trace-norm budgets. The positive scalar specialization has exact Gram-determinant coefficient norms. The local scalar mass source still costs 6 a^(-3) times its physical L1 budget; no local composite renormalization, arbitrary temporal/gauge-dressed hierarchy, critical trajectory or C14 completion follows. Its executed six-mode Fock control is explicitly auxiliary.",
+        "The reviewed PR80 complex-mass continuation retains all original mass-pair contacts and undivided exceptional source minors. Its optimized fixed-order derivative bound and strict-subpole vanishing statement supply absolute source information only. The physical critical mass and relative Ward response remain open.",
+        "PR80 now supplies the complete original B0 coefficient-evaluation program and all 7,776 local mass pairs at N6, plus analytic all-order complete-minor derivatives and explicit absolute residual constants. Separate mathematical and full-background exact reviews preserve all contacts and singular strata. Exponential original-volume growth and the missing physical determinant/relative response prevent B08 or C14 completion."
       ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
@@ -14420,6 +15369,71 @@
           "source": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py",
           "sections": "complete history, finite-width and starting-reference proofs; three separately attributed reviews; exact declared replays",
           "scope": "Complete classical-history inverse and finite-width normalized-kernel Hessian estimates. The depth-uniform positive-width gap applies to the complete uncut independent internal-coordinate block at kernel-compatible flat centers, at one common width, with the original Haar measures fixed; all colors, winding occurrences, flat holonomies and the full gauge orbit remain. Pinned starting positive and complete classical references satisfy the explicit lower comparisons. It is not an every-cut, curved, integrated-fermion, Jacobian or interacting-output Hessian theorem, and does not supply common nonlinear chart or next-input membership."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/README.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/work_packet.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
         }
       ],
       "dependencies": [

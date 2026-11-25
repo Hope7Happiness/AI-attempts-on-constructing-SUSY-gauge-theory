@@ -1,0 +1,79 @@
+{
+  "packet": "strict_subpole_mass_derivatives",
+  "branch": "work/14-canonical-source-metric",
+  "pr": 80,
+  "parent": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+  "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+  "tree": "8b9ce55ec4953673310c00be32347b61ffa3e8c1",
+  "files": [
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+      "sha": "5559d4e899a6ad8f73bd7c0669077ca0ca31185d"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "sha": "07d7ec797306bae307854795da42a09ec565ec41"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_separated_sources.md",
+      "sha": "d062cb9aca38896c799c9aab7014fcb0ee2d4127"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_separated_sources_review.md",
+      "sha": "955bb47b618728a0d4cc6637a9d794dd6aaecd94"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_signed_chessboard.md",
+      "sha": "f2f17d338387bba7ef075c905fcffe116fae9151"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_signed_chessboard_review.md",
+      "sha": "ac1c62074de335b7338d19a31d90f461d78eed5d"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr101_ward_residual_and_conditioning.md",
+      "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr75_README.md",
+      "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr80_spatial_kernel_sources.md",
+      "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr93_local_mass_sources.md",
+      "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr93_mass_source_scope_review.md",
+      "sha": "982d5903b7f56336d99625e2e8771f666948e48d"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+      "sha": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/local_mass_sources.md",
+      "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/subpole_separated_sources.md",
+      "sha": "d062cb9aca38896c799c9aab7014fcb0ee2d4127"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/subpole_signed_chessboard.md",
+      "sha": "f2f17d338387bba7ef075c905fcffe116fae9151"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+      "sha": "3b08a976051925ae5720de17fc5e01efa772d409"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+      "sha": "afb96dabe00b1c1e8dfe40b6792355c56872a37b"
+    }
+  ],
+  "score_change": 0
+}

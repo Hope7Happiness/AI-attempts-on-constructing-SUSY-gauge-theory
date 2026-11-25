@@ -1,0 +1,533 @@
+{
+  "retrieved_at_utc": "2026-11-25 08:52:09 UTC",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "method": "Independent read-only GET of each immutable git/commits object and each referenced non-truncated recursive Git tree; compared complete blob maps.",
+  "baseline_own_commit": "142bad0080b4ea32ebae6426d870f1d0d2dc4c07",
+  "baseline_own_blob_count": 837,
+  "scientific_commits": [
+    {
+      "key": "massjet",
+      "commit": "5336dd435de372115b568527d1f0ebf379cc97de",
+      "tree": "8b9ce55ec4953673310c00be32347b61ffa3e8c1",
+      "parent": [
+        "142bad0080b4ea32ebae6426d870f1d0d2dc4c07"
+      ],
+      "remote_commit_tree": "8b9ce55ec4953673310c00be32347b61ffa3e8c1",
+      "truncated": false,
+      "previous_blob_count": 837,
+      "preserved_old_blobs": 837,
+      "changed": [],
+      "added_count": 17,
+      "all_original_own_blobs_preserved": true,
+      "assessment_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "packet_entries": [
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/README.md",
+          "sha": "5559d4e899a6ad8f73bd7c0669077ca0ca31185d",
+          "size": 5946,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+          "sha": "07d7ec797306bae307854795da42a09ec565ec41",
+          "size": 18075,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_separated_sources.md",
+          "sha": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+          "size": 5444,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_separated_sources_review.md",
+          "sha": "955bb47b618728a0d4cc6637a9d794dd6aaecd94",
+          "size": 1877,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_signed_chessboard.md",
+          "sha": "f2f17d338387bba7ef075c905fcffe116fae9151",
+          "size": 7208,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/critical_mass_subpole_signed_chessboard_review.md",
+          "sha": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+          "size": 3261,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr101_ward_residual_and_conditioning.md",
+          "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+          "size": 13359,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr75_README.md",
+          "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+          "size": 15030,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr80_spatial_kernel_sources.md",
+          "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+          "size": 26257,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr93_local_mass_sources.md",
+          "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+          "size": 19112,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr93_mass_source_scope_review.md",
+          "sha": "982d5903b7f56336d99625e2e8771f666948e48d",
+          "size": 8773,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/independent_review.md",
+          "sha": "44eebaba8f96ed7c2814fa1a7cf78c9ef9763f71",
+          "size": 10049,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/local_mass_sources.md",
+          "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+          "size": 19112,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/subpole_separated_sources.md",
+          "sha": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+          "size": 5444,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/inputs/subpole_signed_chessboard.md",
+          "sha": "f2f17d338387bba7ef075c905fcffe116fae9151",
+          "size": 7208,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/review/review_integrity.json",
+          "sha": "3b08a976051925ae5720de17fc5e01efa772d409",
+          "size": 5812,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/source_manifest.json",
+          "sha": "afb96dabe00b1c1e8dfe40b6792355c56872a37b",
+          "size": 11092,
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "key": "residual",
+      "commit": "a39f8f3a430954a93ed774aadcbff27b9792d7e8",
+      "tree": "8978e0595ebcbe33ba9edc9d20c7f93be3ea9e79",
+      "parent": [
+        "5336dd435de372115b568527d1f0ebf379cc97de"
+      ],
+      "remote_commit_tree": "8978e0595ebcbe33ba9edc9d20c7f93be3ea9e79",
+      "truncated": false,
+      "previous_blob_count": 854,
+      "preserved_old_blobs": 854,
+      "changed": [],
+      "added_count": 16,
+      "all_original_own_blobs_preserved": true,
+      "assessment_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "packet_entries": [
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/README.md",
+          "sha": "a2deb978548a4d308379c102d42990e96511ee5a",
+          "size": 3130,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/compiled_period6_residual.json",
+          "sha": "3db868d62392ada2c318c09919195b5d2bd607bf",
+          "size": 773340,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/complete_defect_and_mass_contacts.md",
+          "sha": "6ae87f74043291652a1dcc3ab7d5a59d363a0b69",
+          "size": 11615,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/defect_certificate.json",
+          "sha": "3564a23675a53b6560efdb0ec66e8758c20be6fb",
+          "size": 1304,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/inputs/current_ward.md",
+          "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+          "size": 17273,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/inputs/ward_residual_and_conditioning.md",
+          "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+          "size": 13359,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/inputs/wilson_mass_normalization.md",
+          "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+          "size": 9511,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/inputs/wilson_ward_compiler.py",
+          "sha": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+          "size": 14633,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/author_replay_receipt.json",
+          "sha": "caa9a9f1e03a39f9047eed7ff8376fa37c8b15e4",
+          "size": 3296,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_certificate.json",
+          "sha": "1c8d31747e3f56b3b6beea446656f55806f5de2f",
+          "size": 841,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/independent_review.md",
+          "sha": "937fd47ed2c437923902d5dd56daf698907a9910",
+          "size": 11362,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/review_integrity.json",
+          "sha": "3a197c8973cae899c9edcee745b7ae77c5dfe860",
+          "size": 4794,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/review/verify_independent.py",
+          "sha": "8e0fad07084dd779d62b952271a9c1f2868cc5cd",
+          "size": 9347,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/source_manifest.json",
+          "sha": "0082f56bd691ac74ad0c5c19422fd50099e0d9cb",
+          "size": 2851,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/verify_defect.py",
+          "sha": "eb283b57f39f6de72903d6ff8ea1e3b6f2c036b5",
+          "size": 11120,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/ward_defect.py",
+          "sha": "6d62e88257d1bb8727df7dc92c7831f5bf554b49",
+          "size": 13003,
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    },
+    {
+      "key": "refining",
+      "commit": "0026f50474b004681839f3a75f8305cb3d27def9",
+      "tree": "dceee854cd06710520ad5126b12b856ea1d0979d",
+      "parent": [
+        "a39f8f3a430954a93ed774aadcbff27b9792d7e8"
+      ],
+      "remote_commit_tree": "dceee854cd06710520ad5126b12b856ea1d0979d",
+      "truncated": false,
+      "previous_blob_count": 870,
+      "preserved_old_blobs": 870,
+      "changed": [],
+      "added_count": 34,
+      "all_original_own_blobs_preserved": true,
+      "assessment_sha": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "packet_entries": [
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/README.md",
+          "sha": "4d1211f32a351792e901dd6322733476d2a782ba",
+          "size": 3131,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/certify_original_ward.py",
+          "sha": "d244fb7d1bb45e634053ae45aaf57ee6595fc627",
+          "size": 13874,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/all_compact_cell_gap.md",
+          "sha": "ff291e441416672ec4dea1d42301fc8ae18b6c9c",
+          "size": 9861,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/certify_separated_ward.py",
+          "sha": "6f140f1f354fbf6f95a3246b25a28bac8cf685f0",
+          "size": 6634,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/current_ward.md",
+          "sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+          "size": 17273,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/original_b08.md",
+          "sha": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+          "size": 15030,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/pr81_ward_root.md",
+          "sha": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5",
+          "size": 29345,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/pr93_mass_sources.md",
+          "sha": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+          "size": 19112,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/regular_ward_coefficient_refinement.md",
+          "sha": "de8947ea028a7535fd2483bd26c30dd5505c4a13",
+          "size": 15946,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/separated_point_split_ward_mass.md",
+          "sha": "9e33d79897832395e6b10bca4ea80ae714ef62f8",
+          "size": 9330,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/separated_ward_refinement.md",
+          "sha": "d1e731560dc229c9a76949717a23e679876dd00a",
+          "size": 9154,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/signed_reference_kernel_normalization.md",
+          "sha": "51d819307e97743252ba08b46ed212fafa3d45fe",
+          "size": 21407,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/simultaneous_free_hierarchy.md",
+          "sha": "616e557c96a716cde26fd09e705671b77601e3f1",
+          "size": 7142,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/simultaneous_signed_ward.md",
+          "sha": "d95577c0388ff770cb75d2c8694b1193a5a62b20",
+          "size": 9632,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/spatial_kernel_sources.md",
+          "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+          "size": 26257,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/thermal_curvature_covariance.md",
+          "sha": "78660ef0b2ac44ae17358003af91832cd066a2a1",
+          "size": 6271,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/verify_ward_time_sums.py",
+          "sha": "951195d609b8e26258fd6f3e5616cbcf0c361dad",
+          "size": 1989,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/ward_residual_and_conditioning.md",
+          "sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+          "size": 13359,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/ward_scaling_series.py",
+          "sha": "5773790550f5a8bdde941d0285ffa99672f0f152",
+          "size": 2217,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/wilson_mass_normalization.md",
+          "sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+          "size": 9511,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N24_certificate.json",
+          "sha": "01f6924f5c5c3601e9a38019b5efda7b45d9966e",
+          "size": 10323,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N48_certificate.json",
+          "sha": "61c66e8e111f4bc5bbc25730fd0278dc513036a4",
+          "size": 10295,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_N96_certificate.json",
+          "sha": "79caf9354a52cf0470bb167093a8d0ca45b7e21a",
+          "size": 10267,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_formula_certificate.json",
+          "sha": "3e7040ef47a7fbed710d9dbbffb42f99304cc140",
+          "size": 242148,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/original_ward_refinement_interface.md",
+          "sha": "81d58761c4040b5eb3b83fe41916cf15d2def01c",
+          "size": 22956,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/independent_review.md",
+          "sha": "cc855ee5191e1f578d0ce9663eca1086461b225a",
+          "size": 13598,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/interval_review_integrity.json",
+          "sha": "5a5e0c0b888ecd0f67cd3ada3f0538e7debf25d4",
+          "size": 3179,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_incompatibility.md",
+          "sha": "b8bfe9e1b732e60b145362065d1044b1f63c6c7c",
+          "size": 8334,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_independent_review.md",
+          "sha": "10ee25b5b1291687350b7f31ac753772e17fbfd6",
+          "size": 5615,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/log_running_review_integrity.json",
+          "sha": "169da23b3eea2bfe37f9acdbbbfb234f52ce8b7a",
+          "size": 1179,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/review/replay_receipt.json",
+          "sha": "cfa939ac91f8f0a934eb028703cde8f2ce23cf34",
+          "size": 5876,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/source_manifest.json",
+          "sha": "c52e873f0d6efc348914c20b18ed57dfcc4be0b5",
+          "size": 10474,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verification_manifest.json",
+          "sha": "0b1a35fc29ebb305545ed9fe20a03241e9049833",
+          "size": 5708,
+          "mode": "100644",
+          "type": "blob"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/verify_original_ward_formula.py",
+          "sha": "4403ce41e029f7de09a554a253ad6b6dd55e6c63",
+          "size": 10720,
+          "mode": "100644",
+          "type": "blob"
+        }
+      ]
+    }
+  ],
+  "scope": "These remote receipts cover the three scientific commits. The later canonical/coordination/ledger composition is a separate publication stage."
+}
