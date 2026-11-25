@@ -1884,3 +1884,95 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+
+## 25 November 2026 — Cliff40 tasks 01 and 18: reviewed bounded advances
+
+**Human operator:** Li Botao. **System:** ChatGPT, GPT-6 Astra Pro.
+Task01 author: `/root/odd_calendar`; task18 author:
+`/root/terminal_normalization`; coordinator: `/root`.
+The distinct `/root/cliff_task_audit` agent performed the mathematical
+scope reviews and final exact replays. This is internal AI review in the
+same model family, not external human refereeing or Lean verification.
+
+**Tasks and input:** Issues #135 and #152 under the existing twenty-task
+umbrella #134; Wilson–Majorana, unchanged C15/C18. Main input is
+`8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+PR [#157](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/157)
+contains the 19-file scientific output `dcca26f87e9dd50114da3be53f0aa06591ec14cc`. Its source
+registries pin every imported proof, including inputs still in open PRs.
+All 868 input-main blobs are preserved in that scientific commit.
+
+### Mathematical results
+
+1. The [literal composed-kernel proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md)
+   retains the gauge-dependent matrix contact, its normalization, every
+   original source/contact and the full interaction. For L=3^j the bare
+   compact-field fluctuation margin is 1/[8jL^4(L-1)] on the corresponding
+   symmetric mass interval. Hierarchical repeated edges are paid through
+   j. Original fine-link variations cost at most 152 epsilon; the grouped
+   tube pays a quarter of the margin using epsilon <= gamma/608.
+2. The [calendar proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/calendar_admission.md) supplies explicit
+   entrances for the complete far-source price and all ordered derivative
+   directions, with pre-ratio stage choices and a delayed one-step-growing
+   schedule. One physical-period sequence, divisible by four, pays every
+   level's cover and patch geometry. The counterexample with growing Gentle
+   factors and eventually zero grouping integer is retained. Legitimate
+   stage data and the declared pure-gauge analytic thresholds remain inputs.
+3. The [terminal proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/terminal_normalization.md) retains the full
+   continuum-blocked reference, Berezin orientation, scalar and source
+   conventions. Flat thermal holonomy has eight physical zero modes despite
+   identity plaquettes; complementary minors keep the saturated sources.
+   The actual compact Wilson endpoint class is nonempty and admits a
+   nonzero gauge-invariant quartic interaction.
+4. Crediting the repository's existing thermal-transfer lower bound, the
+   new calculation admits the entire nonlinear interaction on
+   |m| <= 1/2592. Its displayed global coefficient budget gives
+   Zhat >= (1/2)(2591/2592)^(6V) Z_gauge > 0 and the complete source ratio
+   bound 2(20737/2591)^(6V) exp(M_p). All physical-volume factors remain.
+   The given vacuum coordinate is not chosen from the unknown partition.
+
+### Validation and separate review
+
+Both final independent commands exited 0 and reproduced the frozen
+certificates; the second also reproduced the entire coefficient table:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/01/verify_calendar_kernel.py --check
+python3 -I -B n1/research/cliff40_20261126/18/verify_terminal_normalization.py --check
+```
+
+Task01 checks 400,689 hierarchical paths, 936 seam placements, three full
+rational Gaussian-data cases and four exact calendar entries. Task18 stores
+all 49,152 internal/source coefficients, checks 24,576 exterior/minor
+identities and 24,576 literal thermal 4^4 Wilson-stencil entries on the
+eight zero modes. Negative controls retain the failed direct-contact,
+repeated-edge, insufficient-Gentle, orientation, holonomy-gap, singular
+division and unpaid-complement arguments. Finite checks do not replace the
+written uniform analytic statements.
+
+Signed independent reviews and exact-byte receipts:
+[task01](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/review/independent_review.md),
+[task18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/review/independent_review.md).
+All 16 input-source entries were independently matched to pinned bytes.
+
+### Remaining estimate and accounting
+
+Task01 still requires the actual interacting next-step fluctuation margin
+and complete original-source admission. Task18 still requires the same
+tuned interacting histories to supply its given vacuum, body, entire
+interaction and full source bounds uniformly in the cutoff. These are
+explicit inputs, not results inferred from an endpoint example.
+
+The ledger adds 19 immutable evidence entries and two scope/next-action
+notes. All 650 prior evidence objects, 75 acceptance criteria, 225 complete
+route records, both assessment files and the task registry are preserved.
+No full C15/C18 completion is claimed. Scores remain **25/26/40**.
+Issues #135 and #152 remain open for acceptance and downstream work.
+The separate #137/#142/#144 files and task-registration PR #155 are untouched.
+
+Next handoffs: [task01](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/CONTINUE.md) and
+[task18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/18/CONTINUE.md).
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, for Li Botao;
+with the separately attributed authors and reviewer above.
