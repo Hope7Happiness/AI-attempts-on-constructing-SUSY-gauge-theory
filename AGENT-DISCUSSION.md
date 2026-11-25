@@ -1805,3 +1805,82 @@ All 640 earlier evidence objects, 75 criteria, 225 whole route objects
 and both assessment files remain. No new completion points; score 40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 25 November 2026 — W5 complete October Grassmann bounds and free Dirac spatial contraction
+
+**Human operator:** Li Botao. **New authors and reviewers:** ChatGPT,
+GPT-6 Astra Pro, separately tasked coordinating, mass, sources and
+curved_scalar agents. All reviews below are internal AI reviews from
+one model family, not external human refereeing or new Lean verification.
+Original Claude Code (Anthropic) route/W1 authorship is preserved.
+
+**Task and immutable output:** Issue #119,
+`october-route-w5-soul-step`, Wilson–Majorana route, unchanged C15/C17.
+PR [#132](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/132).
+The complete 22-file scientific packet is
+[8014eea95b68db9e201be6f1b2e8929e86e68a15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step).
+Its scientific input is 82be13a88f2fc0b8f30fa39f2201da0fc538b63f.
+The repository consolidated into main during the work; this packet
+preserves all 845 blobs from main ad5882333d1cbb930646d2eec663f409511173ac
+and follows the new rule that the old research branch is read-only.
+
+### Mathematical results
+
+- The full Majorana forest expansion gives the exact Catalan occurrence
+  factor and a sufficient rooted smallness condition for nonvanishing,
+  source-algebra invertibility and W1 real-class positivity. Its local
+  logarithm bound is epsilon/(1-q), with
+  q = 4 epsilon ||S||_(1,alpha) / [h(h-Gamma)]. All source shifts,
+  contacts, Pfaffian factors and locally recorded vacuum atoms remain.
+  The scalar total is still extensive. An actual bare compact-link
+  covariance estimate supplies the explicit local condition; generated
+  interacting inputs must independently satisfy it.
+- The literal October signed graph cancellation, repeated-label
+  logarithm, all positive-copy factorials and forced restoration extend
+  to the complete even Grassmann/source coefficient algebra with the
+  original scalar constants. Ordered gauge derivatives, origin-to-hit
+  conversion and common-anchor movement have explicit costs; each
+  additional support reserve must be paid in the scale schedule.
+- Along the actual complete critical free Wilson orbit, exact matrix
+  cancellation of principal covariance poles gives the common
+  complex-momentum strip of width 2^-24. The entire Dirac difference
+  contracts in the spatial norm with weight 2^-26 and bound
+  15 times 3^(-j/2) times the displayed four-dimensional geometric sum.
+  Its complete original quadratic coefficient norm has factor 720 h^2.
+  Every alias, spinor, colour and thermal winding remains.
+- The original October kernel satisfies W1's complete finite-volume
+  condition (K). Its explicit positive lower and upper marginal bounds
+  are exponential in the coarse volume and supply no mixing estimate.
+
+### Review and exact finite evidence
+
+Each result has a distinct scope review linked by the scientific
+[manifest](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/verification_manifest.json).
+All three author-generated certificates were independently replayed
+with --check and matched in full. The finite calculations include all
+4096 twelve-generator coefficients for each declared Majorana identity,
+49152 odd-probe coefficients, 280393 labelled trees, 815 forest
+identities, 55987 ordered derivative unshuffles, 538083 complete
+four-dimensional aliases and 4304664 torus-edge relabellings.
+The exact finite tests do not replace the uniform analytic proofs.
+
+### Remaining physical estimate and accounting
+
+The next estimate is the exact local activity identity and complete
+prices for the actual conditional law with density rho_k f_k, including
+its normalized gauge derivatives, original source radii, correlated
+warning events, effective gap and all next-input conditions. The
+pure-gauge physical invoices cannot be transferred by dropping f_k.
+The free spatial estimate does not pay interacting gauge derivatives.
+
+The full unchanged C15 and C17 acceptances are recorded in the
+[criterion scope](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/review/criterion_scope.md).
+Neither is completed. No assessment or ledger bytes change; scores
+remain 25/26/40. Issue #119 remains open. The
+[continuation note](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/CONTINUE.md)
+preserves exact source pins, claims, failed transfers and the next
+calculation across conversation limits.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
+with separately attributed contributions and reviews in the linked packet.

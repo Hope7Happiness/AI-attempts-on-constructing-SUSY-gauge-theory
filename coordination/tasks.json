@@ -714,6 +714,18 @@
         {
           "path": "n1/research/october_recovery_20261125/04_large_field.md",
           "ref": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/README.md",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/verification_manifest.json",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
+        },
+        {
+          "path": "n1/research/october_route_20261125/w5_soul_step/review/criterion_scope.md",
+          "ref": "8014eea95b68db9e201be6f1b2e8929e86e68a15"
         }
       ],
       "file_scope": [
