@@ -5,13 +5,13 @@
   "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "592b345aa281c4e8cc6907972244556c49e24174",
-    "branch": "codex/n1-stage45-curved-20261124",
-    "pull_request": 101,
+    "commit": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
+    "branch": "codex/n1-stage41-ward-20261124",
+    "pull_request": 106,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "69a7af9016b7a02a9df451631da2b36521117231"
+    "proof_commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
   },
   "routes": [
     {
@@ -179,9 +179,9 @@
       "number": 106,
       "title": "Quantify complete physical Ward conditioning toward Wilson score 41",
       "head_ref": "codex/n1-stage41-ward-20261124",
-      "head_sha": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "head_sha": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
       "base_ref": "codex/n1-milestone-map-20261124",
-      "role": "Separately reviewed 24-file Issue 104 scientific packet at 811584c992ce5270a7be4a0ec8f5d5b0670b35f9. Complete all-order mass marks, full source norm and reference conversion, terminal Ward-root margins, explicit ordered-limit separation and all-degree stationary scalar remainder. Every original criterion and route record remains unchanged; no new credit. Observed scientific head before metadata integration."
+      "role": "Separately reviewed 24-file Issue 104 scientific packet at 811584c992ce5270a7be4a0ec8f5d5b0670b35f9, with append-only evidence and the distinct preservation review at cb8fca75b64ccb079672c084dcce9a4fdba34ab7. Complete mass marks, full source/reference comparison, terminal Ward-root margins, explicit ordered-limit separation and full stationary scalar remainder. All 75 criteria, 225 entire route records and 598 prior evidence records are preserved; no new credit. This is the observed head before the provenance refresh."
     }
   ]
 }

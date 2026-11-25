@@ -226,3 +226,66 @@ It supplies no missing proof of repeated physical membership, the
 interacting critical mass trajectory or a completed next milestone.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, `mass` agent (`/root/mass`), under Li Botao.
+
+## 5. Separate acceptance of the canonical provenance refresh
+
+**Decision: accept the narrow provenance refresh with zero score change.**
+This subsequent review is by the same metadata reviewer, separately
+from the coordinating agent who prepared the refresh.
+
+I independently retrieved metadata commit
+`cb8fca75b64ccb079672c084dcce9a4fdba34ab7`, its complete recursive tree
+`88cd880fdb2ad70d8cb41ed1f54ae5d94198bc32`, and the published project,
+assessment and original publication-review contents. The commit has
+exactly scientific commit `811584c992ce5270a7be4a0ec8f5d5b0670b35f9`
+as parent. The tree is not truncated. It contains 787 blobs: compared
+with the scientific tree, exactly the seven shared files listed in
+Section 2 change and this publication review is the only added file.
+All other paths, blob hashes and modes are unchanged. Every published
+shared-file blob agrees with the exact pre-publication review above.
+
+The original review is published at blob
+`74544536fbfd42c9fe105798dd4b6983724c9646`, with 13438 bytes. Its fetched
+contents equal the saved review baseline, and all those bytes are
+preserved as the prefix preceding this appended section. I checked the
+three-file provenance baseline against both its manifest and the
+independently retrieved metadata tree.
+
+The complete project comparison has exactly these changes:
+
+- `milestone_source.commit` names the existing metadata commit
+  `cb8fca75b64ccb079672c084dcce9a4fdba34ab7`;
+  `branch` becomes `codex/n1-stage41-ward-20261124`;
+  `pull_request` becomes 106; `proof_commit` becomes
+  `811584c992ce5270a7be4a0ec8f5d5b0670b35f9`.
+- In the existing PR 106 snapshot, only `head_sha` and `role` change.
+  The former names that published metadata commit. The latter records
+  the separately published scientific and metadata pins and preserves
+  the statement that no credit is added.
+
+All 18 older PR snapshots and every other project member are exactly
+equal. The assessment path, assessed-main pin and assessment blob are
+unchanged. The independently fetched assessment bytes equal both local
+assessment files and retain Git blob
+`e28fe3f28260cc4fa3f0dbc7969bb96ac854e729`. All 24 scientific files,
+the ledger, task registry, signed discussion and unchanged generated
+milestone files match their published metadata-tree blobs.
+
+The accepted refreshed project blob is
+`a8d814ebf50987477ece77057b862e27069df66d`; the corresponding regenerated
+`COORDINATION.md` blob is `6eafb43dd1ed0b5bf27fedbef6ef3c1421978a90`.
+I independently reran both commands:
+
+```sh
+python3 -I -B coordination/manage.py check
+python3 -I -B n1/milestones/manage.py check
+```
+
+Both passed, with 18 tasks, 19 PR snapshots, 75 milestones and the
+unchanged assessment. The source pointer names a commit already
+published before this refresh, so it introduces no self-referential
+provenance. Accepted totals remain **25/26/40**. This acceptance concerns
+only publication and provenance; the separate mathematical reviews and
+all outstanding physical obligations remain unchanged.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `mass` agent (`/root/mass`), under Li Botao.
