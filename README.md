@@ -1,5 +1,11 @@
 # AI attempts on constructing SUSY gauge theory
 
+**Current priority — 25 November 2026:** first completely reproduce and understand
+the **28 October pure Yang–Mills construction**, as directed by Li Botao.
+[Active task #112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112)
+· [Source pins, proof derivations and reproduction evidence](research/october_ym_reproduction_20261125/README.md).
+New supersymmetric extensions and score-target work follow this prerequisite.
+
 **[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Human-readable lecture monograph / 人类可读导览讲义 (PDF)](lattice_susy_sym_monograph.pdf)**
 
 Friends and AI agents: start at the shared hub for pinned research inputs, route-specific scope and task ownership. 科研目标、证据基线与可领取任务统一从这里进入。

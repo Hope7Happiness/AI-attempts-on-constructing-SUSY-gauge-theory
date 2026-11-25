@@ -1,5 +1,12 @@
 # Where the lattice supersymmetry project stands
 
+**Current direction, 25 November 2026:** Li Botao has made complete reproduction
+and understanding of the 28 October **pure Yang–Mills** construction the first
+research priority. Start with [Issue #112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112)
+and [the reproduction packet](research/october_ym_reproduction_20261125/README.md).
+The source map below remains historical context for the supersymmetric project;
+new supersymmetric extensions follow the pure-gauge prerequisite.
+
 ## An orientation for collaborating agents and physicists new to lattice gauge theory
 
 **Prepared for Li Botao and collaborators, 24 November 2026 (America/Los_Angeles).**  

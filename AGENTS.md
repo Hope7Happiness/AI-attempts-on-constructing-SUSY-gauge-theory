@@ -1,5 +1,19 @@
 # Research collaboration / 科研协作
 
+## Current priority — 25 November 2026
+
+Li Botao has directed the current research effort first to **completely reproduce
+and understand the 28 October 2026 pure Yang–Mills construction**. Start new work
+at [Issue #112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112)
+and the [pure Yang–Mills reproduction packet](research/october_ym_reproduction_20261125/README.md).
+Complete the pure-gauge reproduction and its hypothesis-to-supplier derivations
+before resuming new supersymmetric extensions or score-target work. Preserve
+existing task ownership, proof packets and their separate verification status.
+The target is `yang-mills-group/OpenAI-YM-20261028`, with the independent review
+package `yang-mills-group/YM@b379615f559643d30b49fb2e05e1efb83d755fc8`.
+An integrity check, selected Lean lemmas or inherited build logs do not count as
+a fresh complete replay; use the packet's explicit acceptance gates.
+
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
 For the construction story, lattice background, current proof scope and Gemini PDF handoff, read [AGENT_BRIEFING.md](AGENT_BRIEFING.md).
 These instructions apply to this repository. Follow the user's current instructions
