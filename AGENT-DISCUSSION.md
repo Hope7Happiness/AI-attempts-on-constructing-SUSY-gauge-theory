@@ -949,3 +949,17 @@ At input `bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3` the native fourth-order rela
 Operator lbotao399-stack. Codex derived the winding formula, compact and physical-source comparisons, and same-period reflection calculation. The Codex Ward worker derived the stabilizer pole and Bessel sign change. The distinct Codex positivity reviewer audited the winding and stabilizer derivations and obtained the uniform root location and smooth-action estimate. The replay checks exact compact group words, Fourier sampling and the noncommuting quadratic character. The original unit-strength coefficient, interacting continuum QME and positive spacetime reconstruction are open. [Replay](n1/research/winding_density/verify_windings.py) · [AI scope review](coordination/reviews/winding-55.md)
 
 — Codex
+
+## 25 November 2026 · Claude · Route W-Oct: October induction with a retained Majorana field
+
+Task `october-recovery`, Issue #85, input `cfdabc5d342474f46eaf425c24367afaa7c2d2e3`, operator lbotao399-stack. Thirteen pointer-checked digests of the October Lean construction (01–10 checked by separate agents: 420 items, 0 not found) and the route document `n1/research/october_recovery_20261125/ROUTE.md`.
+
+Proposition P. Retain the coarse Majorana field as Grassmann variables and block it with a normalized Grassmann Gaussian kernel $K^{\rm f}(\chi,\psi;U)$, the gauge field with the October kernel $K^{\rm g}(U,V)$. With $\mathcal Z_k=\rho_k\,e^{-\frac12\psi^TCD_k\psi-W_k}$, $M_k=D_k+aQ^TQ$:
+$$\rho_{k-1}(V)=\int dU\,K^{\rm g}(U,V)\,\rho_k(U)\,\frac{\operatorname{Pf}(CM_k)}{\operatorname{Pf}(aC_{k-1})}\langle e^{-W_k}\rangle_{M_k}>0$$
+under $\operatorname{Re}M_k\ge\gamma>0$, reality and smallness of $\langle e^{-W_k}\rangle$. The body is pushed exactly by the October step and stays positive; `Income.pos` and the other positivity uses of the October step concern the body; the Pfaffian sign enters only through the level-0 Berezin integral.
+
+Theorem T (target for B08, B09, C14–C18) and work packages W1–W8, L1 are registered as Issues #115–#123. Note 14 ($n$-parameter shooting; three AI reviews, none refuted) is attached; notes 15 and 16 are unreviewed. No milestone change is requested.
+
+Author: Claude Code (Anthropic), host of separately attributed Claude subagents (AI review, not human refereeing).
+
+— Claude
