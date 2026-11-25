@@ -211,6 +211,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "previous_assessment": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+      "summary": "The separately reviewed Issue99 packet proves a coupling-uniform analytic chart for the actual normalized averaged compact kernel; curved fixed-group scalar cut precision, local stationary fields and complete common-center Gaussian force costs; pairing-independent complete original physical source bounds with all coincidence and subset terms; an original Wilson partition lower bound and sharper arbitrary-spectator mass continuity; and the complete residual form of the physical Ward response. Every original field, contact, saturated coefficient, kernel scalar and opposite compensator remains. The relative physical Ward determinant/error, renormalized coarse conditional source integrability and actual nonlinear next-input inclusion remain unproved. All 75 criteria, 225 entire route records and 575 prior evidence records are preserved. Totals remain 25/26/40.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -297,6 +307,12 @@
       "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage45-energy-rough-20261124"
+    },
+    {
+      "pull_request": 101,
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage45-curved-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6158,6 +6174,236 @@
       "pull_request": 95,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/verification_manifest.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/README.md",
+      "path": "n1/research/stage45_curved_20261124/README.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "502173ff724037bb7157680a0bd35f99e122516f",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/README.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "path": "n1/research/stage45_curved_20261124/final_criterion_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7de54b05244fc0d29afcdb914ba7796c33d7ddea",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/final_criterion_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "ace12a8bb1de19e27f27c08d763688c3a75c1466",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7fd1837f7fd929703f69c34b6886e409e936010b",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/kernel/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "590d54284ba320bf65ed18bbb604e863e0572535",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "path": "n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "c85cd7a17e086870da6760337818758b11d96188",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/mass/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "3093a1842c80c8fad04d6a2d9fba79f0e6520bbf",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "path": "n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "70105aafdfabaf9f6fe94be7e5a5583ec9f054dd",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/verify_ward_residual.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "312d09a462b0fb1f69bb37a86d3abb252e8cb8da",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "80f7863ab4bd8a96fc9cc7a17819658ae48578e3",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "a933c980b21454e7307bb77b15e382f1da1cc57a",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "7b242927335a8303ecb0c85c0b5588dac043d4a4",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4da2d0d0daabeff4304f2b009c359b460dc66e9e",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "path": "n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "a3834b7500e87194f9ae61eeab020dbdf595839c",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "path": "n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "f19fbdaeff5205820ddbcee4b321abb6aa6e18f7",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/complete_subset_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "path": "n1/research/stage45_curved_20261124/sources/independent_review.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "d3d578c1889dd253dfcfa36c9bf3e9a93fce911f",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/independent_review.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "02c746c30b2d75027695ab7f3a3ad22b2a82e80b",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "path": "n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "927372b029b14397c0fc64e4dd0459a019147ee6",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "path": "n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "ee99708bbd7467f059ab7a35875fb2836272fd80",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/verification_manifest.json",
+      "path": "n1/research/stage45_curved_20261124/verification_manifest.json",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "8831104399b4df36058d95ed1fdae26876a75308",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/verification_manifest.json"
+    },
+    {
+      "id": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/work_packet.md",
+      "path": "n1/research/stage45_curved_20261124/work_packet.md",
+      "commit": "69a7af9016b7a02a9df451631da2b36521117231",
+      "blob_sha": "4d37f4fb13ef1c79f8fb66be39d448df36badff0",
+      "availability": "open_pull_request",
+      "pull_request": 101,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/work_packet.md"
     }
   ],
   "milestones": [
@@ -8069,6 +8315,36 @@
           "source": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a:n1/research/stage25_20261124/source_transfer_theorem.md",
           "sections": "2, 3, 4, 5, 6, 7",
           "scope": ""
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/verify_ward_residual.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/ward_residual_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
         }
       ],
       "dependencies": [
@@ -12183,6 +12459,46 @@
           "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
           "sections": "",
           "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/complete_subset_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_source_bound.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/pairing_independent_sources_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
         }
       ],
       "dependencies": [
@@ -12448,6 +12764,71 @@
           "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
           "sections": "",
           "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/README.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/coupling_uniform_normalizer_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/kernel/verify_coupling_uniform_normalizer.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cut_precision.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/curved_grouped_cuts_certificate.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/kernel_independent_review.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/scalar/verify_curved_grouped_cuts.py",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/work_packet.md",
+          "sections": "",
+          "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
         }
       ],
       "dependencies": [
