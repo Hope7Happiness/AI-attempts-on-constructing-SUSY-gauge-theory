@@ -30,6 +30,8 @@ conventions, complete fields and sources, and exact normalization.
 - Existing evidence count: 598. Route totals: 25 / 26 / 40.
 - Accepted assessment blob in both assessment files:
   `e28fe3f28260cc4fa3f0dbc7969bb96ac854e729`.
+- First durable checkpoint on this task branch:
+  `72e68167a985e53974e9eda9281e5df6587fb627`.
 
 The preceding task merged PR101. Its immutable scientific packet is
 `69a7af9016b7a02a9df451631da2b36521117231`; metadata integration is
@@ -76,27 +78,66 @@ Check whether these heads moved before importing later work. Issues96/PR102
 retain the curved scalar-history work. Issue103 retains the electric-current
 work. This task does not rewrite their directories.
 
-## Concrete next calculations
+## Calculations now preserved in this packet
 
-1. At a fixed terminal physical scale, turn the proved simple reference
-   Ward root into explicit denominator, endpoint, slope and root-shift
-   tolerances for all six complete amplitudes and their mass derivatives.
-   Derive the exact allowed backward mass domain. The mass agent owns the
-   task's `mass/` subdirectory.
-2. Bound those amplitude and derivative differences from the full
-   canonical source/interaction norm, including the physical denominator,
-   every fermion degree, all contacts and the mass mark. An assumed small
-   amplitude difference is not the desired source-interface theorem.
-   The sources agent owns `sources/` and the frontier audit.
-3. Derive the full stationary scalar action's cubic remainder, retaining
-   the exact quadratic term, all cut forces and the complete terminal
-   energy. Its direct bound must contain the full squared Euclidean field
-   norm; no volume-independent cubic supremum bound is asserted. Prove a
-   rooted coefficient version only if its composition/locality estimate
-   is actually established. The curved_scalar agent owns `scalar/`.
-4. Obtain distinct mathematical reviews, meaningful exact finite checks,
-   and a complete gate audit. The root agent integrates and checks actual
-   repeated-output membership against the new terminal tolerances.
+1. `mass_marks/complete_mass_mark_bounds.md` proves every mass derivative
+   of the complete original Wilson source minor with the exact falling
+   factorial and base `m+8`. It retains all saturation and arbitrary joint
+   gauge coefficients. The normalized reciprocal-partition formula gives
+   every derivative order. The new first-derivative bound sharpens the
+   former Cauchy estimate. Author: root; distinct reviewer: sources.
+2. `mass/terminal_ward_root_stability.md` gives complete determinant,
+   endpoint and slope margins, exact root-shift and interaction Lipschitz
+   bounds, and the interface with the existing backward mass graph.
+   `mass/ordered_limit_separation.md` gives the exact channel prefactor
+   13824 and the explicit scaled-channel bound with denominator
+   `15910068081600 (log N)^2`. Author: mass; distinct reviewer: root.
+3. `sources/canonical_norm_ward_comparison.md` derives those complete
+   amplitude and derivative hypotheses from either the original C10
+   decomposition norm or its canonical companion. It keeps the perturbed
+   physical denominator, all external tags and contacts, the vacuum term,
+   and the explicit C10-to-Wilson reference conversion. Author: sources;
+   distinct reviewer: curved_scalar.
+4. `scalar/stationary_action_remainder.md` proves the full stationary
+   action's real total-energy remainder and its all-degree rooted
+   coefficient bound, with an explicit factor `g_max`. It retains the
+   exact Schur quadratic, complete terminal null directions, all cut
+   forces and nonlinear displacement corrections. Its propagation labels
+   concern one fixed flat chart, not varying frozen parameters. Author:
+   curved_scalar; distinct reviewer: mass.
+
+The four finite verifiers and their scope are listed in
+`verification_manifest.json`. The all-order mass-mark replay includes
+16,384 source labels and 131,072 derivative bounds. The stationary replay
+keeps every coordinate of its declared compact example and exhibits a
+nonzero quartic error from replacing the stationary field by its linear
+part. Finite replays are not full physical Ward-root certificates.
+Do not repeat these checks merely because the conversation restarted.
+
+The complete gate decision is in `final_criterion_review.md`; the
+eighteen-candidate audit is in `frontier_audit.md` and its JSON companion.
+All original conditions and route totals remain unchanged.
+
+## Exact next missing theorem
+
+Apply the new estimates to the **actual repeated output**. The next
+calculation must do all of the following on the same original physical
+source family and prescribed simultaneous coupling trajectory:
+
+1. Prove a full relative density and source-dictionary comparison with
+   a reference whose physical Ward root has strict margins. The original
+   terminal Wilson reference in PR81 and the complete depth-dependent
+   `D_b` are different; their difference and the original fine-source
+   descendants must be included. A remainder small relative to `D_b`
+   does not supply this comparison.
+2. Show that the resulting complete value and mass-derivative budgets
+   obey equations (5)–(7) and (18) of the terminal root theorem, with
+   actual physical reality, normalization and an admitted mass interval.
+3. Prove the complete interacting map bounds, domain preservation and
+   image inclusion in equations (23)–(27) of that theorem at every step.
+   Match the scalar theorem's exact Schur quadratic and fixed-chart norm
+   to the prescribed next physical reference, while retaining rough
+   histories, Haar factors, all Majorana interactions and contacts.
 
 The decisive unproved implication remains that the actual repeated physical
 output lies in the admitted norm domain and has terminal error below those
@@ -113,6 +154,9 @@ existing milestone and coordination validators after metadata edits.
 Record exact proof, review, verification and branch heads in this file or
 the Issue when advancing the checkpoint. Keep Issue104 open while its
 declared continuation remains active; parent72 remains the broader goal.
+The Issue records the immutable published science and integration heads;
+the scientific manifest deliberately does not try to contain its own
+future commit hash. Shared metadata is reviewed separately from science.
 
 If the conversation reaches its length limit, the next conversation can
 resume from the current head of `codex/n1-stage41-ward-20261124`, this file
