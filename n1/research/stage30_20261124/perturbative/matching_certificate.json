@@ -1,0 +1,16 @@
+{
+  "scope": "Exact finite covariance, Gaussian composition, and coefficient arithmetic only",
+  "checks": {
+    "all_aliases": 27,
+    "position_space_rows": 27,
+    "transverse_covariance_b1": "1/4",
+    "transverse_covariance_b3": "99/140",
+    "gaussian_schur_determinant": true,
+    "gaussian_retained_covariance": true,
+    "haar_hessian_coordinate_invariance": true,
+    "gauge_log_coefficient": "-22/3",
+    "majorana_log_coefficient": "4/3",
+    "combined_log_coefficient": "-6"
+  },
+  "passed": true
+}

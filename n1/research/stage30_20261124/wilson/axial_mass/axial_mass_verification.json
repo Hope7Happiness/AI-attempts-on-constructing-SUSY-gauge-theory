@@ -1,0 +1,42 @@
+{
+  "scope": "Finite identities only; analytic thermal and mass bounds are proved in the notes.",
+  "center_geometry": {
+    "four_dimensional_sites": 16,
+    "plaquettes": 96,
+    "cube_closure_checks": 128,
+    "nontrivial_flux": -1,
+    "full_majorana_matrix_dimension": 192
+  },
+  "axial_and_sources": {
+    "full_majorana_matrix_dimension": 24,
+    "masses": [
+      -0.00038580246913580245,
+      0,
+      0.00038580246913580245
+    ],
+    "full_source_coefficients_checked": 96,
+    "source_degrees": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "kernel_saturation": {
+    "full_majorana_matrix_dimension": 24,
+    "kernel_dimension": 8,
+    "all_even_source_coefficients": 128,
+    "saturated_coefficient_absolute_value": 63.99999999999988,
+    "largest_unsaturated_coefficient_absolute_value": 1.2190754614294508e-14
+  },
+  "symbolic_normalization": {
+    "exact_symbolic_identities": 3,
+    "mass_interval": "[-1/2592,1/2592]",
+    "thermal_partition_lower_bound": "exp(-12 beta V) (1-1/2592)^(6V)",
+    "shared_mass_sequence": "N^(-N^5)"
+  },
+  "relative_tolerance": 2e-10,
+  "finite_residual_checks": 461,
+  "maximum_scaled_residual": 1.2190754614294508e-14,
+  "status": "passed"
+}

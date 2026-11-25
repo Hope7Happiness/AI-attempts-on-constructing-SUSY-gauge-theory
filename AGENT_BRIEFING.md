@@ -325,10 +325,10 @@ Run the coordination check from the main checkout:
 python3 -I -B coordination/manage.py check
 ~~~
 
-For scientific ledger work, use its immutable revision in a separate worktree. From a clone with the research branch available:
+For scientific ledger work, use its immutable revision in a separate worktree (all research revisions are reachable from `main`):
 
 ~~~sh
-git fetch origin main codex/n1-milestone-map-20261124
+git fetch origin main
 git worktree add --detach ../susy-assessment-e82670e e82670eaaf1b004d1687534df7379503668b00fb
 git -C ../susy-assessment-e82670e rev-parse HEAD
 cd ../susy-assessment-e82670e

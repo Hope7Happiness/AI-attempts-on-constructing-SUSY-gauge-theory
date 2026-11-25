@@ -1,0 +1,1417 @@
+{
+  "input_commit": "87d00813a98f6242ccf32d16198f39d3de8b7e2f",
+  "arithmetic": "Gaussian integers and fractions.Fraction only",
+  "word": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      3,
+      -1
+    ]
+  ],
+  "vertices": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "signed_areas": {
+    "01": "1",
+    "02": "1",
+    "03": "1",
+    "12": "1",
+    "13": "1",
+    "23": "1"
+  },
+  "complete_curvature_coordinate_count": 18,
+  "quadratic_monomial_count": 171,
+  "nonzero_quadratic_scalar_coefficients": 63,
+  "zero_quadratic_scalar_coefficients": 108,
+  "ordered_matrix_coefficients_differing_from_exponential_of_sum": 84,
+  "all_21_gauge_coefficients": [
+    {
+      "first_plane": "01",
+      "second_plane": "01",
+      "coefficient_of_fundamental_trace": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "second_plane": "02",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "01",
+      "second_plane": "03",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "01",
+      "second_plane": "12",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "01",
+      "second_plane": "13",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "01",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "02",
+      "second_plane": "02",
+      "coefficient_of_fundamental_trace": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "second_plane": "03",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "02",
+      "second_plane": "12",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "02",
+      "second_plane": "13",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "02",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "03",
+      "second_plane": "03",
+      "coefficient_of_fundamental_trace": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "second_plane": "12",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "03",
+      "second_plane": "13",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "03",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "12",
+      "second_plane": "12",
+      "coefficient_of_fundamental_trace": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "second_plane": "13",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "12",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "13",
+      "second_plane": "13",
+      "coefficient_of_fundamental_trace": "1/4"
+    },
+    {
+      "first_plane": "13",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/2"
+    },
+    {
+      "first_plane": "23",
+      "second_plane": "23",
+      "coefficient_of_fundamental_trace": "1/4"
+    }
+  ],
+  "all_171_quadratic_coefficients": [
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "01",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "01",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "01",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "01",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "01",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "02",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "02",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "01",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "02",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "02",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "01",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "02",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "02",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "02",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "03",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "03",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "12",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "12",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 2,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 3,
+      "second_plane": "13",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "13",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/4"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 1,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 1,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 2,
+      "exact_coefficient": "1/8"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 2,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "0"
+    },
+    {
+      "first_plane": "23",
+      "first_color": 3,
+      "second_plane": "23",
+      "second_color": 3,
+      "exact_coefficient": "1/8"
+    }
+  ],
+  "reversed_word_trace_equality": true,
+  "wilson_plaquette_fundamental_trace_coefficient": "1/4",
+  "wilson_prefactor_four_times_that_coefficient": "1",
+  "scope": "Exact finite local-curvature jet and normalization check; no analytic locality or milestone completion."
+}

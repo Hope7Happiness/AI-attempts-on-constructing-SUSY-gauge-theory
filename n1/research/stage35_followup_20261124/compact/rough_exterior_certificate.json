@@ -1,0 +1,87 @@
+{
+  "scope": "Exact center-valued exterior and plaquette signs; no field truncation or probability integration",
+  "passed": true,
+  "distinguished_free_link": {
+    "initial_vertex": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "direction": 0
+  },
+  "negative_exterior_free_links": [
+    {
+      "initial_vertex": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "direction": 0
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direction": 1
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direction": 2
+    },
+    {
+      "initial_vertex": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "direction": 0
+    }
+  ],
+  "number_of_negative_exterior_links": 6,
+  "all_forest_links_identity": true,
+  "all_solved_last_links_identity": true,
+  "all_coarse_edge_products_identity": true,
+  "six_conditional_staple_signs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "complete_conditional_gauge_energy_up_to_exterior_constant": "24*(1+cos(|u|/2))",
+  "minimum_at_minus_identity": "0",
+  "value_at_identity": "48",
+  "complete_fine_pfaffian_invariant_under_target_center_flip": true,
+  "event_radius_range": "0 < r <= pi",
+  "conditional_probability_upper_bound_for_|u|<r": "25920^8 * exp(9) * pi^4/(2*g^3) * exp(-24*(1+cos(r/2))/g^2)"
+}
