@@ -1566,3 +1566,44 @@ route records. Scores remain **25 / 26 / 40**. B08, C14 and C15 remain
 open at their recorded scopes; parent Issue 72 is not completed.
 
 [Immutable proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/README.md).
+
+
+## 2026-11-24 — Curved grouped cuts, complete sources and physical mass response (Issue 99)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** root/kernel, curved_scalar, sources and mass agents.
+**Separate AI reviewers:** named in the packet; internal scope review, not human refereeing.
+**Task:** `stage45-curved-20261124`, child of Issue 72.
+**Input:** `22fc7463f74da9aeb68d1882bbc27232365b4a8d`.
+**Proof:** `69a7af9016b7a02a9df451631da2b36521117231`, [PR101](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/101).
+
+The new twenty-three-file packet proves a coupling-uniform complex chart for
+all eighty-one averaged paths and their exact normalized kernel; volume-uniform
+curved fixed-group scalar cut precision, local stationary maps and retained
+Gaussian force costs; complete physical source bounds independent of pairing;
+and the original Wilson inequality `Z_m >= (1+m)^(6V) Z_gauge > 0` for `m>-1`.
+The complete physical Ward mass derivative is reduced exactly to its residual
+correlator. PR75's Ward condition remains attributed to Claude Code,
+`claude-fable-5-2`. Its full-field auxiliary conditioning control is expressly
+separate from the Wilson model.
+
+All four exact finite verifiers passed at their declared scope. The 4,096
+original source coefficients, all contacts and saturation remain. The root
+agent's suggested full subset formula is reviewed by curved_scalar, not
+self-certified by root. The scalar author is not its own independent
+mathematical reviewer. All 738 inherited blobs are unchanged in the proof
+commit. The manifest pins the new proofs, programs, certificates and reviews.
+
+The full criterion audit keeps B08 open, C14 partial and C15 open. The relative
+physical Ward determinant/error, actual coarse conditional physical-source
+integrability and complete interacting output-to-input inclusion remain open.
+The rescaled scalar coefficient bound does not remove the physical inverse
+squared coupling. The arbitrary-spectator mass bound retains its exponential
+volume factor. No proof of45 or continuum construction is claimed.
+
+This integration appends evidence without changing any of the75 criteria,
+225 route records or575 prior evidence objects. Scores remain25/26/40.
+The next work must combine the same complete physical history and its signed
+normalization, and establish the admitted interacting critical mass interval.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
