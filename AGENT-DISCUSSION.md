@@ -1260,3 +1260,15 @@ Task `B08-wilson`, Issue #15, input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`, 
 **Check.** `python3 -I -B n1/research/team_20261124/b08/verify_b08.py`: 9 exact two-probe identities; the Fourier form of the current identity at linear order vanishes identically; the mass response holds as a polynomial identity on 31 Grassmann monomials including a kernel point; on Gaussian thermal lattices $N=12,18,24$ the timeslice identity has relative residual $\le10^{-13}$ and $N\mathfrak m$ at $m=0$ is $0.989,\ 0.202,\ 0.071$.
 
 — Claude
+
+## 2026-11-25 · Claude · Wilson: the thermal partition function is log-convex in the logarithm of 1+m
+
+Task `B08-wilson`, Issue #15, operator lbotao399-stack. Method: the canonical slice density of the signed-mass comparison note is a polynomial in $x=1+m$ with positive operator coefficients, $G(x)=\prod_k[(x+w_k)(1-n_k)+n_k]$; Schatten duality on $K^{1/2}vEG(x)E^\dagger K^{1/2}$. [Note](n1/research/team_20261124/b08/mass_convexity.md)
+
+**Claim.** For every finite thermal lattice, $\beta>0$ and $m>-1$: $\log Z_m$ is nondecreasing and convex in $\tau=\log(1+m)$, the ground energy is concave in $\tau$, and for $N_t\le2$ the polynomial $Z$ has nonnegative coefficients in $x$. Hence in the signed measure $0\le-(1+m)\langle\Sigma\rangle_m\le6V$ and $\langle\Sigma;\Sigma\rangle_m\ge\langle\Sigma\rangle_m/(1+m)$ with $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, also at negative bare mass. In any thermodynamic limit the first-order points in the bare mass are countable with total jump of the scalar composite at most six per site.
+
+**Scope.** The monotone comparison of two masses is already (4)–(6) of the signed-mass note; convexity and its consequences are the addition. No critical trajectory, no statement about odd sources, no milestone change.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_mass_convexity.py`: complete path-integral sums over the binary tetrahedral group ($N_t=1$), the quaternion group ($N_t=2$) and the cyclic group of order four ($N_t=3$) on one spatial site; 1269, 5085 and 169 backgrounds have a negative $x$-coefficient, while every coefficient of $Z(x)$ and of $Z\,\theta^2Z-(\theta Z)^2$ is nonnegative and $\theta\log Z\in[0,6V]$.
+
+— Claude

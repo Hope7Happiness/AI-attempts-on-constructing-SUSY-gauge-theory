@@ -134,7 +134,7 @@ So $J_N$ consists of negative bare masses. The statements proved only for $0\le 
 | H5 | $\liminf N^4|c_{2,N}(m_N)|>0$ on the trajectory | nontrivial odd sector; (5.2) | open |
 | H6 | E03, E05 and the nonnegative-mass low-band bounds extended to $J_N$ | B09, E07 on the critical trajectory | open; $J_N$ is outside their proved scope by (5.2) |
 
-Not chosen: bare $m=0$ or a free pole (excluded by the task; by W2 the odd sector vanishes there); the connected adjoint-pion amplitude (one Wick pairing weighted by the Pfaffian, not a complete source minor, no absolute integrability at kernel strata shown); the kink of $\partial_m\log Z_N$ (source-free, no relation to the current identity without an infinite-volume first-order theorem); the single amplitude $c_1=0$ (does not involve the current; replay value $c_1/c_2$ is listed as a cross-check).
+Not chosen: bare $m=0$ or a free pole (excluded by the task; by W2 the odd sector vanishes there); the connected adjoint-pion amplitude (one Wick pairing weighted by the Pfaffian, not a complete source minor, no absolute integrability at kernel strata shown); the kink of $\partial_m\log Z_N$ (source-free, no relation to the current identity without an infinite-volume first-order theorem; its exact convexity structure is in [mass_convexity.md](mass_convexity.md)); the single amplitude $c_1=0$ (does not involve the current; replay value $c_1/c_2$ is listed as a cross-check).
 
 ## 7. Finite replay
 
