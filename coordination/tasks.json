@@ -902,6 +902,49 @@
         "n1/research/wilson_spin_winding/"
       ],
       "issue_number": 98
+    },
+    {
+      "id": "E03-wilson-physical-flux-current",
+      "title": "Control the original-time electric current and its high-flux contribution",
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Physical transfer decomposition of the temporal supercurrent, flux contact and estimates for exact bounded-probe insertions.",
+      "prerequisites": [
+        "The Wilson clover transfer, thermal flux entropy, spatial source dictionary and spin-winding comparison."
+      ],
+      "deliverables": [
+        "Signed and static-sector estimates, local current proxies, coupled kinetic contact, physical heat-trace bound, finite gauge-invariant transfer and norm-resolvent comparison on logarithmic running."
+      ],
+      "acceptance": [
+        "Keep the exact current, mark every cutoff and transfer placement, use the actual Gauss projection and distinguish a kinetic contact from a continuum supercharge."
+      ],
+      "excluded_claims": [
+        "Critical heat traces, supersymmetry restoration, physical supercharges and continuum local net are open."
+      ],
+      "depends_on": [
+        "E03-wilson-spin-winding"
+      ],
+      "source_commit": "b012ceb045c04def11e3ff57db66e127e145db87",
+      "sources": [
+        {
+          "path": "n1/research/wilson_spin_winding/README.md",
+          "ref": "b012ceb045c04def11e3ff57db66e127e145db87"
+        },
+        {
+          "path": "n1/research/wilson_signed_electric_flux/README.md",
+          "ref": "b012ceb045c04def11e3ff57db66e127e145db87"
+        },
+        {
+          "path": "n1/research/wilson_temporal_clover_sources/README.md",
+          "ref": "b012ceb045c04def11e3ff57db66e127e145db87"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_physical_flux_current/"
+      ],
+      "issue_number": 103
     }
   ]
 }
