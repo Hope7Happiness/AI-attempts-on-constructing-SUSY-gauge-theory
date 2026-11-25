@@ -81,9 +81,9 @@ mass derivative at least \(1/2\), and the whole coupling interval
 \qquad
 \text{width}=\frac1{68719476736}.
 \]
-No four-dimensional Wilson-lattice certificate has been executed.
-The physical six-polynomial compiler remains an explicit input
-obligation.
+No four-dimensional Wilson-lattice integral or root certificate has been
+executed. The physical six-polynomial compiler obligation is now supplied
+by the independently reviewed continuation below.
 
 ## Relation to the concurrent physical observables
 
@@ -109,3 +109,9 @@ the verified Wilson score remains 40/100.
 ## Complete spatial quadratic-source continuation
 
 The [separately reviewed physical spatial-source theorem](bilocal_sources/README.md) extends diagonal mass sources to noncommuting scalar kernels and arbitrary full-spinor quadratic kernels. It retains the original signed physical denominator, all degrees and contacts, and computes the complete physical trace-norm budget. Its local-composite, temporal-dressing and critical-trajectory limits are explicit.
+
+## Complete physical Ward-source compiler
+
+The [full Wilson compiler](physical_ward_compiler/README.md) now constructs every one of the six original Ward integrands and proves their scalar reality before compact integration. The period-six circuit retains all original coordinates, all thermal seams and every ordered clover word. Its exact expander and complementary-minor interface accept arbitrary full-source labels, including background kernels; operation and term limits fail explicitly without producing incomplete certificate inputs.
+
+The full-period executed coefficients, separately reproduced nearly saturated complex coefficients and eight exact physical zero modes are recorded in the author and independent certificates. The proof carefully separates these finite executions from the unexecuted complete monomial expansion, Haar integral, positive quotient response and critical-root certificate. The previous conditional Haar/Bernstein method remains unchanged.

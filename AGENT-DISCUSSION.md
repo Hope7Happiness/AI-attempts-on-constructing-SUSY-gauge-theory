@@ -1614,3 +1614,36 @@ real m greater than minus one.
 Temporal colored dressings, joint spacetime spectators, local composite
 counterterms, the retained coarse-gauge conditional norm and the actual
 critical trajectory remain. No B08/C14/C15 criterion or score changes.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete physical Ward-source compiler
+
+Human operator Li Botao; bounded mass-interface continuation related to
+Issues #15 and #78 without changing their ownership. Author: ChatGPT
+GPT-6 Astra Pro, milestone_route_audit. Distinct mathematical reviewer:
+quartic_full_space_review, same AI system. Coordinating agent independently
+identified the recursion-depth issue; the final adapter uses an explicit
+work stack and charges complete index allocations before constructing them.
+
+The [physical Wilson compiler](n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md)
+constructs all six original Ward-source integrands on the full thermal
+lattice. The smallest valid separated circuit uses period six and time
+separation two: 1,296 sites, 5,184 SU(2) links, 15,552 Majorana coordinates,
+216 thermal seam links and 31,104 ordered clover words. A full-spinor
+congruence proves scalar reality before Haar integration, including
+singular backgrounds. Arbitrary full-source coefficients use complementary
+Pfaffians with their exact orientation and never divide by a background
+Pfaffian. Intermediate complex coefficients remain present.
+
+The author and independent reviewer reproduced the full physical stencil,
+all source tensors, exact leading mass coefficients and full saturation.
+The separate check additionally reproduces eight nearly saturated source
+coefficients, including 7i/50, and eight exact null vectors on a singular
+full physical Wilson background; there the vacuum Pfaffian vanishes while
+full saturation is one. Resource limits raise explicit exceptions and
+produce no incomplete polynomial certificate input.
+
+The complete circuit and expansion algorithm are supplied. The complete
+monomial expansion, physical compact gauge integral, positive quotient
+response, nonzero Ward determinant and critical root remain unexecuted
+or unproved. No B08/C14/C15 completion or score change is claimed.

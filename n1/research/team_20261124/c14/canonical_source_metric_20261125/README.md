@@ -17,8 +17,9 @@ Its [mass certificate packet](continuation/ward_mass/README.md) supplies
 exact Haar integration, full-interval Ward-quotient tests and a
 sign-preserving coupling neighborhood. The ordered mass window fits the
 new signed-source domain when `N^2 >= 54*M`. The executed control is a
-complete twelve-Majorana SU(2) algebraic example; no four-dimensional
-Wilson-lattice certificate is claimed.
+complete twelve-Majorana SU(2) algebraic example. The newer physical
+compiler below supplies the full Wilson source circuit; a physical
+compact integral and root certificate remain unexecuted.
 
 Both contributions have separately attributed AI reviews. Their
 finite-volume constants do not establish the uniform physical-resolution
@@ -117,3 +118,9 @@ edited. Wilson remains **40/100**.
 ## Complete physical spatial quadratic sources
 
 The [reviewed spatial quadratic-source packet](continuation/bilocal_sources/README.md) proves sharp coefficient norms for noncommuting spatial scalar kernels and a complete trace-norm source bound for arbitrary full-spinor spatial quadratic kernels. Every source degree, original linear-source contact and time word in the stated class is retained on the original physical Wilson measure for m greater than minus one. Exact physical scaling gives a uniform bound at fixed spatial trace-norm resolution; local scalar sources retain their inverse-cube spacing loss. The full critical source hierarchy remains open.
+
+## Complete physical Wilson Ward compiler
+
+The [reviewed physical compiler](continuation/physical_ward_compiler/README.md) supplies all six original Ward-source integrands on the complete thermal lattice. At period six and time separation two, it retains 1,296 sites, 5,184 SU(2) links and 15,552 Majorana coordinates. The exact scalar-reality theorem holds before Haar integration, including singular backgrounds. Complementary Pfaffians retain every source coefficient without division by a background Pfaffian.
+
+The author and distinct reviewer checked the full stencil, clover words, source tensors, exact leading mass coefficients and full saturation. The separate review also checks eight exact zero modes on a singular physical background. The complete polynomial expansion algorithm uses explicit finite work limits and returns no partial certificate on failure. A full monomial expansion, physical gauge integral, response lower bound and critical root remain open; B08 receives no completion point.
