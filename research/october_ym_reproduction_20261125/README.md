@@ -17,17 +17,19 @@ attributed source, mathematical-reading, replay and review roles.
 The official source-integrity stage has passed on a separate local copy.
 The pinned Lean 4.32.0 toolchain and dependencies have been installed, the
 dependency cache has completed, and the official full source build is running.
-At 13:36:42 UTC on 25 November, 2,348 project modules had compiled freshly,
-including 2,342 `YM` modules, without a source-build error. The log contained
+At 14:24:24 UTC on 25 November, 2,530 project modules had compiled freshly,
+including 2,524 `YM` modules, without a source-build error. The log contained
 47 warning lines, including the expected reference-challenge `sorry` and
-original linter warnings. This is progress evidence, not successful completion
-of the build. Both supplementary audit queues were still waiting and had
-issued no Lean commands.
+original linter warnings. The exact submitted-target import closure contains
+9,470 project modules, of which 9,457 are `YM`; cached external package
+modules are outside that count. These are source-closure and progress counts,
+not a runtime estimate or successful completion of the build. Both
+supplementary audit queues were still waiting and had issued no Lean commands.
 Live and final compiler evidence is retained under [replay/](replay/).
 The official runner's `result.json` is authoritative for its own run;
 `running`, `failed`, and interrupted runs are not successful verification.
 
-| Acceptance gate | This run's status at the fourth mathematical checkpoint |
+| Acceptance gate | This run's status at the fifth mathematical checkpoint |
 |---|---|
 | Original submitted bytes | Passed: 9,508 files |
 | Review source and OS correspondence | Passed: 43 review files; four exact correspondence declarations |
@@ -135,7 +137,8 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     give the nonlinear bounds with common coefficient `6C²+C`.
     The original gauge-field arguments, whole path lengths and the
     distinct `fiery`, `largeT`, `temp` and `till` scales are retained.
-    Construction of the small-link gauge bound remains an upstream input.
+    The unhit small-link gauges are constructed in unit 21; the remaining
+    E01/E04 and analytic local-field suppliers retain their stated scope.
 18. [Repeated Mayer logarithm](understanding/repeated_mayer_log_derivation.md):
     the full repeated-label series keeps `1/(m+1)!`. Parent counting
     gives `binomial(2m,m)*m! ≤ 4^m*m!`; graph cancellation precedes
@@ -153,7 +156,46 @@ current official `all` runner; see the [acceptance audit](source_identity_and_ac
     orthogonal label action establish the middle exchange in vacuum
     matrix elements. Dense whole-word vectors and two continuity
     extensions give the commutativity of the actual closed algebra.
-    The long-time word limit and chamber construction remain inputs.
+    The long-time whole-word limit is derived in unit 22 and the original
+    slab/Steady producers in unit 26; chamber construction remains separate.
+
+21. [Unhit small-link gauges and actual paths](understanding/unhit_gauge_stitches_derivation.md):
+    exact slab counting, macro averaging, predictor branches and actual
+    forest hikes construct the E08/E02 gauge used by the nonlinear step.
+    One chosen gauge controls the whole required window for the fixed
+    anchor. The two predictor branches, seam endpoints, integer floors
+    and every power of the radius are retained.
+22. [Complete long-time word limit](understanding/whole_word_train_limit_derivation.md):
+    the actual heat limit gives the exact two-term norm estimate
+    uniformly in arbitrary transverse displacements. Anchored recursion
+    retains the whole ordered operator product, and the empty-word
+    pairing gives the scalar limit used by the character construction.
+23. [All-history filters and every alias](understanding/all_history_filter_alias_derivation.md):
+    tracker existence and the literal block average give the principal
+    coefficient and `4+8/3=20/3≤8` induction. All four alias directions
+    contribute the complete bound `256`; nonzero aliases retain the
+    common reciprocal collar. Feed, high-frequency, noise and drain
+    costs remain on the same history with their exact scale thresholds.
+24. [Signed forced-density scalar restoration](understanding/forced_scalar_restoration_derivation.md):
+    the deleted-gas logarithm, signed regular subtraction, unhealthy
+    scalar compensation and repeated-address exponential reconstruct
+    the full forced gas. Both kinds of factorial and every original
+    incidence and inventory test remain. Absolute sums justify the
+    merger, and the actual Scroll/Emit scalar normalization is retained.
+25. [Actual forest-averaged physical restoration](understanding/forest_averaged_restoration_derivation.md):
+    a full invertible coordinate change preserves the vacuum determinant.
+    The local Haar/Gaussian comparison proves dependence on the whole
+    required forest window; independent parent-block choices then
+    justify the product of averages. The logarithm is formed from those
+    actual averaged activities. Signed repeats, full inventories, fixed
+    alphabets and every scalar factor give the exact pointwise push.
+26. [Original slab operators and transverse invariance](understanding/slab_steady_producer_derivation.md):
+    the complete reflected Gram word contains four copies per replica.
+    Uniform scale choices and every finite word sum produce the bounded
+    slab operators. Exact width padding and dense readback give one
+    coherent family. Full orthogonal covariance and the heat limit
+    separately prove transverse invariance of the whole unselected
+    heat-fixed space, before any phase-uniqueness selection.
 
 The source-level point recovered beyond the prior conditional-reset audit is
 `VerifiedReset.Use.Machine.packet`: it supplies both `Income` and `Remainder`
@@ -164,7 +206,7 @@ retain these properties. This is a traced proof interface; the deep analytic
 providers have separately recorded detailed readings below; the remaining
 frontier and complete replay still have to be closed.
 
-The sixteen source registries under [understanding/](understanding/) record exact
+The twenty-two source registries under [understanding/](understanding/) record exact
 file hashes and declaration tokens, distinguish definitions from proof-body
 readings, and identify imported estimates. Their checker authenticates local
 file identity and token locations only. It does not prove a supplier edge,
@@ -204,13 +246,14 @@ Our replay record lists local setup, resource adjustments and actual failures.
 
 The first prerequisite is the **complete unchanged-source replay**, including
 all three substantive Comparator endpoints. In parallel, continue from the
-reading frontier recorded separately in each derivation: cumulative-filter
-and alias estimates, upstream physical Taylor matching, construction of
-the unhit small-link gauges, the exact forced-density restoration after
-forest averaging, the long-time whole-word limit, and the chamber and
-relativistic reconstruction internals. The metric construction, local
-nonlinear estimate, repeated logarithm, character measure and ground
-commutativity now have their own bounded derivations and reviews.
+reading frontier recorded separately in each derivation: upstream physical
+Taylor extraction and its paid remainder, the remaining E01/E04 local-field
+suppliers, the analytic production of Cash/Renewed/Captain and local covariance,
+the mixed-cell bounds behind slab construction, the countable horizon and
+unique-heat selection, and the chamber and relativistic reconstruction
+internals. The cumulative filters, all aliases, unhit gauges, signed scalar
+restoration, actual forest-averaged density, whole-word limit and original
+slab/Steady producers now have their own bounded derivations and reviews.
 Each completed reading unit must give its exact
 hypotheses, formula, estimate, supplier and source. The checkpoint manifest
 binds the reviewed note hashes; it does not convert the remaining imported
@@ -240,6 +283,12 @@ milestones and scores are unchanged. No new mass-gap or uniqueness claim is made
 | Repeated Mayer logarithm | `identify_october_source` | Root |
 | Full metric at every period | `ym_proof_understanding` | Root |
 | Ground-algebra commutativity | `pure_ym_replay` | `ym_proof_understanding` |
+| Unhit small-link gauges and full stitches | `identify_october_source` | Root |
+| Complete long-time word limit | `pure_ym_replay` | `identify_october_source` |
+| All-history filters and aliases | `ym_proof_understanding` | `pure_ym_replay` |
+| Generic signed forced-density restoration | Root | `identify_october_source` |
+| Actual forest-averaged physical restoration | Root | `identify_october_source` |
+| Original slab operators and transverse invariance | `pure_ym_replay` | Root |
 | Actual compiler replay and receipts | `pure_ym_replay` | Root receipt/source audit |
 | Current priority and repository integration | Root | Separate packet review |
 

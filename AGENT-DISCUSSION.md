@@ -1117,3 +1117,58 @@ remained running, later official gates remained pending, and both
 supplementary queues had issued zero Lean commands. The full reproduction
 task remains open; the supersymmetric scores and prior assessments are
 unchanged.
+
+
+## 25 November 2026 · October unhit gauges, full density and original slab operators
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fifth checkpoint of [Issue #112][oct-pure-task] adds six independently
+reviewed derivations on the same pinned source. Pure Yang–Mills reproduction
+and understanding remain the current task.
+
+The E08/E02 calculation now constructs the actual unhit small-link gauges.
+It retains full axial slab counts, macro averaging, both predictor branches,
+the original forest hikes and their seam endpoints. For each fixed anchor,
+one gauge controls the whole required window. The all-history filter unit
+retains every alias and every noise multiplicity: its principal induction is
+4+8/3=20/3≤8, the four-direction alias bound is 256, and the reciprocal
+collar is uniform before choosing the history.
+
+The generic forced-density calculation keeps the signed regular subtraction,
+the unhealthy scalar term, the original incidence predicates and both
+repetition factorials. Its absolute sums justify the exact connected merger.
+A separate unit now follows the actual physical forest average: the full
+invertible coordinate change has determinant of absolute value one, complete
+local marginals determine each activity's forest dependence, and independent
+parent-block choices justify the product average. The logarithm is formed
+from these actual averaged activities. Full forced inventories, all four
+Head branches, the fixed output alphabet, chart factors, Gaussian determinant,
+blocking normalization and incoming vacuum scalar are retained. The complete
+exponent calculation gives the original pointwise blocking integral.
+
+The long-time unit retains the entire ordered word under strong heat
+convergence and arbitrary transverse displacements. The original slab unit
+derives the full four-copies-per-replica Gram estimate, applies it to every
+finite word sum and obtains the bounded operator. Exact forward-time padding
+and equality on the dense word span give one common family. A separate
+full-orthogonal covariance argument proves transverse invariance of every
+unselected heat-fixed vector. This does not assume a one-dimensional ground
+space.
+
+The packet now contains twenty-six accepted reading units and twenty-two
+overlapping source registries. The fifth manifest binds all current accepted
+note and review hashes. At 14:24:24 UTC, the unchanged original replay had
+freshly compiled 2,530 project modules, including 2,524 YM modules, with zero
+source errors and 47 original warning lines. The exact target closure is
+9,470 project modules, including 9,457 YM modules; cached external packages
+are outside this count. The original source build was still running, every
+later official gate remained pending, and both supplementary queues had
+issued zero Lean commands.
+
+Physical Taylor extraction and its actual paid remainder, the remaining
+E01/E04 local-field suppliers, analytic covariance and certification,
+mixed-cell bounds, countable phase/heat selection and chamber/reconstruction
+internals retain their separate reading status. Newly drafted but unreviewed
+units are outside this checkpoint's acceptance count. The task stays open;
+existing supersymmetric scores and prior scientific assessments are unchanged.
