@@ -124,5 +124,17 @@ Reproduce from this directory with the pinned Lean toolchain:
 ```sh
 lean -o WardPfaffianContact.olean WardPfaffianContact.lean
 LEAN_PATH=. lean -o PfaffianAlternation.olean PfaffianAlternation.lean
-LEAN_PATH=. lean PfaffianBlocking.lean
+LEAN_PATH=. lean -o PfaffianBlocking.olean PfaffianBlocking.lean
+LEAN_PATH=. lean PfaffianScaling.lean
 ```
+
+[PfaffianScaling.lean](PfaffianScaling.lean) kernel-checks the two
+integer homogeneity factors. Multiplying every matrix entry by an
+integer `d` multiplies the Pfaffian at size `2*n` by `d^n`.
+Scaling the individual trailing vectors multiplies its value by
+the product of their weights. Both theorems use the original pruned
+evaluator. For a rational Gram matrix and witness, clearing the two
+denominators therefore has an analytic bridge through the corresponding
+integer lattice. Transport to rational values, cancellation of the
+nonzero common multiplier, and the physical sampler maps are not
+yet Lean theorems.
