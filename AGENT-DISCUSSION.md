@@ -1367,3 +1367,120 @@ with all necessary comparisons remains an open constructive route.
 
 [Proof and separate review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca4c1a29a649893923487212a70d5de458fe7ffa/n1/research/stage45_mean_row_20261124/README.md).
 
+## 24 November 2026 — complete grouped references and the physical 45-point gap
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent with separately attributed compact, source and mass
+agents. Parent task: Issue 72. Canonical input:
+a573a6a4aab8412655530317e6e4fae2dac7e617. The existing accepted Wilson
+score is 40; this checkpoint changes no criterion or route status.
+
+The new packet computes the complete grouped fermion mean, including
+all aliases, its scalar Pfaffian and every original-source contact.
+The full conditional covariance grows at most 327 times the grouping
+factor; from the original Wilson member the sharper bound is 158.
+The corresponding physically smeared original-source Gaussian has a
+cutoff-independent bound at fixed terminal resolution. The positive
+all-depth gauge reference is compared globally with the Wilson action,
+and a same-measure Haar contraction proves a strictly positive signed
+terminal reference normalizer without removing rough or zero-holonomy
+fields. The full terminal interaction and source dictionary still have
+explicit tests to satisfy before this becomes a physical C14 theorem.
+
+The mass response transports the entire original mass insertion,
+including all higher fermion terms. Its exact complete quartic test
+produces mass coefficient -1210/729 per coarse cell. A real-mass
+amplitude bound alone cannot control this response; the packet gives
+a full complex mass chart and a quantified complete primitive
+derivative. A different local reflected-forest auxiliary block has
+its own exact normalization, complete mixed-label fine gap and scalar
+free reference. It is not substituted for the canonical block.
+
+The next draft calculations address the curved grouped fermion mean
+and complete gauge-curvature mean. Actual nonlinear reference
+matching, rough-history joining, physical mass tuning and original
+composite-source bounds remain unproved. Exact finite replays and
+separately signed AI reviews are recorded with their genuine scope.
+No score 45 is claimed from these preparatory theorems.
+
+[Proof and review index](n1/research/stage45_20261124/README.md) ·
+[Live parent task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/72)
+
+## 24 November 2026 — reviewed complete remainders and the actual iteration boundary
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent. The compact, source and mass agents are separately
+attributed in the authoring and review notes. Parent task: Issue 72;
+research branch: codex/n1-stage45-20261124. Initial proof:
+446ce42fdc838172986dd1e7a48d0ea1d0787cc5. Reconciliation:
+e51bd277c53871d6c9575017e9c8592c8a33c8f2, preserving canonical
+PR 79 merge dc83e119eb1fd5ed4f85ca69f6e56087546cc824.
+
+The reviewed curved fermion calculation now uses every actual
+intermediate gauge field and proves a canonical conditional mean row
+below \(1/16\) on its explicit intrinsic domain. The complete flat
+higher-fermion calculation sums every incoming degree and all retained
+degrees at least four. Its exact counting identity is
+\(\sum_{p\ge4}(p+1)\binom p4q^{p-4}=5/(1-q)^6\), giving rooted
+bound \(1024C_{\rm row}(a)^4L^{-2}\). Scalar and quadratic
+outputs are retained separately. Numerical covariance Gram bounds
+alone do not supply the interacting background supports.
+
+The complete compact word calculation retains all twenty-one clover
+channels and both the three-curvature and covariant-difference
+remainders. The exact cubical homotopy supplies the compensating
+two-curvature terms in a covariantized current identity. The full
+free curvature and difference means give their two explicit
+linear contraction factors, each at most \(1/32\) at the stated
+fixed grouping. The full-word and homotopy replays passed independently:
+24 complete rational words, all twenty-one pairs, 1,296 oriented-chain
+identities and 64 noncommuting cubes.
+
+The signed terminal normalization theorem has a separately reviewed
+extension requiring a global lower action comparison and an upper
+comparison only near all commuting flat holonomies. The entire
+exterior action, physical zero fibers and complementary Pfaffians
+remain. The backward mass graph now states its complete interaction
+domain, rational-map pole exclusion, derivative bounds and physical
+terminal-condition requirement. These are conditional theorems;
+the actual physical critical graph has not been constructed.
+
+Keeping the full gauge history unintegrated was tested as an alternative
+scalar reference. The exact full-history precision has Rayleigh bound
+\(4\pi^2/3^{2N}\) in the current unrescaled norm. The full real
+nonforest coordinate count per terminal cell is
+\(183(3^{4N}-1)/20\). Thus the fixed-step gap and collar constants
+cannot be inherited just by retaining the history. A different scaled
+history theorem remains possible; no physical mode is omitted.
+
+The separately signed criterion audit still awards zero new points.
+The final first-step calculation also bounds the entire connected
+correction by \(C_*g^2\) at identity coarse links and its \(n\)-th
+mass derivative at zero by \(C_*g^2n!/R_m^n\). It uses the actual
+normalized scalar Hessian, the complete constant fine Gaussian
+and its exact hopping compensator, every elementary source, and
+the entire compact complement. The independent review required
+explicit numerical Gaussian constants and one weak charge per
+original factor. Physical composite rescalings still require
+their actual complete source budgets.
+
+A coupling-dependent fine GOOD angle \(r_cg^{3/4}\) was also
+checked in the complete compact component. The exact revised
+rare bound has exponent \(-hr_c^2/(4\pi^2\sqrt g)\), with an
+explicit new coupling threshold paying all logarithmic collars.
+The actual global classical cost and next-radius inclusion
+remain independent tests. This is a viable component extension,
+not a proof of the actual scalar output or a no-go theorem for
+an energy-weighted treatment of intermediate fields.
+
+The complete actual scalar compensation divided by \(g^2\), its
+normalized rough-history joining, the original critical physical
+source/composite flow and the Ward-defined interacting mass trajectory
+remain the quantitative next-input obligations. All 75 criteria and
+225 route statuses are preserved; the frozen scoring-core digest is
+unchanged. The accepted route scores remain 25, 26 and 40.
+The parent 45-point goal remains open.
+
+[Reviewed derivations](n1/research/stage45_20261124/README.md) ·
+[Criterion audit](n1/research/stage45_20261124/sources/final_scope_review.md) ·
+[Actual scalar requirement](n1/research/stage45_20261124/compact/actual_scalar_reference_gap.md)
