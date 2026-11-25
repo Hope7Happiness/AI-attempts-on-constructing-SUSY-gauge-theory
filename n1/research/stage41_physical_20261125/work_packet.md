@@ -21,6 +21,11 @@ The immediate physical gap is a nonzero signed separated Ward determinant with e
 2. mass/: actual-model reflection and full two-step-strip spectral identities for the six original Ward amplitudes.
 3. scalar/: the complete scalar coefficient of one actual canonical blocking output, including the frozen determinant, stationary Pfaffian, Haar and full interacting logarithm, with the exact original next-reference and flat-holonomy terms.
 
+The actual transfer calculation also yields the full normalized thermal-state
+mass-response bound, including its fixed-space normalization and the separate
+derivative of a mass-dependent insertion. This is within the original mass
+response scope and introduces no change to the renormalization condition.
+
 Each calculation must retain the exact source family and original spinor notation, specify its admitted domain, and obtain a distinct internal AI review. Finite tests certify only their executed finite statements.
 
 ## Imported pins
@@ -30,3 +35,42 @@ PR75 437bce05fdfb2d49052d14d78b1ffa0555028145; PR80 0026f50474b004681839f3a75f83
 ## Acceptance
 
 No change to the 75 criteria, 225 route records or assessment bytes. Preserve all 622 inherited evidence records. A bounded result may be accepted without completing its milestone. Only a whole unchanged criterion with separate scope review can increase the score from 40. The native-route clause of B08 stays unchanged.
+
+## Exact retained full acceptance
+
+The following clauses are copied from the input ledger. They are not replaced
+by the bounded deliverables above.
+
+### B08
+
+1. Specify a gauge-invariant renormalization condition defining the soft gluino mass and prove the required bare trajectory exists in the interacting theory.
+2. Wilson: control additive tuning and show the critical hopping trajectory stays in a domain where the needed locality and physical-source estimates apply.
+3. Native: prove that the exact axial source symmetry fixes the soft-mass coefficient of the full renormalized local output, including induced higher-fermion terms. Merely setting the bare scalar mass to zero or studying a free pole does not qualify.
+
+### C14
+
+1. Prove the physical-resolution infrared/source integrability estimate actually needed for the chosen observables and blocking norm.
+2. Retain near-zero quartets and topological saturation; use weighted source coefficients or a valid low-moment/resolvent criterion.
+3. For the chiral-pair route, control the near-zero expectation ratio and separated profile factor, or replace that route by another proved normalization mechanism.
+
+### C15
+
+1. Combine small-field integration, its complement, massless source control, and operator extraction into one theorem for the same actual regulator.
+2. Show that every output parameter and interaction satisfies the stated next-step input hypotheses with explicit constants.
+3. Preserve the declared source normalization, gauge covariance, and axial/breaking law under the same step.
+
+### C18
+
+1. Extract the extensive vacuum contribution and bound the remaining normalization in the same scale induction.
+2. Show that normalized retained source functionals inherit the stated uniform bounds after all gauge and fermion integrations.
+3. Prevent an uncontrolled exponential-in-volume numerator/denominator loss from re-entering physical observables.
+
+## Attribution and review allocation
+
+Source author: sources agent, with root's exact small-period extension and
+discussion of the full mass-mark comparison. Distinct reviewer: curved_scalar.
+Scalar author: curved_scalar, with root's explicit logarithmic-coupling
+substitution; distinct reviewer: mass. Mass author: mass; distinct reviewer:
+root. The full-criterion reviewer relies on the distinct source review for
+their own authored source result. All are GPT-6 Astra Pro under Li Botao;
+none is described as external human refereeing.
