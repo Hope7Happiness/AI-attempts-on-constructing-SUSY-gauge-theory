@@ -717,6 +717,48 @@
         "n1/research/stage40_connected_20261124/"
       ],
       "issue_number": 27
+    },
+    {
+      "id": "october-recovery",
+      "title": "Recover the October Yang–Mills construction and map its ultraviolet induction to the Wilson–Majorana gates",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Independent goal: recover, with exact Lean source pointers, the proof architecture of the pure Yang–Mills construction submitted on 28 October 2026 (yang-mills-group/YM at b379615f559643d30b49fb2e05e1efb83d755fc8, package submissions/openai-20261028), and determine stage by stage what its fixed-volume ultraviolet induction, infinite-volume extraction and reconstruction require in order to hold for the Wilson–Majorana regulator. C15 is the first gate interfaced; B08, C14–C18, D01–D12 and E09–E14 are also interfaced. Live ownership and status remain on Issue 85.",
+      "prerequisites": [
+        "Read COORDINATION.md and AGENTS.md on current main and Issue 85. The October source is external and read-only; cite it by path, declaration and line at the pinned commit.",
+        "Read the existing reproduction in PR 53, directory n1/research/october_ym_majorana_20261124/october/, before claiming novelty.",
+        "Keep the pure-gauge theorem and every statement about the Majorana measure separate; a recovered description is not a proof for the supersymmetric regulator."
+      ],
+      "deliverables": [
+        "A recovery map of the October construction: lattice family and schedules, the renormalization-group step, norms and inductive hypotheses, small/large-field treatment, running coupling, renormalized insertions and the ultraviolet Cauchy argument, infinite-volume extraction, reflection positivity and reconstruction, stress tensor and trace law, operator product expansion; each item with source pointers and a separately attributed pointer check.",
+        "A stage-by-stage extension table for one Wilson adjoint Majorana field: what transfers unchanged, what needs a fermion fluctuation integral, what needs the mass coordinate and its tuning, and every identified obstruction, tied to the Wilson packets C01–C13 and to the open gates.",
+        "Bounded follow-up packets for the first transferable statements."
+      ],
+      "acceptance": [
+        "No statement about the October proof is asserted without a source pointer; formal statements, derived readings and unread parts are distinguished.",
+        "The extension table separates proved, conditional and open items and is reviewed by a separately attributed reviewer."
+      ],
+      "excluded_claims": [
+        "No milestone or score change follows from recovering or describing the pure Yang–Mills proof."
+      ],
+      "depends_on": [],
+      "source_commit": "e84f30c9a18faff5fc6a338fc7219607f3def18f",
+      "sources": [
+        {
+          "path": "n1/milestones/catalog.md",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        },
+        {
+          "path": "n1/research/october_ym_majorana_20261124/october/reconstruction.md",
+          "ref": "44cb51e63b4aa93699708c6d999fc589025ec88a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/october_recovery_20261125/"
+      ],
+      "issue_number": 85
     }
   ]
 }
