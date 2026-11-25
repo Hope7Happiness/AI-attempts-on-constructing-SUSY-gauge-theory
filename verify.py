@@ -27,6 +27,7 @@ if __name__ == "__main__":
         "n1/research/wilson_bare_coupling_window/verify_window.py",
         "n1/research/wilson_local_gauge_marginal/verify_effective.py",
         "n1/research/wilson_thermal_mass_root/verify_roots.py",
+        "n1/research/wilson_compact_ward_root/verify_ward.py",
         "n1/gauge_spacing.py",
         "n1/physical_gluino_block.py",
         "n1/infrared_gluino_sources.py",

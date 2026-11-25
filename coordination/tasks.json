@@ -699,6 +699,45 @@
         "n1/research/wilson_thermal_mass_root/"
       ],
       "issue_number": 70
+    },
+    {
+      "id": "B08-wilson-compact-ward-root",
+      "title": "Resolve the two-projection supercurrent mass zero in the compact thermal Wilson measure",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Determine the ordered supercurrent mass, its first probe-dependent correction and the necessary mass window on simultaneous refinement.",
+      "prerequisites": [
+        "Fixed-period compact curvature residue and the actual two-projection Ward functional."
+      ],
+      "deliverables": [
+        "Positive ordered Ward determinants, existence and asymptotics of local Ward mass zeros, exact finite replay and separate review."
+      ],
+      "acceptance": [
+        "Retain the original clover, Majorana contraction and harmonic curvature. Prove the order of the limits and compare to simultaneous running."
+      ],
+      "excluded_claims": [
+        "The running critical trajectory, global-SUSY master equation and full continuum construction remain open."
+      ],
+      "depends_on": [
+        "B08-wilson-separated-thermal-root"
+      ],
+      "source_commit": "eb2eda478c50c07ba5a786666c6a0be128151c60",
+      "sources": [
+        {
+          "path": "n1/research/wilson_thermal_mass_root/local_plaquette.md",
+          "ref": "eb2eda478c50c07ba5a786666c6a0be128151c60"
+        },
+        {
+          "path": "n1/research/team_20261124/b08/README.md",
+          "ref": "41bcb5fb6e2d0d1bd3d41528131bc1309b7949ac"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_compact_ward_root/"
+      ],
+      "issue_number": 78
     }
   ]
 }
