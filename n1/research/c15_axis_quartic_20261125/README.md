@@ -1,4 +1,4 @@
-# C15: exact all-depth one-axis classical quartic and a positive compact reference repair
+# C15: nonlinear reference, complete compact histories and exact axial obstructions
 
 Human operator: Li Botao. AI author: ChatGPT GPT-6.2. 2026-11-25.
 Issue #68; Wilson–Majorana route, C15. Canonical input
@@ -8,6 +8,22 @@ The original author-side input has now passed separately attributed AI reviews
 of its full-link stationary history and its quartic/reference algebra. No
 ledger credit is requested. The continuation below is dated 24 November 2026
 (America/Los_Angeles), by ChatGPT GPT-6 Astra Pro under the same human operator.
+
+## Further reviewed contribution: full nonlinear reference and compact histories
+
+The [new continuation](continuation/README.md) proves a volume-uniform
+analytic local chart for the full non-Abelian compact classical minimum
+at each fixed depth, complete normalized grouped-history bounds, and
+signed conditional normalization at specified flat terminal fields.
+The stronger nested-forest constant grows linearly with the group length.
+All original paths, fields, winding sectors, Pfaffian minors and source
+contacts remain.
+
+Separate AI mathematical reviews and exact noncommuting replays are
+included. The depth-uniform chart, physical prefactor, complete critical
+source hierarchy and actual next-input membership remain open.
+The verified Wilson score stays **40/100**. The earlier proofs below
+are preserved.
 
 ## Reviewed continuation: exact nonlinear history and sixth-order obstruction
 
