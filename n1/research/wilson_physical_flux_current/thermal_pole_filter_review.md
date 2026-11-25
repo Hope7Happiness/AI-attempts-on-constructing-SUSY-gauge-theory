@@ -158,3 +158,45 @@ $$
        -\sqrt{\frac{C_{N,M}K}{\log(1/g)}} .
 $$
 The denominator is uniformly bounded below at small coupling for every unit polarization by its positive free limit. Consequently for each fixed $K\ge0$ the infimum of this relative discrepancy over all conserved $Q$ with the stated energy bound tends to one. The zero operator is allowed in this comparison class and realizes the matching upper bound. This is an assertion about the specified gauge-invariant probe and its original odd variation.
+
+## Midpoint transport with variable gluino mass
+
+Take even $M=N\ge10$, time $t=N/2$, and a fixed positive axial Fourier label $j<N/2$. Write $k_1=2\pi j/N$, $q=4\sin^2(k_1/2)$ and $b=1+m+q/2$ for the Wilson row at $|m|\le1/2592$. Let $E_b,E_f$ denote the positive dimensionless gauge and gluino pole energies. The nonzero spatial sine implies $E_f>0$ because
+$$
+ \cosh E_b=1+q/2,\qquad
+ 2b(\cosh E_f-1)=(b-1)^2+\sin^2k_1,\qquad
+ 2b(\cosh E_f-\cosh E_b)=m^2-q^2/2 .
+$$
+The last identity follows by substituting $\sin^2 k_1=q-q^2/4$. The central thermal Pfaffian in (11) is positive throughout this mass interval: $b$ for each spatial mode is positive and every factor $1+e^{-NE_f}$ is positive, with the zero-energy case allowed for the spatial zero mode. Equivalently the even, antiperiodic temporal grid has no real Wilson zero. All unnormalized two-row minors are smooth on the compact link domain. The fixed-period chart estimate therefore applies to the massive probe as well. Both summed spin-reflection residue matrices remain positive definite since $\sinh^2 E_f=(b-\cosh E_f)^2+\sin^2k_1$.
+
+At the midpoint the two signs of the gauge rate have equal weights. Conditioning on the sign of the gluino rate therefore gives weights $1/2$ for $|E_f-E_b|$ and $E_b+E_f$ for every unit polarization. The same equal weighting at both scalar contractions gives $0,2E_b$. Within each law the two absolute frequencies are distinct since $E_b,E_f>0$. This includes $|m|=q/\sqrt2$, where the two *laws* coincide. The compact nine-time argument passes these laws to their weak-coupling limits using the two values of $2(\cosh(E_b\pm E_f)-1)$ for the odd quartic. Its bounded fourth $y$-moment ensures uniform integrability of the absolute physical frequency $N\operatorname{arcosh}(1+y/2)$ at each fixed $N,m$. With $W_1$ denoting minimum expected absolute frequency difference over couplings of the even and odd laws, one-dimensional increasing matching of the two ordered pairs of atoms gives
+$$
+ \lim_{g\downarrow0}W_1=N|E_f-E_b|.
+$$
+Both matched distances on the physical axis equal the displayed value, including when the lower odd atom exceeds the upper even atom.
+
+For a mass sequence with $Nm_N\to z$ set $p=2\pi j$. Then $N^2q\to p^2$, $b\to1$, $N^2(b-1)^2\to z^2$ and $N^2\sin^2 k_1\to p^2$. The exact identity $\cosh E-1=2\sinh^2(E/2)$ gives $NE_b\to p$, $NE_f\to\sqrt{p^2+z^2}$. Hence the ordered distance tends to $\sqrt{p^2+z^2}-p$.
+
+If $N^2m_N\to\mu$, both $NE_b$ and $NE_f$ tend to $p$. By the mean-value theorem there is a $\theta_N$ between them in dimensionless energy (take their common value at coincidence) with $N\sinh\theta_N\to p$. Therefore
+$$
+ N^3|E_f-E_b|
+ =\frac{|N^4(m_N^2-q^2/2)|}{2bN\sinh\theta_N}
+ \longrightarrow\frac{|\mu^2-p^4/2|}{2p}.
+$$
+For the two labels $j,2j$, minimize the maximum of their weak-coupling-first physical distances over the same mass in the stipulated interval. Each finite-$N$ objective is continuous. A near-minimizing sequence with vanishing error on the $N^2$-rescaled objective is bounded on that scale, using $m=0$ as a competitor. In particular $|E_{f,j}-E_{b,j}|\le C/N^3$, hence $E_{f,j},E_{b,j}\le C/N$. The exact dispersion identity and the mean-value theorem give
+$$
+ |m_N^2-q_j^2/2|\le C/N^4,\qquad |N^2 m_N|\le C .
+$$
+Every subsequential lower limit thus admits a further subsequence with $N^2m_N\to\mu$. Putting $x=\mu^2/p^4$, the preceding single-mode formula bounds that lower limit by the following minimum from below:
+$$
+ p^3\min_{x\ge0}\max\left(\frac{|x-1/2|}{2},\frac{|x-8|}{4}\right)
+ =\frac{5p^3}{4}.
+$$
+Indeed $15/2\le |x-1/2|+|x-8|$ gives the lower bound and $x=3$ attains it. This minimizer in $x$ is unique. The sequence $m_N=\sqrt3 p^2/N^2$ is eventually admissible and attains the matching upper limit.
+
+For every sufficiently large even $N$ one can further identify the unique optimizing mass. On each nonmatched mode at given $|m|>0$, the positive mass gives a strictly smaller absolute energy difference than the negative mass: the sign of $\cosh E_f-\cosh E_b$ is fixed by $m^2-q^2/2$ and its magnitude is strictly smaller at the larger $b$. On the nonnegative interval $E_f$ is strictly increasing, since $2b^2\partial_m\cosh E_f=b^2-1-\sin^2 k_1$ is already $q^2/2>0$ at zero. The two matching masses $q_j/\sqrt2<q_{2j}/\sqrt2$ eventually both lie in the allowed interval. Before the first matching mass both mismatches decrease, and after the last both increase. Between them the first increases strictly from zero and the second decreases strictly to zero. Thus the unique minimizer lies strictly between and solves
+$$
+ E_{f,j}(m_N)+E_{f,2j}(m_N)=E_{b,j}+E_{b,2j},
+ \qquad \lim_{N\to\infty}N^2m_N=\sqrt3 p^2.
+$$
+The positive sign here concerns the exact finite-box minimizer. Asymptotically minimizing sequences can have either sign.

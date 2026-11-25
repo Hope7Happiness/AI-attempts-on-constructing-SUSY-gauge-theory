@@ -147,4 +147,47 @@ For each fixed $K\ge0$ the infimum of the left side over these conserved odd ope
 
 In the kinetic-centered transfer each marked step is $G^\dagger A G$, where $G^\dagger G=T$ and $A$ is this bounded relative slice operator. Placing the projection onto the angular cutoff on the two outside legs, the [repeated-mark estimate (29)–(30)](screening.md#finite-matrices-at-logarithmic-spin-cutoff) bounds the discarded part in Schatten norm by the corresponding unmarked tail times the polynomial source norm (with the square root of the tail for a single discarded leg). Telescoping the $N$ steps in the ordered trace, using Hölder and then the same projection for the one-point and vacuum traces, costs only a further polynomial. Enlarging $A_D$ absorbs these factors, including both powers of $g^{-1}$. Apply the one-point estimate before subtracting its square to form the connected even correlation. This supplies each entry of the two time tests on the running trajectory; the absolute error does not give a relative estimate at a vanishing source norm or control its limiting Ward defect.
 
+**What mass these soft sources test.** Now allow any common dimensionless Wilson mass $|m|\le1/2592$. For each fixed even $M=N\ge10$, the central Pfaffian stays positive on the entire mass interval, and the two-row minors and their derivatives are bounded there. Thus the fixed-period residue proof applies at this mass. The same axial pair has midpoint limiting physical frequencies $0,2NE_b$ in the even channel and $N|E_b-E_f|,N(E_b+E_f)$ in the odd channel, with equal weights in either pair. Indeed the formula for the reflected positive spin residues uses $\sin^2 k_1>0$ at either sign of $m$; both signs of the gauge thermal rate still have equal weight. Coincidence $E_b=E_f$ puts the odd lower frequency at zero, leaving the two atoms distinct within each individual law. For weak-coupling convergence of these frequency laws one uses (62) with the appropriate quadratic annihilator for that mass: the proof uses only its two distinct roots *within* each channel. Equivalently the first four time differences and the square of the annihilator converge by the chart estimate, for each fixed box. Consequently
+$$
+ \lim_{g\downarrow0} W_1(O_k,Q_\xi O_k)=N|E_f-E_b|. \tag{68}
+$$
+The absolute errors in matching the lower and upper atoms are equal, which gives (68).
+
+For the fixed Fourier label $j>0$ write $p=2\pi j$, so $k_1=p/N$. On the axial pole with $b=1+m+q/2$ the exact formulas are
+$$
+ 2b(\cosh E_f-1)=(m+q/2)^2+\sin^2 k_1,\qquad
+ 2b(\cosh E_f-\cosh E_b)=m^2-q^2/2 .
+$$
+If $N m_N\to z\in\mathbb R$, then $N^2q\to p^2$, $NE_b\to p$ and $NE_f\to\sqrt{p^2+z^2}$. Thus (68) tends to $\sqrt{p^2+z^2}-p$. Conversely if (68) tends to zero, then $NE_f\to p$. The first pole equation and the upper and lower bounds on $b$ first imply $m_N\to0$, then $N^2(m_N+q/2)^2\to0$. Hence this ordered physical frequency test converges to equality if and only if $N m_N\to0$.
+
+If $N^2m_N\to\mu$, both $N E_b$ and $N E_f$ tend to $p$. The mean value theorem in the second pole equation, or integration of $\sinh$ between the two energies, gives
+$$
+ \lim_{N\to\infty}N^2\lim_{g\downarrow0}
+ W_1(O_k,Q_\xi O_k)
+ =\frac{|\mu^2-p^4/2|}{2p}. \tag{69}
+$$
+All period limits here use even $N$. At two Fourier labels $j$ and $2j$ use the same mass at each $N$ and minimize the larger of the two distances in (68). Multiplying this minimum by $N^2$ gives a limit of $5p^3/4$. In fact an asymptotically minimizing sequence has bounded scaled error, by the trial mass zero. For its first momentum, $|E_b-E_f|\le C N^{-3}$ forces $|\cosh E_b-\cosh E_f|\le C' N^{-4}$. The second pole equation gives bounded $N^2|m_N|$. On a convergent subsequence of these signed scaled masses (69) reduces the minimum to
+$$
+ \min_{u\ge0}\max\left\{
+       \frac{|u-p^4/2|}{2p},\frac{|u-8p^4|}{4p}\right\}
+ =\frac{5p^3}{4},\qquad u=3p^4. \tag{70}
+$$
+Here $u=\mu^2$. Between the two zeros the first affine error increases and the second decreases; they cross at the stated $u$, and points outside the interval have larger maximum. Taking $m_N=\sqrt3\,p^2/N^2$ for sufficiently large $N$ attains the limiting infimum, as does its negative. Equation (70) permits arbitrary mass sequences in the allowed interval. It measures a dispersion correction of order $N^{-2}$ in physical units after the inner compact weak-coupling limit. The nonperturbative critical mass at running coupling remains undetermined.
+
+At each sufficiently large finite $N$ the two-mode minimum in (68) has a unique mass. For $x>0$ compare masses $+x$ and $-x$ in the exact pole difference. Its numerator is unchanged and its positive denominator is strictly larger at $+x$. Strict monotonicity of $\cosh$ on positive energies shows that each nonzero absolute energy error decreases. At least one of the two momenta is mismatched. For $m\ge0$ the function $\cosh E_f$ has derivative $(b^2-1-\sin^2 k_1)/(2b^2)>0$, since the numerator at $m=0$ is $q^2/2$. The first and second modes match at their respective positive masses $q_j/\sqrt2$ and $q_{2j}/\sqrt2$, where $q_l=4\sin^2(\pi l/N)$ for the indicated spatial Fourier labels $l$. For sufficiently large $N$ both masses are inside the allowed interval in this order. Between them one mismatch increases strictly and the other decreases strictly; outside them both improve by moving toward the interval. Their unique crossing is the exact minimizing mass, determined by
+$$
+ E_f(j,m)+E_f(2j,m)=E_b(j)+E_b(2j),
+ \qquad q_j/\sqrt2<m<q_{2j}/\sqrt2 . \tag{71}
+$$
+In this equation each energy is evaluated at the indicated spatial Fourier label. Thus the exact minimizer has $N^2m\to+\sqrt3\,p^2$. The opposite mass sign in (70) attains the same leading coefficient only in the limit.
+
+For $j=1$ interval evaluation of the two sides of (71) gives the following enclosures for the exact positive optimizer:
+$$
+ \begin{aligned}
+ 166931455937888 &<10^{18}m_{640}<166931455937889,\\
+ 65209634306705 &<10^{18}m_{1024}<65209634306706 .
+ \end{aligned}
+$$
+The replay evaluates the signed difference at both rational endpoints and checks that each interval lies strictly between the two individual matching masses.
+
 [Independent compact-residue, spin and transfer review](thermal_pole_filter_review.md) · [Executable finite-period checks](verify_time_ghost.py)
