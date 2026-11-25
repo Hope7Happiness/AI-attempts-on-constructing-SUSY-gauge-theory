@@ -1,0 +1,297 @@
+{
+  "task_id": "stage45-physical-closure-20261124",
+  "issue": 72,
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT, GPT-6 Astra Pro",
+  "date": "2026-11-24",
+  "date_zone": "America/Los_Angeles",
+  "input_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+  "input_tree": "c938d6df1f4907cc62a864e23e037947d3389358",
+  "assessed_ledger_commit": "e82670eaaf1b004d1687534df7379503668b00fb",
+  "scoring_core_sha256": "dce8f575980a2e71705f48da07c57d5c8118fee2acdfe9692e9e14cef850bf4d",
+  "route_scores": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "new_points": 0,
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "scope": "Finite exact checks are distinct from written analytic arguments and independent AI reviews. Draft extensions remain explicitly identified; no physical B08/C14/C15 closure is inferred.",
+  "executed_checks": [
+    {
+      "command": "python -I -B n1/research/stage45_20261124/verify_grouped_free_mean.py",
+      "exit_code": 0,
+      "executed_by": "coordinating agent",
+      "certificate": "n1/research/stage45_20261124/grouped_free_mean_check.json",
+      "certificate_sha256": "ba159535053c4f4a1549f68e6b53bcf93d54f49037be4e3510cd0f843d7a68f3",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    },
+    {
+      "command": "python -I -B n1/research/stage45_20261124/mass/verify_complete_mass_response.py",
+      "exit_code": 0,
+      "executed_by": "mass agent; independently rerun by coordinating and source agents",
+      "certificate": "n1/research/stage45_20261124/mass/complete_mass_response_certificate.json",
+      "certificate_sha256": "c85c1fa28c46e0bb6194aa8a135610fb57edbaee445b8aac317dbbdaa31cfe0a",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    },
+    {
+      "command": "python -I -B n1/research/stage45_20261124/compact/verify_three_curvature_words.py",
+      "exit_code": 0,
+      "executed_by": "compact agent",
+      "certificate": "n1/research/stage45_20261124/compact/three_curvature_words_certificate.json",
+      "certificate_sha256": "d5adba74aeae2ff7b2529a31a4bb92ed35a5462e7dd50b7230dc80bbcce0e2d6",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    },
+    {
+      "command": "python -I -B n1/research/stage45_20261124/sources/verify_terminal_normalizer.py",
+      "exit_code": 0,
+      "executed_by": "source agent",
+      "certificate": "n1/research/stage45_20261124/sources/terminal_normalizer_certificate.json",
+      "certificate_sha256": "e136f66ff9b980d59bb8206779faed1a889dcfb544d27ccd0f855d822fc29e50",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    },
+    {
+      "command": "python -I -B n1/research/stage45_20261124/sources/verify_commuting_transfer.py",
+      "exit_code": 0,
+      "executed_by": "source agent",
+      "certificate": "n1/research/stage45_20261124/sources/commuting_transfer_certificate.json",
+      "certificate_sha256": "73a549cf4681a5eaeb4b775de5f902604225d6360372c49d0804935648f55637",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    },
+    {
+      "command": "python -I -B n1/research/stage45_20261124/sources/verify_complete_source_dictionary.py",
+      "exit_code": 0,
+      "executed_by": "source agent",
+      "certificate": "n1/research/stage45_20261124/sources/complete_source_dictionary_certificate.json",
+      "certificate_sha256": "32e8740775e1865a7f946de0b4a471673822042b50207ef8b60ecb0c32be1fed",
+      "scope": "Only the finite identities explicitly enumerated in the certificate."
+    }
+  ],
+  "files": [
+    {
+      "path": "n1/research/stage45_20261124/README.md",
+      "bytes": 7115,
+      "sha256": "1402ccc213703fba6d2ab2413346234887de8666ab45a01d8d39cfbc99a68dee",
+      "git_blob_sha": "ad77e9d9726bcf83695457584949efca801b1ce2"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/grouped_free_curvature_mean.md",
+      "bytes": 14956,
+      "sha256": "b218dad6f3e50c9fdd4e945b7a418662619f0ced328713c3b85d913d20756add",
+      "git_blob_sha": "867155ded7a7d252f81f6ca7722b414039a9b456"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/positive_reference_wilson_comparison.md",
+      "bytes": 4271,
+      "sha256": "b507a2462b15cc191bdf21fe28f676677bf0ba6f6add81b4cae9a03a79229736",
+      "git_blob_sha": "54c8bc504bb1884c2b7816aea5a46f34c94df53a"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/terminal_kernel_minorization.md",
+      "bytes": 4281,
+      "sha256": "aa31e7d3ca5d382b7e98bca5b68d0b23eacc6f6ee452258a7a2d1520a5f0d2bd",
+      "git_blob_sha": "b44c707117a3d45491856999d071f34d8ad9234f"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/three_curvature_word_remainder.md",
+      "bytes": 10333,
+      "sha256": "945b5401b7bfe522fbc9ca7f4cd51366c87c642ff1d7c3bd6e09767d6fef1634",
+      "git_blob_sha": "c9574070a28032d252fc69dda46aeba028b98af5"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/three_curvature_words_certificate.json",
+      "bytes": 1824,
+      "sha256": "d5adba74aeae2ff7b2529a31a4bb92ed35a5462e7dd50b7230dc80bbcce0e2d6",
+      "git_blob_sha": "67b1056243286f3a772deae9b34354de27ea8009"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/verify_three_curvature_words.py",
+      "bytes": 7910,
+      "sha256": "3db9449391e79e1a5382976f815b64dd717d4268319ee099f7e2a40035a4954f",
+      "git_blob_sha": "d264f5cc685f78387f29aee8bc8cd8e7215b4cfd"
+    },
+    {
+      "path": "n1/research/stage45_20261124/compact/work_packet.md",
+      "bytes": 3953,
+      "sha256": "27fa5aec3c8ab4ad56b4eada91348e4956551495d8d0fc2b2a829c0638cfd430",
+      "git_blob_sha": "733d9a36e2b715466460c69712c889f2471a6974"
+    },
+    {
+      "path": "n1/research/stage45_20261124/curved_grouped_fermion_mean.md",
+      "bytes": 15938,
+      "sha256": "4412c894a2d17aaa62f796b95c99ae22f324a7ae86f765133ef70cbaaee14b9a",
+      "git_blob_sha": "5d0866b4ab63c1b625005de600d26494272c51c6"
+    },
+    {
+      "path": "n1/research/stage45_20261124/grouped_free_mean.md",
+      "bytes": 14522,
+      "sha256": "9a026ea5ea555c57fd60ed38aeac477507db774d7c34ed7ae7e920ed41ae5dbe",
+      "git_blob_sha": "5441a569c94fc6c745436ef1b0ce823b00f17337"
+    },
+    {
+      "path": "n1/research/stage45_20261124/grouped_free_mean_check.json",
+      "bytes": 1365,
+      "sha256": "ba159535053c4f4a1549f68e6b53bcf93d54f49037be4e3510cd0f843d7a68f3",
+      "git_blob_sha": "0db16a4700e558c144308953abe7b9cb5ac4c219"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/complete_mass_chart.md",
+      "bytes": 14636,
+      "sha256": "e8edf0ed650dc25eb6cb148e193ea481a58612d77ebee5948216d0a2de302e7b",
+      "git_blob_sha": "0764490af5f6d62a46f63c6daa5b9539baf1c889"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/complete_mass_response.md",
+      "bytes": 11849,
+      "sha256": "ac5fe0e9a66777fddfb50797c198ec7f8059b0866cb0a0c16c83720eef856fd1",
+      "git_blob_sha": "859a71d8eee3431494a4d19118f40ade409e2609"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/complete_mass_response_certificate.json",
+      "bytes": 872,
+      "sha256": "c85c1fa28c46e0bb6194aa8a135610fb57edbaee445b8aac317dbbdaa31cfe0a",
+      "git_blob_sha": "760ed54aa3b37b75751daada812c059a3fd7fd55"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/complete_mass_response_review.md",
+      "bytes": 4431,
+      "sha256": "743797ffd65f48fe8f274b1b11741a6bc69b6e168e1f74d0210acbb708dc513b",
+      "git_blob_sha": "cc0a478944cdd31e254e9bf5478d99bda3b5c607"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/grouped_free_mean_independent_review.md",
+      "bytes": 3270,
+      "sha256": "b78783e716ec50f4c9aabfefbf5d40e56ffbc84e74e6119d9d5363a4c2981e15",
+      "git_blob_sha": "cb0947c1a5d9a5f07a91d327680885e319fcd7bd"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/local_reflected_forests.md",
+      "bytes": 14040,
+      "sha256": "a96dadc75343f325fbdea7125ccabc49af4bdac066c43df1c98fff8596c15475",
+      "git_blob_sha": "030f2198626a9d0032d57ceb4a5b5f4a0ac0ffd3"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/mixed_forest_scalar_reference.md",
+      "bytes": 13760,
+      "sha256": "31449f4604e452656b4b4dda1499d69617fca09c627452172acbd3d5558b0a4e",
+      "git_blob_sha": "c1e2fa21f59d3142dda47428c95108b35c74d656"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/primitive_mass_derivative.md",
+      "bytes": 9512,
+      "sha256": "98f0441390b5b98d51e9324773087987eeb8008bf45a2c40bcd94de53cb04543",
+      "git_blob_sha": "42b5799375794f5d979180f31332abd762fb1fbf"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/terminal_reference_normalization_review.md",
+      "bytes": 5589,
+      "sha256": "2670f18e3d32faba34bed6b04b2c314ae988a080c6432312859c2bf313187dde",
+      "git_blob_sha": "c12b81ff0c9123f1df356c7363686462eb01be77"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/verify_complete_mass_response.py",
+      "bytes": 7179,
+      "sha256": "fdaefa9116d198d9470a6b36c44d6a41a29a7bc0a91b7b7b6df9d0e76f3c0d6e",
+      "git_blob_sha": "d6e3d2965b56238ac2e6c9a505cd877235c674a8"
+    },
+    {
+      "path": "n1/research/stage45_20261124/mass/work_packet.md",
+      "bytes": 5118,
+      "sha256": "70221d5a5046129ced1d371be13655cb39a6cbfd117252be3ee2012cab47ab8d",
+      "git_blob_sha": "f5d99bcde8cd932735507b517080e23493070cf7"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/commuting_dressings_transfer_obstruction.md",
+      "bytes": 5688,
+      "sha256": "0af9589123c8f685005650dc91f8632df7a48823fbc9ab5966a293bd442c114b",
+      "git_blob_sha": "4dae608e99b97dd555811e8bee6cee1213eebe35"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/commuting_transfer_certificate.json",
+      "bytes": 1323,
+      "sha256": "73a549cf4681a5eaeb4b775de5f902604225d6360372c49d0804935648f55637",
+      "git_blob_sha": "5215c1e1d1ca62b76a3263d3c2a09d2fc3c34b0c"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/complete_source_dictionary_certificate.json",
+      "bytes": 2541,
+      "sha256": "32e8740775e1865a7f946de0b4a471673822042b50207ef8b60ecb0c32be1fed",
+      "git_blob_sha": "3fde056f05ffac1cebec746553c72500cee7f64e"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/complete_terminal_source_interface.md",
+      "bytes": 14275,
+      "sha256": "d7d2fff840b646ff460e140369abb5335848e851d5fa6c0b6aa4987ee0770c9e",
+      "git_blob_sha": "a1280b7aa41a4f4e7b89d54a992902e57d4935fe"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/grouped_covariance_and_original_sources.md",
+      "bytes": 10324,
+      "sha256": "5339d88a36d80f6f19ebe5daf59060301f8a3a674ddfe8a5475c526ad59a3580",
+      "git_blob_sha": "d8141b76eaedde151da3d72bfeeb5946086b76ab"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/mass_response_and_reflection_review.md",
+      "bytes": 7143,
+      "sha256": "06d2ab6c361385f000b544ed52a6fd8e7eee7bc21c88dd4aad81c302bdcc2143",
+      "git_blob_sha": "cffbe2df9660a656c106576c3dbe964ff86df940"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/positive_reference_comparison_review.md",
+      "bytes": 1874,
+      "sha256": "21c4e225bfaacda14791d2f7f4ea9027a7f45ed844d8c1601bfaea768324fc33",
+      "git_blob_sha": "7851416b15fca95edd1018518770d4ccb9d6b9a5"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/terminal_normalizer_certificate.json",
+      "bytes": 2056,
+      "sha256": "e136f66ff9b980d59bb8206779faed1a889dcfb544d27ccd0f855d822fc29e50",
+      "git_blob_sha": "72923a9899c68f31f234816903610910b78047a8"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/terminal_reference_normalization.md",
+      "bytes": 16537,
+      "sha256": "0f5d87c659711e2374d1cc8a9621de3ebdfeda5a52e21d1a65fbb1bab15d1653",
+      "git_blob_sha": "ccab22259bd5e3195a6250bad32fb61fb17bb869"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/three_curvature_word_review.md",
+      "bytes": 2649,
+      "sha256": "9211c1ec4a4c5127fddb318492f2066ca5974b7fed32aeba5216b25dc7ac70bc",
+      "git_blob_sha": "04cee4efc64d5f6955bdd9ffc744e69eb026f8ed"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/verify_commuting_transfer.py",
+      "bytes": 4176,
+      "sha256": "da72d6df2bdc25e1978b3f5c82a97b7362d6b52fadf8c30cacdc9f59f5e67e5c",
+      "git_blob_sha": "ff90c848459f0d3b3a313f6524fc064eabfc2675"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/verify_complete_source_dictionary.py",
+      "bytes": 9135,
+      "sha256": "b795bbd00b3dc2e8aac4a51c28bbca72052b0a229661d445ca02dff937c79087",
+      "git_blob_sha": "22b5056465ca1cc47170769ecc99db4a038822ec"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/verify_terminal_normalizer.py",
+      "bytes": 7251,
+      "sha256": "3e9ec68fd3c14093eee3c71c6eab4f5cd97a9190e1abd844dbf45049a1b5217d",
+      "git_blob_sha": "2e94fc1a41b1d811cb68618384481c5bea79dca0"
+    },
+    {
+      "path": "n1/research/stage45_20261124/sources/work_packet.md",
+      "bytes": 2632,
+      "sha256": "e45e76a222e061bb6dba39189f004a6ca0600f6a71b27a934ecfa84b8df02cd7",
+      "git_blob_sha": "1d96388daa4656c38e397ea57afeae0ba1cae468"
+    },
+    {
+      "path": "n1/research/stage45_20261124/verify_grouped_free_mean.py",
+      "bytes": 7985,
+      "sha256": "f3c21dcc1f4406df56e5a845b67304d7ca19cc048be2e9ada19ec14ea3f7cdff",
+      "git_blob_sha": "0827e0839fb106be8cdf01d3449d9e0c1cc4973a"
+    }
+  ]
+}

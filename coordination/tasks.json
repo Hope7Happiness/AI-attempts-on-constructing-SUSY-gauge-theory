@@ -571,6 +571,58 @@
         "n1/research/stage40_connected_20261124/"
       ],
       "issue_number": 27
+    },
+    {
+      "id": "stage45-physical-closure-20261124",
+      "title": "Stage 45: complete physical sources, mass tuning and next-input closure",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Continue the accepted Wilson score 40 toward 45 by proving the unchanged B08, C14 and C15 physical interfaces. The target is not an awarded score.",
+      "prerequisites": [
+        "Read live Issue 72, current main instructions and the immutable canonical input a573a6a4aab8412655530317e6e4fae2dac7e617. Human operator: Li Botao; AI system: ChatGPT, GPT-6 Astra Pro, with separately attributed authoring and review agents.",
+        "Preserve the concurrent bounded scopes of Issues 68, 69 and 74. The canonical assessment remains e82670eaaf1b004d1687534df7379503668b00fb, with route totals 25, 26 and 40.",
+        "Retain the actual complete averaged gauge kernels, all Majorana coordinates, original physical sources and contacts, every higher fermion degree, compact field and saturated sector."
+      ],
+      "deliverables": [
+        "Prove grouped complete-reference covariance and mean estimates with physical source scaling, followed by the actual curved and interacting output estimates required for iteration.",
+        "Prove a signed terminal normalizer under explicit all-depth scalar comparison and a complete density/source interface; establish the actual physical output matching before claiming C14.",
+        "Derive the complete mass response, a compatible gauge-invariant physical mass condition and quantitative interacting trajectory control.",
+        "Supply explicit scalar and fermion output-to-input bounds, independent AI scope reviews, exact finite certificates and a pinned handoff."
+      ],
+      "acceptance": [
+        "The full existing B08, C14 and C15 criteria remain unchanged. Partial lemmas and reference-only results earn no completion credit.",
+        "All constants state cutoff, volume and depth dependence. Every use of a reference requires the exact opposite compensator and actual output membership.",
+        "The physical mass and source family are the same through the whole proof. Signed normalization, physical rescalings, composite insertions and all contacts are checked.",
+        "Scientific status changes require separate attributed review and the existing milestone validator. Finite replay, internal AI review and metadata consistency are not analytic or external proof certification."
+      ],
+      "excluded_claims": [
+        "No automatic score 45 from the directory name, task completion or publication.",
+        "No interacting critical trajectory, C14/C15 closure, continuum construction or thermodynamic uniformity from a free or fixed-terminal reference theorem alone."
+      ],
+      "depends_on": [
+        "stage40-wilson"
+      ],
+      "source_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "e82670eaaf1b004d1687534df7379503668b00fb"
+        },
+        {
+          "path": "n1/milestones/obstructions.md",
+          "ref": "a573a6a4aab8412655530317e6e4fae2dac7e617"
+        },
+        {
+          "path": "n1/research/stage40_connected_20261124/README.md",
+          "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage45_20261124/"
+      ],
+      "issue_number": 72
     }
   ]
 }

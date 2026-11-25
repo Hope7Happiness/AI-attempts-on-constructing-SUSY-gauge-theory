@@ -1248,3 +1248,43 @@ output-to-next-input membership, critical parameter tuning, full
 induction and physical normalized continuum sources remain C15–C18.
 The separate AI reviews and exact finite certificates are not external
 human refereeing or formal proof certification.
+
+
+## 24 November 2026 — complete grouped references and the physical 45-point gap
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent with separately attributed compact, source and mass
+agents. Parent task: Issue 72. Canonical input:
+a573a6a4aab8412655530317e6e4fae2dac7e617. The existing accepted Wilson
+score is 40; this checkpoint changes no criterion or route status.
+
+The new packet computes the complete grouped fermion mean, including
+all aliases, its scalar Pfaffian and every original-source contact.
+The full conditional covariance grows at most 327 times the grouping
+factor; from the original Wilson member the sharper bound is 158.
+The corresponding physically smeared original-source Gaussian has a
+cutoff-independent bound at fixed terminal resolution. The positive
+all-depth gauge reference is compared globally with the Wilson action,
+and a same-measure Haar contraction proves a strictly positive signed
+terminal reference normalizer without removing rough or zero-holonomy
+fields. The full terminal interaction and source dictionary still have
+explicit tests to satisfy before this becomes a physical C14 theorem.
+
+The mass response transports the entire original mass insertion,
+including all higher fermion terms. Its exact complete quartic test
+produces mass coefficient -1210/729 per coarse cell. A real-mass
+amplitude bound alone cannot control this response; the packet gives
+a full complex mass chart and a quantified complete primitive
+derivative. A different local reflected-forest auxiliary block has
+its own exact normalization, complete mixed-label fine gap and scalar
+free reference. It is not substituted for the canonical block.
+
+The next draft calculations address the curved grouped fermion mean
+and complete gauge-curvature mean. Actual nonlinear reference
+matching, rough-history joining, physical mass tuning and original
+composite-source bounds remain unproved. Exact finite replays and
+separately signed AI reviews are recorded with their genuine scope.
+No score 45 is claimed from these preparatory theorems.
+
+[Proof and review index](n1/research/stage45_20261124/README.md) ·
+[Live parent task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/72)
