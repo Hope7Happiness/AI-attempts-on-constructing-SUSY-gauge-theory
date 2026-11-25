@@ -59,4 +59,4 @@ $$
  \sqrt{M_{2t}(1/2)M_{2N-2t}(1/2)} .
  \tag{17}
 $$
-Indeed $\|T^{t/2}w^{1/2}\|_4^4=\operatorname{Tr}(T^t w T^t w)=Z(2t)M_{2t}(1/2)$. The remaining power gives the other factor. The scalar partition comparison in (17) has the [finite ordered limit (14)](thermal_purity.md). The dynamical high-spin bounds in (15)–(17) on a critical trajectory remain open. These sufficient tests concern the separated physical current. A coincident scalar contact contains additional operators.
+Indeed $\|T^{t/2}w^{1/2}\|_4^4=\operatorname{Tr}(T^t w T^t w)=Z(2t)M_{2t}(1/2)$. The remaining power gives the other factor. The scalar partition comparison in (17) has the [finite ordered limit (14)](thermal_purity.md). The later [bound (27)](screening.md) proves exponential decay of the high-spin term in (16) uniformly on every mass trajectory in the stated interval, using the positive endpoint moments. These sufficient tests concern the separated physical current. A coincident scalar contact contains additional operators.

@@ -2,6 +2,8 @@
 
 Use the compact untwisted Wilson–Majorana theory on the unfluxed $N^4$ torus, $N\ge8$, with antiperiodic time, periodic space, one adjoint gluino, Wilson parameter one, bare mass $|m|\le1/2592$ and coupling $0<g\le1$. Write $\beta=4/g^2$. The [current and probe](../stage30_20261124/wilson/ward/current_and_ward.md) retain all electric and magnetic clover leaves and both coherent components of the Majorana field. A canonically scaled insertion in this note is the bare curvature–gluino insertion divided by $g$; conversion to a physical dimension-$7/2$ continuum field still requires lattice-spacing factors and renormalization.
 
+**Uniform bound at signed mass.** The [charge-preserving comparison, Eqs. (24)–(30)](screening.md) bounds the left side of (1) by an absolute constant independently of period and coupling throughout the stated mass interval. It applies directly on logarithmic running. The earlier sign, spin and heat-trace criteria below give other comparisons. The box proof keeps each exterior charge sector in the original physical trace. A logarithmic cutoff in link spin controls the physical transfer in operator norm, its same-spacing Hamiltonian resolvent, and traces with a fixed number of separated marked slots, including microscopic time separations. A joint-source calculation bounds the original two-current insertion on spatially disjoint supports at equal time. The static-charge estimate is uniform in the separation of bounded integer charges.
+
 **Separated original currents.** Write $Z_1$ for the physical partition, $Z_{\rm abs}$ for the gauge integral of the absolute vacuum Pfaffian, and $Z_2$ for the partition with one extra antiperiodic spatial axis. Let
 $$
  h=N^{-1}\min\!\left\{\log(Z_{\rm abs}/Z_1),\log(Z_2/Z_1)\right\}.
@@ -229,7 +231,7 @@ For an even fixed period $N$, the leading term of the original inverse purity $Z
 
 ## 9. A one-bond criterion for the physical current
 
-At the thermal midpoint the remaining tail for a current on one bond is controlled by the positive joint measurement of its two high-spin labels in (15). At an arbitrary interior time fraction, (16) controls the same current from a scalar function of the physical density and that bond's spin. Equation (17) uses midpoint measurements on two rectangles instead. Its partition factor has a finite weak-coupling-first limit for every fixed positive split. The corresponding local high-spin estimate on logarithmic running at the critical mass is open. [Physical-state inequalities](midpoint.md)
+At the thermal midpoint the remaining tail for a current on one bond is controlled by the positive joint measurement of its two high-spin labels in (15). At an arbitrary interior time fraction, (16) controls the same current from a scalar function of the physical density and that bond's spin. Equation (17) uses midpoint measurements on two rectangles instead. Its partition factor has a finite weak-coupling-first limit for every fixed positive split. The [uniform bound (27)](screening.md) proves the required local high-spin estimate for any trajectory in the allowed mass interval. [Physical-state inequalities](midpoint.md)
 
 ## 10. A separated electric-energy correlation in the original transfer
 
