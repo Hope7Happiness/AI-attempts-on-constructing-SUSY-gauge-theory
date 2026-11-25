@@ -1884,3 +1884,99 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+
+## 2026-11-25 — W5 actual conditional-measure suppliers, PR #133
+
+**Human operator:** Li Botao. **AI authors:** ChatGPT, GPT-6 Astra Pro,
+root, body_soul, determinant_rep and uniform_block agents. This is a bounded
+continuation of Issue #119, not a completed W5 activity supplier or a new
+milestone assessment.
+
+Main input is `8a3955f7e378c1e7779e4e9123f4a83a8ce63e84`.
+The inherited merged W5 science is
+`8014eea95b68db9e201be6f1b2e8929e86e68a15`; the inherited W2 science is
+`72cd7b4a952082f23555239bfa7ea9eef3b4bca4` (PR #131).
+The new 24-file scientific packet is pinned at
+`a901387556ac578738baa8c5e0c5360bcc865656`, tree
+`05879a0e802cfae4181562b58f08ac6afa3747d5`, under
+`n1/research/october_route_20261125/w5_soul_step/conditional_measure/`.
+The complete remote scientific tree preserves all 868 main-input blobs.
+
+The four new analytic components retain the original physical normalization,
+all four spin and three adjoint-colour components, the complete retained and
+original-source family, gauge covariance and the declared thermal seam:
+
+1. **Direct odd-ratio matching and complex tube.** The physical kernel has
+   coefficient L, mean Q lambda / sqrt(L), and scalar L^(-6 V_c). At odd L >= 3,
+   the bare mass window is |m| <= 2/[L^3(L^2-1)] and the sufficient oriented-link
+   radius is 1/[8 L^4(L^2-1)]. The proof expands the Wilson and Q-Gram
+   perturbations and retains all L dependence. A direct large-L kernel is not
+   a composition of several ratio-three kernels.
+2. **Actual open operator/source words.** The inverse and Schur/source
+   expressions are decomposed using their actual matrix words, complete
+   fine-link collars, ordered jets and explicit October connected-cover
+   prices. The near bound remains visible, and the incoming source radius
+   must pay the complete translated-leg bound. Endpoint decay alone does
+   not establish spatial mixing after conditional gauge integration.
+3. **Normalized conditional gauge responses.** Ordered derivatives under
+   nu_V = K^g rho_k f_k / rho_(k-1) are the exact same-law source/score
+   cumulants, including every denominator response. The proof provides
+   local normalizer nonvanishing, ordered Cauchy bounds, finite coarse-gauge
+   changes and complete-source coefficientwise bounds. The required October
+   norm takes a gauge supremum for each coefficient before summation; the
+   incoming coefficientwise norm and unrestricted direction prices are not
+   silently supplied by positivity.
+4. **Local Pfaffian reweighting and the actual invoice.** At ratio three,
+   |m| <= 1/108, a fine-link change has Wilson update rank at most eight and
+   Q-Gram update rank at most 24 per affected block. The positive body ratio
+   lies between 973^(-4|Lambda|-12|C_Lambda|) and
+   973^(4|Lambda|+12|C_Lambda|), hence within 973^(+/-16) for one link.
+   A normalized fibre tilt pays one oscillation. The October E6 warning
+   event is under its fixed common Gaussian dice. Its localized multiplier
+   can be paid by the displayed fixed-L late-entry reserve, but this is not
+   a Rep/Intake decomposition of the entire actual fermion body.
+
+**Separate reviews:** body_soul reviewed the odd-ratio proof and whole-criterion
+scope; determinant_rep reviewed the posterior response proof; uniform_block
+reviewed the local-Pfaffian proof; root reviewed the open-word proof. Each
+proof's exact verifier was independently replayed. These are separately
+attributed same-family AI reviews, not external human refereeing or Lean
+verification. The review correction concerning coefficientwise gauge
+suprema is incorporated into the frozen proof.
+
+The final-layout integrated replay used Python 3.12.14 and SymPy 1.14.0:
+
+```sh
+python3 -I -B n1/research/october_route_20261125/w5_soul_step/conditional_measure/reproduce.py --output n1/research/october_route_20261125/w5_soul_step/conditional_measure/integrated_replay_receipt.json
+```
+
+All four exact verifiers exited zero and reproduced their certificates byte
+for byte. The checks retain the complete 24-generator auxiliary source
+fixtures, verify all 162,048 specified shortest paths, and include explicit
+failure controls for omitted normalizer derivatives and reversed ordered
+noncommuting gauge derivatives. These finite checks do not prove the
+universal analytic claims; the written arguments state their exact domains.
+
+The first missing estimate is spatially summable connected response of the
+actual full Schur/source coefficients under this same modified gauge law,
+with the original polynomial direction weights, connected-support prices
+and coefficientwise Healthy supremum. This must supply the exact physical
+activity identity and every W5 (41) budget, including near/reference matching,
+forced restoration and the full interaction/source envelope. The thermal
+symmetry family, changing L calendar, later generated operator domain and
+critical trajectory remain open at their stated scopes.
+
+All 650 earlier evidence objects, every old milestone evidence entry, all 75
+acceptances, all 225 complete route records and both assessment blobs are
+preserved. This append registers 24 new sources and bounded C14/C15/C17
+evidence only. Scores remain 25/26/40; Issue #119 remains open.
+
+Publication uses `work/119-october-conditional-measure-pr`, targeting main.
+The originally claimed branch stays at the input: GitHub's ref-update
+endpoint repeatedly returned internal errors, so the verified scientific
+commit was attached to this new publication branch through the branch-create
+endpoint. The final Issue handoff supplies the authoritative publication
+pins; the frozen scientific CONTINUE records the originally planned branch.
+
+Signed: ChatGPT, GPT-6 Astra Pro, root agent, under Li Botao's authorization.
