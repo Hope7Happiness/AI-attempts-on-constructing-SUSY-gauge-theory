@@ -1088,11 +1088,29 @@ Closure evidence:
 
 **Dependencies:** [B01](#b01), [C13](#c13), [A09](#a09)
 
-**Current gap or scope boundary:** The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+**Current gap or scope boundary:** The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved. Cliff40-13 adds the original Ward quotient's reality and exact two-parameter response, but its denominator conditioning, relative mixed-response bound at fixed output coupling, complete transported-source matching and interacting critical trajectory remain unproved.
 
-**Next concrete action:** Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.
+**Next concrete action:** Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms. For Wilson, use the complete coupled Ward residual, retaining S_W/4 and the -beta^(-2) cubic contact, to prove a denominator-relative slope bound on the same admitted output at fixed terminal coupling, then match the original physical zero.
 
 **Difficulty:** major nonperturbative theorem.
+
+**Native original assessment.** The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Remaining condition: The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Next route action: Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.
+
+**Native four-corner assessment.** The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Remaining condition: The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Next route action: Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.
+
+**Wilson–Majorana assessment.** The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Remaining condition: The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.
+
+Next route action: Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.
 
 **Supporting or partial evidence:**
 
@@ -1136,6 +1154,8 @@ Closure evidence:
 - [n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_certificate.json) (open pull request #109; finite certificate) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
 - [n1/research/stage41_domain_20261125/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/mass/independent_review.md) (open pull request #109; scope review) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit.
+- [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1.1-8 (open pull request #158; proof note) — Original full Ward-amplitude reality from the inherited conjugation identities; complete mixed mass/gauge response including the cubic contact; fixed-output-coupling Jacobian and conditional zero matching. Denominator conditioning, interacting transversality and common trajectory remain open; zero new credit.
+- [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Complete separate review (open pull request #158; scope review) — Separately tasked internal AI review of the exact original-source identities and conditional scope; no external human or formal verification.
 
 ### B09
 
@@ -2765,9 +2785,9 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 
 **Additional hypotheses to track:** PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.; PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.; Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred..
 
-**Current gap or scope boundary:** Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.
+**Current gap or scope boundary:** Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius. Cliff40-02 proves that the fixed raw centered fermion body cannot supply the literal full fine-translation incoming law on an open mass interval. An exact origin-aware thermal intake and the same-output joint estimates remain necessary; the bare winding bound does not repair this origin obstruction.
 
-**Next concrete action:** Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.
+**Next concrete action:** Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius. Supply an origin-aware thermal representation carrying the original source and axial laws, then combine it with the actual small/complementary-field, source and extraction suppliers on one common admitted output.
 
 **Difficulty:** major nonperturbative analytic bottleneck.
 
@@ -2784,6 +2804,10 @@ Remaining condition: Exact algebraic composition is established on the native ro
 Next route action: Assemble one complete quantitative blocking inequality and verify every next-step input constant, including the small-field, complementary-field, induced-interaction and source-normalization contributions.
 
 **Wilson–Majorana assessment.** The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved.
+
+Remaining condition: Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.
+
+Next route action: Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.
 
 **Supporting or partial evidence:**
 
@@ -2863,6 +2887,11 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 - [n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json) (open pull request #109; finite certificate) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/independent_review.md) (open pull request #109; scope review) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
+- [n1/research/cliff40_20261126/02/thermal_centered_obstruction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_centered_obstruction.md), sections Complete proof and original October supplier audit (open pull request #158; proof note) — The actual raw centered block fails full fine-translation invariance as a family on every open mass interval, including arbitrarily small fields. Complete thermal seam/source/axial and origin-family covariance and conditional curvature replacement are retained. No claim at every fixed tuned mass and no positive full-step supplier.
+- [n1/research/cliff40_20261126/02/centered_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/centered_independent_review.md), sections Complete separate review (open pull request #158; scope review) — Independent coordinating-root AI review of the task-02 author's centered obstruction, quantifiers, source normalizations and finite controls.
+- [n1/research/cliff40_20261126/02/thermal_winding_bound.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_winding_bound.md), sections Complete local logarithm and two ordered derivative estimates (open pull request #158; proof note) — Explicit bare stabilized determinant spin-structure winding tails at a fixed centered origin, with all twelve site coordinates. Generated infinite-range operators and all-depth interacting transport remain outside this theorem.
+- [n1/research/cliff40_20261126/02/thermal_winding_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_winding_independent_review.md), sections Complete separate review (open pull request #158; scope review) — Separate determinant-agent AI review of the coordinating-root winding theorem and its auxiliary exact finite control.
+- [n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md), sections Integration scope, frozen acceptance and normalization (open pull request #158; scope review) — Shared handoff review preserves B08/C15/C16 criteria and all route scores; this integration review is not the reviewer's self-review of its authored task-02 mathematics.
 
 ### C16
 
@@ -2882,17 +2911,37 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Dependencies:** [C09](#c09), [C13](#c13), [C15](#c15)
 
-**Current gap or scope boundary:** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+**Current gap or scope boundary:** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory. Cliff40-06 proves that a compact gap and operator closeness do not control the determinant curvature remainder. The actual generated operator needs separately bounded first and second gauge derivatives, lifted spatial moments, full interaction response and the blocked reference shell remainder.
 
-**Next concrete action:** Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.
+**Next concrete action:** Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale. Price the actual generated gauge jets and supported stationary lift in the full ordered Hessian comparison, retain the exact fine/coarse density conversion, and bound the reference lattice-shell remainder on the common coupled trajectory.
 
 **Difficulty:** uniform multiscale induction and normalization gate.
 
 **Scope restriction:** Existence/control of the running mass recursion is here; proving that its selected trajectory realizes the required chiral critical surface belongs to the separate mass/chirality gate.
 
+**Native original assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Next route action: Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.
+
+**Native four-corner assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Next route action: Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.
+
+**Wilson–Majorana assessment.** The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Remaining condition: The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.
+
+Next route action: Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.
+
 **Supporting or partial evidence:**
 
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/joint_one_loop.md), sections 2 (assessed main; proof note)
+- [n1/research/cliff40_20261126/06/determinant_curvature_comparison.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/determinant_curvature_comparison.md), sections Complete obstruction and ordered comparison (open pull request #158; proof note) — Small positive local perturbations of the actual centered reference preserve its gap while the logarithmic Pfaffian Hessian difference grows quadratically in plaquette-loop repetitions. The full five-product comparison retains gauge jets, lifted moments, L^4 volume conversion, physical Pf(3C_coarse), stationary-lift support and interaction response. Actual generated jet prices and the blocked reference shell remainder remain open; zero new credit.
+- [n1/research/cliff40_20261126/06/independent_mass_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/independent_mass_agent_review.md), sections Complete separate review (open pull request #158; scope review) — Separate physical-mass-agent AI review of the determinant comparison, including corrected fine/coarse density conversion and inherited physical normalization.
 
 ### C17
 

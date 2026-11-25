@@ -251,6 +251,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "previous_assessment": "7c62ba71c9e4894236129c370281db5d34cac63b",
+      "summary": "Cliff40 tasks 02/06/13 add separately reviewed centered-origin and determinant-curvature obstructions, an explicit bare thermal winding bound, and the original physical Ward quotient's reality and complete coupled response. The positive origin-aware intake, generated gauge-jet remainder, denominator-relative physical slope and common interacting trajectory remain open. All 650 prior evidence objects, all 75 acceptance statements and all 225 complete route records are preserved. The packet adds bounded evidence and Wilson-specific gap/next-action detail only; route scores stay 25/26/40, with no full B08/C15/C16 closure.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -361,6 +371,12 @@
       "commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage41-domain-20261125"
+    },
+    {
+      "pull_request": 158,
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "state_at_assessment": "open",
+      "branch": "work/134-cliff40-symmetry-curvature-mass"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6972,6 +6988,266 @@
       "pull_request": 109,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/README.md",
+      "path": "n1/research/cliff40_20261126/02/README.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "8b4201fc92cb94008b90da05e4a1bd8a6b49236e",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/README.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/centered_independent_review.md",
+      "path": "n1/research/cliff40_20261126/02/centered_independent_review.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "85e86a7e33a8070c42dfae6a722cfb7690f79f0d",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/centered_independent_review.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/centered_obstruction_certificate.json",
+      "path": "n1/research/cliff40_20261126/02/centered_obstruction_certificate.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "fe18dab3a25d33ecb5ab7916758bcb0878d97a54",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/centered_obstruction_certificate.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/source_registry.json",
+      "path": "n1/research/cliff40_20261126/02/source_registry.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "7c4ad2875e8a9360c4e43cb0bc0a3ec93222fe52",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/source_registry.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_centered_obstruction.md",
+      "path": "n1/research/cliff40_20261126/02/thermal_centered_obstruction.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "8e25c11607239d47f12fae88baeee78140e75dcf",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_centered_obstruction.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_winding_bound.md",
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_bound.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "842678e3f6da30f21a335d3c0f1314e9aa8c2386",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_winding_bound.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_winding_certificate.json",
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_certificate.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "b693a5dd2743eb8dd2cc12e455407a1dcb2a3c9d",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_winding_certificate.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_winding_independent_review.md",
+      "path": "n1/research/cliff40_20261126/02/thermal_winding_independent_review.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "917725bc4b8c7afae3e74c3d80e2ee6c91df3d14",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/thermal_winding_independent_review.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/verify_centered_obstruction.py",
+      "path": "n1/research/cliff40_20261126/02/verify_centered_obstruction.py",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "965e280f5567b2f4af4dc3b51699a8c67b16e9f2",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/verify_centered_obstruction.py"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/verify_thermal_winding_bound.py",
+      "path": "n1/research/cliff40_20261126/02/verify_thermal_winding_bound.py",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "be68748b62221c6db7cd9a6d1eb24823aada0177",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/02/verify_thermal_winding_bound.py"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/README.md",
+      "path": "n1/research/cliff40_20261126/06/README.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "5261fbc85ad8c0d9f62c7ad2de745c6e90ac28fa",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/README.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/determinant_curvature_certificate.json",
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_certificate.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "55bb9e16554b22433206e9c8d3627b7811306595",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/determinant_curvature_certificate.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "620d39113f21afe3ea3ae3af83d9203605344446",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/determinant_curvature_comparison.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/independent_mass_agent_review.md",
+      "path": "n1/research/cliff40_20261126/06/independent_mass_agent_review.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "73071b501dd1b6f94d4362c0be391e5946fd457a",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/independent_mass_agent_review.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/verify_determinant_curvature.py",
+      "path": "n1/research/cliff40_20261126/06/verify_determinant_curvature.py",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "d6ff874b5e749a71f0922dc78a66632469a4f8b5",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/06/verify_determinant_curvature.py"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/README.md",
+      "path": "n1/research/cliff40_20261126/13/README.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "5813e69c99bc53292dc024aefe50f3b70d7379dc",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/README.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/coupled_physical_response.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/coupled_response_certificate.json",
+      "path": "n1/research/cliff40_20261126/13/coupled_response_certificate.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "866ff01dde71dc9175e32265ddd6d9b5eccc6464",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/coupled_response_certificate.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+      "path": "n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "1ed7ab535e824da9af54e8c799ae35349e5dc790",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/verify_coupled_response.py",
+      "path": "n1/research/cliff40_20261126/13/verify_coupled_response.py",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "fe2f9a8a89cbc2dc62d063d1c312944978a375f4",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/verify_coupled_response.py"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/work_packet.json",
+      "path": "n1/research/cliff40_20261126/13/work_packet.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "0dc9bbd2056d7ad3d7d37aae475a58ca04ace9b5",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/13/work_packet.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/README.md",
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/README.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "b1d0121c31f16fe50d261050f8afa5cff6d053ad",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/README.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md",
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "9041f0e71d3e0a16373be8dd35b3fa12d1c94458",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/reproduce.py",
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/reproduce.py",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "3586cb63f79679d1298b712050e226ac9c0d6c6e",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/reproduce.py"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/work_packet.json",
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/work_packet.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "ff0f59baa363d8f5aa3e83c5e513640793e7adde",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/work_packet.json"
+    },
+    {
+      "id": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/verification_manifest.json",
+      "path": "n1/research/cliff40_20261126/symmetry_curvature_mass/verification_manifest.json",
+      "commit": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb",
+      "blob_sha": "bf7998ca83c22bfac3bb6ecc1ef119b8e0bd5082",
+      "availability": "open_pull_request",
+      "pull_request": 158,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb/n1/research/cliff40_20261126/symmetry_curvature_mass/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -9063,6 +9339,16 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Complete auxiliary 64-state counterexample to a Ward sign/root inference from spinor covariance, parity, Majorana/thermal contacts, positive spectral and strict contact Gram matrices, and canonical positive mass order. It preserves the full probe and arbitrary time-labelled source hierarchy. It does not realize original Wilson clover/Bianchi/electric-magnetic dynamics or disprove the physical critical trajectory. Zero completion credit."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/coupled_physical_response.md",
+          "sections": "Sections 1.1-8",
+          "scope": "Original full Ward-amplitude reality from the inherited conjugation identities; complete mixed mass/gauge response including the cubic contact; fixed-output-coupling Jacobian and conditional zero matching. Denominator conditioning, interacting transversality and common trajectory remain open; zero new credit."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/13/independent_curvature_agent_review.md",
+          "sections": "Complete separate review",
+          "scope": "Separately tasked internal AI review of the exact original-source identities and conditional scope; no external human or formal verification."
         }
       ],
       "dependencies": [
@@ -9071,8 +9357,8 @@
         "A09"
       ],
       "input_notes": [],
-      "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved.",
-      "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms.",
+      "current_gap": "The fine native massless measure and strong same-cutoff mass-removal bounds exist; the critical renormalized trajectory and its common local continuum identification remain unproved. Cliff40-13 adds the original Ward quotient's reality and exact two-parameter response, but its denominator conditioning, relative mixed-response bound at fixed output coupling, complete transported-source matching and interacting critical trajectory remain unproved.",
+      "next_action": "Fix one nonperturbative soft-mass renormalization condition and derive its response under the actual joint blocking, retaining the four-gluino terms. For Wilson, use the complete coupled Ward residual, retaining S_W/4 and the -beta^(-2) cubic contact, to prove a denominator-relative slope bound on the same admitted output at fixed terminal coupling, then match the original physical zero.",
       "scope_note": "",
       "difficulty": "major nonperturbative theorem"
     },
@@ -13727,6 +14013,31 @@
           "source": "38750b16933fdfb1198d8f589f0586d5e6f6af02:n1/research/stage41_domain_20261125/verification_manifest.json",
           "sections": "",
           "scope": "Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_centered_obstruction.md",
+          "sections": "Complete proof and original October supplier audit",
+          "scope": "The actual raw centered block fails full fine-translation invariance as a family on every open mass interval, including arbitrarily small fields. Complete thermal seam/source/axial and origin-family covariance and conditional curvature replacement are retained. No claim at every fixed tuned mass and no positive full-step supplier."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/centered_independent_review.md",
+          "sections": "Complete separate review",
+          "scope": "Independent coordinating-root AI review of the task-02 author's centered obstruction, quantifiers, source normalizations and finite controls."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_winding_bound.md",
+          "sections": "Complete local logarithm and two ordered derivative estimates",
+          "scope": "Explicit bare stabilized determinant spin-structure winding tails at a fixed centered origin, with all twelve site coordinates. Generated infinite-range operators and all-depth interacting transport remain outside this theorem."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/02/thermal_winding_independent_review.md",
+          "sections": "Complete separate review",
+          "scope": "Separate determinant-agent AI review of the coordinating-root winding theorem and its auxiliary exact finite control."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/symmetry_curvature_mass/integration_scope_review.md",
+          "sections": "Integration scope, frozen acceptance and normalization",
+          "scope": "Shared handoff review preserves B08/C15/C16 criteria and all route scores; this integration review is not the reviewer's self-review of its authored task-02 mathematics."
         }
       ],
       "dependencies": [
@@ -13740,8 +14051,8 @@
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
         "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred."
       ],
-      "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
-      "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
+      "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius. Cliff40-02 proves that the fixed raw centered fermion body cannot supply the literal full fine-translation incoming law on an open mass interval. An exact origin-aware thermal intake and the same-output joint estimates remain necessary; the bare winding bound does not repair this origin obstruction.",
+      "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius. Supply an origin-aware thermal representation carrying the original source and axial laws, then combine it with the actual small/complementary-field, source and extraction suppliers on one common admitted output.",
       "scope_note": "",
       "difficulty": "major nonperturbative analytic bottleneck"
     },
@@ -13789,6 +14100,16 @@
           "source": "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2:n1/joint_one_loop.md",
           "sections": "2",
           "scope": ""
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+          "sections": "Complete obstruction and ordered comparison",
+          "scope": "Small positive local perturbations of the actual centered reference preserve its gap while the logarithmic Pfaffian Hessian difference grows quadratically in plaquette-loop repetitions. The full five-product comparison retains gauge jets, lifted moments, L^4 volume conversion, physical Pf(3C_coarse), stationary-lift support and interaction response. Actual generated jet prices and the blocked reference shell remainder remain open; zero new credit."
+        },
+        {
+          "source": "8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb:n1/research/cliff40_20261126/06/independent_mass_agent_review.md",
+          "sections": "Complete separate review",
+          "scope": "Separate physical-mass-agent AI review of the determinant comparison, including corrected fine/coarse density conversion and inherited physical normalization."
         }
       ],
       "dependencies": [
@@ -13797,8 +14118,8 @@
         "C15"
       ],
       "input_notes": [],
-      "current_gap": "The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.",
-      "next_action": "Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.",
+      "current_gap": "The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory. Cliff40-06 proves that a compact gap and operator closeness do not control the determinant curvature remainder. The actual generated operator needs separately bounded first and second gauge derivatives, lifted spatial moments, full interaction response and the blocked reference shell remainder.",
+      "next_action": "Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale. Price the actual generated gauge jets and supported stationary lift in the full ordered Hessian comparison, retain the exact fine/coarse density conversion, and bound the reference lattice-shell remainder on the common coupled trajectory.",
       "scope_note": "Existence/control of the running mass recursion is here; proving that its selected trajectory realizes the required chiral critical surface belongs to the separate mass/chirality gate.",
       "difficulty": "uniform multiscale induction and normalization gate"
     },
