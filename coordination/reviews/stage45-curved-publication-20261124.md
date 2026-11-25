@@ -192,3 +192,48 @@ trajectory, renormalized conditional source bounds, complete interacting
 blocking closure, continuum theory or requested score 45.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, `sources` agent, under Li Botao.
+
+## 5. Separate acceptance of the canonical provenance refresh
+
+**Decision: accept the narrow provenance refresh, with zero score change.**
+This subsequent review is by the same metadata reviewer, separately from
+the coordinating agent who prepared the refresh.
+
+I independently retrieved metadata commit
+`592b345aa281c4e8cc6907972244556c49e24174`, its complete tree
+`34ba2417e073c51b33753f55e2274ce404b6887b`, the published project JSON and
+the published milestone assessment. The metadata commit's parent is the
+scientific commit `69a7af9016b7a02a9df451631da2b36521117231`. The earlier
+publication review is present at exactly blob
+`c8f154157f97f3f617d887f69a017bbf08baa7fd`; its complete existing text is
+preserved by this appended section.
+
+The exact project comparison has only the following changes:
+
+- `milestone_source.commit` now names the existing metadata commit
+  `592b345aa281c4e8cc6907972244556c49e24174`; `branch` and `pull_request`
+  identify `codex/n1-stage45-curved-20261124` and PR 101; `proof_commit`
+  identifies `69a7af9016b7a02a9df451631da2b36521117231`.
+- In the existing PR 101 snapshot, only `head_sha` and `role` change.
+  The head names the published metadata commit, and the role distinguishes
+  that metadata record from the earlier scientific packet. The other
+  17 PR snapshots and every other project member remain exactly equal.
+
+The assessment path, assessed-main pin and assessment blob are unchanged.
+I compared the complete remotely retrieved assessment content with both
+local assessment files: all bytes agree and retain Git blob
+`e28fe3f28260cc4fa3f0dbc7969bb96ac854e729`. All 23 scientific files, the
+ledger, task registry, signed discussion and both assessment files also
+match their blobs in the published metadata tree. No new mathematical
+evidence or milestone transition is introduced by the refresh.
+
+The accepted refreshed project blob is
+`b16c7b8e0e09c9bdaf5d67bf713b1a05777e505b`; the corresponding generated
+`COORDINATION.md` blob is `7ec1ed775de6c5c1891733a5a1572f67a6ba04e0`.
+I independently reran `python3 -I -B coordination/manage.py check`; it
+passed with 17 tasks, 18 PR snapshots and the unchanged pinned assessment.
+The scientific source pin now names an already published metadata commit,
+so the refresh introduces no self-referential provenance. The accepted
+research totals remain **25/26/40**, with B08, C14 and C15 uncompleted.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, `sources` agent, under Li Botao.
