@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "human_operator": "Li Botao",
+  "independent_ai_reviewer": "ChatGPT GPT-6 Astra Pro; quartic_full_space_review",
+  "scope": "Preparatory 648-record reconciliation only; pending final contribution-evidence stage is excluded.",
+  "author_certificate_used_as_input": false,
+  "source_documents": {
+    "common553": {
+      "path": "continue45_publish/baseline_ledger.json",
+      "bytes": 1039718,
+      "git_blob": "03127643a50d92eb1a24c614a22dd9025984aeef",
+      "sha256": "6e01af332a8c3c067a93c082a4c5cfdfabf4907b8f35ac3c85dbb84f49ec96bc"
+    },
+    "preserved626": {
+      "path": "continue45_publish/ledger_stage/n1/milestones/ledger.json",
+      "bytes": 1144186,
+      "git_blob": "65dccee4725556a82cee7fa5c1392e81594d2c42",
+      "sha256": "3ed2254e8ff2f6c76467b95c086772db54fc4b56c149932cea60013cf309c66b"
+    },
+    "canonical575": {
+      "path": "next45_ledger/canonical/n1/milestones/ledger.json",
+      "bytes": 1069774,
+      "git_blob": "fb699eba7cd7d666fb4fd6b575b505843ac87d52",
+      "sha256": "4f15a32d7177c4eb5ce103c0dbd2ebe9fec5d191a7241f7aac871b55569de76f"
+    },
+    "candidate648": {
+      "path": "next45_ledger/candidate/n1/milestones/ledger.json",
+      "bytes": 1174242,
+      "git_blob": "d84e50650b93d9594a0d6471271e771fd9b3b4eb",
+      "sha256": "f3b68bac45047b5d19ace4ff3dcca504822e2cecee590cfcbd6876d6b7c8b2ff"
+    }
+  },
+  "evidence_counts": {
+    "common_unchanged": 553,
+    "preserved": 626,
+    "canonical": 575,
+    "preserved_only": 73,
+    "canonical_only_added": 22,
+    "candidate": 648
+  },
+  "complete_record_original_text_checks": {
+    "common553": 553,
+    "preserved626": 626,
+    "canonical575": 575
+  },
+  "whole_old_record_prefix_preserved": true,
+  "entire_criteria_arrays_original_text_unchanged": 75,
+  "entire_route_objects_original_text_unchanged": 225,
+  "all_other_noninput_milestone_fields_unchanged": true,
+  "frozen_milestone_objects": {
+    "encoding": "UTF-8 canonical JSON, sorted keys, compact separators",
+    "bytes": 359673,
+    "git_blob": "201833522474070826a1c0ad1ab499aa34e19df5",
+    "sha256": "9e3eb8977a2db139afd1e9625c4584453f834e8f7b3308b9f140fb01cd12ba84"
+  },
+  "entire_route_objects": {
+    "encoding": "UTF-8 canonical JSON, sorted keys, compact separators",
+    "bytes": 284920,
+    "git_blob": "e003f1ff825f2cd91f46fc88f9e479be6f3d770d",
+    "sha256": "3079ce21942cd5e5200dc95faa6ecffc57994650c2d3fc059cbc205feaa6f717"
+  },
+  "metadata_changes": "Exact ordered union of whole assessment_updates and evidence_branches objects only.",
+  "milestone_input_appends": [
+    {
+      "milestone": "C12",
+      "field": "evidence",
+      "count": 5
+    },
+    {
+      "milestone": "C12",
+      "field": "input_notes",
+      "count": 1
+    },
+    {
+      "milestone": "C14",
+      "field": "evidence",
+      "count": 8
+    },
+    {
+      "milestone": "C14",
+      "field": "input_notes",
+      "count": 1
+    },
+    {
+      "milestone": "C15",
+      "field": "evidence",
+      "count": 22
+    },
+    {
+      "milestone": "C15",
+      "field": "input_notes",
+      "count": 1
+    }
+  ],
+  "route_scores_independently_recomputed": {
+    "native_original": 25,
+    "native_corners": 26,
+    "wilson_majorana": 40
+  },
+  "main_only_route_scores_independently_recomputed": {
+    "native_original": 20,
+    "native_corners": 21,
+    "wilson_majorana": 0
+  },
+  "assessment": {
+    "byte_identical_to_preserved_and_canonical": true,
+    "bytes": 2408,
+    "git_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+  },
+  "new_canonical_records_verified_at_both_immutable_commits": 22,
+  "canonical_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "prior_canonical_commit": "6ff25ddf413ac4525122118588276d11563001b6",
+  "preserved_prior_published_input": {
+    "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+    "tree": "f0d207f1c52156d58b9b5800d9d9ba16f0000787",
+    "path": "n1/milestones/ledger.json",
+    "blob": "65dccee4725556a82cee7fa5c1392e81594d2c42",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/milestones/ledger.json"
+  },
+  "pr95_scientific_commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+  "remote_observations_file": {
+    "bytes": 13027,
+    "git_blob": "7194a3194befdf7e0716b724a5ff00e66bab79b6",
+    "sha256": "9fcc629b201b69a39183ad1f23ce007979765f0098022dc464b0af3c8c75eb02"
+  },
+  "manager_git_blob": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+  "manager_check_command": "python -I -B next45_ledger/candidate/n1/milestones/manage.py check",
+  "manager_check_stdout": "{\"valid\": true, \"milestones\": 75, \"total_points\": 100, \"route_scores\": {\"native_original\": 25, \"native_corners\": 26, \"wilson_majorana\": 40}, \"main_only_route_scores\": {\"native_original\": 20, \"native_corners\": 21, \"wilson_majorana\": 0}, \"headline\": 40, \"cross_route_coverage\": 40}\n",
+  "manager_check_stderr": "",
+  "script": {
+    "bytes": 17153,
+    "git_blob": "6046204cea1f11bc431bf4756df8c9443a1e01ff",
+    "sha256": "34edd1b5c39a7b27416014624483048cccb8885facdc6ecb2cc761ed3c5fb119"
+  },
+  "remote_mutations": false,
+  "scientific_completion_delta": 0
+}

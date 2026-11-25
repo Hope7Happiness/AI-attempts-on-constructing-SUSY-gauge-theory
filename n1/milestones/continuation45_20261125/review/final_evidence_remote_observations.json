@@ -1,0 +1,356 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro; quartic_full_space_review",
+  "scope": "Independent immutable-commit and full-tree observations for the final 693-record evidence audit. Archive input directories are not registered as new results.",
+  "pull_requests": [
+    {
+      "number": 71,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/71",
+      "state": "open",
+      "merged": false,
+      "head": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582"
+    },
+    {
+      "number": 80,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/80",
+      "state": "open",
+      "merged": false,
+      "head": "a8af6b60d3882775820939d081c5f858db3c3177"
+    }
+  ],
+  "packets": [
+    {
+      "key": "curved",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "tree": "3946321d8a3240035ff9cfc62832a2aafc7c2493",
+      "parents": [
+        "9936bbf2469acf8295cfacbb925a3bef6c35e0a1",
+        "6ff25ddf413ac4525122118588276d11563001b6"
+      ],
+      "pull_request": 71,
+      "prefix": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/",
+      "truncated": false,
+      "total_tree_entries": 837,
+      "eligible_entries": [
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md",
+          "sha": "269993809a9bffba4974a8d38c50dbe62f35793f",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_certificate.json",
+          "sha": "33dd57c5fd32e4db6867cc4e949bcbb79bf05efe",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_signed_chart.md",
+          "sha": "7393260a915653af83a6896678583831439034ec",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/independent_review.md",
+          "sha": "0ac09f7b30c20b8b70673417106baf6017df4fe4",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verification_manifest.json",
+          "sha": "bdda6f018fa5b8724270463954cdc7de4b8d29ac",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verify_curved_terminal_chart.py",
+          "sha": "23fc7f2e2c2c3736b2cf8edc04112eafccadb0b1",
+          "type": "blob",
+          "mode": "100644"
+        }
+      ],
+      "all_eligible_blobs_equal_at_observed_current_pr_head": true
+    },
+    {
+      "key": "source",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "tree": "bff8f21aaecf6565c535d6170385e797dd724592",
+      "parents": [
+        "ab7d5c1ea7550aa66f78f729cc6800caf2927723",
+        "6ff25ddf413ac4525122118588276d11563001b6"
+      ],
+      "pull_request": 80,
+      "prefix": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/",
+      "truncated": false,
+      "total_tree_entries": 855,
+      "eligible_entries": [
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md",
+          "sha": "8c2ddd6803e20f5a9a54f01cb2cff2500b01fa1f",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/independent_review.md",
+          "sha": "bae7fe4c1d0c320a1a90f1b252f7c3ada09f9ae0",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/sources_manifest.json",
+          "sha": "9614333c2443b414ebb5703c6b8394ec8fb0ed53",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+          "sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources_certificate.json",
+          "sha": "86e18afc3b616138155a1aee895663f5ca12633c",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verification_manifest.json",
+          "sha": "fdc0ab68ff7cd55436b58c7bd64acb47a3ed05a6",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verify_spatial_kernel_sources.py",
+          "sha": "b7b98dd6dd48b1abcf43820837afaa71650226cd",
+          "type": "blob",
+          "mode": "100644"
+        }
+      ],
+      "all_eligible_blobs_equal_at_observed_current_pr_head": true
+    },
+    {
+      "key": "mass",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "tree": "f0d207f1c52156d58b9b5800d9d9ba16f0000787",
+      "parents": [
+        "516545e0043bc70a6a720ed11916fa3a50a08417"
+      ],
+      "pull_request": 80,
+      "prefix": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/",
+      "truncated": false,
+      "total_tree_entries": 882,
+      "eligible_entries": [
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md",
+          "sha": "d8d760182b7a77dce6fc74f444298154064cff39",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/author_freeze_manifest.json",
+          "sha": "2702d031d708a0dd12f83d06ef0a9675ea89c450",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/certificate_adapter.py",
+          "sha": "81855f7bf3094e74962b53825d68abff6e44931c",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiled_period6.json",
+          "sha": "71db8f18db0c1c51bfafbb7cc40cfbee41633faf",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiler_independent_certificate.json",
+          "sha": "e97d305214b8cf8c9caf31b3f0486506f802a943",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/coordination_snapshot.json",
+          "sha": "9ab9021d127f648c1031323c79bc91d52e6bd154",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/independent_review.md",
+          "sha": "0355dddf0e4fa604854825a89f3423ba5e4ed38c",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/physical_compiler_certificate.json",
+          "sha": "7f5ce7637c271dc551862948026e6c70e3cafbe7",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/proof.md",
+          "sha": "9c566899edab00c166b9c1fc035272afce1fa095",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/review_replay_receipt.json",
+          "sha": "e61c717fb9bdfd24d944b82e98660eb91b95eb80",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/sources_manifest.json",
+          "sha": "07c5b8417abbf2db114c2679fa88c5c501f502c8",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verification_manifest.json",
+          "sha": "85da7746f02a4445e889f0f1ca514304f2292e80",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_compiler_review.py",
+          "sha": "73e909dca00e6b230ef706687eb8f49c384b2e1e",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_physical_compiler.py",
+          "sha": "f9d1ee0b5a1b8b1fa4b76f50fb771b02c7376def",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py",
+          "sha": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+          "type": "blob",
+          "mode": "100644"
+        }
+      ],
+      "all_eligible_blobs_equal_at_observed_current_pr_head": true
+    },
+    {
+      "key": "reference",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "tree": "ab0702b6ce12ad6c997710cfd9f5ebae0e97948b",
+      "parents": [
+        "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+        "22fc7463f74da9aeb68d1882bbc27232365b4a8d"
+      ],
+      "pull_request": 71,
+      "prefix": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/",
+      "truncated": false,
+      "total_tree_entries": 896,
+      "eligible_entries": [
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md",
+          "sha": "4fb955dab78deacf5588a9359aa2f9989b415c5d",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_certificate.json",
+          "sha": "4a05a08fa8bb17565bbe4557691e4c91baec7bea",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_winding_review_certificate.json",
+          "sha": "1a0fa21051d65995d47ce96086b8fc08c36b38c2",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_gap_independent_review.md",
+          "sha": "f858c3cf19cc0a60f31301e8c735cdccf268a216",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_history_gap.md",
+          "sha": "8bca15678792323d49c5b171f44abab11be1d988",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_slow_history.md",
+          "sha": "1f701180970cf30c4d257d4d56a07c33d8278861",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/full_history_hessian.md",
+          "sha": "7fefcf15ebb0215e77f2e655091c63d14645ae9a",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/history_hessian_certificate.json",
+          "sha": "3f65f1d2da48a992d27669f4c685777745d02c59",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/independent_review.md",
+          "sha": "758630b17df4786a0ef39d9c7a56f2b34568b192",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/sharp_history_rayleigh.md",
+          "sha": "c5fb49aadb08a490d962b98b4f1309c88b50bd61",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/source_manifest.json",
+          "sha": "7fd0b28430a9c6b997a4392bc9445a0f8fdeeb69",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_gap.md",
+          "sha": "61362c7dae7fb62beb1e1ab05f627a45e2da0166",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_independent_review.md",
+          "sha": "386018b95b81b7dab6d473fa20ebfd7af50f2f7e",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verification_manifest.json",
+          "sha": "98ecf5fa82d9b8196a63e34e55d6980941299d29",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation.py",
+          "sha": "a2a23808db681cda54dc5e91076c09bceebeb617",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation_winding_review.py",
+          "sha": "1e1b8c58d14d71be678c0726587f860549eb0285",
+          "type": "blob",
+          "mode": "100644"
+        },
+        {
+          "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py",
+          "sha": "367e801f8dafecc13da76b660738986ca7240079",
+          "type": "blob",
+          "mode": "100644"
+        }
+      ],
+      "all_eligible_blobs_equal_at_observed_current_pr_head": true
+    }
+  ]
+}

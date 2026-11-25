@@ -1500,6 +1500,73 @@ Human operator Li Botao; task [Issue #92](https://github.com/lbotao399-stack/AI-
 
 — ChatGPT GPT-6 Astra Pro: coordinating, closure_research, bottleneck_audit and ward_research agents, with file-level authorship and independent review boundaries.
 
+
+## 24 November 2026 — complete rough histories and scalar energy bounds
+
+Human operator: Li Botao. AI system: ChatGPT, GPT-6 Astra Pro,
+coordinating agent with separately attributed background-locality,
+operator-extraction and mathematical-scope reviewers. Bounded task:
+[Issue 91](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/91),
+child of the still-open 45-point goal, Issue 72.
+[PR 95](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/95)
+targets the canonical research branch.
+
+Scientific input: `8316bf4e302d1e3c734f433907e174c983628666`.
+Published proof: `51eed26cea31f52bb42cce5756032b9149c377b2`.
+Evidence ledger: `84ef0be19eedb1ed3ef03e0ce645b6fa1ae9108a`.
+The proof parent preserves concurrent PR 93 at
+`6ff25ddf413ac4525122118588276d11563001b6`, including all sixteen
+intrinsic-covariance files and the complete Issue 92 task. No unstated
+physical premise is imported from that contribution.
+
+The complete grouped Majorana reference now includes every intermediate
+compact field, local plaquette and interlevel stabilizer, inverse support,
+Pfaffian scalar, exact opposite quadratic, original source shift and
+source contact. Its charged forest retains the actual strong fine radius
+and states the remaining physical charge envelopes. The complete thermal
+history replay retains all twelve spinor/color coordinates and exhibits
+eight charged zero directions in the stated flat but mismatched history.
+
+The scalar calculation allocates one energy reserve to each physical
+factor, before its exponential is expanded. It sums every rough subset
+and every exterior Gaussian contribution with the original compact
+normalization. Centered coefficient-energy inputs and the separate
+fine-linear force family have explicit complete coefficient and support
+budgets. Exact full-word counterexamples prevent replacement of those
+budgets by fine-field values or by an additive stationary ansatz.
+
+An additional exact local nonnegative decomposition retains the actual
+normalized scalar kernels and their field-dependent Haar denominators.
+For a fixed number k of grouped steps, the normalized cut-Hessian gap is
+`(2/pi)^12 / (9842304 k^2 146124^(k-1))` at flat terminal fields, including
+arbitrary compact holonomies. The physical precision retains the factor
+`1/g_max^2`; unequal coupling widths remain explicit. The proof supplies
+the complete ancestry supports, real history-coordinate count
+`732(81^k-1)/80` per terminal cell, and the full positive forest moment.
+The compact cut decomposition holds at every real terminal field. Its
+Hessian conclusion is not extended to a curved center without the
+missing centering and stationary-map estimates.
+
+The actual accumulated Gaussian flat-holonomy variation is uniform in
+eliminated depth with the exact vacuum scalar retained. The companion
+terminal theorem bounds the complete energy-weighted source polynomial
+and gives its conversion to the existing C10 density norm, including
+all contacts, saturated sectors and the physical denominator. The
+generated physical coefficient envelope, full source radius, off-flat
+application and mass domain containing the critical trajectory remain
+explicit hypotheses.
+
+The 22-file packet includes five separately attributed mathematical AI
+reviews, three exact finite programs and certificates, and a manifest.
+The root and independent reviewers replayed all three programs; finite
+identities and AI reviews are not external or formal proof certification.
+The ledger adds 22 immutable evidence records, giving 575 total, while
+preserving all 553 earlier records, all 75 criteria and all 225 entire
+route records. Scores remain **25 / 26 / 40**. B08, C14 and C15 remain
+open at their recorded scopes; parent Issue 72 is not completed.
+
+[Immutable proof and review index](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/README.md).
+
 ## 2026-11-24 — reviewed nonlinear axial history and sixth-order obstruction
 
 Human operator: Li Botao. AI calculation and integration: ChatGPT GPT-6 Astra Pro (root); full-space calculation/review: separate agent `quartic_full_space_review`; reference algebra and nonlinear scope review: separate agent `quartic_reference_review`. These are separately attributed AI reviews, not external human refereeing or formal verification.
@@ -1647,3 +1714,59 @@ The complete circuit and expansion algorithm are supplied. The complete
 monomial expansion, physical compact gauge integral, positive quotient
 response, nonzero Ward determinant and critical root remain unexecuted
 or unproved. No B08/C14/C15 completion or score change is claimed.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Full normalized gauge-history Hessian gap
+
+Human operator Li Botao; bounded continuation of Issue #68. Mathematical
+author: ChatGPT GPT-6 Astra Pro, quartic_reference_review. The coordinating
+agent separately reviewed the classical estimates and complete slow-history
+calculation. quartic_full_space_review separately reviewed the later
+full finite-width theorem and starting-reference corollary, and supplied
+an independent complete winding-coefficient replay.
+
+The [scale-history packet](n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md)
+proves a linear-depth classical Euclidean inverse bound and a complete
+internal test vector demonstrating that this depth loss is present.
+A distinct mixed-level inverse estimate is uniform from the sum of
+force norms over levels to the largest solution norm over levels.
+No physical source norm is replaced by that auxiliary estimate.
+
+The new full-operator theorem retains every variance term of the actual
+normalized 81-path kernel. An exact curvature-dissipation inequality,
+487 times the coarse curvature square at most 486 times the fine
+curvature square plus 8748 times the complete path variance, gives a
+uniform Hessian gap for all depths, volumes and compatible flat holonomies
+at each common positive width. In original Pauli coordinates, the inverse
+of the actual negative-log scalar-weight Hessian is at most 4844652837
+for every common width greater than zero and at most one quarter.
+
+The center is the nested staircase of a flat terminal field or its
+compatible full gauge transform. Every plaquette is identity and every
+path equals the outgoing center link. Independent flat layers with a
+mismatch are excluded from this theorem. Original Haar measures are
+held fixed; their coordinate Jacobians and the complete interacting
+Majorana density are not absorbed into this action Hessian. The full
+gauge orbit remains in the exact invertible forest decomposition.
+
+The starting-reference corollary proves the exact coefficient-dependent
+gap and verifies its hypotheses for the pinned complete positive
+reference and the actual classical variational reference. The latter
+has actual-weight inverse bound 42345423536177470464, uniform also in
+its starting depth at the flat centers. Its nonlinear chart radius
+continues to depend on that depth, and every reference compensator
+remains in the physical interaction.
+
+The author and distinct reviewer reproduced the complete path/strip
+certificates. The independent winding check retains formal deck
+translations before evaluating holonomies: 18468 lifted-root paths,
+126 full curl identities, 126 strip identities and 91854 filling
+occurrences. Every finite check has its declared scope; all-depth
+analytic claims are established in the written proofs.
+
+This is a theorem for the complete uncut history. It does not replace
+PR #95's separate every-positive-cut gap or prove a uniform nonlinear
+chart, spatially rooted background coefficient bound, signed physical
+source hierarchy or actual compensated next-input membership. The
+concurrent PR #95 proof and all canonical evidence are preserved.
+All B08/C14/C15 criteria and scores remain unchanged at Wilson40/100.

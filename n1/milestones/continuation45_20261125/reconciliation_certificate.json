@@ -1,0 +1,125 @@
+{
+  "human_operator": "Li Botao",
+  "ai_reviewer": "ChatGPT GPT-6 Astra Pro; /root/milestone_route_audit",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "remote_snapshot_at_utc": "2026-11-25 06:56:27 UTC",
+  "canonical_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "canonical_tree": "e8a8545bd20b04b725e2041ca9bc21eda8d198a9",
+  "prior_canonical_commit": "6ff25ddf413ac4525122118588276d11563001b6",
+  "pr95_scientific_commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+  "source_ledger_files": [
+    {
+      "path": "/workspace/scratch/776bc781d3a4/continue45_publish/baseline_ledger.json",
+      "bytes": 1039718,
+      "git_blob_sha1": "03127643a50d92eb1a24c614a22dd9025984aeef",
+      "sha256": "6e01af332a8c3c067a93c082a4c5cfdfabf4907b8f35ac3c85dbb84f49ec96bc"
+    },
+    {
+      "path": "/workspace/scratch/776bc781d3a4/continue45_publish/ledger_stage/n1/milestones/ledger.json",
+      "bytes": 1144186,
+      "git_blob_sha1": "65dccee4725556a82cee7fa5c1392e81594d2c42",
+      "sha256": "3ed2254e8ff2f6c76467b95c086772db54fc4b56c149932cea60013cf309c66b"
+    },
+    {
+      "path": "/workspace/scratch/776bc781d3a4/next45_ledger/canonical/n1/milestones/ledger.json",
+      "bytes": 1069774,
+      "git_blob_sha1": "fb699eba7cd7d666fb4fd6b575b505843ac87d52",
+      "sha256": "4f15a32d7177c4eb5ce103c0dbd2ebe9fec5d191a7241f7aac871b55569de76f"
+    }
+  ],
+  "candidate_ledger": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/candidate/n1/milestones/ledger.json",
+    "bytes": 1174242,
+    "git_blob_sha1": "d84e50650b93d9594a0d6471271e771fd9b3b4eb",
+    "sha256": "f3b68bac45047b5d19ace4ff3dcca504822e2cecee590cfcbd6876d6b7c8b2ff"
+  },
+  "counts": {
+    "common_unchanged_evidence": 553,
+    "preserved_evidence": 626,
+    "canonical_evidence": 575,
+    "canonical_appended": 22,
+    "preserved_only": 73,
+    "candidate_evidence": 648,
+    "frozen_milestones": 75,
+    "entire_route_records": 225
+  },
+  "evidence_id_conflicts": [],
+  "all_626_preserved_objects_are_unchanged_prefix": true,
+  "all_575_canonical_objects_preserved": true,
+  "all_frozen_criteria_and_other_noninput_milestone_fields_unchanged": true,
+  "all_225_entire_route_records_unchanged": true,
+  "canonical_new_source_blobs_verified_at_scientific_pin_and_canonical_tree": true,
+  "frozen_milestone_digest": {
+    "bytes": 359673,
+    "git_blob_sha1": "201833522474070826a1c0ad1ab499aa34e19df5",
+    "sha256": "9e3eb8977a2db139afd1e9625c4584453f834e8f7b3308b9f140fb01cd12ba84"
+  },
+  "entire_route_record_digest": {
+    "bytes": 278920,
+    "git_blob_sha1": "8a8c427fd80125468651fed269eca8201280bab1",
+    "sha256": "e546bfdc4cccb491aecb79ac34e02f28be1c140b86f93dcac76b9af7d80ab4b1"
+  },
+  "preserved_evidence_digest": {
+    "bytes": 362830,
+    "git_blob_sha1": "1d6c1c6669c95c34183156512cd9f20d9604bbb8",
+    "sha256": "829a7b1ef196fff3892d3aa241f7d436b8bbcd7747939b00208e27a360eaf4ff"
+  },
+  "new_canonical_evidence_digest": {
+    "bytes": 13634,
+    "git_blob_sha1": "52e96e728f32dd9c1f5039a850a5e56c24a1091e",
+    "sha256": "b0fb1dbf8fade719dc3ebba081272424eaf09a685284bd48db8a21095a7c8b17"
+  },
+  "milestone_append_counts": [
+    {
+      "milestone": "C12",
+      "field": "evidence",
+      "appended": 5
+    },
+    {
+      "milestone": "C12",
+      "field": "input_notes",
+      "appended": 1
+    },
+    {
+      "milestone": "C14",
+      "field": "evidence",
+      "appended": 8
+    },
+    {
+      "milestone": "C14",
+      "field": "input_notes",
+      "appended": 1
+    },
+    {
+      "milestone": "C15",
+      "field": "evidence",
+      "appended": 22
+    },
+    {
+      "milestone": "C15",
+      "field": "input_notes",
+      "appended": 1
+    }
+  ],
+  "assessment": {
+    "bytes": 2408,
+    "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+    "byte_identical_to_both_inputs": true,
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "main_only_route_scores": {
+      "native_original": 20,
+      "native_corners": 21,
+      "wilson_majorana": 0
+    }
+  },
+  "new_proof_packets_registered": false,
+  "no_route_completion_or_score_change": true,
+  "remote_mutations": false,
+  "review_scope": "Ledger/provenance reconciliation only. Mathematical reviews remain separately attributed; no new theorem is certified by this accounting audit."
+}

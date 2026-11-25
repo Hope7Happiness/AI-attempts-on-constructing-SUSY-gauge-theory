@@ -1,0 +1,674 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro; /root/milestone_route_audit",
+  "project_date": "2026-11-24",
+  "project_timezone": "America/Los_Angeles",
+  "source_snapshot_at_utc": "2026-11-25 07:05:15 UTC",
+  "canonical_commit": "22fc7463f74da9aeb68d1882bbc27232365b4a8d",
+  "canonical_tree": "e8a8545bd20b04b725e2041ca9bc21eda8d198a9",
+  "final_ledger": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/ledger.json",
+    "bytes": 1259081,
+    "git_blob_sha1": "cccaf8478f4964dc914879ff6bed8f3a2a506885",
+    "sha256": "dac5a8ab9f4e78b8a9442b1b67ae4a4df5f220da441c2ad33f66e7fc50240015"
+  },
+  "baseline_preservation": {
+    "common553": {
+      "evidence_objects_intact": 553,
+      "criteria_intact": 75,
+      "entire_route_objects_intact": 225,
+      "source": {
+        "path": "/workspace/scratch/776bc781d3a4/continue45_publish/baseline_ledger.json",
+        "bytes": 1039718,
+        "git_blob_sha1": "03127643a50d92eb1a24c614a22dd9025984aeef",
+        "sha256": "6e01af332a8c3c067a93c082a4c5cfdfabf4907b8f35ac3c85dbb84f49ec96bc"
+      }
+    },
+    "preserved626": {
+      "evidence_objects_intact": 626,
+      "criteria_intact": 75,
+      "entire_route_objects_intact": 225,
+      "source": {
+        "path": "/workspace/scratch/776bc781d3a4/continue45_publish/ledger_stage/n1/milestones/ledger.json",
+        "bytes": 1144186,
+        "git_blob_sha1": "65dccee4725556a82cee7fa5c1392e81594d2c42",
+        "sha256": "3ed2254e8ff2f6c76467b95c086772db54fc4b56c149932cea60013cf309c66b"
+      }
+    },
+    "canonical575": {
+      "evidence_objects_intact": 575,
+      "criteria_intact": 75,
+      "entire_route_objects_intact": 225,
+      "source": {
+        "path": "/workspace/scratch/776bc781d3a4/next45_ledger/canonical/n1/milestones/ledger.json",
+        "bytes": 1069774,
+        "git_blob_sha1": "fb699eba7cd7d666fb4fd6b575b505843ac87d52",
+        "sha256": "4f15a32d7177c4eb5ce103c0dbd2ebe9fec5d191a7241f7aac871b55569de76f"
+      }
+    },
+    "union648": {
+      "evidence_objects_intact": 648,
+      "criteria_intact": 75,
+      "entire_route_objects_intact": 225,
+      "source": {
+        "path": "/workspace/scratch/776bc781d3a4/next45_ledger/candidate/n1/milestones/ledger.json",
+        "bytes": 1174242,
+        "git_blob_sha1": "d84e50650b93d9594a0d6471271e771fd9b3b4eb",
+        "sha256": "f3b68bac45047b5d19ace4ff3dcca504822e2cecee590cfcbd6876d6b7c8b2ff"
+      }
+    }
+  },
+  "prior648_is_exact_prefix": true,
+  "counts": {
+    "common_evidence": 553,
+    "preserved_previous_additions": 73,
+    "canonical_pr95_additions": 22,
+    "new_packet_additions": 45,
+    "total_evidence": 693,
+    "frozen_milestones": 75,
+    "entire_route_records": 225
+  },
+  "id_conflicts": [],
+  "packets": [
+    {
+      "key": "curved",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "tree": "3946321d8a3240035ff9cfc62832a2aafc7c2493",
+      "pull_request": 71,
+      "eligible_count": 6,
+      "excluded_paths": [
+        "n1/research/c15_axis_quartic_20261125/README.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/README.md"
+      ]
+    },
+    {
+      "key": "source",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "tree": "bff8f21aaecf6565c535d6170385e797dd724592",
+      "pull_request": 80,
+      "eligible_count": 7,
+      "excluded_paths": [
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/all_slab_majorana_transfer.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/canonical_source_metric.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/mass_convexity.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/physical_resolution_transfer_bound.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_mass_source_scope_review.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/source_transfer_theorem.md"
+      ]
+    },
+    {
+      "key": "mass",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "tree": "f0d207f1c52156d58b9b5800d9d9ba16f0000787",
+      "pull_request": 80,
+      "eligible_count": 15,
+      "excluded_paths": [
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/README.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/current_ward.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/local_source_bound.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_convexity.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_tree.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_verify.py",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr81_readme.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr93_mass_review.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr93_mass_sources.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr93_readme.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/thermal_channels.md"
+      ]
+    },
+    {
+      "key": "reference",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "tree": "ab0702b6ce12ad6c997710cfd9f5ebae0e97948b",
+      "pull_request": 71,
+      "eligible_count": 17,
+      "excluded_paths": [
+        "n1/research/c15_axis_quartic_20261125/README.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/README.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_exact_normalization.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_layered_ordered_reference.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_local_commutator_coercivity.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_normalized_history_hessian.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_physical_history_coercivity.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_positive_compact_reference.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr53_positive_reference_localization.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr71_grouped_history_complement.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr71_nonlinear_variational_reference.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr93_complex_mass_locality.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr93_intrinsic_geometry.md",
+        "n1/research/c15_axis_quartic_20261125/continuation/scale_history/inputs/pr93_intrinsic_linear_covariance.md"
+      ]
+    }
+  ],
+  "new_evidence_records": [
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "269993809a9bffba4974a8d38c50dbe62f35793f",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md"
+    },
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_certificate.json",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "33dd57c5fd32e4db6867cc4e949bcbb79bf05efe",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_certificate.json"
+    },
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_signed_chart.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_signed_chart.md",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "7393260a915653af83a6896678583831439034ec",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/curved_terminal_signed_chart.md"
+    },
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/independent_review.md",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "0ac09f7b30c20b8b70673417106baf6017df4fe4",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/independent_review.md"
+    },
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verification_manifest.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verification_manifest.json",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "bdda6f018fa5b8724270463954cdc7de4b8d29ac",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verification_manifest.json"
+    },
+    {
+      "id": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56:n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verify_curved_terminal_chart.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verify_curved_terminal_chart.py",
+      "commit": "d9bc7376aa24865459402e47ce8b0dbdf3a12d56",
+      "blob_sha": "23fc7f2e2c2c3736b2cf8edc04112eafccadb0b1",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d9bc7376aa24865459402e47ce8b0dbdf3a12d56/n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/verify_curved_terminal_chart.py"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "8c2ddd6803e20f5a9a54f01cb2cff2500b01fa1f",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/independent_review.md",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "bae7fe4c1d0c320a1a90f1b252f7c3ada09f9ae0",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/independent_review.md"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/sources_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/sources_manifest.json",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "9614333c2443b414ebb5703c6b8394ec8fb0ed53",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/sources_manifest.json"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "466f50ed4cc3d8a4df22689d18b2f76f1f62ad04",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources.md"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources_certificate.json",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "86e18afc3b616138155a1aee895663f5ca12633c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/spatial_kernel_sources_certificate.json"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verification_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verification_manifest.json",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "fdc0ab68ff7cd55436b58c7bd64acb47a3ed05a6",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verification_manifest.json"
+    },
+    {
+      "id": "516545e0043bc70a6a720ed11916fa3a50a08417:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verify_spatial_kernel_sources.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verify_spatial_kernel_sources.py",
+      "commit": "516545e0043bc70a6a720ed11916fa3a50a08417",
+      "blob_sha": "b7b98dd6dd48b1abcf43820837afaa71650226cd",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/516545e0043bc70a6a720ed11916fa3a50a08417/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/verify_spatial_kernel_sources.py"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "d8d760182b7a77dce6fc74f444298154064cff39",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/author_freeze_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/author_freeze_manifest.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "2702d031d708a0dd12f83d06ef0a9675ea89c450",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/author_freeze_manifest.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/certificate_adapter.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/certificate_adapter.py",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "81855f7bf3094e74962b53825d68abff6e44931c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/certificate_adapter.py"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiled_period6.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiled_period6.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "71db8f18db0c1c51bfafbb7cc40cfbee41633faf",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiled_period6.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiler_independent_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiler_independent_certificate.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "e97d305214b8cf8c9caf31b3f0486506f802a943",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/compiler_independent_certificate.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/coordination_snapshot.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/coordination_snapshot.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "9ab9021d127f648c1031323c79bc91d52e6bd154",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/coordination_snapshot.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/independent_review.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/independent_review.md",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "0355dddf0e4fa604854825a89f3423ba5e4ed38c",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/independent_review.md"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/physical_compiler_certificate.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/physical_compiler_certificate.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "7f5ce7637c271dc551862948026e6c70e3cafbe7",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/physical_compiler_certificate.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/proof.md",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/proof.md",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "9c566899edab00c166b9c1fc035272afce1fa095",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/proof.md"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/review_replay_receipt.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/review_replay_receipt.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "e61c717fb9bdfd24d944b82e98660eb91b95eb80",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/review_replay_receipt.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/sources_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/sources_manifest.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "07c5b8417abbf2db114c2679fa88c5c501f502c8",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/sources_manifest.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verification_manifest.json",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verification_manifest.json",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "85da7746f02a4445e889f0f1ca514304f2292e80",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verification_manifest.json"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_compiler_review.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_compiler_review.py",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "73e909dca00e6b230ef706687eb8f49c384b2e1e",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_compiler_review.py"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_physical_compiler.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_physical_compiler.py",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "f9d1ee0b5a1b8b1fa4b76f50fb771b02c7376def",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/verify_physical_compiler.py"
+    },
+    {
+      "id": "a8af6b60d3882775820939d081c5f858db3c3177:n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py",
+      "commit": "a8af6b60d3882775820939d081c5f858db3c3177",
+      "blob_sha": "3b2d176b17d4d129a81e4b4b02f587d4609c8a2f",
+      "availability": "open_pull_request",
+      "pull_request": 80,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8af6b60d3882775820939d081c5f858db3c3177/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/wilson_ward_compiler.py"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "4fb955dab78deacf5588a9359aa2f9989b415c5d",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_certificate.json",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "4a05a08fa8bb17565bbe4557691e4c91baec7bea",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_certificate.json"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_winding_review_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_winding_review_certificate.json",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "1a0fa21051d65995d47ce96086b8fc08c36b38c2",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/dissipation_winding_review_certificate.json"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_gap_independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_gap_independent_review.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "f858c3cf19cc0a60f31301e8c735cdccf268a216",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_gap_independent_review.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_history_gap.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_history_gap.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "8bca15678792323d49c5b171f44abab11be1d988",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_history_gap.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_slow_history.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_slow_history.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "1f701180970cf30c4d257d4d56a07c33d8278861",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/finite_width_slow_history.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/full_history_hessian.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/full_history_hessian.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "7fefcf15ebb0215e77f2e655091c63d14645ae9a",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/full_history_hessian.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/history_hessian_certificate.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/history_hessian_certificate.json",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "3f65f1d2da48a992d27669f4c685777745d02c59",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/history_hessian_certificate.json"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/independent_review.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "758630b17df4786a0ef39d9c7a56f2b34568b192",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/independent_review.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/sharp_history_rayleigh.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/sharp_history_rayleigh.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "c5fb49aadb08a490d962b98b4f1309c88b50bd61",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/sharp_history_rayleigh.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/source_manifest.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/source_manifest.json",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "7fd0b28430a9c6b997a4392bc9445a0f8fdeeb69",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/source_manifest.json"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_gap.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_gap.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "61362c7dae7fb62beb1e1ab05f627a45e2da0166",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_gap.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_independent_review.md",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_independent_review.md",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "386018b95b81b7dab6d473fa20ebfd7af50f2f7e",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/starting_reference_independent_review.md"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/verification_manifest.json",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verification_manifest.json",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "98ecf5fa82d9b8196a63e34e55d6980941299d29",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/verification_manifest.json"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation.py",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "a2a23808db681cda54dc5e91076c09bceebeb617",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation.py"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation_winding_review.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation_winding_review.py",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "1e1b8c58d14d71be678c0726587f860549eb0285",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_dissipation_winding_review.py"
+    },
+    {
+      "id": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582:n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py",
+      "path": "n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py",
+      "commit": "c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582",
+      "blob_sha": "367e801f8dafecc13da76b660738986ca7240079",
+      "availability": "open_pull_request",
+      "pull_request": 71,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c7f80152f689fd2fffa1a7f8cfecb77f6cdaa582/n1/research/c15_axis_quartic_20261125/continuation/scale_history/verify_history_hessian.py"
+    }
+  ],
+  "assessment": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/assessment.json",
+    "bytes": 2408,
+    "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+    "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847",
+    "byte_unchanged": true,
+    "route_scores": {
+      "native_original": 25,
+      "native_corners": 26,
+      "wilson_majorana": 40
+    },
+    "main_only_route_scores": {
+      "native_original": 20,
+      "native_corners": 21,
+      "wilson_majorana": 0
+    }
+  },
+  "frozen_criteria_weights_dependencies_and_entire_route_objects_unchanged": true,
+  "all_original_evidence_object_metadata_unchanged": true,
+  "new_sources_verified_against_live_immutable_commit_and_tree": true,
+  "archived_inputs_and_parent_index_changes_excluded": true,
+  "all_new_records_have_real_immutable_pins": true,
+  "pending_reference_placeholders": false,
+  "route_point_deltas": {
+    "native_original": 0,
+    "native_corners": 0,
+    "wilson_majorana": 0
+  },
+  "mathematical_reviews": "Separate packet reviews retain their attribution; this author integrity certificate is only accounting and provenance. No complete mathematical gate is certified by finite replays or evidence registration.",
+  "independent_final_ledger_review": "Pending distinct audit of these exact staged bytes. This field does not request or assert mathematical completion.",
+  "builder_input": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/builder_input.json",
+    "bytes": 10113,
+    "git_blob_sha1": "12970f030b7cab0ee20b3ce1ae7648a93f7e0ea8",
+    "sha256": "2c5838619d71268bad2aa5c661a01a3d0f4dcd079b1e16456a9c5039e8049f72"
+  },
+  "builder": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/build_evidence.py",
+    "bytes": 10701,
+    "git_blob_sha1": "4d2af2c188a30440af3fcaa72df74e2be76905de",
+    "sha256": "0f423bc8c219ca7d560daa828c8a7c7a4f9262f2600c07b923a465779545a011"
+  },
+  "unchanged_manager": {
+    "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/manage.py",
+    "bytes": 23094,
+    "git_blob_sha1": "cc41678f81f75af08e8f921c6f98e110260cda5e",
+    "sha256": "b759edebac357665b01e0f1aca2a8ef96ab889769503342e7a7e12098adfc3d3"
+  },
+  "generated_products": [
+    {
+      "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/README.md",
+      "bytes": 35357,
+      "git_blob_sha1": "4113f7ae30a6c0e3fe3ed871a0953fa558e3cb47",
+      "sha256": "2000ccdded061581718a57483303e2ad6ab1e05b5574944ce2db1b30404e361f"
+    },
+    {
+      "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/catalog.md",
+      "bytes": 734650,
+      "git_blob_sha1": "09b99ccc9a485413768ae76f1f764a49f832ce00",
+      "sha256": "f2950f99bd4ecc0fc140cc990109ce5a893380a6c8a5a0d5401d904622465600"
+    },
+    {
+      "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/obstructions.md",
+      "bytes": 43674,
+      "git_blob_sha1": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "path": "/workspace/scratch/776bc781d3a4/next45_ledger/evidence_stage/n1/milestones/assessment.json",
+      "bytes": 2408,
+      "git_blob_sha1": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
+      "sha256": "6a9e4cefec6867c4ae4bc31e42ff22d46e797bd94849980e7b77d2b5278f8847"
+    }
+  ],
+  "remote_mutations": false
+}
