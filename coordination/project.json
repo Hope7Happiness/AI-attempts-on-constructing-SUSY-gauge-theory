@@ -5,13 +5,13 @@
   "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "440c368d0a538fc167e78ead27048feb890665e2",
-    "branch": "codex/n1-stage41-physical-20261125",
-    "pull_request": 108,
+    "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+    "branch": "codex/n1-stage41-domain-20261125",
+    "pull_request": 109,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+    "proof_commit": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
   },
   "routes": [
     {
@@ -195,9 +195,9 @@
       "number": 109,
       "title": "Prove two exact obstructions in the continuation toward 41",
       "head_ref": "codex/n1-stage41-domain-20261125",
-      "head_sha": "38750b16933fdfb1198d8f589f0586d5e6f6af02",
+      "head_sha": "b1ad828db63243a62941cc7416fe970710ffc654",
       "base_ref": "codex/n1-milestone-map-20261124",
-      "role": "Separately reviewed ten-file Issue107 follow-up at 38750b16933fdfb1198d8f589f0586d5e6f6af02: complete auxiliary Ward positivity/symmetry counterexamples and gauge-invariant intrinsic-domain noninclusion with both slots. All 806 inherited blobs, including the frozen PR108 packet, are preserved. Actual Wilson dynamics and stationary-output membership remain open; no new completion credit. Observed scientific head before metadata integration."
+      "role": "Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head."
     }
   ]
 }

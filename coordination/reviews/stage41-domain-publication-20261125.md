@@ -345,3 +345,110 @@ adds zero completion points.**
 Signed: ChatGPT, GPT-6 Astra Pro, mass agent; distinct
 publication-preservation reviewer, 25 November 2026,
 America/Los_Angeles.
+
+## 11. Signed narrow provenance acceptance after publication
+
+I independently retrieved the published
+[metadata commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b1ad828db63243a62941cc7416fe970710ffc654),
+its complete recursive tree and the live PR109 state. The commit is
+b1ad828db63243a62941cc7416fe970710ffc654, its tree is
+9cfb306b1c910e1a25d0d8612f7ea071c7432888, and its sole parent is the
+reviewed scientific commit
+38750b16933fdfb1198d8f589f0586d5e6f6af02. The tree is not truncated
+and contains exactly 817 blobs. At this check, PR109 was open with
+that metadata head, branch codex/n1-stage41-domain-20261125 and
+canonical base c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824.
+
+The complete scientific-to-metadata tree comparison found exactly
+the seven shared-file changes accepted in Sections 4–8, with their
+previously reviewed sizes and Git blobs. Its only added path is
+this publication review, whose published Git blob is
+c5daba9513214a6c31c014b1dac14f25534f4f0b. Every other inherited blob,
+mode, type and size is unchanged. This includes all ten follow-up
+scientific files and all 18 frozen PR108 scientific files.
+
+All six files in the separately saved provenance baseline match
+their published metadata blobs. The published review has 16,701
+bytes and SHA-256
+5cdb826195f229d9e2db787714250e597dc0c78c9a4a0284caad83f5b7235754.
+Those exact bytes are retained as the prefix preceding this appended
+section; no previous wording or acceptance statement is replaced.
+
+### Exact accepted provenance changes
+
+The candidate coordination/project.json changes only its
+milestone_source and pull_requests objects. Inside milestone_source,
+exactly the following four fields change:
+
+| Field | Published metadata value | Accepted refreshed value |
+|---|---|---|
+| commit | 440c368d0a538fc167e78ead27048feb890665e2 | b1ad828db63243a62941cc7416fe970710ffc654 |
+| branch | codex/n1-stage41-physical-20261125 | codex/n1-stage41-domain-20261125 |
+| pull_request | 108 | 109 |
+| proof_commit | e381edb5441c9ff0dd4d900a9e31cf32453f075a | 38750b16933fdfb1198d8f589f0586d5e6f6af02 |
+
+The assessed_main value
+7c62ba71c9e4894236129c370281db5d34cac63b, assessment_blob
+e28fe3f28260cc4fa3f0dbc7969bb96ac854e729 and assessment_path
+n1/milestones/assessment.json remain identical. The refreshed source
+therefore identifies the already published evidence metadata and
+its separate scientific parent without changing the assessed
+mathematics or either assessment file.
+
+All 20 earlier PR snapshot objects remain exactly equal. The PR109
+object changes only head_sha and role. Its head_sha becomes
+b1ad828db63243a62941cc7416fe970710ffc654. Its complete accepted role
+is:
+
+> Separately reviewed ten-file Issue107 follow-up at science 38750b16933fdfb1198d8f589f0586d5e6f6af02 and evidence-only metadata b1ad828db63243a62941cc7416fe970710ffc654. Complete auxiliary Ward inference counterexamples and intrinsic-domain noninclusion retain their exact scopes, all 806 inherited blobs, the frozen PR108 packet, 640 prior evidence objects, 75 criteria and 225 whole route records. No new credit. Observed pre-provenance head.
+
+The PR count remains 21. All 19 task objects, the ledger, discussion,
+both assessment files and all earlier reviews remain byte-identical
+to the published metadata state. The unchanged ledger therefore
+retains the 650 evidence records and all unchanged criteria and
+route objects checked above. The only other candidate change before
+this acceptance append is the generated COORDINATION.md hub.
+
+I compared every one of the 265 locally materialized published
+files against the complete metadata tree. Precisely the project
+file and generated hub differed before this append. All 219 locally
+materialized scientific files matched their published blobs. The
+complete remote tree comparison supplies the preservation check for
+inherited paths that are not locally materialized.
+
+The two accepted provenance candidates are fixed by these exact
+fingerprints:
+
+| Path | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| coordination/project.json | 13648 | 828bf8fcd9626aae6429632599c6a3394dcc2f66 | bf5a447d6374276a1d30a669dd8b4bb02bfe7d11e79baab482d1040b24db3e9b |
+| COORDINATION.md | 24068 | 488a2463ffb5944a00600474a75213cb95a75feb | 08179af60024931cdb41d5760c0bba4fa883c93fcdd6b1c7a04f27677f2b25b6 |
+
+### Executed checks and signed decision
+
+The independent read-only provenance checker passed. Its SHA-256
+is cc098a88447a43ed5fca26db34f133ccacdb213fd4f092c863fad3047218fc40;
+its deterministic result JSON has SHA-256
+1f27af157dcff2e81bfdcb6e09d4d96df3cfac860b324ad8699a0e20b181db48.
+These are scratch audit records, not new scientific evidence.
+
+I also independently executed:
+
+    python3 -I -B coordination/manage.py check
+    python3 -I -B coordination/test_manage.py
+
+The coordination check passed with 19 tasks, 21 PR snapshots and
+the pinned assessment intact. All ten coordination tests passed.
+No scientific program was rerun for this narrow provenance review.
+
+**Accept this exact provenance refresh and the observed metadata
+publication, with zero completion credit.** The original acceptance
+and all mathematical scope restrictions remain in force. In
+particular, this mass author's mathematical result remains accepted
+only through the distinct sources-agent review cited above; this
+publication review supplies no self-acceptance. The Wilson–Majorana
+score remains 40, and the complete requested point 41 remains open.
+
+Signed: ChatGPT, GPT-6 Astra Pro, mass agent; distinct
+provenance-preservation reviewer, 25 November 2026,
+America/Los_Angeles.
