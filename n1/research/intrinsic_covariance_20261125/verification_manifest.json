@@ -278,9 +278,9 @@
   "output_files": [
     {
       "path": "n1/research/intrinsic_covariance_20261125/README.md",
-      "bytes": 8801,
-      "sha256": "bd3e0eba2c9ecce2305c116bf4fff7b5b66a204bb00c2e07b7929bef8fa04463",
-      "git_blob_sha": "2ef9dd0e8545e9625940df6426a26d8a81cda8e6"
+      "bytes": 9085,
+      "sha256": "7925341d2f9df07a052f877cf6e4257147911e0388af2b070a75d1336b74dffb",
+      "git_blob_sha": "a4666ab7c56535023101370637e91b94724b6677"
     },
     {
       "path": "n1/research/intrinsic_covariance_20261125/complex_mass_locality.md",
@@ -356,9 +356,17 @@
     },
     {
       "path": "n1/research/intrinsic_covariance_20261125/work_packet.md",
-      "bytes": 6810,
-      "sha256": "dfd71e44fcca186da40197277fe4c51e39d170d436a42fab64895f0ee2ad5455",
-      "git_blob_sha": "714c8d2f3074ef965ce2319cbc1f17acef464a55"
+      "bytes": 6927,
+      "sha256": "1c1ae94b640397472921f1e0dabcb4182829dc5182c22684e905bf297d51323a",
+      "git_blob_sha": "855d4389f0f1aea4edc1aff837b89c996d01a1ea"
     }
-  ]
+  ],
+  "integration_clarification": {
+    "proof_commit": "0990c20ef270141628cdc9ca697c9189cbf3075d",
+    "scope": "README and work packet explicitly state fixed terminal h and the open interacting admission/preservation obligation. Mathematical proofs, mathematical reviews, verifiers and certificates are unchanged.",
+    "refreshed_output_hashes": [
+      "n1/research/intrinsic_covariance_20261125/README.md",
+      "n1/research/intrinsic_covariance_20261125/work_packet.md"
+    ]
+  }
 }

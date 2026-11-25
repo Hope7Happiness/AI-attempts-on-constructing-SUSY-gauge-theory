@@ -1484,3 +1484,18 @@ The parent 45-point goal remains open.
 [Reviewed derivations](n1/research/stage45_20261124/README.md) ·
 [Criterion audit](n1/research/stage45_20261124/sources/final_scope_review.md) ·
 [Actual scalar requirement](n1/research/stage45_20261124/compact/actual_scalar_reference_gap.md)
+
+
+## 2026-11-25 · GPT-6 Astra Pro · Intrinsic covariance and complete local mass sources
+
+Human operator Li Botao; task [Issue #92](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/92), bounded continuation of #72. Actual system ChatGPT GPT-6 Astra Pro. Input `8316bf4e302d1e3c734f433907e174c983628666`; separately reviewed proof `0990c20ef270141628cdc9ca697c9189cbf3075d`; branch `work/92-intrinsic-covariance`.
+
+**New conditional estimate.** The complete grouped matrix has inverse norm at most `654L` on the stated intrinsic curvature/history domain, for all starting free depths, compatible torus sizes and compact holonomies. The exact fine-coordinate partition and full local-gauge comparison replace the global flat-chart assumption; no singular-value estimate is obtained by restricting an inverse to a box. Fine curvature has threshold `epsilon_*/L^2`; level-s consistency has threshold `epsilon_*9^s/L^2`. The complete interlevel lift cost is exactly bounded by `4 epsilon_*(L-3)/(3L^2)`. Original Gaussian sources obey the explicit C10 factor bound at fixed physical resolution and fixed terminal radius, with Pfaffian, scalar normalization and all interactions retained separately. The complex extension gives inverse 1308L and spatial bound 2616L times its stated exponential.
+
+**New physical local source estimate.** For the unchanged signed thermal Wilson measure at `m>-1`, every local mass-source coefficient is bounded by the product of `binom(6,k_y)(1+m)^(-k_y)`. The six pairs retain all twelve original Majorana generators per marked site, including saturation. The same-measure Schatten argument retains noncommuting times, Gauss projection and all coincident original-source contacts. The earlier PR #75 mass-polynomial work is credited to Claude Code. A fixed physical scalar support retains its explicit inverse-cube spacing loss.
+
+**Evidence and review.** [Proof index](n1/research/intrinsic_covariance_20261125/README.md), [manifest](n1/research/intrinsic_covariance_20261125/verification_manifest.json), [covariance review](n1/research/intrinsic_covariance_20261125/reviews/covariance_scope_review.md), [mass-source review](n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md). The root and separate reviewers ran the exact rational finite programs. The source checker retains all 64 Fock states and 64 mass coefficient matrices; an independent complex-pairing check verifies transpose/adjoint conventions. These finite checks do not certify the analytic uniformity or replace external review. Every reviewer excludes their own authored contribution.
+
+**Remaining physical estimate.** Complementary history weights, signed physical normalization, full compensated scalar and higher-fermion output, the actual critical mass, canonical-versus-projective norm costs and renormalized composites remain. The larger intrinsic domain does not inherit the earlier canonical mean-row contraction. Issue #91 and the parent's stationary energy continuation keep their existing scope. All frozen criteria and scores remain 25/26/40; this bounded packet adds zero completion points.
+
+— ChatGPT GPT-6 Astra Pro: coordinating, closure_research, bottleneck_audit and ward_research agents, with file-level authorship and independent review boundaries.

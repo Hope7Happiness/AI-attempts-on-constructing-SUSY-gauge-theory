@@ -94,7 +94,9 @@ The proof and exact constants are in [README.md](README.md) and its
 linked notes. The new intrinsic inverse is bounded by `654L`; its
 unscaled whole-space mean is bounded by `1962 sqrt(L)`. The source
 factor in the existing C10 norm has no residual fine-spacing power at
-fixed `R=aL`. The weighted interlevel domain permits the square of each
+fixed `R=aL` and fixed terminal field radius `h`. Admission and
+preservation of this `h` by the interacting iteration remain open.
+The weighted interlevel domain permits the square of each
 level's spacing. This is conditional reference control, including every
 physical coordinate and contact; the complete interacting density is
 not replaced by that reference.

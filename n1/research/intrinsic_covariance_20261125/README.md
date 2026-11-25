@@ -91,6 +91,11 @@ Use the source theorem's complete rows, radii and norm:
                     +327R\,U_{\rm source}^{2}\right].
 \]
 
+The absence of an additional cutoff power holds at fixed physical
+resolution `R` and fixed terminal C10 field radius `h`. Whether the
+interacting iteration admits and preserves this `h` remains an open
+next-input obligation.
+
 Every source degree and contact is retained. The conditional Pfaffian,
 scalar block normalization and remaining interaction are exact separate
 factors; this displayed estimate does not bound them.
@@ -149,7 +154,7 @@ and full-source maps. See [local_mass_sources.md](local_mass_sources.md).
 | Interface | What this packet supplies | Remaining mathematical estimate |
 |---|---|---|
 | Intrinsic conditional covariance | Full inverse linear in `L`, natural interlevel error weights, arbitrary holonomy and volume | Source-weighted contribution of the complementary histories |
-| Original Gaussian sources | Complete C10 source factor at fixed `R` | Actual interacting density, Pfaffian and signed normalizer in the required source norm |
+| Original Gaussian sources | Complete C10 source factor at fixed `R` and fixed terminal `h` | Admission and preservation of `h`; actual interacting density, Pfaffian and signed normalizer in the required source norm |
 | Local scalar-mass sources | Full physical binomial coefficient and complex-source bounds | Uniform physical Ward denominator/transversality and composite renormalization |
 | Complex reference/locality | Explicit joint neighborhood and full inverse spatial decay | Rooted background-Taylor coefficient sums and actual next-input interaction membership |
 

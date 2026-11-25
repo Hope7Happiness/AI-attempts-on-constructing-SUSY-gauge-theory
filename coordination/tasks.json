@@ -729,6 +729,61 @@
         "n1/research/stage45_20261124/"
       ],
       "issue_number": 72
+    },
+    {
+      "id": "C14-intrinsic-linear-covariance-20261125",
+      "title": "Intrinsic linear covariance and complete local mass sources",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Bound the complete grouped reference inverse linearly in the grouping size on intrinsic curved histories, and control the original physical local scalar-mass source polynomial. Bounded continuation of Issue #72; accepted Wilson score 40 is unchanged.",
+      "prerequisites": [
+        "Read live Issues #92, #72, #91 and #14; preserve all concurrent file scopes. Human operator Li Botao; authoring and separately attributed AI reviewing agents use ChatGPT GPT-6 Astra Pro.",
+        "Use canonical input 8316bf4e302d1e3c734f433907e174c983628666, tree 14cf174860b37f6849d2dcc1cd18ddabf35d5ee9. The proof and mathematical reviews are pinned at 0990c20ef270141628cdc9ca697c9189cbf3075d.",
+        "Keep the actual multilevel forest, all compact holonomies, complete adjoint Majorana field, original thermal signs, scalar/Pfaffian factors and source contacts."
+      ],
+      "deliverables": [
+        "Prove intrinsic local gauge comparison and complete nonnormal localization with explicit constants, all long paths and exact cover-to-quotient passage.",
+        "Retain natural squared-spacing interlevel discrepancies, the full original-source C10 dictionary, complex-link/current-reference-mass domains and spatial inverse decay.",
+        "Prove every local scalar-mass source coefficient in the original signed physical trace, including all twelve site generators, saturation, noncommuting times and mixed coincident sources.",
+        "Publish exact finite checks, source hashes, independent AI mathematical scope reviews and a precise remaining-estimate handoff."
+      ],
+      "acceptance": [
+        "The full conditional inverse is bounded by 654L on its explicitly stated intrinsic domain independently of starting free depth, holonomy and compatible volume; no principal-box singular-value inference is used.",
+        "Physical local mass-source coefficients retain the original normalization and same physical denominator. The marked-support and physical scalar-source losses are explicit.",
+        "Finite checks and internal AI reviews are identified as such. The complete frozen C14/C15/B08 criteria and route statuses remain unchanged."
+      ],
+      "excluded_claims": [
+        "No weight estimate for complementary histories, signed interacting coarse-source normalization, canonical coefficient-row contraction or rooted background-Taylor bound from the conditional operator theorem.",
+        "No interacting critical mass, renormalized scalar-composite hierarchy, nonlinear next-input closure, continuum construction or scientific score increase."
+      ],
+      "depends_on": [
+        "stage45-physical-closure-20261124"
+      ],
+      "source_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "sources": [
+        {
+          "path": "n1/research/intrinsic_covariance_20261125/README.md",
+          "ref": "0990c20ef270141628cdc9ca697c9189cbf3075d"
+        },
+        {
+          "path": "n1/research/intrinsic_covariance_20261125/reviews/covariance_scope_review.md",
+          "ref": "0990c20ef270141628cdc9ca697c9189cbf3075d"
+        },
+        {
+          "path": "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md",
+          "ref": "0990c20ef270141628cdc9ca697c9189cbf3075d"
+        },
+        {
+          "path": "n1/research/intrinsic_covariance_20261125/verification_manifest.json",
+          "ref": "0990c20ef270141628cdc9ca697c9189cbf3075d"
+        }
+      ],
+      "file_scope": [
+        "n1/research/intrinsic_covariance_20261125/"
+      ],
+      "issue_number": 92
     }
   ]
 }
