@@ -992,24 +992,28 @@
       "prerequisites": [
         "Read live Issue 107, parent Issue 104, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
         "Use canonical input 2f0b265f2b170a2c7c3f354fbc8b1d03f88c86bb, tree 31587ec76d6ec217afda33809b1576a5ffdf16d3, and the unchanged B08/C14/C15/C18 criteria. Preserve the separately pinned concurrent PR75/80/81/93/94/97/100/102/105 scopes and histories.",
-        "Retain the original Wilson regulator, all 12 Majorana coordinates per site, every source degree, contacts, saturation, original clovers and thermal seam, exact scalar vacuum and opposite reference compensation."
+        "Retain the original Wilson regulator, all 12 Majorana coordinates per site, every source degree, contacts, saturation, original clovers and thermal seam, exact scalar vacuum and opposite reference compensation.",
+        "For the separately scoped continuation declared on live Issue107, use reviewed PR108 merge c07f0fe5eb3d2a9029e6c3fa2d4a5cfa141ec824, tree 17bd1bb5d99f1c4ee05af472a19928c35d880276, with immutable mathematical input e381edb5441c9ff0dd4d900a9e31cf32453f075a. Preserve all eighteen files of that initial scientific packet."
       ],
       "deliverables": [
         "A bound for the entire original canonical source functional at h=2 with arbitrary joint gauge coefficients, exact original curvature powers, every mass mark and the physical zero-free disk.",
         "The original full physical Ward reflection and signed mixed spectral determinant, with the actual transfer-state mass response on the fixed complete physical Hilbert space.",
         "A complete first-output scalar theorem with frozen Gaussian and stationary fermion factors, Haar/guard density, full interacting logarithm, exact vacuum/holonomies, and unequal-coupling force and pair costs.",
-        "Distinct internal AI mathematical reviews and independent exact finite replays, a full unchanged-criterion audit, and a persistent continuation file specifying the next missing actual theorem."
+        "Distinct internal AI mathematical reviews and independent exact finite replays, a full unchanged-criterion audit, and a persistent continuation file specifying the next missing actual theorem.",
+        "Separately reviewed exact tests of the Ward positivity/symmetry inference and intrinsic-to-flat-domain inclusion, retaining the complete auxiliary source hierarchy, all compact plaquettes, arbitrary gauge frames and flat holonomies, and both displacement slots."
       ],
       "acceptance": [
         "Keep the complete physical source polynomial, original signed normalization and all mass/coupling/volume/reference domains. Additional physical-resolution source factors pay their actual primal norms.",
         "Separate the proved shallow or nonnegative mass windows from the displaced critical window; retain the original t=N/3 prescription and all source jets and contacts.",
         "Distinguish the entire scalar component on its stated flat-background link tube from the intrinsic curved domain, global compact envelope, and every actual repeated-input condition.",
         "Preserve all 75 criteria, 225 complete route objects, 622 previous evidence records, both assessment files and map version unless an entire unchanged criterion is separately proved and reviewed.",
-        "A finite certificate, bounded component theorem, evidence append or publication adds no completion points. Keep the 41-point continuation open until the full unchanged criterion is established."
+        "A finite certificate, bounded component theorem, evidence append or publication adds no completion points. Keep the 41-point continuation open until the full unchanged criterion is established.",
+        "Keep the auxiliary Ward counterexample distinct from the actual Wilson clover/Bianchi dynamics, and keep the background-domain noninclusion distinct from a statement about the stationary-output graph. Register their exact proof scope and award no completion credit from either failed inference."
       ],
       "excluded_claims": [
         "No score 41 from an upper bound, positive partition or transfer, shallow mass window, scalar component or exact finite replay.",
-        "No interacting critical trajectory, physical separated determinant lower bound, complete critical conditional/composite source estimate, actual repeated output inclusion or continuum theory is claimed."
+        "No interacting critical trajectory, physical separated determinant lower bound, complete critical conditional/composite source estimate, actual repeated output inclusion or continuum theory is claimed.",
+        "The auxiliary singular Ward quotient does not disprove an original Wilson critical trajectory; the compact background witness does not identify the actual stationary-output image or remove its complement."
       ],
       "depends_on": [
         "stage41-ward-20261124"
@@ -1035,10 +1039,27 @@
         {
           "path": "n1/research/stage41_physical_20261125/verification_manifest.json",
           "ref": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/README.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/mass/symmetry_complete_ward_counterexample.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_noninclusion.md",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
+        },
+        {
+          "path": "n1/research/stage41_domain_20261125/verification_manifest.json",
+          "ref": "38750b16933fdfb1198d8f589f0586d5e6f6af02"
         }
       ],
       "file_scope": [
-        "n1/research/stage41_physical_20261125/"
+        "n1/research/stage41_physical_20261125/",
+        "n1/research/stage41_domain_20261125/"
       ],
       "issue_number": 107
     }
