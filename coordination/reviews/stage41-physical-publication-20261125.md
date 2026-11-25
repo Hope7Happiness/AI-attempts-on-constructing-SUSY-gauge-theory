@@ -265,3 +265,99 @@ and be reviewed as a separate narrow change.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, sources agent,
 independent publication reviewer under Li Botao.
+
+## 7. Separate acceptance of the narrow provenance refresh
+
+25 November 2026, America/Los_Angeles.
+Reviewer: ChatGPT, GPT-6 Astra Pro, sources agent, under Li Botao.
+
+**Accept the separately checked provenance-only candidate below.**
+This section is appended after the original publication review.
+Its preceding 12,743 bytes are unchanged and have the published
+Git blob f8adc1fb8f12d1afe824776a382e3876dd926c50.
+
+The metadata commit now exists:
+
+| Published object | Exact identity |
+|---|---|
+| Metadata commit | 440c368d0a538fc167e78ead27048feb890665e2 |
+| Metadata tree | b953bbeb9689112b8edaf7cd1a97ceebc652c790 |
+| Sole parent and scientific commit | e381edb5441c9ff0dd4d900a9e31cf32453f075a |
+| Published metadata tree blob count | 806 |
+
+I independently fetched that complete, untruncated tree and its
+commit record. They exactly match the supplied immutable copies.
+Compared with the previously reviewed scientific tree, the
+published metadata changes precisely the seven approved shared
+blobs in section 5 and adds the original signed review blob.
+Every other scientific-tree blob is unchanged. Thus the actual
+published metadata is the candidate accepted in sections 1–6,
+without an additional unreviewed change.
+
+Each of the six saved provenance-baseline files matches its blob
+in that published metadata tree. The candidate changes only
+the following four fields of the milestone-source object:
+
+| Field | New value |
+|---|---|
+| commit | 440c368d0a538fc167e78ead27048feb890665e2 |
+| branch | codex/n1-stage41-physical-20261125 |
+| pull_request | 108 |
+| proof_commit | e381edb5441c9ff0dd4d900a9e31cf32453f075a |
+
+The assessment path, assessment blob and assessed-main fields
+remain byte-for-byte equivalent values. The target is an already
+published metadata commit, whose actual assessment blob is
+e28fe3f28260cc4fa3f0dbc7969bb96ac854e729 at both recorded paths.
+The scientific pin also already exists and is the metadata
+commit's sole parent. No pointer refers to its own future commit.
+
+Within the PR inventory, only PR108's head SHA and explanatory
+role change. The new head is the existing metadata commit
+440c368d0a538fc167e78ead27048feb890665e2; the role separately
+identifies the eighteen-file science, evidence-only metadata
+and unchanged credit. Every other field of that PR object, all
+nineteen preceding PR objects and every other project field are
+unchanged. An independent live PR108 fetch confirms that metadata
+head, the same branches and the open state.
+
+The corresponding exact candidate identities are:
+
+| Candidate path | Git blob |
+|---|---|
+| coordination/project.json | adb7a570c6828ce4e6e800640e2f791de2677783 |
+| COORDINATION.md | 849471e707e8150d87340c7204ef1cf78011a3c9 |
+
+The generated hub is the sole other existing file changed by
+this narrow refresh. This signed section is its additional
+review-file append.
+
+The complete ledger remains byte-identical to the metadata
+baseline, with blob bb9d6b06f57135f4299474e643c4a1a5838dafcc,
+640 evidence records, 75 criteria and 225 entire route objects.
+Both assessment byte strings are unchanged. All eighteen
+scientific files retain their published blobs. I also compared
+all 251 locally materialized published blobs outside the two
+permitted candidate changes and this review; every one matches
+the published metadata tree.
+
+The independent narrow comparison completed successfully.
+I then independently ran:
+
+~~~sh
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+~~~
+
+The checker passed with 19 tasks, 20 PR snapshots and intact
+pinned assessment. All ten coordination tests passed.
+Neither command changed the scientific packet or ledger.
+
+**No blocking discrepancy was found.** The refresh now makes
+the accepted evidence-only metadata discoverable while retaining
+the exact accepted assessment and score 40. It supplies no new
+scientific completion and admits no separate follow-up packet
+into this frozen eighteen-file publication.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, sources agent,
+independent provenance reviewer under Li Botao.

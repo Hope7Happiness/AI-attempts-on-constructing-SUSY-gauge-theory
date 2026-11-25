@@ -5,13 +5,13 @@
   "observed_main": "682f6360f0271a86f725d44f710d76970e974520",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "cb8fca75b64ccb079672c084dcce9a4fdba34ab7",
-    "branch": "codex/n1-stage41-ward-20261124",
-    "pull_request": 106,
+    "commit": "440c368d0a538fc167e78ead27048feb890665e2",
+    "branch": "codex/n1-stage41-physical-20261125",
+    "pull_request": 108,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+    "proof_commit": "e381edb5441c9ff0dd4d900a9e31cf32453f075a"
   },
   "routes": [
     {
@@ -187,9 +187,9 @@
       "number": 108,
       "title": "Bound complete physical sources, Ward response and scalar output toward 41",
       "head_ref": "codex/n1-stage41-physical-20261125",
-      "head_sha": "e381edb5441c9ff0dd4d900a9e31cf32453f075a",
+      "head_sha": "440c368d0a538fc167e78ead27048feb890665e2",
       "base_ref": "codex/n1-milestone-map-20261124",
-      "role": "Separately reviewed 18-file Issue 107 scientific packet at e381edb5441c9ff0dd4d900a9e31cf32453f075a. Entire original source functional and curvature powers, full physical Ward reflection and thermal-state mass response, and complete first-output scalar component. Every original criterion and entire route record remains unchanged; no new credit. Observed scientific head before metadata integration."
+      "role": "Separately reviewed 18-file Issue 107 science at e381edb5441c9ff0dd4d900a9e31cf32453f075a and evidence-only metadata at 440c368d0a538fc167e78ead27048feb890665e2. Entire original source functional and curvature powers, physical Ward reflection and thermal-state response, and complete first-output scalar component. All 75 criteria, 225 entire route records and 622 previous evidence objects are preserved; no new credit. Observed pre-provenance head."
     }
   ]
 }
