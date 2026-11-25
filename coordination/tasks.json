@@ -571,6 +571,55 @@
         "n1/research/stage40_connected_20261124/"
       ],
       "issue_number": 27
+    },
+    {
+      "id": "stage45-complete-interface-20261124",
+      "title": "C14/C15: complete source duality and positive compact input budgets",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Establish bounded complete-source and compact-reference interfaces while preserving the actual critical normalization and next-input obligations. This is child Issue 74 under the continuing 45-point parent Issue 72.",
+      "prerequisites": [
+        "Read live Issue 74 and parent Issue 72; preserve the separately bounded nonlinear-reference, signed-transport and stage45 scopes.",
+        "Use canonical input a573a6a4aab8412655530317e6e4fae2dac7e617 and the unchanged C14/C15 acceptance statements.",
+        "Keep the entire Wilson gauge/Majorana source family, thermal signs, contacts and saturation."
+      ],
+      "deliverables": [
+        "Exact all-21-channel positive completion with residual reference subtraction, full supports and explicit coefficient/energy budgets.",
+        "Complete polynomial-spectator duality, quantitative witness errors, exact gauge histories and every cross-level source contact.",
+        "Coupling-scaled compact global envelope with a positive remaining rare exponent and the unchanged GOOD hypothesis.",
+        "Exact actual frozen-reference output identity, sharp fermion-radius transfer and per-site scalar/global admission tests."
+      ],
+      "acceptance": [
+        "All claims are proved at their declared exact or conditional scope and independently reviewed by a separately attributed reviewer.",
+        "Exact verifiers retain every coefficient in their declared finite models; written proofs supply their stated analytic uniformity.",
+        "Immutable evidence, all 75 criteria, all 225 statuses and both metadata validators are verified before integration."
+      ],
+      "excluded_claims": [
+        "No interacting critical trajectory, complete physical C14/C15 closure, continuum theorem or new score follows from this bounded packet.",
+        "No actual generated-coefficient or complete coarse-composition estimate is inferred from fixed-real algebra alone."
+      ],
+      "depends_on": [],
+      "source_commit": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "a573a6a4aab8412655530317e6e4fae2dac7e617"
+        },
+        {
+          "path": "n1/research/stage45_interface_20261124/README.md",
+          "ref": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a"
+        },
+        {
+          "path": "n1/research/stage45_interface_20261124/verification_manifest.json",
+          "ref": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage45_interface_20261124/"
+      ],
+      "issue_number": 74
     }
   ]
 }

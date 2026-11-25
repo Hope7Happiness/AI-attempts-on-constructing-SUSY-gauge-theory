@@ -181,6 +181,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "previous_assessment": "e82670eaaf1b004d1687534df7379503668b00fb",
+      "summary": "A separately reviewed 17-file complete-interface packet supplies positive completion of all 21 real curvature channels, coupling-scaled compact envelopes, exact original and retained source duality and contacts, and sharp next-input bounds. The frozen-Gaussian and per-site scalar bookkeeping were corrected before review acceptance. Two exact programs pass. Actual critical mass, complete signed normalization and output membership remain unproved. All 75 criteria and 225 route statuses are preserved; totals 25/26/40 are unchanged.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -249,6 +259,12 @@
       "commit": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b",
       "state_at_assessment": "open",
       "branch": "work/27-connected-compensators-20261124"
+    },
+    {
+      "pull_request": 79,
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage45-interface-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -5610,6 +5626,176 @@
       "pull_request": 65,
       "kind": "status_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/work_packet.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/README.md",
+      "path": "n1/research/stage45_interface_20261124/README.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "dc1cb9cdce34006760cf42a4080c688601bc3072",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/README.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md",
+      "path": "n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "ff044059867dce8e3473b547aad5b858b9ba84cb",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/positive_clover_completion.md",
+      "path": "n1/research/stage45_interface_20261124/background/positive_clover_completion.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "c89661cbb70eda6a002a46799058e9fbecacef1b",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/background/positive_clover_completion.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/positive_clover_completion_certificate.json",
+      "path": "n1/research/stage45_interface_20261124/background/positive_clover_completion_certificate.json",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "71c045e0d40e3d28fe6cf1b75e8b210c52b1a0cd",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/background/positive_clover_completion_certificate.json"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/verify_positive_clover_completion.py",
+      "path": "n1/research/stage45_interface_20261124/background/verify_positive_clover_completion.py",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "5ee3881a68f5323b5e62e1cc2808ba798e286fb7",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/background/verify_positive_clover_completion.py"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/compact/coupling_scaled_global_envelope.md",
+      "path": "n1/research/stage45_interface_20261124/compact/coupling_scaled_global_envelope.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "8736fbe3e609aff552e72079d5e5958ff9fb6397",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/compact/coupling_scaled_global_envelope.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/accepted40_and_dependency_audit.md",
+      "path": "n1/research/stage45_interface_20261124/reviews/accepted40_and_dependency_audit.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "1657999d2190a98d9869ead732c7e1a8fcccfeb6",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/reviews/accepted40_and_dependency_audit.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/coupling_scaled_envelope_review.md",
+      "path": "n1/research/stage45_interface_20261124/reviews/coupling_scaled_envelope_review.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "1934df9f9f303ec8713a148e04e018f824b7e933",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/reviews/coupling_scaled_envelope_review.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/exact_next_input_review.md",
+      "path": "n1/research/stage45_interface_20261124/reviews/exact_next_input_review.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "225e92484e7de1402511b9b9b06c7cffc1a88130",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/reviews/exact_next_input_review.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/full_source_interface_review.md",
+      "path": "n1/research/stage45_interface_20261124/reviews/full_source_interface_review.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "07757f02f5af0144016baa745c99c7f9d4495795",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/reviews/full_source_interface_review.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/positive_clover_completion_review.md",
+      "path": "n1/research/stage45_interface_20261124/reviews/positive_clover_completion_review.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "fdd20c0230a715ac860b6b85e9b7e1b47ab26e66",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/reviews/positive_clover_completion_review.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/README.md",
+      "path": "n1/research/stage45_interface_20261124/sources/README.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "b4c630ed599b1f4849c6d732f06f54cc0bc611e6",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/README.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/complete_history_transport.md",
+      "path": "n1/research/stage45_interface_20261124/sources/complete_history_transport.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "9701523a3500f6146f6075e9622a3b5d26c4af8c",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/complete_history_transport.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json",
+      "path": "n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "494ff0927b7ca9a4ca027033abb0ccf2a5216a2c",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md",
+      "path": "n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "59071f676a0a5b7673281f39bdb097f2fd8385fb",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/verify_polynomial_source_interface.py",
+      "path": "n1/research/stage45_interface_20261124/sources/verify_polynomial_source_interface.py",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "b26500b23792b3d4c2e8b6927e98d7615e49a567",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/sources/verify_polynomial_source_interface.py"
+    },
+    {
+      "id": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/verification_manifest.json",
+      "path": "n1/research/stage45_interface_20261124/verification_manifest.json",
+      "commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a",
+      "blob_sha": "0a23b1439a2a006655f2ddbaaed736fcaab9d6f1",
+      "availability": "open_pull_request",
+      "pull_request": 79,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a/n1/research/stage45_interface_20261124/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -11528,13 +11714,35 @@
           "source": "724a2c5c7779f23ca1ae4438220ff155008e53eb:n1/research/stage35_followup_20261124/upstream_scope.md",
           "sections": "",
           "scope": "Separate assessment of the incorporated native files; native scores unchanged."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/polynomial_spectator_duality.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/complete_history_transport.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/sources/polynomial_source_interface_certificate.json",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/full_source_interface_review.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
         }
       ],
       "dependencies": [
         "C08",
         "C10"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves explicit polynomial-spectator duality for all original source coefficients, quantitative convergence, full history and cross-level contacts. The scalar supremum-only norm still equals the absolute-to-signed partition ratio; uniform critical physical-word membership remains unproved. Concurrent PR73 smooth scalar duality is separately attributed."
+      ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "scope_note": "",
@@ -11609,6 +11817,41 @@
           "source": "b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a:n1/research/stage40_20261124/score_audit.md",
           "sections": "",
           "scope": "Bounded reference and scope evidence; the full physical step remains open."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/positive_clover_completion.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/background/positive_clover_completion_certificate.json",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/compact/coupling_scaled_global_envelope.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/positive_clover_completion_review.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/exact_next_input_review.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
+        },
+        {
+          "source": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a:n1/research/stage45_interface_20261124/reviews/coupling_scaled_envelope_review.md",
+          "sections": "full note",
+          "scope": "Wilson complete-interface evidence at its stated algebraic or conditional scope. No critical physical normalization, actual full next-input admission, milestone completion or additional points."
         }
       ],
       "dependencies": [
@@ -11617,7 +11860,9 @@
         "C13",
         "C14"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows."
+      ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "scope_note": "",
@@ -15782,5 +16027,5 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged."
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned."
 }
