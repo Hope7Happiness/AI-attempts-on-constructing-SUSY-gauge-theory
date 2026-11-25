@@ -1,10 +1,29 @@
-# Exact canonical source metric: reviewed C14 contribution
+# C14: canonical sources, signed normalization and finite Ward certificates
 
 Human operator: Li Botao. AI calculation: ChatGPT GPT-6 Astra Pro, separate
 agent `milestone_route_audit`; independent mathematical review:
 `quartic_full_space_review`; integration: root. Date: 24 November 2026
 (America/Los_Angeles). Issue #14. Base:
 `a573a6a4aab8412655530317e6e4fae2dac7e617`.
+
+## Further reviewed contribution: signed normalization and Ward certificates
+
+The [new continuation](continuation/README.md) proves an absolute-to-signed
+reference partition ratio at most three on an explicit finite-volume
+mass/coupling domain, retains every complementary-Pfaffian source
+coefficient, and derives the original-Wilson static-charge comparison.
+
+Its [mass certificate packet](continuation/ward_mass/README.md) supplies
+exact Haar integration, full-interval Ward-quotient tests and a
+sign-preserving coupling neighborhood. The ordered mass window fits the
+new signed-source domain when `N^2 >= 54*M`. The executed control is a
+complete twelve-Majorana SU(2) algebraic example; no four-dimensional
+Wilson-lattice certificate is claimed.
+
+Both contributions have separately attributed AI reviews. Their
+finite-volume constants do not establish the uniform physical-resolution
+critical hierarchy required for B08/C14/C15. The verified score remains
+**40/100**.
 
 ## Result
 

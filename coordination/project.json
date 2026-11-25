@@ -5,13 +5,13 @@
   "observed_main": "e84f30c9a18faff5fc6a338fc7219607f3def18f",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "567ccaaf13f1d1153f9fd1a9814564c41bdc57e7",
-    "branch": "codex/n1-stage45-interface-20261124",
-    "pull_request": 79,
+    "commit": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+    "branch": "codex/n1-stage45-mean-row-20261124",
+    "pull_request": 87,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "e28fe3f28260cc4fa3f0dbc7969bb96ac854e729",
     "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "proof_commit": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a"
+    "proof_commit": "ca4c1a29a649893923487212a70d5de458fe7ffa"
   },
   "routes": [
     {
@@ -91,7 +91,7 @@
       "number": 8,
       "title": "Reach Wilson construction score 40 with complete compact complement and extraction",
       "head_ref": "codex/n1-milestone-map-20261124",
-      "head_sha": "a573a6a4aab8412655530317e6e4fae2dac7e617",
+      "head_sha": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824",
       "base_ref": "main",
       "role": "Canonical frozen map and reviewed Wilson score 40. The pinned reconciled assessment includes C07, C13 and C12 with separate AI reviews, preserves native scores 25/26 and the concurrent PR65 packet, and leaves physical next-input closure and tuning open. This head is the observed canonical snapshot before integration; use the immutable milestone source for the accepted assessment."
     },
@@ -134,6 +134,14 @@
       "head_sha": "567ccaaf13f1d1153f9fd1a9814564c41bdc57e7",
       "base_ref": "codex/n1-milestone-map-20261124",
       "role": "Reviewed 17-file complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a and evidence-only ledger at 567ccaaf13f1d1153f9fd1a9814564c41bdc57e7. All 21 curvature channels, complete polynomial sources/contacts, enlarged compact envelopes and exact next-input tests; no new completion points. This is the observed pre-coordination head."
+    },
+    {
+      "number": 87,
+      "title": "Certify thermal mean-row obstruction and full-source norm limits",
+      "head_ref": "codex/n1-stage45-mean-row-20261124",
+      "head_sha": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+      "base_ref": "codex/n1-milestone-map-20261124",
+      "role": "Separately reviewed eleven-file Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa and evidence-only ledger at 85d82a5c4284f709a59632f6ba73719afa00b8bf. Exact full thermal 12^4 canonical-row obstruction with nearby-domain proof, complete source/norm witnesses and explicit scope limits. All 75 criteria, 225 entire route records and 542 previous evidence records are preserved; no additional points. This is the observed pre-coordination head."
     }
   ]
 }
