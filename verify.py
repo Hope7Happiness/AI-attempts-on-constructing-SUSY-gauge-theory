@@ -35,6 +35,7 @@ if __name__ == "__main__":
         "n1/research/wilson_physical_flux_current/verify_flux_current.py",
         "n1/research/wilson_physical_flux_current/verify_screening.py",
         "n1/research/wilson_physical_flux_current/verify_static.py",
+        "n1/research/wilson_physical_flux_current/verify_time_ghost.py",
         "n1/gauge_spacing.py",
         "n1/physical_gluino_block.py",
         "n1/infrared_gluino_sources.py",
