@@ -784,6 +784,84 @@
         "n1/research/intrinsic_covariance_20261125/"
       ],
       "issue_number": 92
+    },
+    {
+      "id": "stage45-energy-rough-20261124",
+      "title": "C14/C15: mixed rough histories and complete classical energy envelopes",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Bounded child Issue91 continues parent72 from the merged grouped-block and exact source/mean packets. Prove the complete mixed-history fermion reference, centered and fine-linear coefficient-energy scalar components, and actual accumulated Gaussian flat-holonomy variation, while retaining physical normalization and the full generated-input boundary.",
+      "prerequisites": [
+        "Read live Issue91 and parent72, current main instructions and immutable input8316bf4e302d1e3c734f433907e174c983628666. Human operator: Li Botao; AI system: ChatGPT GPT-6 Astra Pro, with separately attributed authoring and review agents.",
+        "Preserve Issues68/71,69/73,85,88/89 and90 and all other active ownership. Do not modify the monograph or earlier frozen proof packets.",
+        "Use the unchanged B08/C14/C15 criteria and actual complete compact gauge history, Majorana/source polynomial, opposite quadratic compensation and physical scalar normalization.",
+        "Preserve concurrent PR93 merge6ff25ddf413ac4525122118588276d11563001b6, its complete intrinsic-covariance packet and Issue92 task; keep8316bf4e302d1e3c734f433907e174c983628666 as the scientific input."
+      ],
+      "deliverables": [
+        "An all-compact grouped Majorana reference with an explicit gap, complete strong inverse and Pfaffian coefficient supports, exact opposite quadratic and all original source/contact terms.",
+        "The charged mixed Majorana forest with its actual strong fine radius, full support regrouping and explicit scalar-charge inputs.",
+        "An exact local positive decomposition of the coupled scalar history and its fixed-group flat-terminal cut-Hessian/forest moment bounds, with every kernel normalizer, unequal width factor and original support rank retained.",
+        "Complete centered and fine-linear classical energy estimates for every rough subset, including exterior Gaussian energy, original normalization and exact coupling thresholds.",
+        "The actual eliminated Gaussian flat-holonomy variation bound uniform in ultraviolet depth, together with a complete terminal energy/source interface whose remaining actual hypotheses are explicit.",
+        "Separately attributed mathematical reviews, meaningful exact finite replays, immutable proof pins and an append-only evidence record."
+      ],
+      "acceptance": [
+        "All equations retain every field, source coefficient, saturation stratum, vacuum scalar and physical normalization factor. Reference statements are distinguished from actual generated-input membership.",
+        "The coefficients and supports are majorized before integration; a real pointwise bound does not replace a complete analytic coefficient envelope.",
+        "Preserve all75 criteria, all225 entire route records and all553 previous evidence records unless an entire unchanged milestone criterion is separately proved and reviewed."
+      ],
+      "excluded_claims": [
+        "No score45 from conditional components, source normalization interfaces, finite replays or task completion.",
+        "No interacting Ward-defined critical trajectory, complete next-input inclusion or critical physical normalized source bound is inferred from a reference gap or a flat Gaussian estimate."
+      ],
+      "depends_on": [
+        "stage45-physical-closure-20261124"
+      ],
+      "source_commit": "8316bf4e302d1e3c734f433907e174c983628666",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "8316bf4e302d1e3c734f433907e174c983628666"
+        },
+        {
+          "path": "n1/research/stage45_20261124/README.md",
+          "ref": "8316bf4e302d1e3c734f433907e174c983628666"
+        },
+        {
+          "path": "n1/research/stage45_20261124/compact/actual_scalar_reference_gap.md",
+          "ref": "8316bf4e302d1e3c734f433907e174c983628666"
+        },
+        {
+          "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+          "ref": "8316bf4e302d1e3c734f433907e174c983628666"
+        },
+        {
+          "path": "n1/research/stage45_mean_row_20261124/README.md",
+          "ref": "8316bf4e302d1e3c734f433907e174c983628666"
+        },
+        {
+          "path": "n1/research/stage45_energy_rough_20261124/README.md",
+          "ref": "51eed26cea31f52bb42cce5756032b9149c377b2"
+        },
+        {
+          "path": "n1/research/stage45_energy_rough_20261124/verification_manifest.json",
+          "ref": "51eed26cea31f52bb42cce5756032b9149c377b2"
+        },
+        {
+          "path": "n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+          "ref": "51eed26cea31f52bb42cce5756032b9149c377b2"
+        },
+        {
+          "path": "n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+          "ref": "51eed26cea31f52bb42cce5756032b9149c377b2"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage45_energy_rough_20261124/"
+      ],
+      "issue_number": 91
     }
   ]
 }

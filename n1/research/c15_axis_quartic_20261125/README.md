@@ -478,3 +478,11 @@ python3 -I -B verify_sixth_reference.py
 ## Curved terminal signed continuation
 
 The [reviewed terminal-chart packet](continuation/terminal_chart/README.md) extends the complete signed reference and all original source coefficients to a complex neighborhood containing non-Abelian curved terminal fields at the unchanged common kernel width. The fully integrated marginal is zero-free there. Its total radius and inherited finite-volume coupling conditions remain explicit; retained-Majorana scalar-body control and the complete critical next-input theorem remain open.
+
+## Full history Hessian and the normalized-kernel gap
+
+The [new complete history analysis](continuation/scale_history/README.md) proves a linear bound in the number of levels for the classical inverse and an exact full-coordinate witness showing that this growth is present. The same proof gives a uniform inverse estimate from the sum of force norms over levels to the largest solution norm over levels.
+
+A separate full-operator theorem uses every variance term of the actual normalized 81-path kernel. At a kernel-compatible flat history, its scalar-action Hessian has an explicit positive gap uniform in volume and history depth at each common positive width. In the original Pauli coordinates, the inverse of the actual negative-log scalar-weight Hessian is at most 4,844,652,837 for every width greater than zero and at most one quarter. The starting-reference corollary also covers the complete positive reference and the actual classical variational reference, with their distinct exact constants.
+
+Both the core and the later full-gap theorem have separately attributed mathematical reviews. The winding replay retains deck translations before evaluating holonomies. Original Haar measures, all color coordinates and gauge-orbit factors remain. These are flat-center Hessian theorems; a uniform nonlinear chart, every positive-cut estimate, full compensated interaction and the physical next-input conditions still require proof.

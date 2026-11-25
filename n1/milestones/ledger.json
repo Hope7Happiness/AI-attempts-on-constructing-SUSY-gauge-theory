@@ -201,6 +201,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "previous_assessment": "85d82a5c4284f709a59632f6ba73719afa00b8bf",
+      "summary": "The separately reviewed Issue91 packet supplies the actual all-compact grouped fermion reference and complete charged forest, centered and fine-linear scalar coefficient-energy components, exact defect-envelope limitations, and a depth-uniform accumulated Gaussian flat-holonomy bound with complete terminal source and C10 comparisons. An exact local positive decomposition additionally proves the fixed-group scalar cut-Hessian gap and all-forest determinant bound at flat terminal fields, with every unequal-width factor retained. Every physical compensator, normalization, source contact and saturation sector remains. The complete generated physical input, critical source normalization and Ward-defined trajectory are not proved. All75 criteria,225 entire route records and553 prior evidence records are preserved; totals25/26/40 remain. Concurrent PR93 is preserved without additional credit.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -281,6 +291,12 @@
       "commit": "ca4c1a29a649893923487212a70d5de458fe7ffa",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage45-mean-row-20261124"
+    },
+    {
+      "pull_request": 95,
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage45-energy-rough-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -5922,6 +5938,226 @@
       "pull_request": 87,
       "kind": "verification_record",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca4c1a29a649893923487212a70d5de458fe7ffa/n1/research/stage45_mean_row_20261124/verification_manifest.json"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/README.md",
+      "path": "n1/research/stage45_energy_rough_20261124/README.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "cefec2e1e6ad480c00b332cf7d206dd18de6186b",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/README.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/energy_membership_and_failed_transfers.md",
+      "path": "n1/research/stage45_energy_rough_20261124/background/energy_membership_and_failed_transfers.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "4c5fa13f24eb71752c76d600a2f02dafa5611588",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/energy_membership_and_failed_transfers.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md",
+      "path": "n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "8b54bcd60edc88d5c80dd086cfe93aed899e6999",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json",
+      "path": "n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "7e059e3c58b094281d8bb572c59ef44b06008b16",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/grouped_history_majorana_reference.md",
+      "path": "n1/research/stage45_energy_rough_20261124/background/grouped_history_majorana_reference.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "f8a03ff76ab3bbfc1e102f05cfc3afb7c0f11d83",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/grouped_history_majorana_reference.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json",
+      "path": "n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "3ae5e9c74747b64c060eca6eae64443ea33237a6",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/mixed_grouped_majorana_forest.md",
+      "path": "n1/research/stage45_energy_rough_20261124/background/mixed_grouped_majorana_forest.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "cb1c2c7f45a93b739cb830bb3f5d79a279f000af",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/mixed_grouped_majorana_forest.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py",
+      "path": "n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "5768a08f7e51312b1cadde11d350f80fd734e9fc",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py",
+      "path": "n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "de69d547cca70977f2f2a94c946c821e08f7be56",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "ffa0c530f2b5c8ddcb19ac7774a0b6cabe66fa2f",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "6fc0e9469843b3833550ee19874195d09497b26c",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/grouped_history_review.md",
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/grouped_history_review.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "43a0b5b3795b041793c98e57538157785fa0acf4",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/grouped_history_review.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md",
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "968d4ae4ec9db58ca04c41d7eab9bf57ec95d4d6",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md",
+      "path": "n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "6d353ca8382fe6f9a01b551dd28ce3f6dc3f91fa",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md",
+      "path": "n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "0bb7a67d282028d4d8a25048b85c048a28994859",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
+      "path": "n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "5a0d5040dc8301c7c74dd20c68a008a49c21b3ab",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/README.md",
+      "path": "n1/research/stage45_energy_rough_20261124/sources/README.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "fb2377cc5b249ee111ca0d88341b643162556397",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/sources/README.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md",
+      "path": "n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "1229ae6af8d470e8c2e8b9170324b4988f116cef",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json",
+      "path": "n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "6c99e921689b9fcbd3ef252cab1d11343d7543ef",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md",
+      "path": "n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "113f1b846bb23ce3802d860f9010b59a3c34c9cd",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py",
+      "path": "n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "bf8f7ef7cc5230475fad8c6cfdc769f401a5af1d",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py"
+    },
+    {
+      "id": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
+      "path": "n1/research/stage45_energy_rough_20261124/verification_manifest.json",
+      "commit": "51eed26cea31f52bb42cce5756032b9149c377b2",
+      "blob_sha": "273e3a58d995432791d25d1a9e3324dd5b01d9cb",
+      "availability": "open_pull_request",
+      "pull_request": 95,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/verification_manifest.json"
     }
   ],
   "milestones": [
@@ -11012,13 +11248,40 @@
           "source": "31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b:n1/research/stage40_joining_20261124/verification_manifest.json",
           "sections": "full note or exact declared finite scope",
           "scope": "Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
         }
       ],
       "dependencies": [
         "C10",
         "C11"
       ],
-      "input_notes": [],
+      "input_notes": [
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 adds centered and fine-linear classical coefficient-energy input families with one reserve per physical exponential, every exterior Gaussian contribution and the original compact normalization. These are additional admitted-class component estimates; their actual generated-input application and full grouped physical closure remain separate obligations. The existing C12 completion and its point credit are unchanged."
+      ],
       "current_gap": "Wilson C12 is complete at its stated uniform interacting component and exact history/scale scope. Native routes still require their own source-weighted complement estimates under their actual measures.",
       "next_action": "Apply the Wilson theorem to the actual next-input and physical trajectory problems; prove native complementary-region bounds with the corresponding full source maps.",
       "scope_note": "",
@@ -11880,6 +12143,46 @@
           "source": "ca4c1a29a649893923487212a70d5de458fe7ffa:n1/research/stage45_mean_row_20261124/reviews/scope_review.md",
           "sections": "full note or complete declared finite certificate",
           "scope": "Exact Wilson norm-obstruction and qualified source-comparison evidence, separately reviewed at the stated scope. No complete critical physical-source estimate, actual next-input closure or milestone points."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/README.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
         }
       ],
       "dependencies": [
@@ -11888,7 +12191,8 @@
       ],
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves explicit polynomial-spectator duality for all original source coefficients, quantitative convergence, full history and cross-level contacts. The scalar supremum-only norm still equals the absolute-to-signed partition ratio; uniform critical physical-word membership remains unproved. Concurrent PR73 smooth scalar duality is separately attributed.",
-        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open."
+        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa gives an allowed flat-holonomy full-coordinate Hilbert mean witness and an abstract positive-transfer/full-fermion-algebra history-variation counterexample. The latter is not a Wilson realization. Full-source norm comparisons require the stated support costs and identical coefficient/background aggregation; physical critical normalization remains open.",
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 bounds the actual accumulated flat Gaussian factor uniformly in eliminated depth and proves complete energy-weighted terminal polynomial and unchanged-C10 conversion estimates. The entire generated terminal remainder must still meet its empty-source and full-radius coefficient envelopes on a mass domain containing the interacting critical trajectory. Flat values are not promoted to a whole-compact-field bound; no C14 completion is claimed."
       ],
       "current_gap": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
       "next_action": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism.",
@@ -12034,6 +12338,116 @@
           "source": "ca4c1a29a649893923487212a70d5de458fe7ffa:n1/research/stage45_mean_row_20261124/verification_manifest.json",
           "sections": "full note or complete declared finite certificate",
           "scope": "Exact Wilson norm-obstruction and qualified source-comparison evidence, separately reviewed at the stated scope. No complete critical physical-source estimate, actual next-input closure or milestone points."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/README.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/energy_membership_and_failed_transfers.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/fixed_group_scalar_precision_certificate.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/grouped_history_majorana_reference.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/grouped_history_reference_certificate.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/mixed_grouped_majorana_forest.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/verify_fixed_group_scalar_precision.py",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/background/verify_grouped_history_reference.py",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/fixed_group_scalar_precision_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/gate_and_packet_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/grouped_history_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/reviews/terminal_source_review.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/README.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/complete_terminal_energy_bound.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_certificate.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/gaussian_holonomy_factor.md",
+          "sections": "full note",
+          "scope": "Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/sources/verify_gaussian_holonomy.py",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
+        },
+        {
+          "source": "51eed26cea31f52bb42cce5756032b9149c377b2:n1/research/stage45_energy_rough_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Exact finite replay or publication record only; not an analytic or critical-trajectory certificate."
         }
       ],
       "dependencies": [
@@ -12044,7 +12458,8 @@
       ],
       "input_notes": [
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.",
-        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof."
+        "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
+        "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred."
       ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",

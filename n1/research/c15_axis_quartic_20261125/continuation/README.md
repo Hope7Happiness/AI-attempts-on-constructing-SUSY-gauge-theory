@@ -77,7 +77,7 @@ integral or certifies analytic uniformity.
 
 The nonlinear chart's constants depend on depth. The normalized history
 and signed-flat-terminal bounds depend on the starting volume and group
-length. A general curved terminal signed normalizer, the retained-fermion
+length. A uniform curved terminal signed normalizer, the retained-fermion
 scalar body, the actual complete interaction and source radii, and their
 critical mass trajectory still require proof.
 
@@ -89,3 +89,11 @@ criteria; the verified Wilson score remains 40/100.
 ## Curved terminal chart
 
 See the [separately reviewed zero-free complex chart](terminal_chart/README.md) for the complete signed reference, all original source coefficients, moving-event comparison and conditional full-interaction stability at the unchanged kernel width. This continuation proves no milestone completion.
+
+## Complete history Hessian estimates
+
+The [reviewed scale-history packet](scale_history/README.md) now separates the classical and normalized finite-width operators exactly. The classical Euclidean inverse grows linearly with depth, as shown by a complete internal test vector; a different domain/range estimate remains uniform when force norms are summed over levels.
+
+For the complete normalized kernel, a new strict curvature-dissipation identity controls every tangent history by its initial Wilson curvature, all transition residuals and all path variances. This proves a uniform flat-center gap for the full independent internal Hessian, with no field mode removed. The inverse of the actual scalar-weight Hessian is bounded by 4,844,652,837 on the common-width interval from zero, excluded, to one quarter, included, with original Haar measures held fixed.
+
+The [starting-reference corollary](scale_history/starting_reference_gap.md) supplies exact bounds for the pinned positive compact reference and actual classical variational reference. Its hypotheses remain explicit for any other proposed reference. It does not replace the separate positive-cut Hessians, integrate the full compensated interaction, or prove a common nonlinear chart or milestone completion.
