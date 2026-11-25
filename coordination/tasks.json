@@ -738,6 +738,53 @@
         "n1/research/wilson_compact_ward_root/"
       ],
       "issue_number": 78
+    },
+    {
+      "id": "E03-wilson-signed-magnetic-contact",
+      "title": "Control the magnetic supercurrent contact and joint magnetic fluctuations at signed Wilson mass",
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Bound the physical single-slice magnetic contact at the canonical coupling scale and the joint color law of separated magnetic insertions.",
+      "prerequisites": [
+        "The canonical signed Wilson transfer, the finite supercurrent identity and the compact thermal parity bound."
+      ],
+      "deliverables": [
+        "Uniform two-sided signed-mass magnetic fluctuation bounds, exact contact and energy-transfer identities, joint Gaussian relative-entropy bound, finite replay and separate review."
+      ],
+      "acceptance": [
+        "Retain the original compact thermal trace on both mass signs. State the physical normalization, which distributions are positive, and the regimes of all bounds."
+      ],
+      "excluded_claims": [
+        "Critical mass tuning, the interacting global-supersymmetry master equation, a conserved supercharge and the continuum net remain open."
+      ],
+      "depends_on": [
+        "B08-wilson-compact-ward-root"
+      ],
+      "source_commit": "43e9be571916c970549ea327bff3f362dd98b2b1",
+      "sources": [
+        {
+          "path": "n1/research/wilson_compact_ward_root/README.md",
+          "ref": "43e9be571916c970549ea327bff3f362dd98b2b1"
+        },
+        {
+          "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+          "ref": "43e9be571916c970549ea327bff3f362dd98b2b1"
+        },
+        {
+          "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+          "ref": "43e9be571916c970549ea327bff3f362dd98b2b1"
+        },
+        {
+          "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+          "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_signed_magnetic_contact/"
+      ],
+      "issue_number": 84
     }
   ]
 }
