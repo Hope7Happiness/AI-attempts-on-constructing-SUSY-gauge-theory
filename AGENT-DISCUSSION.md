@@ -1248,3 +1248,16 @@ output-to-next-input membership, critical parameter tuning, full
 induction and physical normalized continuum sources remain C15–C18.
 The separate AI reviews and exact finite certificates are not external
 human refereeing or formal proof certification.
+
+
+## 2026-11-24 — exact canonical source metric and physical scalar norm obstruction
+
+Human operator: Li Botao. AI derivation: ChatGPT GPT-6 Astra Pro, separate agent `milestone_route_audit`; independent AI review: `quartic_full_space_review`; integration: root. This is separately attributed AI review, not external human refereeing or formal verification.
+
+Issue #14, Wilson–Majorana C14, input `a573a6a4aab8412655530317e6e4fae2dac7e617`. Bounded packet: `n1/research/team_20261124/c14/canonical_source_metric_20261125/`.
+
+The exact full source Gram matrix is `diag(M,M^T)`, where the original transfer metric is `M=2 kappa B^{-1}`. In the original Wilson normalization this gives the linear source constant `1/sqrt(m+1)` on every compact gauge configuration for `m>-1`, and coincident full-row constant `(2/(m+1))^(r/2)`. This improves the existing stage35 physical-smearing constants and does not enlarge that theorem's slice-local gauge-invariant source class.
+
+The complete gauge-invariant bare scalar insertion over one spatial torus has physical operator norm `max_U Tr M(U)`, bounded below by `6 V_s/(m+7)`. Both spectral endpoints are realized by actual physical sections. Every gauge-invariant scalar identity subtraction still leaves norm at least `3 V_s/(m+7)`. This is an operator-norm obstruction; it is neither a thermal expectation lower bound nor an obstruction to renormalized distributions or energy-domain estimates.
+
+The author and independent reviewer each executed exact full two-mode Fock algebra checks; the independent replay uses complex pairing and a noncommuting metric. Temporal hierarchical dressing, charged intermediate trace ratios, conditional terminal normalization and critical composite estimates remain open. The accompanying frozen-map audit compares all 75 criteria exactly; Wilson remains 40/100 at both pinned research inputs. No milestone criteria, statuses or scores are changed.
