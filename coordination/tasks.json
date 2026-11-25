@@ -785,6 +785,41 @@
         "n1/research/wilson_signed_magnetic_contact/"
       ],
       "issue_number": 84
+    },
+    {
+      "id": "E03-wilson-signed-electric-flux",
+      "title": "Control the physical electric representation law and its temporal plaquette derivative",
+      "milestone": "E03",
+      "route": "wilson_majorana",
+      "priority": 2,
+      "entry_level": false,
+      "summary": "Control electric representation labels in the signed physical kinetic trace at the natural Wilson scale and bound the first oriented temporal plaquette moment.",
+      "prerequisites": [
+        "Signed Wilson pressure comparison, temporal convolution spectrum and Gauss-projected thermal transfer."
+      ],
+      "deliverables": [
+        "Uniform electric relative entropy, the scaled reference-law limit, signed temporal plaquette control, independent review and finite checks."
+      ],
+      "acceptance": [
+        "Keep both mass signs and the actual physical transfer. Derive the plaquette observable by differentiating the same thermal partition."
+      ],
+      "excluded_claims": [
+        "The temporal clover-square, critical mass, global-SUSY quantum master equation and interacting continuum reconstruction remain open."
+      ],
+      "depends_on": [
+        "E03-wilson-signed-magnetic-contact"
+      ],
+      "source_commit": "374981d89e6b3d8f507ba6155529a9525410190b",
+      "sources": [
+        {
+          "path": "n1/research/wilson_signed_magnetic_contact/README.md",
+          "ref": "374981d89e6b3d8f507ba6155529a9525410190b"
+        }
+      ],
+      "file_scope": [
+        "n1/research/wilson_signed_electric_flux/"
+      ],
+      "issue_number": 88
     }
   ]
 }
