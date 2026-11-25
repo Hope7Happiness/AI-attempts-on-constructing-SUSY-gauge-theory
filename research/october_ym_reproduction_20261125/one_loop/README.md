@@ -1,6 +1,6 @@
 # The October one-loop coefficient on a shrinking momentum shell
 
-**Pure Yang–Mills recovery, Issue #112.** We rebuilt all seven unmodified modules in `YM/Next/STATIONARY/OneLoop/` at committee commit `b379615f559643d30b49fb2e05e1efb83d755fc8`. Their source and compiled dependencies use Lean 4.32.0. Two project modules import the rebuilt code. Their ten theorem axiom reports list `propext`, `Classical.choice` and `Quot.sound`. [Shell bounds and pole](OctoberShell.lean) · [Actual pure lattice integral](OctoberPhysicalShell.lean) · [Replay receipt](replay.json) · [Independent integral check](shell_review.md) · [Pure construction dependency audit](supplier_review.md)
+**Pure Yang–Mills recovery, Issue #112.** We rebuilt all seven unmodified modules in `YM/Next/STATIONARY/OneLoop/` at committee commit `b379615f559643d30b49fb2e05e1efb83d755fc8`. Their source and compiled dependencies use Lean 4.32.0. Three project modules import the rebuilt code. Their eighteen theorem axiom reports list `propext`, `Classical.choice` and `Quot.sound`. [Shell bounds and pole](OctoberShell.lean) · [Actual pure lattice integral](OctoberPhysicalShell.lean) · [Replay receipt](replay.json) · [Independent integral check](shell_review.md) · [Pure construction dependency audit](supplier_review.md)
 
 ## The pure coefficient and its error on one shell
 
@@ -45,6 +45,10 @@ $$
 $$
 This proof refines the integration of `Waves1` outside the middle shell. The constants $A,D$ still come from the original gauge and ghost estimates. The radial identities are also checked symbolically. [Cube and source Fourier measure](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L23) · [Original full-zone proof](https://github.com/yang-mills-group/YM/blob/b379615f559643d30b49fb2e05e1efb83d755fc8/submissions/openai-20261028/submission/YM/Next/STATIONARY/OneLoop/MomentumIntegral.lean#L346)
 
+## Recovery from finite-torus Hessians
+
+For each block side $L$, the October determinant has a common analytic symbol on its admissible sequence of finite tori. The theorem `common_hessian_supplier` exposes the symbol, its strip and its log bound in one statement. The theorem `pole_test_alias` identifies the axial discrete Fourier coefficients of the physical Hessian. Weighting them by the squared centered frequency recovers the pure $SU(2)$ coefficient. For $L>1$, once the finite-period error is at most one, the signed estimate divided by $\log L$ differs from $-11/(3\pi^2)$ by at most $(D+1)/\log L$. At each period the zero and first axial samples alone also recover the coefficient, with the finite-period error calculated in the proof. The determinant proof covers both block-side parities. [Finite estimator, error and ordered limit](finite_hessian_recovery.md) · [Lean proofs](OctoberHessianGrid.lean) · [Separate analytical review](finite_grid_review.md)
+
 ## One free Wilson–Majorana loop in the same momentum routing
 
 For one adjoint Majorana field, the free Wilson link vertices and the Pfaffian factor $1/2$ give the following homogeneous term. Here $[u^2]$ extracts the quadratic Taylor coefficient in the external momentum $u e_0$.
@@ -75,6 +79,6 @@ With the package compiled at the pinned revision and SymPy installed in the Pyth
 python3 -I -B replay.py "$package" "$toolchain_bin"
 ```
 
-The script verifies the official source manifest, the nine dependency revisions, and the compiler version. It compiles the seven upstream files into private scratch in dependency order, puts the fresh objects on the import path, checks the ten new theorem axiom reports, and reruns the symbolic spin trace. The compiled import dependencies come from the existing pinned build. The original sources and their build objects stay in place. [Isolated replay](replay.py)
+The script verifies the official source manifest, the nine dependency revisions, and the compiler version. It compiles the seven upstream files into private scratch in dependency order, puts the fresh objects on the import path, checks the eighteen project theorem axiom reports, and reruns the symbolic spin trace and exact finite-grid transforms. The compiled import dependencies come from the existing pinned build. The original sources and their build objects stay in place. [Isolated replay](replay.py)
 
 The full submission, controls, acceptance and OPE Comparator replay belongs to the project-wide [reproduction record](../README.md).

@@ -14,7 +14,9 @@ DIRECTORY = Path("YM/Next/STATIONARY/OneLoop")
 UNITS = ("Lattice", "WilsonVertices", "Leading", "Weights", "Propagators", "Bubbles", "MomentumIntegral")
 TARGETS = {"pure_shell", "shell_error", "double_shell_error", "pure_records",
            "combined_integrand", "combined_shell_at_one", "sphere_error", "record_shell_integrable",
-           "record_shell_difference", "pure_record_integrals"}
+           "record_shell_difference", "pure_record_integrals", "hessian_sample",
+           "grid_windings", "axial_mode", "hessian_alias", "pole_test_alias",
+           "common_hessian_supplier", "pole_opposite_sample", "alpha_stock_derivative"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -89,7 +91,7 @@ def main():
             rebuilt.append({"unit": str(unit), "source_sha256": digest(source/unit),
                             "warnings": [line.split("warning: ", 1)[1] for line in log.splitlines()
                                          if "warning: " in line]})
-        project_units = ("OctoberShell", "OctoberPhysicalShell")
+        project_units = ("OctoberShell", "OctoberPhysicalShell", "OctoberHessianGrid")
         review = ""
         for stem in project_units:
             review += run([binary/"lean", "-j1", "--root="+str(packet), "-o",
@@ -100,13 +102,14 @@ def main():
         if any(set(axioms.split(", ")) != AXIOMS for _, axioms in matches):
             raise ValueError(review)
         trace = run([sys.executable, "-I", "-B", packet/"check_wilson_trace.py"], packet)
+        grid = run([sys.executable, "-I", "-B", packet/"check_hessian_grid.py"], packet)
         return {"committee_commit": PIN, "toolchain": version, "dependency_pins_checked": dependencies,
                 "official_integrity": integrity["integrity_before"],
                 "upstream_modules": rebuilt,
                 "project_sources": {stem: digest(packet/(stem+".lean")) for stem in project_units},
                 "axioms": {name: axioms.split(", ") for name, axioms in matches},
-                "wilson_spin_check": trace,
-                "scope": "Seven unchanged October one-loop modules and two project corollary modules freshly compiled; other imports cached."}
+                "wilson_spin_check": trace, "finite_hessian_grid_check": grid,
+                "scope": "Seven unchanged October one-loop modules and three project modules freshly compiled; other imports cached."}
 
 
 if __name__ == "__main__":

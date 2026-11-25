@@ -86,7 +86,8 @@
   ],
   "project_sources": {
     "OctoberShell": "47be45367f09f6d36a3c79a079bae13066d2f54dc56f1f585b29c2b9922c17e7",
-    "OctoberPhysicalShell": "8d160c6cc24596cee27ce09315419ea0a6dcb83444b297d729b84423f9ca8f6a"
+    "OctoberPhysicalShell": "8d160c6cc24596cee27ce09315419ea0a6dcb83444b297d729b84423f9ca8f6a",
+    "OctoberHessianGrid": "7c8cdd44b0f18a89d11288fed1fff37188afc4bc28d85ffd88730eb2c6cef1c3"
   },
   "axioms": {
     "pure_shell": [
@@ -138,8 +139,49 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "hessian_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "grid_windings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axial_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hessian_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pole_test_alias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pole_opposite_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "alpha_stock_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "common_hessian_supplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "wilson_spin_check": "PASS: 16 Clifford relations, full Wilson spin trace, transverse Taylor coefficient, pointwise cancellation, three shell coefficients and five exact radial costs.",
-  "scope": "Seven unchanged October one-loop modules and two project corollary modules freshly compiled; other imports cached."
+  "finite_hessian_grid_check": "Exact cyclotomic DFT passed for n=1..8, including separate external and internal aliases.\nExact folding-tail identity passed for n=1..64 and 501 signed frequencies per period.",
+  "scope": "Seven unchanged October one-loop modules and three project modules freshly compiled; other imports cached."
 }
