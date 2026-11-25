@@ -919,6 +919,67 @@
         "n1/research/stage45_curved_20261124/"
       ],
       "issue_number": 99
+    },
+    {
+      "id": "stage41-ward-20261124",
+      "title": "Complete physical Ward conditioning toward Wilson score 41",
+      "milestone": "B08",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Issue 104 continues the accepted Wilson score 40 toward the requested next complete point 41, under Issues 72 and 15. The bounded packet sharpens the complete original mass/source/scalar inputs and records an exact continuation state. The numerical goal remains unfulfilled until a whole unchanged criterion is proved.",
+      "prerequisites": [
+        "Read the live Issue 104, parent Issues 72 and 15, and current repository instructions. Human operator Li Botao; AI system ChatGPT, GPT-6 Astra Pro, with distinct authoring and reviewing agents.",
+        "Use scientific input 510b290145227725715cff8cd36b0842652beb48, tree 9d97f9168ab792f576f2e443339454315cbdbb07, and the frozen original B08 criterion. Preserve the concurrent PR75/76/80/81, Issue96/PR102 and Issue103 scopes.",
+        "Keep the original Wilson regulator, every Majorana coordinate and source degree, all mass marks, contacts and saturation, signed normalization, exact kernel scalar and opposite reference compensation."
+      ],
+      "deliverables": [
+        "An exact all-order bound on complete original Wilson source mass marks and their normalized derivatives, with arbitrary joint gauge coefficients and physical denominator retained.",
+        "A full density/source norm comparison giving all six original physical Ward amplitudes and first mass derivatives, explicit C10 reference conversion, and quantitative terminal root/backward graph margins.",
+        "Explicit finite constants for the separation of the fixed-period ordered root from the prescribed logarithmic coupling trajectory, retaining the original mass condition.",
+        "A complete stationary scalar action theorem with exact Schur quadratic, all-degree rooted coupling-small remainder, common-center force and nonlinear cut terms.",
+        "Distinct internal AI reviews, meaningful exact finite certificates, a complete criterion audit and a durable continuation file specifying the actual next missing physical theorem."
+      ],
+      "acceptance": [
+        "Retain every original physical source coefficient and specify all mass, volume, coupling, grouping, chart and reference hypotheses. Do not replace transported fine currents by bare terminal currents without an exact comparison.",
+        "Distinguish fixed-terminal comparison and fixed-flat-chart scalar statements from actual repeated physical output membership. Retain all exponential normalization and reference-conversion costs.",
+        "Preserve all 75 criteria, 225 complete route objects, 598 earlier evidence objects, both assessment files and map version unless an entire unchanged criterion is separately proved and reviewed.",
+        "A checkpoint, finite replay or bounded component theorem grants no completion credit. Keep Issue 104 open while the declared 41-point continuation remains incomplete."
+      ],
+      "excluded_claims": [
+        "No score 41 from publication, a reference root, a positive partition, a conditional perturbation theorem or a small classical chart remainder.",
+        "No actual interacting critical trajectory, repeated physical output inclusion, complete critical conditional/composite source estimate or continuum theory is claimed."
+      ],
+      "depends_on": [
+        "stage45-curved-20261124"
+      ],
+      "source_commit": "510b290145227725715cff8cd36b0842652beb48",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "510b290145227725715cff8cd36b0842652beb48"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/README.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/CONTINUE.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        },
+        {
+          "path": "n1/research/stage41_ward_20261124/verification_manifest.json",
+          "ref": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage41_ward_20261124/"
+      ],
+      "issue_number": 104
     }
   ]
 }

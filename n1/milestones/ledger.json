@@ -221,6 +221,16 @@
         "native_corners": 0,
         "wilson_majorana": 0
       }
+    },
+    {
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "previous_assessment": "510b290145227725715cff8cd36b0842652beb48",
+      "summary": "Issue 104 adds separately reviewed all-order complete Wilson mass marks; an explicit full density/source-to-Ward C1 comparison with the signed denominator and exact C10 reference conversion; quantitative terminal determinant, endpoint, slope and backward mass graph margins; exact finite constants separating the ordered weak-coupling root from the logarithmic trajectory; and a coupling-small all-degree stationary scalar remainder with complete Schur and cut-force terms. Actual repeated physical membership, exact reference/source matching and the interacting critical trajectory remain unproved. All 75 original criteria, 225 entire route records and 598 prior evidence records are preserved. Totals remain 25/26/40; the requested 41 is not established.",
+      "route_point_deltas": {
+        "native_original": 0,
+        "native_corners": 0,
+        "wilson_majorana": 0
+      }
     }
   ],
   "evidence_branches": [
@@ -313,6 +323,12 @@
       "commit": "69a7af9016b7a02a9df451631da2b36521117231",
       "state_at_assessment": "open",
       "branch": "codex/n1-stage45-curved-20261124"
+    },
+    {
+      "pull_request": 106,
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "state_at_assessment": "open",
+      "branch": "codex/n1-stage41-ward-20261124"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -6404,6 +6420,246 @@
       "pull_request": 101,
       "kind": "status_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/work_packet.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/CONTINUE.md",
+      "path": "n1/research/stage41_ward_20261124/CONTINUE.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "56cd3e3560a0a34b4c31c55327bd96a304098693",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/CONTINUE.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/README.md",
+      "path": "n1/research/stage41_ward_20261124/README.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "0f161e23bc8bc99126a46cffba1aa228bcb0cf5a",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/README.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/final_criterion_review.md",
+      "path": "n1/research/stage41_ward_20261124/final_criterion_review.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "b9ced6b23c27a4df96ca721ad45375145433b7cc",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/final_criterion_review.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/frontier_audit.json",
+      "path": "n1/research/stage41_ward_20261124/frontier_audit.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "6d8dc580722e64594fbd2a750280151f58acfc17",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/frontier_audit.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/frontier_audit.md",
+      "path": "n1/research/stage41_ward_20261124/frontier_audit.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "262a2382499b39d3a404168cf6a86c7dad6ab8b5",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/frontier_audit.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/independent_review.md",
+      "path": "n1/research/stage41_ward_20261124/mass/independent_review.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "99c40e198359bd25a9184d21ed6328f05fd296cd",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass/independent_review.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "path": "n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "dd2e4c2235934d39fe77fcbc179fa676a7e36273",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "2fa0c9baed79975d06515b84b5dc65530f320790",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/verify_terminal_ward_algebra.py",
+      "path": "n1/research/stage41_ward_20261124/mass/verify_terminal_ward_algebra.py",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "68fc8a429c5935561a60f10ad5171bff522a3a52",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass/verify_terminal_ward_algebra.py"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "be6aca4101d45a3e0580ba484cd4b27219efadf1",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "7dd622ae676546da73ce488a785dec1441afec88",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "e8f0eccf6d4afcb3ce13460949767a58f2e17a51",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass_marks/independent_review.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/verify_complete_mass_marks.py",
+      "path": "n1/research/stage41_ward_20261124/mass_marks/verify_complete_mass_marks.py",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "95fb235725fed01e0beca333c569bc39e71cecc2",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/mass_marks/verify_complete_mass_marks.py"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/independent_review.md",
+      "path": "n1/research/stage41_ward_20261124/scalar/independent_review.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "eb849cbbafb5f8c56e3a9471225d267d12a55650",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/scalar/independent_review.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json",
+      "path": "n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "823299401bf3b083cebd92e27ebe3620cc48558a",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/stationary_action_remainder.md",
+      "path": "n1/research/stage41_ward_20261124/scalar/stationary_action_remainder.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "3b83aa8add80d385e0fa2dc8161e7995587aec4d",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/scalar/stationary_action_remainder.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/verify_stationary_action.py",
+      "path": "n1/research/stage41_ward_20261124/scalar/verify_stationary_action.py",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "0cd3833cff4d7c295c137543f495105b27fa33af",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/scalar/verify_stationary_action.py"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+      "path": "n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "199a36e0716d3f4803c012cdbc018e0fbc19f637",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+      "path": "n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "39b34984ca2b685f7da0d442398c07ce38e9da83",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/independent_review.md",
+      "path": "n1/research/stage41_ward_20261124/sources/independent_review.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "5b41fc84c95dcf8c9644241600c5ec55ab5ddc88",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/sources/independent_review.md"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/verify_canonical_ward_comparison.py",
+      "path": "n1/research/stage41_ward_20261124/sources/verify_canonical_ward_comparison.py",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "8cac031f80992fe459072f4bffe32c76e37cd953",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/sources/verify_canonical_ward_comparison.py"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/verification_manifest.json",
+      "path": "n1/research/stage41_ward_20261124/verification_manifest.json",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "a2eb2677d73b748e5455b7602ea9879ed87b4adf",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/verification_manifest.json"
+    },
+    {
+      "id": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/work_packet.md",
+      "path": "n1/research/stage41_ward_20261124/work_packet.md",
+      "commit": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9",
+      "blob_sha": "8e4f0f56a45204099dee7100ea48bd3150f687de",
+      "availability": "open_pull_request",
+      "pull_request": 106,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/811584c992ce5270a7be4a0ec8f5d5b0670b35f9/n1/research/stage41_ward_20261124/work_packet.md"
     }
   ],
   "milestones": [
@@ -8345,6 +8601,81 @@
           "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
           "sections": "",
           "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/README.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/CONTINUE.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/frontier_audit.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/frontier_audit.json",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/ordered_limit_separation.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/terminal_ward_algebra_certificate.json",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Complete source and mass-derivative comparison, quantitative terminal Ward-root margins and an explicit ordered-limit separation. The actual repeated physical density, exact reference/source matching and interacting critical trajectory remain unproved; zero completion points."
         }
       ],
       "dependencies": [
@@ -12499,6 +12830,46 @@
           "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/sources/verify_pairing_independent_sources.py",
           "sections": "",
           "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_marks_certificate.json",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_ward_comparison_certificate.json",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "All-order complete original Wilson mass marks and a full density/source norm comparison with the signed physical denominator, contacts and saturation retained. Fixed-terminal volume costs remain; the critical coarse conditional/composite norm is not proved. Zero completion points."
         }
       ],
       "dependencies": [
@@ -12829,6 +13200,51 @@
           "source": "69a7af9016b7a02a9df451631da2b36521117231:n1/research/stage45_curved_20261124/work_packet.md",
           "sections": "",
           "scope": "Separately reviewed bounded Wilson component with complete fields and sources. The full criterion remains unchanged and uncompleted; finite verification retains its declared algebraic scope. Zero new points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/stationary_action_remainder.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/independent_review.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/scalar/stationary_action_certificate.json",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass/independent_review.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "The full stationary scalar action has an explicit coupling-small all-degree rooted remainder in its fixed flat chart, with exact Schur quadratic and all cut-force corrections. Matching the reference, full compact/source norm and every actual next-input condition remains open. Zero completion points."
         }
       ],
       "dependencies": [
@@ -13019,6 +13435,36 @@
           "source": "a0807675f124c27be485c4fbb7f84976ba4956c5:n1/weak_coupling_measure.md",
           "sections": "1–4",
           "scope": "Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/complete_mass_mark_bounds.md",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/mass_marks/independent_review.md",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/canonical_norm_ward_comparison.md",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/sources/independent_review.md",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/final_criterion_review.md",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
+        },
+        {
+          "source": "811584c992ce5270a7be4a0ec8f5d5b0670b35f9:n1/research/stage41_ward_20261124/verification_manifest.json",
+          "sections": "",
+          "scope": "Complete normalized coefficient and derivative comparison retains the perturbed vacuum and its derivative. The fixed-terminal bound retains exponential volume dependence and assumes actual density/source smallness; no induction-wide normalization closure. Zero completion points."
         }
       ],
       "dependencies": [
