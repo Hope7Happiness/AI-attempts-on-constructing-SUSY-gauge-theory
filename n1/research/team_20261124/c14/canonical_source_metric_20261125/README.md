@@ -43,6 +43,33 @@ renormalized distributions or energy-domain estimates.
   weights and dependency lists agree between the two pinned inputs; the
   Wilson total is 40 in both.
 
+## Reviewed integration with the newer source and mass packets
+
+[The separate integration review](interfaces/integration_review.md) checks
+three further bounded results:
+
+- [Complete-degree source metric](interfaces/source_metric_interface.md):
+  the source containing all `12 V_s` Majorana coordinates on a slice has
+  physical norm `max_U det M(U)`. Conversion from this operator norm to
+  the complete coefficient norm requires a factor at least
+  `exp(a V_s) [h^2(m+1)]^(6 V_s)`. Every coordinate remains present.
+- [Local magnetic response and Ward-mass review](interfaces/mass_integration_review.md):
+  the original local magnetic correlation obeys
+  `|G|<=1/(m+1)` and `|partial_m G|<=30 N^4/(m+1)^2` for `m>-1`.
+  These are upper bounds; the Ward determinant and response lower bounds
+  remain unproved. Two precise domain/quantifier corrections are recorded
+  for the preparatory Ward-mass packet.
+- [Reference and mass-budget composition](interfaces/reference_mass_budget_audit.md):
+  stronger auxiliary inverse bounds do not automatically supply the old
+  compensated-input budget. A shift from zero by `1/216` costs more than
+  `15552` in the unchanged singleton norm, while its GOOD allowance is at
+  most `1/27`. This does not restrict a mass already included in the reference
+  with no such compensator.
+
+The integration notes preserve the separate mass conditions, source classes,
+all-degree radius requirement and physical normalization. They supply no
+additional milestone credit.
+
 Commands actually executed from this directory:
 
 ```sh
