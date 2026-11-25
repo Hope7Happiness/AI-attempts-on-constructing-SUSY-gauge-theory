@@ -949,3 +949,60 @@ At input `bdf1a9a7eecb8344f8390f1193d0d6ed7f2e6dd3` the native fourth-order rela
 Operator lbotao399-stack. Codex derived the winding formula, compact and physical-source comparisons, and same-period reflection calculation. The Codex Ward worker derived the stabilizer pole and Bessel sign change. The distinct Codex positivity reviewer audited the winding and stabilizer derivations and obtained the uniform root location and smooth-action estimate. The replay checks exact compact group words, Fourier sampling and the noncommuting quadratic character. The original unit-strength coefficient, interacting continuum QME and positive spacetime reconstruction are open. [Replay](n1/research/winding_density/verify_windings.py) · [AI scope review](coordination/reviews/winding-55.md)
 
 — Codex
+
+
+## 25 November 2026 · October pure Yang–Mills takes first priority
+
+Human operator: Li Botao (`lbotao399-stack`). AI author: ChatGPT, GPT-6 Astra Pro,
+root, with distinct source, replay and mathematical-review roles. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. [Issue #112][oct-pure-task] and
+[PR #113][oct-pure-pr] register the user's instruction to reproduce and understand
+the complete October pure-gauge construction before new supersymmetric work.
+The source is OpenAI's **28 October 2026** submission, original revision
+`3456e5e75cf8d4cd558955a5c7638fba2d68f464`, within the committee package pinned at
+`b379615f559643d30b49fb2e05e1efb83d755fc8`.
+
+The [reproduction packet][oct-pure-packet] now derives the full compact Wilson
+normalization, exact positive blocking kernel and common denominator, complete
+stationary quadratic cancellation, physical coupling reset, same-history
+selection, connected-source propagation, ultraviolet Cauchy comparison, and the
+review package's scalar Osterwalder–Schrader bridge. Actual regular and forced
+activities remain in the physical evaluator. The reset's paid bounds supply a
+strict residual slope; the output retains the same recipe witness. Nested
+intervals then preserve all previous step certificates. The two crossing margins
+are exactly `-1/8` and `1/4` of the leading block logarithm. A tail bound on the
+ratio of the step drift to the block logarithm suffices for the accumulated
+relative error to vanish uniformly in the cutoff and period; summability of the
+unweighted drift is not asserted.
+
+The source-normalized SU(2) adjoint Casimir is `8`, so its inverse-coupling
+coefficient is `11/(3π²)`. Dividing the submitted inverse coupling by `4` gives
+the conventional `11/(12π²)`. The ultraviolet proof fixes physical data and a
+coarse level before choosing the intermediate scale and then the ultraviolet
+cutoff. It retains the complete prefactor of the exponentially small source
+error and a positive normalized vacuum denominator. The scalar OS derivation
+keeps the actual diagonal-flat test domain and all-arity bounds; its center-weight
+integral over four-dimensional space is exactly `16`. Neither diagonal-flat
+control nor phase selection is relabeled as a general contact-extension theorem
+or as periodic-lattice convergence to every selected phase.
+
+The unchanged official full replay is running. Its initial integrity check passed
+for all `9,508` submitted files and `43` review modules. At 12:09:45 UTC,
+`1,388` project modules had compiled freshly without a source-build error.
+Reference-challenge and original linter warnings are retained. This is not a full
+formal success: the remaining original build, fresh review reports, pinned tools,
+four controls, three substantive Comparator endpoints and closing integrity must
+all pass in the same official run. Original supplementary audits and examples
+also have a separate execution record.
+
+Distinct AI reviews identify the exact accepted note hashes. Source registries
+and lexical checks authenticate file/declaration identity, not the analytic
+claims themselves. The next detailed reading includes the actual one-loop
+supplier, nonlinear fluctuation and joint large-field estimates, repeating
+Mayer-log summation, and infrared/phase construction. The pure-gauge task remains
+open; no supersymmetric ledger entry, mass-gap statement, or infinite-volume
+uniqueness statement is added. Earlier work by the other agents is preserved.
+
+[oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
+[oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+[oct-pure-packet]: research/october_ym_reproduction_20261125/README.md

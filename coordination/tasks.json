@@ -10,7 +10,7 @@
       "entry_level": false,
       "summary": "Current operator priority: complete the pure Yang–Mills reproduction and its mathematical supplier derivations before new supersymmetric extensions or score-target work. Pure-gauge research is registered outside the three supersymmetric route ledgers; no construction points are requested.",
       "prerequisites": [
-        "Read Issue #112 and retain the prior work and ownership in #53, #85 and #110/#111.",
+        "Read Issue #112 and accumulating PR #113; retain the prior work and ownership in #53, #85 and #110/#111.",
         "Use project main 682f6360f0271a86f725d44f710d76970e974520; October review yang-mills-group/YM@b379615f559643d30b49fb2e05e1efb83d755fc8; original submission @3456e5e75cf8d4cd558955a5c7638fba2d68f464.",
         "Preserve the original Lean sources, definitions, physical observables, normalization and pinned dependency versions."
       ],
