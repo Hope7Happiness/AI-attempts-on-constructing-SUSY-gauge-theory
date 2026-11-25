@@ -105,3 +105,7 @@ The common-domain result is at fixed finite volume. It does not establish
 uniform physical-resolution source bounds or the required interacting
 critical trajectory. B08, C14 and C15 receive no completion points;
 the verified Wilson score remains 40/100.
+
+## Complete spatial quadratic-source continuation
+
+The [separately reviewed physical spatial-source theorem](bilocal_sources/README.md) extends diagonal mass sources to noncommuting scalar kernels and arbitrary full-spinor quadratic kernels. It retains the original signed physical denominator, all degrees and contacts, and computes the complete physical trace-norm budget. Its local-composite, temporal-dressing and critical-trajectory limits are explicit.

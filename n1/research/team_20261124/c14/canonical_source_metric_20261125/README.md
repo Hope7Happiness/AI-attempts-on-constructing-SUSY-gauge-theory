@@ -113,3 +113,7 @@ These are the precise remaining C14 interfaces in proof Section 5. The current
 packet supplies a bounded contribution to Issue #14; it does not close that
 issue's entire work plan or milestone C14. No shared ledger or criterion is
 edited. Wilson remains **40/100**.
+
+## Complete physical spatial quadratic sources
+
+The [reviewed spatial quadratic-source packet](continuation/bilocal_sources/README.md) proves sharp coefficient norms for noncommuting spatial scalar kernels and a complete trace-norm source bound for arbitrary full-spinor spatial quadratic kernels. Every source degree, original linear-source contact and time word in the stated class is retained on the original physical Wilson measure for m greater than minus one. Exact physical scaling gives a uniform bound at fixed spatial trace-norm resolution; local scalar sources retain their inverse-cube spacing loss. The full critical source hierarchy remains open.
