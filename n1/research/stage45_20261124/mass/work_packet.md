@@ -85,3 +85,78 @@ Every bounded theorem and obstruction will be separately identified.
 The grouped free-mean theorem is reviewed independently in this
 directory. Research acceptance requires a second agent's scope review;
 no result here is represented as external human refereeing.
+
+## Reviewed follow-up and precise scope
+
+The following results are proved at their stated domains. Their
+separate reviews do not assert completion of B08, C14 or C15.
+
+| Calculation | Proved statement | Separate review |
+|---|---|---|
+| [Complete mass response](complete_mass_response.md) | Exact full-density derivative transport, the complete connected derivative hierarchy, all Ward contacts and the twelve-coordinate quartic-to-mass coefficient \(-1210/729\). A small real-mass cap alone does not control transversality. | [Coordinating-agent review](complete_mass_response_review.md), [source-agent review and finite replay](../sources/mass_response_and_reflection_review.md) |
+| [Local reflected forests](local_reflected_forests.md) and [mixed-forest scalar reference](mixed_forest_scalar_reference.md) | Exact normalized auxiliary kernels, all sixteen independent local labels, all physical variables and sources, and explicit mixed-label reference bounds. The changed kernel's complete interacting comparison is still required. | [Source-agent review](../sources/mass_response_and_reflection_review.md) |
+| [Complete mass chart](complete_mass_chart.md) | A holomorphic full free family with exact mass transport, scalar Gaussian factors, original sources and finite-volume winding terms; explicit lifted and grouped mass disks. | [Complete mass-chart review](../sources/complete_mass_chart_review.md) |
+| [Primitive mass derivative](primitive_mass_derivative.md) | The complete admitted-input marked-series estimate, with all degree and source coefficients and the explicit factor \(32\sigma A_f/u_0\). Actual smallness of the full primitive mark remains a hypothesis until verified. | [Complete mass-chart review](../sources/complete_mass_chart_review.md) |
+| [Backward mass graph](backward_mass_graph.md) | Exact backward graph and terminal-sensitivity bounds on the full grouped mass disk, conditional on the stated complete interaction response and domain membership. | [Complete mass-chart review, Section 7](../sources/complete_mass_chart_review.md) |
+| [First-step complete parity response](first_step_complete_parity_response.md) | The complete connected correction and every complex-mass derivative are bounded by an explicit constant times \(g^2\), for the actual first Wilson step at identity coarse links and the declared elementary-source radii. | [Independent parity review](../sources/first_step_parity_independent_review.md) |
+
+The last theorem verifies its full primitive envelopes directly. It
+uses the actual finite-coupling scalar Hessian, including the complete
+normalized-kernel corrections, and an exact constant fine Gaussian
+reference with the whole hopping interaction retained. All compact
+fine fields, the eighty original forest Haar variables per cell,
+every retained Majorana degree, all elementary original source
+coefficients and all their contacts remain. The source term enters
+the primitive family once; the separately completed source slot of
+the Majorana forest is zero in this representation.
+
+With precisely the constants defined in that theorem, equations
+(34)--(35) are
+
+\[
+\begin{split}
+\|W(P(g);m)-W(P_0;m)\|_{\sigma/2}&\le C_*g^2,\\
+\|\partial_m^n[W(P(g);m)-W(P_0;m)]_{m=0}\|_{\sigma/2}
+ &\le C_*g^2\frac{n!}{R_m^n},\qquad R_m=\frac1{5184},\\
+C_*&=\frac{32\sigma A_f}{u_0}
+ \left[K_2+K_R+\frac{(K_1+K_2+K_R)^2}{\epsilon_{\rm P}}\right].
+\end{split}
+\]
+
+The bounds hold uniformly in compatible finite volume for the
+explicit positive coupling interval in equation (33). They concern
+the entire connected coefficient norm, including its scalar term
+and every higher fermion degree. The common exact scalar and free
+Gaussian factors are recorded separately in the proof. The result
+strengthens the previously cited quadratic-only first-step estimates;
+it does not replace or recalculate the existing first-step mass root.
+
+For an added analytic composite-source family, Section 7 explicitly
+requires the total rooted constant-source activity, together with
+the elementary family, to be at most \(\epsilon_{\rm P}/36\), a
+complete compact coefficient cap for every composite, and the
+recomputed support, incidence and weak-energy budgets. A bound
+\(M_i\le1\) alone is insufficient. An original physical factor
+\(1/g\) in a field-strength or current insertion remains in those
+tests. Such a rescaled Gaussian source can depend on the gauge
+Gaussian variable; the elementary-source parity identity cannot
+automatically be imposed on that physical dictionary.
+
+The mass lane also independently reviewed the full source covariance
+and terminal-density interfaces in
+[grouped_covariance_sources_review.md](grouped_covariance_sources_review.md)
+and [terminal_source_interface_review.md](terminal_source_interface_review.md).
+Those reviews distinguish the exact pointwise density translation
+from a representative valid only after the final Berezin integration.
+
+## Remaining physical trajectory obligation
+
+The actual later interacting outputs must satisfy the complete scalar,
+fermion and physically rescaled source domain. Their complex-mass
+response must obey the backward graph's derivative assumptions, with
+all six mass channels and all higher fermion contributions retained.
+A specified physical-resolution Ward condition still needs a signed
+normalizer, uniform transversality and an admitted terminal graph.
+Neither the first-step estimate nor the free mass chart supplies
+these missing multiscale hypotheses. The assessed Wilson score stays
+40; this packet assigns no completion credit toward 45.

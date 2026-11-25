@@ -622,6 +622,63 @@
       "issue_number": 74
     },
     {
+      "id": "stage45-mean-row-20261124",
+      "title": "C14/C15: exact tests of fixed source radii and thermal normalization",
+      "milestone": "C15",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Test the proposed uniform conditional-mean contraction and thermal normalization inference with every physical field and source retained. Bounded child Issue83 follows merged Issue74 under parent72; no milestone points are inferred from an obstruction.",
+      "prerequisites": [
+        "Read live Issue83 and parent72; preserve the frozen complete-interface packet and all other active scopes.",
+        "Use canonical input dc83e119eb1fd5ed4f85ca69f6e56087546cc824 and the unchanged C14/C15 acceptance.",
+        "Use the original pinned gamma matrices, complete canonical source coordinates, thermal signs and actual root-frame convention."
+      ],
+      "deliverables": [
+        "A complete rational residual certificate for the actual thermal12^4 Wilson conditional mean, including all256 coarse sites and the frame-preserving color transformation.",
+        "An exact global Hilbert mean witness on an allowed flat thermal holonomy, with the auxiliary contact-reference mean kept distinct.",
+        "A positive-transfer example with the full canonical fermion algebra and exact unbounded signed-history variation; no Wilson realization is asserted.",
+        "An independently attributed scope review recording failed diagnostics, exact checks and the missing physical next-step theorem."
+      ],
+      "acceptance": [
+        "Every claim has its exact domain, unchanged normalization, complete field/source content and separately attributed review.",
+        "Floating candidate generation is distinct from the exact full-system residual verification and analytic error bound.",
+        "All75 criteria,225 route records and previous evidence remain unchanged unless an entire original criterion is separately proved."
+      ],
+      "excluded_claims": [
+        "No obstruction to these sufficient norm mechanisms proves impossibility of physical C14/C15 closure.",
+        "No interacting critical trajectory, all-depth invariant block-row contraction, critical Wilson total-variation bound or new score is claimed."
+      ],
+      "depends_on": [],
+      "source_commit": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824",
+      "sources": [
+        {
+          "path": "n1/milestones/ledger.json",
+          "ref": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824"
+        },
+        {
+          "path": "n1/research/stage45_interface_20261124/background/exact_next_input_bounds.md",
+          "ref": "41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a"
+        },
+        {
+          "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+          "ref": "dc83e119eb1fd5ed4f85ca69f6e56087546cc824"
+        },
+        {
+          "path": "n1/research/stage45_mean_row_20261124/README.md",
+          "ref": "ca4c1a29a649893923487212a70d5de458fe7ffa"
+        },
+        {
+          "path": "n1/research/stage45_mean_row_20261124/verification_manifest.json",
+          "ref": "ca4c1a29a649893923487212a70d5de458fe7ffa"
+        }
+      ],
+      "file_scope": [
+        "n1/research/stage45_mean_row_20261124/"
+      ],
+      "issue_number": 83
+    },
+    {
       "id": "stage45-physical-closure-20261124",
       "title": "Stage 45: complete physical sources, mass tuning and next-input closure",
       "milestone": "C15",

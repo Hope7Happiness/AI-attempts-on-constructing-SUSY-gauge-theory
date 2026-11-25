@@ -63,14 +63,85 @@ silently substituted for that pin.
    the exact final-kernel oscillation and normalized Haar lower bound for
    an arbitrary positive incoming scalar measure. Its exponential
    dependence on the terminal width is stated explicitly.
+3. [three_curvature_word_remainder.md](three_curvature_word_remainder.md):
+   an exact compact ordered-word remainder with three marked curvature
+   chords and complete higher coefficients, on a specified common graph.
+   Its bound pays the graph size as well as the original word length.
+   The actual local regrouping of a full scalar output is still required.
+4. [grouped_free_curvature_mean.md](grouped_free_curvature_mean.md):
+   the actual grouped free curvature mean, with every alias and kernel
+   noise, has the explicit complete rooted bound
+   \(M_{\rm curvature}(a)L^{-2}\). The stated frozen-coefficient cubic substitution gains
+   \(L^{-2}\) after the full four-dimensional site count. The choice of
+   grouping precedes any later decrease of the support exponent.
+5. [covariant_first_curvature_homotopy.md](covariant_first_curvature_homotopy.md):
+   an exact two-curvature error when a free linear curvature identity is
+   lifted using complete compact transports. The output-rooted cubical
+   contraction and six-face group identity give its explicit fourth
+   distance moment and full complex coefficient envelope.
+6. [full_word_curvature_and_difference.md](full_word_curvature_and_difference.md):
+   every contractible Wilson word has all twenty-one clover pairs
+   explicitly retained, plus complete cubic-curvature and
+   curvature-times-covariant-difference terms. Its root coefficient
+   budget pays the seventh word-length moment.
+7. [grouped_free_curvature_difference.md](grouped_free_curvature_difference.md):
+   the complete fine difference of the actual linear mean has rooted
+   bound \(4M_{\rm curvature}(a)(1+\log L)^4L^{-3}\).
+   One explicit fixed grouping makes both resulting scalar linear
+   substitutions at most \(1/32\).
+8. [retained_history_reference_scope.md](retained_history_reference_scope.md):
+   keeping the exact normalized auxiliary history preserves the physical
+   law, but its unrescaled precision has an explicit Rayleigh quotient
+   at most \(4\pi^2/3^{2N}\). The fixed-depth finite-coupling limit retains
+   every kernel normalizer. This prevents direct inheritance of the old
+   uniform gap; it does not exclude a different multiscale construction.
+9. [coupling_dependent_good_radius.md](coupling_dependent_good_radius.md):
+   the actual fine GOOD cutoff \(r_cg^{3/4}\) admits the complete
+   normalized component bound
+   \((4\sigma/9)\exp[-hr_c^2/(4\pi^2\sqrt g)]\) on the stated
+   input class. The explicit coupling interval pays every logarithmic
+   collar and all source coefficients. The actual next-input matching
+   and a two-threshold classical-energy argument remain open.
 
-Neither result asserts that the actual interacting scalar compensator is
-small. Neither is a C15 completion. Full Majorana and source coefficients
-are not discarded by a scalar reference comparison.
+None of these results asserts that the actual interacting scalar
+compensator is small or completes C15. Full Majorana and source
+coefficients are not discarded by a scalar reference comparison.
+
+The imported Issue 74 interface makes the remaining scalar distinction
+explicit: a fixed nonzero classical remainder divided by \(g^2\)
+cannot obey the unchanged fixed-radius GOOD interaction cap as
+\(g\) decreases to zero. The complete classical value must remain in
+an admitted reference, a separately proved coefficient-energy class,
+or an actually verified coupling-dependent input domain. Merely
+shrinking the external coarse radius leaves the fine input slot
+unchanged; the moving-cut calculation distinguishes those two slots.
+The next steps are the actual nonlinear history curvature estimate,
+the uniform local budget of the generated classical action, and its
+global positive-cut or rough-history comparison.
+The precise unresolved requirements and the boundary of the proposed
+rough-region repair are recorded in
+[actual_scalar_reference_gap.md](actual_scalar_reference_gap.md).
 
 ## Verification and review
 
-The two displayed results are direct inequalities for the complete
-operators and normalized integrals. No numerical program is offered as a
-substitute for those inequalities. A separately attributed review will
-check the exact constants and scope before publication.
+The comparison and free mean results have separately attributed reviews
+in the sibling sources directory. The exact rational checks in
+[three_curvature_words_certificate.json](three_curvature_words_certificate.json)
+and [covariant_homotopy_certificate.json](covariant_homotopy_certificate.json)
+check their finite noncommuting identities, complete suffixes and cubical
+signs. They do not certify an infinite-volume estimate, nonlinear
+stationary contraction, global reference matching, or C15.
+The separate
+[full_word_factorization_certificate.json](full_word_factorization_certificate.json)
+checks 24 complete noncommuting words, all twenty-one clover pairs,
+negative-edge transports, and their full nonlinear remainders.
+The coordinating agent's
+[complete_curvature_remainder_review.md](complete_curvature_remainder_review.md)
+accepts the stated algebraic and linear scope.
+The separately attributed
+[retained_history_independent_review.md](retained_history_independent_review.md)
+checks the full connector, exact coordinate count, and the normalized
+fixed-depth limiting argument. The separate
+[coupling_dependent_radius_review.md](coupling_dependent_radius_review.md)
+accepts the moving-radius component, its changed rare and hard-test
+thresholds, and its stated next-input limitations.

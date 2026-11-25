@@ -60,7 +60,7 @@ each denominator at least one half. Differentiating the original
 marked series therefore gives
 \[
  \|\partial_t\text{ joined activities}\|
- \le H'_{\rm ov}\,F'\,G'_{\rm ov}\,epsilon_{\rm mark}
+ \le H'_{\rm ov}\,F'\,G'_{\rm ov}\,\epsilon_{\rm mark}
  \le64A_f\epsilon_{\rm mark}.
  \tag{2}
 \]

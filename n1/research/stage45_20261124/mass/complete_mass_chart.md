@@ -322,8 +322,13 @@ interaction are part of the chart. A free mass derivative creates no
 interaction remainder when all of these reference factors are moved
 together using (5)--(6).
 
-For an explicit free fine disk, the proved zero-mass grouped bound is
-\(M_L=27\pi^2L(L-1)/4\). Cauchy's estimate from (13), at fixed
+For an explicit free fine disk, use the improved proved zero-mass grouped
+bound \(M_L=327L\) in
+[grouped_covariance_and_original_sources.md](../sources/grouped_covariance_and_original_sources.md),
+equation (10), independently checked in
+[grouped_covariance_sources_review.md](grouped_covariance_sources_review.md).
+This replaces the older sufficient value \(27\pi^2L(L-1)/4\).
+Cauchy's estimate from (13), at fixed
 real momentum, gives
 \[
        \|D_b(m)-D_b(0)\|\le\frac{4|m|}{r_m-|m|}
@@ -341,8 +346,8 @@ then \(|m'|<r_m\), the perturbation in (21) is at most
 uses \(|1+(L-1)m/2|\ge3/4\). Every finite compatible thermal
 volume and every flat unitary holonomy is included by periodization.
 The radius is independent of the starting depth and volume for a
-fixed grouping factor. Improved grouped covariance constants, when
-separately proved, may replace \(M_L\); none is assumed here.
+fixed grouping factor. The stronger original-Wilson value \(158L\)
+can be used when \(b=1\), but is not imposed on all later members.
 
 ## 6. What this removes, and what remains
 
