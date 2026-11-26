@@ -5,7 +5,7 @@ This is a single review docket for independently checked evidence outside the W2
 | Packet | Verified scope | Not supplied |
 |---|---|---|
 | [B08](B08/README.md) | Finite original full-mode Ward bracket at N=42; pinned uniform fixed-period convergence implies a qualitative fixed-bare interacting zero at sufficiently small positive bare coupling. Conditional quantitative numerator/vacuum budget also included. | Named coupling threshold, actual fixed-output or uniform trajectory. |
-| [C14](C14/c14_signed_local_mass_insertion.md) | Signed finite-regulator transfer insertion bounds, adjoint-flat sign and thermal low-mode crossing reductions. Inline exact positive/negative replays in the individual Markdown notes. | Absolute-Pfaffian-weighted probabilities or complete critical source norm. |
+| [C14](C14/README.md) | Signed finite-regulator transfer insertion bounds, adjoint-flat sign, 12 oriented Stage30 thermal Pfaffians, rational pointwise positivity and a finite Haar ball mass lower bound. | No negative-sector probability, average sign, cutoff-uniform bound, or complete critical source norm. |
 | [E07](E07/e07-wilson-cubic-internal-wick.md) | One internal Wick pair, compact-rotation caveat and an actual fixed-field 3^4 thermal matrix/ordered Pfaffian control. | Full gauge averaging; no continuum conclusion from a fixed background. |
 | [Pure YM](YM/ym_replay_audit.md) | Offline status and independent-file inventory validation, including single-target false-success regressions. | The other operator's final clean three-Comparator run is not established. |
 
