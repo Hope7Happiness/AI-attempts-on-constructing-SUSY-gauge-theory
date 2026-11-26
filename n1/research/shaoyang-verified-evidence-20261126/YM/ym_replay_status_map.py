@@ -14,6 +14,18 @@ INPUTS = {
     "provenance/review-imports.json": "f1045a64c01149afb0c0c9d97714ded36e725373ce0f127a3e477e0584860507",
     "provenance/october-import.json": "1ee2d290dfa6786ccd7888a4db7be48cbb55aad72a53e2533b2e1834b2ff1bb8",
 }
+SUBMISSION_MANIFEST = "7b4aefb2b7554495342c87ae9123e3e4137d02f0c03a08ed3eefe5988f4d9329"
+DEPENDENCIES = {
+    "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+    "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+}
 LOGS = {
     "source_build": ("dependency-cache.log", "submission-build.log"),
     "review_and_axioms": ("review-<module>.log (43 records)",),
@@ -58,6 +70,21 @@ def status_map(snapshot, inventory=None):
         raise ValueError("the owner inventory must accompany original result.json basename")
     if r.get("input_manifest_hashes") != INPUTS:
         raise ValueError("mismatching pinned committee input manifests")
+    if r.get("stage") != "all" or r.get("status") != "passed":
+        raise ValueError("no final evidence: requires all/passed")
+    if any(r.get(gate, {}).get("submission_manifest_sha256") != SUBMISSION_MANIFEST
+           for gate in ("integrity_before", "integrity_after")):
+        raise ValueError("wrong source SOURCES.sha256 digest")
+    dep = r.get("dependencies", {})
+    # Matches verify.py's dependency_pins; Comparator's own compiler differs
+    # and cannot be substituted for the original submission toolchain.
+    if not re.search(r"\bversion 4[.]32[.]0,", dep.get("lean", "")):
+        raise ValueError("wrong original submission Lean toolchain")
+    packages = dep.get("packages", [])
+    if (len(packages) != len(DEPENDENCIES) or
+            {p["name"]: p["revision"] for p in packages} != DEPENDENCIES
+            or any(p.get("tracked_changes") is not False for p in packages)):
+        raise ValueError("unbound pinned submission dependencies")
     root = snapshot.resolve().parent
     if snapshot.is_symlink():
         raise ValueError("linked result.json")
