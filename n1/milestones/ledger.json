@@ -7172,6 +7172,296 @@
       "pull_request": 167,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c92ebe98b97760e2f42b88dafa5c57f697938cb/n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/CONTINUE.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/CONTINUE.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "57711ac6af95f770511a676e6e0c9d7de95aea96",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/CONTINUE.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/README.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/README.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "ad335d5f0a91afc8b26f67b15cbc234deb43ff91",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/README.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "305d25694eb4f5329a4db8a381b79e43df89dbd8",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact_certificate.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact_certificate.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "4f27f042e5d77a8fa4b4e5e04e20c7ee36c238e3",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact_certificate.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay.log",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay.log",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "53723ec8c029f5b6aaf09fb9bdfe5e3072d66cef",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay.log"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay_result.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay_result.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "a94c3899f4b8b3f1277eace1449f21625cac1366",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay_result.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_review_receipt.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "db24a44f159272195c4febdd146dd0aa964ba9fe",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_review_receipt.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_scope_review.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_scope_review.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "537d03c6cb85b8cb9fc9cbd940b64944846c496c",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_scope_review.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/source_registry.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/source_registry.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "07810ddcd203af4a2981d401df2e587cd85cfc91",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/source_registry.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "f9ff5fe1bb375698257238b1cc39e0e7e66bb15c",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/remainder_response_certificate.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/remainder_response_certificate.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "6a9feddb4eb909d751bf710956e1b80dfb34a5ed",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/remainder_response_certificate.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay.log",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay.log",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "e8378b6b50314be8c9b6f09260a58fef6b5fca57",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay.log"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay_result.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay_result.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "7667fa38181f19b32a8190c36b789aae9a4b9e24",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay_result.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_review_receipt.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "f7e011b1081c99ba2ed7a078946561720bc1ae0f",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_review_receipt.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_scope_review.md",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_scope_review.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "dd05b03d1dcafc0085d150498af269f17e2addbf",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_scope_review.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/source_registry.json",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/source_registry.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "c20ecc1b13017b7b4c5d24ef134ede38b1e5e593",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/source_registry.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/verify_remainder_response.py",
+      "path": "n1/research/cliff40_20261126/12/ward_remainder/verify_remainder_response.py",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "b218f4732669ea174f480cf351dd3b80cd550906",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/12/ward_remainder/verify_remainder_response.py"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/CONTINUE.md",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/CONTINUE.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "db22fe323285abbd0f2759b208669a639d42156e",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/CONTINUE.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/README.md",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/README.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "aa5da88aa645234f5a9176e6bbbca63db9d87e30",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "status_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/README.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/alignment_certificate.json",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/alignment_certificate.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "e69dba7a3b7675680a80e7e236daeb8c312bdae8",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/alignment_certificate.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "be9721c5c36e09b591f08b652e76715d6674fee1",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay.log",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay.log",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "ba5ec7d0699b3c95d9c06312e051aa5e31f40af6",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay.log"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay_result.json",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay_result.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "ad19a8a43308c2edbe66a47b40de40cd0a2d791e",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay_result.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_review_receipt.json",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_review_receipt.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "8f09cc694a7beb687a5e65eca6787850f270bf4d",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_review_receipt.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_scope_review.md",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_scope_review.md",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "8d8cd6ccffcf4aa6df744848ee500dd6b64b9f0d",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_scope_review.md"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_source_check.json",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_source_check.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "1e4c0059268f1d1eaa59db30254aabb45bba9b32",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_source_check.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/source_registry.json",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/source_registry.json",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "59e5e2233c7f253fab99b1baa87f88426a6ae71d",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_record",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/source_registry.json"
+    },
+    {
+      "id": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py",
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py",
+      "commit": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb",
+      "blob_sha": "24d9a64c256071dadad346faf2914626fbeb706d",
+      "availability": "open_pull_request",
+      "pull_request": 167,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb/n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py"
     }
   ],
   "milestones": [
@@ -13982,6 +14272,96 @@
           "source": "3c92ebe98b97760e2f42b88dafa5c57f697938cb:n1/research/cliff40_20261126/12/ward_coercivity/ward_matrix_data.json",
           "sections": "full declared proof, finite certificate, or separately attributed review",
           "scope": "Issue 146 / Cliff40-12: exact full local Ward coefficient conditioning on all 68 source-free representatives, with all colors and spinors retained. Rank 65 leaves the explicit vacuum, canonical normalization and orientation-odd directions. The six-mass squared-norm constant is 1/24 and the 59 anchored gauge/kinetic differences have constant 13/48 in the declared common invariant-color norm. Physical g factors, the entire remainder response, induced-versus-prescribed variation and finite-cutoff/current/cover comparisons remain explicit. Finite-probe contamination and the nonzero clover theta response are retained. No complete physical Ward norm, irrelevant contraction, next-input admission, C15 completion or additional credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/CONTINUE.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/README.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/complete_coefficient_contact_certificate.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay.log",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_replay_result.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_review_receipt.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/review/kernel_contact_scope_review.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/source_registry.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/kernel_contact/verify_complete_coefficient_contact.py",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/remainder_response.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/remainder_response_certificate.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay.log",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_replay_result.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_review_receipt.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/review/remainder_response_scope_review.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/source_registry.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/12/ward_remainder/verify_remainder_response.py",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 146 / Cliff40-12 continuation. The actual complete C13 first-step remainder, in the declared analytic chart about the identity coarse configuration, has an explicit prescribed gQ Ward bound with radius and support losses: 16g^2/r_C + 49896 exp(3(a_ext-delta)) r_C/delta. Every original source and the scalar body remain; exact full first/second momentum readouts are bounded by 1/(2r_C a_ext) and 1/(r_C a_ext^2). The original complete reference majorant contains its inverse-square coupling cost, so finiteness does not prove smallness or irrelevant contraction. A separate original fixed-forest kernel result directly proves the complete W5 coefficient-value odd-contact prices (8+168g^2) and (10+336g^2), at fermion radii one and two, times the full displayed test-spinor l1 sum; its cubic average-variation contact and all source coefficients remain. The two maps and norms are not identified. Actual induced-versus-prescribed transport, total physical Ward cancellations, weighted gauge jets, connected physical mixing, and all next-input estimates remain open. No criterion, route object, status, or score change."
         }
       ],
       "dependencies": [
@@ -13994,7 +14374,8 @@
         "PR79 at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a proves exact all-21-channel positive completion, a coupling-scaled global input envelope with strict positive rare margin, the actual frozen-Gaussian next-input residual and sharp twelve-coordinate fermion-radius transfer. The GOOD norm, actual residual coefficient estimates, complete coarse composition, physical normalization and trajectory membership remain independent requirements. No C15 completion follows.",
         "PR87 at ca4c1a29a649893923487212a70d5de458fe7ffa certifies, in the original spinor basis on the full thermal 12^4 lattice, that the proposed canonical conditional-mean row norm is strictly above 7 sqrt(3)/12, with a stated nearby complex domain. This rules out that uniform contraction hypothesis; it does not rule out C15. An invariant norm would require its complete locality, analytic-background, source-shift and physical-normalization proof.",
         "Issue91 at 51eed26cea31f52bb42cce5756032b9149c377b2 proves a complete compact-history fermion reference and charged forest, centered and fine-linear coefficient-energy components, exact defect membership tests, and the accumulated Gaussian flat-holonomy estimate with a complete terminal source comparison. Every actual generated coefficient envelope, source radius, curved composition and physical critical trajectory remains an explicit next-input test. The actual fixed-group positive-cut scalar precision is now proved on its separately reviewed flat-terminal domain; the complete curved and generated-output application remains open. No C15 credit is inferred.",
-        "PR167 at 3c92ebe98b97760e2f42b88dafa5c57f697938cb, Issue 146, proves the full 68-coefficient local Ward map has rank 65 and exact coefficient/activity bounds, while retaining all three null directions and the complete remainder/transport/current comparisons. Its covariant degree-six finite-probe counterexample prevents identifying the finite extraction with a bulk jet. Next: bound the complete actual transported action-density Ward defect and remainder in the same next-step norm, including original sources, every g factor and the actual depth-specific cover comparison; then prove all remaining one-step hypotheses. No route status or score changes."
+        "PR167 at 3c92ebe98b97760e2f42b88dafa5c57f697938cb, Issue 146, proves the full 68-coefficient local Ward map has rank 65 and exact coefficient/activity bounds, while retaining all three null directions and the complete remainder/transport/current comparisons. Its covariant degree-six finite-probe counterexample prevents identifying the finite extraction with a bulk jet. Next: bound the complete actual transported action-density Ward defect and remainder in the same next-step norm, including original sources, every g factor and the actual depth-specific cover comparison; then prove all remaining one-step hypotheses. No route status or score changes.",
+        "PR167 continuation at a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb, Issue 146: explicit full first-step remainder Ward supplier in the declared analytic chart about the identity coarse configuration, with the exact radius/support loss and both local momentum readouts; separate direct W5 coefficient-value kernel contact prices at radii one/two. All bodies and sources remain. These finite majorants do not prove total physical defect smallness. Next: combine the actual normalized induced Ward law and all reference/source contacts with this remainder supplier, preserving actual support and ordered gauge jets, and prove every next-step input bound. No C15 credit."
       ],
       "current_gap": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
       "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
@@ -14090,6 +14471,61 @@
           "source": "3c92ebe98b97760e2f42b88dafa5c57f697938cb:n1/research/cliff40_20261126/14/ward_period/ward_period_conditioning.md",
           "sections": "full declared proof, finite certificate, or separately attributed review",
           "scope": "Issue 148 / Cliff40-14: exact outward interval certificate for the unchanged complete period 48 Ward reference on the whole original mass cap, with rational root/slope margins and complete source/density intake. The separately reviewed imported PR81 fixed-period compact limit supplies an original Wilson root for sufficiently small fixed positive coupling; no numerical coupling threshold or growing-period theorem is supplied. The common bare fine gap and signed normalization remain separate imported statements. Direct use of the reference root in the unchanged small mass chart fails. Generated-history admission, chart transport, coupling/wavefunction endpoint control and the coupled trajectory remain open; no C16 completion or additional credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/CONTINUE.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/README.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/alignment_certificate.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay.log",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_replay_result.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_review_receipt.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_scope_review.md",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/review/coarse_alignment_source_check.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/source_registry.json",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
+        },
+        {
+          "source": "a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb:n1/research/cliff40_20261126/14/coarse_alignment/verify_coarse_alignment.py",
+          "sections": "Full declared proof, exact finite certificate, or separately attributed frozen review",
+          "scope": "Issue 148 / Cliff40-14 continuation. On the actual centered October 144-to-48-to-16 soft-kernel history, independent flat fine/intermediate connections with identical thermal holonomy give eight full-spinor zero modes of the second lifted matrix for every -1/2592 <= m < 0; the mass-zero endpoint follows directly. All aliases, three colors, sources, kernel scalars, and inverse-free Pfaffian minors remain. Both flat fields belong to the actual positive gauge-kernel support. This excludes an all-compact positive two-step lifted-gap supplier, not the physical polynomial integral. A coherent flat baseline has joint Hermitian gap 643/21600; original and intermediate adjoint-link errors at most 1/2232 supply gap 1/72 for both successive lifted matrices, complete source bounds, and positive normalized joint Pfaffian. The whole complement is retained but unpaid. PR166 already enlarges the one-step free mass chart; PR157 explicitly assumes paths in the same original field; PR156 supplies earlier general perturbation methods. No generated interacting admission, tuned coupled trajectory, criterion change, or additional completion credit."
         }
       ],
       "dependencies": [
@@ -14098,7 +14534,8 @@
         "C15"
       ],
       "input_notes": [
-        "PR167 at 3c92ebe98b97760e2f42b88dafa5c57f697938cb, Issue 148, gives period 48 reference uniqueness, slope above 9/20 and admitted actual slope above 2/5 with complete normalized source/density budgets and a conditional coupling derivative. The original sufficiently-small-fixed-positive-coupling root uses the separately reviewed PR81 analytic limit. The reference root lies outside the unchanged conservative mass chart; the all-compact bare lifted gap 1/2592 concerns a different identified operator. Next: provide the full physical re-centred or enlarged mass dictionary/compensation, actual generated-history intake and coupling/wavefunction endpoint estimates on one common calendar. No C16 closure or score changes."
+        "PR167 at 3c92ebe98b97760e2f42b88dafa5c57f697938cb, Issue 148, gives period 48 reference uniqueness, slope above 9/20 and admitted actual slope above 2/5 with complete normalized source/density budgets and a conditional coupling derivative. The original sufficiently-small-fixed-positive-coupling root uses the separately reviewed PR81 analytic limit. The reference root lies outside the unchanged conservative mass chart; the all-compact bare lifted gap 1/2592 concerns a different identified operator. Next: provide the full physical re-centred or enlarged mass dictionary/compensation, actual generated-history intake and coupling/wavefunction endpoint estimates on one common calendar. No C16 closure or score changes.",
+        "PR167 continuation at a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb, Issue 148: the actual independent soft coarse-link history has a full two-step lifted zero for each negative mass in the original cap even on flat pairs; an explicit aligned open domain supplies gap 1/72 at link radius 1/2232. The earlier unchanged-small-free-chart mismatch is historical: PR166 enlarges that one-step chart. Next: control the full source-weighted complement of the alignment domain and generated interacting history under the same physical conditional law, then the coupled mass/coupling trajectory. Curvature bounds alone cannot distinguish the new witness. No C16 or B08 credit."
       ],
       "current_gap": "The coefficient six supplies a perturbative guide. It does not establish the interacting renormalization trajectory.",
       "next_action": "Solve the coupled relevant and marginal parameter recursion with fixed physical renormalization conditions, explicit remainder bounds, and a nontrivial interacting scale.",
