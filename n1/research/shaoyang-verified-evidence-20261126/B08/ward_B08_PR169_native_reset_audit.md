@@ -51,3 +51,14 @@ The positive mass slope \(z_{-,k}L_k>0\) in the present hypotheses does not impl
  z_{-,k}L_k\,r_{\mathrm{cap},k+1}\ \ge\ 2(\rho_k+\sigma_k).
 \]
 This is a separate invariant, not a consequence of multiplication by \(L_k\ge3\). The reviewed W6 head does not carry the cited N14/ROUTE premises as companion files at the relative locations invoked; pin the matching text and verify its imported S2/H4 contracts before applying the assembly step. This observation is about the exact PR snapshot, not an assertion that the notes do not exist elsewhere.
+
+### Recovered exact prerequisites and the incoming/outgoing interface
+
+The missing relative links can be made reproducible without copying or guessing their versions. The [historical N14](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cfdabc5d342474f46eaf425c24367afaa7c2d2e3/n1/research/october_recovery_20261125/14_coupled_shooting.md#L154-L178), blob e8eda6f729a8b0ac8f3c9a746864160d9a82f76c, and [ROUTE Proposition P](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cfdabc5d342474f46eaf425c24367afaa7c2d2e3/n1/research/october_recovery_20261125/ROUTE.md), blob afa5de471f474bf3beb66b2f3694ff5f44965bc6, were independently recovered and verified.
+
+- Correct W6's opening description of H4: the **input** \(Q\) has \(\mathrm{Surface}_{k+1}(Q,X)\), and the **output** \(T\) has \(\mathrm{Surface}_{k}(T,X)\). The actual H4 also requests all compact windows, Lives at both levels, and a Relays witness. S2 separately needs H3, the initial exact-coordinate surface; continuity and restriction rules S-i/S-ii are not obtained from the W6 scalar fit.
+- Make the effective meaning of W6 I4 explicit. Trial acceptance/continuity plus two fitted scalar residuals is not a coefficientwise equality with the physical push. Relays requires original exact body remainder/shape matching and soul/source matching, or a directly verified equivalent statement. Do not treat W5 class membership as this equality.
+- ROUTE P gives a positive **first push body** and a normalized body-one soul only under its signed orientation/reality, accretivity, small Gaussian correction, incoming positivity and nonzero-kernel hypotheses. It does not certify the final fully integrated signed quantity or an entire trajectory.
+- Keep the bare coupling units identical: the N14 convention \(\beta=g^{-2}\) and \(s=3/(4\pi^2)\) cannot be compared directly against \(\beta_W=4/g^2\). Under a conversion multiply the full coupling part, including \(\alpha,s,\delta,r_\beta\), bracket coordinates and target, by four. Mass terms are not rescaled by that conversion.
+
+This source readback makes the conditional theorem executable as a checklist, not an interacting supplier of H1–H4.
