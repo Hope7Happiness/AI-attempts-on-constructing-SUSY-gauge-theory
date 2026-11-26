@@ -234,9 +234,24 @@
   }
  },
  "part2_cubic": {
+  "fierz_E01_6": {
+   "max_OT": 4.0,
+   "OS_plus_OT": 0.0,
+   "OE_minus_OT": 0.0,
+   "OB_plus_OT": 0.0
+  },
   "constant_field_max_coefficient": 0.0,
   "linear_profile_max_coefficient": 1.0,
-  "linear_profile_monomials": 304
+  "linear_profile_nonzero_monomials_per_spin": [
+   21,
+   21,
+   21,
+   21
+  ],
+  "linear_profile_nonzero_monomials_total": 84,
+  "eta_degrees": [
+   1
+  ]
  },
  "runtime_seconds": 0.5
 }

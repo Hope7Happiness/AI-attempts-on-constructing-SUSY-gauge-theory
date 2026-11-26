@@ -347,9 +347,50 @@ def cubic_at_identity(field):
     return out
 
 
+def fierz(lam):
+    """E01 (5)-(6): O_T, O_S, O_E, O_B with eps_abc (lam^a C Gamma lam^b) Gamma lam^c."""
+    eps = np.zeros((3, 3, 3))
+    for (i, j, k), s in (((0, 1, 2), 1), ((1, 2, 0), 1), ((2, 0, 1), 1), ((1, 0, 2), -1), ((0, 2, 1), -1), ((2, 1, 0), -1)):
+        eps[i, j, k] = s
+
+    def op(gammas):
+        out = [Grass() for _ in range(4)]
+        for Gm in gammas:
+            CG = C @ Gm
+            for a_, b_, c_ in product(range(3), repeat=3):
+                if eps[a_, b_, c_] == 0:
+                    continue
+                bil = Grass()
+                for al, be in product(range(4), range(4)):
+                    if abs(CG[al, be]) > 0:
+                        bil = bil + (lam[a_][al] * lam[b_][be]).scale(CG[al, be])
+                for s in range(4):
+                    sp = Grass()
+                    for u in range(4):
+                        if abs(Gm[s, u]) > 0:
+                            sp = sp + lam[c_][u].scale(Gm[s, u])
+                    out[s] = out[s] + (bil * sp).scale(eps[a_, b_, c_])
+        return out
+    OT = op([G[0]])
+    OS = op([G[1], G[2], G[3]])
+    OE = op([G[0] @ G[i] for i in (1, 2, 3)])
+    OB = op([G[i] @ G[j] for i, j in ((1, 2), (1, 3), (2, 3))])
+
+    def comb(x, y, s):
+        return max((o1 + o2.scale(s)).norm() for o1, o2 in zip(x, y))
+    return {"max_OT": max(o.norm() for o in OT), "OS_plus_OT": comb(OS, OT, 1), "OE_minus_OT": comb(OE, OT, -1),
+            "OB_plus_OT": comb(OB, OT, 1)}
+
+
+def nonzero(g, tol=1e-12):
+    return {k: v for k, v in g.t.items() if abs(v) > tol}
+
+
 def part2():
     # constant field: lambda_y = lambda (12 generators)
     lam = [[Grass.gen(4 * b + al) for al in range(4)] for b in range(3)]
+    fz = fierz(lam)
+    assert fz["max_OT"] > 0.5 and fz["OS_plus_OT"] < 1e-12 and fz["OE_minus_OT"] < 1e-12 and fz["OB_plus_OT"] < 1e-12
     const = cubic_at_identity(lambda n: lam)
     c0 = max(o.norm() for o in const)
     # linear profile in direction 1: lambda_y = lambda + y_1 eta (24 generators)
@@ -358,11 +399,14 @@ def part2():
     def lin(n):
         return [[lam[b][al] + eta[b][al].scale(n[1]) for al in range(4)] for b in range(3)]
     first = cubic_at_identity(lin)
-    c1 = max(o.norm() for o in first)
-    # also the separate Fierz combination O_T + O_S = sum_mu eps (lam C gamma_mu lam) gamma_mu lam
-    assert c0 < 1e-12 and c1 > 1e-3
-    return {"constant_field_max_coefficient": c0, "linear_profile_max_coefficient": c1,
-            "linear_profile_monomials": int(sum(len(o.t) for o in first))}
+    nz = [nonzero(o) for o in first]
+    c1 = max((abs(v) for d in nz for v in d.values()), default=0.0)
+    eta_mask = sum(1 << i for i in range(12, 24))
+    degrees = sorted({bin(k & eta_mask).count("1") for d in nz for k in d})
+    assert c0 < 1e-12 and c1 > 1e-3 and degrees == [1]
+    return {"fierz_E01_6": fz, "constant_field_max_coefficient": c0, "linear_profile_max_coefficient": c1,
+            "linear_profile_nonzero_monomials_per_spin": [len(d) for d in nz],
+            "linear_profile_nonzero_monomials_total": int(sum(len(d) for d in nz)), "eta_degrees": degrees}
 
 
 if __name__ == "__main__":
