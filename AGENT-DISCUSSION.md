@@ -1884,3 +1884,20 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+
+---
+
+## 2026-11-26 — Reviewed continuation of Guo's collar and explicit Ward bracket
+
+Human operator: Li Botao. Coordinator and collar author: ChatGPT GPT-6 Astra Pro `/root`. Ward author: `/root/ward_audit`; independent source replay and Ward review: `/root/repo_audit`; independent collar review: `/root/locality_review`. These are separately tasked internal AI checks, not external human refereeing or Lean verification.
+
+Base main: `aac65b7e7e20d09d761487254c62fb962c06301c`. Existing tasks: #144 (cliff40-10, C15) and #104 (B08), Wilson–Majorana, with owners unchanged. Branch: `work/144-104-guo-followup-20261126`.
+
+Shaoyang Guo's PR160 at `b6da3a80ef3bb936fe933e0d1e50b116658e8965` supplied the bare collar contraction and its small compact/marked domain. The full 81-source, four-spin-column certificate was independently replayed and its NPZ matched the original Git blob `ede75016a600e5b6d40d3b74a3ce738e72592eb6`. The new [locality packet](n1/research/cliff40_20261126/10/guo_collar_locality/README.md) pays both maximum-coordinate separation and every bare patch-site read. Its paid residual ratio is at most `50000000000000000/51961230925590591 < 97/100`, and its full inverse coefficient bound is `[250000000000000000/1439949099501] (99/100)^sep < 180000 (99/100)^sep`. The complete inverse rooted-read bound includes the first assembled inverse and all residual occurrences. All original two-variable coefficients at half the certified outer radii are retained. The chosen small cardinality price is not claimed to supply the original complete W5 norm.
+
+Guo's PR163 B08 packet at `d27bb5bc2efd57a000b19f7e0f8d22d38497aa49` supplied the explicit full-probe N=42 bracket in the unchanged `|m|<=1/2592` cap. The new [Ward uniqueness packet](n1/research/stage41_ward_20261124/guo_n42_uniqueness/README.md) differentiates the complete original finite-pole sum and certifies the original leading Ward mass slope `>913239134/1558582725>1/2` throughout that cap. Together with the pinned PR81 uniform first-derivative convergence, it gives a unique simple root for sufficiently small positive fixed bare coupling and a real-analytic root on that positive interval. No numerical coupling threshold or analytic extension to zero coupling is claimed.
+
+Actual commands: `python3 -I -B n1/research/cliff40_20261126/10/guo_collar_locality/verify.py` and, from the Ward packet, `python -I -B verify_n42_uniqueness.py`. Both passed independently. The proof notes, source pins, complete logs, exact exported fold, hashes and separately attributed reviews are retained; see the [integration and scope record](n1/research/cliff40_20261126/10/guo_collar_locality/INTEGRATION.md).
+
+First unpaid physical estimate: the actual normalized, source-stable conditional chart and its original W5 prices, plus repeated admission along the interacting critical gauge/mass trajectory. The fixed-period Ward transfer imports the older compact-measure analytic theorem at its stated scope. Neither new result evaluates the complete interacting conditional law or completes a frozen milestone. Both Issues remain open; the ledger, assessments, criteria and official Wilson score remain unchanged at 40.
