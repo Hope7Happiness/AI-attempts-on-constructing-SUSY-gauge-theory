@@ -4,6 +4,7 @@ from hashlib import sha1, sha256
 import json
 from pathlib import Path
 
+from ym_endpoint_log_identity import parse_endpoint_log
 from ym_replay_receipt import CONTROLS
 from ym_replay_status_map import status_map
 
@@ -93,8 +94,20 @@ def extract(package, receipt=None, inventory=None):
         m = status_map(receipt, inventory)
         out["receipt"] = m
         if m["final_replay"] == "bound_structural_match_only":
+            root = receipt.resolve().parent
             for n, stage in out["endpoints"].items():
-                stage.update(state="bound_structural_match", log_sha256=m["gates"][f"comparator_{n}"]["logs_sha256"][stage["expected_log"]])
+                chal, sol, theorem, _ = ENDPOINTS[n]
+                log = read_relative(root, stage["expected_log"])
+                digest = m["gates"][f"comparator_{n}"]["logs_sha256"][stage["expected_log"]]
+                if sha256(log).hexdigest() != digest:
+                    raise ValueError("endpoint log changed after receipt verification")
+                try:
+                    identity = parse_endpoint_log(log.decode("utf-8"), chal, sol, theorem,
+                        allowed_axioms=REQUIRED_AXIOMS,
+                        other_theorems={d[2] for k, d in ENDPOINTS.items() if k != n})
+                except ValueError as exc:
+                    raise ValueError(f"{stage['expected_log']}: {exc}") from exc
+                stage.update(state="bound_structural_match", log_sha256=digest, transcript_identity=identity)
             for stage in out["controls"].values():
                 stage.update(state="bound_structural_match", log_sha256=m["gates"]["controls"]["logs_sha256"][stage["expected_log"]])
             out["state"] = "bound_structural_match_only"

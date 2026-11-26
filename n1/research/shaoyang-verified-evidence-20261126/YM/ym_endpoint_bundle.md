@@ -7,6 +7,7 @@ Read-only support for the pure YM reproduction associated with [issue #112](http
 | File | Role |
 |---|---|
 | `ym_exact_endpoint_manifest.py` | Fixed-path extractor for pinned runner, three substantive endpoint config/source triples, and four control inputs. Verifies each actual Git blob and returns portable relative paths plus SHA-256. |
+| `ym_endpoint_log_identity.py`, `test_ym_endpoint_log_identity.py` | Independent Comparator transcript identity gate; no inference of axioms from export roots. |
 | `ym_replay_status_map.py` | Separates standalone integrity, dated build progress, unbound receipts, and independently hash-bound final candidates. |
 | `ym_replay_receipt.py` | Structural gate for a clean source build, 43 review logs, 13 named axiom reports, four controls and all three Comparator endpoint logs. |
 | `ym_replay_audit.md` | Source/run-directory handoff and stage checklist. |
@@ -21,7 +22,7 @@ Committee package: [immutable checkout](https://github.com/yang-mills-group/YM/t
 Python 3.9+ and standard library, from this directory:
 
 ```sh
-python3 -m unittest -v test_ym_exact_endpoint_manifest.py test_ym_replay_status_map.py test_ym_replay_receipt.py
+python3 -m unittest -v test_ym_endpoint_log_identity.py test_ym_exact_endpoint_manifest.py test_ym_replay_status_map.py test_ym_replay_receipt.py
 # Set PKG to the immutable checkout's submissions/openai-20261028 directory.
 # Source map is intentionally non-passing (exit 2).
 python3 ym_exact_endpoint_manifest.py "$PKG" > endpoint-source-map.json
