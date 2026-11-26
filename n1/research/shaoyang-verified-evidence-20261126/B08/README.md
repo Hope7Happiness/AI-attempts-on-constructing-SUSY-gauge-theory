@@ -41,3 +41,7 @@ Consequently, if a future supplier validates finite-g normalized errors of ≤1/
 ## Independent adjudication (2026-11-26)
 
 The independent replay matched the archived outward intervals. The [pinned original PR81 §1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43e9be571916c970549ea327bff3f362dd98b2b1/n1/research/wilson_compact_ward_root/README.md) supplies convergence of all six scaled channels for fixed periods as the bare coupling decreases to zero, uniformly on the compact real mass interval. With N=42 fixed, strict opposite endpoints and the denominator floor therefore imply an interacting original-Ward zero for every sufficiently small positive bare coupling, with no explicit positive threshold. This is fixed bare coupling, not fixed renormalized output, uniqueness or a uniform trajectory. B08 remains at tier E2 and does not add to official acceptance.
+
+## Noncentral flats and the central Haar chart
+
+The [rooted central Haar density](ward_rooted_haar_density.md) fixes the determinant and a finite injective radius. The [explicit noncentral flat](ward_noncentral_complement.md) obstructs a blanket exponential complement bound even outside all sixteen central charts; the result includes a positive Haar region and a separate normal quadratic bound. See the [independent audit](ward_noncentral_independent_audit.md). No bound on the whole signed complement or fixed-output trajectory is claimed.
