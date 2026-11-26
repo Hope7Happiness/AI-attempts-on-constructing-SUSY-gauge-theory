@@ -98,7 +98,7 @@ $\hat b_i$ is the sum of two-gluino minors (from $-R+\gamma(F)W\lambda$) and $g^
 3. If $J=[-\mu^0-r',-\mu^0+r']$ and $\sup_J|\hat\mu-\mu^0|\le r<r'$, then 1 holds and $|m_*+\mu^0|\le r$; if also $\sup_J|\partial_m\hat\mu|\le\theta<1$, then 2 holds with $\kappa=1-\theta$.
 4. For a second probe datum with functional $\mathfrak m'$ and critical $m'_*\in J$, under 2: $|m_*-m'_*|\le\sup_J|\mathfrak m-\mathfrak m'|/\kappa$.
 
-*Proof.* $\mathfrak m=P/\hat\delta$ is real analytic on $J$. 1: intermediate value theorem, with $\mathfrak m(m_\pm)=\pm r'+(\hat\mu-\mu^0)$ in case 3. 2: mean value theorem. 4: $|\mathfrak m(m'_*)|=|\mathfrak m(m'_*)-\mathfrak m'(m'_*)|$ and 2. $\square$
+*Proof.* $\mathfrak m=P/\hat\delta$ is real analytic on $J$ (reality of $s_i,\tau_i,c_i,b_i$: Cliff40 13 §1.1, PR #158, through $B=C\gamma_5$; the same involution is $J$ of W1 R.1–R.4, PR #129). 1: intermediate value theorem, with $\mathfrak m(m_\pm)=\pm r'+(\hat\mu-\mu^0)$ in case 3. 2: mean value theorem. 4: $|\mathfrak m(m'_*)|=|\mathfrak m(m'_*)-\mathfrak m'(m'_*)|$ and 2. $\square$
 
 ## 5. Position relative to the proved mass windows
 
@@ -137,6 +137,8 @@ So $J_N$ consists of negative bare masses. The statements proved only for $0\le 
 | H6 | E03, E05 and the nonnegative-mass low-band bounds extended to $J_N$ | B09, E07 on the critical trajectory | open; $J_N$ is outside their proved scope by (5.2) |
 
 Not chosen: bare $m=0$ or a free pole (excluded by the task; by W2 the odd sector vanishes there); the connected adjoint-pion amplitude (one Wick pairing weighted by the Pfaffian, not a complete source minor, no absolute integrability at kernel strata shown); the kink of $\partial_m\log Z_N$ (source-free, no relation to the current identity without an infinite-volume first-order theorem; its exact convexity structure is in [mass_convexity.md](mass_convexity.md)); the single amplitude $c_1=0$ (does not involve the current; replay value $c_1/c_2$ is listed as a cross-check).
+
+**Variant RC′ (fixed terminal coupling).** Condition RC fixes the bare coupling $g_N^2=K_0/\log N$. The route W-Oct and Cliff40 13 (PR #158, (15)–(23)) impose instead a fixed terminal coupling $\beta_0(\beta,m)=\bar\beta$ and $\mathfrak m_N=0$ on that graph; the two prescriptions give different bare couplings in general (review of PR #158, O1). For RC the fixed-bare slope H3 is the required quantity; for RC′ the slope along $\beta_0=\bar\beta$ (PR #158 (15)–(18)) replaces H3, and the existence of $(\beta_0,\mu_0)$ as interacting coordinates (C15/C16; W6 Proposition 4.1, PR #169) is an additional hypothesis.
 
 ## 7. Finite replay
 
