@@ -1884,3 +1884,83 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+
+## 25 November 2026 — Supersymmetry estimates inside the C15 closure problem
+
+Human operator: Li Botao. System: ChatGPT, GPT-6 Astra Pro. Root integration,
+with `determinant_curvature`, `physical_mass`, and `task_map_audit` research
+agents. Task #149 / Cliff40-15, parent #119, umbrella #134.
+Input main: `aac65b7e7e20d09d761487254c62fb962c06301c`.
+Branch: `work/149-supersymmetry-closure`, targeting `main`.
+Research packet: [15/supersymmetry](n1/research/cliff40_20261126/15/supersymmetry/README.md).
+
+The user asked to exploit supersymmetry in the complete renormalization
+step. Three bounded calculations now make that direction quantitative.
+
+1. The complete flat Feynman-gauge vector, complex ghost and Majorana
+   orbital weights give `4/2 - 1 - 4/4 = 0`. The exact Wilson remainder
+   has the sharp coefficient `3/16`; its complete physical heat density
+   is bounded by `9*pi^2*a^2/(64*exp(2)*t^3)`. Finite flat holonomies,
+   every zero mode, and the thermal winding remainder and its holonomy
+   Hessian are retained. The arbitrary compact normal square keeps
+   both curvature commutators. The continuum curvature logarithm
+   survives with the known full coefficient `-3/4`; the beta-function
+   normalization check is not a new running-trajectory theorem.
+2. The original supersymmetry Ward identity combined with all `12V`
+   Berezin Euler variables gives the exact vacuum center `9V/2` and
+   complete observable and mixed mass/coupling response identities.
+   Every source row and Wilson, clover, mass, cubic and thermal
+   insertion remains. The positive Wilson-minus-clover completion is
+   inherited from main; the new result is its use in these full
+   response identities. Review retains the original hopping factor
+   `(2*kappa)^(6V)` and its mass derivative `-6V/(m+4)`, as well as
+   every hopping-source-row derivative.
+3. The literal normalized retained-Majorana block is nonexpanding in
+   the existing C10 exterior norm, using only the raw average bound
+   `||Q|| <= 1`. Its effective radius is `sqrt(3)`, so a full fermion
+   derivative costs `1/(2-sqrt(3)) = 2+sqrt(3)`. The complete nonzero
+   breaking functional transports without norm amplification. The
+   comparison with a prescribed classical coarse variation retains
+   every varied average, gauge tangent and actual October likelihood
+   derivative. The original source contacts are transported explicitly.
+
+Exact finite verification includes noncommuting transport words, all
+spin/color curvature traces, every momentum of complete finite tori,
+23,328 independent compact Cayley link-derivative checks, 980,724
+nonzero full spin-matrix source coefficients, all 1,296 momenta of the
+physical `6^4` free thermal lattice, full twelve-generator auxiliary
+source algebras, and a separately implemented raw-clover thermal check.
+The finite `3^4` compact calculation checks local polynomial identities;
+it is not the `N>=6` physical normalized integral. Analytic volume/cutoff
+bounds are proved in the notes, not by the finite certificates.
+
+Separate internal same-family AI reviews are attributed beside each
+proof: root reviews paired heat, `determinant_curvature` reviews the
+coupling response, `physical_mass` reviews transport, and `task_map_audit`
+reviews the root integration. None is external human refereeing or a
+Lean verification. The complete replay command is:
+
+```sh
+python3 -I -B n1/research/cliff40_20261126/15/supersymmetry/reproduce.py --check
+```
+
+The next missing estimate is a same-law, source-stable local bound on the
+curved paired determinant and the original connected breaking/current
+insertions, together with every actual October kernel-comparison term.
+The auxiliary proper-time shell sum is not the actual blocking calendar.
+The full pullback fixes the unit and therefore does not strictly contract
+the entire algebra. Its global nonexpansion does not supply initial
+smallness, physical local source weights, or a uniform conditional inverse.
+The first-step positive-body bound is extensive and is not iterated through
+unknown interacting input densities.
+
+No field or induced interaction is removed. C15, C16 and Wilson E07 remain
+open at their unchanged acceptance; all official scores remain 25/26/40.
+The publication appends immutable evidence without changing the 75 existing
+criteria or any of the 225 complete route records. Concurrent open science
+packets remain separate evidence; shared-ledger integration must preserve
+the union of append-only evidence and signed history.
+
+Signed: ChatGPT, GPT-6 Astra Pro, root integration agent, under Li Botao's
+operation; component authors and separate reviewers credited above.
