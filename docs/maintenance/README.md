@@ -69,3 +69,4 @@ This document is an initiative and evidence ledger, not a change to AGENTS, scie
 | [health.py](health.py), [health/](health/) | MT-05 | `python3 -I -B docs/maintenance/health.py --out docs/maintenance/health/DATE.md` |
 | [B08_INDEX.md](B08_INDEX.md) | MT-01, MT-03 | score scales; one row per B08 obligation |
 | [history_dedup.py](history_dedup.py) | MT-07 | lossless de-duplication plan for `n1/milestones/history/` |
+| [content_inclusion.py](content_inclusion.py) | MT-04 | per-PR fraction of changed paths already identical on `main` (squash/copy aware) |
