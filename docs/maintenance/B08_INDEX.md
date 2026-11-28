@@ -38,7 +38,7 @@ The three numbers measure different things and are not added: 40.42 counts compl
 | A3 | — | `n1/research/october_recovery_20261125/ROUTE.md` §1 | #124 `4ef53f8`, #129 `97bcb62` | Claude-authored; non-Claude review missing |
 | B1 | B08.2.1 input | `n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md` | #173 `6f35f9b` | cross-family confirmed, cited inputs included ([2026-11-28](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/173#issuecomment-7240733146)); wording corrections |
 | B2 | — | C01 on `main`; #166 inverse-free repair; #167 coherent gap | #166, #167 `4554ba9` | cross-family confirmed |
-| B3 | — | `n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md` | #173 `6f35f9b`; #167 | cross-family confirmed conditionally (review O5) |
+| B3 | — | `n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md` | #173 `6f35f9b`; #167; #179 `57476c8` (O5 lemma) | cross-family confirmed conditionally on O5; O5 lemma (Claude) awaits non-Claude review |
 | C1–C3 | B08.4, B08.5 | — | — | open |
 | C4 | B08.3 | #158 response formulas; #173 (25) | #158, #173 | uniform, not small |
 | D1 | B08.2.2.2 | `P/b08_physical_conditioning_20261128/` | #166 `a539cdb` | reduction correct, scope not met |
@@ -59,5 +59,6 @@ The three numbers measure different things and are not added: 40.42 counts compl
 | #169 | `6cc8ede` | 9 | W6 coupled reset, two-parameter shooting | conditional |
 | #173 | `6f35f9b` | 45 | first-step domain, Ward mass tail, one-sided face | result 2 and its inputs cross-family confirmed; result 3 conditional on O5 |
 | #175 | `99be69e` | 3 | frontier overlay | non-canonical |
+| #179 | `57476c8` | 2 | per-family cover lemma for #173 result 3 (O5), stacked on #173 | awaiting non-Claude review |
 
 Live PR, stack and branch data: [health.py](health.py) and its dated output in [health/](health/).
