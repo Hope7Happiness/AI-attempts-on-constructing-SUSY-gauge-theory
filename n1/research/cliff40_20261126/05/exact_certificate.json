@@ -1,0 +1,60 @@
+{
+  "task": "cliff40-05",
+  "issue": 139,
+  "route": "wilson_majorana",
+  "milestone": "C16",
+  "status": "PASS",
+  "floating_point_used": false,
+  "proof_file": {
+    "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
+    "git_blob": "bf967531108c78bb35428232354e550fd4fb97a4",
+    "sha256": "574f0893797b723f232d203733aeda91ceb98700e158fbc68e2af18bee5342e8"
+  },
+  "verifier_file": {
+    "path": "n1/research/cliff40_20261126/05/verify_covariant_reference.py",
+    "git_blob": "6949877788025043c2d54f856dd8d06ee1b24902",
+    "sha256": "1f036e9a0ac606a09a0ce4025546c8fecaa1127c0593f1ce0055361307c771e4"
+  },
+  "theorem_2_1_strip_margins": {
+    "region_A_bracket_perturbation": "630821/2293760",
+    "region_A_operator_norm_cap": "24579/65536",
+    "region_B_covariance_perturbation": "541196159/4026530880",
+    "region_B_operator_norm_cap": "4026530880/1472069281",
+    "global_strip_norm_bound": 3
+  },
+  "resolvent_and_extraction_checks": {
+    "kinetic_resolvent_matrix_checks": 15,
+    "flat_massless_gw_matrix_checks": 5,
+    "extraction_bijection_and_rg_checks": 75,
+    "theorem_4_1_real_contraction_numerator": "3888/5"
+  },
+  "shortest_path_inversion_vectors_checked": 6561,
+  "curved_torus_192x192_and_negative_controls": {
+    "matrix_dimension": 192,
+    "matrix_entries_checked_per_identity": 36864,
+    "gauge_covariance_entries_verified": 36864,
+    "majorana_skew_entries_verified": 36864,
+    "quaternionic_reality_entries_verified": 36864,
+    "seam_shift_entries_verified": 36864,
+    "nc1_lexicographic_skew_violations": 8064,
+    "nc2_flat_substitution_gauge_violations": 4032,
+    "nc3_flat_gw_defect_nonzero_entries": 0,
+    "nc3_curved_gw_defect_nonzero_entries": 1152,
+    "nc3_curved_wilson_axial_defect_nonzero_entries": 11680
+  },
+  "task_03_next_step_admission_reserves": {
+    "3": {
+      "gamma_ref_lower_bound": "100/286443",
+      "signed_mu_window_lower_bound": "25/36664704"
+    },
+    "5": {
+      "gamma_ref_lower_bound": "4/159135",
+      "signed_mu_window_lower_bound": "1/20369280"
+    },
+    "9": {
+      "gamma_ref_lower_bound": "10/7733961",
+      "signed_mu_window_lower_bound": "5/1979894016"
+    }
+  },
+  "scope_note": "Exact rational and symbolic algebraic verification of finite matrix identities, negative controls, and rational analytic margins. Analytic volume- and depth-uniform statements rely on the written proofs in covariant_dirac_reference.md."
+}
