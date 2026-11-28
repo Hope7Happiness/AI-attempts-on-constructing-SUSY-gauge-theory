@@ -29,3 +29,11 @@ Append a timestamped entry for each actual operation; proposals and completed ac
 | Fix recursive map history growth | Scoring owner approval and evidence-preserving migration |
 
 For reference: #125 remains CLOSED at 2026-11-26T16:13:46Z; no new cleanup authorization observed. Do not infer deletion permission from this log.
+
+## 2026-11-28 — health view, B08 index and history de-duplication plan (PR, not direct main)
+
+- Observed 2026-11-28T14:15Z; parent main 1393f147044ca7e3357b55e805cbdd4beca172c6. Operator: lbotao399-stack; AI: Claude Code (Anthropic, claude-opus-5-5). Delivered as a pull request; no merge, close, retarget, deletion, score or ledger change.
+- Added `health.py` (MT-05): read-only GitHub API view of open PRs, stacks, ancestry against `main` and branches without an open PR; dated output in `health/2026-11-28.{md,json}`. Observed: 60 open PRs (43 on `main`), 53 idle more than 2 days, 3 with at least 500 changed files, 0 whose head is already in `main`; 88 branches, 27 without an open PR; 63 open issues. Four PRs (#40, #42, #44, #131) are stacked on bases already contained in `main`; retargeting them to `main` keeps their diff (proposal only; #40, #42, #44 belong to liukn-thp).
+- Added `B08_INDEX.md` (MT-01, MT-03): the four score scales side by side and one row per B08 obligation with authoritative proof, reviews and open objection, at PR #166 `a539cdb` and PR #175 `5263fc2`.
+- Added `history_dedup.py` (MT-07). On PR #166 `a539cdb`, `n1/milestones/history/`: 175 files, 32,895,442 bytes; 57 unique blobs, 9,551,041 bytes; 71.0% redundant; files at history nesting depth 1/2/3/4: 66/62/38/9. Round trip `plan` → `dedup` → `restore` → `verify` reproduced all 175 files byte for byte. Git already stores identical blobs once, so the saving is in checkout size, file count, review diffs and the growth of each further revision, not in pack size. Migration not applied: scoring owner decision.
+- Validation: `python3 -I -B docs/maintenance/health.py --out docs/maintenance/health/2026-11-28.md` (exit 0, 23 s); the dedup round trip above on a read-only clone.
