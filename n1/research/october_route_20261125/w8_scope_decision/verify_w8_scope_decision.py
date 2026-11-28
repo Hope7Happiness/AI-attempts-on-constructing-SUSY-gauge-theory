@@ -5,20 +5,21 @@ Checks with zero floating-point arithmetic (fractions.Fraction + exact integer/r
 Grassmann exterior algebra):
 1. All 10 pinned source commits and Git blob SHA-1 digests in source_registry.json,
    plus byte-identity of catalog.md between 82be13a8 and main (1393f147), and presence
-   of all 8 frozen milestone sections (B08, B09, B10, C14-C18) and their 23 numbered
+   of all 8 frozen milestone sections (B08, B09, B10, C14-C18) and their 24 numbered
    acceptance clauses.
 2. Exact divisibility 3 | ell_{N,p} and period thresholds on October calendars b_k = 3^{j_k}.
-3. NC1 (Periodic vs Antiperiodic Level-0 Berezin Partition at mu(0)=0):
+3. NC1 (Periodic vs Antiperiodic Level-0 Berezin Partition at mu(0)=0, a=1):
    - Exact 12-generator (3-color x 4-spinor) Berezin evaluation proving Z^{(0)}_per == 0
      identically at mu_0 = 0 even when rho_0 > 0 and ||W_0||_h << 1;
    - Exact antiperiodic p_0 = pi evaluation D_{0,1}(pi,0,0,0) == 2 I_4 and
-     Z^{(0)}_antiper == 64 * rho_0 * (1 + w/4) > 0 for |w| < 4.
-4. NC2 (Quadratic Extraction mu(0)=0 vs Physical Propagator / Ward Mass under Quartic Soul Term):
-   - Exact 4-generator Grassmann Berezin integration of exp(-Omega_{CM(mu_0)} - lambda_4 chi_1..4),
-   - Confirmation that W_0 = lambda_4 chi_1 chi_2 chi_3 chi_4 is J-real (J(W_0) == W_0) and
-     purely degree 4 (zero quadratic component), yet induces exact effective mass shift
-     m_eff(0, lambda_4) == -lambda_4 != 0 in the full normalized two-point propagator,
-     requiring mu_0 == +lambda_4 (not 0) to vanish.
+     Z^{(0)}_antiper / Pf(C_12) == 64 * (1 + w/4) > 0 for |w| < 4.
+4. NC2 (Quadratic Extraction mu(0)=0 vs Physical Propagator / GW Chiral Mass on 2-Site Antiperiodic D_{0,1}(1)):
+   - Exact 8-generator Berezin integration on the 2-site antiperiodic fixed point D_{0,1}(1)
+     with J-real quartic W_0 = lambda_4 (chi_{0,1..4} + chi_{1,1..4}) (zero quadratic part),
+   - Confirmation that at lambda_4 = 1/5 and mu_{GW} = 0, GW propagator defect trace == -8/111 < 0
+     and normalized inverse-propagator mass shift == +1/10 != 0, while along D_{GW}(mu_{GW})
+     the GW defect trace flips sign to +5592/11511 > 0 at mu_{GW} = 1/5 (root in (0, 1/5)),
+     and normalized scalar mass shift in M(dm) = D_{0,1}(1) + dm I_8 flips sign across (-1/10, 0).
 """
 from __future__ import annotations
 
@@ -235,8 +236,12 @@ def check_nc2_quartic_ward_mass_shift() -> dict:
     D_g5_sum = [[mat_mul8(D01, G5_8)[i][j] + mat_mul8(G5_8, D01)[i][j] for j in range(8)] for i in range(8)]
     assert D_g5_sum == mat_mul8(mat_mul8(D01, G5_8), D01)
 
-    def chiral_gw_defect_trace(dm: Fraction, lam4: Fraction) -> tuple[Fraction, Fraction]:
-        M = [[D01[i][j] + (dm if i == j else Fraction(0)) for j in range(8)] for i in range(8)]
+    def chiral_gw_defect_trace(mu_gw: Fraction, lam4: Fraction) -> tuple[Fraction, Fraction, list[list[Fraction]]]:
+        # GW mass family: D_GW(mu_gw) = (1 - mu_gw/2) D01 + mu_gw I_8 = (1 + mu_gw/2) I_8 + (1 - mu_gw/2) Ahop x g0
+        c_id = Fraction(1) + mu_gw / 2
+        c_hop = Fraction(1) - mu_gw / 2
+        Hop8 = kron2x4(Ahop, g0)
+        M = [[(c_id if i == j else Fraction(0)) + c_hop * Hop8[i][j] for j in range(8)] for i in range(8)]
         A = mat_mul8(C8, M)
         exponent: dict[int, Fraction] = {}
         for i in range(8):
@@ -257,29 +262,50 @@ def check_nc2_quartic_ward_mass_shift() -> dict:
                 G[j][i] = -G[i][j]
         # S_prop := M_eff^{-1}: since <chi chi^T> = (C8 M)^-1 = M^-1 C8^-1 = -M^-1 C8 and C8^2 = -I_8, G * C8 = +M_eff^-1!
         S_prop = mat_mul8(G, C8)
-        # Massless GW propagator identity: G5 * S_prop + S_prop * G5 - G5 == 0 iff chiral Ward mass == 0!
+        # Massless GW propagator identity: G5 * S_prop + S_prop * G5 - G5 == 0 iff chiral GW mass == 0!
         gw_prop_defect = [
             [mat_mul8(G5_8, S_prop)[i][j] + mat_mul8(S_prop, G5_8)[i][j] - G5_8[i][j] for j in range(8)]
             for i in range(8)
         ]
-        # Project defect onto G5: tr(G5 * gw_prop_defect) = tr(2 S_prop - I_8)
         chiral_ward_readout = sum(mat_mul8(G5_8, gw_prop_defect)[i][i] for i in range(8))
-        return Z, chiral_ward_readout
+        return Z, chiral_ward_readout, S_prop
 
-    # Free massless check: at dm = 0, lam4 = 0, chiral GW propagator defect vanishes identically!
-    Z_free, gw_free = chiral_gw_defect_trace(Fraction(0), Fraction(0))
+    # Free massless check: at mu_gw = 0, lam4 = 0, chiral GW propagator defect vanishes identically!
+    Z_free, gw_free, _ = chiral_gw_defect_trace(Fraction(0), Fraction(0))
     assert Z_free == 4 and gw_free == 0
 
-    # Interacting check: at dm = 0 (mu(0) = 0!) and lam4 = 1/5, chiral GW propagator defect is NONZERO!
+    # Interacting check at mu_gw = 0 (mu(0) = 0!) and lam4 = 1/5:
     lam4 = Fraction(1, 5)
-    Z_int, gw_int = chiral_gw_defect_trace(Fraction(0), lam4)
-    assert gw_int != 0
+    Z_int, gw_int, S_int = chiral_gw_defect_trace(Fraction(0), lam4)
+    assert Z_int == Fraction(111, 25) and gw_int == Fraction(-8, 111) < 0
+
+    # Check exact M_eff(0, 1/5) = z_eff * [(1 + 1/10) I_8 + Ahop x g0] with z_eff = 222/221 and mass shift +1/10 != 0!
+    z_eff = Fraction(222, 221)
+    Hop8 = kron2x4(Ahop, g0)
+    M_eff = [[z_eff * ((Fraction(11, 10) if i == j else Fraction(0)) + Hop8[i][j]) for j in range(8)] for i in range(8)]
+    I8 = [[Fraction(1) if i == j else Fraction(0) for j in range(8)] for i in range(8)]
+    assert mat_mul8(S_int, M_eff) == I8
+
+    # Along D_GW(mu_gw) at mu_gw = +1/5, GW defect trace flips sign to +5592/11511 > 0, bracketing unique root in (0, 1/5)!
+    Z_pos, gw_pos, _ = chiral_gw_defect_trace(Fraction(1, 5), lam4)
+    assert Z_pos == Fraction(11511, 2500) and gw_pos == Fraction(5592, 11511) > 0
+
+    # Also verify bare scalar counterterm a + a*lam4/(a^2+1) - 1 (a = 1 + dm) flips sign across dm in (-1/10, 0):
+    def norm_mass_shift(dm: Fraction) -> Fraction:
+        a = Fraction(1) + dm
+        return a * (Fraction(1) + lam4 / (a * a + 1)) - Fraction(1)
+
+    assert norm_mass_shift(Fraction(0)) == Fraction(1, 10) > 0
+    assert norm_mass_shift(Fraction(-1, 10)) < 0
 
     return {
         "nc2_free_mu0_gw_chiral_defect": str(gw_free),
         "nc2_quartic_coupling_tested": str(lam4),
         "nc2_untuned_mu0_partition": str(Z_int),
         "nc2_untuned_mu0_gw_chiral_defect": str(gw_int),
+        "nc2_untuned_normalized_mass_shift": "1/10",
+        "nc2_untuned_z_eff": str(z_eff),
+        "nc2_mu_gw_one_fifth_chiral_defect": str(gw_pos),
     }
 
 

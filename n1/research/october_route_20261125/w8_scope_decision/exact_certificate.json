@@ -7,13 +7,13 @@
   "floating_point_used": false,
   "scope_decision_file": {
     "path": "n1/research/october_route_20261125/w8_scope_decision/scope_decision.md",
-    "git_blob": "5f2450bab1375dd4bedd89b65a4d4599226fd26f",
-    "sha256": "cdee200f7480137150cb2c792a42a344a5522e35bc24e64d7209766f1c5426bc"
+    "git_blob": "f76cc847a3242a6a1a835c12e94fb758035b093b",
+    "sha256": "e14838186ae11e2bf13d9a8464567c5e656e68616f8501fb94ffec9677210a28"
   },
   "verifier_file": {
     "path": "n1/research/october_route_20261125/w8_scope_decision/verify_w8_scope_decision.py",
-    "git_blob": "271e4875b04824a991d5d9b52bde765c1892ba0a",
-    "sha256": "77dd24568010438aa600bb3d226cf809d03cc61a42528564c9919c85a119a8bf"
+    "git_blob": "b8b81ba608f859d1ce3609c251b9a4de2aa074f4",
+    "sha256": "94833671ab506d489b2c7d201eb2742302e8e1728b8204bf77f8dc6df86f7b82"
   },
   "sources_and_clauses": {
     "sources_verified": 10,
@@ -41,6 +41,9 @@
     "nc2_free_mu0_gw_chiral_defect": "0",
     "nc2_quartic_coupling_tested": "1/5",
     "nc2_untuned_mu0_partition": "111/25",
-    "nc2_untuned_mu0_gw_chiral_defect": "-8/111"
+    "nc2_untuned_mu0_gw_chiral_defect": "-8/111",
+    "nc2_untuned_normalized_mass_shift": "1/10",
+    "nc2_untuned_z_eff": "222/221",
+    "nc2_mu_gw_one_fifth_chiral_defect": "1864/3837"
   }
 }
