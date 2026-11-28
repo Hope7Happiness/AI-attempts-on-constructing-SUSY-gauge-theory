@@ -7,28 +7,36 @@
   "floating_point_used": false,
   "proof_file": {
     "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
-    "git_blob": "bf967531108c78bb35428232354e550fd4fb97a4",
-    "sha256": "574f0893797b723f232d203733aeda91ceb98700e158fbc68e2af18bee5342e8"
+    "git_blob": "1f554472f557302112423b73b9f096008ee018af",
+    "sha256": "834d5f6561e4f29983028e9807ccdfc4e395e20b7b875830e36c83972e3ce2cb"
   },
   "verifier_file": {
     "path": "n1/research/cliff40_20261126/05/verify_covariant_reference.py",
-    "git_blob": "6949877788025043c2d54f856dd8d06ee1b24902",
-    "sha256": "1f036e9a0ac606a09a0ce4025546c8fecaa1127c0593f1ce0055361307c771e4"
+    "git_blob": "c74b5fd1eb176b4842c6e7eddcf22dc63f28b204",
+    "sha256": "ba7a9669b0cedd663bacfda3fe0be638204b2dacb20009ae6bcad8876b492b83"
   },
-  "theorem_2_1_strip_margins": {
+  "fourier_sign_wilson_kernel_checks": 9,
+  "theorem_2_1_and_4_1_3_strip_margins": {
     "region_A_bracket_perturbation": "630821/2293760",
     "region_A_operator_norm_cap": "24579/65536",
     "region_B_covariance_perturbation": "541196159/4026530880",
     "region_B_operator_norm_cap": "4026530880/1472069281",
-    "global_strip_norm_bound": 3
+    "global_strip_norm_bound": 3,
+    "th413_massive_wilson_region_A_bracket": "5777943240487/22368132792320",
+    "th413_massive_wilson_region_B_cov_cap": "16826275125299024/205118914807828125",
+    "th413_massive_wilson_strip_norm_cap": "33/8"
   },
-  "resolvent_and_extraction_checks": {
+  "resolvent_extraction_and_nc4_checks": {
     "kinetic_resolvent_matrix_checks": 15,
     "flat_massless_gw_matrix_checks": 5,
     "extraction_bijection_and_rg_checks": 75,
+    "nc4_single_step_S9_vs_composed_S3_sq_nonzero_entries": 4,
     "theorem_4_1_real_contraction_numerator": "3888/5"
   },
-  "shortest_path_inversion_vectors_checked": 6561,
+  "shortest_path_inversion_checks": {
+    "cauchy_schwarz_vectors_checked": 6561,
+    "exact_multiset_swap_diameter_vectors_checked": 81
+  },
   "curved_torus_192x192_and_negative_controls": {
     "matrix_dimension": 192,
     "matrix_entries_checked_per_identity": 36864,
@@ -56,5 +64,5 @@
       "signed_mu_window_lower_bound": "5/1979894016"
     }
   },
-  "scope_note": "Exact rational and symbolic algebraic verification of finite matrix identities, negative controls, and rational analytic margins. Analytic volume- and depth-uniform statements rely on the written proofs in covariant_dirac_reference.md."
+  "scope_note": "Exact rational and symbolic algebraic verification of finite matrix identities, Fourier conventions, four negative controls (NC1-NC4), and rational analytic margins. Analytic volume- and depth-uniform statements rely on the written proofs in covariant_dirac_reference.md."
 }

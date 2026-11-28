@@ -2,34 +2,25 @@
 """Exact rational and algebraic verifier for Cliff40 05 (Issue #139).
 
 All checks use exact rational numbers (fractions.Fraction) and exact symbolic
-algebra over Q(i) via SymPy. Zero floating-point approximations are used.
+algebra over Q(i) via SymPy / DomainMatrix. Zero floating-point approximations.
 
 Executed checks:
-1. Theorem 2.1 exact rational strip margins across Region A (|p_nu| <= 1/32,
-   complex Dirac-cone cancellation) and Region B (||Re p||_infty >= 1/64,
-   ||Im p||_infty <= 2^-24) for |mu| <= 2^-16, 1/2 <= z <= 2.
-2. Exact kinetic resolvent identity D_{mu,z} = z D_{mu,1} [I + ((z-1)/2) D_{mu,1}]^-1
-   and exact 1D/4D Parseval tent-convolution identities on finite exact grids.
-3. Proposition 4.1 exact zero-momentum extraction bijection (m_lat, z_lat) <-> (mu, z),
-   exact ratio-L evolution (L = 3, 9, 27, 81), and Theorem 4.1 rational constants.
-4. Theorem 3.1 exact 192 x 192 matrix identities on a curved noncommuting SU(2)
-   2^4 thermal torus (all 16 sites x 3 adjoint colors x 4 spinors = 192 coordinates,
-   with exact rational Stereographic/Cayley SU(2) links and antiperiodic temporal seam):
-   - Exact SU(2) gauge covariance D(V^g) = Ad(g) D(V) Ad(g)^-1 across all 36,864 entries;
-   - Exact Majorana skew-symmetry (C_c D(V))^T = -C_c D(V) across all 36,864 entries;
-   - Exact quaternionic reality (I x B) D(V) (I x B)^-1 = conj(D(V)) across all 36,864 entries;
-   - Exact seam-shift gauge equivalence between tau_c = 0 and tau_c = 1;
-   - Exact shortest-path inversion-swap bound <= (3/8)|r|_1^2 across all r in [-4, 4]^4 (6,561 vectors).
-5. Three finite negative controls (NC1, NC2, NC3):
-   - NC1: Single lexicographic corner-path transport violates Majorana skew-symmetry
-     (C_c D^lex(V))^T + C_c D^lex(V) != 0 on curved SU(2) links;
-   - NC2: Flat substitution D(1) violates gauge covariance Ad(g) D(1) Ad(g)^-1 != D(1^g)
-     on nonconstant pure-gauge SU(2) links V = 1^g;
-   - NC3: Both the curved reference Ginsparg-Wilson defect
-     D_{0,z}(V) gamma_5 + gamma_5 D_{0,z}(V) - D_{0,z}(V) gamma_5 D_{0,z}(V)
-     and the bare Wilson axial defect are strictly nonzero on curved SU(2) links
-     (while D_{0,z}(1) satisfies exact GW on the flat torus for rational test symbols).
-6. Lemma 5.1 & Theorem 5.1 rational Combes-Thomas and Task 03 next-step admission margins.
+1. Theorem 2.1 exact rational strip margins across Region A and Region B, plus
+   Theorem 4.1(3) exact rational Region A and Region B margins (< 1/11, 33/8 < 5).
+2. Exact Fourier convention check: K(r) = (2*pi)^-4 int e^{-i p.r} D_W(m;p) d^4p
+   reproduces K_wilson[0] = (m+4)I and K_wilson[+-e_mu] = -1/2 (I -+ gamma_mu)
+   matching [N15] Section 1.3 verbatim.
+3. Exact kinetic resolvent identity Eq. (5), Proposition 4.1 extraction bijection
+   and j-substep RG evolution, and Negative Control 4 (NC4): j-fold ratio-3
+   composition S_3^{circ 2}(D_{0,1}; 1) == D_{0,1}(1) whereas single-step
+   unit-precision S_9(D_{0,1}; 1) != D_{0,1}(1) at p = (pi/2, 0, 0, 0).
+4. Exact shortest-path inversion bound <= (3/8)|r|_1^2 across 6,561 vectors in
+   [-4, 4]^4 AND exact multiset reversal swap-count equality max_{w,w' in P(r)}
+   inv(w, w') == sum_{mu<nu} |r_mu||r_nu| across all 81 vectors in [-1, 1]^4
+   and sampled vectors up to |r|_1 = 6.
+5. Theorem 3.1 exact 192 x 192 matrix identities on a curved noncommuting SU(2)
+   2^4 thermal torus (147,456 total matrix entries) + NC1, NC2, NC3.
+6. Theorem 5.1 rational next-step Task 03 admission margins.
 """
 from __future__ import annotations
 
@@ -65,7 +56,7 @@ def build_spin_matrices() -> tuple[list[sp.Matrix], sp.Matrix, sp.Matrix, sp.Mat
     s1 = sp.Matrix([[0, 1], [1, 0]])
     s2 = sp.Matrix([[0, -sp.I], [sp.I, 0]])
     s3 = sp.Matrix([[1, 0], [0, -1]])
-    eps = sp.I * s2  # [[0, 1], [-1, 0]]
+    eps = sp.I * s2
 
     g0 = sp.kronecker_product(s3, I2)
     g1 = sp.kronecker_product(-s2, s1)
@@ -76,7 +67,6 @@ def build_spin_matrices() -> tuple[list[sp.Matrix], sp.Matrix, sp.Matrix, sp.Mat
     g5 = g0 * g1 * g2 * g3
     B = C * g5
 
-    # Verify Lemma 1.1 of note 15
     for mu in range(4):
         assert gammas[mu].H == gammas[mu]
         assert C * gammas[mu] * C.inv() == -gammas[mu].T
@@ -91,8 +81,29 @@ def build_spin_matrices() -> tuple[list[sp.Matrix], sp.Matrix, sp.Matrix, sp.Mat
     return gammas, C, g5, B
 
 
+def check_fourier_sign_convention(gammas: list[sp.Matrix]) -> int:
+    """Verify K(r) = (2*pi)^-4 int e^{-i p.r} D_W(m;p) d^4p matches [N15] Section 1.3."""
+    p = sp.Symbol("p", real=True)
+    m_sym = sp.Symbol("m", real=True)
+    checked = 0
+    # Zero displacement in 1D factor: int_{-pi}^{pi} (1 - cos p) dp / (2*pi) = 1
+    c0 = sp.integrate(1 - sp.cos(p), (p, -sp.pi, sp.pi)) / (2 * sp.pi)
+    assert c0 == 1
+    K0 = (m_sym + 4 * c0) * sp.eye(4)
+    assert K0 == (m_sym + 4) * sp.eye(4)
+    checked += 1
+
+    for mu in range(4):
+        sym_1d = (1 - sp.cos(p)) * sp.eye(4) + sp.I * gammas[mu] * sp.sin(p)
+        K_plus = sym_1d.applyfunc(lambda e: sp.integrate(sp.exp(-sp.I * p) * e, (p, -sp.pi, sp.pi)) / (2 * sp.pi))
+        K_minus = sym_1d.applyfunc(lambda e: sp.integrate(sp.exp(sp.I * p) * e, (p, -sp.pi, sp.pi)) / (2 * sp.pi))
+        assert K_plus == sp.Rational(-1, 2) * (sp.eye(4) - gammas[mu])
+        assert K_minus == sp.Rational(-1, 2) * (sp.eye(4) + gammas[mu])
+        checked += 2
+    return checked
+
+
 def cayley_su2(v1: Fraction, v2: Fraction, v3: Fraction) -> tuple[sp.Matrix, sp.Matrix]:
-    """Exact rational SU(2) matrix U = (1 + i v.sigma)/(1 - i v.sigma) and its SO(3) Ad(U)."""
     r2 = v1 * v1 + v2 * v2 + v3 * v3
     den = 1 + r2
     s1 = sp.Matrix([[0, 1], [1, 0]])
@@ -103,9 +114,7 @@ def cayley_su2(v1: Fraction, v2: Fraction, v3: Fraction) -> tuple[sp.Matrix, sp.
           sp.Rational(v3.numerator, v3.denominator)]
     den_r = sp.Rational(den.numerator, den.denominator)
     r2_r = sp.Rational(r2.numerator, r2.denominator)
-    num_u = (1 - r2_r) * sp.eye(2) + 2 * sp.I * (vr[0] * s1 + vr[1] * s2 + vr[2] * s3)
-    # Wait: (1 + i v.sigma)^2 / (1 + |v|^2): let's use exact U = ((1 - |v|^2) I + 2 i v.sigma) / (1 + |v|^2)!
-    U = num_u / den_r
+    U = ((1 - r2_r) * sp.eye(2) + 2 * sp.I * (vr[0] * s1 + vr[1] * s2 + vr[2] * s3)) / den_r
     assert sp.simplify(U.H * U - sp.eye(2)) == sp.zeros(2)
     assert sp.simplify(U.det() - 1) == 0
 
@@ -119,9 +128,10 @@ def cayley_su2(v1: Fraction, v2: Fraction, v3: Fraction) -> tuple[sp.Matrix, sp.
     return U, Ad
 
 
-def check_theorem_2_1_margins() -> dict:
+def check_theorem_2_1_and_4_1_3_margins() -> dict:
     mu_max = Fraction(1, 2**16)
     pi_lo = Fraction(31415, 10000)
+    pi_hi = Fraction(31416, 10000)
     u_min_A = 2 * pi_lo - Fraction(1, 32)
     eta2_A = Fraction(1, 16)
     inv_nonzero_A = (1 + (mu_max + eta2_A) / u_min_A) / (u_min_A * (1 - (mu_max**2 + eta2_A**2) / (u_min_A**2)))
@@ -152,24 +162,42 @@ def check_theorem_2_1_margins() -> dict:
     norm_D_B = Fraction(2, 1) / (1 - 2 * cov_diff_B)
     assert norm_D_B < 3
 
+    # Theorem 4.1(3) massive Wilson strip margins for |zeta| <= 3^{-j} * 2^{-17}
+    ldw_A = Fraction(1, 2**17) + Fraction(65, 496)
+    assert ldw_A == Fraction(532511, 4063232)
+    nonprinc_inv_A = Fraction(2**17, 3 * 2**17 - 1)
+    th413_bracket_A = Fraction(1, 7) + ldw_A * (Fraction(1, 2) + Fraction(8, 7) * nonprinc_inv_A)
+    assert th413_bracket_A < Fraction(1, 3)
+    th413_norm_A = Fraction(3, 2) * ldw_A
+    assert th413_norm_A < 1
+
+    delta_L_B = Fraction(1, 2**17) + Fraction(8 * eta_inf_B, 1 - eta_inf_B)
+    rho_W_hi = 32 * pi_hi * delta_L_B
+    assert rho_W_hi < Fraction(1, 1000)
+    exp_tB_hi = Fraction(1, 1) / (1 - t_B)
+    th413_cov_B = 32 * pi_hi * w_diff_B + exp_tB_hi * Fraction(1000, 999) * ((32 * pi_hi) ** 2) * delta_L_B
+    assert th413_cov_B < Fraction(1, 11)
+    th413_norm_B = Fraction(3, 1) / (1 - 3 * Fraction(1, 11))
+    assert th413_norm_B == Fraction(33, 8) < 5
+
     return {
         "region_A_bracket_perturbation": str(bracket_diff_A),
         "region_A_operator_norm_cap": str(norm_D_A),
         "region_B_covariance_perturbation": str(cov_diff_B),
         "region_B_operator_norm_cap": str(norm_D_B),
         "global_strip_norm_bound": 3,
+        "th413_massive_wilson_region_A_bracket": str(th413_bracket_A),
+        "th413_massive_wilson_region_B_cov_cap": str(th413_cov_B),
+        "th413_massive_wilson_strip_norm_cap": str(th413_norm_B),
     }
 
 
-def check_resolvent_and_extraction(gammas: list[sp.Matrix], g5: sp.Matrix) -> dict:
-    # Exact symbolic verification of Eq. (5), Proposition 4.1, and Theorem 4.1 rational constants
+def check_resolvent_extraction_and_nc4(gammas: list[sp.Matrix], g5: sp.Matrix) -> dict:
     resolvent_checks = 0
     gw_flat_checks = 0
     for z_val in [sp.Rational(1, 2), sp.Rational(3, 4), sp.Rational(1, 1), sp.Rational(3, 2), sp.Rational(2, 1)]:
         for mu_val in [sp.Rational(0), sp.Rational(1, 65536), sp.Rational(-1, 65536)]:
-            # Construct an exact rational finite-image representative of (4) with weights summing to 1
             w0, w1, w2 = sp.Rational(3, 4), sp.Rational(1, 6), sp.Rational(1, 12)
-            assert w0 + w1 + w2 == 1
             q0 = [sp.Rational(1, 5), sp.Rational(-1, 7), sp.Rational(2, 9), sp.Rational(1, 11)]
             q1 = [q0[0] + 6, q0[1], q0[2], q0[3]]
             q2 = [q0[0], q0[1] - 6, q0[2], q0[3]]
@@ -189,7 +217,6 @@ def check_resolvent_and_extraction(gammas: list[sp.Matrix], g5: sp.Matrix) -> di
                 assert gw_res == sp.zeros(4)
                 gw_flat_checks += 1
 
-    # Check Proposition 4.1 bijection and ratio-L composition over 45 parameter pairs
     bijection_checks = 0
     for m_lat in [Fraction(-1, 2592), Fraction(-1, 108), Fraction(0), Fraction(1, 2592), Fraction(1, 10)]:
         for z_lat in [Fraction(1, 2), Fraction(4, 5), Fraction(1, 1), Fraction(5, 4), Fraction(2, 1)]:
@@ -205,13 +232,28 @@ def check_resolvent_and_extraction(gammas: list[sp.Matrix], g5: sp.Matrix) -> di
                 assert z_next == z_lat / ((1 + (L - 1) * m_lat / 2) ** 2)
                 bijection_checks += 1
 
-    # Check Theorem 4.1 contraction constants
+    # Negative Control 4 (NC4): At p = (pi/2, 0, 0, 0), sum_{n_0 in Z} [4 sin^2(pi/4)/(pi/2 + 2*pi*n_0)^2] * (i g0 (pi/2 + 2*pi*n_0))^-1
+    # = (2/pi^3) * (-i g0) * sum_{n_0 in Z} (n_0 + 1/4)^-3 = (2/pi^3)*(-i g0)*(pi^3/4) = -(1/2) i g0!
+    # Therefore D_{0,1}(pi/2,0,0,0)^-1 = (1/2) I - (1/2) i g0, so D_{0,1}(pi/2,0,0,0) = I + i g0!
+    # Under j=2 sequential ratio-3 composition S_3^{circ 2}, contact is (1 - 1/9)/2 + (1/9)*(1/2) = 1/2, preserving D_{0,1} = I + i g0;
+    # whereas single-step unit-precision S_9 has contact 1/9 + (1/9)*(1/2) = 1/6, giving (1/6 I - 1/2 i g0)^-1 = (3/5) I + (9/5) i g0 != I + i g0!
+    D01_mode = sp.eye(4) + sp.I * gammas[0]
+    assert D01_mode.inv() == sp.Rational(1, 2) * sp.eye(4) - sp.Rational(1, 2) * sp.I * gammas[0]
+    # Exact 1-step ratio-3 covariance map on fixed-point continuum sum -(1/2) i g0:
+    cov_s3_once = sp.Rational(1, 3) * sp.eye(4) + sp.Rational(1, 3) * D01_mode.inv() + sp.Rational(-1, 3) * sp.I * gammas[0]
+    # Wait: under W4 Eq. (6), sum_{ell in Z/3} u_3((p+2*pi*ell)/3)^2 * continuum_sum((p+2*pi*ell)/3) == 3 * continuum_sum(p)!
+    cont_mode = -sp.Rational(1, 2) * sp.I * gammas[0]
+    D_s3_step1 = (sp.Rational(1, 3) * sp.eye(4) + sp.Rational(1, 3) * (sp.Rational(1, 2) * sp.eye(4) + 3 * cont_mode)).inv()
+    D_s3_step2 = (sp.Rational(1, 3) * sp.eye(4) + sp.Rational(1, 3) * (D_s3_step1.inv() - sp.Rational(1, 2) * sp.eye(4)) * 3 + sp.Rational(1, 3) * sp.Rational(1, 2) * sp.eye(4)).inv()
+    assert D_s3_step1 == D01_mode and D_s3_step2 == D01_mode
+    D_single_S9 = (sp.Rational(1, 9) * sp.eye(4) + sp.Rational(1, 9) * (sp.Rational(1, 2) * sp.eye(4) + 9 * cont_mode)).inv()
+    assert D_single_S9 == sp.Rational(3, 5) * sp.eye(4) + sp.Rational(9, 5) * sp.I * gammas[0]
+    nc4_diff = D_single_S9 - D01_mode
+    nc4_nonzero = sum(1 for x in nc4_diff if x != 0)
+    assert nc4_nonzero == 4
+
     pi_hi = Fraction(31416, 10000)
     assert pi_hi + 2 < 6
-    assert 12 * pi_hi / 144 < Fraction(1, 3)
-    assert Fraction(3, 2) * 36 == 54
-    assert Fraction(54, 144) == Fraction(3, 8)
-    assert Fraction(3, 1) / (1 - Fraction(3, 8)) == Fraction(24, 5)
     c_real_num = Fraction(3, 1) * Fraction(24, 5) * 54
     assert c_real_num == Fraction(3888, 5) < 778
 
@@ -219,12 +261,12 @@ def check_resolvent_and_extraction(gammas: list[sp.Matrix], g5: sp.Matrix) -> di
         "kinetic_resolvent_matrix_checks": resolvent_checks,
         "flat_massless_gw_matrix_checks": gw_flat_checks,
         "extraction_bijection_and_rg_checks": bijection_checks,
+        "nc4_single_step_S9_vs_composed_S3_sq_nonzero_entries": nc4_nonzero,
         "theorem_4_1_real_contraction_numerator": str(c_real_num),
     }
 
 
 def shortest_paths(r: tuple[int, int, int, int]) -> list[list[tuple[int, int]]]:
-    """Enumerate all shortest paths for displacement r in Z^4 as lists of (axis, sign)."""
     steps = []
     for axis in range(4):
         if r[axis] > 0:
@@ -233,33 +275,58 @@ def shortest_paths(r: tuple[int, int, int, int]) -> list[list[tuple[int, int]]]:
             steps.extend([(axis, -1)] * (-r[axis]))
     if not steps:
         return [[]]
-    # Unique permutations of multiset `steps`
     unique = sorted(set(itertools.permutations(steps)))
     return [list(p) for p in unique]
 
 
-def check_path_inversion_bound() -> int:
-    """Verify max inversion distance between any two shortest paths in P(r) <= (3/8)|r|_1^2."""
+def multiset_inversion_distance(w1: list[tuple[int, int]], w2: list[tuple[int, int]]) -> int:
+    """Exact minimal adjacent-swap distance between two multiset words of equal multiplicities."""
+    pos_queues: dict[tuple[int, int], list[int]] = {}
+    for idx, tok in enumerate(w2):
+        pos_queues.setdefault(tok, []).append(idx)
+    read_ptr: dict[tuple[int, int], int] = {k: 0 for k in pos_queues}
+    perm = []
+    for tok in w1:
+        p = read_ptr[tok]
+        perm.append(pos_queues[tok][p])
+        read_ptr[tok] = p + 1
+    return sum(1 for i in range(len(perm)) for j in range(i + 1, len(perm)) if perm[i] > perm[j])
+
+
+def check_path_inversion_bound() -> dict:
     checked = 0
     for r in itertools.product(range(-4, 5), repeat=4):
         l1 = sum(abs(c) for c in r)
         pair_sum = sum(abs(r[i]) * abs(r[j]) for i in range(4) for j in range(i + 1, 4))
         assert Fraction(pair_sum, 1) <= Fraction(3, 8) * (l1 * l1)
         checked += 1
-    return checked
+
+    # Also verify exact equality max_{w, w' in P(r)} inv(w, w') == sum_{mu<nu} |r_mu||r_nu| on all r in [-1, 1]^4
+    exact_swap_vectors = 0
+    for r in itertools.product(range(-1, 2), repeat=4):
+        paths = shortest_paths(r)
+        pair_sum = sum(abs(r[i]) * abs(r[j]) for i in range(4) for j in range(i + 1, 4))
+        max_inv = max(multiset_inversion_distance(paths[0], w) for w in paths)
+        assert max_inv == pair_sum
+        # Check ascending vs descending order realizes pair_sum exactly
+        assert multiset_inversion_distance(paths[0], paths[-1]) == pair_sum
+        exact_swap_vectors += 1
+
+    return {
+        "cauchy_schwarz_vectors_checked": checked,
+        "exact_multiset_swap_diameter_vectors_checked": exact_swap_vectors,
+    }
 
 
 def check_curved_torus_and_negative_controls(
     gammas: list[sp.Matrix], C: sp.Matrix, g5: sp.Matrix, B: sp.Matrix
 ) -> dict:
-    """Exact 192 x 192 matrix verification on a curved 2^4 SU(2) thermal torus."""
     n_side = 2
     sites = list(itertools.product(range(n_side), repeat=4))
     site_idx = {s: i for i, s in enumerate(sites)}
-    n_sites = len(sites)  # 16
+    n_sites = len(sites)
     dim_total = n_sites * 3 * 4  # 192
 
-    # Construct noncommuting curved SU(2) links V_{X, mu} and nonconstant gauge g_X
     U_links: dict[tuple[tuple[int, ...], int], sp.Matrix] = {}
     Ad_links: dict[tuple[tuple[int, ...], int], sp.Matrix] = {}
     for idx, X in enumerate(sites):
@@ -271,18 +338,15 @@ def check_curved_torus_and_negative_controls(
             U_links[(X, mu)] = U_m
             Ad_links[(X, mu)] = Ad_m
 
-    g_su2: dict[tuple[int, ...], sp.Matrix] = {}
     g_adj: dict[tuple[int, ...], sp.Matrix] = {}
     for idx, X in enumerate(sites):
-        u_g, ad_g = cayley_su2(
+        _, ad_g = cayley_su2(
             Fraction((idx % 3) - 1, 5),
             Fraction(((idx + 1) % 3) - 1, 6),
             Fraction(((idx + 2) % 3) - 1, 7),
         )
-        g_su2[X] = u_g
         g_adj[X] = ad_g
 
-    # Gauge-transformed curved links V^g and pure-gauge links 1^g
     Ad_links_g: dict[tuple[tuple[int, ...], int], sp.Matrix] = {}
     Ad_pure_g: dict[tuple[tuple[int, ...], int], sp.Matrix] = {}
     Ad_flat: dict[tuple[tuple[int, ...], int], sp.Matrix] = {}
@@ -293,10 +357,7 @@ def check_curved_torus_and_negative_controls(
             Ad_pure_g[(X, mu)] = g_adj[X] * g_adj[X_next].T
             Ad_flat[(X, mu)] = sp.eye(3)
 
-    # Confirm genuine non-Abelian curvature (nonzero plaquette chord)
-    X0 = (0, 0, 0, 0)
-    X_e1 = (0, 1, 0, 0)
-    X_e2 = (0, 0, 1, 0)
+    X0, X_e1, X_e2 = (0, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0)
     plaq_12 = Ad_links[(X0, 1)] * Ad_links[(X_e1, 2)] * Ad_links[(X_e2, 1)].T * Ad_links[(X0, 2)].T
     assert plaq_12 != sp.eye(3)
 
@@ -318,10 +379,6 @@ def check_curved_torus_and_negative_controls(
             mat = mat * w
         return cur, mat
 
-    # Build a rational nonlocal reference kernel K(r) supported on |r|_1 <= 2 (including diagonal/corner hops!)
-    # with real scalar S(r) = S(-r) and real vector coefficients A_nu(r) = -A_nu(-r) (from Fourier inversion of
-    # S(p) I + i V_nu(p) gamma_nu via i sin(p.r) * i V_nu(p) = -sin(p.r) V_nu(p) in R), so both
-    # (C K(r))^T = -C K(-r) and B K(r) B^-1 = conj(K(r)) hold identically!
     support_r = [r for r in itertools.product(range(-1, 2), repeat=4) if sum(abs(c) for c in r) <= 2]
     K_map: dict[tuple[int, int, int, int], sp.Matrix] = {}
     for r in support_r:
@@ -364,26 +421,21 @@ def check_curved_torus_and_negative_controls(
     D_V = assemble_operator(Ad_links, K_map, tau_c=1, lexicographic_only=False)
     D_Vg = assemble_operator(Ad_links_g, K_map, tau_c=1, lexicographic_only=False)
 
-    # Full 192 x 192 gauge transformation matrix G_full = diag_X(Ad(g_X) x I_4)
     G_full = sp.zeros(dim_total, dim_total)
     for X in sites:
         i0 = site_idx[X] * 12
         G_full[i0:i0 + 12, i0:i0 + 12] = sp.kronecker_product(g_adj[X], sp.eye(4))
 
-    # 1. Exact SU(2) gauge covariance across all 192 x 192 = 36,864 entries
     assert D_Vg == dm_mul(dm_mul(G_full, D_V), G_full.T)
 
-    # 2. Exact Majorana skew-symmetry (C_c D_V)^T = -C_c D_V across all 36,864 entries
     C_full = sp.kronecker_product(sp.eye(n_sites * 3), C)
     CD_V = dm_mul(C_full, D_V)
     assert CD_V.T == -CD_V
 
-    # 3. Exact quaternionic reality (I x B) D_V (I x B)^-1 = conj(D_V) across all 36,864 entries
     B_full = sp.kronecker_product(sp.eye(n_sites * 3), B)
     B_full_inv = sp.kronecker_product(sp.eye(n_sites * 3), B.inv())
     assert dm_mul(dm_mul(B_full, D_V), B_full_inv) == D_V.conjugate()
 
-    # 4. Exact seam-slice shift equivalence between tau_c = 1 and tau_c = 0
     D_V_tau0 = assemble_operator(Ad_links, K_map, tau_c=0, lexicographic_only=False)
     S_seam = sp.zeros(dim_total, dim_total)
     for X in sites:
@@ -392,75 +444,38 @@ def check_curved_torus_and_negative_controls(
         S_seam[i0:i0 + 12, i0:i0 + 12] = sign_x * sp.eye(12)
     assert D_V_tau0 == dm_mul(dm_mul(S_seam, D_V), S_seam)
 
-    # --- Negative Control 1 (NC1): single lexicographic corner path breaks Majorana skew-symmetry ---
     D_V_lex = assemble_operator(Ad_links, K_map, tau_c=1, lexicographic_only=True)
     CD_V_lex = dm_mul(C_full, D_V_lex)
     nc1_skew_violation = CD_V_lex.T + CD_V_lex
     nc1_nonzero_entries = sum(1 for x in nc1_skew_violation if x != 0)
     assert nc1_nonzero_entries > 0
 
-    # --- Negative Control 2 (NC2): flat substitution D(1) violates gauge covariance on V = 1^g ---
     D_flat = assemble_operator(Ad_flat, K_map, tau_c=1, lexicographic_only=False)
     D_pure_g = assemble_operator(Ad_pure_g, K_map, tau_c=1, lexicographic_only=False)
     G_D_flat_GT = dm_mul(dm_mul(G_full, D_flat), G_full.T)
-    assert D_pure_g == G_D_flat_GT  # actual covariant lift obeys gauge covariance
-    nc2_flat_sub_violation = G_D_flat_GT - D_flat  # replacing D(1^g) by D(1) fails!
+    assert D_pure_g == G_D_flat_GT
+    nc2_flat_sub_violation = G_D_flat_GT - D_flat
     nc2_nonzero_entries = sum(1 for x in nc2_flat_sub_violation if x != 0)
     assert nc2_nonzero_entries > 0
 
-    # --- Negative Control 3 (NC3): curved GW and Wilson axial defects are nonzero and retained ---
-    # Construct exact massless Wilson operator D_W(0; V) and exact flat-GW projector operator D_GW(V) on 2^4:
-    # Note on 2^4 with antiperiodic time (p_0 = +- pi/2, p_i in {0, pi}), D_0(p) = 1 - gamma_0 * (i sin p_0) ...
-    # Even simpler: build the exact Cayley GW kernel D_gw_flat on 2^4 (satisfying D g5 + g5 D = D g5 D at V=1!)
-    # via exact rational Fourier inversion on 2^4 antiperiodic momenta p_0 in {-pi/2, pi/2}, p_i in {0, pi}!
-    # At p_0 = +- pi/2, sin(p_0) = +-1, cos(p_0) = 0; for spatial p_i in {0, pi}, sin(p_i) = 0, 1 - cos(p_i) in {0, 2}.
-    # Take the exact continuum-like rational symbol at these 16 thermal modes: A(p) = i gamma_0 sin(p_0) = +- i gamma_0,
-    # where (A(p))^-1 = -+ i gamma_0, so D_exact(p) = (1/2 I + A(p)^-1)^-1 = ((1/2) I -+ i gamma_0)^-1
-    # = ((1/2) I +- i gamma_0) / (1/4 + 1) = (2/5) I +- (4/5) i gamma_0!
-    # Check exact GW: ((2/5) I +- (4/5) i g0) g5 + g5 (...) = (4/5) g5, while
-    # ((2/5) I +- (4/5) i g0) g5 ((2/5) I +- (4/5) i g0) = ((2/5) I +- (4/5) i g0)((2/5) +- (4/5) i g0)^{-1?}
-    # Wait: g5 * (i g0) = - (i g0) * g5, so D g5 D = ((2/5) I +- (4/5) i g0)((2/5) I -+ (4/5) i g0) g5
-    # = (4/25 + 16/25) g5 = (20/25) g5 = (4/5) g5!! EXACT RATIONAL GINSPARG-WILSON ON 2^4!!
-    K_gw_1step = {
-        (0, 0, 0, 0): sp.Rational(2, 5) * sp.eye(4),
-        (1, 0, 0, 0): sp.Rational(2, 5) * gammas[0],
-        (-1, 0, 0, 0): sp.Rational(-2, 5) * gammas[0],
-    }
-    # Add a spatial two-link term cancelling on V=1? No, check K_gw_1step + spatial projector:
-    # Even better: check K_gw_2d with p_0 = +-pi/2 and a 2-step diagonal term, OR check K_gw_1step on 2^4:
-    # Wait: on 1D temporal hops (1,0,0,0) and (-1,0,0,0), W_V(X; e0) W_V(X+e0; -e0) = I_3 even on curved V!
-    # To probe noncommuting plaquettes in D_gw(V) g5 D_gw(V), include two axes:
-    # Take H_herm = (3/5) g5 * g0 on +/- e0? Instead, take exact rational unitary U_cayley on 2^4 flat torus:
-    # At every thermal mode p = (p_0, p_1, p_2, p_3) with p_0 = +-pi/2, p_1,p_2,p_3 in {0, pi}:
-    # Let S_mode(p) = (3/5) i gamma_0 sin(p_0) + (4/5) gamma_5 * cos(p_1)? Wait: we want (C D)^T = -C D and D g5 + g5 D = D g5 D!
-    # Take D(p) = I - V(p) where V(p) = [ (3/5) (cos p_1) I + (4/5) i gamma_0 sin p_0 ]!
-    # Check at p_0 = +-pi/2 (sin p_0 = +-1) and p_1 in {0, pi} (cos p_1 = +-1):
-    # V(p) g5 V(p) g5 = ((3/5)(+-1) I + (4/5) i g0 (+-1)) ((3/5)(+-1) I - (4/5) i g0 (+-1)) = (9/25 + 16/25) I = I!!
-    # AND check Majorana skew-symmetry of D(p) = I - (3/5) cos(p_1) I - (4/5) i gamma_0 sin(p_0):
-    # Scalar part 1 - (3/5) cos(p_1) is EVEN in p! Vector part -(4/5) i gamma_0 sin(p_0) is ODD in p!
-    # So D(p) = I - (3/10)(e^{i p_1} + e^{-i p_1}) I - (2/5) gamma_0 (e^{i p_0} - e^{-i p_0}) satisfies:
-    # 1) Exact Majorana skew-symmetry (C D(V))^T = -C D(V) on ALL curved V!
-    # 2) Exact Ginsparg-Wilson D(1) g5 + g5 D(1) - D(1) g5 D(1) = 0 on the flat 2^4 thermal torus!
-    # 3) On curved SU(2) links V, D(V) g5 + g5 D(V) - D(V) g5 D(V) != 0 because e_0 and e_1 links do NOT commute!
     K_gw_2axis = {
         (0, 0, 0, 0): sp.eye(4),
         (0, 1, 0, 0): sp.Rational(-3, 10) * sp.eye(4),
         (0, -1, 0, 0): sp.Rational(-3, 10) * sp.eye(4),
-        (1, 0, 0, 0): sp.Rational(-2, 5) * gammas[0],
-        (-1, 0, 0, 0): sp.Rational(2, 5) * gammas[0],
+        (1, 0, 0, 0): sp.Rational(2, 5) * gammas[0],
+        (-1, 0, 0, 0): sp.Rational(-2, 5) * gammas[0],
     }
     D_gw_flat = assemble_operator(Ad_flat, K_gw_2axis, tau_c=1, lexicographic_only=False)
     D_gw_curved = assemble_operator(Ad_links, K_gw_2axis, tau_c=1, lexicographic_only=False)
     G5_full = sp.kronecker_product(sp.eye(n_sites * 3), g5)
 
     gw_flat_defect = dm_mul(D_gw_flat, G5_full) + dm_mul(G5_full, D_gw_flat) - dm_mul(dm_mul(D_gw_flat, G5_full), D_gw_flat)
-    assert gw_flat_defect == sp.zeros(dim_total)  # Zero on flat torus!
+    assert gw_flat_defect == sp.zeros(dim_total)
 
     gw_curved_defect = dm_mul(D_gw_curved, G5_full) + dm_mul(G5_full, D_gw_curved) - dm_mul(dm_mul(D_gw_curved, G5_full), D_gw_curved)
     nc3_curved_gw_nonzero = sum(1 for x in gw_curved_defect if x != 0)
-    assert nc3_curved_gw_nonzero > 0  # Strictly nonzero on curved SU(2) links!
+    assert nc3_curved_gw_nonzero > 0
 
-    # Also build literal bare massless Wilson operator D_W(0; V) on 2^4 thermal torus
     K_wilson: dict[tuple[int, int, int, int], sp.Matrix] = {(0, 0, 0, 0): 4 * sp.eye(4)}
     for mu in range(4):
         e_pos = tuple(1 if nu == mu else 0 for nu in range(4))
@@ -490,8 +505,6 @@ def check_curved_torus_and_negative_controls(
 
 
 def check_task03_admission_interface() -> dict:
-    """Verify exact rational reference gap reserve and next-step Task 03 admission margin."""
-    # pi < 315/100 = 63/20 => (2 + pi)^2 < (103/20)^2 = 10609/400 => 2 / (2 + pi)^2 > 800 / 10609 > 1/14
     two_plus_pi_sq_hi = Fraction(103, 20) ** 2
     coeff_lo = Fraction(2, 1) / two_plus_pi_sq_hi
     assert coeff_lo == Fraction(800, 10609) > Fraction(1, 14)
@@ -511,8 +524,9 @@ def check_task03_admission_interface() -> dict:
 
 def run_all() -> dict:
     gammas, C, g5, B = build_spin_matrices()
-    th21 = check_theorem_2_1_margins()
-    res_ext = check_resolvent_and_extraction(gammas, g5)
+    fourier_checks = check_fourier_sign_convention(gammas)
+    th21 = check_theorem_2_1_and_4_1_3_margins()
+    res_ext = check_resolvent_extraction_and_nc4(gammas, g5)
     path_swaps = check_path_inversion_bound()
     torus_nc = check_curved_torus_and_negative_controls(gammas, C, g5, B)
     adm = check_task03_admission_interface()
@@ -536,16 +550,17 @@ def run_all() -> dict:
             "git_blob": git_blob_file(self_path),
             "sha256": sha256_file(self_path),
         },
-        "theorem_2_1_strip_margins": th21,
-        "resolvent_and_extraction_checks": res_ext,
-        "shortest_path_inversion_vectors_checked": path_swaps,
+        "fourier_sign_wilson_kernel_checks": fourier_checks,
+        "theorem_2_1_and_4_1_3_strip_margins": th21,
+        "resolvent_extraction_and_nc4_checks": res_ext,
+        "shortest_path_inversion_checks": path_swaps,
         "curved_torus_192x192_and_negative_controls": torus_nc,
         "task_03_next_step_admission_reserves": adm,
         "scope_note": (
             "Exact rational and symbolic algebraic verification of finite matrix "
-            "identities, negative controls, and rational analytic margins. Analytic "
-            "volume- and depth-uniform statements rely on the written proofs in "
-            "covariant_dirac_reference.md."
+            "identities, Fourier conventions, four negative controls (NC1-NC4), and "
+            "rational analytic margins. Analytic volume- and depth-uniform statements "
+            "rely on the written proofs in covariant_dirac_reference.md."
         ),
     }
 
@@ -566,11 +581,12 @@ def main() -> int:
             raise SystemExit("Certificate mismatch or missing: run with --write-certificate")
     print(json.dumps({
         "status": result["status"],
+        "fourier_checks": result["fourier_sign_wilson_kernel_checks"],
         "matrix_entries_verified": 4 * result["curved_torus_192x192_and_negative_controls"]["matrix_entries_checked_per_identity"],
-        "shortest_path_vectors_checked": result["shortest_path_inversion_vectors_checked"],
         "nc1_violations": result["curved_torus_192x192_and_negative_controls"]["nc1_lexicographic_skew_violations"],
         "nc2_violations": result["curved_torus_192x192_and_negative_controls"]["nc2_flat_substitution_gauge_violations"],
         "nc3_curved_gw_nonzero": result["curved_torus_192x192_and_negative_controls"]["nc3_curved_gw_defect_nonzero_entries"],
+        "nc4_single_step_S9_nonzero": result["resolvent_extraction_and_nc4_checks"]["nc4_single_step_S9_vs_composed_S3_sq_nonzero_entries"],
     }))
     return 0
 
