@@ -10,7 +10,7 @@ from itertools import product
 import numpy as np
 import sympy as sp
 
-from symbolic_base import K, f
+from symbolic_base import K, amplitudes, c, f, p0, rotated_amplitudes, rotation
 
 
 def polynomial(x):
@@ -18,11 +18,22 @@ def polynomial(x):
 
 
 def check_defining_polynomial():
+    assert rotation * rotation.T == sp.eye(4) and rotation.det() == 1
+    assert rotation * p0 == sp.Matrix([0, 0, 0, sp.Rational(5, 2)])
+    assert rotation * amplitudes == rotated_amplitudes
     target = polynomial(f)
     assert sp.Poly(K.det(method="domain-ge")-target/409600, f).is_zero
     low, high = Fraction("1.23166"), Fraction("1.23167")
     assert polynomial(low) < 0 < polynomial(high)
     assert 400000000*low**2 - 504760000 > 0
+    max_links = (Fraction(256, 100), Fraction(3, 5),
+                 Fraction(76, 100), Fraction(192, 100))
+    for direction, limit in enumerate(max_links):
+        row = amplitudes[direction, :].subs({f:high, c:0})
+        assert row.dot(row) <= limit**2
+    assert sum(max_links) < 6
+    assert sum((abs(x) + y)**2 for x, y in zip(p0, max_links)) < 40
+    assert amplitudes[1, :].subs(c, 0).cross(amplitudes[2, :].subs(c, 0)) != sp.zeros(1, 3)
     # Reduction modulo the Gaussian prime with i=27 at p=73 gives
     # x^4-20 x²-26. Both quadratic-in-x² discriminant and constant
     # are nonsquares. Any factorization has either zero linear terms
@@ -30,7 +41,8 @@ def check_defining_polynomial():
     inv_lead = pow(100000000, -1, 73)
     assert (-252380000*inv_lead) % 73 == 53
     assert (152731961*inv_lead) % 73 == 47
-    assert 27**2 % 73 == 72
+    assert sp.isprime(73) and 27**2 % 73 == 72
+    assert (53**2 - 4*47) % 73 == 66
     assert pow(66, 36, 73) == pow(47, 36, 73) == 72
     print("Simple real root in (1.23166,1.23167), irreducible over Q(i).")
 
@@ -46,19 +58,13 @@ def turn_mod(q, p):
 
 
 def context(p, imaginary, root):
-    h = pow(2, -1, p)
-    params = np.array([
-        [turn_mod(Fraction(537,1300),p), turn_mod(Fraction(353,650),p), 2*root],
-        [0, turn_mod(Fraction(3,5),p), 0],
-        [turn_mod(Fraction(9,13),p),turn_mod(Fraction(-4,13),p),0],
-        [turn_mod(Fraction(-33,650),p),turn_mod(Fraction(-1341,2600),p),3*h*root],
-    ]) % p
-    f_alpha = np.array([[0,0,2],[0,0,0],[0,0,0],[0,0,3*h]]) % p
-    c_alpha = np.array([
-        [0,0,turn_mod(Fraction(-54,65),p)],[0,0,2],
-        [0,0,turn_mod(Fraction(15,26),p)],[0,0,turn_mod(Fraction(72,65),p)]
-    ]) % p
-    pauli = np.array([[[0,1],[1,0]],[[0,-imaginary],[imaginary,0]],[[1,0],[0,-1]]])
+    def modular(matrix):
+        return np.array([[turn_mod(value, p) for value in row] for row in matrix.tolist()])
+
+    params = modular(amplitudes.subs({f:root, c:0}))
+    f_alpha = modular(amplitudes.diff(f))
+    c_alpha = modular(amplitudes.diff(c))
+    pauli = np.array([[[0, 1], [1, 0]], [[0, -imaginary], [imaginary, 0]], [[1, 0], [0, -1]]])
     return params, f_alpha, c_alpha, pauli
 
 
@@ -188,11 +194,11 @@ def centered_powers(h, n):
 def check_nonzero_splitting():
     p, imaginary, root = 109, 33, 1
     Pair.modulus=p
-    assert imaginary**2 % p == p-1 and polynomial(root) % p == 0
+    assert sp.isprime(p) and imaginary**2 % p == p-1 and polynomial(root) % p == 0
     params, ff, cc, pauli = context(p,imaginary,root)
     id3=np.eye(3,dtype=np.int64)
     id6=Pair(np.eye(6,dtype=np.int64))
-    moments=(2,0,0,turn_mod(Fraction(3,2),p))
+    moments=tuple(turn_mod(momentum, p) for momentum in p0)
 
     def hs(q, v):
         return [Pair(qi*id3+imaginary*cross(vi),qi*id3-imaginary*cross(vi))
@@ -267,7 +273,7 @@ def check_other_momenta():
     count=len(candidates)
     for p, imaginary, root in [(109,33,1),(113,15,2),(193,81,48),(229,107,11),
                                (241,64,13),(277,60,73),(293,138,41)]:
-        assert imaginary**2 % p == p-1 and polynomial(root)%p==0
+        assert sp.isprime(p) and imaginary**2 % p == p-1 and polynomial(root)%p==0
         params, _, _, pauli=context(p,imaginary,root)
         gauge=weyl([imaginary*cross(a) for a in params],imaginary,pauli,p)
         id6=np.eye(6,dtype=np.int64)

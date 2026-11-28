@@ -5,7 +5,7 @@ For every sufficiently large even \(N\), there exist four constant fundamental \
  t_N=\tau_0(2\pi/N)^2+O(N^{-4}),\qquad \tau_0>0,\qquad
  \max_p\|I-U_p\|=O(N^{-2}).
 \]
-All fundamental plaquette traces are positive for sufficiently large \(N\). The plaquette action has a finite nonzero limit in the convention \(\sum_p(1-\operatorname{tr}U_p/2)\). The mass is of order \(g^2\) on the polynomial path \(g=2\pi/N\), and \(o(g^2)\) on \(g^2=K/\log N\). This is a pointwise result.
+The smallest singular value is of order \(N^{-4}\), and the negative sign persists under sufficiently small link and mass perturbations of that order. All fundamental plaquette traces are positive for sufficiently large \(N\). The plaquette action has a finite nonzero limit in the convention \(\sum_p(1-\operatorname{tr}U_p/2)\). The mass is of order \(g^2\) on the polynomial path \(g=2\pi/N\), and \(o(g^2)\) on \(g^2=K/\log N\). This is a pointwise result.
 
 ## Constant-link symbols
 
@@ -21,7 +21,11 @@ Write \(h=2\pi/N\), \(L_a x=a\times x\), and use \(U_\mu=\exp(ih\,a_\mu\cdot\sig
 \]
 Use the Hermitian Euclidean gamma matrices whose spatial upper off-diagonal blocks are \(\sigma_j\) and whose temporal block is \(-iI\). Thus \(\Gamma D(q)\) is Hermitian for \(\Gamma=\operatorname{diag}(I_6,-I_6)\), with \(\det\Gamma=1\).
 
-Even \(N\) gives no momentum fixed by \(q\mapsto-q\), because the time indices are half-integral. The charge form in Fourier coordinates couples only \(q,-q\). Relative to the identity the Fourier-basis determinant cancels, and the Pfaffian of that skew matrix with off-diagonal blocks gives the factor \(\det D(q)\) for each pair. This is the orientation from large positive mass. One negative determinant on exactly one pair therefore suffices.
+Take the charge matrix \(C=\gamma_1\gamma_3\) acting on spin. It obeys \(C^T=-C\) and \(C\gamma_\mu C^{-1}=-\gamma_\mu^T\). Because \(H_\mu(-q)^T=-H_\mu(q)\), the two Wilson blocks satisfy \(D(-q)^T=C D(q)C^{-1}\). Even \(N\) gives no momentum fixed by \(q\mapsto-q\), because the time indices are half-integral. In Fourier coordinates the skew form for \(CD\) pairs only \(q,-q\), with block
+\[
+ \begin{pmatrix}0&CD(-q)\\CD(q)&0\end{pmatrix}.
+\]
+Its ratio to the block Pfaffian with \(D=I\) is \(\det D(q)=\det D(-q)\). The full Fourier-basis determinant cancels in the same ratio. This gives the orientation from large positive mass and reduces the sign to one determinant per pair.
 
 ## Leading kernel and analytic retuning
 
@@ -93,6 +97,13 @@ for every unit \(v\), with momenta centered in the Brillouin zone. For \(|q|\ge2
 
 Finally the fundamental plaquette is the constant commutator of its two links. Its increment is \(-ih^2(a_\mu\times a_\nu)\cdot\sigma/2+O(h^3)\). The trace is positive, and the price is \(h^4|a_\mu\times a_\nu|^2/8+O(h^5)\). Summing gives the nonzero action limit \((2\pi)^4\sum_{\mu<\nu}|a_\mu\times a_\nu|^2/8\) at the base. In particular \(a_2,a_3\) are not collinear.
 
+
+## Stability of the sign
+
+At \(q=p\), the high block of \(\mathcal L\) has a uniform gap and the low Schur complement has its two singular values of order \(h^3\). The two block-triangular matrices in the Schur factorization and their inverses have uniformly bounded norms. Therefore the smallest singular value of \(D(p)=h\Gamma\mathcal L\) is of order \(h^4\). The charge transpose gives the same singular values at \(-p\). The other bounded momenta have a uniform gap of order \(h\) by their finitely many nonzero leading Weyl determinants. The remaining momenta have a uniform gap of order at least \(h^2\) by the positive real part estimate. Thus the full lattice operator has smallest singular value bounded above and below by positive constants times \(h^4\).
+
+A mass perturbation changes its operator norm by the absolute mass change. The operator norm under link perturbations is bounded by a fixed multiple of the largest per-link change. Each directional term has two unitary shifts with fixed spin projections, and the adjoint map from fundamental \(SU(2)\) to \(SO(3)\) is uniformly Lipschitz. The Pfaffian sign is consequently negative throughout a neighborhood with mass and link radii proportional to \(h^4\), including nonhomogeneous compact links. Its curvature bound remains of order \(h^2\).
+
 ## Exact replay
 
-Run the verifier with Python, NumPy and SymPy. It checks the defining polynomial, rational root interval, irreducibility, the nonzero reduced trace and Jacobian, and every bounded nonresonant grid momentum. The floating-point search is not part of this certificate.
+Run `python3 -B certify_asymptotic_homogeneous.py` with NumPy and SymPy installed. It checks the defining polynomial, rational root interval, irreducibility, the nonzero reduced trace and Jacobian, and every bounded nonresonant grid momentum. The floating-point search is not part of this certificate.

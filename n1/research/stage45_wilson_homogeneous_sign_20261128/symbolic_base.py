@@ -1,34 +1,54 @@
-import sympy as s
+"""Rational continuum input for the homogeneous Wilson sign certificate."""
 
-Q=s.Rational
-I=s.I
-Id=s.eye(3)
-pauli=[s.Matrix([[0,1],[1,0]]),s.Matrix([[0,-I],[I,0]]),s.diag(1,-1)]
-p0=s.Matrix([2,0,0,Q(3,2)])
-alpha=Q(5,2)
-O0=s.Matrix([[Q(3,5),0,0,Q(-4,5)],[0,1,0,0],[0,0,1,0],[Q(4,5),0,0,Q(3,5)]])
-rot1=s.eye(4);rot1[:3,:3]=s.Matrix([[1,0,0],[0,Q(3,5),Q(-4,5)],[0,Q(4,5),Q(3,5)]])
-rot2=s.eye(4);rot2[:3,:3]=s.Matrix([[Q(5,13),0,Q(12,13)],[0,1,0],[Q(-12,13),0,Q(5,13)]])
-O=rot1*rot2*O0
-f,c=s.symbols('f c',real=True)
-a=alpha*O.T*s.Matrix([[Q(3,10),0,0],[0,Q(2,5),0],[0,0,c],[Q(3,25),Q(1,20),f]])
-def L(v):
- x,y,z=v
- return s.Matrix([[0,-z,y],[z,0,-x],[-y,x,0]])
-def getH(p, a):
- return [p[i]*Id+I*L(a[i,:]) for i in range(4)]
-def getK(H):
- return s.kronecker_product(s.eye(2),H[3])+I*sum([s.kronecker_product(pauli[i],H[i]) for i in range(3)],s.zeros(6))
-def off(K):
- return s.zeros(6).row_join(K).col_join(K.H.row_join(s.zeros(6)))
-def diag(W):
- return W.row_join(s.zeros(6)).col_join(s.zeros(6).row_join(-W))
-K=getK(getH(p0,a.subs(c,0)))
-A_K=getK(getH(s.zeros(4,1),a.diff(f)))
-C_K=getK(getH(s.zeros(4,1),a.diff(c)))
-if __name__=='__main__':
- z=K.det(method='domain-ge')
- print(s.factor(z,extension=I))
- print('cleared',s.Poly(z,f).clear_denoms()[1].primitive()[1].as_expr())
- print('factoredQ',s.factor(z))
- print('parms at f:',a)
+import sympy as sp
+
+
+Q = sp.Rational
+f, c = sp.symbols("f c", real=True)
+p0 = sp.Matrix([2, 0, 0, Q(3, 2)])
+pauli = (
+    sp.Matrix([[0, 1], [1, 0]]),
+    sp.Matrix([[0, -sp.I], [sp.I, 0]]),
+    sp.diag(1, -1),
+)
+rotate_14 = sp.Matrix([
+    [Q(3, 5), 0, 0, Q(-4, 5)],
+    [0, 1, 0, 0],
+    [0, 0, 1, 0],
+    [Q(4, 5), 0, 0, Q(3, 5)],
+])
+rotate_13 = sp.Matrix([
+    [Q(5, 13), 0, Q(12, 13), 0],
+    [0, 1, 0, 0],
+    [Q(-12, 13), 0, Q(5, 13), 0],
+    [0, 0, 0, 1],
+])
+rotate_23 = sp.Matrix([
+    [1, 0, 0, 0],
+    [0, Q(3, 5), Q(-4, 5), 0],
+    [0, Q(4, 5), Q(3, 5), 0],
+    [0, 0, 0, 1],
+])
+rotation = rotate_23 * rotate_13 * rotate_14
+rotated_amplitudes = Q(5, 2) * sp.Matrix([
+    [Q(3, 10), 0, 0],
+    [0, Q(2, 5), 0],
+    [0, 0, c],
+    [Q(3, 25), Q(1, 20), f],
+])
+amplitudes = rotation.T * rotated_amplitudes
+
+
+def cross(vector):
+    x, y, z = vector
+    return sp.Matrix([[0, -z, y], [z, 0, -x], [-y, x, 0]])
+
+
+def weyl_symbol(momentum, links):
+    h = [momentum[i] * sp.eye(3) + sp.I * cross(links[i, :]) for i in range(4)]
+    return sp.kronecker_product(sp.eye(2), h[3]) + sp.I * sum(
+        (sp.kronecker_product(pauli[i], h[i]) for i in range(3)), sp.zeros(6)
+    )
+
+
+K = weyl_symbol(p0, amplitudes.subs(c, 0))
