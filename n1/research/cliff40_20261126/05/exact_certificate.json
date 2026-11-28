@@ -7,8 +7,8 @@
   "floating_point_used": false,
   "proof_file": {
     "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
-    "git_blob": "1f554472f557302112423b73b9f096008ee018af",
-    "sha256": "834d5f6561e4f29983028e9807ccdfc4e395e20b7b875830e36c83972e3ce2cb"
+    "git_blob": "c045b3de441d0ef35dae4a8c07339cdd7f517cb5",
+    "sha256": "e58fb573d50c0d195cbe10f2a1e4bfdd9b50d352814ac9fbd8ea8ca797596440"
   },
   "verifier_file": {
     "path": "n1/research/cliff40_20261126/05/verify_covariant_reference.py",
