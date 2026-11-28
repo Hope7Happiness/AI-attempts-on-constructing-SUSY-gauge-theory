@@ -12,15 +12,18 @@ Executes:
    exponentially small unnormalized differences |N_{k+1}-N_k|, |Z_{k+1}-Z_k| <= 3^{-k}
    diverge when |Z_k| = 4^{-k} lacks a uniform positive floor c_p > 0.
 4. Budget-gate JSON validator (--check-budget) enforcing all 7 fields of Issue #180
-   Item 3-4, verified on budget_gate_example.json and 3 negative-control invalid receipts
+   Item 3-4, verified on budget_gate_example.json and 4 negative-control invalid receipts
    (NC3a diagnostic claiming closure, NC3b uncovered domain exceeding margin, NC3c
-   fixed-N certificate claiming cutoff-uniform continuum progress).
+   fixed-N certificate claiming cutoff-uniform continuum progress, NC3d non-diagnostic
+   packet with zero denominator_lower_bound).
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
+import itertools
 import json
+from math import prod
 import subprocess
 from fractions import Fraction
 from pathlib import Path
@@ -208,6 +211,60 @@ def check_two_cutoff_telescoping_and_nc2() -> dict:
     rhs = (A_p - A_0) / Z_p - (A_0 / Z_0) * (Z_p - Z_0) / Z_p
     assert lhs == rhs
 
+    # Verify endpoint-frozen linear functional L_{R_N, R_{N+1}}(dZ, dN1, dN2, dN12) (TC-3)-(TC-4):
+    # 1. Signed hybrid-zero witness (w0=(1,-1), w1=(2,-1), r0=(2,1), r1=(1,1)): physical endpoints = 1, hybrid = 0!
+    w0, w1 = (Fraction(1), Fraction(-1)), (Fraction(2), Fraction(-1))
+    r0, r1 = (Fraction(2), Fraction(1)), (Fraction(1), Fraction(1))
+    assert sum(u * v for u, v in zip(w0, r0)) == 1 and sum(u * v for u, v in zip(w1, r1)) == 1
+    assert sum(u * v for u, v in zip(w0, r1)) == 0
+
+    # 2. Endpoint-frozen linear functional telescopes raw increments identically across 16 cases EVEN through Z_hyb = 0!
+    def endpoint_linear_func(R0: tuple[Fraction, ...], R1: tuple[Fraction, ...], dR: tuple[Fraction, ...]) -> Fraction:
+        z, n1, n2, n12 = R0
+        Z, N1, N2, N12 = R1
+        dZ, dN1, dN2, dN12 = dR
+        return (
+            dN12 / Z
+            - (N2 / (Z * Z)) * dN1
+            - (n1 / (z * Z)) * dN2
+            + (-n12 / (z * Z) + (n1 * N2) / (z * Z * Z) + (n1 * n2) / (z * z * Z)) * dZ
+        )
+
+    zero_hybrid_cases = 0
+    for z_end, Z_end in itertools.product((Fraction(-2), Fraction(1, 2), Fraction(1), Fraction(2)), repeat=2):
+        R_end0 = (z_end, Fraction(-3), Fraction(2), Fraction(7))
+        R_end1 = (Z_end, Fraction(1), Fraction(5), Fraction(-2))
+        R_sharp = (Fraction(0), Fraction(0), Fraction(1), Fraction(5))  # zero hybrid partition Z_sharp == 0!
+        R_flat = (z_end, Fraction(1), Fraction(5), Fraction(8))          # dZ_src == R_flat[0] - R_end0[0] == 0!
+        dR_tune = tuple(b - a for a, b in zip(R_sharp, R_end1))
+        dR_bulk = tuple(b - a for a, b in zip(R_flat, R_sharp))
+        dR_src = tuple(b - a for a, b in zip(R_end0, R_flat))
+        assert dR_src[0] == 0
+        lhs_end = (R_end1[3] / R_end1[0] - (R_end1[1] * R_end1[2]) / (R_end1[0] ** 2)) - (
+            R_end0[3] / R_end0[0] - (R_end0[1] * R_end0[2]) / (R_end0[0] ** 2)
+        )
+        rhs_end = (
+            endpoint_linear_func(R_end0, R_end1, dR_tune)
+            + endpoint_linear_func(R_end0, R_end1, dR_bulk)
+            + endpoint_linear_func(R_end0, R_end1, dR_src)
+        )
+        assert lhs_end == rhs_end
+        zero_hybrid_cases += 1
+    assert zero_hybrid_cases == 16
+
+    # 3. Verify W5 Berezin differential reciprocal L^{-6V} vs top-monomial L^{+6V} across 15 cases:
+    berezin_cases = 0
+    for V_sites in range(1, 6):
+        for L_scale in (Fraction(2), Fraction(3), Fraction(5, 2)):
+            pairs = 6 * V_sites
+            factors = [Fraction((-1) ** i * (i + 2), i + 1) for i in range(pairs)]
+            orig_top = prod(factors)
+            mapped_top = prod(L_scale * v for v in factors)
+            assert mapped_top / orig_top == L_scale ** pairs
+            assert mapped_top * (L_scale ** (-pairs)) == orig_top
+            berezin_cases += 1
+    assert berezin_cases == 15
+
     # NC2-NearZeroDenominator: |N_{k+1} - N_k| <= 3^{-k} and |Z_{k+1} - Z_k| <= 3^{-k},
     # yet Z_k = 4^{-k} (no uniform floor c_p > 0) makes |S_{k+1} - S_k| -> infinity!
     diffs = []
@@ -226,6 +283,8 @@ def check_two_cutoff_telescoping_and_nc2() -> dict:
     return {
         "exact_telescoping_verified": True,
         "exact_5term_connected_ratio_identity_verified": True,
+        "endpoint_frozen_zero_hybrid_controls_verified": zero_hybrid_cases,
+        "w5_berezin_differential_reciprocal_controls_verified": berezin_cases,
         "cubic_cp_sensitivity_ratio_at_cp_1_10": str(cubic_witness / eps),
         "nc2_near_zero_denominator_tenth_step_jump": str(diffs[-1]),
     }

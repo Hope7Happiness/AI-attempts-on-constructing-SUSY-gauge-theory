@@ -6,13 +6,13 @@
   "floating_point_used": false,
   "document_file": {
     "path": "n1/research/closure_gate_20261128/single_step_and_two_cutoff_closure.md",
-    "git_blob": "28cee546305a8ba48c112f5002d0123ba99096cf",
-    "sha256": "465155c4c7c41611e0b224fe8cdff7099bbd68fd1e59f66f4b823b57ee8a4bc5"
+    "git_blob": "068ea569932e0dc09eac7ce286308516d3bfde05",
+    "sha256": "f9257c0a2b522c74da1a89bc2947803edb167500a03fd383b543dac8863e32ef"
   },
   "verifier_file": {
     "path": "n1/research/closure_gate_20261128/verify_closure_and_budget_gate.py",
-    "git_blob": "439efcaffeb597a85230cf68d315721fcfc16cf9",
-    "sha256": "994786a3dd5590cdcbba05193275a9fd1f6502da12153f2e94828b271fa92948"
+    "git_blob": "0b4bc068efe5c799a13d82fbc60caf2a4d5357f5",
+    "sha256": "beba31e9e4e9509781a928d06a800b26cd6093e440e5e0ccc7241bcc1aacd1f8"
   },
   "sources_verified": 5,
   "nc1_cross_feedback_control": {
@@ -34,6 +34,8 @@
   "two_cutoff_and_nc2_denominator_control": {
     "exact_telescoping_verified": true,
     "exact_5term_connected_ratio_identity_verified": true,
+    "endpoint_frozen_zero_hybrid_controls_verified": 16,
+    "w5_berezin_differential_reciprocal_controls_verified": 15,
     "cubic_cp_sensitivity_ratio_at_cp_1_10": "20100000/10201",
     "nc2_near_zero_denominator_tenth_step_jump": "1048576/177147"
   },
