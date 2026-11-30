@@ -3872,3 +3872,60 @@ Next handoffs: [task01](https://github.com/lbotao399-stack/AI-attempts-on-constr
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, for Li Botao;
 with the separately attributed authors and reviewer above.
+
+
+---
+
+<!-- Integrated from PR #158 (head 9e1e1902bcf1, tag archive/pr-158), 2026-11-29 -->
+
+## 2026-11-25 — Cliff40 02/06/13: centered origin, curvature jets and coupled physical mass
+
+Human operator: Li Botao. AI: ChatGPT, GPT-6 Astra Pro, coordinating root,
+with task_map_audit, determinant_curvature and physical_mass authors and
+separately tasked internal AI reviewers. Input main:
+8a3955f7e378c1e7779e4e9123f4a83a8ce63e84. Branch:
+work/134-cliff40-symmetry-curvature-mass; targets main. Live tasks:
+#136, #140, #147 under #134, in distinct directories 02, 06 and 13.
+Concurrent 01/03/08/10/18 work and parent ownership remain untouched.
+
+The reviewed packet is indexed at
+[n1/research/cliff40_20261126/symmetry_curvature_mass/README.md](n1/research/cliff40_20261126/symmetry_curvature_mass/README.md).
+
+- The actual raw centered average loses full fine-translation invariance:
+  a translated exceptional link changes Tr(Q^T Q) by
+  2176 t^2/[243(1+t^2)^2]. The next normalized Pfaffian mass coefficient
+  changes by -1088 b t^2/[243(1+t^2)^2]. The literal October incoming
+  Rep supplier is therefore obstructed on every open mass interval,
+  even in arbitrarily small gauge-field neighborhoods. Isolated mass
+  coincidences and the different polar block are not excluded. Complete
+  seam/source/axial and origin-family covariance are retained.
+- A separate bare determinant theorem pays the spin-structure winding
+  defect and its ordered first/second gauge derivatives, at fixed block
+  origin. It does not repair the translation obstruction.
+- Positive local perturbations of the actual centered Wilson operator
+  have norm at most 2 epsilon and gap at least 1/54, while the CHANGE in
+  logarithmic Pfaffian curvature is at least epsilon n^2/4374 times
+  the complete Wilson curvature norm. Thus gauge-jet bounds cannot be
+  replaced by a gap and operator closeness. The full Hessian comparison
+  retains the physical Pf(3C_coarse), all tensor directions, interaction
+  response, L^4 density conversion and supported stationary-lift cost.
+- The physical Ward mass response at fixed output coupling includes
+  both the gauge mark S_W/4 and the -beta^(-2) contact from the cubic
+  defect. The complete mixed-response and coordinate-Jacobian identities
+  give an explicit conditional physical-zero comparison. A positive
+  fixed-bare-coupling slope can reverse along fixed output coupling.
+- The inherited C gamma_5 identities prove reality of all six original
+  Ward amplitudes and their quotient through coefficientwise conjugation
+  and a change of every Majorana variable. The oriented measure and all
+  original source rows are retained, including singular backgrounds.
+  This discharges original-model reality; determinant conditioning and
+  the interacting slope remain open.
+
+Four exact verifiers and the hash-based reproduction script pass; the
+individual analytic and scope reviews are linked in the index. The
+original 75 criteria and all route scores are unchanged (25/26/40).
+Actual origin-aware intake, generated gauge-jet prices, conditioned
+physical Ward response, same-output admission and a coupled trajectory
+remain open. No full C15/C16/B08 closure, Lean proof or external human
+refereeing is claimed. The proposed scientific evidence update is
+append-only and receives zero new completion points.
