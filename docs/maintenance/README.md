@@ -61,3 +61,12 @@ This demonstrates artifact-level awareness, independent AI review and actual the
 ## 4. Change and approval policy
 
 This document is an initiative and evidence ledger, not a change to AGENTS, scientific ownership, the canonical ledger, acceptance, branch protection, or existing PRs. Direct-main permission in this audit covers only the maintenance documents and snapshot listed in the operation log. For future modifications confirm scope and current parent, use a non-force fast-forward, preserve every unrelated blob, run checks, and record the observed commit and result. Do not delete refs or merge research absent appropriate approval. Keep operational findings here rather than appending duplicate scientific claims to AGENT-DISCUSSION.
+
+## 5. Tools and indexes
+
+| file | requirement | use |
+|---|---|---|
+| [health.py](health.py), [health/](health/) | MT-05 | `python3 -I -B docs/maintenance/health.py --out docs/maintenance/health/DATE.md` |
+| [B08_INDEX.md](B08_INDEX.md) | MT-01, MT-03 | score scales; one row per B08 obligation |
+| [history_dedup.py](history_dedup.py) | MT-07 | lossless de-duplication plan for `n1/milestones/history/` |
+| [content_inclusion.py](content_inclusion.py) | MT-04 | per-PR fraction of changed paths already identical on `main` (squash/copy aware) |
