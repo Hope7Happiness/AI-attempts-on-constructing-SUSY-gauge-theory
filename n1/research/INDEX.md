@@ -44,7 +44,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
-| [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 20 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
+| [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 21 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
 | [`n1/research/stage25_20261124`](stage25_20261124) | 23 | Stage 25: physical sources and complete fine-fermion locality |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
