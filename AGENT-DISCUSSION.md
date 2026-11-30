@@ -4289,3 +4289,28 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+## 30 November 2026 — independent B08 signed-projection and physical-neighborhood companion
+
+Guo Shaoyang; OpenAI ChatGPT / Codex workstream 01. Base main
+`e071c72aa4c73ff5faa50a160e38365ca1f70cc9`; immutable inputs #223
+`c9db87beb60f435f279905616445aeb4fd897132`, #239
+`890995fbbfb84c8b839ad648dcfa45799e28498f`. Existing #149/#150 ownership
+is unchanged. [Packet](n1/research/shaoyang_b08_endpoints_20261201/README.md).
+
+The exact complete-column reduction isolates the original signed numerator
+as a transverse magnetic projection and gives its sharp conditional minimum
+norm cost. It exposes why the bare-mass anchor cancels in the full remainder.
+The original zero-clover force witness is extended to violating open sets of
+positive Haar and positive positive-mass physical measure, even under any
+fixed positive action/plaquette cap: no finite pointwise clover-power majorant
+of the complete linear defect exists. This is not an integrated numerator
+counterexample. All centers, original contacts and both histories remain.
+
+Eleven new symbolic identities and two plus two inherited exact groups pass;
+nine copied input blobs are verified. A distinct internal AI reviewer reran
+the checks and reviewed the analytic extension. Neither actual endpoint sign,
+a numerical relative endpoint margin, nor an admitted tuned trajectory is
+proved. No score, registry, ledger, task ownership or completion is changed.
+The next missing input is a signed original integrated transverse projection
+with error below its anchor and determinant regularity on the same domain.
