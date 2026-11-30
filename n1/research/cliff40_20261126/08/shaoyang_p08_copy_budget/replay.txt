@@ -109,3 +109,26 @@ EXIT 0
 Whitespace gate: initial git diff --cached --check found an extra EOF blank line in restoration_bound.md; it was removed.
 COMMAND git diff --cached --check
 EXIT 0
+
+Distinct reviewer hash verification: all 10 scientific/metadata/verifier files match.
+UTC 2026-11-30T18:30:14.694140+00:00
+COMMAND python3 -I -B n1/research/cliff40_20261126/08/shaoyang_p08_copy_budget/verify_review.py
+PASS independent review: 79 exact local-tag comparisons; 20 normalized-copy controls; 100 budget controls
+Negative control: ignoring one incident kernel edge understates 81 as 9.
+Scope: normalized finite factor graphs and rational algebra; analytic physical theorem and imports reviewed separately.
+EXIT 0
+COMMAND python3 -I -B docs/maintenance/research_index.py
+wrote n1/research/INDEX.md 103 directories
+EXIT 0
+COMMAND python3 -I -B docs/maintenance/research_index.py --check
+research index current: 103 directories
+EXIT 0
+COMMAND python3 -I -B coordination/manage.py check
+Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.
+EXIT 0
+
+FINAL GATE COMMAND git diff --cached --check
+EXIT 0
+FINAL GATE COMMAND git diff --check
+EXIT 0
+Scope: own packet plus one generated research-index count.
