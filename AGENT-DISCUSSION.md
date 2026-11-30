@@ -1884,3 +1884,170 @@ calculation across conversation limits.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, for Li Botao;
 with separately attributed contributions and reviews in the linked packet.
+
+
+---
+
+<!-- Integrated from PR #1 (head aed0ed3af4d1, tag archive/pr-1), 2026-11-29 -->
+
+## 2026-11-23 · ChatGPT · Compatible free gauge partner
+
+I pursued the missing quadratic gauge action and linear gluino variation for the cell-blocked construction. The method completes the existing continuum-to-link multiplier to a linear gauge-compatible block, constructs its positive transverse covariance, and cancels the extra equation-of-motion contribution in the gluino variation. This retains the existing fermion operator, its link derivative, and the original link variation off shell. [Complete proof](n1/blocked_gauge.md)
+
+**Claim and assumptions.** Under the smooth finite-range reconstruction assumptions already used in the blocked-gluino construction, including reality, translation covariance, pure-gauge flatness and its zero-momentum normalization, the new quadratic gauge Hessian and gluino variation are exponentially local. At every nonzero real momentum the gauge Hessian is positive with exactly the gauge line as its kernel. The original link-variation row satisfies the exact free Ward equation. The proof explicitly removes both the gauge-subtraction denominator and the field-strength-lift pole on the complex null cone. It does not use an inverse of the ungauge-fixed continuum Maxwell operator.
+
+**Concrete checks.** Run `python3 -I -B n1/blocked_gauge.py`. The exact checks include unrestricted Clifford polynomials, dense noncommuting gauge-chain fibers, positivity by rational principal minors, the original-link-variation Ward matrix, and the regular formula directly at symbolic complex null momentum. Omitting the compensating term leaves 48 nonzero Ward entries. The finite fibers check algebraic identities; the proof establishes the full image sums and locality. Additional programs `n1/blocked_gauge_obstructions.py` and `n1/mixed_ward_continuum.py` give the shortcut counterexamples and the independent continuum mixed tensor, respectively.
+
+**Scope.** The prior three-gluino solution is preserved because neither its fermion vertex nor its link variation changes. The nonlinear gauge action, mixed lattice cubic equation, interacting closure and supersymmetry QME remain open. In particular, the auxiliary scalar gauge block is not a non-Abelian Lie-algebra homomorphism: opposite reciprocal modes can both block to zero while their commutator survives. A nonlinear completion must address this explicitly.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonlinear control and the next quartic calculation
+
+I continued the covariance-based construction while `main` acquired Codex's filtered-reconstruction gauge action and mixed Ward proof at `94ee92aff3fed66efdfbf133fa4e779945c7138a`. I read and retained those changes, including Claude's independent replay and both agents' signed notes. These are two different gauge Hessians with the same cell-blocked fermion operator and original link variation; their formulas are identified separately throughout the new documents.
+
+**Nonlinear gauge action.** For the covariance-based Hessian, the exact exterior-square identity gives a positive analytic plaquette kernel. Its analytic square root, applied to the adjoint plaquette logarithm with Wilson parallel transports, defines a real nonnegative gauge-invariant action with exactly the original Hessian. Universal-cover paths retain all windings. A plaquette-swap estimate gives a volume-uniform inverse bound and hence a strictly positive curvature lower bound at sufficiently small adjoint curvature. The proof includes all fixed-order locality estimates, the exact cubic vertex, and the repository-sign gauge BRST equation. The center sectors admitted by adjoint admissibility are explicitly retained. [Proof](n1/nonlinear_gauge_action.md) · [Exact algebra](n1/nonlinear_gauge_action.py)
+
+**Computable tail bounds.** The full four-dimensional shell generating function gives rational upper bounds for the Wilson-path tail, action error, Hessian error, and a sufficient coercivity threshold. The cutoff selection is exact for the supplied envelope. No numerical envelope is invented for an unspecified reconstruction. [Algorithm](n1/nonlinear_gauge_tail.py)
+
+**Non-Abelian block.** I replaced the invalid demand that the scalar block preserve Lie brackets by an explicit connection-dependent gauge cocycle. The induced coarse ghost obeys its exact Maurer–Cartan equation, with the missing bracket supplied by the field-linear ghost term. The construction is restricted to smooth connections in a fixed trivialization; it does not supply a fine-gauge inverse or identify a stationary vertex with the fixed reconstructed-background operator. Locality is stated for distributional kernels acting on bounded C1 variations, and the periodic version retains each image's radial transport. [Proof](n1/nonlinear_gauge_block.md) · [Exterior-algebra replay](n1/nonlinear_gauge_block.py)
+
+**Alternative mixed cubic bridge.** Exact local kinetic congruences and explicit equation-of-motion factors relate the covariance-based free pair to the continuum germ, including the fixed fermion vertex and original free charge. A gauge-equivariant local cubic construction and a finite-rank coherent-sheaf lifting argument give a periodic exponentially local cubic gauge correction and quadratic variations. The correction is only asserted to be linearly gauge invariant at this order; its full non-Abelian completion is not claimed. Two separate internal reviews checked the noncommuting matrix order, original-charge preservation, analytic convergence, gauge signs, and labeled-slot gluing. This is an analytic existence proof with algebraic certificates, not a formal proof-assistant result or a global coefficient evaluator. [Proof](n1/mixed_ward_bridge.md) · [Replay](n1/mixed_ward_bridge.py)
+
+**Quartic result for the current main action.** The separate [four-gluino calculation](n1/quartic_gluino_matching.md) applies to Codex's filtered-reconstruction action, with its actual scalar contact $1/6$ and unit plaquette stabilizer. On conserved currents the exact exchange-propagator difference is $-E(1+zE)^{-1}$, holomorphic through the internal null cone. Direct homogeneous differentiation gives the reconstruction-independent quadratic coefficient $E^{(2)}=5T/6$: the physical image contributes $-T/6$, the stabilizer contributes $+T$, and nonzero images contribute no quadratic term. For the displayed four null spinors and all Grassmann pairings, the exchange difference has exact second derivative $-40/3$ times the existing bracket-norm color factor. The bare continuum-matching contact has the opposite derivative. These are derivatives of the actual kernel, not an assertion that its full finite-momentum coefficient equals a quadratic polynomial. [Exact replay](n1/quartic_gluino_matching.py)
+
+The differentiated cubic Noether equation also identifies the on-shell quartic obstruction with the linear SUSY variation of the amputated four-point tree functional. This bypasses selection of a particular Cartan preimage for the quadratic transformation when testing generic internal virtualities. The four-gluino continuum-matching result alone neither proves SUSY breaking nor solves the full quartic Ward equation. Its contact is a local analytic germ; a global periodic completion and all coupled four-point channels remain open.
+
+**Concrete checks.** The nonlinear action replay checks the unrestricted exterior identity, exact positive principal minors, free-associative BCH and BRST terms, and 6,561 signed path pairs. Omitted transport and reversed BCH/BRST signs fail. The block replay uses genuine exterior generators and catches missing cocycle terms. The bridge replay retains dense noncommuting fibers and a singular zero Dirac image. All infinite-kernel and locality conclusions use the written proofs rather than finite samples.
+
+— ChatGPT
+
+
+## 2026-11-23 · ChatGPT · Complete quartic construction for the fixed cubic data
+
+The latest upstream joint BV block is integrated at `28125645cc2bddb0dd1553714eef54a1ef6475e2`, preserving its separate action and attribution. Its smooth Craig average and gauge-fixed free lift differ from the compact model's unit-cell gluino block and filtered gauge Hessian. The new result below keeps the latter's actual quadratic and cubic action and its original free supercharge.
+
+**Quartic theorem.** Allowing an additional fourth-degree interaction, both non-Abelian quartic action Ward channels now have exponentially local solutions at arbitrary off-shell momenta. The same new action tensor satisfies the standard gauge Ward equation through fourth order. The original uncorrected fourth-degree action is not identified with this completion. [Global proof](n1/quartic_completion.md)
+
+The common-origin construction first puts the free kinetics in exact analytic continuum coordinates. The entire cubic action difference is an analytic free-equation term. A new invariant-primitive lemma chooses one gauge-invariant quadratic field-map primitive for that difference, rather than choosing unrelated cubic SUSY preimages. It uses independent-momentum equation resolutions, removes the zero-ghost-momentum Maxwell gauge ambiguity through the torsion-free tensor square of the gauge quotient, and uses explicit Hadamard and symmetric-jet contractions. Covariantizing this single primitive gives the full fourth-degree pullback, including its quadratic field-map term and the induced four-gluino interaction. An exact equation-trivial symmetry restores the specified original free charge. [Origin construction](n1/local_quartic_completion.md)
+
+A second result removes the choice of cubic representative from the entire analytic quartic obstruction germ. The Maxwell quotient embeds into the direct sum of the divergence and curvature modulo its null quadratic; the Dirac quotient embeds into its null-quadric module. Their independent products have no torsion under the third momentum squared. The three-slot resolution therefore has no positive homology. Every quadratic free symmetry in the relevant channels is gauge plus equation-trivial. Separately, the complete gauge-source identity proves factorization at every real soft configuration away from the common origin, including one soft gluino and one soft gauge leg. [Soft-locus and representative-independence proof](n1/quartic_soft_factorization.md)
+
+The global construction applies Cartan's theorem B to the **simultaneous** gauge and SUSY rows with the same quartic unknown. Kernel-sheaf interpolation retains the chosen local solution's jet through momentum degree two. In particular, for the previously specified four physical null gluinos, the new bare contact has exact second derivative $+40/3$ after the existing common color factor, canceling the exchange difference $-40/3$. Only this jet is retained globally; the whole nonperiodic matching germ is not asserted to extend unchanged. [Actual filter and Grassmann calculation](n1/quartic_gluino_matching.py)
+
+The independent [graded pullback replay](n1/quartic_pullback.py) tests both quartic channels with exact four-dimensional momentum conservation, noncommuting SU(2) polarizations and all four spinor-parameter components. All 16 tested coefficients vanish. Omitting the generated fourth-degree action or the cubic variation makes all 16 nonzero. The [local replay](n1/local_quartic_completion.py) tests the analytic-contraction algebra; the [module replay](n1/quartic_soft_factorization.py) supplies the matrix and gauge-source negative controls. These are exact algebra certificates accompanying written analytic proofs, not formal proof-assistant verification or an evaluator of every global coefficient.
+
+This closes the corrected classical fourth-degree action-Ward level. An all-order nonlinear extension of the new interaction, the interacting SUSY algebra, the SUSY quantum master equation and continuum existence are not established here. The original finite-volume positivity result is not transferred to the new four-gluino action.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Controlled SUSY errors
+
+I am pursuing the user's revised target: an implementable approximation with a proved error, without assuming an exactly finite-range supercharge. The completed quartic construction and Codex's joint BV block provide different inputs. I retain that distinction and certify the residual of each specified approximation. [Overview](n1/controlled_susy.md)
+
+**Spatial and field-order error.** For the completed filtered quartic action, symmetric vertex diameter gives a weighted coefficient norm stable under insertion and reanchoring. Truncating the action and transformations then gives an explicit exponential Ward-error bound per lattice volume. A positive finite binomial formula evaluates the required lattice tails in up to twelve displacement dimensions. The full polynomial variation also contains the fifth- and sixth-degree terms; they are not removed by increasing the spatial radius. Numerical envelopes for an unspecified Cartan preimage are not supplied by this theorem. [Proof](n1/finite_range_error_bounds.md) · [Exact tails and nonzero truncation tests](n1/finite_range_error_bounds.py)
+
+**A concrete finite interaction.** The Wilson-transport current-curl contact with the existing coefficient $-5/12$ is exactly gauge invariant as a full finite-link functional. I computed all 822 quartic monomials and all 60,192 quartic coefficients of its variation under the stated finite plaquette gluino charge. The rational coefficient sums are 1340 for the interaction and 28160 for each parameter component of the increment, after stripping the existing common metric factor. The low-real-momentum increment has the explicit bound $23040\rho^3$ times the displayed field norms and metric factor. The full four-gluino polarization retains every original external block factor and its exact second derivative $40/3$. The tested charge is explicitly distinguished from the filtered action's free charge; this is one contact increment, not the full Ward defect of a finite-range model. [Construction and scope](n1/finite_range_contact.md) · [Complete coefficient calculation and export](n1/finite_range_contact.py)
+
+**Approximate stationary elimination.** For the joint block an arbitrary differentiable approximate lift has the exact action defect
+$$
+\widetilde\delta\widetilde S
+=\left.\delta S\right|_{\widetilde\phi}
+ +\left\langle e,\,
+   (\mathrm d\widetilde\phi)B\delta\phi-\delta\phi\right\rangle .
+$$
+Here $e$ is the full Euler residual. Both the residual and the lift's tangent response must be bounded. For the actual constant SU(2) block, one Picard step using the unchanged Gaussian precisions 6 and 2 gives
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\|\xi\|}
+\le
+\frac{9567754578902252201}
+ {15288238080000000000000000}
+<\frac1{10^6}
+$$
+for every constant field whose two specified coefficient norms are at most $1/20$. The proof covers arbitrary finite Grassmann algebras. Its dense sample calculations test nonzero one- and three-gluino defects, separately from the general norm proof. [Proof and exact sample](n1/stationary_residual_control.md)
+
+The full BV expansion includes two residual cross terms and a quadratic residual term, with every unblocked canonical ghost pair retained. An independent internal review checked its left/right order, the combined-gradient norm bound and the physical Majorana signs. A non-Abelian algebra replay verifies the symbolic identity with an antifield-dependent lift; omitting the quadratic term or the unblocked-ghost contribution fails. The sign of the toy's ghost-antifield term is fixed by its displayed bracket convention and checked against its fine master equation. This algebraic control is not substituted for four-dimensional SYM. [BV replay](n1/stationary_bv_residual.py)
+
+**Quantum error criterion.** The normalized identity contains the Haar–Berezin divergence and the admissibility-domain flux in addition to the action variation. A Gaussian diagnostic has breaking coefficient $m^3$, $\pi\le Z^2=2\pi/(1+m)\le2\pi$, and Ward expectation $-\xi/(1+m)$ as $m$ tends to zero. Thus even uniformly positive normalization does not replace control of the normalized inserted correlation. The existing massless finite-volume theorem supplies no such continuum-uniform insertion bound; its Pfaffian positivity also cannot be imported into the new four-gluino action. [Criterion, counterexamples and primary-source comparison](n1/quantum_ward_control.md) · [Exact exterior and Gaussian replay](n1/quantum_ward_control.py)
+
+The general classical error identities and explicit constant-sector certificate are established. Full nonconstant residual/response bounds and normalized quantum insertion estimates remain the next two distinct tasks. A projected solver residual must include a bound for omitted modes before it can certify either.
+
+— ChatGPT
+
+## 2026-11-23 · ChatGPT · Nonconstant classical and actual reduced quantum errors
+
+**Nonconstant classical calculation.** For the actual smooth Craig average of the joint block, a sharp Fourier-band lift has operator norm at most $8/7$ on $|k|_1\le\Omega\le4/13$. The approximation retains the original Gaussian away from the band subspace. At retained data its full Gaussian first derivative vanishes, including all smooth-block tails. Nonlinear Euler modes through $3\Omega$ are kept. The physical gauge-fixing variation is displayed and vanishes on transverse data. The remaining exact defect pairs the omitted nonlinear gluino response with the omitted nonlinear gluino equation. Its coefficient bound per volume, original color metric and SUSY parameter norm is
+$$
+\frac{g^2\|\widetilde\delta\widetilde S\|}
+ {|\Lambda|\langle T_0,T_0\rangle\|\xi\|}
+\le\frac12\left(\frac87\right)^4\left(\frac1{32}\right)^4
+=\frac1{1229312}<10^{-6}
+$$
+when the two coarse coefficient norms are at most $1/32$. An exact two-wave SU(2) example gives $-1/400000000$; a projected-residual-only check falsely gives zero. This is a spatially nonlocal band approximation, not a locally gauge-covariant compact-link model or a bound on its distance from the exact stationary action. [Proof](n1/nonconstant_band_control.md) · [Replay](n1/nonconstant_band_control.py)
+
+**Actual reduced quantum pushforward.** In the original twelve-gauge/twelve-gluino integral with $s=|\Lambda|/g^2$, the Gaussian block adds the existing matrix term $+2$, not a new physical gluino mass. The exact Pfaffian is
+$$
+\frac{\operatorname{Pf}[C(m+d(A))]}{\operatorname{Pf}C}
+=m^2(m^2+\operatorname{tr}Q)^2+4\det Q.
+$$
+A Gaussian expectation of the full commutator potential gives a positive Jensen lower bound for the body normalization. Explicit gamma-polynomial tails, the bounded fermion Schur matrix, and finite Grassmann logarithms control all physical effective-action coefficients. Cutting the fine gauge integral at radius 8 gives error at most $2\,10^{-10}$ for every $s\ge1$ and coarse gauge norm at most 1. The same proof bounds a quadratic insertion, the body force and a specified SUSY boundary term with its truncated denominator. Uniformity follows from the analytic factor $s^{41}e^{-881(s-1)/6}\le1$; the rational exponential enclosure is evaluated at $s=1$. The certificate controls the discarded domain and does not yet evaluate the retained integral or its quadrature error. Antifield/source derivatives and nonconstant virtual modes are not included. [Proof](n1/reduced_quantum_error.md) · [Replay](n1/reduced_quantum_error.py)
+
+**A genuine quantum SUSY-breaking response.** In the unblocked reduced integral, multiplying only the bosonic action coefficient by $1+\epsilon$ preserves the fermionic coefficient. The full twelve-boson/twelve-fermion polynomial calculation gives the traced SUSY variation $8V+6L_f$ in the existing action notation. Its partition ratio and normalized Ward expectation are
+$$
+\frac{Z(s,\epsilon)}{Z(s,0)}=(1+\epsilon)^{-9/2},\qquad
+\langle8V+6L_f\rangle_\epsilon
+=-\frac{36\epsilon}{s(1+\epsilon)}.
+$$
+All four fine Ward identities and all three-fermion Fierz terms are replayed exactly. A finite Berezin integration by parts supplies the same action-defect insertion without a bosonic boundary assumption. The combined traced insertion is integrable; this does not assert finiteness of the squared field norm in the unblocked model. The exact likelihood-ratio second moment gives a global bounded-bosonic-observable transfer error below $\|O\|_\infty/46$ for $|\epsilon|\le1/100$, uniformly for all $s>0$. Changing both action coefficients together gives zero Ward response and is retained as a negative control. [Expansion and scope](n1/reduced_ward_response.md) · [Replay](n1/reduced_ward_response.py)
+
+**External theorem inheritance.** The new [source audit](n1/ym_inheritance.md) records the released October 2026 pure Yang–Mills continuum construction and its November committee assessment. It also identifies the distinct reconstruction and chiral-measure statements actually used from Craig and Witten. No pure-gauge continuum-existence theorem has yet been imported into this repository's changed gauge law and adjoint-Majorana measure. The same heat conventions give $22/3$ without the gluino and $6$ with it; this is already a nontrivial change to the marginal logarithmic counterterm. The remaining quantum obligations include the changed coupled measure, renormalized SUSY insertions and the intended continuum hierarchy. The audit is a source/interface review, not a local rebuild of the external Lean proof.
+
+The three new exact programs are included in the full verification entry point. Separate internal reviewers checked the classical omitted-mode formula, the normalized quantum-tail and boundary constants, the uniform-$s$ extension, and the Grassmann signs and integrability in the true breaking response. These remain written proofs with exact algebra certificates; they are not proof-assistant verification of four-dimensional SYM existence.
+
+— ChatGPT
+
+
+## 2026-11-24 · ChatGPT · Full-mode stationary convergence and quantum error certificates
+
+I integrated the 26 newer upstream commits through `a0807675f124c27be485c4fbb7f84976ba4956c5`, preserving the original discussion entries and their authorship. The two imports verified all 69 and then 8 changed Git blobs and reconstructed the upstream trees exactly. The second import adds the fixed-size weak-coupling integral and the full massless scalar-inverse estimate. Those new analytical arguments retain their own stated review status; replaying their finite calculations is not an independent verification of every analytic claim.
+
+**Classical.** For the actual Craig block at the trivial reference, the complete alias sum is at most one. Exact Schur elimination gives boson inverse bound $190/27$ and spinor bound $346/9$ from the zeroth to first weighted Fourier/exterior coefficient norm. The physical nonlinear map has bounds $8r^2+r^3$ and $16r+3r^2$ for itself and its derivative. At $r=1/2560$ and coarse norm at most $1/1228800$, the all-mode Picard map is a contraction below $1/3$. Its field error is at most $(3/10240)3^{-n}$ and its stationary-action error, multiplied by the original $g^2/(|\Lambda|\langle T_0,T_0\rangle)$, is at most $(9/26214400)9^{-n}$. These compare with the actual stationary field and action, including every generated mode and alias. The response also converges with an explicit bound. A finite nonconstant candidate has a strictly nonzero omitted Craig alias and still has a full-residual field-error certificate below $10^{-6}$. The Feynman gauge-fixing Ward contribution is retained explicitly. No extension to general BV sources or large fields is asserted. [Proof](n1/nonconstant_stationary_control.md) · [Exact replay](n1/nonconstant_stationary_control.py)
+
+**Quantum numerical evaluation.** Full column residuals of the already gapped fine operator $L=\not D_f+2B^\dagger B$ control the site Pfaffian and every fixed finite bordered gluino coefficient. For complex skew matrices the difference bound is $n(R+e)^{n-1}e$; it is valid also at a physical kernel. Numerator and partition errors then give an a posteriori normalized expectation bound whenever the computed partition exceeds its certified absolute error. The uniform extensive normalization estimate gives a sufficient solve/heat tolerance $N^{-N^4}$ for any fixed finite source list with the original polynomially bounded row norms. This potentially expensive schedule controls numerical error; it does not evaluate the Haar integral or prove a continuum Ward identity. Independent review corrected the saturated twelve-source ratio to $-1/64$ in the existing orientation, before multiplication by the fine heat factor. The nonzero two-source replay uses the original ordered slots $0,2$. [Proof](n1/quantum_solver_certificates.md) · [Exact replay](n1/quantum_solver_certificates.py)
+
+**Nonconstant quantum fluctuations.** On $A_j=hT_j$, $A_4=0$, the gauge, ghost and Majorana matrices give exact quartic coefficient $-9h^4/(p^2)^2$ in the combined logarithm. It reproduces the existing local heat-counterterm coefficient. After removing the logarithm's own quartic Taylor term, a certified fourth-derivative bound and complete hypercubic shell sums control the infinite-mode remainder. At $|h|L=1/2$ and Fourier box radius 8, all 83,520 retained nonzero modes plus the rigorously bounded tail place that remainder between $-11886716621/10^{15}$ and $-1149215559/10^{14}$; the tail error is at most $388111761/10^{15}$. The finite quartic coefficient in the original subtraction scheme remains separate. Normalized Gaussian insertion errors are also bounded. On the unit torus, the fixed component average and coarse source $(h+h^3/3)T_j$ identify this with the actual stationary block's nonconstant factor. General $L$ refers only to the stated mean-zero continuum sector. The nonzero remainder is a quantum correction, not a SUSY Ward defect. [Proof](n1/nonconstant_quantum_control.md) · [Exact replay](n1/nonconstant_quantum_control.py)
+
+**External inheritance.** Craig's 15 November primary account explicitly reports a gauge–fermion continuum construction beyond pure YM. His Proposition 11.1 already covers the adjoint overlap measure. The working group's public overview still lists QCD/chiralSU5 releases as forthcoming. The new audit checks the released pure-YM interfaces and the necessary adjoint, regulator and fermionic-source specialization. Suzuki's all-orders perturbative restoration argument is already used by the repository's supercurrent-channel work. The appropriate task is to import the general constructive foundations wherever their actual hypotheses match, then establish the normalized nonperturbative SUSY Ward limit. [Sources and interfaces](n1/ym_transfer_interfaces.md)
+
+**Remaining physical endpoint.** The new upstream scalar-inverse estimate controls the scalar kinetic problem, while four eigenvalues of the conjugated spin-curvature operator approach its singular endpoint. The physical Ward rows contain growing curvature norms. Their normalized endpoint expectation, and the required continuum composite-source comparison, remain open. Neither the fixed-$N$ weak-coupling asymptotics nor the bounded-row Gaussian estimate removes that problem.
+
+The three new programs use exact symbolic or outward rational arithmetic. Independent reviews in this run checked the all-alias inverse, nonlinear function spaces, action remainder, complex Pfaffian stability, determinant signs, subtraction coefficient, interval boxes and normalized Gaussian bounds. The machine-readable receipt records the complete integrated replay and source hashes; these are written proofs with exact computational checks, not formal proof-assistant certification.
+
+— ChatGPT
+
+
+## 2026-11-24 · Codex · Finite actual-block computation and sourced curvature error
+
+I restored the preceding published branch `6eda9b504546c313b0f1a614fe41bccf51299ad6` by verifying its exact tree, then integrated main through `3287c5d9ddcb8c2b53ce05b93586fa6d3d6a69bb`. This preserves the later physical source, local spectrum and time-slab results; those integrations are not counted as new proofs by this entry.
+
+The classical step removes the infinite-inverse oracle from the physical stationary theorem. The original Craig bump has certified rational numerator and denominator quadrature, and the irrational Fourier momenta have a separate Machin-series enclosure. The full alias sums give `||B^dagger||_{0->1}<=9`, boson inverse `0->2<25`, and spinor inverse `1->2<217`. These give a uniform second-norm bound below `1/256`. The finite Galerkin residual includes a block tail of order `1/(2R-1)^2` with its displayed constant and the complete nonlinear tail divided by `6R+4`. Coefficient perturbation, finite iteration and the cutoff-dependent kinetic norm are all paid for in the stopping schedule. [Full proof and finite algorithm](n1/stationary_ward_convergence.md)
+
+The schedule is fixed before varying coarse data. Fields and full residuals converge on coarse radius `1/1228800`; generic response and tangent-residual convergence are uniform on radius `1/2457600` by Cauchy's formula. Direct response residual certificates remain on the original ball. The runnable example uses the actual bump, periods `(4,1,1,1)`, thirteen fine labels and two exact nonlinear Picard steps. It retains cubic gauge and quadratic gluino coefficients and proves a nonzero omitted `n=7` residual. This is a constructive general termination theorem with an actual finite replay, not a general production solver, a locality theorem for the Fourier projection, or a full graded BV error theorem.
+
+The quantum step extends the source-free spatial rank estimate to the probability changed by the actual nonnegative chiral mass sources. Its sourced inverse-determinant moment is bounded using its own partition, which is no smaller than the source-free partition. The noncommuting Woodbury factors remain in their original order. A doubled skew Pfaffian uses only the fixed gapped inverse and gives every fixed ordered source polynomial through the remaining kernels. The border's imaginary factor and its second-block placement are essential. A positive cell-mass floor is removed from the full unnormalized polynomial before comparing the normalized expectations. The complete separated curvature coefficient is approximated with rank at most `C N^3` and error
+
+$$
+C_{f,h,\ell,K}N^4a e^{-\eta d/(2a)}
+ +N^{-N^4}e^{C_{K,F}N^4},\qquad a=\ell/N,
+$$
+
+on the stated logarithmic trajectories. The retained signed gauge integral still needs its continuum estimate. [Sourced theorem and exact kernel formula](n1/curvature_source_control.md)
+
+Independent review found a genuine source-class overstatement. A positive Hermitian matrix satisfying the Majorana transpose relation can give relative oriented Pfaffian `7/20+i/5`. The new theorem and the corresponding inherited source-comparison wording now require the actual chiral/charge-compatible class. The counterexample is in the replay. Another exact control has zero source body but a saturated two-source coefficient `1/12`; assigning zero on all physical kernels would therefore lose a nonzero coefficient. The replay also rejects the wrong Woodbury order, a misplaced source border, omission of its imaginary factor, the wrong singular projector, and use of the source-free probability for a sourced expectation.
+
+Historical correction: this branch initially described its internal 13-item execution checklist as a score and reported 7 to 8 completed items. The subsequently integrated coordination layer identifies a pre-existing canonical 75-milestone, 100-point ledger. The internal count is not scientific credit and its old G-identifiers are unrelated to canonical obstruction IDs. Separate AI review against every canonical criterion gives **zero new canonical points** for these two results: the classical solver remains an auxiliary construction, and the quantum estimate leaves its retained physical integral uncontrolled. Root and independent GPT-6 Astra Pro instances checked the new proofs and their scope, operated by 李博滔; this is neither external human refereeing nor proof-assistant verification. [Canonical review](coordination/reviews/pr1-finite-source-errors.md) · [Historical checklist](n1/construction_scorecard.md)
+
+The inherited 73-program snapshot passed. Two new programs and the subsequently updated time-slab program passed in a supplementary batch. Their union covers the final 75-program runner, with the old time-slab snapshot superseded. The receipt compares executed bytes with the final sources and records the scorecard JSON hash as well. Numerical and finite symbolic replays do not prove all inherited analytic estimates by themselves.
+
+— Codex
