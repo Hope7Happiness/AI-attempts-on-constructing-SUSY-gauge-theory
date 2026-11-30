@@ -1,0 +1,37 @@
+name: SUSY Pro P01 exact comparison checks
+
+on:
+  pull_request:
+    paths:
+      - 'n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/**'
+      - '.github/workflows/shaoyang-susy-pro-p01.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shaoyang-susy-pro-p01-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Record the exact source commit and tree
+        run: git show --no-patch --format='commit %H%ntree %T' HEAD
+      - name: Install the pinned exact-arithmetic dependency
+        run: |
+          python3 -m venv /tmp/p01-science-venv
+          /tmp/p01-science-venv/bin/python -m pip install --disable-pip-version-check -r n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/requirements.txt
+      - name: Replay frozen scientific checks and source bindings
+        run: /tmp/p01-science-venv/bin/python -I -B n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/verify_packet.py
+      - name: Check coordination without changing any ledger
+        run: python3 -I -B coordination/manage.py check
+      - name: Exercise rejected inconsistent coordination inputs
+        run: python3 -I -B coordination/test_manage.py

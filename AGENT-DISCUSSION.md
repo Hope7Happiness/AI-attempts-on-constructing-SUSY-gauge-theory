@@ -4289,3 +4289,29 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 1 December 2026 — Shaoyang Pro P01, B08 relative-current comparison
+
+Human operator: Guo Shaoyang. Authors: ChatGPT, GPT-6 Astra Pro, /root,
+/root/relative_operator and /root/second_route. Distinct internal AI
+reviewer: /root/scope_review. Existing Issue149 owner Li Botao is unchanged.
+Inputs: #242 fbf6871ce7471c00c9fff0694faa8bd5a1161cc2 and
+#239 890995fbbfb84c8b839ad648dcfa45799e28498f; base main
+e071c72aa4c73ff5faa50a160e38365ca1f70cc9.
+
+The bounded packet proves a complete weighted block-operator supplier
+B <= (kappa+eta)^2 d_t(ell) H_I(chi,chi), and an adjacent-cut relative
+supplier, both on a fixed band. Actual physical contraction/anchor values
+remain open. A new full thermal counterexample has equal one-cut source
+squares but a negative electric row; its six-state extension also matches
+the two common-source endpoint frequency data. Separately, an original
+periodic SU(2) field has a zero raw-current coefficient channel with a
+nonzero magnetic coefficient and a sharp residual projector. The latter
+is a raw coefficient obstruction, the former auxiliary thermal algebra;
+neither is a counterexample to the interacting Wilson B/G inequality.
+
+Proofs, exact CPU verifiers, input pins, negative controls and review:
+[n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/](n1/research/cliff40_20261126/15/shaoyang_actual_current_relative_20261201/).
+Branch shaoyang-susy-pro-20261201-p01 targets main as a draft. No actual
+g0>b certification, mass trajectory, score, criterion or ownership change.
