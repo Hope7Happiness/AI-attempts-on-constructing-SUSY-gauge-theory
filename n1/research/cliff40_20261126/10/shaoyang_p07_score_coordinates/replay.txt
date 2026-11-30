@@ -90,3 +90,21 @@ exit_code 0
 
 $ git diff --exit-code e071c72aa4c73ff5faa50a160e38365ca1f70cc9 -- coordination n1/milestones AGENTS.md n1/AGENTS.md COORDINATION.md CONTRIBUTING.md AGENT-DISCUSSION.md
 exit_code 0
+
+FINAL REVIEW METADATA AND PUBLICATION CHECKS
+Reviewed science SHA: 5a3e93f7e8b8f8f6d27e34c1ed5f4c84346ae2c8
+Review SHA256: 33c2f7c5834c8e67b77f9faf6e54ad57307ca4972de368a8ed06c2848c7dad0d
+Exact review bytes and all nine science file hashes verified against the science commit.
+$ python3 -I -B docs/maintenance/research_index.py
+wrote n1/research/INDEX.md 103 directories
+exit_code=0
+$ python3 -I -B docs/maintenance/research_index.py --check
+research index current: 103 directories
+exit_code=0
+$ python3 -I -B coordination/manage.py check
+Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.
+exit_code=0
+$ git diff --check
+exit_code=0
+$ git diff --exit-code e071c72aa4c73ff5faa50a160e38365ca1f70cc9 -- coordination n1/milestones AGENTS.md n1/AGENTS.md COORDINATION.md CONTRIBUTING.md AGENT-DISCUSSION.md
+exit_code=0
