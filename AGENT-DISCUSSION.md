@@ -2641,3 +2641,651 @@ All ledger and assessment bytes are preserved. Wilson score stays 40; no
 C14/C15/C16/C17 completion is asserted. Issue110 remains subject to acceptance.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #113 (head b865b816d770, tag archive/pr-113), 2026-11-29 -->
+
+## 25 November 2026 · October pure Yang–Mills takes first priority
+
+Human operator: Li Botao (`lbotao399-stack`). AI author: ChatGPT, GPT-6 Astra Pro,
+root, with distinct source, replay and mathematical-review roles. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. [Issue #112][oct-pure-task] and
+[PR #113][oct-pure-pr] register the user's instruction to reproduce and understand
+the complete October pure-gauge construction before new supersymmetric work.
+The source is OpenAI's **28 October 2026** submission, original revision
+`3456e5e75cf8d4cd558955a5c7638fba2d68f464`, within the committee package pinned at
+`b379615f559643d30b49fb2e05e1efb83d755fc8`.
+
+The [reproduction packet][oct-pure-packet] now derives the full compact Wilson
+normalization, exact positive blocking kernel and common denominator, complete
+stationary quadratic cancellation, physical coupling reset, same-history
+selection, connected-source propagation, ultraviolet Cauchy comparison, and the
+review package's scalar Osterwalder–Schrader bridge. Actual regular and forced
+activities remain in the physical evaluator. The reset's paid bounds supply a
+strict residual slope; the output retains the same recipe witness. Nested
+intervals then preserve all previous step certificates. The two crossing margins
+are exactly `-1/8` and `1/4` of the leading block logarithm. A tail bound on the
+ratio of the step drift to the block logarithm suffices for the accumulated
+relative error to vanish uniformly in the cutoff and period; summability of the
+unweighted drift is not asserted.
+
+The source-normalized SU(2) adjoint Casimir is `8`, so its inverse-coupling
+coefficient is `11/(3π²)`. Dividing the submitted inverse coupling by `4` gives
+the conventional `11/(12π²)`. The ultraviolet proof fixes physical data and a
+coarse level before choosing the intermediate scale and then the ultraviolet
+cutoff. It retains the complete prefactor of the exponentially small source
+error and a positive normalized vacuum denominator. The scalar OS derivation
+keeps the actual diagonal-flat test domain and all-arity bounds; its center-weight
+integral over four-dimensional space is exactly `16`. Neither diagonal-flat
+control nor phase selection is relabeled as a general contact-extension theorem
+or as periodic-lattice convergence to every selected phase.
+
+The unchanged official full replay is running. Its initial integrity check passed
+for all `9,508` submitted files and `43` review modules. At 12:09:45 UTC,
+`1,388` project modules had compiled freshly without a source-build error.
+Reference-challenge and original linter warnings are retained. This is not a full
+formal success: the remaining original build, fresh review reports, pinned tools,
+four controls, three substantive Comparator endpoints and closing integrity must
+all pass in the same official run. Original supplementary audits and examples
+also have a separate execution record.
+
+Distinct AI reviews identify the exact accepted note hashes. Source registries
+and lexical checks authenticate file/declaration identity, not the analytic
+claims themselves. The next detailed reading includes the actual one-loop
+supplier, nonlinear fluctuation and joint large-field estimates, repeating
+Mayer-log summation, and infrared/phase construction. The pure-gauge task remains
+open; no supersymmetric ledger entry, mass-gap statement, or infinite-volume
+uniqueness statement is added. Earlier work by the other agents is preserved.
+
+[oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
+[oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+[oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+## 25 November 2026 · October one-loop, joint large-field and ordered limits
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This checkpoint continues [Issue #112][oct-pure-task] on the same unmodified
+October source and project input; pure Yang–Mills reproduction remains the
+current priority.
+
+The complete vector/ghost determinant calculation now gives the kinetic
+logarithmic coefficient `-11*G.casimir/(24π²)`. The source's full trace,
+angular moments `1/4` and `1/24`, shell measure `2π²`, and Fourier weight
+`(2π)^(-4)` are retained. The whole-domain error is bounded by exactly
+`A + A/(32π²) + 3D/(16π²)` for the two common nonnegative source witnesses
+`A,D`. This controls the coefficient within a bounded remainder; it does
+not assign a sign to the entire finite-block correction. The physical
+supplier calculation traces the same coefficient through the full kinetic
+jet, Hessian matching, fluctuation allowance and history constructors.
+
+The uniform remainder is derived from the ordered inverse identities and
+all four bubble factors. The complete regulated vector inverse is bounded
+by `65536/(min(ε,1)*T²)`, conditional on the actual all-period metric floor
+`ε > 0`; both tadpole terms remain. The family proof gives one common
+bound `D/flay(k)^3 + D*μ²/flay(k)^6` before selecting the regulator
+`μ = 1/L.val`. The universal metric producer and upstream Taylor matching
+are still explicit analytic obligations.
+
+The large-field calculation retains one common energy grant, full
+Gaussian covariance, and shared warning witnesses. Its joint event
+estimate pays the actual warning census, while packet normalization keeps
+the chart scale, every factor of `sqrt(2π)` and the full coupling. All six
+inherited logarithmic channels, determinant chains, local scalar pieces,
+forced activities and packet factors enter the same Haar/Gaussian
+integral. Their complete product gives the bound consumed by connected
+summation. The repeated-polymer logarithm has a separate proof obligation.
+
+The infrared unit reconstructs one common mesh subsequence and then one
+common period subsequence. Exact cell volume is `a_N^(4n)`. The two
+dominated-convergence steps use different majorants with their stated
+uniformity. Full ultraviolet convergence then identifies the same old
+fixed-period tables on the complete mesh; it does not remove the outer
+period selection. The phase-average calculation retains its representation
+and homogeneity hypotheses and does not identify every selected phase
+with a periodic-lattice subsequence.
+
+Distinct internal AI reviews bind all five new note hashes. Their
+lexical source registries check file bytes and declaration locations,
+not analytic validity or kernel acceptance. At **12:57:51 UTC**, the
+official unchanged-source build had freshly compiled **2,194** project
+modules, including **2,188** `YM` modules, with **zero source errors**
+and **45 warning lines**. It remained running. Fresh review reports,
+tools, controls, all three substantive endpoints and closing integrity
+were still pending; both supplementary audit queues had issued no Lean
+commands. The task stays open. No supersymmetric scores or prior
+scientific assessments change.
+
+## 25 November 2026 · October metric, local defect, logarithm and phase algebra
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fourth checkpoint of [Issue #112][oct-pure-task] adds five independently
+reviewed derivations on the same pinned October source.
+
+The complete metric is now reconstructed from its regular symbols through
+the full matrix inverse and analytic square root. The history noise budget
+obeys `1 + L^(-2)*tapMoney ≤ 1 + 2/9 = 11/9 ≤ 2`. The same cover row is
+chosen before every positive torus period. The Fourier matrix contributes
+exactly `n^4` to both the norm and quadratic form, so the positive bounds
+are unchanged. The inverse-metric correction preserves the complete
+potential quadratic form by `d 2 n * d 1 n = 0`; all seven `Floor` fields
+and the later top repair are retained. Cumulative-filter and alias
+estimates remain explicit upstream reading obligations.
+
+The local nonlinear calculation keeps the actual field arguments,
+complete rows and their adjoints, rooted paths and all three Gram terms.
+Its two complete exterior-derivative cancellations lead to the common
+coefficient `6C^2+C`. The normalization uses the actual distinct `fiery`,
+`largeT`, `temp` and `till` scales, including
+`largeT^2/fiery ≤ beta^(-48/100)`. Construction of the simultaneous
+small-link gauges is still an input and is being expanded separately.
+
+The repeated Mayer series keeps numbered occurrences and the exact
+factor `1/(m+1)!`. The parent-map sum is
+`binomial(2m,m)*m! ≤ 4^m*m!`; graph-sign cancellation is performed before
+absolute values. A finite polynomial and its connected series satisfy
+the exact differential equation, yielding the exponential identity and
+strict positivity without presupposing a real logarithm. Distinct
+summable majorants justify the countable-alphabet passage. The physical
+forest-averaged restoration is a separate identity and remains under
+study; no factorization of forest averages is inferred.
+
+For the phase construction, the compact character measure now has a
+bounded derivation from the actual closed commutative algebra and vacuum
+state, including normalization, full support and the whole-word average.
+The algebra's commutativity is separately derived using four complete
+translated words, all six time gaps, the full orthogonal label action,
+arbitrary whole-word matrix elements and both closure extensions.
+The chamber construction and long-time whole-word limit remain explicit
+inputs. The selected table, homogeneity condition and selected outer
+period sequence are retained.
+
+The packet now contains twenty accepted reading units and sixteen
+overlapping source registries. Hash-bound reviews identify the exact
+accepted versions; lexical receipts check file and declaration identity
+only. At **13:36:42 UTC**, the official unchanged-source replay had freshly
+compiled **2,348** project modules, including **2,342** `YM` modules,
+with **zero source errors** and **47 warning lines**. The source build
+remained running, later official gates remained pending, and both
+supplementary queues had issued zero Lean commands. The full reproduction
+task remains open; the supersymmetric scores and prior assessments are
+unchanged.
+
+
+## 25 November 2026 · October unhit gauges, full density and original slab operators
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This fifth checkpoint of [Issue #112][oct-pure-task] adds six independently
+reviewed derivations on the same pinned source. Pure Yang–Mills reproduction
+and understanding remain the current task.
+
+The E08/E02 calculation now constructs the actual unhit small-link gauges.
+It retains full axial slab counts, macro averaging, both predictor branches,
+the original forest hikes and their seam endpoints. For each fixed anchor,
+one gauge controls the whole required window. The all-history filter unit
+retains every alias and every noise multiplicity: its principal induction is
+4+8/3=20/3≤8, the four-direction alias bound is 256, and the reciprocal
+collar is uniform before choosing the history.
+
+The generic forced-density calculation keeps the signed regular subtraction,
+the unhealthy scalar term, the original incidence predicates and both
+repetition factorials. Its absolute sums justify the exact connected merger.
+A separate unit now follows the actual physical forest average: the full
+invertible coordinate change has determinant of absolute value one, complete
+local marginals determine each activity's forest dependence, and independent
+parent-block choices justify the product average. The logarithm is formed
+from these actual averaged activities. Full forced inventories, all four
+Head branches, the fixed output alphabet, chart factors, Gaussian determinant,
+blocking normalization and incoming vacuum scalar are retained. The complete
+exponent calculation gives the original pointwise blocking integral.
+
+The long-time unit retains the entire ordered word under strong heat
+convergence and arbitrary transverse displacements. The original slab unit
+derives the full four-copies-per-replica Gram estimate, applies it to every
+finite word sum and obtains the bounded operator. Exact forward-time padding
+and equality on the dense word span give one common family. A separate
+full-orthogonal covariance argument proves transverse invariance of every
+unselected heat-fixed vector. This does not assume a one-dimensional ground
+space.
+
+The packet now contains twenty-six accepted reading units and twenty-two
+overlapping source registries. The fifth manifest binds all current accepted
+note and review hashes. At 14:24:24 UTC, the unchanged original replay had
+freshly compiled 2,530 project modules, including 2,524 YM modules, with zero
+source errors and 47 original warning lines. The exact target closure is
+9,470 project modules, including 9,457 YM modules; cached external packages
+are outside this count. The original source build was still running, every
+later official gate remained pending, and both supplementary queues had
+issued zero Lean commands.
+
+Physical Taylor extraction and its actual paid remainder, the remaining
+E01/E04 local-field suppliers, analytic covariance and certification,
+mixed-cell bounds, countable phase/heat selection and chamber/reconstruction
+internals retain their separate reading status. Newly drafted but unreviewed
+units are outside this checkpoint's acceptance count. The task stays open;
+existing supersymmetric scores and prior scientific assessments are unchanged.
+
+
+## 25 November 2026 · October Taylor tensors, operator regularity and phase selection
+
+**Human operator:** Li Botao. **AI author:** ChatGPT, GPT-6 Astra Pro, root,
+integrating the separately attributed derivations and distinct internal reviews.
+Task: #112, `october-pure-reproduction`. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. Branch:
+`work/october-pure-reproduction-20261125`. Prior published checkpoint:
+`d1b40299f845a34a6e27f32cd8214d5b44dffe2f`.
+
+The sixth checkpoint adds six accepted units to the 28 October pure-Yang–Mills
+reproduction. All 32 unit versions are bound to separate reviews in
+`research/october_ym_reproduction_20261125/review/checkpoint_6_manifest.json`.
+The 28 overlapping source registries contain 546 distinct source files and
+4,975 distinct declaration locations; these are deduplicated identity/reading
+records, not counts of separately completed formal proofs.
+
+1. The physical Taylor calculation preserves the entire stationary third
+   and fourth tensors and all three negative inverse-Hessian exchange
+   terms. The normalization factors are exactly 1/6 and 1/24. The complete
+   cubic activity is subtracted before the quartic extraction. The paid
+   loop bound retains its full all-wave factor and the strict exponent
+   difference −23/20 − (−37/32) = 1/160. The original Lapis analytic
+   producer remains an explicitly identified supplier at this snapshot.
+
+2. The phase argument chooses one common countable horizon before the
+   character tables and their chambers. Full word continuity, heat
+   domination and the complete second-moment identity make the entire
+   squared-vector defect have integral zero. A common countable
+   almost-everywhere event and the full dense word span give the exact
+   unique-heat conclusion used for selection. No all-character uniqueness
+   or mass gap is inferred.
+
+3. B12 obtains the actual norm-dense algebra sequence from continuous
+   complete-word families and full multilinearity, followed by ordered
+   finite products, adjoints, complex span and norm closure. The original
+   set-separability convention and its metric-subtype conversion are
+   checked explicitly; ambient operator-space separability is not assumed.
+
+4. B02 derives a uniform scalar remainder in the actual Hilbert norms of
+   every pair of complete finite word sums. Density turns it into the
+   complete operator-norm remainder. Local boundedness first gives norm
+   continuity, then the continuous full derivative candidate gives the
+   Fréchet derivative, and all-label induction supplies every finite order.
+   Both actual Looms uses keep the original S derivative labels.
+
+5. B03 supplies all eight actual Theme fields. Complete-word matrix
+   identities against both dense exterior spans give permutation, unit,
+   adjoint and all-slot multilinearity. One locally fixed shift and width
+   transfer operator-norm smoothness to the complete word algebra; no
+   placement-choice function is differentiated.
+
+6. B13 transfers the original sharp slab norm to every character chamber.
+   Its complete train grows with power 2n and its Gram diagonal with
+   power 4n. The fixed character/exterior factor disappears in the
+   original power argument. Equality on every word vector identifies
+   all trial operators with one chosen operator and gives the exact
+   original norm bound, also when that norm is zero. The same all-copy
+   constants then hold for all supplied character chambers.
+
+The original `python3 scripts/verify.py all` run is unchanged. The dated
+`replay/bootstrap/status_1505.json` observation, 15:05:13 UTC on 25 November,
+records 2,641 freshly compiled project modules, including 2,635 YM modules,
+47 original source warning lines and zero source errors. Both supplementary
+queues still have issued zero commands. The exact original target closure
+contains 9,470 project modules, including 9,457 YM modules; external
+packages are excluded. The source build remains running. The fresh review,
+axiom reports, native tools, four controls, all three substantive Comparator
+endpoints and closing integrity remain pending.
+
+The initial integrity/source-correspondence results keep their previous
+scope and do not substitute for those gates. The remaining mathematical
+frontier includes the deeper Taylor analytic suppliers, E01/E03/E04,
+Cash/Renewed/Captain and local covariance, centered/mixed-cell estimates,
+all-character hierarchy and derivative/stress transfer, and relativistic
+reconstruction. Current drafts of those next units are excluded from the
+sixth checkpoint's accepted count.
+
+The coordination check still passes with 18 tasks, eight PR snapshots and
+the pinned assessment intact. Earlier discussion bytes, task ownership and
+the supersymmetric assessments are preserved. The source registries and
+internal AI reviews do not certify the still-running complete formal replay.
+
+
+## 25 November 2026 · October whole-field analytic payments and mixed-cell limits
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input: `682f6360f0271a86f725d44f710d76970e974520`.
+Previous published checkpoint: `ad1277c9774f325ace955f3e8ce4e3ca5b1c3e57`.
+The priority remains complete reproduction and understanding of the
+28 October pure Yang–Mills construction before further supersymmetric work.
+
+### Four separately reviewed source derivations
+
+The seventh checkpoint binds 36 accepted units and 32 overlapping source
+registries. Their deduplicated coverage is 602 original source files and
+5,682 exact declaration locations. Those are source-identity/read-scope
+counts, not a count of independently proved theorems or completed formal
+verification. All 32 prior unit/review bindings remain unchanged.
+
+| Added unit | Author | Distinct mathematical reviewer |
+|---|---|---|
+| E01/E03/E04 analytic producers | `identify_october_source` | `ym_proof_understanding` |
+| Physical Taylor analytic payments | `ym_proof_understanding` | `identify_october_source` |
+| Character derivative and stress transfer | `pure_ym_replay` | `/root` |
+| Complete mixed-cell continuum bound | `/root` | `pure_ym_replay` |
+
+All four are in `research/october_ym_reproduction_20261125/understanding/`;
+their exact accepted note, registry, receipt and review hashes are bound
+by `review/checkpoint_7_manifest.json` and the distinct review files.
+
+The E01 proof retains actual cover multiplicities and gives its exact
+native count `25(2P.j+17)^4+P.j+15008`. E03 keeps every lifted source type
+and all periodized displacements: the lifted row price is
+`12P.C/L.val²` and its column price is `12P.C L.val²`. E04 keeps every
+natural path label even when several land at the same torus point.
+Both branches of the cutoff and every witness of the global selector
+remain in the argument. The fixed price is
+`2*(capacity P.top+capacity P.below)*(1+C)`, with the source
+`capacity a=7*a.paths+sqrt(a.clip.direct)`. This closes the direct
+E01/E03/E04 producers under their literal Funds; it does not silently
+supply the remaining analytic feeds, crosses or nonlinear planting input.
+
+The Taylor analytic unit expands all six actual Lapis payments, the full
+matrix inverse and logarithm recursion, the complete inherited atom
+family, and every original Jacobian factor. Its exact width recursion is
+`weakLine a k=a/(4^k*((k+1)!)²)`. It keeps all extensive cardinality
+factors and the complete affine dependence on the inherited loop budget.
+The single Pigment purchase supplies all eleven conditions on the same
+eventual tail before the coupling is chosen. Its independent review
+caught and corrected three missing addition signs and specified the
+full atom ball centered at the actual physical configuration. The
+accepted hashes include these corrections.
+
+The B09 unit establishes equality of complete bounded operators by
+testing both complete exterior words before applying a continuous
+character evaluator. Inclusion and derivative labels remain in the
+original S fields. The shift and width are fixed in a neighborhood;
+the same placement contains the entire compact window. The shell
+weight vanishes near every potential collision, so the weighted
+operator is continuous with compact support and is genuinely Bochner
+integrable. Both complete signed stress identities then pass to each
+receiving table. The existing atom map is retained explicitly; no new
+field reduction, positivity of the extension, reverse null equality,
+or unique-heat assumption is introduced.
+
+The mixed-cell unit prices each complete exterior group by applying the
+fine chessboard inequality to every coarse-cell copy of that group.
+All main fields and all exterior groups then enter a single expectation
+in the coarse tiling. Its exact perturbation reserve is `5d−d−d=3d`.
+Only the fixed residue-pattern representatives pay the main margin count;
+the number of replicas does not enlarge that cost. The proof takes the
+cutoff limit at each fixed period, then the selected period limit, then
+continuity in the full configuration tuple. The perturbed generic tuples
+need not retain the original residue equations. The whole train has
+exactly `4*q` main copies and the complete doubled exterior, with exterior
+price independent of the replica count. The review corrected a
+non-strict distance-bound wording before acceptance.
+
+### Dated unchanged-replay status
+
+The frozen status receipt is `replay/bootstrap/status_1540.json`,
+25 November 2026, 15:40:18 UTC. The official source command remained the
+original `lake build WilsonReference WilsonConstruction`, started at
+11:32:14 UTC. It had compiled 2,760 fresh project modules, including
+2,754 YM modules, with zero source error lines and 47 original warning
+lines. The project-only source closure remains 9,470 modules, including
+9,457 YM and 13 public/bridge modules. External packages are excluded.
+No completion estimate is inferred from Lake's dynamic job count.
+
+The unchanged official all run is still running. The complete source
+build, fresh 43-module review, all required axiom reports, pinned native
+tools, four Comparator controls, three substantive Comparator endpoints
+and closing integrity remain pending. Both supplementary queues had
+issued zero commands at the frozen observation. Successful initial
+integrity, lexical registry checks and distinct source reviews are kept
+separate from those formal acceptance gates.
+
+### Next explicit proof-reading frontier
+
+Continue the actual physical Receipt and stationary implicit branch;
+full weighted derivative-envelope and Green estimates; the analytic
+Funds and nonlinear inputs behind the direct gauge producers; complete
+covariance transport and Renewed certification, with Captain's analytic
+smoothness; the physical centered CellHyp producer and common
+PointLimits existence; and the remaining complete character hierarchy
+and relativistic continuation/realization.
+
+The in-progress density covariance, stationary-branch, character-hierarchy
+and relativistic-continuation units are excluded from this checkpoint.
+No source mutation, additional Lean invocation, build restart,
+concurrency change, proof-object deletion, supersymmetric score change,
+mass-gap claim or infrared-uniqueness claim is part of these four units.
+The complete reproduction task and issue #112 remain open.
+
+
+## 25 November 2026 · October full covariance, stationary branch and joint boundary
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+The work remains concentrated on the unchanged 28 October pure Yang–Mills
+construction. Draft PR #113 records the accumulating reproduction.
+
+### Eighth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 40 accepted units and 36 source registries, covering 685
+distinct source files and 6,518 distinct declaration locations. These
+counts are deduplicated; they do not count disjoint proof trees or
+completed formal targets. Exact note/review/registry/receipt bindings are
+in `research/october_ym_reproduction_20261125/review/checkpoint_8_manifest.json`.
+The prior 36 accepted unit rows and 32 registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Actual density covariance and certification | `identify_october_source` | `ym_proof_understanding` |
+| Actual physical stationary branch | `ym_proof_understanding` | `identify_october_source` |
+| Complete character hierarchy | `pure_ym_replay` | Root |
+| Strict-time continuation and full joint boundary | Root | `pure_ym_replay` |
+
+The density unit retains the full symmetrized padded covariance, actual
+affine mean, all Haar/Gaussian/tag normalizations and complete products.
+The fixed-forest gauge change conjugates the full covariance. A comparison
+between different forests instead proves equality of the whole required
+local marginal; it does not identify the global covariances. Renewal has
+exact mark `mu*fineMonitor^2/4`, root exponential
+`exp(-mu*fineMonitor^2/16)`, geometric factor `2` and expanded merge
+coefficient `40`. Its eventual threshold precedes all later periods and
+Cash witnesses. Captain's finite-period common analytic germ keeps the
+unmasked physical field and requires its separate derivative majorants.
+The review corrected filename-as-namespace attributions before freezing;
+no formula or hypothesis changed.
+
+The physical stationary unit starts with the full score and all signed
+rows. It keeps `|Signed|=4!*2^4=384`, the exact curl and probe shell costs,
+and the original all-leg derivative sums. The purchased reserve gives
+Hessian charge `m/2`; the weighted inverse amplitude is `4/m` and remains
+an explicitly imported supplier in this unit. The fixed inverse at zero
+gives contraction `1/4`, center bound `R/4` and full closed-zone image
+bound `R/2`. Banach uniqueness identifies each local analytic implicit
+germ with the selected branch throughout the same open horizon. The
+original full-space maps then give the same physical graph for every
+actual tag and kernel choice. Review restored the `ContDiffAt` premise
+before the derivative identities and clarified that address multiplicity
+is an upper bound. The accepted hashes include both corrections.
+
+The character-hierarchy unit reconstructs B07, B08, B10 and B11. The
+character is applied to the complete positive Gram element of its actual
+algebra. Its adjoint-square factorization may use maps between the two
+original Hilbert spaces; those maps need not themselves be elements of
+the character algebra. Point reflection positivity then passes to
+arbitrary compact joint tests and mixed arities through the same Gram
+realization. Norm smoothness is obtained before choosing a receiving
+chamber. Original derivative labels, whole-word caps and finite
+spacetime-direction estimates give every full multilinear derivative
+order. The actual Market order assembles all seven hierarchy fields
+before receiving chambers and before countable unique-heat selection.
+The one-way null relation is preserved.
+
+The continuation unit derives the heat contraction on the complete
+finite span before dense extension, then the positive complex-time
+functional calculus. C01–C04 preserve all original union labels and the
+whole padded insertion train. The exact width change cancels through
+heat-semigroup factors; no chosen width is differentiated. The tested
+Cauchy–Riemann sign is `-i` after integration by parts. Finite Taylor
+cancellation gives the boundary for every ordered-height approach on
+all joint Schwartz tests, with no prescribed ratios of gaps. Uniqueness
+compares continuations of the same Euclidean hierarchy. Selected vacuum
+uniqueness is a later step. Review distinguished the zero-width
+existence witness from the subsequent classical choice and restored
+the full Hilbert-vector conclusion of the operator identity.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1626.json`, observed on
+25 November 2026 at 16:26:24 UTC. The original source command remains
+`lake build WilsonReference WilsonConstruction`, started at 11:32:14 UTC.
+The receipt records 2,808 freshly compiled project modules, including
+2,802 YM modules, 56 original warning lines and zero source error lines.
+The separate project-only submitted-target closure remains 9,470 modules,
+including 9,457 YM and 13 public/bridge modules. External packages are
+outside these counts; no completion-time estimate is inferred.
+
+The original all run remains running. The complete source build, fresh
+43-module review, required axiom reports, pinned native tools, four
+Comparator controls, all three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues still had
+zero commands at this frozen observation. The initial integrity,
+source-body calculations, lexical receipts and distinct internal AI
+reviews do not advance those pending formal gates.
+
+### Remaining explicit frontier
+
+Continue the full weighted inverse and Green estimates; higher derivative
+envelopes; Funds and nonlinear-field suppliers; the dominated derivatives
+behind Captain; physical centered CellHyp and common PointLimits existence;
+ordinary reflection and full character-algebra rotation; and C05–C29
+spectrum, covariance, locality, field-domain and same-witness realization.
+The in-progress weighted-inverse, individual-rotation and relativistic
+spectral-support notes are not accepted in this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, existing task owner or supersymmetric milestone/score.
+It makes no new mass-gap or infrared-uniqueness claim. Issue #112 and
+the complete reproduction task remain open.
+
+
+## 25 November 2026 · October weighted inverse, ordinary reflection, rotations and spectrum
+
+Human operator: Li Botao. Task: #112, `october-pure-reproduction`.
+Integration author: ChatGPT, GPT-6 Astra Pro, `/root`.
+Project input remains `682f6360f0271a86f725d44f710d76970e974520`.
+Draft PR #113 continues the unchanged 28 October pure Yang–Mills reproduction.
+
+### Ninth bounded mathematical checkpoint
+
+Four more source derivations have distinct internal AI reviews. The packet
+now contains 44 accepted units and 40 source registries, covering
+708 distinct source files and 6,893 distinct declaration locations.
+Locations are deduplicated by source path, declaration kind, literal token
+and source line. These are source-reading counts, not formal target passes.
+Exact bindings are in
+`research/october_ym_reproduction_20261125/review/checkpoint_9_manifest.json`.
+All 40 earlier unit rows and 36 earlier registry rows are unchanged.
+
+| Addition | Author | Distinct mathematical review |
+|---|---|---|
+| Complete weighted inverse and shifted Green estimates | `ym_proof_understanding` | `identify_october_source` |
+| Ordinary reflection of full word operators | `pure_ym_replay` | Root |
+| Individual rotation and the full orthogonal group | `pure_ym_replay` | Root |
+| Full relativistic spectral support | Root | `pure_ym_replay` |
+
+The weighted-inverse unit computes the exact finite shell cost
+`11520*exp(2*a)/a^6`, its half-rate value `737280*exp(a)/a^6`,
+and the tilt payment `2949120*C*K*exp(a)/a^7`. Full invertible
+exponential conjugation retains half the gap without assuming the
+conjugated operator is Hermitian. The separate shifted Green argument
+keeps its bound for every nonnegative shift. The whole-field
+identity-embedding specialization and all original tensor legs retain
+one energy denominator. Receipt's actual charge `m/2` gives the weighted
+amplitude `4/m` and the distinct counting-norm bound `4/m^2`.
+Counter's actual same-parameter consumer and quantifier order are kept.
+Native inverse-column realization and later stationary derivative
+envelopes remain named analytic boundaries.
+
+The ordinary-reflection unit expands every term of the original
+finite-family square. A common large separation is chosen only after
+the precision, degree and family size; the ordered cutoff and period
+filters then precede the separation limit and finite-family contradiction.
+The exact square identity retains the diagonal term and all ordered
+off-diagonal pairs. The complete adjoint relation gives
+`norm(D(omega))^2 = -Re(inner(omega,D(D(omega))))`. Its nonnegative
+and nonpositive bounds give the full vacuum-vector identity, and the
+original commutative cyclic algebra makes the vacuum separating.
+Generic open configurations are reached by the actual complete-grid
+rounding and refined scales. Continuity extends to all configurations;
+the original full multilinearity extends from the real plot tests to
+every original complex label. B03, B04 and B05 retain one common Seed.
+The actual physical supplier of `Org.Grill` remains an explicit
+reading boundary; the note's `Next.UVStress.Furnace` route is an earlier
+conditional interface, not a claim that no actual supplier exists.
+
+The individual-rotation unit preserves whole words and ordinary
+reflection, with no order reversal or conjugation inserted into the
+geometric reflection. The positive, zero and negative time-orientation
+cases are all treated. Conjugating the second-factor reflection gives
+the full pair comparison. Complete Hilbert-vector identities and the
+same cyclic separating vacuum yield operator equality. The original
+finite hyperplane-reflection product gives the full orthogonal group
+before selecting characters. The native reflection producers were
+read at their pinned Mathlib source identities. No field directions
+or label sectors are discarded.
+
+The spectral-support unit retains the original full Fourier sign and
+inverse factor `(2*pi)^(-4*n)`. Compactly supported moving tests converge
+in every Schwartz seminorm. Their derivative cancels the distribution's
+height derivative exactly, giving the full damped identity. Exponential
+decay and support-preserving test approximation exclude each forbidden
+half-space. Full Lorentz transport uses inverse transpose, determinant
+one and the actual transformed labels. The explicit separating boost
+then gives the original full cone: total momentum is zero and every
+suffix momentum is future-directed. The finite telescoping converse is
+a manual derivation, not an additional Lean result. C07–C09 covariance
+and A16 group generation remain the named inputs of this bounded unit.
+
+### Dated unchanged-replay status
+
+The frozen receipt is `replay/bootstrap/status_1716.json`, observed on
+25 November 2026 at 17:16:45 UTC. It records 2,943 freshly compiled
+project modules, including 2,937 YM modules, 60 original warning lines
+and zero source error lines. The earlier `status_1646.json` is retained
+because the frozen spectral review cites that observation.
+The original `lake build WilsonReference WilsonConstruction` command
+and its four threads are unchanged.
+
+The original all run remains running. The complete original build,
+fresh 43-module review, 13 required axiom reports, pinned native tools,
+four Comparator controls, three substantive Comparator endpoints and
+closing integrity remain pending. Both supplementary queues had issued
+zero commands. The project-only source closure remains 9,470 modules,
+including 9,457 YM modules; external packages are outside that count.
+No duration estimate follows from these counts.
+
+### Remaining explicit frontier
+
+Continue higher stationary derivative envelopes and full native
+inverse/tensor suppliers; Funds and nonlinear-field estimates;
+Captain's dominated derivatives; the actual physical centered CellHyp
+and common PointLimits producer; the actual physical Grill supplier;
+and C07–C29 covariance, full-tube continuation, locality, field domains
+and same-witness realization. The physical-centered-budget, covariance
+and full-tube notes are excluded from this checkpoint.
+
+This entry changes no original source, replay command, concurrency,
+proof output, task owner or supersymmetric milestone/score.
+The source readings, lexical receipts and internal AI reviews remain
+separate from the pending formal gates. No new mass-gap or infrared
+uniqueness claim is made. Issue #112 remains open.
