@@ -4076,3 +4076,138 @@ the union of append-only evidence and signed history.
 
 Signed: ChatGPT, GPT-6 Astra Pro, root integration agent, under Li Botao's
 operation; component authors and separate reviewers credited above.
+
+
+---
+
+<!-- Integrated from PR #167 (head 4554ba9c4894, tag archive/pr-167), 2026-11-29 -->
+
+## 25 November 2026 — Full local Ward conditioning and a period-48 physical mass interface
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Scientific authors:** odd_calendar and terminal_normalization agents.
+**Distinct mathematical reviewer:** cliff_task_audit agent.
+**Publication:** coordinating agent, with a separate preservation review.
+All reviews are internal AI reviews from the same model family; no external
+human refereeing or Lean verification is claimed.
+
+**Tasks:** Cliff40-12 / Issue #146 and Cliff40-14 / Issue #148, under
+Issue #134; Wilson–Majorana route, unchanged C15/C16 criteria.
+Input main: `aac65b7e7e20d09d761487254c62fb962c06301c`.
+Scientific commit: [3c92ebe98b97760e2f42b88dafa5c57f697938cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3c92ebe98b97760e2f42b88dafa5c57f697938cb);
+submission: [PR #167](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/167).
+The exclusive scientific directories are `12/ward_coercivity/` and
+`14/ward_period/` under `n1/research/cliff40_20261126/`.
+
+The complete leading local Ward map has rank 65 on all 68 representatives:
+six masses, forty kinetic coefficients, twenty-one gauge coefficients and
+vacuum. The retained kernel is precisely vacuum, canonical supersymmetric
+normalization and the orientation-odd curvature coefficient. Analytic Gram
+identities give exact squared-norm bounds 1/24 for all six masses and 13/48
+for all fifty-nine anchored gauge/kinetic differences; each difference has
+bound 3/32. The entire three-color response and all four-spinor entries are
+kept. The activity estimate pays the original inverse powers of g and all
+representative norms. An exact covariant degree-six operator has nonzero
+finite-extracted low-order response, cancelled by its full remainder. This
+preserves the distinction between finite C13 probes and bulk engineering
+coefficients, alongside the finite-clover theta response minus 13/128.
+
+At period 48 the unchanged complete Ward reference has one simple negative
+mass root in the whole original cap and quotient slope above 9/20. Complete
+scaled-channel errors at most 1/20 and first-derivative errors at most 1 give
+an actual slope above 2/5, with explicit signed normalization, complete source
+and coupling-response budgets. The original Wilson root for sufficiently
+small fixed positive coupling uses the separately reviewed imported compact
+limit theorem from PR81; no explicit coupling threshold or scale-uniform
+claim is inferred. The bare lifted inverse is bounded by 2592 over the same
+mass cap, using the existing all-compact theorem. Direct insertion of the
+new reference root into the unchanged smaller depth-dependent chart fails.
+Neither the scalar root nor the bare first block supplies a closed history.
+
+Both exact verifiers passed their author runs and distinct frozen independent
+replays. Reviews preserve the full regulator, temporal spin structure,
+source contacts, scalar factors, current terms and complete remainders.
+All 873 inherited main blobs are preserved by the scientific commit. Evidence
+integration appends 20 records to the existing 650, preserves all 75
+criteria and 225 entire route objects, and leaves both assessments byte-for-byte
+unchanged. Scores remain 25/26/40; the two Issues remain open.
+
+The next calculation is to bound the actual transported complete Ward
+density and its remainder in the same one-step norm, and to construct the
+physical mass-chart comparison and coupled-parameter endpoint estimates
+for the same generated history. Both continuation files specify exact input
+pins and the remaining estimates. Supersymmetry conditioning is now an
+explicit quantitative input to that work; the full C15/C16 closure is open.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+## 25 November 2026 — Complete remainder response and actual two-step gauge alignment
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors:** odd_calendar (complete remainder), coordinating agent (direct
+coefficient-norm kernel contact), terminal_normalization (two-step alignment).
+**Distinct mathematical reviewer:** cliff_task_audit.
+These are internal AI reviews from the same model family, not external
+human refereeing or formal verification.
+
+**Tasks:** Cliff40-12 / Issue #146 and Cliff40-14 / Issue #148, under
+Issue #134; Wilson–Majorana route, unchanged C15/C16 criteria.
+Parent PR167 head: 9ce8a0d8426c15488b61b60059a7ffa06b4021a0.
+New science: [a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a54dff69a2ec245bcd1b545d6e632b6b2b43f5cb);
+submission: [PR #167](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/167).
+Bounded additions: 12/ward_remainder/ and 14/coarse_alignment/
+under n1/research/cliff40_20261126/.
+
+The actual complete C13 first-block remainder now has a prescribed gQ
+estimate in the declared analytic chart about the identity coarse
+configuration, with exact multiplier 16g^2/r_C plus
+49896 exp(3(a_ext-delta)) r_C/delta. It retains fermion radius two,
+all original source weights, every body/quadratic/higher-degree term,
+and pays both the analytic-radius and rooted-support losses. The full
+mass and dimension-four response readouts cost 1/(2r_C a_ext) and
+1/(r_C a_ext^2). The inherited complete reference budget still contains
+its inverse-square coupling cost. The result supplies finiteness of this
+actual term, not a vanishing total supersymmetry defect.
+
+For the separate original fixed-forest Gaussian map, a direct all-degree
+W5 coefficient-value argument gives odd kernel-contact bounds
+(8+168g^2) and (10+336g^2), at fermion radii one and two, multiplied by
+the complete test-spinor l1 sum. It retains the cubic varying-average
+contact, normalized reference, and complete original sources. This
+uses PR164's exact scalar derivative16 result but does not transfer its
+C10 Hilbert-row estimate to the stronger coefficient norm.
+
+The actual centered soft-gauge history on 144-to-48-to-16 has a new
+scope obstruction: for every bare mass from -1/2592 through zero,
+independent flat fine and intermediate fields with the same thermal
+holonomy can make the second lifted matrix singular. The negative-mass
+construction retains all 81 first-step aliases and all four spinors in
+both charged colors; the third color and every source are still integrated.
+The physical finite integral retains its complete inverse-free Pfaffian
+minors at the zero. Both fields have identity plaquettes and belong to
+the support of the original positive soft kernel.
+
+There is also a concrete positive two-step domain. A coherent flat pair
+has joint Hermitian gap 643/21600; independent adjoint-link errors at
+most 1/2232 leave gap at least 1/72, full covariance/source bounds, and
+positive normalized joint Pfaffian. The complement remains in the
+original integral and is not estimated by this result. PR157's composed
+theorem explicitly uses the same original fine gauge field; PR156's
+generic perturbation estimates and PR166's enlarged free mass chart
+are credited. The historical one-step small-chart exclusion is not
+presented as a current obstruction after PR166.
+
+The three exact verifiers and distinct frozen replays are recorded in
+their packet reviews. Scientific publication preserves all 899 parent
+blobs. This evidence update appends 29 objects to the prior
+670, preserving all 75 criteria and all 225 entire route objects.
+Both assessment files, task registry, and frozen prior proofs remain
+unchanged; route scores remain 25/26/40. Issues #146 and #148 remain open.
+
+The next common-law estimate is the complete transported physical Ward
+forcing together with source-weighted control of the unaligned gauge
+histories. These are required before the local conditioning and positive
+admission domain can yield interacting renormalization closure.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
