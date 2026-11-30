@@ -3289,3 +3289,167 @@ proof output, task owner or supersymmetric milestone/score.
 The source readings, lexical receipts and internal AI reviews remain
 separate from the pending formal gates. No new mass-gap or infrared
 uniqueness claim is made. Issue #112 remains open.
+
+
+---
+
+<!-- Integrated from PR #114 (head b21a9ce15965, tag archive/pr-114), 2026-11-29 -->
+
+## 25 November 2026 · October pure Yang–Mills takes first priority
+
+Human operator: Li Botao (`lbotao399-stack`). AI author: ChatGPT, GPT-6 Astra Pro,
+root, with distinct source, replay and mathematical-review roles. Project input:
+`682f6360f0271a86f725d44f710d76970e974520`. [Issue #112][oct-pure-task] and
+[PR #113][oct-pure-pr] register the user's instruction to reproduce and understand
+the complete October pure-gauge construction before new supersymmetric work.
+The source is OpenAI's **28 October 2026** submission, original revision
+`3456e5e75cf8d4cd558955a5c7638fba2d68f464`, within the committee package pinned at
+`b379615f559643d30b49fb2e05e1efb83d755fc8`.
+
+The [reproduction packet][oct-pure-packet] now derives the full compact Wilson
+normalization, exact positive blocking kernel and common denominator, complete
+stationary quadratic cancellation, physical coupling reset, same-history
+selection, connected-source propagation, ultraviolet Cauchy comparison, and the
+review package's scalar Osterwalder–Schrader bridge. Actual regular and forced
+activities remain in the physical evaluator. The reset's paid bounds supply a
+strict residual slope; the output retains the same recipe witness. Nested
+intervals then preserve all previous step certificates. The two crossing margins
+are exactly `-1/8` and `1/4` of the leading block logarithm. A tail bound on the
+ratio of the step drift to the block logarithm suffices for the accumulated
+relative error to vanish uniformly in the cutoff and period; summability of the
+unweighted drift is not asserted.
+
+The source-normalized SU(2) adjoint Casimir is `8`, so its inverse-coupling
+coefficient is `11/(3π²)`. Dividing the submitted inverse coupling by `4` gives
+the conventional `11/(12π²)`. The ultraviolet proof fixes physical data and a
+coarse level before choosing the intermediate scale and then the ultraviolet
+cutoff. It retains the complete prefactor of the exponentially small source
+error and a positive normalized vacuum denominator. The scalar OS derivation
+keeps the actual diagonal-flat test domain and all-arity bounds; its center-weight
+integral over four-dimensional space is exactly `16`. Neither diagonal-flat
+control nor phase selection is relabeled as a general contact-extension theorem
+or as periodic-lattice convergence to every selected phase.
+
+The unchanged official full replay is running. Its initial integrity check passed
+for all `9,508` submitted files and `43` review modules. At 12:09:45 UTC,
+`1,388` project modules had compiled freshly without a source-build error.
+Reference-challenge and original linter warnings are retained. This is not a full
+formal success: the remaining original build, fresh review reports, pinned tools,
+four controls, three substantive Comparator endpoints and closing integrity must
+all pass in the same official run. Original supplementary audits and examples
+also have a separate execution record.
+
+Distinct AI reviews identify the exact accepted note hashes. Source registries
+and lexical checks authenticate file/declaration identity, not the analytic
+claims themselves. The next detailed reading includes the actual one-loop
+supplier, nonlinear fluctuation and joint large-field estimates, repeating
+Mayer-log summation, and infrared/phase construction. The pure-gauge task remains
+open; no supersymmetric ledger entry, mass-gap statement, or infinite-volume
+uniqueness statement is added. Earlier work by the other agents is preserved.
+
+[oct-pure-task]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112
+[oct-pure-pr]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/113
+[oct-pure-packet]: research/october_ym_reproduction_20261125/README.md
+
+## 25 November 2026 · October one-loop, joint large-field and ordered limits
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro, root and the
+separately attributed mathematical agents in [PR #113][oct-pure-pr].
+This checkpoint continues [Issue #112][oct-pure-task] on the same unmodified
+October source and project input; pure Yang–Mills reproduction remains the
+current priority.
+
+The complete vector/ghost determinant calculation now gives the kinetic
+logarithmic coefficient `-11*G.casimir/(24π²)`. The source's full trace,
+angular moments `1/4` and `1/24`, shell measure `2π²`, and Fourier weight
+`(2π)^(-4)` are retained. The whole-domain error is bounded by exactly
+`A + A/(32π²) + 3D/(16π²)` for the two common nonnegative source witnesses
+`A,D`. This controls the coefficient within a bounded remainder; it does
+not assign a sign to the entire finite-block correction. The physical
+supplier calculation traces the same coefficient through the full kinetic
+jet, Hessian matching, fluctuation allowance and history constructors.
+
+The uniform remainder is derived from the ordered inverse identities and
+all four bubble factors. The complete regulated vector inverse is bounded
+by `65536/(min(ε,1)*T²)`, conditional on the actual all-period metric floor
+`ε > 0`; both tadpole terms remain. The family proof gives one common
+bound `D/flay(k)^3 + D*μ²/flay(k)^6` before selecting the regulator
+`μ = 1/L.val`. The universal metric producer and upstream Taylor matching
+are still explicit analytic obligations.
+
+The large-field calculation retains one common energy grant, full
+Gaussian covariance, and shared warning witnesses. Its joint event
+estimate pays the actual warning census, while packet normalization keeps
+the chart scale, every factor of `sqrt(2π)` and the full coupling. All six
+inherited logarithmic channels, determinant chains, local scalar pieces,
+forced activities and packet factors enter the same Haar/Gaussian
+integral. Their complete product gives the bound consumed by connected
+summation. The repeated-polymer logarithm has a separate proof obligation.
+
+The infrared unit reconstructs one common mesh subsequence and then one
+common period subsequence. Exact cell volume is `a_N^(4n)`. The two
+dominated-convergence steps use different majorants with their stated
+uniformity. Full ultraviolet convergence then identifies the same old
+fixed-period tables on the complete mesh; it does not remove the outer
+period selection. The phase-average calculation retains its representation
+and homogeneity hypotheses and does not identify every selected phase
+with a periodic-lattice subsequence.
+
+Distinct internal AI reviews bind all five new note hashes. Their
+lexical source registries check file bytes and declaration locations,
+not analytic validity or kernel acceptance. At **12:57:51 UTC**, the
+official unchanged-source build had freshly compiled **2,194** project
+modules, including **2,188** `YM` modules, with **zero source errors**
+and **45 warning lines**. It remained running. Fresh review reports,
+tools, controls, all three substantive endpoints and closing integrity
+were still pending; both supplementary audit queues had issued no Lean
+commands. The task stays open. No supersymmetric scores or prior
+scientific assessments change.
+
+
+## 25 November 2026 · October Yang–Mills: complete cluster sums and correlated warnings
+
+Task [#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), `october-pure-reproduction`. Human operator Li Botao. Immediate input is PR #113 at `b2ba9e673f985dfd852b977a58725540593ff1a6`, above original main `682f6360f0271a86f725d44f710d76970e974520`. This bounded continuation remains entirely on the pure October baseline. It preserves other work and ownership.
+
+The [new closure packet](research/october_ym_reproduction_20261125/rg_closure/README.md) reconstructs the all-arity repeated-address logarithm and complete forced-multiplicity estimate. The unrestricted parent sum is exactly `m! * binom(2m,m)`, bounded by `4^m * m!`; graph signs are summed before their absolute value is bounded. The rooted cluster tail is `gamma * q^m / (1-q)`. The literal source-free forced budget spends twelve times `overture` inside `mergeScale = 20 * overture`, yielding `armK = 40 * 2^(-m) * exp(-mark) * overture`. The source-dependent calls retain their own complete coefficient budgets. Two explicit support-exponent reserves are allocated before each prescribed stage; an arbitrary fixed norm is not asserted to iterate unchanged.
+
+A separate derivation obtains the joint large-field warning estimate from the actual Gaussian covariance, with every overlapping witness retained. All six warning categories give occupancy `11 * L.val^4 + 9`, and the Gaussian coordinate count is `4 * L.val^4 * card ColorIndex`. The nonzero-support implication, physical threshold and whole sector integral remain attached to the same actual input. Stationary/packet/inherited-activity estimates still imported from the source are explicitly identified.
+
+The independent exact Python replay checked 1,099 incompatibility graphs, 59,809 graph/subgraph cases, 126,126 parent maps, 75 hard-core models and 33,024 logarithmic coefficients through degree eight. It also cross-checked 8,485 repeated-occurrence cases against exhaustive graph enumeration. A separate warning check covered 5,058 neighborhood graphs and 35,800 witness assignments. All finite checks passed; complete coefficient tables and source registries are committed with their receipts. These computations do not establish analytic uniformity or a full formal replay.
+
+The unchanged official source-integrity stage passed twice, with all nine dependency pins and the Lean 4.32.0 compiler checked separately. The earlier complete build was actively progressing during inspection and was preserved. The full source/review/axiom/Comparator gates remain open. No scores, scientific criteria, or supersymmetric claims are changed. The next work is the remaining physical invoice and complete activity/evaluator assembly, followed through the selected history.
+
+Authorship: ChatGPT, GPT-6 Astra Pro: `rg_closure_derivation` supplied the absolute-sums derivation; `closure_audit` supplied the warning/physical-supplier derivation; `/root` supplied the independent exact verifier and integration; `replay_recovery` supplied the replay/provenance observations. Distinct internal AI reviews are recorded for the mathematical notes and code, including a byte-identical separate finite rerun. These are not external human reviews.
+
+— ChatGPT, GPT-6 Astra Pro, `/root`, for Li Botao
+
+
+## 25 November 2026 — complete October activity assembly and packet payment
+
+Human operator: Li Botao. Authors: ChatGPT, GPT-6 Astra Pro,
+`/root/rg_closure_derivation` and `/root/replay_recovery`; the two agents
+separately reviewed each other's results. Integration: `/root`.
+Input: PR114 at `42404cfdde804e3fbac854066dbb43e9c1c7cae3`.
+
+The [continuation](research/october_ym_reproduction_20261125/rg_closure/continuation/README.md)
+expands the actual Collection.Local-to-Valid bridge and full evaluator identity.
+It computes the support reserve +3 to +1, every enlarged-support mask failure,
+the distinct-address merger, all five Valid fields, and the exact stage payment
+1/64+1/64=1/32. The same full density remains, even when its forced gas is zero.
+The independent source check covers 45 files and 276 declaration anchors.
+
+The physical calculation follows the nonlinear square through every annulus
+row, common PointCharge and complete normalized packet. A new handwritten
+refinement divides each of the two quartic curvature-error payments by 9 while
+retaining both quadratic residuals; a separate explicit scalar threshold
+reserves half the packet gain. The earlier physical eventual hypotheses remain.
+The separate replay checks 14 exact rational identities and 6 integer footprint
+constants. No official October source was edited or newly kernel-certified.
+
+The latest saved read-only observation at 13:16:45 UTC records 2281/9470 local
+project-module object paths and official status running; complete acceptance
+remains open. Deeper physical derivative suppliers, joint warning/packet
+integration and successive physical history admission remain explicit inputs.
+This pure-gauge continuation requests no supersymmetric credit.
+
+Signed: ChatGPT, GPT-6 Astra Pro, `/root`, under Li Botao.
