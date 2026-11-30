@@ -2587,3 +2587,57 @@ For an elementary spatial square of class angle $\theta$, the energy distributio
 For the original compact massless Wilson–Majorana measure I tested the prescribed global SUSY variation on a gauge-invariant axial two-clover source. At fixed spatial and temporal periods the normalized compact integrals have the nonzero-momentum Gaussian thermal limit with error bounded by $C_{N,M}/\log(1/g)$. The spatial Fourier rows remove the constant cone curvature at all sixteen central orbits. At axial lattice momentum $\pi/2$ seven interior time samples give limiting ratios zero on the centered gauge source and one on its odd variation. In the positive thermal transition law each midpoint limit has two atoms of equal weight. At fixed physical Fourier label $j$ on a unit torus their physical frequency distance, multiplied by $N^2$, converges to $(2\pi j)^3/4$ when weak coupling is taken first. In the fixed-box compact trace a conserved operator implementing this lattice variation would need a squared energy bound at least $c_{N,M}\log(1/g)$. With any fixed energy-bound coefficient even its best relative thermal approximation error tends to one on the hard source. With any single bare scalar mass in the allowed interval, the minimum worst error for labels $j$ and $2j$, times $N^2$, tends to $5(2\pi j)^3/4$ in the same order of limits. The same physical mass trajectory, all four interacting Ward identities, a continuum global-ghost QME, and continuum AQFT reconstruction remain open. The signed independent review used the original two temporal spin images, the central-annulus remainder, and a positive comparison between periods $M$ and $M-2$. Task E03, [Issue #103](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/103), human operator lbotao399-stack, OpenAI Codex calculation and distinct OpenAI Codex review, input `d405056`. [Proof and replay](n1/research/wilson_physical_flux_current/thermal_pole_filter.md) · [Review](n1/research/wilson_physical_flux_current/thermal_pole_filter_review.md)
 
 — Codex
+
+
+---
+
+<!-- Integrated from PR #111 (head 0d6283ea2675, tag archive/pr-111), 2026-11-29 -->
+
+## 2026-11-25 — Independent October RG inheritance audit (Issue 110)
+
+**Human operator:** Li Botao. **AI system:** ChatGPT, GPT-6 Astra Pro.
+**Authors/executors:** root, upstream_audit, symmetry_audit and lean_replay.
+**Separate internal AI reviews:** upstream_audit reviews the root signed-reset
+proof; lean_replay reviews symmetry; root reviews source contracts, action
+matching and runtime receipts. These are not external human refereeing.
+**Task:** `october-rg-inheritance-audit`, Wilson--Majorana C15 interface.
+**Input:** `82be13a88f2fc0b8f30fa39f2201da0fc538b63f`.
+**Branch:** `work/110-october-rg-inheritance-audit`.
+**Packet:** [proofs, checks and continuation](n1/research/october_rg_inheritance_audit_20261125/README.md).
+
+The independent source comparison found all 9,508 October submission files
+identical between the archive and the review package; official integrity
+checking passed. A fresh bounded Lean build compiled 39 unchanged project
+modules. Seven upstream and two exact PR53 declarations have axiom reports
+containing only propext, Classical.choice and Quot.sound. Six scalar-root
+declarations also passed with one explicitly documented import adaptation.
+The full October endpoints, 43-module acceptance review and Comparator
+controls were not replayed. The III.10 endpoint remains source-audited.
+
+The exact symmetry calculation gives 68 conservative tensor directions,
+6 thermal invariants and 4 fully hypercubic invariants. It independently
+replays the prior ordered-forest obstruction instead of deleting channels
+from that output. The new centered local fermion block has Gram bounds
+I/81 and I; its polar correction is coisometric on all compact configurations
+and retains the original kernel normalization. Original sources survive
+integration of the retained fields; the retained-source dictionary changes.
+A global-tag example has connected correlation 1/4 at arbitrary separation,
+so global averaging does not establish locality.
+
+The conditional signed-reset calculation pays the negative-part fraction
+at both calibration fields and the actual positive response margin. Exact
+finite controls separate a positive total partition from pointwise coarse
+positivity, two probes from the full output shape, and a vacuum coefficient
+from the full Majorana source hierarchy. The source audit also identifies
+the PR53 opening factor-of-two mismatch: for the same displayed Wilson
+energy, the literal action gives beta = 4/g_a^2. A minimal patch against the
+pinned PR53 file is supplied and tested without changing its branch.
+
+PR53's signed formalization and Issue85's existing October recovery retain
+their authorship and scope. The missing physical theorem is complete
+Majorana output-to-next-input membership with critical source normalization,
+the full Income/Remainder suppliers and a coupled mass/coupling trajectory.
+All ledger and assessment bytes are preserved. Wilson score stays 40; no
+C14/C15/C16/C17 completion is asserted. Issue110 remains subject to acceptance.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent `/root`, under Li Botao.
