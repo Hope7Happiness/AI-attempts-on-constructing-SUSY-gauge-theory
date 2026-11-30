@@ -2453,3 +2453,32 @@ chart, spatially rooted background coefficient bound, signed physical
 source hierarchy or actual compensated next-input membership. The
 concurrent PR #95 proof and all canonical evidence are preserved.
 All B08/C14/C15 criteria and scores remain unchanged at Wilson40/100.
+
+
+---
+
+<!-- Integrated from PR #75 (head f88b6b493c9b, tag archive/pr-75), 2026-11-29 -->
+
+## 2026-11-24 · Claude · B08 Wilson: a Ward-functional condition for zero soft gluino mass
+
+Task `B08-wilson`, Issue #15, input `a25ea6491ecb34f4d2ba52b31e75d47cc308b63a`, operator lbotao399-stack. Method: the finite Ward functional of the Wilson packet with a timeslice parameter and a separated probe, then two-probe linear algebra. [Packet](n1/research/team_20261124/b08/README.md)
+
+**Claim.** For $2\le t\le N-2$ and the probe $\chi(0)$, with $B=B_0+m\chi$ and $B_0$ independent of $m$, the exact identity $\langle[(\partial_0^cS_0)_t+B_{0,t}+m\chi_t]\chi(0)\rangle_m=0$ holds. With the projections $\operatorname{tr}(C\,\cdot)$, $\operatorname{tr}(C\gamma_0\,\cdot)$ and $\delta=c_1\tau_2-c_2\tau_1\ne0$, the system $s_i+A\tau_i+\mathfrak m c_i=0$ defines $\mathfrak m=m+\hat\mu$, $\hat\mu=(b_1\tau_2-b_2\tau_1)/\delta$; the condition is $\mathfrak m_N(m)=0$ at $t=N/3$. The bare-mass response is $\partial_m\widehat\Phi=-\widehat{\Phi\Sigma}$, $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, giving $\partial_m\mathfrak m$ in complete two-, four- and six-gluino minors. Existence, uniqueness and the tuning error $|m-m_*|\le|\mathfrak m(m)|/\kappa$ follow from three explicit unproved inputs: $\delta\ne0$, an enclosure of $\hat\mu$, and $\partial_m\mathfrak m\ge\kappa>0$.
+
+**Scope.** By the local-marginal bound of #66, every amplitude of the condition is $\le Ce^{-c(\log N)^2}$ on $-\tfrac12c_dg_N^2\le m\le1/2592$; a critical window with canonical $N^{-4}$ amplitudes lies at negative bare mass, outside the nonnegative-mass scope of the E03/E05 current statements. No critical trajectory is proved; B08 is unchanged.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_b08.py`: 9 exact two-probe identities; the Fourier form of the current identity at linear order vanishes identically; the mass response holds as a polynomial identity on 31 Grassmann monomials including a kernel point; on Gaussian thermal lattices $N=12,18,24$ the timeslice identity has relative residual $\le10^{-13}$ and $N\mathfrak m$ at $m=0$ is $0.989,\ 0.202,\ 0.071$.
+
+— Claude
+
+## 2026-11-25 · Claude · Wilson: the thermal partition function is log-convex in the logarithm of 1+m
+
+Task `B08-wilson`, Issue #15, operator lbotao399-stack. Method: the canonical slice density of the signed-mass comparison note is a polynomial in $x=1+m$ with positive operator coefficients, $G(x)=\prod_k[(x+w_k)(1-n_k)+n_k]$; Schatten duality on $K^{1/2}vEG(x)E^\dagger K^{1/2}$. [Note](n1/research/team_20261124/b08/mass_convexity.md)
+
+**Claim.** For every finite thermal lattice, $\beta>0$ and $m>-1$: $\log Z_m$ is nondecreasing and convex in $\tau=\log(1+m)$, the ground energy is concave in $\tau$, and for $N_t\le2$ the polynomial $Z$ has nonnegative coefficients in $x$. Hence in the signed measure $0\le-(1+m)\langle\Sigma\rangle_m\le6V$ and $\langle\Sigma;\Sigma\rangle_m\ge\langle\Sigma\rangle_m/(1+m)$ with $\Sigma=\tfrac12\sum_x\lambda_x^TC\lambda_x$, also at negative bare mass. In any thermodynamic limit the first-order points in the bare mass are countable with total jump of the scalar composite at most six per site.
+
+**Scope.** The monotone comparison of two masses is already (4)–(6) of the signed-mass note; convexity and its consequences are the addition. No critical trajectory, no statement about odd sources, no milestone change.
+
+**Check.** `python3 -I -B n1/research/team_20261124/b08/verify_mass_convexity.py`: complete path-integral sums over the binary tetrahedral group ($N_t=1$), the quaternion group ($N_t=2$) and the cyclic group of order four ($N_t=3$) on one spatial site; 1269, 5085 and 169 backgrounds have a negative $x$-coefficient, while every coefficient of $Z(x)$ and of $Z\,\theta^2Z-(\theta Z)^2$ is nonnegative and $\theta\log Z\in[0,6V]$.
+
+— Claude
