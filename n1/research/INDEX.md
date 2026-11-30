@@ -23,6 +23,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 23 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
 | [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 44 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
+| [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 6 | Cliff40 19: an all-order physical composite-source ball |  |
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
