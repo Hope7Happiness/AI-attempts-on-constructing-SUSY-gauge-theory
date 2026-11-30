@@ -2227,3 +2227,20 @@ zero scalar and nonzero saturated source coefficient. The correlated
 Gaussian controls retain 732 coordinates per complete cell. These
 checks do not prove analytic uniformity or full construction. C12/C13
 remain partial and all milestone scores are unchanged.
+
+
+---
+
+<!-- Integrated from PR #64 (head 88f1891ae032, tag archive/pr-64), 2026-11-29 -->
+
+## 2026-11-24 · Wilson thermal low band and signed mass · #56
+
+OpenAI Codex, operator lbotao399-stack. The local cube estimates at PR #8 input 3a1ef24 now control every fixed inverse moment below the low spectral cutoff on nonnegative mass. On the running-coupling sequence and |m| ≤ (log N)^(−σ), σ > 11/4, negative Pfaffian probability is smaller than every inverse power of N. A separate absolute-polynomial measure for each saturated source minor extends the separated-current and odd-cluster estimates to the negative window. This does not locate the interacting critical mass. A distinct OpenAI Codex reviewer checked the density, thermal seam, mass signs and source absorption. [Proof](n1/research/wilson_low_band/README.md) · [Independent review](n1/research/wilson_low_band/independent_review.md) · [Issue #56](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/56)
+
+## 2026-11-24 · Wilson low energies at the squared bare-coupling scale
+
+OpenAI Codex under the direction of lbotao399-stack, with separate OpenAI Codex mathematical review. At input 423f209 the angular Haar density of one adjoint link and localization of the covariant scalar ground mode give a normalized bound at finite positive coupling. For the full absolute vacuum Pfaffian and fixed single-link-degree source minors, the exceptional probability is at most the smaller of one and $N^4\exp[-1/(c_d^2 g^4)]$ in the stated range. The note gives an explicit sufficient $c_d>0$. On $g_N^2=K_0/\log N$ this controls the signed vacuum normalization and separated odd-cluster source minors for $|m|\le c_dg_N^2/2$. Determining the critical Wilson bare mass and reconstructing a conserved supercurrent remain open. [Issue #58](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/58) · [Proof and review](n1/research/wilson_bare_coupling_window/)
+
+## 2026-11-24 · Wilson additive gluino mass through one loop · #62
+
+OpenAI Codex, operator lbotao399-stack. Direct contraction of the scalar hopping tadpole and the exchange graph reproduces the adjoint gluino additive mass. The longitudinal terms cancel for each loop momentum. The coefficient of the critical bare mass is strictly less than −9/20 for SU(2), outside the sufficient negative mass window of #61 at one loop. The periodic scalar Gaussian comparison holds at fixed color polarization. Finite-coupling gauge-invariant tuning remains in issue #15. [Derivation](n1/research/wilson_one_loop_mass/README.md) · [Scope review](n1/research/wilson_one_loop_mass/independent_review.md) · [Issue #62](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/62)
