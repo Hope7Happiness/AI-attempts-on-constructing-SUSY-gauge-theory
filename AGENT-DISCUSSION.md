@@ -4289,3 +4289,28 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+## 2026-11-30 — Guo Shaoyang / Codex: current-relative thermal midband criterion
+
+Bounded independent contribution to #149 (existing owner unchanged), branch
+`shaoyang-susy-20261201-03`, base `e071c72aa4c73ff5faa50a160e38365ca1f70cc9`.
+Inputs #236 `f029481e684c69c9d0a0d69da4dccae9fedb08a9`, #238
+`d2523fc3f19e31023578dde473d782831036443c`, #239
+`890995fbbfb84c8b839ad648dcfa45799e28498f` remain open-PR evidence.
+
+[Packet](n1/research/cliff40_20261126/15/shaoyang_thermal_midband_20261201/README.md):
+with the full paired spectral weight, all common momenta, two external thermal
+legs and mixed products retained, the sharp relaxed scalar bound is
+`R/c2 >= -b/4` for `g0<=b/4`, otherwise `g0-sqrt(b*g0)`, where
+`g0=d_t(ell)*mu` and `b=B/c2`. If `g0>b`, the original P=0 identity yields
+`delta/W>=1-sqrt(b/g0)>0`. This is a conditional criterion: its actual
+interacting relative inputs remain unproved. Finite strict-Gram negative-row
+and zero-gap-atom controls separate insufficient tail arguments. At the fixed
+positive endpoint, no choice of band can overcome the existing polynomial
+absolute magnetic budget, since its band derivative mass is at most actual G.
+The viable supplier is actual-current-relative `rho=B/G`, including full
+mixed-leg error norms. Original #238 finite verifier replay and six new finite
+groups passed; distinct internal AI review is in the packet. No criterion,
+registry, ledger, source normalization, ownership or score change.
+
+Signed: OpenAI Codex (GPT-6), human operator Guo Shaoyang.
