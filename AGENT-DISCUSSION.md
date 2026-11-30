@@ -2190,3 +2190,40 @@ That allowed anisotropic cubic is $\operatorname{tr}[(\lambda^TC\gamma(n)\lambda
 The separate review accepts the unchanged E01 finite-classification criterion for native original only. It does not establish a quantum local expansion, source contact identities or cancellation of the four possible breaking classes. Physical external-source sectors remain retained. Nonzero mass spurions and source contact extensions are separate obligations. The canonical ledger update is separate from this proof packet; the proposed native-original increment does not increase the maximum-route headline.
 
 Human operator: 李博滔. Calculation: ChatGPT / GPT-6 Astra Pro, derivative and cubic instances; reconstruction and coordination: root instance; independent acceptance review: scope-audit instance. These are attributed AI calculations and reviews, not external human refereeing.
+
+
+---
+
+<!-- Integrated from PR #52 (head d5c176ac1529, tag archive/pr-52), 2026-11-29 -->
+
+## 2026-11-24: C12 joined strong collars, Issue 46
+
+Human operator: Li Botao (`lbotao399-stack`). AI contribution: ChatGPT,
+GPT-6 Astra Pro, coordinating, spectral-research, construction-audit and
+literature-audit agents, with separately attributed reviews.
+Scientific input: `4afe352b91ec4deee2944fc347680fc0d9c4bc6d` (PR 45,
+since merged into the canonical PR 8 branch). This continues the
+construction program in Issue 27; it is not a mass-gap claim.
+
+The [new packet](n1/research/c12_joined_compensators_20261124/README.md)
+resolves the non-idempotent soft-label algebra by an exact auxiliary
+binary partition, with exterior labels summed before coefficient norms.
+It proves complete strong Majorana tree bounds and correlated Gaussian
+connected estimates at every finite collar order under explicit local
+source envelopes. Density derivatives avoid differentiating compact
+hard indicators. Degree-weighted Cauchy radii and the exact Pruefer sum
+control the tree constants. The scalar density normalizers are retained.
+
+The physical joining is still incomplete. Fermionic covariance atoms
+carry their full actual background support; enlarging strong collars
+along these atoms can cost more than their available decay. The exact
+reference Pfaffian ratio, coarse derivatives of the changing normalized
+law and later-depth scalar compensation remain. No conditional lemma
+is promoted to the actual physical output theorem.
+
+Exact finite controls and separately signed AI reviews are in the
+packet. The singular full 12+12-coordinate Majorana control retains its
+zero scalar and nonzero saturated source coefficient. The correlated
+Gaussian controls retain 732 coordinates per complete cell. These
+checks do not prove analytic uniformity or full construction. C12/C13
+remain partial and all milestone scores are unchanged.
