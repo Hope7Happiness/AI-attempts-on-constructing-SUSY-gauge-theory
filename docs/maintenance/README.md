@@ -70,3 +70,5 @@ This document is an initiative and evidence ledger, not a change to AGENTS, scie
 | [B08_INDEX.md](B08_INDEX.md) | MT-01, MT-03 | score scales; one row per B08 obligation |
 | [history_dedup.py](history_dedup.py) | MT-07 | lossless de-duplication plan for `n1/milestones/history/` |
 | [content_inclusion.py](content_inclusion.py) | MT-04 | per-PR fraction of changed paths already identical on `main` (squash/copy aware) |
+| [research_index.py](research_index.py) | MT-02, MT-06 | generates `n1/research/INDEX.md`; `--check` fails when stale |
+| [../archive/2026-11-29/](../archive/2026-11-29/README.md) | MT-04, MT-08 | 29 November 2026 condensation: dispositions, bodies, comments, tags |
