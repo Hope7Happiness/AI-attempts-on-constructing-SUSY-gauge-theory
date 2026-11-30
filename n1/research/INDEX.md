@@ -89,7 +89,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/team_20261124/b08`](team_20261124/b08) | 6 | B08, Wilson–Majorana: a Ward-functional condition for zero soft gluino mass | #75 |
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
 | [`n1/research/team_20261124/e01_native`](team_20261124/e01_native) | 9 | E01: complete native-original spinor mixing basis | #26 |
-| [`n1/research/team_20261124/e07`](team_20261124/e07) | 9 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
+| [`n1/research/team_20261124/e07`](team_20261124/e07) | 13 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
 | [`n1/research/team_20261124/reproduce`](team_20261124/reproduce) | 1 | Replay receipt: finite Wilson non-Abelian fillings | #24 |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |

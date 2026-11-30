@@ -4289,3 +4289,19 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+### 2026-11-30 — #16 weighted high-energy Ward remainder (Guo Shaoyang / OpenAI Codex)
+
+On main input `e071c72aa4c73ff5faa50a160e38365ca1f70cc9`, the bounded
+[E07 supplement](n1/research/team_20261124/e07/shaoyang_weighted_ward.md)
+derives the canonical sampled high-energy divergence remainder
+`C ell^7 N^(-17/8) sqrt(log N/K) sum_mu ||partial_mu f|| H6(h)` on the
+original nonnegative bare-mass domain, retaining the complete low minor,
+source contacts, mass/cubic/product/Bianchi/force terms and thermal seam.
+An exact constant SU(2) clover `288/845` realizes a nonzero current column;
+the AP cosine seam tends to -2 rather than zero. Negative-mass normalized
+control requires an unproved total-variation factor. Six source bindings,
+exact rational seam/scale checks and the finite Fourier checks pass via
+`python3 -I -B n1/research/team_20261124/e07/shaoyang_verify_weighted.py`.
+These are author checks; distinct acceptance review is pending. The live
+human owner is unchanged. No E07 completion or assessment change is claimed.
