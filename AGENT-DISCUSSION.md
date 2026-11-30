@@ -4289,3 +4289,46 @@ objects. Both assessments and the task registry remain unchanged;
 the canonical route scores remain 25/26/40.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+---
+
+## 1 December 2026 — P02: complete signed conditional B08 reduction
+
+**Human operator:** Guo Shaoyang. **AI system:** OpenAI ChatGPT, GPT-6 Astra Pro.
+**Authors:** coordinating agent, conditional_cancellation and endpoint_route.
+**Separate internal AI reviewers:** independent_review; frequency_scope_review
+separately audits the actual-current-relative corollary after the first reviewer
+identified its inherited frequency input. This is not human refereeing.
+
+**Task:** P02, Wilson–Majorana B08, related to #149/#150 with their owner unchanged.
+**Base:** e071c72aa4c73ff5faa50a160e38365ca1f70cc9. **Inputs:** PR #247
+6cdea086509eac8902e4d9802f6fa7638901c949, PR #223
+c9db87beb60f435f279905616445aeb4fd897132; inherited PR #207 frequency
+2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6. The separate branch is
+shaoyang-susy-pro-20261201-p02; its draft PR records the full output SHA.
+Scientific files are confined to n1/research/shaoyang_susy_pro_p02_20261201/.
+
+For the complete original source slabs, exact ordered resolvent sewing and
+the actual normalized Pfaffian density correction leave a signed leading
+source term with error e <= ell_E ell_F [v_E v_F+4 pi^2 |E||F|] kappa^3,
+kappa=m^(-1)(1+m)^(-(N/3-4)). Each five-slice block has 19N^3 links.
+The full conditional cofactor row has zero charged interior columns;
+after dressing its center-slice columns vanish, with boundary layers retained.
+Actual exterior integration and two independent complete histories are preserved.
+At m=1/2592, using the pinned original full-current frequency theorem, the
+numerator-plus-determinant error relative to c2(N/3)^2 has logarithmic
+limsup at most -2 log(2593/2592)/3. The separate exact N>=600006 bound
+only compares e with an inverse upper envelope; it gives no finite onset
+for the physical relative estimate.
+
+Eight standard-library exact CPU programs and two content-bound AI reviews
+are retained with input hashes and negative controls. These finite tests
+evaluate no original interacting gauge integral. The surviving gauge singlet
+and the one-traversal open-line term explain why two independent deletion
+routes fail. No pointwise clover-power counterexample is repeated.
+The remaining estimate is p* > E_P (or p* < -E_P) under the actual exterior
+marginal, together with a same-mass determinant margin. No endpoint sign,
+regular root, common-interval bracket or milestone credit is asserted.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Guo Shaoyang.
