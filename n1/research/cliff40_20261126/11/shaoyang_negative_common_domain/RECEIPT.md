@@ -74,3 +74,10 @@ convolution must still be inserted before #145 acceptance.
 Next: certify a,s,b on the actual clipped conditional law at its scalar root,
 then establish the physical Ward-root/domain comparison. Distinct internal
 AI review is in REVIEW.md; no external referee or Lean proof is claimed.
+
+## Publication
+
+Science/output commit: `b172662cc719ca6b70cac650c1fd9a39647364c5`.
+Draft PR: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/246
+Target main; remote publication succeeded. A metadata-only follow-up records
+this immutable science SHA and PR link; its own SHA is the PR head. No merge.

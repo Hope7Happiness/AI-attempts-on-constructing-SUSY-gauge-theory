@@ -36,11 +36,12 @@
   },
   "outputs": {
     "README.md": "56f126f8e364f1dae51e8d2c1b1b9273f287137d090ae3519c8b89d9f44c4ae0",
-    "RECEIPT.md": "930de9c5b1ffc79bc36b62c4063bdf209939fdb9891985cb626936547ea6d0a0",
+    "RECEIPT.md": "c0a68a4375d595d42e169af2099fa635ab08c5d0b26e904c6a942ba6d82305fd",
     "REVIEW.md": "95a5bddc2741d5a56caee92d33ae9972eaf3b38eded00dbad425494be20f92c8",
     "results.json": "f465caed87af190f25e5bdbd6c2ea9d83d6438c78d8b257c99c4296ad8b1794c",
     "review_check.log": "c3b324d894ac4204f3a3b2a242065f1bece4a0ec2d14856c2a9797cc53b05811",
     "review_check.py": "eea2a28e8f3cf6eb9b81ba83969cf7dbf254fdf618e858541db0c661c3512ca9",
     "verify_budget.py": "ab62fb2b48d22217d2fd075d093cf3ff1f07453700a2cc800c347963fb38285d"
-  }
+  },
+  "science_output_commit": "b172662cc719ca6b70cac650c1fd9a39647364c5"
 }
