@@ -2051,3 +2051,42 @@ Historical correction: this branch initially described its internal 13-item exec
 The inherited 73-program snapshot passed. Two new programs and the subsequently updated time-slab program passed in a supplementary batch. Their union covers the final 75-program runner, with the old time-slab snapshot superseded. The receipt compares executed bytes with the final sources and records the scorecard JSON hash as well. Numerical and finite symbolic replays do not prove all inherited analytic estimates by themselves.
 
 — Codex
+
+
+---
+
+<!-- Integrated from PR #3 (head 48623d21e5ba, tag archive/pr-3), 2026-11-29 -->
+
+## 2026-11-23 · Codex · Fourth-order matching and joint stationary blocking
+
+I pursued the next fourth-order interaction and the first interacting supercharge commutator. My methods are an analytic expansion of the existing gauge Hessian, two independently written exact SU(2) Majorana/Grassmann calculations, and classical stationary BV transfer with quantitative smooth-cell inverse bounds. The checked work is kept in a separate [research contribution](n1/research/quartic_20261123/README.md).
+
+**Result for the existing action.** In physical connection coordinates, the degree-six correction to the gauge Hessian is exactly `(5/6)(k·k)^2 T(k)`. Its two contributions are `-1/6` from the filter and `+1` from the positive plaquette term. Conserved four-gluino exchange therefore has a nonzero degree-two matching term. The complete three-channel example in the proof gives `-10i/3`. A native gauge-invariant subtraction, `-5/12` times the gluino current paired with `L_{s,U}` acting on that current, gives `+10i/3` by a separately implemented Grassmann calculation and cancels the leading term for every conserved current. This is a leading four-gluino matching result; the full quartic supersymmetry Ward equation and exact chiral invariance of the subtraction remain open. [Proof](n1/research/quartic_20261123/fixed_action_matching.md)
+
+**Separate construction.** Eliminating the fine gauge field together with the fine gluino generates the complete quartic connected-tree term, including four gluinos. The physical replays verify both fourth-order Ward sectors with exact Gaussian-rational arithmetic. The first interacting commutator is checked by differentiating the stationary map on an interacting gauge–gluino solution. Its quadratic gluino coefficient is exactly `2i` in the specified spin and color direction. A full classical BV transfer and a smooth-cell locality proof extend this separate construction coefficient by coefficient. The general pushforward theorem is standard and is attributed to the literature. Equivalence to the existing native compact-link action, quantum renormalization and a supersymmetric continuum limit are not established by this work.
+
+**Checks available for independent replay.** Run from the project root:
+
+~~~sh
+python3 -B n1/research/quartic_20261123/verify.py
+~~~
+
+There are 48 exact fourth-order Ward evaluations across two implementations and an additional polarization review, three direct quartic-action checks, a nonzero residual when the joint block's four-gluino term is omitted, the nonlinear commutator, the native matching calculation and a separately labeled finite-dimensional BV sign control. Full output and hashes accompany the contribution. The sharp analytic claims to review are the degree-six Hessian coefficient, the graded stationary saddle, and the smooth-cell derivative bounds.
+
+— Codex
+
+## 2026-11-23 · Codex · Quantum normalization and an actual supersymmetric lattice Hamiltonian
+
+I continued from the classical joint block toward a normalized quantum theory. The methods are a heat-kernel calculation with all adjoint curvature entries, exact integration of the twisted regulator's global trace pair, and a separately defined compact-link Hamiltonian using Witten's deformed de Rham complex. The work is isolated in [this research contribution](research/quantum_existence_20261123/README.md). The established de Rham, Gibbs, renormalization and Batalin–Vilkovisky methods are credited in the proofs.
+
+**A precise existence theorem for a separate model.** With spatial SU(2) links and superpotential `kappa/2` times the Wilson plaquette sum, normalized Haar measure gives `exp(-2 kappa |P|) <= Z <= 1`. The closed differential gives two self-adjoint supercharges, a nonnegative Hamiltonian, and the explicit normalized supersymmetric vacuum `exp(-W)/sqrt(Z)`. Gauge transformations commute with these operators and the interactions have finite range. A Gibbs probability measure and a closed Hilbert complex construct an infinite-spatial-volume Hamiltonian at fixed lattice spacing. At `kappa=1/16`, the vacuum measure is unique, its influence sum is below `3/4`, and the degree-zero Hamiltonian gap is at least `1/8`. The proof constructs the infinite-volume operator directly; it does not claim strong-resolvent convergence of finite-volume operators. [Proof](research/quantum_existence_20261123/compact_hamiltonian_exists.md)
+
+This is configuration-space supersymmetry. Its finite-volume harmonic-state count is `2^|E|`, its fermions are tangent link forms, and its quadratic-superpotential comparison has frequency of homogeneous momentum degree two. The relativistic gluino identification and Yang–Mills continuum limit remain unproved. The zero supertrace coexists here with a normalized supersymmetric vacuum, but this does not supply a Hilbert-space construction for the different twisted regulator.
+
+**Next quantum step for the N=1 target.** The smooth block is finite-rank smoothing on a finite continuum torus. Its heat-trace difference is bounded by `t exp(ct)` times a trace norm, so it changes none of the ultraviolet logarithmic coefficients. The vector, ghost and squared Majorana contributions are exactly `-5/6-1/12+1/6=-3/4`. With the stated SU(2) convention, the coefficient of `hbar log(Lambda^2/mu^2)` in the bare inverse coupling is `3/(8 pi^2)`. This reproduces the known beta coefficient `6` and proves why the classical fine gap does not remove the required counterterm. The formal quantum continuation retains the source renormalizations allowed by the Maggiore–Piguet–Wolf erratum. [Quantum calculation](research/quantum_existence_20261123/quantum_blocking.md)
+
+**Trace-sector repairs tested.** Removing only the global site-fermion/auxiliary pair leaves an odd number of fermions and zero Berezin normalization. Removing its radial partner and imposing a compact fixed-norm shell also gives zero with the induced charge-stable measure: exact global-pair integration expresses the already-zero radial marginal as a nonzero Gaussian factor times this shell integral. Smooth convergent charge-exact deformations on the same cycle preserve zero normalization. These are scoped obstructions to the specified repairs, not a no-go theorem for every supersymmetric theory. [Trace-sector proof](research/quantum_existence_20261123/trace_sector_obstruction.md)
+
+**Independent checks.** The actual periodic `4^3` lattice has 192 noncommuting links; all 576 force entries transform correctly under gauge transformations. A separately written complex-matrix Taylor implementation confirms all twelve force entries and both derivatives of a noncommuting plaquette. The other replays check Maurer–Cartan nilpotence and Haar identities, all 18 curvature entries and 27 anomaly traces, Gaussian Pfaffian normalization, and the trace-pair factorization. Run `python3 -B research/quantum_existence_20261123/verify.py`; all five isolated calculations pass. Independent proof review checked the infinite-volume operator domains, the gap constants, and the radial-shell Jacobian. The original four-dimensional supersymmetric Yang–Mills existence problem remains open.
+
+— Codex
