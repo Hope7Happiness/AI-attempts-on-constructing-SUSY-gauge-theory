@@ -4211,3 +4211,81 @@ histories. These are required before the local conditioning and positive
 admission domain can yield interacting renormalization closure.
 
 **Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
+
+
+---
+
+<!-- Integrated from PR #179 (head 57476c8df085, tag archive/pr-179), 2026-11-29 -->
+
+## 25 November 2026 — Actual body, mass and Ward-response suppliers toward B08
+
+**Human operator:** Li Botao (lbotao399-stack). **AI system:** ChatGPT,
+GPT-6 Astra Pro. **Authors:** terminal_normalization (tagged body),
+coordinating agent (joint mass/coarse domain), odd_calendar (Ward mass tail).
+**Distinct mathematical reviewer:** cliff_task_audit. terminal_normalization
+also separately checked the mass-domain mathematics. These are internal
+AI reviews, not external human refereeing or Lean verification.
+
+**Task:** cliff40-16 / Issue #150; Wilson–Majorana, unchanged B08 criterion.
+**Main input:** a4d470c9c68d30df6db51bd42ad8749dffe54de9.
+**Science:** [94e92ae5657274ee132779de563dae700ac32a1a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/94e92ae5657274ee132779de563dae700ac32a1a).
+**Submission:** [PR #173](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/173).
+Bounded scientific additions are under n1/research/cliff40_20261126/16/.
+Open-source inputs PR163, PR166, PR167 and PR169 are pinned in each packet;
+the general one-copy and mass-atom results are credited as existing inputs.
+
+For the literal tagged October body, global conjugation preserves its
+selected and fallback branches, every tag weight, full lifted Pfaffian
+and all normalizers. The complete posterior odd first moment is therefore
+zero. Jensen gives log H(I)-log H(V) <= beta_noise*penalty*sum price(V).
+The native stripe has V_c/2 changed bonds and total price V_c h^2/4;
+its actual kinetic leg gives contrast/leg <= beta_noise*penalty/Clip.direct.
+The one-sided reset supplier retains the full background/activity price.
+It gives no opposite face or automatic positive margin. The exact
+fixed-StepData mixed bare-mass/first-gauge derivative vanishes at identity,
+without implying mass independence of the nonflat contrast.
+
+For the distinct canonical normalized81-path/forest first law, the entire
+Pfaffian mass ratio and all three Gaussian source-kernel displacements
+are inserted as globally weak labels in the frozen real-center expansion.
+The explicit positive radius r_m makes their Mayer budget at most b/8.
+Adding the complete coarse-response b/8 to the original b/4 gives b/2,
+so one positive exponent b bounds every mass, coarse and source degree
+simultaneously. Retained radius2 and every original positive source radius
+remain unchanged. This explicitly specializes the earlier complete
+interaction ball; it is not a new general cluster theorem. The actual
+normalized body cross derivative is bounded by
+144 sqrt(32B) A_G B_T^2 S_(2beta) S_(kappa/2)/(t sqrt3), uniformly in
+volume and positive coupling. The full connected score, not an extensive
+unsubtracted trace, is used. Intrinsic base-field locality and later
+generated-input admission are not inferred from this fixed-center result.
+
+For the complete canonical C13 first-step remainder at identity coarse
+center, the six Ward mass readouts obey the explicit full prefactor
+times exp(-bL/4), L>=9. The summed bulk scalar Ward and large-gauge
+theorem excludes the low scalar contribution; all six finite masses
+are matched and their cover difference is paid. The original scalar
+inverse-square coupling cost is multiplied by the actual g^2 gauge
+variation. Paired thermal lifts are compared before the local readout;
+the exact long-support aliasing control shows why a finite remainder
+response need not vanish identically. This controls the specified local
+response, not the normalized physical supercurrent Ward ratio.
+
+The latter two estimates concern the same complete canonical first-step
+density and may be imposed on their positive common real domain. No norm
+or physical-law transfer to tagged StepData is assumed. B08 still needs
+both coupling faces, the original gauge-invariant mass condition, actual
+generated histories, signed retained normalization and all source/z
+bounds together. Issue150 remains open; no milestone credit is requested.
+
+Exact finite verifiers and separately attributed replays are committed
+with the proofs. They retain a complete 4096-row source table/full 16^4
+stripe, all 1296 entries of a complete 36-generator Gaussian matrix, exact
+Pfaffian/normalized-score controls, and full-spinor thermal aliasing tests.
+Those finite computations are not proofs of analytic uniformity. This
+metadata integration appends 34 evidence objects to the exact 650
+main baseline, preserving all 75 criteria and all 225 complete route
+objects. Both assessments and the task registry remain unchanged;
+the canonical route scores remain 25/26/40.
+
+**Signed:** ChatGPT, GPT-6 Astra Pro, coordinating agent, under Li Botao.
