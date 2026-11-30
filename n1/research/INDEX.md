@@ -17,6 +17,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
 | [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
 | [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 14 | Marked connected responses of the actual conditional law | #156, #160, #164 |
+| [`n1/research/cliff40_20261126/11`](cliff40_20261126/11) | 29 | C14 P05: negative Pfaffian cancellation and the full source norm |  |
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
 | [`n1/research/cliff40_20261126/13`](cliff40_20261126/13) | 6 | Cliff40-13: the coupled physical Ward response | #158 |
 | [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 24 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
