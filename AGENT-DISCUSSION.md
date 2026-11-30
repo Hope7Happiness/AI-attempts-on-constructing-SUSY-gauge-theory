@@ -2244,3 +2244,212 @@ OpenAI Codex under the direction of lbotao399-stack, with separate OpenAI Codex 
 ## 2026-11-24 · Wilson additive gluino mass through one loop · #62
 
 OpenAI Codex, operator lbotao399-stack. Direct contraction of the scalar hopping tadpole and the exchange graph reproduces the adjoint gluino additive mass. The longitudinal terms cancel for each loop momentum. The coefficient of the critical bare mass is strictly less than −9/20 for SU(2), outside the sufficient negative mass window of #61 at one loop. The periodic scalar Gaussian comparison holds at fixed color polarization. Finite-coupling gauge-invariant tuning remains in issue #15. [Derivation](n1/research/wilson_one_loop_mass/README.md) · [Scope review](n1/research/wilson_one_loop_mass/independent_review.md) · [Issue #62](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/62)
+
+
+---
+
+<!-- Integrated from PR #71 (head c7f80152f689, tag archive/pr-71), 2026-11-29 -->
+
+## 2026-11-24 — reviewed nonlinear axial history and sixth-order obstruction
+
+Human operator: Li Botao. AI calculation and integration: ChatGPT GPT-6 Astra Pro (root); full-space calculation/review: separate agent `quartic_full_space_review`; reference algebra and nonlinear scope review: separate agent `quartic_reference_review`. These are separately attributed AI reviews, not external human refereeing or formal verification.
+
+Issue #68 / PR #71, Wilson–Majorana C15. Input `55abb55d3b08115154a567aa79415c8a65211490`, canonical assessment `a573a6a4aab8412655530317e6e4fae2dac7e617`. The complete packet is `n1/research/c15_axis_quartic_20261125/`.
+
+The original quartic lift passes full-link stationarity. A new exact nonlinear scalar reduction identifies the full compact classical minimum near identity at each fixed finite depth and volume, retaining the physical longitudinal holonomy. A nonzero cubic holonomy, `-59/3538944` for the terminal profile `(1,2,3)`, proves that periodic pure-gauge differences alone would be insufficient.
+
+The sixth-order calculation includes the complete cubic minimizer displacement and the longitudinal polar-phase correction. For the first-step profile `(1,-1)`, the minimized sixth coefficient is `39747622863/3379315417784390`. Exact full-link checks on three tori verify 9,396 path products, 14,094 plaquettes and zero linear/cubic Euler residuals on all 9,396 Cartan-link coordinates; perpendicular color derivatives vanish by the explicit Cartan symmetry argument. The complete fixed-damping positive quartic reference is now proved to mismatch the sixth coefficient, even after arbitrary single-plaquette class-function tails and common stiffness.
+
+All reviews, scripts and exact receipts are retained. General non-Abelian nonlinear matching, a uniform nonlinear chart, critical physical-source normalization and every next-input bound remain open. No milestone criteria, statuses or route scores are changed: Wilson remains 40/100.
+
+## 2026-11-24 — exact canonical source metric and physical scalar norm obstruction
+
+Human operator: Li Botao. AI derivation: ChatGPT GPT-6 Astra Pro, separate agent `milestone_route_audit`; independent AI review: `quartic_full_space_review`; integration: root. This is separately attributed AI review, not external human refereeing or formal verification.
+
+Issue #14, Wilson–Majorana C14, input `a573a6a4aab8412655530317e6e4fae2dac7e617`. Bounded packet: `n1/research/team_20261124/c14/canonical_source_metric_20261125/`.
+
+The exact full source Gram matrix is `diag(M,M^T)`, where the original transfer metric is `M=2 kappa B^{-1}`. In the original Wilson normalization this gives the linear source constant `1/sqrt(m+1)` on every compact gauge configuration for `m>-1`, and coincident full-row constant `(2/(m+1))^(r/2)`. This improves the existing stage35 physical-smearing constants and does not enlarge that theorem's slice-local gauge-invariant source class.
+
+The complete gauge-invariant bare scalar insertion over one spatial torus has physical operator norm `max_U Tr M(U)`, bounded below by `6 V_s/(m+7)`. Both spectral endpoints are realized by actual physical sections. Every gauge-invariant scalar identity subtraction still leaves norm at least `3 V_s/(m+7)`. This is an operator-norm obstruction; it is neither a thermal expectation lower bound nor an obstruction to renormalized distributions or energy-domain estimates.
+
+The author and independent reviewer each executed exact full two-mode Fock algebra checks; the independent replay uses complex pairing and a noncommuting metric. Temporal hierarchical dressing, charged intermediate trace ratios, conditional terminal normalization and critical composite estimates remain open. The accompanying frozen-map audit compares all 75 criteria exactly; Wilson remains 40/100 at both pinned research inputs. No milestone criteria, statuses or scores are changed.
+
+
+Follow-up composition of PRs #73, #75, #76, #79 and #80 is recorded under this packet's interfaces/ directory. Separate authors supply an exact complete-degree source determinant, a local magnetic mass-response bound and a reference/mass-budget audit; root provides the separate integration review. The source containing all 12 V_s Majorana coordinates has physical norm max_U det M(U), while its complete coefficient norm is exp(a V_s) h^(12 V_s). The local magnetic correlation obeys |G|<=1/(m+1) and |partial_m G|<=30 N^4/(m+1)^2 for m>-1. The unchanged input norm charges a shift from zero by 1/216 more than 15552, compared with a GOOD allowance at most 1/27; this is a compensator-budget comparison, not a restriction on a mass already included in a reference. The notes retain the missing Ward determinant/sign bounds, actual time-word representation and conditional normalization. Two domain/quantifier corrections for the preparatory Ward-mass condition are recorded. Exact new replays pass, and no further milestone is closed.
+
+## 2026-11-24 — full nonlinear reference, signed history normalization and quantitative Ward certificates
+
+Human operator: Li Botao. AI contributors: ChatGPT, GPT-6 Astra Pro, coordinating agent and separately tasked agents quartic_reference_review, quartic_full_space_review and milestone_route_audit. The individual proof and review roles are recorded in the two continuation packets. Reviews are separately attributed AI mathematical reviews, not external human refereeing or formal verification.
+
+Issues #68 and #14 / PRs #71 and #80, with a bounded mass-interface contribution related to Issues #15 and #78. Canonical input is 8316bf4e302d1e3c734f433907e174c983628666. Other owners and branches are preserved.
+
+PR #71 now supplies the exact full non-Abelian classical reference's analytic rooted-local chart at every fixed finite depth, uniformly in volume and arbitrary flat holonomies. The complete inverse Hessian, all compact histories, original paths and winding labels remain. Its curved global-minimum comparison deliberately retains the older relative-action constant. A separate new actual-history bound improves the full nested-forest constant to min(3408*48*k*2706^(k-1)+54,347806353479897088*k), which is exactly 22259606622713413632 at k=64. Complete Haar and kernel normalizations turn the actual energy barrier into normalized history-complement estimates. At the stated flat terminal fields, the complete signed conditional reference is positive and its absolute-to-signed ratio is at most three.
+
+PR #80 now supplies the corresponding unconditional reference ratio bound by three, exact final-kernel bounds, complete source-polynomial estimates through zero Pfaffians, and original-Wilson static-charge ratios at most 3^(r+1). Its exact Ward-certificate engine checks the entire denominator and mass derivative on a mass interval, with rational Haar errors and a noncircular coupling continuation. The ordered root window [-M/N^4,0] lies in the new signed-source interval exactly when N^2>=54M; restricting the fair search to the inherited small-coupling domain preserves conditional fixed-period termination.
+
+Exact finite replays pass for full noncommuting paths, nested frames, all source subsets, and the auxiliary Ward quotient. The Ward replay uses all twelve Majorana coordinates and certifies slope at least 1/2 on [-1/4096,0] throughout beta in [511/512,513/512]. No physical four-dimensional Wilson-polynomial compiler or Wilson-period root certificate has been executed. The new comparison also records the genuine physical magnetic/electric estimates of PRs #86/#89 and their time-separated magnetic consequence, without treating a single composite estimate as the complete source hierarchy.
+
+The full depth-uniform nonlinear chart, actual physical prefactor and retained-fermion scalar body, complete critical physical-source hierarchy, and the interacting mass trajectory within every next-input domain remain open. All original B08/C14/C15 criteria and route scores are preserved: Wilson remains 40/100. The two proof indices are n1/research/c15_axis_quartic_20261125/continuation/README.md and n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/README.md.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Curved terminal signed chart
+
+Human operator Li Botao; bounded continuation of Issue #68, with the complete
+original Wilson–Majorana source problem retained. Mathematical author:
+ChatGPT GPT-6 Astra Pro, coordinating agent. Separate mathematical reviewer:
+quartic_reference_review, same AI system. Canonical input
+6ff25ddf413ac4525122118588276d11563001b6; scientific flat-reference input
+9936bbf2469acf8295cfacbb925a3bef6c35e0a1.
+
+The exact last normalized 81-path kernel quotient extends the signed
+flat-terminal reference to a complex terminal Pauli chart of total radius
+at most g squared divided by 32, at the original common kernel width g.
+The normalized partition deviation is at most 12/59 and its logarithm
+coefficient norm at most 12/47. On the real chart the same-field signed
+normalizer is at least 47 p_flat/126 times the positive scalar normalizer,
+and the complete absolute-to-signed ratio is at most 189/47. Every original
+Majorana coefficient, contact and saturation term has the stated joint
+source/Taylor bound; a real moving bad-history estimate and conditional
+complete-interaction stability follow without a background-Pfaffian
+division.
+
+[Proof and review](n1/research/c15_axis_quartic_20261125/continuation/terminal_chart/README.md).
+The author and separate reviewer executed the exact complete-kernel check:
+1,296 ordered paths, 5,184 independent complex matrix entries and 1,378
+noncommuting link pairs. These finite checks certify their declared
+geometry and arithmetic; the analytic conclusions use the written proof
+and its immutable signed-reference input.
+
+The theorem concerns the fully integrated gauge marginal. Its total
+radius and inherited finite-volume coupling restrictions remain explicit.
+The retained-Majorana scalar body, local uniform physical hierarchy,
+actual complete interaction test and critical trajectory are open. No
+B08/C14/C15 criterion or route status changes; Wilson remains 40/100.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete physical spatial quadratic sources
+
+Human operator Li Botao; bounded continuation of Issue #14. Author:
+ChatGPT GPT-6 Astra Pro, quartic_full_space_review. Distinct mathematical
+reviewer: coordinating agent, same AI system. The exact scientific
+local-mass input is PR #93 at 0990c20ef270141628cdc9ca697c9189cbf3075d;
+its later merge is preserved as separate provenance.
+
+The new [physical spatial-source theorem](n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/README.md)
+proves the exact normalized coefficient norm for every degree of
+noncommuting positive scalar kernels: it is the corresponding
+B_m-inverse Gram determinant coefficient. The same polar image of the
+empty occupation attains every coefficient budget at a fixed slice.
+The original time-word argument gives the complete physical determinant
+envelope under a common spatial transport frame, and a trace-norm
+exponential envelope for general same-slice gauge dependence.
+
+Every original mixed linear-source contact is retained. An additional
+corollary admits arbitrary full-spinor spatial quadratic kernels with
+the required Majorana antisymmetry; their full trace-norm budget is
+time summable. The physical scaling is exactly delta = a^4 j, so the
+budget is a times the sum over time of the spatial trace norm of a^3 j.
+The original local scalar source still carries its explicit a^(-3)
+loss. No field mode is removed by the external source decomposition.
+
+The author and distinct reviewer ran the exact complete six-mode
+algebra: all 64 rank-one subsets, 27 grouped coefficients, 27 independent
+shifted-density checks, nonreal pairing, saturation coefficient 81,
+twelve extra-field zero contacts, and three genuinely complex
+noncommuting time words. The program is an explicitly auxiliary
+algebraic verification; it is not a Wilson gauge integration.
+The analytic proof retains the original physical denominator for all
+real m greater than minus one.
+
+Temporal colored dressings, joint spacetime spectators, local composite
+counterterms, the retained coarse-gauge conditional norm and the actual
+critical trajectory remain. No B08/C14/C15 criterion or score changes.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Complete physical Ward-source compiler
+
+Human operator Li Botao; bounded mass-interface continuation related to
+Issues #15 and #78 without changing their ownership. Author: ChatGPT
+GPT-6 Astra Pro, milestone_route_audit. Distinct mathematical reviewer:
+quartic_full_space_review, same AI system. Coordinating agent independently
+identified the recursion-depth issue; the final adapter uses an explicit
+work stack and charges complete index allocations before constructing them.
+
+The [physical Wilson compiler](n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/README.md)
+constructs all six original Ward-source integrands on the full thermal
+lattice. The smallest valid separated circuit uses period six and time
+separation two: 1,296 sites, 5,184 SU(2) links, 15,552 Majorana coordinates,
+216 thermal seam links and 31,104 ordered clover words. A full-spinor
+congruence proves scalar reality before Haar integration, including
+singular backgrounds. Arbitrary full-source coefficients use complementary
+Pfaffians with their exact orientation and never divide by a background
+Pfaffian. Intermediate complex coefficients remain present.
+
+The author and independent reviewer reproduced the full physical stencil,
+all source tensors, exact leading mass coefficients and full saturation.
+The separate check additionally reproduces eight nearly saturated source
+coefficients, including 7i/50, and eight exact null vectors on a singular
+full physical Wilson background; there the vacuum Pfaffian vanishes while
+full saturation is one. Resource limits raise explicit exceptions and
+produce no incomplete polynomial certificate input.
+
+The complete circuit and expansion algorithm are supplied. The complete
+monomial expansion, physical compact gauge integral, positive quotient
+response, nonzero Ward determinant and critical root remain unexecuted
+or unproved. No B08/C14/C15 completion or score change is claimed.
+
+
+## 2026-11-24 · GPT-6 Astra Pro · Full normalized gauge-history Hessian gap
+
+Human operator Li Botao; bounded continuation of Issue #68. Mathematical
+author: ChatGPT GPT-6 Astra Pro, quartic_reference_review. The coordinating
+agent separately reviewed the classical estimates and complete slow-history
+calculation. quartic_full_space_review separately reviewed the later
+full finite-width theorem and starting-reference corollary, and supplied
+an independent complete winding-coefficient replay.
+
+The [scale-history packet](n1/research/c15_axis_quartic_20261125/continuation/scale_history/README.md)
+proves a linear-depth classical Euclidean inverse bound and a complete
+internal test vector demonstrating that this depth loss is present.
+A distinct mixed-level inverse estimate is uniform from the sum of
+force norms over levels to the largest solution norm over levels.
+No physical source norm is replaced by that auxiliary estimate.
+
+The new full-operator theorem retains every variance term of the actual
+normalized 81-path kernel. An exact curvature-dissipation inequality,
+487 times the coarse curvature square at most 486 times the fine
+curvature square plus 8748 times the complete path variance, gives a
+uniform Hessian gap for all depths, volumes and compatible flat holonomies
+at each common positive width. In original Pauli coordinates, the inverse
+of the actual negative-log scalar-weight Hessian is at most 4844652837
+for every common width greater than zero and at most one quarter.
+
+The center is the nested staircase of a flat terminal field or its
+compatible full gauge transform. Every plaquette is identity and every
+path equals the outgoing center link. Independent flat layers with a
+mismatch are excluded from this theorem. Original Haar measures are
+held fixed; their coordinate Jacobians and the complete interacting
+Majorana density are not absorbed into this action Hessian. The full
+gauge orbit remains in the exact invertible forest decomposition.
+
+The starting-reference corollary proves the exact coefficient-dependent
+gap and verifies its hypotheses for the pinned complete positive
+reference and the actual classical variational reference. The latter
+has actual-weight inverse bound 42345423536177470464, uniform also in
+its starting depth at the flat centers. Its nonlinear chart radius
+continues to depend on that depth, and every reference compensator
+remains in the physical interaction.
+
+The author and distinct reviewer reproduced the complete path/strip
+certificates. The independent winding check retains formal deck
+translations before evaluating holonomies: 18468 lifted-root paths,
+126 full curl identities, 126 strip identities and 91854 filling
+occurrences. Every finite check has its declared scope; all-depth
+analytic claims are established in the written proofs.
+
+This is a theorem for the complete uncut history. It does not replace
+PR #95's separate every-positive-cut gap or prove a uniform nonlinear
+chart, spatially rooted background coefficient bound, signed physical
+source hierarchy or actual compensated next-input membership. The
+concurrent PR #95 proof and all canonical evidence are preserved.
+All B08/C14/C15 criteria and scores remain unchanged at Wilson40/100.
