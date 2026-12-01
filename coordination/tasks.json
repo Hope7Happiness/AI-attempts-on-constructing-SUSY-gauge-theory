@@ -2043,6 +2043,54 @@
         "n1/research/cliff40_20261126/20/"
       ],
       "issue_number": 154
+    },
+    {
+      "id": "november-majorana-source-pressure-20261201",
+      "title": "November transfer: complete Majorana sources and pressure at the physical Ward root",
+      "milestone": "C14",
+      "route": "wilson_majorana",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Recover and adapt the actual November full-source and pressure suppliers for the original Majorana hierarchy on its prescribed massless Ward trajectory; preserve the full 100-point target.",
+      "prerequisites": [
+        "Read NOVEMBER-CONSTRUCTION-PRIORITY.md, AGENTS.md, Issue #270 and current PR #268 before working; coordinate with existing mass, source and reconstruction owners.",
+        "Use the immutable QCD and chiral source commits and exact declarations recorded in the research packet. A donor theorem is not a Majorana theorem until its hypotheses are proved.",
+        "Credit the existing original mass-normalization and complete local-mass source theorems; preserve the temporal antiperiodic and spatial periodic prescription."
+      ],
+      "deliverables": [
+        "Recover the both-parity local pair bound and finite-cutoff ratio comparison with all source constants, contacts and both denominator prices.",
+        "Audit actual extracted-pressure and normalized full-density source budgets at the prescribed Ward root. Give a precise proved conditional transfer and the first unsupplied physical estimate.",
+        "Separate independent saturation reproduction, finite adjoint-overlap source-port calculations, conditional analytic lemmas and full physical conclusions; provide exact checks and separate internal AI review."
+      ],
+      "acceptance": [
+        "Every imported declaration is tied to an immutable repository/path and exact hypothesis. Derivations retain original fields, signed normalization, full contacts and the same physical trajectory.",
+        "The bounded contribution is independently reviewed; the next physical pressure/source supplier is explicit. Existing results receive no duplicate credit."
+      ],
+      "excluded_claims": [
+        "No C14/C18/D milestone closure or score change from source recovery, finite algebra or conditional transfer.",
+        "No activation of an overlap route or identification with the original Wilson–Majorana source law from an admissibility/orientation audit alone.",
+        "No selection of a generic mass-ray point in place of the original supersymmetric Ward root."
+      ],
+      "depends_on": [],
+      "source_commit": "3a5a072c24e3125706cf9d0b34ed177d572d7619",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "3a5a072c24e3125706cf9d0b34ed177d572d7619"
+        },
+        {
+          "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+          "ref": "319c61e2a96ad8d6fbdb3a1094bd0a02709e8b46"
+        },
+        {
+          "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+          "ref": "319c61e2a96ad8d6fbdb3a1094bd0a02709e8b46"
+        }
+      ],
+      "file_scope": [
+        "n1/research/november_majorana_transfer_20261201/"
+      ],
+      "issue_number": 270
     }
   ]
 }
