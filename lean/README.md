@@ -5,8 +5,10 @@ Formal verification is a separate project goal, not a fourth regulator route or 
 | Stage | Target | Status |
 |---|---|---|
 | 1 | Finite Ward-kernel truncation: restore the zero constant-field moment by compensating the removed coefficients at the origin. | Kernel-checked over finite integer coefficients |
-| 2 | Formalize the norm estimate for the compensation and the finite lattice shell-counting bound behind the truncation error. | Planned |
+| 2 | Formalize the norm estimate for the compensation and the finite lattice shell-counting bound behind the truncation error. | Kernel-checked over finite integer/natural coefficients (`ShellTruncation.lean`) |
 | 3 | Formalize a specified sampled Majorana equation-of-motion insertion, including the contact term and singular kinetic matrices. | Generic integer shear and fixtures checked; physical specialization open |
+| 4 | Thermal Gram Cauchy-Schwarz, trial-vector projection residual, Ward contrast cancellation, and `2 x 2` joint Gram Loewner sandwich (`ThermalGramCauchy.lean`). | Kernel-checked over finite integer transitions and vectors |
+| 5 | Integer quaternions, `SU(2)` adjoint `SO(3)` action, `Q_8` interior color annihilation, `2T` Schur isotropy, and two-history boundary pure-electric wedge cancellation (`QuaternionSU2Haar.lean`). | Kernel-checked over integer quaternions, finite subgroups, and boundary pairs |
 
 The pilot also checks the exact centered-tail formula and the bound by twice the signal bound times the sum of absolute omitted coefficients. This is a scalar integer model, not yet the real multilinear Ward kernel.
 
@@ -138,3 +140,53 @@ denominators therefore has an analytic bridge through the corresponding
 integer lattice. Transport to rational values, cancellation of the
 nonzero common multiplier, and the physical sampler maps are not
 yet Lean theorems.
+
+## Shell counting and compensated Ward-stencil norm bounds
+
+[`ShellTruncation.lean`](ShellTruncation.lean) and
+[`ShellTruncation.md`](ShellTruncation.md) complete Stage 2 over exact
+integer/natural arithmetic: they kernel-check the `(d+1)`-dimensional
+hypercubic shell bound `(2*r + 1)^(d + 1) - (2*r - 1)^(d + 1) <= 2*(d + 1)*(2*r + 1)^d`,
+the exact 4D shell polynomial `64*r^3 + 16*r`, the universal support lower bound
+`|moment A j| <= R * l1Mass A` for kernels supported in `|n_j| <= R`, and the
+scaled `l^1`, bounded-signal, and quadratic Taylor remainder bounds for
+`WardFirstMoments.stencil`. All ten audited theorems report only `propext` or
+`propext` and `Quot.sound`; analytic shell summation, continuous symbol
+smoothness, and interacting Ward identities remain external and no milestone
+score is changed.
+
+## Thermal Gram Cauchy-Schwarz and joint Loewner sandwich
+
+[`ThermalGramCauchy.lean`](ThermalGramCauchy.lean) and
+[`ThermalGramCauchy.md`](ThermalGramCauchy.md) kernel-check the finite
+nonnegative-weight Cauchy-Schwarz inequality, the rank-free trial-vector
+thermal Gram residual bound `(z - (v^T w + u^T h - v^T H u))^2 <= eRes * tRes`,
+the `a_+ * a_-` Ward contrast cancellation, and the `2 x 2` joint coefficient
+Gram determinant factorization and optimal matrix-inverse-free Loewner sandwich
+`A*(x^T B_0 x) <= A*(x^T Gram x) <= (A + G*E_2)*(x^T B_0 x)` (plus upper-bound
+monotonicity in `E_2`). All nine audited theorems report only `propext` and
+`Quot.sound`; lattice transfer positivity, spectral gap rates, and compact Haar
+expectations remain external physical inputs and no milestone score is changed.
+
+## Quaternions, SU(2) adjoint action, Q_8 / 2T Haar identities, and boundary wedge cancellation
+
+[`QuaternionSU2Haar.lean`](QuaternionSU2Haar.lean) and
+[`QuaternionSU2Haar.md`](QuaternionSU2Haar.md) kernel-check quaternion
+conjugation and norm multiplicativity, the `3 x 3` adjoint action trace
+`4*w^2 - normSq q`, inner-product preservation, and homomorphism property,
+exact `Q_8` first-moment and open interior color-column annihilation, full
+bilinear Schur isotropy `3 * sum_{g in 2T} <Ad(g) u, M Ad(g) v> = 384 * tr(M) * <u, v>`
+via the normal subgroup decomposition `2T = Q_8 * C_3`, and the two-history
+`gamma_0`-antisymmetric boundary pure-electric wedge cancellation
+`s_2 * tau_1 - s_1 * tau_2 = 2*(b_+ * e_- - b_- * e_+)`. All twenty audited
+theorems report no axioms, `propext`, or `propext` and `Quot.sound`; continuous
+`S^3` Haar measure theory and asymptotic lattice bounds remain external and no
+milestone score is changed.
+
+## Automated suite check
+
+Run the full 11-module compiler and axiom gate from the repository root:
+
+```sh
+python3 -I -B lean/verify_lean_suite.py
+```
