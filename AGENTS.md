@@ -1,5 +1,9 @@
 # Research collaboration / 科研协作
 
+## Immediate priority (2026-12-01)
+
+**All active and queued research agents must first read [NOVEMBER-CONSTRUCTION-PRIORITY.md](NOVEMBER-CONSTRUCTION-PRIORITY.md).** Redirect existing workstreams toward the November massive-QCD and chiral SU(5) constructions before continuing isolated calculations; preserve task ownership, existing evidence and scientific acceptance criteria. Fetch the latest `main` before continuing an older branch.
+
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
 For the construction story, lattice background, current proof scope and Gemini PDF handoff, read [AGENT_BRIEFING.md](AGENT_BRIEFING.md).
 These instructions apply to this repository. Follow the user's current instructions
