@@ -9,6 +9,8 @@ Formal verification is a separate project goal, not a fourth regulator route or 
 | 3 | Formalize a specified sampled Majorana equation-of-motion insertion, including the contact term and singular kinetic matrices. | Generic integer shear and fixtures checked; physical specialization open |
 | 4 | Thermal Gram Cauchy-Schwarz, trial-vector projection residual, Ward contrast cancellation, and `2 x 2` joint Gram Loewner sandwich (`ThermalGramCauchy.lean`). | Kernel-checked over finite integer transitions and vectors |
 | 5 | Integer quaternions, `SU(2)` adjoint `SO(3)` action, `Q_8` interior color annihilation, `2T` Schur isotropy, and two-history boundary pure-electric wedge cancellation (`QuaternionSU2Haar.lean`). | Kernel-checked over integer quaternions, finite subgroups, and boundary pairs |
+| 6 | General-`n` exterior-square `dwedge` representation and trace identities, three-generation chiral `SU(5)` anomaly cancellation (`43/3` one-loop slope), real `SU(2)` adjoint Killing/anomaly algebra (`b_0 = 6` vs `14/3`), and massive-QCD 6-flavor ray evenness (`NovemberAnomalyBridge.lean`). | Kernel-checked over arbitrary `n x n` integer matrices, `su(2)`, and rational pairs |
+| 7 | `4 x 4` Euclidean Clifford and `gamma_5` algebra, skew-orthogonal Majorana `C`, `R_0 = -C * gamma_0` clover/gamma reflection, opposing Wilson spin projectors, and general `4 x 4` Ginsparg-Wilson + discrete `Z_4` Majorana mass forbidding (`CliffordMajoranaGW.lean`). | Kernel-checked over Gaussian integers `Z[i]` and general `4 x 4` matrices |
 
 The pilot also checks the exact centered-tail formula and the bound by twice the signal bound times the sum of absolute omitted coefficients. This is a scalar integer model, not yet the real multilinear Ward kernel.
 
@@ -183,9 +185,56 @@ theorems report no axioms, `propext`, or `propext` and `Quot.sound`; continuous
 `S^3` Haar measure theory and asymptotic lattice bounds remain external and no
 milestone score is changed.
 
+## November chiral SU(5), adjoint SU(2) Majorana, and massive-QCD ray algebra
+
+[`NovemberAnomalyBridge.lean`](NovemberAnomalyBridge.lean) and
+[`NovemberAnomalyBridge.md`](NovemberAnomalyBridge.md) kernel-check the general-`n`
+exterior-square Lie representation `dwedge` on the `n*(n-1)/2`-dimensional ordered
+basis `WedgeIdx n` (`YM/CF/Matter/Indices.lean:11-50` and `Anomaly.lean:54-111` at
+`OpenAI-chiral-20261115` `986dd35e`), proving `dwedge [X, Y] = [dwedge X, dwedge Y]`,
+`tr(dwedge X) = (n - 1)*tr X`, `tr((dwedge X)^2) = (n - 2)*tr(X^2) + (tr X)^2`, and
+`tr((dwedge X)^3) = (n - 4)*tr(X^3) + 3*(tr X)*tr(X^2)` for all `n : Nat` and all
+noncommuting `n x n` integer matrices `X`; three-generation chiral `SU(5)`
+`3*(10 + bar 5)` linear, cubic, and polarized three-generator anomaly cancellation,
+quadratic trace `12*tr(X^2)`, `T = 6`, and one-loop coefficient `55/3 - 4 = 43/3`;
+real `SU(2)` adjoint action `ad(X)(Y) = X*Y - Y*X` on traceless `2 x 2` matrices with
+`tr_ad(ad X * ad Y) = 4*tr_2(X*Y)`, `tr_ad((ad X)^3) = 0`, polarized cubic vanishing,
+`T(ad) = 2`, and one-Majorana = one-Weyl `b_0 = 22/3 - 4/3 = 6` (distinguished from
+unrooted Dirac-doubled `14/3`); and massive-QCD 6-flavor ray `r = (-5,-3,-1,1,3,5)`
+identities `sum r_i = 0`, `sum r_i^2 = 70`, `sum r_i^3 = 0`, and
+`prod_i (d + z*r_i) = prod_i (d - z*r_i) = d^6 - 35*d^4*z^2 + 259*d^2*z^4 - 225*z^6`
+(`OpenAI-QCD-20261104` `53f81ca`). All twenty-eight audited theorems report no axioms
+or `propext` and `Quot.sound`; nonperturbative RG flow, finite-lattice Pfaffian
+orientation, and single-gluino Ward mass shooting remain external obligations and no
+milestone score is changed.
+
+## Euclidean Clifford, Majorana reflection, Wilson projectors, and Ginsparg-Wilson Z_4 algebra
+
+[`CliffordMajoranaGW.lean`](CliffordMajoranaGW.lean) and
+[`CliffordMajoranaGW.md`](CliffordMajoranaGW.md) kernel-check over `Z[i]` the `4 x 4`
+Hermitian Euclidean gamma matrices `gamma_0, ..., gamma_3`, chirality
+`gamma_5 = gamma_0 * gamma_1 * gamma_2 * gamma_3` (`gamma_5^2 = I_4`,
+`{gamma_5, gamma_mu} = 0`), skew-orthogonal charge conjugation `C = i * gamma_2`
+(`C^T = -C`, `C^2 = -I_4`, `C^T * C = I_4`, `C * gamma_mu * C^{-1} = -gamma_mu^T`,
+`(C * gamma_5)^T = -C * gamma_5`, `(C * gamma_mu)^T = +C * gamma_mu`, plus
+`cPlus = C * gamma_5` with `(cPlus * gamma_mu)^T = -cPlus * gamma_mu` and full
+spacetime-color-spinor block skew-symmetry `K^T = -K`), Majorana reflection
+`R_0 = -C * gamma_0` intertwining `s_mu * bar(gamma_mu) * R_0 = R_0 * gamma_mu` and
+all 12 distinct-pair clover blades (`original_graded_clover_reflection.md`), opposing
+Wilson projectors `(I_4 - gamma_mu)*(I_4 + gamma_mu) = 0`, and general `4 x 4`
+Ginsparg-Wilson / discrete `Z_4` chiral algebra (`(I_4 - a*D)^*(I_4 - a*D) = I_4 <-> D + D^* = a*D^* * D`,
+Luscher `hat_gamma_5^2 = I_4`, exact `Z_4` negation `(J x)^T C (J y) = -(x^T C y)`
+forcing invariant Majorana mass `m = 0`, asymmetric split-bilinear / Weyl-projected
+Luscher `Z_4` intertwining `J^T * (C * D) * hat_J = C * D`, and exact symmetry
+`M^T = +M` of the unsplit single-Majorana Luscher variation matrix
+`M = (C * D) * gamma_5 * (2 * I_4 - a * D)` when `(C * D)^T = -(C * D)`). All seventeen
+audited theorems report `propext`, `propext` and `Quot.sound`, or `propext`,
+`Classical.choice`, and `Quot.sound`; overlap operator locality, positive-slab Schatten
+estimates, and continuum SUSY restoration remain external and no milestone score is changed.
+
 ## Automated suite check
 
-Run the full 11-module compiler and axiom gate from the repository root:
+Run the full 13-module compiler and axiom gate from the repository root:
 
 ```sh
 python3 -I -B lean/verify_lean_suite.py

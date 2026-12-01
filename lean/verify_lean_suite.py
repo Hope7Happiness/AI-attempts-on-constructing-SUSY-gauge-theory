@@ -30,19 +30,25 @@ MODULES = [
     "PfaffianThreshold.lean",
     "ThermalGramCauchy.lean",
     "QuaternionSU2Haar.lean",
+    "NovemberAnomalyBridge.lean",
+    "CliffordMajoranaGW.lean",
 ]
 
 STRICT_PUBLIC_COVERAGE_MODULES = {
     "ShellTruncation.lean",
     "ThermalGramCauchy.lean",
     "QuaternionSU2Haar.lean",
+    "NovemberAnomalyBridge.lean",
+    "CliffordMajoranaGW.lean",
 }
 
 ALLOWED_AXIOMS = {"propext", "Quot.sound", "Classical.choice"}
 FORBIDDEN_TOKENS = re.compile(
     r"\b(?:sorry|admit|axiom|unsafe|partial|implemented_by|extern)\b"
 )
-PUBLIC_THEOREM_DECL = re.compile(r"(?m)^(?:\s*)theorem\s+([A-Za-z0-9_']+)\b")
+PUBLIC_THEOREM_DECL = re.compile(
+    r"(?m)^(?:\s*)(?!private\b)(?:@\[[^\]]*\]\s*)*(?:protected\s+|noncomputable\s+)*(?:theorem|lemma)\s+([A-Za-z0-9_']+)\b"
+)
 
 
 def strip_lean_comments_and_strings(text: str) -> str:
