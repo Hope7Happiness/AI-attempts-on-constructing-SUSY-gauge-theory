@@ -16,18 +16,18 @@
   "routes": [
     {
       "id": "native_original",
-      "title": "Native original",
-      "scope": "Fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
+      "title": "Native original [ARCHIVED]",
+      "scope": "Archived / frozen at 25/100 (isolated under archive/dormant_routes/native_25_26/): fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino."
     },
     {
       "id": "native_corners",
-      "title": "Native four-corner",
-      "scope": "Four-corner gauge-action variant with native fermion geometry and its own normalized measure."
+      "title": "Native four-corner [ARCHIVED]",
+      "scope": "Archived / frozen at 26/100 (isolated under archive/dormant_routes/native_25_26/): four-corner gauge-action variant with native fermion geometry and its own normalized measure."
     },
     {
       "id": "wilson_majorana",
-      "title": "Wilson–Majorana",
-      "scope": "Ordinary Wilson gauge action with one Wilson adjoint Majorana field, stated temporal boundary conditions; the interacting mass trajectory remains open."
+      "title": "Wilson–Majorana [ACTIVE CORE]",
+      "scope": "Active core route (prioritizing November OpenAI massive-QCD and chiral SU(5) transfer per NOVEMBER-CONSTRUCTION-PRIORITY.md): ordinary Wilson gauge action with one Wilson adjoint Majorana field and stated temporal boundary conditions."
     }
   ],
   "pull_requests": [

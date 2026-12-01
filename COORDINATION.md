@@ -27,9 +27,9 @@ The local assessment file is an exact copy of the pinned source blob; it is not 
 
 | Route | Scope | Main + reviewed PR evidence at assessment | Assessed main only |
 |---|---|---:|---:|
-| Native original | Fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino. | 25/100 | 20/100 |
-| Native four-corner | Four-corner gauge-action variant with native fermion geometry and its own normalized measure. | 26/100 | 21/100 |
-| Wilson–Majorana | Ordinary Wilson gauge action with one Wilson adjoint Majorana field, stated temporal boundary conditions; the interacting mass trajectory remains open. | 40/100 | 0/100 |
+| Native original [ARCHIVED] | Archived / frozen at 25/100 (isolated under archive/dormant_routes/native_25_26/): fundamental-admissible compact measure, original based-plaquette gauge action, native blocked adjoint gluino. | 25/100 | 20/100 |
+| Native four-corner [ARCHIVED] | Archived / frozen at 26/100 (isolated under archive/dormant_routes/native_25_26/): four-corner gauge-action variant with native fermion geometry and its own normalized measure. | 26/100 | 21/100 |
+| Wilson–Majorana [ACTIVE CORE] | Active core route (prioritizing November OpenAI massive-QCD and chiral SU(5) transfer per NOVEMBER-CONSTRUCTION-PRIORITY.md): ordinary Wilson gauge action with one Wilson adjoint Majorana field and stated temporal boundary conditions. | 40/100 | 0/100 |
 
 Map **1.0.0**, **75 milestones**. Points weight proof obligations; they are not probabilities or time estimates.
 
