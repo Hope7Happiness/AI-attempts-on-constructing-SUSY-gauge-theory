@@ -12,6 +12,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |
+| [`n1/research/cliff40_20261126/04`](cliff40_20261126/04) | 6 | Cliff40 04: Effective inverse locality and supported analytic jets |  |
 | [`n1/research/cliff40_20261126/05`](cliff40_20261126/05) | 7 | Cliff40 05: Covariant interacting Dirac reference and irrelevant bilinear contraction | #177 |
 | [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
 | [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
