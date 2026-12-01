@@ -32,6 +32,8 @@ MODULES = [
     "QuaternionSU2Haar.lean",
     "NovemberAnomalyBridge.lean",
     "CliffordMajoranaGW.lean",
+    "NovemberMassShooting.lean",
+    "ConnectedWardSchur.lean",
 ]
 
 STRICT_PUBLIC_COVERAGE_MODULES = {
@@ -40,6 +42,8 @@ STRICT_PUBLIC_COVERAGE_MODULES = {
     "QuaternionSU2Haar.lean",
     "NovemberAnomalyBridge.lean",
     "CliffordMajoranaGW.lean",
+    "NovemberMassShooting.lean",
+    "ConnectedWardSchur.lean",
 }
 
 ALLOWED_AXIOMS = {"propext", "Quot.sound", "Classical.choice"}

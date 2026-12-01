@@ -11,6 +11,8 @@ Formal verification is a separate project goal, not a fourth regulator route or 
 | 5 | Integer quaternions, `SU(2)` adjoint `SO(3)` action, `Q_8` interior color annihilation, `2T` Schur isotropy, and two-history boundary pure-electric wedge cancellation (`QuaternionSU2Haar.lean`). | Kernel-checked over integer quaternions, finite subgroups, and boundary pairs |
 | 6 | General-`n` exterior-square `dwedge` representation and trace identities, three-generation chiral `SU(5)` anomaly cancellation (`43/3` one-loop slope), real `SU(2)` adjoint Killing/anomaly algebra (`b_0 = 6` vs `14/3`), and massive-QCD 6-flavor ray evenness (`NovemberAnomalyBridge.lean`). | Kernel-checked over arbitrary `n x n` integer matrices, `su(2)`, and rational pairs |
 | 7 | `4 x 4` Euclidean Clifford and `gamma_5` algebra, skew-orthogonal Majorana `C`, `R_0 = -C * gamma_0` clover/gamma reflection, opposing Wilson spin projectors, and general `4 x 4` Ginsparg-Wilson + discrete `Z_4` Majorana mass forbidding (`CliffordMajoranaGW.lean`). | Kernel-checked over Gaussian integers `Z[i]` and general `4 x 4` matrices |
+| 8 | Single-Majorana global vacuum-scalar compensation, `2 x 2` Ward determinant and supercurrent fit invariance, finite two-knob gauge-constrained Schur slope and rectangle bracketing, and three-knob `(b_s, z_s, mu_s)` backward RG shooting and Banach contraction (`NovemberMassShooting.lean`). | Kernel-checked over exact rationals `QRat` with proof-gated division |
+| 9 | Frozen physical zero-mean residual and signed-ensemble vacuum-mean invariance without `|Pf|`, connected Ward-Schur projection `F_m - xi*F_beta = -C_SW`, Ward-`Sigma` `+c` contact cancellation (`+1` contrast and `0.8`-to-`1` `B_*` gate), orthogonal current `T` floor, and one-sided integrated sign gate (`ConnectedWardSchur.lean`). | Kernel-checked over exact rationals `QRat` and finite signed ensembles |
 
 The pilot also checks the exact centered-tail formula and the bound by twice the signal bound times the sum of absolute omitted coefficients. This is a scalar integer model, not yet the real multilinear Ward kernel.
 
@@ -52,7 +54,7 @@ The identity
 `(v - u)^2 m^2 - 4uv(v - m)(m - u) = ((u + v)m - 2uv)^2`
 then gives a bound of `(v - u) / (2 sqrt(uv))` on
 `||Phi / m - 1||_2`. Centering any `F` in native `L^2` and applying
-Cauchy–Schwarz yields
+Cauchy-Schwarz yields
 `|E_nu[F] - E_mu[F]| <= sinh(D_N / 2) SD_mu(F)`,
 using `v/u <= exp(D_N)` from the source. The constant is sharp over two-point
 laws: take the mass of `v` to be `u/(u+v)` and take `F` proportional to
@@ -232,9 +234,75 @@ audited theorems report `propext`, `propext` and `Quot.sound`, or `propext`,
 `Classical.choice`, and `Quot.sound`; overlap operator locality, positive-slab Schatten
 estimates, and continuum SUSY restoration remain external and no milestone score is changed.
 
+## Single-Majorana vacuum compensation, two-knob Schur shooting, and three-knob RG contraction
+
+[`NovemberMassShooting.lean`](NovemberMassShooting.lean) and
+[`NovemberMassShooting.md`](NovemberMassShooting.md) construct an exact ordered
+rational field `QRat` with proof-gated division `qdiv a b hb` (`hb : Ne b 0`, zero
+division-by-zero traps) and kernel-check the Workstream 1 / Gates `X2a` and `X2b`
+algebraic and contraction interfaces from the companion open-PR research notes
+(`PR #268`, pinned at commit `91029a50`, not yet merged into `main`:
+`n1/research/openai_november_reproduction_20261201/finite_interfaces/majorana_single_mass_shooting.md`
+Sections 1-3,
+`n1/research/openai_november_reproduction_20261201/finite_interfaces/verify_majorana_single_mass_shooting.py`
+lines 14-69, and
+`n1/research/openai_november_reproduction_20261201/joint_rg/su2_same_history_three_knob.md`
+Sections 2-3; upstream precedents in `OpenAI-QCD-20261104` `53f81ca`
+`proof/YM/Massive/Target/Calibration.lean:98-105, 167-171` and
+`proof/YM/VStages/MirrorW.lean:56-87`, and `OpenAI-chiral-20261115` `986dd35e`
+`SU5ExactJointSolution.lean:15-34`):
+single-Majorana global vacuum-scalar compensation `r = Z_* / Z > 0`, centered
+input derivative `-((Sigma - Sigma_hat / Z)) * R_nat`, blocked marked-to-unmarked
+ratio invariance, and `r^2` determinant scaling of `(P, W_hat, delta_hat)` leaving
+`F = 2*P / W_hat`, `T = 2*delta_hat / W_hat`, `m_fit = F / T`, and `A = 2 - 2 / T`
+strictly invariant alongside `F = m + det2(b, d) / W_hat`,
+`T = 1 + det2(c, b) / W_hat`, and `s + m_fit * c + A * tau = 0`; finite two-knob
+gauge-constrained Schur slope `F_m - F_beta * G_m / G_beta >= mu > 0`, strict
+`beta`-face and section `m`-face sign bracketing, root uniqueness, and root-tube
+localization `|m_* - m_0| <= (E_F + c_g * E_kappa / a) / mu < r` (with sharp
+rational saturation at `|m_*| = 17/220`); and finite-depth three-knob
+`(b_s, z_s, mu_s)` backward RG shooting fixed-point equivalence, endpoint running
+telescope, geometric relevant-mass weight bound `sum_{j < s} A_{j:s}^{-1} <= 1 / (a_* - 1)`,
+`3/8`-subbox self-mapping from per-step supremum bounds (`hSupErr`), and
+`Q`-Lipschitz Banach contraction from per-step Lipschitz bounds
+`|Delta(x)_j - Delta(y)_j| <= d^b_j * dist(x, y)` (`hLipErr`, with complex-disk
+Cauchy extraction from supremum to Lipschitz bounds external to `QRat`). All
+eighty-six audited public theorems report `propext` and `Quot.sound`; interacting
+Haar/Berezin bounds and multiscale RG error budgets remain external and no
+milestone score is changed.
+
+## X2a connected Ward-Schur slope, Ward-Sigma contact cancellation, and root sign gate
+
+[`ConnectedWardSchur.lean`](ConnectedWardSchur.lean) and
+[`ConnectedWardSchur.md`](ConnectedWardSchur.md) import
+`NovemberMassShooting.lean` and kernel-check the Gate `X2a` connected Ward-Schur
+identities from the companion open-PR research notes (`PR #268`, pinned at commit
+`91029a50`, not yet merged into `main`:
+`n1/research/openai_november_reproduction_20261201/ward_mass/x2a_connected_ward_schur.md`
+Sections 1-3 and
+`n1/research/openai_november_reproduction_20261201/ward_mass/verify_x2a_connected_ward_schur.py`
+lines 18-49): identical vanishing of the frozen physical
+residual `R_vec = 2*tau - F*c - T*d = 0`, exact `c^{op}` dropout at `F = 0`, and
+connected cumulant `C_SW` invariance under arbitrary scalar vacuum-mean subtraction
+and common nonzero rescaling over finite signed-weight ensembles without `|Pf|`;
+exact connected Ward-Schur derivative projection `F_m - xi * F_beta = -C_SW` with
+`(D_xi T) * det2(d, d) = 0` and unconditional `2 x 2` Plucker verification against
+the quotient-rule derivative `2*(D_P * W - P * D_W) / W^2`; Ward-`Sigma` `+c`
+local scalar contact cancellation yielding
+`F_m|_{F=0} = -det2(2*I_tau - T*I_d, d) / W`, the explicit `+1` wrong-contact
+contrast theorem `F_m_wrong = F_m + 1`, and the compact `B_* = b - u*c - v*d`
+gate combining unconditional quotient-rule Plucker identity on `1 + det2(b, d) / W`
+with `det2(D_xi_Bstar, d) <= (1/5)*W <-> F_m - xi * F_beta >= 4/5`; orthogonal
+current regularity `T >= eta > 0` at `F = 0` when `normB_sq - normE_sq <= (1 - eta)*g`;
+and the one-sided integrated sign gate `F(m_0 - r) < 0 < F(m_0 + r)` across
+piecewise partitions with a non-monotone sign-changing witness. All eight audited
+public theorems report `propext` and `Quot.sound`; physical lattice proofs of the
+defect inequality, integrated covariance bound, and spatial-electric dominance
+remain external and no milestone score is changed.
+
 ## Automated suite check
 
-Run the full 13-module compiler and axiom gate from the repository root:
+Run the full 15-module compiler and axiom gate from the repository root:
 
 ```sh
 python3 -I -B lean/verify_lean_suite.py
