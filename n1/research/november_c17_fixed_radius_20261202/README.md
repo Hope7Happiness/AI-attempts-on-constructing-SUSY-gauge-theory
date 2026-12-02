@@ -21,3 +21,15 @@ Run `node replay_fixed_strip.js` (exact rational/Parseval checks). The checks do
 [Actual-law source generation](actual_ratio_three_sources.md) now gives a full integrated one-block counterexample to Gaussian closure for original source rows: the mixed linear bridge at a discarded site is projected out, but the connected quartic survives at all but finitely many masses at fixed lattice. It also states the connected Pfaffian-score term in the *actual* re-fitted beta-function derivative. The quantitative post-fit covariance budget remains to be proved.
 
 [The two-block fine-history compensator](fine_history_compensator.md) repairs the direct macroblock's source mismatch exactly before discarding fine fields. The local mean error is linear in the curvature chord, while the contact correction is quadratic on linked histories. This does not pay the donor's large-odd-ratio constants or give a normalized stochastic iteration.
+
+## Arbitrary-depth complete source transport
+
+The [new exact source dictionary](macroblock_transport/macroblock_source_transport.md) extends the two-stage compensator to every literal `L=3^b` macroblock. It retains all actual intermediate gauge links and their explicit mismatch prices. On its stated rescaled history tube, the mean error is at most `3 epsilon/(5 sqrt(L))`, and the full accumulated contact defect is at most `epsilon^2/256`. The exact fine-field source compensator and normalized positive-contact interpolation retain every source degree, including saturation, without dividing by a physical Pfaffian. Ordered source jets retain their actual scale costs.
+
+[Distinct internal AI mathematical review](macroblock_transport/independent_scope_review.md) accepts this deterministic supplier. The complete proof, five immutable source pins, exact arithmetic replay and receipts are in [macroblock_transport](macroblock_transport/README.md). Run from the repository root:
+
+```sh
+python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transport/verify_macroblock_source_transport.py
+```
+
+The actual signed gauge-integrated history-domain and complement estimates, complete connected interactions, and a common tuned mass/coupling trajectory remain open. This result requests no milestone or score change.
