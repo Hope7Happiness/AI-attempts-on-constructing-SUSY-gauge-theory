@@ -434,3 +434,5 @@ console.log(JSON.stringify({cases,checked,wickTerms:wick,controls:"all pass"}));
 ~~~
 
 Independent internal review checked the deletion disks, same-law denominator conditions and the two diagnostic counterexamples, and reran the exact signed-polymer and Wick coefficient replay. The hypotheses on the physical Ward trajectory are not established.
+
+For the backward pinned reference, a deletion vertex is an entire ratio-three block: its contact (M^T M) is not site diagonal inside that block. Site volume in the bound remains valid as a conservative upper bound on the number of deletion vertices.
