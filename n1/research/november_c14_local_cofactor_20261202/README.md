@@ -11,3 +11,7 @@ For #145, #153 and C14/C18. Wilson–Majorana, operator Li Botao, derivation by 
 Three separate internal analytic passes checked the singular-value/cofactor estimate, `gamma5` reality and orientation, paired Green weighting and complement covariance, and original-law cap/trial estimates including min–max and conditional iteration. The cap argument does not require independence. Ran `node replay.js` and `node replay_second_round.js` for exact finite exterior, mass-shift, packing and coefficient checks. No interacting Haar simulation or Lean proof.
 
 This rules out a volume-free **global** positive-floor shortcut at fixed coupling. It does not supply a localized marked estimate on the running same-history flow or a new point.
+
+## Same-history next-step continuation
+
+[The carried Green metric](carried_green_metric.md) gives one exact Schur/positive-conditional-body source recurrence. Explicit generated quadratic and mixed corrections enter the next radius budget. It controls neither the signed terminal scalar nor higher gauge cumulants, and the charge-contact negative control rules out paying for contacts from unused row radius alone.
