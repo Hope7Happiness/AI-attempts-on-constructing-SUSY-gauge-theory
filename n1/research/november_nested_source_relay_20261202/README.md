@@ -45,3 +45,7 @@ Beyond that window, the all-field accretive bound from this original operator ca
 ## Separate review and replay
 
 The ChatGPT continuum lane independently verified the exact Haar and scalar covariance composition, identified the shorter monotone-forest variance bound, and checked the simultaneous j and j+1 depth restriction. The root replayed the exact geometry/algebra code: `node verify_nested.js` and `node verify_one_block.js`. For the underlying quotient estimate see [the actual first block](one_block.md). This work has no Lean or full signed terminal claim.
+
+## Separate tagged October comparison
+
+[The fixed-depth tagged spin-tail theorem](october_spin_tail.md) works on the same independently sampled compact history and keeps the full source coefficients on each fixed patch. This is not the stage30 monotone-forest result above. [The centered reference guard](october_reference_guard.md) gives a sharper deterministic compatible-path gap and an explicit flat-history zero mode when independently sampled intermediate links are substituted. Neither supplies a uniform-depth tagged history.
