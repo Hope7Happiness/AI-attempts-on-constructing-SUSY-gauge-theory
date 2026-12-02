@@ -16,10 +16,10 @@ the pressure estimate. Suppose no zero of f in the radius-3/2 core
 lies at distance less than 1/4 from x. This does not require the
 entire core to be zero-free. Then
 
-    |f(x)| >= L^12.
+    |f(x)| >= L^10.
 
 The original pressure inequality thus follows at the required mass,
-with U_i L_i^12 in place of U_i L_i^5 from the globally zero-free case.
+with U_i L_i^10 in place of U_i L_i^5 from the globally zero-free case.
 When the histories have one conserved original partition up to nonzero
 scalar factors, the local exclusion is likewise a condition on that one
 partition, not independent stop-wise mass selection.
@@ -43,22 +43,24 @@ Also |h(0)| >= |f(0)|. Harnack applied to -log|h| gives
 For d=|x-a| and t=|x| one has
 
     |B_a(x)| >= R d/(R^2-t^2+t d)
-              >= R delta/(R^2-t^2+t delta)
-              >= R delta/(R^2+delta^2/4),   delta=1/4.
+              >= R delta/(R^2-t^2+t delta),   delta=1/4.
 
-The middle expression increases with d because R>t. The last
-bound completes the square in t. For 1<R<3/2 the last expression
-is at least its value 24/145 at R=3/2. This is greater than (3/4)^7.
-Combining |f(x)|=|B(x)h(x)| and N_R log(4/3) <= log(1/L) yields
+The latter expression lies in (0,1) for the radii here, and the
+middle expression increases with d because R>t. Combining
+|f(x)|=|B(x) h(x)| with the zero count and then taking R to 3/2
+from below gives |f(x)| >= L^e(t), where now R=3/2 and
 
-    |f(x)| >= L^(7+(R+|x|)/(R-|x|)).
+    e(t) = (R+t)/(R-t)
+           + log[(R^2-t^2+t delta)/(R delta)] / log(4/3).
 
-Take R to 3/2 from below through the allowed radii; the last
-exponent is at most 12. The argument also covers L=1 by the
-maximum modulus principle. The exact one-parameter exponent is
-(R+t)/(R-t)+log((R^2+delta^2/4)/(R delta))/log(2/R), where R>t
-and the same zero exclusion holds inside radius R (use boundary
-limits for zero radii).
+The derivative is bounded below by
+
+    2R/(R-t)^2 - 2t/[(R-t)(R+t) log(4/3)] > 0,
+
+since t(R-t)/[R(R+t)] <= 1/4 < log(4/3).
+At t=1, the quotient inside the logarithm is exactly 4, hence
+e(1)=5+log(4)/log(4/3)<10 because (4/3)^5>4. This proves the
+claimed bound; L=1 follows directly by the maximum modulus principle.
 
 ## Verification and physical scope
 
@@ -87,8 +89,6 @@ preserves the original signed partition. Run
 
 A separate ChatGPT mass-proof lane checked the Jensen counting
 inequality, the boundary modulus of the divided Blaschke product
-and Harnack exponent, and the factor bound by maximizing
-`4 R^2 - 4 t^2 + t` at `t=1/8` for `R=3/2`. It agreed
-that the seven powers from the factors multiply the five powers
-from the harmonic bound. This is an internal analytic review, not
+and Harnack exponent, and independently checked the monotonicity of the combined exponent,
+including the endpoint `5 + log(4)/log(4/3) < 10`. This is an internal analytic review, not
 human review, kernel-checked Lean, or an interacting Wilson run.
