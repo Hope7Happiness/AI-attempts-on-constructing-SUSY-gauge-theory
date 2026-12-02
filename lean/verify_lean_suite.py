@@ -34,6 +34,8 @@ MODULES = [
     "CliffordMajoranaGW.lean",
     "NovemberMassShooting.lean",
     "ConnectedWardSchur.lean",
+    "MajoranaCoincidentSourceRG.lean",
+    "AccretiveSchurStep.lean",
 ]
 
 STRICT_PUBLIC_COVERAGE_MODULES = {
@@ -44,6 +46,8 @@ STRICT_PUBLIC_COVERAGE_MODULES = {
     "CliffordMajoranaGW.lean",
     "NovemberMassShooting.lean",
     "ConnectedWardSchur.lean",
+    "MajoranaCoincidentSourceRG.lean",
+    "AccretiveSchurStep.lean",
 }
 
 ALLOWED_AXIOMS = {"propext", "Quot.sound", "Classical.choice"}
@@ -178,10 +182,15 @@ def main() -> int:
 
             audited_short_names = set()
             mod_axioms = 0
-            for line in res.stdout.splitlines():
-                line = line.strip()
-                if not line:
+            merged_lines = []
+            for raw_line in res.stdout.splitlines():
+                if not raw_line.strip():
                     continue
+                if raw_line[0].isspace() and merged_lines:
+                    merged_lines[-1] = merged_lines[-1] + " " + raw_line.strip()
+                else:
+                    merged_lines.append(raw_line.strip())
+            for line in merged_lines:
                 m_none = re.match(r"^'([^']+)' does not depend on any axioms$", line)
                 if m_none:
                     audited_short_names.add(m_none.group(1).split(".")[-1])

@@ -13,6 +13,8 @@ Formal verification is a separate project goal, not a fourth regulator route or 
 | 7 | `4 x 4` Euclidean Clifford and `gamma_5` algebra, skew-orthogonal Majorana `C`, `R_0 = -C * gamma_0` clover/gamma reflection, opposing Wilson spin projectors, and general `4 x 4` Ginsparg-Wilson + discrete `Z_4` Majorana mass forbidding (`CliffordMajoranaGW.lean`). | Kernel-checked over Gaussian integers `Z[i]` and general `4 x 4` matrices |
 | 8 | Single-Majorana global vacuum-scalar compensation, `2 x 2` Ward determinant and supercurrent fit invariance, finite two-knob gauge-constrained Schur slope and rectangle bracketing, and three-knob `(b_s, z_s, mu_s)` backward RG shooting and Banach contraction (`NovemberMassShooting.lean`). | Kernel-checked over exact rationals `QRat` with proof-gated division |
 | 9 | Frozen physical zero-mean residual and signed-ensemble vacuum-mean invariance without `|Pf|`, connected Ward-Schur projection `F_m - xi*F_beta = -C_SW`, Ward-`Sigma` `+c` contact cancellation (`+1` contrast and `0.8`-to-`1` `B_*` gate), orthogonal current `T` floor, and one-sided integrated sign gate (`ConnectedWardSchur.lean`). | Kernel-checked over exact rationals `QRat` and finite signed ensembles |
+| 10 | Undivided skew-Majorana Schur congruence (`S = A + B R B^T`), three-sector `(p + m + n)` source-collision congruence on `Block3 p m n`, `S^{-1}`-free polarized `QRat` square completion and `-C_f * L_op` bridge, coincident stress/clover jets (`-B_0 R_0 dD R_0 B_0^T`) and `delta D` negative control, sequential Fubini, undivided `h = -7/2` continuation, coupled source-radius RG contraction, conditional-gauge variance generation (`W_k = 0` witness), and two-regime near-box + far-collar Pfaffian logarithm decomposition with `g^{11/5}` `Rep/Intake` closure (`MajoranaCoincidentSourceRG.lean`). | Kernel-checked over `QRat`, three-sector block matrices, and discrete gauge ensembles |
+| 11 | Constructive `QComplex` sesquilinear quadratic-form algebra, strict accretive Schur complement preservation (`C = -B^*` gain, saddle inheritance, `C = -B^* + DeltaC` perturbation margin, and general off-diagonal budget), two-sided Woodbury block/coarse resolvents, Cayley rational `4 x 4` 1D/4D Wilson-Dirac symbols (`hermPart(D_0(0, t)^{-1}) = (1/2)*I_4` and Brillouin doubler separation), and ratio-`L = 3` multiscale RG calendar, massless/massive reference-operator centering, and signed-mass floor (`AccretiveSchurStep.lean`). | Kernel-checked over `QComplex` (`QRat + i * QRat`) and `4 x 4` Euclidean Clifford spinors |
 
 The pilot also checks the exact centered-tail formula and the bound by twice the signal bound times the sum of absolute omitted coefficients. This is a scalar integer model, not yet the real multilinear Ward kernel.
 
@@ -300,9 +302,105 @@ public theorems report `propext` and `Quot.sound`; physical lattice proofs of th
 defect inequality, integrated covariance bound, and spatial-electric dominance
 remain external and no milestone score is changed.
 
+## Undivided Majorana coincident stress contacts, coupled source-radius RG, and two-regime Pfaffian log
+
+[`MajoranaCoincidentSourceRG.lean`](MajoranaCoincidentSourceRG.lean) and
+[`MajoranaCoincidentSourceRG.md`](MajoranaCoincidentSourceRG.md) import
+`NovemberMassShooting.lean` and kernel-check over `QRat` the undivided skew-Majorana
+blocking, coincident stress-source collision, coupled source-radius RG, conditional
+variance generation, and two-regime Pfaffian logarithm foundations (merged `main` at
+`2bc49aaf`: `open_covariance_supplier.md` Eq. (11) and `01/composed_kernel_and_gap.md`
+Eqs. (12)-(14); companion open-PR branches not yet merged into `main`: `PR #268` at
+`fe2a0293` (`NATIVE_MAJORANA_COINCIDENT_STRESS_SOURCE.md`,
+`verify_native_majorana_collision.py`), `PR #275` at `e1e26e63` on
+`work/141-november-regular-majorana-log` (`07/README.md`), `PR #280` at `085e02ba` on
+`work/145-november-source-radius-saturation` (`11/README.md`), and `PR #278` at
+`a0447cc4` on `work/153-november-normalized-source-integrability` (`19/README.md`);
+upstream precedents in `OpenAI-QCD-20261104` `53f81ca`
+`proof/YM/Massive/Aperture/Mass.lean:44-82`,
+`proof/YM/Massive/Kindred/Studio.lean:59-100`, `proof/YM/VStages/FullRun.lean:80-120`,
+`proof/YM/QCD/Estimate/DetLog.lean`,
+`proof/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean:23`, and
+`OpenAI-chiral-20261115` `986dd35e`):
+skew-inverse preservation `R^T = -R` (from one-sided `D R = I_n`) and slow-first
+triangular Schur congruence `L_shift^T K L_shift = diag(S, D)` integrating out fast
+bottom-right `D` (`D R = I_n = R D`) into top-left slow `S = A + B R B^T` (alongside
+`U_cong K U_cong^T = diag(S, D)`, flat `Sum (Fin m) (Fin n)` congruence, and fast-first
+`L_yx K_yx L_yx^T = diag(D, S)`); three-sector `(p + m + n)` skew-matrix congruence
+`L_ext^T M_in L_ext = exteriorOut(S, D, J_out, F_coll)` on `Block3 p m n`
+(`J_out = J_x + J_y R B^T`, `theta = eta_x + B R^T eta_y = eta_x - B R eta_y`,
+`F_coll = J_y R J_y^T`), `S^{-1}`-free two-slot polarized `QRat` bilinear square
+completion `quadIn + linIn = x_1^T S x_2 + y_tilde_1^T D y_tilde_2 + (theta_1^T x_2 - x_1^T theta_2) + eta_{y1}^T R eta_{y2}`,
+and `-C_f * L_op` bridge; first-order coincident stress/clover contact
+`delta S = dA + dB R_0 B_0^T + B_0 R_0 dB^T - B_0 R_0 dD R_0 B_0^T` (from
+`dR = -R_0 dD R_0`), an explicit `2 x 2` `delta D`-omission failure witness, two-sided
+two-stage sequential fast Schur Fubini, and undivided continuation on `2 x 2`
+`D(h, k) = (7 + 2h + 3k + 5hk) J_2` (`logPfMixed = 29/49`,
+`df_true = -26/49 != -4/7 = df_omit`, and `pfDh * fh = -1 - 4h` continuing smoothly
+across `h = -7/2` to `+13`); strict rational Pade-(1,1) / reciprocal-linear exponential
+sandwich (`0 < delta < 2`, `0 < rho_pade`, `rho_lin < rho_pade < rho_inv < 1`),
+multiscale source-radius contraction `(1 - Delta_tot)*r_N <= r_0 <= r_N / (1 + Delta_tot)`,
+extensive normalization factor `Y_N` cancellation in `Z(J)/Z(0)`, pairwise discrete
+conditional variance nonnegativity, and inhomogeneous `m`-step variance generation with
+an explicit 2-state skew-Majorana `W_k = 0` (`D_0 = 2 J_2`, `D_1 = 4 J_2`,
+`F_2 = (-1/2, -1/4)`, `meanW = -3/8`, `(1/2)*varW = 1/128 > 0`) counterexample witness;
+and two-regime near-box + far-collar Majorana Pfaffian logarithm split with uniform
+tail bound `rho^{k_1 + 1} / (2*(k_1 + 1)*(1 - rho))`, even-parity `O(t^4)` near-box
+subtraction, `Gamma_5`-paired `2 x 2` determinant positivity, and `Rep/Intake`
+`g^{11/5}` coupled-source budget closure alongside `NC1` (`V_c = 17` global Mercator
+divergence) and `NC2` (unsubtracted `O(g^2)` failure). All sixteen audited public
+theorems report `propext` and `Quot.sound`; infinite-volume interacting polymer
+convergence and continuum OS positivity remain external and no milestone score is changed.
+
+## Strict accretive Schur complements, Cayley Wilson-Dirac symbols, and ratio-3 RG centering
+
+[`AccretiveSchurStep.lean`](AccretiveSchurStep.lean) and
+[`AccretiveSchurStep.md`](AccretiveSchurStep.md) import `NovemberMassShooting.lean`
+and `CliffordMajoranaGW.lean` to kernel-check over `QComplex` (`QRat + i * QRat`)
+the Workstreams 1-2 accretive operator, spinor-symbol, and ratio-`L = 3` multiscale
+RG algebra (merged `main` at `2bc49aaf`: `01/composed_kernel_and_gap.md`,
+`03/admitted_curved_history.md`, `05/covariant_dirac_reference.md`, and
+`16/mass_response/joint_mass_coarse_domain.md`; companion open-PR branches not yet
+merged into `main`: `PR #273` at `3bb55e9d` on `work/138-november-effective-inverse-jets`
+(`04/README.md`) and `PR #279` at `aaa5fba9` on `work/151-november-all-depth-calendar`
+(`17/all_depth_calendar_induction.md:104-109, 165-186`); upstream `OpenAI-QCD-20261104`
+`53f81ca`: `proof/YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Inverse.lean:31-79`,
+`proof/YM/QCD/Grass/Schur.lean`,
+`proof/YM/Further/CURVED_GAUSSIAN_JETS/LocalJets.lean:25-130`,
+`proof/YM/QCD/Lattice/Stencil.lean`, and `proof/YM/Massive/Finite/Core.lean:28-97`):
+`QComplex` norm-squared multiplicativity and two-sided inverse, sesquilinear adjoint
+`<u, M v> = <M^* u, v>`, unique Hermitian/skew-Hermitian split `M = H + K`, square-root-free
+complex Cauchy-Young and Cauchy-Schwarz inequalities, and strict accretive norm floor
+`||A x||^2 >= alpha^2 ||x||^2` + inverse coercivity
+`Re <w, A^{-1} w> = Re <u, A u> >= alpha ||u||^2 >= (alpha / M_sq) ||w||^2`; complex
+block LDU factorization, skew-adjoint Euclidean coupling gain `C = -B^*`
+(`Re <y, (D + B^* A^{-1} B) y> >= delta ||y||^2 + alpha ||A^{-1} B y||^2`), full-block
+saddle inheritance `x = -A^{-1} B y`, curved gauge-covariant perturbation margin
+`C = -B^* + DeltaC` (`delta - beta_Delta^2 / (4*alpha)` independent of `||B||`),
+asymmetric off-diagonal budget `delta - beta_C * beta_B / alpha`, and two-sided
+Woodbury block and coarse resolvent identities including isometric RG averaging
+`(I_n + Q A^{-1} Q^*)(I_n - Q (A + I_m)^{-1} Q^*) = I_n`; constructive Cayley rational
+circle `(c(t), s(t))` (`c(t)^2 + s(t)^2 = 1`), lifted `4 x 4` Euclidean Clifford
+matrices, 1D and 4D Wilson-Dirac normal modulus identities, antiperiodic thermal-mode
+positivity even at `m = 0`, two-sided rational inverse `D_0(m, t)^{-1}` with universal
+massless real part `hermPart(D_0(0, t)^{-1}) = (1/2)*I_4`, and Brillouin doubler
+separation (`(2 + m)*I_4` in 1D and `(8 + m)*I_4` at `(pi, pi, pi, pi)` vs IR `m*I_4`);
+and ratio-`3` composed Schur contact `c_j = (1 - 3^{-j})/2` (`c_2 = 4/9 != 1/9`),
+`j`-step mass semigroup `3^j m / (1 + c_j * 3^j * m)`, geometric calendar budget
+`sum_{j < N_RG} 3^{-j} = 3*(1 - 3^{-N_RG})/2 < 3/2`, reference-operator centering
+`D_s - D^{(0)}_{N_RG - s} = R_blk_s(D_{s+1} - D^{(0)}_{N_RG - s - 1}) + Delta_curv_s`
+with exact UV vanishing on the massless slice `mu_{N_RG} = 0` (`D^{(0)}_0(V) = D_W(0; V)`)
+and general massive/critical `B08` (`mu_s != 0`) contracted multiscale envelope
+`err_s <= rho^{N_RG - s} * err_{N_RG} + (curv_max + c_mu * mu_max) * (1 - rho^{N_RG - s}) / (1 - rho)`
+(recovering `err_s = 0` on `err_{N_RG} = curv_max = mu_max = 0`), and signed-mass floor
+`(1 - x/g)*h - 2*L*x >= h/2` across `0 <= x <= r_1 = h / (4*L + 2*h/g)`. All thirty
+audited public theorems report `propext` and `Quot.sound`; curved lattice Combes-Thomas
+decay and uniform small-field curvature bounds remain external and no milestone score
+is changed.
+
 ## Automated suite check
 
-Run the full 15-module compiler and axiom gate from the repository root:
+Run the full 17-module compiler and axiom gate from the repository root:
 
 ```sh
 python3 -I -B lean/verify_lean_suite.py
