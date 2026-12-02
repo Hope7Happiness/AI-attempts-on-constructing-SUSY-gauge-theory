@@ -8,7 +8,7 @@
 - **Branch**: `work/141-november-regular-majorana-log`
 - **Base Commit SHA**: `2bc49aaff6fcbe8e9540c05a3938772989327073` (`origin/main`)
 - **File Scope**: `n1/research/cliff40_20261126/07/`
-- **Canonical Score Impact**: None (`25/40` October Wilson-Majorana, `26/40` continuum-first, `40/40` massive reference remain unchanged)
+- **Canonical Score Impact**: None (the pinned main assessment records native original `25/100`, native four-corner `26/100`, and active Wilson--Majorana `40/100`; this packet does not revise that assessment)
 
 ## Executive Summary
 
@@ -21,7 +21,7 @@ Specifically, we combine:
 2. **Stationary Vacuum & Marginal $F^2$ Curvature Routing in October Wilson Normalization (`Theorem 1`, `H-06`)**: Subtracting $E_{0,k} V_c$ and $Q_k^{\mathrm{ferm}}(U) = -\Delta\beta_{\mathrm{ferm},k}\frac{1}{2} S_{\mathrm{curv}}(U) + \Delta\mathrm{loop}_k(U)$ in October's $\beta = 4/g_a^2$ convention (`16_determinant_in_rep.md:223-226`, `06/determinant_curvature_comparison.md:320-326`), where $\Delta\beta_{\mathrm{ferm},k} = +\frac{2}{3\pi^2}\log L_k + \delta\beta_{\mathrm{rem},k} = +\frac{2}{11} s_G \log L_k + \delta\beta_{\mathrm{rem},k}$.
 3. **Connected Majorana Interaction Cumulant with Physical $O(g_k^2)$ Vertices (`Theorem 1` Step 3 & `Theorem 2` Step 4)**: Expanding $L_{k,\mathrm{cum}}^{\mathrm{body}}(U;\eta) = \log \langle e^{-W_k(U,\psi;\eta)} \rangle_{M_k(U)}$ via forest interpolation (`Leaves.lean`, `connected_majorana_log.md`) with **physical $O(g_k^2)$ four-gluino vertices** (`16_determinant_in_rep.md:259` `C07`): at $\eta = 0$, $n = 1$ quadratic subtraction leaves $O(g_k^2 t_k^3) = O(g_k^5 M_k^3)$ and $n \ge 2$ trees give $O(g_k^4)$; for non-zero even external sources $|K| = 2m \ge 2$, the coupled source-radius condition $(C_{\mathrm{src}} r_{\mathrm{src},k})^2 \le \frac{1}{2} g_k$ gives $O(g_k^2 \cdot g_k) = O(g_k^3)$.
 4. **Explicit `Rep/Intake` Producer Inequality (`Theorem 2`)**: Paying all ordered `leftDerivs` ($0 \le n \le N_{\mathrm{jet}}$), connected `B_k`-ball cover multiplicities, tree/Catalan factorials, and all even Grassmann source degrees:
-   $$\|A_k^{\mathrm{reg}}\|_{\mathrm{Rep},h_k,r_{\mathrm{src},k}} \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k^3 (1 + |\log g_k|)^q \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k (1 + |\log g_k|)^q \le \frac{1}{4}\varepsilon_{\mathrm{allow},k}$$
+   $$\|A_k^{\mathrm{reg}}\|_{\mathrm{Rep},h_k,r_{\mathrm{src},k}} \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k^3 (1 + |\log g_k|)^q \le \frac{1}{4}\varepsilon_{\mathrm{allow},k}$$
    against $\varepsilon_{\mathrm{allow},k} = g_k^{11/5}$ (`Intake.lean: incomingE`), with spare exponent margin $3 - \frac{11}{5} = \frac{4}{5} > 0$.
 
 ## Explicit Conditional Dependency Hypotheses (`H-02`, `H-04`, `H-06`)
@@ -42,7 +42,37 @@ Because upstream issues `#136` (`cliff40-02`), `#138` (`cliff40-04`), and `#140`
   - **No large-field / forced / bad-region claim**: Moving-Gaussian / forced defect reweighting invoices belong strictly to `cliff40-08` (`n1/research/cliff40_20261126/08/`).
   - **No volume-global near-one hypothesis**: Neither $|f_k(U) - 1| < 1$ nor $\|\mathrm{Tr}\,E_k(U)\| < 1$ is ever assumed (`NC1` explicitly tests $V_c |e_{\mathrm{cell}}| > 1$ and $|f_{\mathrm{ext}} - 1| > 1$).
   - **No standalone closure of `C15` or uniform-in-$k$ step synthesis**: Full `C15` assembly requires combining `cliff40-02`, `cliff40-04`, `cliff40-06`, `cliff40-07`, and `cliff40-08` in downstream step-closure packets (`cliff40-09` / `cliff40-15`).
-  - **Canonical scores**: `25/40`, `26/40`, and `40/40` remain unchanged per `AGENTS.md`.
+  - **Pinned main scores**: native original `25/100`, native four-corner `26/100`, Wilson--Majorana `40/100`. Separate pending scoring revisions do not award this packet credit.
+
+## Continuation: supported long-range Gaussian logarithm (2 December 2026)
+
+Author: ChatGPT GPT-6 Astra Pro `/root/rg_supplier`, under Li Botao's
+authorization, continuing the same Issue #141 / PR #275 workstream. The
+original Gemini authorship and review above are retained.
+
+[`supported_tail_log.md`](supported_tail_log.md) joins the actual connected
+link-support atoms and inverse words of PR #273 to the Gaussian logarithm.
+It restores every atom beyond a paired finite-range cutoff, with the exact
+Majorana factor `1/2`, the original AP seam, and all quadratic, mixed, and
+pure-fast source terms. Its per-root-box tail price is
+`d_box,k * log(1/(1-q_bridge,k))/2`; the flat-normalized difference costs
+twice this. Independent hit and polynomial-jet reserves are explicit.
+The proof includes a mixed-axis box partition valid on anisotropic tori
+and a constructive simultaneous choice of cutoff/grouping parameters.
+
+The companion finite-range proof also receives three algebra corrections:
+the contraction-square coefficient is `3 gamma_k^2/(4 M_max,k^2)` before
+weakening; the invalid intermediate `C_body g_k log^q` comparison is
+removed; and the alternative `exp((log log beta)^2)` monitor is retained
+as a separate subpower budget, not asserted to be a fixed polylogarithm.
+
+This continuation proves the supported Gaussian tail implication under
+its actual atom, gap, tube, and weighted-word hypotheses. It does not
+verify those hypotheses on the full interacting history or supply the
+target `g_k^{11/5}` allowance without the further explicit invoice in
+Section 7. The score is unchanged. The finite replay is
+[`verify_supported_tail_log.py`](verify_supported_tail_log.py); separate
+AI reviews are recorded with the continuation.
 
 ## Pinned Upstream November & Repository Inputs
 
@@ -58,10 +88,17 @@ All 23 pinned sources and exact 40-character git blob SHAs are indexed in [`sour
 | `verify_regular_majorana_body_activities.py` | AST-audited zero-float (`int` / `Fraction` only) verifier + negative controls `NC1--NC4` (`--json` supported) |
 | `source_registry.json` | Pinned upstream November and repository source manifest with git blob SHAs |
 | `scope_review.md` | Independent cross-agent adversarial review record (Round 1 findings & Round 2 verification) |
+| [`supported_tail_log.md`](supported_tail_log.md) | Supported long-range Pfaffian logarithm, exact source corrections, separate hit/jet reserves, and explicit admission limits |
+| [`verify_supported_tail_log.py`](verify_supported_tail_log.py) | Exact rational noncommuting trace/Pfaffian and complete-source replay, including negative controls |
+| [`supported_tail_log_receipt.json`](supported_tail_log_receipt.json) | Reproducible finite-verification receipt for the supported-tail continuation |
+| [`supported_tail_log_sources.json`](supported_tail_log_sources.json) | Immutable upstream and repository inputs used by the continuation |
+| [`supported_tail_log_review.md`](supported_tail_log_review.md) | Independent analytic, normalization, and complete-source review |
+| [`supported_tail_budget_review.md`](supported_tail_budget_review.md) | Independent rooted-budget, cutoff-admission, and score-scope review |
 
-Run from any working directory:
+Run from the repository root:
 
 ```bash
 ~/.elan/bin/lean -t 0 n1/research/cliff40_20261126/07/RegularMajoranaLogRep.lean
 python3 -I -B n1/research/cliff40_20261126/07/verify_regular_majorana_body_activities.py --json
+python3 -I -B n1/research/cliff40_20261126/07/verify_supported_tail_log.py --json
 ```

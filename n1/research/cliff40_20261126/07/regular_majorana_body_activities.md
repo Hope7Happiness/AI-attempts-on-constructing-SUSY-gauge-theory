@@ -4,7 +4,7 @@
 - **Human Operator**: `Li Botao`
 - **AI System**: `Google Antigravity (Gemini)`
 - **Branch / Base SHA**: `work/141-november-regular-majorana-log` branched from `2bc49aaff6fcbe8e9540c05a3938772989327073`
-- **Scope Boundary**: Conditional small-field healthy/regular `Rep` polymer activities $A_{k,X}^{\mathrm{reg}}(U;\eta)$ under the explicit level-$k$ hypotheses `H-02`, `H-04`, `H-06` stated in Section 1.1. Large-field / forced moving-Gaussian invoices belong exclusively to `cliff40-08` (`n1/research/cliff40_20261126/08/`). Canonical scores (`25/40`, `26/40`, `40/40`) are unchanged.
+- **Scope Boundary**: Conditional small-field healthy/regular `Rep` polymer activities $A_{k,X}^{\mathrm{reg}}(U;\eta)$ under the explicit level-$k$ hypotheses `H-02`, `H-04`, `H-06` stated in Section 1.1. Large-field / forced moving-Gaussian invoices belong exclusively to `cliff40-08` (`n1/research/cliff40_20261126/08/`). The pinned main scores (native original `25/100`, native four-corner `26/100`, Wilson--Majorana `40/100`) are unchanged by this packet.
 
 ---
 
@@ -59,7 +59,7 @@ Because upstream supplier tasks `#136` (`cliff40-02`), `#138` (`cliff40-04`), an
 ### 1.2 Downstream Consumer Contract (`Rep/Intake`)
 
 In the October/November connected-activity jet algebra (`03_norms_induction.md`, `16_determinant_in_rep.md` Section 0.3, and `OpenAI-QCD-20261104/proof/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean`), at weak coupling $g_k = \hat{\beta}_k^{-1/2} \ll 1$:
-- **Small-field link threshold**: $t_k = g_k M_k \le 1$, with polylogarithmic monitor $M_k \le (1 + |\log g_k|)^{q_0}$ (or $M_k = e^{(\log\log\hat{\beta}_k)^2} \ll |\log g_k|^{q_0}$ at asymptotic weak coupling, matching `late_cubic` in `Precision.lean:71`);
+- **Small-field link threshold**: $t_k = g_k M_k \le 1$, with polylogarithmic monitor $M_k \le (1 + |\log g_k|)^{q_0}$. The alternative monitor $M_k = e^{(\log\log\hat{\beta}_k)^2}$ is not bounded by any fixed power of $|\log g_k|$; for that branch retain $M_k^3$ explicitly and require $C_{\mathrm{body}} g_k^{4/5} M_k^3 \le 1/4$. This condition holds at sufficiently weak coupling, as shown with an explicit threshold in `supported_tail_log.md` Section 8; it must not be replaced by the fixed-polylogarithm bound.
 - **Coarse-ball cover scale**: $B_k = \lceil (\log \hat{\beta}_k)^2 \rceil = \lceil 4 (\log g_k)^2 \rceil$, satisfying $B_k \ge 4 R_{\mathrm{cell},k}$ in the weak-coupling regime and torus size `Fits.sizeT`: $100(B_k + 1) \le n_{\mathrm{torus}}$;
 - **Jet derivative order & growth parameters**: $0 \le n \le N_{\mathrm{jet}} := r_j$ ($r_j \ge 6$), polynomial link-separation weight $w_{o_X}(e) := (1 + \mathrm{sep}(e, o_X))^{q_j}$ ($q_j \ge 2$), and connected `B_k`-ball cover penalty $\kappa_j > 0$;
 - **Regular `EBound` allowance (`Intake.lean: incomingE`)**:
@@ -115,7 +115,7 @@ where $F_{k,\mathrm{det}}(U) := \log\frac{\mathrm{Pf}(C_k M_k(U))}{\mathrm{Pf}(C
 
 For any $U(z) \in \mathcal{T}_k(s_{0,k})$ and unit vector $v$, expanding $\|(I - c_k^{-1} M_k) v\|^2 = 1 - \frac{2}{c_k}\mathrm{Re}\langle v, M_k v\rangle + \frac{1}{c_k^2}\|M_k v\|^2$ with $c_k = 2 M_{\max,k}^2 / \gamma_k$ gives
 
-$$\|T_k(U(z))\|_{\mathrm{op}}^2 \le 1 - \frac{2\gamma_k}{c_k} + \frac{M_{\max,k}^2}{c_k^2} = 1 - \frac{\gamma_k^2}{4 M_{\max,k}^2}, \qquad \|T_k(U(z))\|_{\mathrm{op}} \le \rho_k := 1 - \frac{\gamma_k^2}{8 M_{\max,k}^2} < 1$$
+$$\|T_k(U(z))\|_{\mathrm{op}}^2 \le 1 - \frac{2\gamma_k}{c_k} + \frac{M_{\max,k}^2}{c_k^2} = 1 - \frac{3\gamma_k^2}{4 M_{\max,k}^2} \le 1 - \frac{\gamma_k^2}{4 M_{\max,k}^2}, \qquad \|T_k(U(z))\|_{\mathrm{op}} \le \rho_k := 1 - \frac{\gamma_k^2}{8 M_{\max,k}^2} < 1$$
 
 uniformly in $V_c$. Integrating $\frac{d}{ds}\log\det(I - s T_k(U)) = -\sum_{m=1}^{\infty} s^{m-1}\mathrm{Tr}(T_k(U)^m)$ over $s \in [0,1]$ (`OpenAI-QCD-20261104/proof/YM/QCD/Estimate/DetLog.lean: plank, planked, logdet`) and subtracting $U = \mathbf{1}$ gives
 
@@ -181,7 +181,7 @@ $$\bigl(C_{\mathrm{src}}(L_k,\gamma_k)\, r_{\mathrm{src},k}\bigr)^2 \le \frac{1}
 
 *where $C_{\mathrm{src}}(L_k,\gamma_k) := 4\, d_{\mathrm{cell}}\, C_{\mathrm{jet}}(L_k,\gamma_k) (1 - e^{-\mu_k/2})^{-1}$. Then there exist explicit volume-independent constants $C_{\mathrm{body}}(L_k,\gamma_k) > 0$ and $q = 3 q_0 \ge 0$ (depending only on $L_k, \gamma_k, \mu_k, s_{0,k}, M_{\max,k}, N_{\mathrm{jet}}, \kappa_j, q_j$) such that for all $g_k \in (0, g_{\star}(L_k,\gamma_k)]:$*
 
-$$\|A_k^{\mathrm{reg}}\|_{\mathrm{Rep},h_k,r_{\mathrm{src},k}} \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k^3 \bigl(1 + |\log g_k|\bigr)^q \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k \bigl(1 + |\log g_k|\bigr)^q \le \frac{1}{4}\varepsilon_{\mathrm{allow},k},$$
+$$\|A_k^{\mathrm{reg}}\|_{\mathrm{Rep},h_k,r_{\mathrm{src},k}} \le C_{\mathrm{body}}(L_k,\gamma_k)\, g_k^3 \bigl(1 + |\log g_k|\bigr)^q \le \frac{1}{4}\varepsilon_{\mathrm{allow},k},$$
 
 *where $\varepsilon_{\mathrm{allow},k} = g_k^{11/5}$.*
 

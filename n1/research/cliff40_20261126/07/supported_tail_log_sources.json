@@ -1,0 +1,76 @@
+{
+  "task": "cliff40-07",
+  "issue": 141,
+  "pull_request": 275,
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "authoring_system": "ChatGPT, GPT-6 Astra Pro",
+  "input_main": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "input_branch": "work/141-november-regular-majorana-log",
+  "input_branch_commit": "e1e26e637a68967da5d358c9b44a571ab8e81c67",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "3bb55e9d8bcac47b470df4d5cfb77947ad13a632",
+      "path": "n1/research/cliff40_20261126/04/effective_inverse_locality_and_jets.md",
+      "git_blob": "aa62d939c71a35069ae14aa4e41d060c956eb59a",
+      "used": "Definition2.1; equations9-12,17-19,31-53,57,60-66. The new proof repairs the small-axis box fallback for its own decomposition."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e1e26e637a68967da5d358c9b44a571ab8e81c67",
+      "path": "n1/research/cliff40_20261126/07/regular_majorana_body_activities.md",
+      "git_blob": "d4264d674f4495b06c9c21386ab1c08a35dc836b",
+      "used": "Original finite-propagation premise, conventions and conditional producer; three displayed algebra errors corrected in this continuation."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/QCD/Estimate/DetLog.lean",
+      "git_blob": "c9fb53bd455867cf1b248dd1549fa91edb920f9b",
+      "used": "YM.QCD.Cost.jacobi,trace_cost,plank,planked,logdet; source read; no new full Lean build claimed."
+    }
+  ],
+  "validation": {
+    "new_program": "verify_supported_tail_log.py",
+    "new_program_sha256": "4430a620bb2fde0b21417da082ebd87deb7d136ee67042cdf2e3462fc9f0d459",
+    "new_exact_assertions": 4257,
+    "baseline_program": "verify_regular_majorana_body_activities.py",
+    "baseline_exact_assertions": 3801,
+    "baseline_status": "PASS",
+    "new_lean_claim": false,
+    "index_method": {
+      "input_commit": "e1e26e637a68967da5d358c9b44a571ab8e81c67",
+      "index_git_blob": "5d3d9f8e651a8ec296d2fdca9af52bf4e291fb5b",
+      "method": "Full immutable Git-tree filenames; verified available Markdown blobs; pinned first-80-line title sources; exact archive research-scopes projection. Non-read file bodies are empty metadata placeholders in a separate mirror.",
+      "baseline_byte_identical": true,
+      "updated_index_current": true,
+      "only_changed_row": "n1/research/cliff40_20261126/07: 6 to 13 files"
+    }
+  },
+  "scope": {
+    "supported_gaussian_tail_implication": true,
+    "actual_interacting_atom_budgets_proved": false,
+    "prescribed_rg_allowance_proved": false,
+    "full_non_gaussian_cumulant_bound_proved": false,
+    "all_depth_closure_proved": false,
+    "score_change_requested": false
+  },
+  "score_provenance": {
+    "main_historical_map": "1.0.0",
+    "main_historical_wilson_score": "40",
+    "pending_reviewed_scoring_pr": 262,
+    "pending_reviewed_map": "1.5.0",
+    "pending_reviewed_wilson_score": "1012/25",
+    "new_increment": "0"
+  },
+  "reviewed_outputs": {
+    "supported_tail_log.md": "5aafbf34ae10c1a560b7400959db28444fb81f9fa16b37d4caf267cfcaa248a3",
+    "supported_tail_log_review.md": "477ace2d7c8756aab8de12c4d2dc1bd12bafefd157dc178f18c8cc3ef49f6b87",
+    "supported_tail_budget_review.md": "7d210130738b588086565dcbb0a9d6b68e837dc53a2ba142471a0e84eb31e3b0",
+    "regular_majorana_body_activities.md": "fa5c9decb54403d766c476cefc0f06df06dafd5697feca398ba8b92ffeb8e884",
+    "README.md": "0471cc4c0fe0002baedbe96d6b2bdaf33671256a027204b4d4c2dc018612ea44",
+    "verify_supported_tail_log.py": "4430a620bb2fde0b21417da082ebd87deb7d136ee67042cdf2e3462fc9f0d459",
+    "supported_tail_log_receipt.json": "defd5da84686001fd38b29dbb55657ab2c14c1d49d77d55f3c22756360492e98"
+  }
+}
