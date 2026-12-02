@@ -11,3 +11,9 @@ For #138, #149 and #151, on the active Wilson–Majorana route. Human operator: 
 The curved result's independent analytic review checked signed-axis swaps at identical cover displacement, winding periodization, the Q3 row's norm, the `1/6000` gap and the holomorphic strip/functional calculus. For the Schur bound, expand the inverse difference first and use the lifted reference inverse in the remaining contact comparison, as displayed. A second reviewer checked the fixed-strip constants and calendar sums; #279's flat C05 citation does not prove a generated bilinear or quartic contraction, and the W-Oct contact must retain the actual non-coisometric averaged row and its contact matrix.
 
 Run `node replay_fixed_strip.js` (exact rational/Parseval checks). The checks do not establish uniform integration of the full current, complete sources, curvature complement, carried bilinear error, or actual output admission. The small-tube premise must be proved for each interacting output on the same running trajectory. There is no score change and no Lean build claimed.
+
+## Multistep continuation
+
+- [Supported jets](supported_jets.md) carries rooted support through the same curved inverse when the **atom-norm** smallness is provided, rather than inferring this from pointwise decay.
+- [Adaptive history reference](adaptive_reference.md) keeps the exact covariance of the non-coisometric averaged paths across all steps. It avoids a spurious fixed-reference loss but does not replace a fresh current-box source budget.
+- [November history transfer](november_history_transport.md) maps the donor's same-path recurrence to the recipient and proves that a direct macroblock cannot replace two literal ratio-three steps on all original sources, even at arbitrarily small nonzero plaquette curvature.
