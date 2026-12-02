@@ -1,0 +1,13 @@
+# Fixed-radius curved inverse and a summable collar budget for ratio-three Wilson RG
+
+For #138, #149 and #151, on the active Wilson–Majorana route. Human operator: Li Botao. ChatGPT research derivation; separate analytic reviews in ChatGPT. Main input `2bc49aaff6fcbe8e9540c05a3938772989327073`. This is a bounded supplement, not a takeover of the issue owners or the one-step claim in #279.
+
+- [Curved Schur transfer](curved_parametrix.md) proves an accretive gap and exponentially weighted inverse at a fixed radius on each admitted real curved field in a quantified small tube. The construction compares shortest-path transports on the cover and retains winding signs. It uses the literal Wilson ratio-three block, not a modified flat chart or coupled-channel proof.
+- [Flat fixed strip](flat_fixed_strip.md) removes the assumed output strip in the compatible flat/AP toron sector, keeping a fixed exponent and giving an explicit linear irrelevant bound under its mass and source-independent kernel caps.
+- [Calendar audit](collar_calendar.md) shows why the shrinking collar turns a Gaussian penalty into a weaker, summable logarithmic-rate invoice. This is an implication from a suitable variable-radius estimate, not such an estimate for the actual compact integrations.
+
+## Separate internal AI review
+
+The curved result's independent analytic review checked signed-axis swaps at identical cover displacement, winding periodization, the Q3 row's norm, the `1/6000` gap and the holomorphic strip/functional calculus. For the Schur bound, expand the inverse difference first and use the lifted reference inverse in the remaining contact comparison, as displayed. A second reviewer checked the fixed-strip constants and calendar sums; #279's flat C05 citation does not prove a generated bilinear or quartic contraction, and the W-Oct contact must retain the actual non-coisometric averaged row and its contact matrix.
+
+Run `node replay_fixed_strip.js` (exact rational/Parseval checks). The checks do not establish uniform integration of the full current, complete sources, curvature complement, carried bilinear error, or actual output admission. The small-tube premise must be proved for each interacting output on the same running trajectory. There is no score change and no Lean build claimed.
