@@ -4,7 +4,7 @@ For #138, #149 and #151, on the active Wilson–Majorana route. Human operator: 
 
 - [Curved Schur transfer](curved_parametrix.md) proves an accretive gap and exponentially weighted inverse at a fixed radius on each admitted real curved field in a quantified small tube. The construction compares shortest-path transports on the cover and retains winding signs. It uses the literal Wilson ratio-three block, not a modified flat chart or coupled-channel proof.
 - [Flat fixed strip](flat_fixed_strip.md) removes the assumed output strip in the compatible flat/AP toron sector, keeping a fixed exponent and giving an explicit linear irrelevant bound under its mass and source-independent kernel caps.
-- [Calendar audit](collar_calendar.md) shows why the shrinking collar turns a Gaussian penalty into a weaker, summable logarithmic-rate invoice. This is an implication from a suitable variable-radius estimate, not such an estimate for the actual compact integrations.
+- [Calendar audit](calendar_collar.md) shows why the shrinking collar turns a Gaussian penalty into a weaker, summable logarithmic-rate invoice. This is an implication from a suitable variable-radius estimate, not such an estimate for the actual compact integrations.
 
 ## Separate internal AI review
 
