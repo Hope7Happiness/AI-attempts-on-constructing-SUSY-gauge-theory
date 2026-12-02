@@ -436,3 +436,107 @@ console.log(JSON.stringify({cases,checked,wickTerms:wick,controls:"all pass"}));
 Independent internal review checked the deletion disks, same-law denominator conditions and the two diagnostic counterexamples, and reran the exact signed-polymer and Wick coefficient replay. The hypotheses on the physical Ward trajectory are not established.
 
 For the backward pinned reference, a deletion vertex is an entire ratio-three block: its contact (M^T M) is not site diagonal inside that block. Site volume in the bound remains valid as a conservative upper bound on the number of deletion vertices.
+
+
+## Actual conditioned two-step quotient: a volume-uniform connected quartic estimate
+
+Companion to the full-law obstruction and Haar splitting in the preceding two-step sections. This proves a positive supplier for the residual quotient part, at the bare two-step fixed-ratio interface. It uses the literal October gauge kernels and literal centered Wilson–Majorana fermion kernels, with their Branches input, not a model likelihood. No unconditioned complement, arbitrary generated input, ordered coarse-derivative hierarchy, Lean result, milestone, or score is claimed.
+
+### 1. Gauge-fixed actual chart
+
+Use the notation and compact geometry of the companion. Fix \(W=W_*\) or a sufficiently small sup-link neighborhood of \(W_*\); the neighborhood radius will be independent of the torus volume. The two penalties are in a positive compact interval and their inverse temperatures scale comparably with \(\beta\). Both gauge kernel ratios are three. In each centered final cell of side 9, choose a rooted fine spanning tree, entirely inside its cell, using the cell's canonical lifted box. Gauge transform \(U\) to make all these tree links the identity, fixing each final root. Denote the resulting transform of \(V\) by the restriction of the same site transformation to the first-stage roots. No gauge fixing is imposed independently on \(V\).
+
+This is an **exact measure coordinate change**. Choose leafwise tree transport coordinates, given the preceding ancestors. Haar invariance at each step gives product Haar for the tree coordinates (the product site group fixing final roots), all remaining fine links, and all the transformed intermediate links. Conditional on the gauge-fixed quotient links, the orbit coordinate therefore has the product Haar law. Uniqueness follows by propagation from the final roots. This change and conclusion do not need a toron-free assumption. After the change, fix the reference in tree gauge too, and call \(u,v\) the logarithm coordinates centered on its remaining fine links and intermediate links. Use a fixed sufficiently small open rectangular product box in their three real Lie coordinates, with closure in the coordinate chart. Its preimage including all orbit coordinates is the invariant conditioning event. Neither a global gauge-fixing tube nor its weight along the running path is asserted.
+
+At a flat patch the pinned score's Hessian in frame variables is a positive definite multiple of
+\[
+       \sum_{x,y}|h_x-h_y|^2,\qquad h_{\rm center}=0
+\]
+after locally trivializing the flat lifted connection. This follows directly from the score's average of \({\rm price}(\exp(h_x-h_y+\cdots))\), whose quadratic term is positive definite on SU(2). The Hessian is uniformly invertible because the patch contains a fixed finite number of sites. The frame minimizer is analytic in near-reference patch links by the finite-dimensional implicit function theorem. It is the global minimizing branch there: any other sequence of minimizers at fields approaching the reference would have a convergent subsequence with the same pinned flat minimizer, contradicting local uniqueness. The strict positive cutoff implies usesMin holds throughout a sufficiently small patch tube. At a constant connector the predictor Hessian in its one link is positive definite, since the weights sum to one. The same argument proves usesBest and its unique analytic minimizer near the reference. In both branches actual tag masses are uniform, and all their predictions coincide. Hence on our box the complete gauge marginal (with only its two link-independent noise constants dropped) is exactly \(e^{-\beta E(u,v)}\), with the actual local analytic predictor in each of the terms of (2). There is no tag-derivative error on the box. All local derivative bounds and radii can be chosen uniformly: patch sizes and paths are fixed, before periodization by the torus; each flat patch is related by pointwise unitary trivialization to the same identity patch. Solid box neighborhoods can be chosen small enough for both patch levels and all links.
+
+### 2. Uniform gauge Hessian at the flat reference
+
+Use Euclidean \(\ell^2\) of Lie coordinates. Identify the tangent link variations with flat-covariant one-cochains, using adjoint transport at the reference. Let \(d_0\) and \(d_1\) map fine and intermediate tangent link variations to their linearized plaquette curvatures. Let \(S_i'\) be the derivative of the straight length-three coarse-link read at its reference and \(P_i'\) the actual analytic predictor derivative. The following are local bounds with constants depending on the fixed finite patches and ratio, not the torus:
+\[
+ \|(P_i'-S_i')a\|_2\le C_i\|d_{i-1}a\|_2,\qquad
+ \|d_1 S_1'a\|_2\le C_0\|d_0a\|_2.                         \tag{8}
+\]
+For the first inequality, each output bond examines a fixed lifted rectangle that contains both patches and their connector paths. In that rectangle trivialize the flat connection by unitary transports. The derivative of \(P_i-S_i\) vanishes on discrete gradients, since on the exact pure gauge perturbations both predictors are exactly straight. On a finite rectangle all curl-free one-cochains are gradients: integrate the one-cochain along a path from the base of the rectangle and use elementary face commutations to check path independence. Thus the finite linear map factors through the rectangle's plaquette-curl map and has finite norm on its range. Transport back is unitary. Sum the squared inequalities over outputs; each input plaquette occurs in a bounded number of these rectangles, including with multiplicity on the periodic lift. This proves the first estimate uniformly. For the second, the boundary of a coarse plaquette is the perimeter of a three-by-three fine square, so its linearized sum is the sum of its nine transported fine curvatures. The finite range estimates also give uniformly bounded \(\ell^2\) norms of \(S_i'\), \(P_i'\), and \(d_i\).
+
+For a fine tangent \(a\) in cell-tree gauge, the following additional estimate holds:
+\[
+             \|a\|_2\le C_T(\|d_0a\|_2+\|S_2'S_1'a\|_2).     \tag{9}
+\]
+Indeed, compare each fine oriented bond \(x\to y\) with the routes from its endpoints to their final roots, on whose tree tangent links \(a\) is zero. If both lifts are in one cell compare to the constant path at the common root; otherwise use the straight length-nine bond between the adjacent final roots. The difference is a closed lifted loop of bounded length inside a bounded rectangle. Decompose it into elementary plaquette boundary moves (permute the signed coordinate steps and cancel inverse pairs). Its linearized loop sum is a bounded number of transported curvatures. Thus each fine bond is bounded by nearby fine plaquette variations and at most one final straight variation, and every term occurs in a uniformly bounded number of bond estimates. Summing squares proves (9). For winding bonds classify the two cells on the lift, even if their final root labels coincide on a small periodic torus; the same counting then includes finite multiplicity.
+
+At the compatible flat reference pair and fixed \(W_*\), the exact quadratic Hessian of the gauge energy is bounded below by a fixed positive multiple of
+\[
+   \|d_0a\|_2^2+\|b-P_1'a\|_2^2+\|P_2'b\|_2^2,              \tag{10}
+\]
+where \(a,b\) are arbitrary quotient fine/intermediate tangent vectors. Both the Wilson and noise prices have strictly positive Lie Hessian at identity, the \(k_i\) are positive, and all zeroth-order defects vanish. To see coercivity, put \(r=b-P_1'a\). Then
+\[
+ \begin{aligned}
+ \|d_1 b\|_2 &\le C(\|r\|_2+\|d_0a\|_2),\\
+ \|S_2'S_1'a\|_2
+     &\le \|P_2'b\|_2+C(\|r\|_2+\|d_0a\|_2),
+ \end{aligned}
+\]
+using (8), \(b-S_1'a=r+(P_1'-S_1')a\), and bounded local maps. By (9), this controls \(\|a\|_2\), and then \(b=r+P_1'a\) controls \(\|b\|_2\). Thus \({\rm Hess}\,E(0)\succeq\lambda I\) for some \(\lambda>0\) uniform in volume. The matrix is finite range in final-cell coordinates and all derivatives up to order three needed here have uniformly bounded rooted row sums (fixed local map and bounded overlap). The same is true after small shifts of \(W\). A coordinate sup radius small enough therefore gives \({\rm Hess}\,E(u,v)\succeq \lambda I/2\) throughout the box and chosen \(W\)-neighborhood, by the uniform Schur estimate on the entrywise Hessian difference.
+
+### 3. The actual fermion body and weighted connected covariance
+
+The actual collapsed \(M=D_W+B^Tc^{-1}B\) is uniformly accretive at the flat pair on \(|m|\le1/839808\) by #157 gap (17); finite-range perturbation in the sup coordinates gives a uniformly accretive box after shrinking its fixed radius. All source-free body factors are retained:
+\[
+ f_m=\det(c)^{1/2}\frac{\operatorname{Pf}(C_f M)}{\operatorname{Pf}(C_f)}>0
+\]
+by the original charge and orientation. Thus the **actual conditioned quotient** has scalar potential
+\[
+             H=\beta E-\log f_m-\log J ,
+\]
+with \(J\) the original product Haar chart density. The smooth Jacobian log has uniformly bounded diagonal Hessian.
+
+The complete \(\log f_m\) Hessian has a uniform exponentially weighted Schur bound. In fact its nonlocal part is the Hessian of the log Pfaffian:
+\[
+ \partial_i\partial_j\log\operatorname{Pf}(C_fM)
+ =\tfrac12\operatorname{Tr}\big(M^{-1}M_{ij}-M^{-1}M_jM^{-1}M_i\big).
+\]
+Each \(M_i\) is confined to a fixed cell neighborhood of the link \(i\), with uniformly bounded entries; \(M_{ij}=0\) unless those local neighborhoods overlap. From (7) in the companion, \(M^{-1}_{xy}\) has exponential pointwise decay with uniform constants. Each trace in the second term connects both local neighborhoods with two such kernels, giving exponential decay in their separation. \(\log\det(c)\) itself is fixed-range because \(c\) is a site block matrix. These estimates give the uniform weighted row/column sums by polynomial lattice growth. They hold for the actual body, not an independent reference measure.
+
+Let \(\Delta_\alpha\) be the uniform operator norm of the change \(W_\alpha({\rm Hess}\,H)W_\alpha^{-1}-{\rm Hess}\,H\) for diagonal weights \(W_{\alpha,ii}=e^{\alpha d(i,j_0)}\), uniformly for arbitrary anchor coordinate \(j_0\) (here weight \(W_\alpha\) is unrelated to terminal gauge \(W\)). Finite range and bounded rows give an \(O(\alpha \beta)\) bound for the change in the energy Hessian as \(\alpha\downarrow0\). The body and Haar contributions are uniformly bounded with these weights for small \(\alpha\). First fix \(\alpha>0\) small enough, then \(\beta\) large enough, both independent of volume. The results are \({\rm Hess}\,H\succeq \beta\lambda I/4\) and \(\Delta_\alpha<\beta\lambda/8\).
+
+On this box with reflecting boundary, the weighted differentiated Neumann-generator identity yields
+\[
+ |\operatorname{Cov}(f,g)|
+ \le \frac{8}{\beta\lambda}
+      \sum_{i,j}e^{-\alpha d(i,j)}\sup_{\rm box}|\partial_i f|\,
+                                                 \sup_{\rm box}|\partial_jg|. \tag{11}
+\]
+For clarity: solve \((-\Delta+\nabla H\cdot\nabla)u=f-\mathbb Ef\) with Neumann boundary, then \((\mathcal L^{(1)}+\operatorname{Hess}H)\nabla u=\nabla f\). For vector component \(i\), \(\mathcal L^{(1)}\) has Dirichlet boundary on its two coordinate-normal faces and Neumann on the others; it is nonnegative, and conjugation by the constant coordinate weights \(W_\alpha\) changes only the Hessian as above. The inverse has weighted \(L^2\) norm at most \(8/(\beta\lambda)\) by accretivity. Anchoring the weight at each input component gives each inverse coordinate block norm at most \(8 e^{-\alpha d(i,j)}/(\beta\lambda)\). Then \(\operatorname{Cov}(f,g)=\langle\nabla u,\nabla g\rangle\) proves (11). This argument can be stated weakly on the product rectangle (normal and tangential trace conditions are applied per face); smooth functions in a neighborhood of the closed box suffice for the applications. Complex bilinear covariances obey the same absolute bounds.
+
+### 4. Rooted sum for the quotient quartic
+
+Write \(\bar q_I\) for a quadratic coefficient of the exact Haar-projected full Gaussian exponent at two endpoints \(I=(x,y)\), after the exact quotient-coordinate change. A derivative at link coordinate \(i\) satisfies
+\[
+       |\partial_i\bar q_I|
+       \le C e^{-\mu(d(x,i)+d(y,i))}                           \tag{12}
+\]
+for a fixed \(\mu>0\). Indeed \(\partial_iM^{-1}=-M^{-1}M_iM^{-1}\) has precisely two decaying factors from the bounded neighborhood of \(i\). The derivative of any \(B,c^{-1}\) endpoint factor is supported in a bounded neighborhood and obeys the same bound after weakening the constant. Pure contact terms without \(M^{-1}\) are local. The fixed local orbit factors are color rotations at the original source endpoints, independent of chart coordinates; Haar averaging their entries preserves the bound with uniform dimensional constants. Thus for every fixed positive source radii \(\rho_x\) and \(h\) with uniform upper bounds, and \(\kappa<\min(\mu,\alpha)\), both
+\[
+ \sup_i\sum_I \rho_I e^{\kappa\tau(I\cup\{i\})}
+                              \sup|\partial_i\bar q_I|,\qquad
+ \sup_x\sum_{I\ni x}\sum_i \rho_I e^{\kappa\tau(I\cup\{i\})}
+                              \sup|\partial_i\bar q_I|
+\]
+are uniformly finite by (12) and polynomial volume growth; \(\rho_I\) includes the assigned \(\rho\) or \(h\) at each endpoint. At a fixed root in \(I\cup J\), expand (11) for the pair \(\bar q_I,\bar q_J\) and use
+\[
+ \tau(I\cup J)\le \tau(I\cup\{i\})+d(i,j)+\tau(J\cup\{j\}).
+\]
+Sum first at the second link using the summable \(e^{-(\alpha-\kappa)d(i,j)}\), then use the first-root derivative norm. Interchange \(I,J\) if the root is in the second coefficient. Therefore in the actual conditioned quotient law
+\[
+  \left\|\tfrac12\operatorname{Cov}_{\rm quotient}(\bar q,\bar q)
+            \right\|_{\rm endpoint\;rooted,\kappa}
+                            \le C_\kappa/\beta,                \tag{13}
+\]
+uniformly in the torus geometry. This includes every \(\eta,\chi\) degree at total degree four of the bare blocked Gaussian; complete original and generated source contacts are not discarded. Its companion Haar correction is exactly the part bounded by (6) in the other note, and demonstrably does not vanish at weak coupling. The present argument does not bound the mass or complement of the box for a physical growing-volume trajectory, or the higher cumulant and ordered coarse-derivative conditions needed for universal W5 iteration.
+
+Independent internal review checked the exact product Haar chart, uniform local Stokes coercivity, reflecting mixed form domain and rooted endpoint sum. The covariance identity is interpreted in the weak form with normal-zero boundary; corners create no integration-by-parts term.
