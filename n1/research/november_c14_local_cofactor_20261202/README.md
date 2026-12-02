@@ -15,3 +15,15 @@ This rules out a volume-free **global** positive-floor shortcut at fixed couplin
 ## Same-history next-step continuation
 
 [The carried Green metric](carried_green_metric.md) gives one exact Schur/positive-conditional-body source recurrence. Explicit generated quadratic and mixed corrections enter the next radius budget. It controls neither the signed terminal scalar nor higher gauge cumulants, and the charge-contact negative control rules out paying for contacts from unused row radius alone.
+
+## Complete sources in several separated regions
+
+The [multiple-region bound](multiregion_cofactor_bound.md) proves one crossing power for every pair of odd source regions in the complete original bordered coefficient. Four odd regions give a second power; six give a third power. All eliminated-source leakage and regular contact entries enter the same crossing matrix, including at a zero of the original physical Pfaffian. Combining source-free components into one retained block improves the geometric count to `min(96 |S|, 192 |S_mark|)`, where `S_mark` contains the complete active components attached to sources. All other active sites and their interactions remain present.
+
+The original-reference expectation inequality keeps its actual component-linking probability and physical signed-normalization cost explicit. [Independent internal AI review](multiregion_independent_scope_review.md) accepts the stated fixed-negative-mass supplier. The root independently replayed **18,123 exact checks**, including **8,088 complete matching terms** and five immutable source-hash checks. Run the algebra replay with:
+
+```sh
+python3 -I -B n1/research/november_c14_local_cofactor_20261202/verify_multiregion_cofactor.py --json
+```
+
+The recorded command with a source cache additionally rechecks the five hashes in [the source manifest](multiregion_source_manifest.json). The component event probabilities, the uniform limit as the tuned mass tends to zero, and the complete Ward numerator sign remain open. No milestone or score change is requested.
