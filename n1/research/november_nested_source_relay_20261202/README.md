@@ -49,3 +49,5 @@ The ChatGPT continuum lane independently verified the exact Haar and scalar cova
 ## Separate tagged October comparison
 
 [The fixed-depth tagged spin-tail theorem](october_spin_tail.md) works on the same independently sampled compact history and keeps the full source coefficients on each fixed patch. This is not the stage30 monotone-forest result above. [The centered reference guard](october_reference_guard.md) gives a sharper deterministic compatible-path gap and an explicit flat-history zero mode when independently sampled intermediate links are substituted. Neither supplies a uniform-depth tagged history.
+
+[Scalar W5 margin](october_scalar_margin.md) pays the spin-dependent reference determinant and permits curvature-restricted terminal **gauge** averaging on the same actual pinned law. The terminal Majorana integral remains unperformed.
