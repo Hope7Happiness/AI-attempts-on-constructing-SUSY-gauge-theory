@@ -44,9 +44,9 @@ Use ordered Lie increments on oriented original fine adjoint links, maximum summ
 \]
 Apply the coefficient Cauchy estimate on the chosen polydisc, with the radii of the *specified ordered increments*, to obtain its ordered derivatives. This does not preserve bare δ-smallness under differentiation or assert a complex chart for moving stochastic references.
 
-## 4. Pending comparison of the actual stochastic history
+## 4. Actual stochastic history
 
-The fixed-background identity works before integrating the genuine tagged October law, with its literal physical mean factors and matrix contacts. A positive-contact interpolation on the same tagged history is available algebraically, but bounding its differentiated connected weights on that law and uniform iteration are separate work. No stochastic quotient bound is asserted here.
+The fixed-background identity works before integrating the genuine tagged October law, with its literal physical mean factors and matrix contacts. A positive-contact interpolation on the same tagged history is available algebraically, but bounding its differentiated connected weights on that law and uniform iteration are separate work. See [the separately reviewed W5 graft](tagged_two_block_graft.md) for a conditional fixed-depth comparison on the unchanged stochastic law.
 
 ## 5. Why this is not the large-odd donor estimate
 
