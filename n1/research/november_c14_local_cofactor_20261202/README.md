@@ -27,3 +27,15 @@ python3 -I -B n1/research/november_c14_local_cofactor_20261202/verify_multiregio
 ```
 
 The recorded command with a source cache additionally rechecks the five hashes in [the source manifest](multiregion_source_manifest.json). The component event probabilities, the uniform limit as the tuned mass tends to zero, and the complete Ward numerator sign remain open. No milestone or score change is requested.
+
+## Multiple-region locality on every gauge field
+
+The [all-field extension](multiregion_all_field_locality.md) removes the active-component separation event for a fixed negative mass bounded away from zero. Each pair of odd source regions supplies one exponential separation factor in the complete regular-reference source envelope. The constant is explicitly \((20/g)^r\) for \(2r\) original rows, multiplied by their full Gram volume and the original reference damping. Every regular contact, saturated coefficient and original source row remains present.
+
+The integral retains exactly \(Z_{7/32}/Z_N\); two independent histories retain its square. The original two-slice Ward case has one odd pair on each history, so this improvement does not determine its sign or remove its normalization cost.
+
+[Distinct internal AI review](multiregion_all_field_independent_review.md) accepts the stated scope. The final replay passed **456 exact rational-complex checks**, including 24 native source borders, 8 singular saturations, 12 omitted-contact controls, 72 inner Schur comparisons, 180 finite bipartitions and six source hashes:
+
+    python3 -I -B n1/research/november_c14_local_cofactor_20261202/verify_multiregion_all_field.py --json
+
+The [receipt](multiregion_all_field_verification_receipt.json) also records the source-cache audit. Critical-mass uniformity, the physical normalization ratio and the full negative Ward numerator remain open; no score change is requested.
