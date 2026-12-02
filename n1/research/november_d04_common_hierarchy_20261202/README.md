@@ -1,0 +1,13 @@
+# D04 — conditional fixed-volume common graded hierarchy
+Issue [#285](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/285), Wilson–Majorana, fixed base `2bc49aaff6fcbe8e9540c05a3938772989327073`. Human operator Renko6626; OpenAI ChatGPT Dot native Astra analytic author, separate Lean author, independent mathematical/replay reviewer and donor/overlap referee. No Codex job used. No scientific score change.
+
+**Result:** Under countable chart/test type hypotheses, actual common physical source history and common chartwise complex seminorm bounds, one strictly increasing cutoff subsequence converges for every fixed source degree and every fixed test in each entire test module. Limits are complex linear, retain the original bounds, and satisfy the supplied exact or vanishing-error finite graded source identities. Fixed physical volume. Independent hand proof deals with physical test charts, AP twists, ordered Majorana/Koszul conventions, moving tests and collision contact compatibility; not a proof of the actual Wilson source estimates. No physical D01–D03, D04, D07 or D10 closure.
+
+## Evidence / reproduction
+- [Analytic proof](conditional_common_graded_hierarchy.md).
+- [Actual Lean source](CommonHierarchy.lean), [compiler receipt](lean_common_hierarchy_receipt.md): Lean 4.36.0 and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Run from that Mathlib checkout `lake env lean -DwarningAsError=true --stdin < /path/to/CommonHierarchy.lean`. 18 declarations, standard three axioms only, independently replayed. The family theorem uses genuine complex seminormed bounds, not a postulated diagonal selection.
+- [Exact finite source sign controls](verify_graded_source_convention.js): `node verify_graded_source_convention.js`; 106314 integer combinatorial checks independently replayed. These do not test physical convergence.
+- [Independent math/replay review](independent_fresh_scope_audit.md); [Donor and overlap audit](d04_independent_source_overlap_review.md). Actual pinned November QCD and chiral source path/line anchors and explicit parity/scope differences; no duplicate of the finite source algebra in PR #268 or PR #271/#272.
+- Physical estimates still needed: actual common signed Wilson history and D01–D03 physical seminorm/tightness including full joint contact test maps; no extraction of a full distribution from separated tests alone, no choice of arbitrary contact scheme after extraction. Verify those inputs before any D04 milestone assessment. The countable family theorem is conditional on them.
+
+One bounded task, one branch and PR. Generated research index refresh and separate scientific ledger workflow are maintainer integration matters; no shared scoring/coordination changes.
