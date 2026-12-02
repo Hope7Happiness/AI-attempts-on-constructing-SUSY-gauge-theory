@@ -33,3 +33,17 @@ python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transpor
 ```
 
 The actual signed gauge-integrated history-domain and complement estimates, complete connected interactions, and a common tuned mass/coupling trajectory remain open. This result requests no milestone or score change.
+
+## Actual forward gauge-noise integration
+
+The [forward-noise extension](macroblock_transport/forward_noise_source_transport.md) now integrates the complete source compensator through the actual tagged October gauge kernels. Every minimizing and fallback frame is compared with the straight predecessor transport, using the actual patch score and bond cost. An explicit normalized SU(2) Haar tail pays the intermediate-history mismatch, with a finite dependency footprint independent of total lattice volume. The starting fine-field curvature cap and the supplied kernel branch hypotheses remain explicit.
+
+The theorem also bounds the terminal-Haar integral of the complete conditional generating-polynomial error, with the original fine Grassmann field retained. Incoming polynomial norms and any subsequent fine Berezin extraction cost are stated. This is not a fixed-terminal posterior estimate or a physical signed partition comparison.
+
+The [distinct internal AI review](macroblock_transport/forward_noise_independent_review.md) accepts that scope. Author, reviewer and integrating reviewer separately replayed 844 exact assertions, including 157,464 patch-loop cases and 25 exact one-link SU(2) partition coefficients. Five immutable source blobs were checked. Run:
+
+```sh
+python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transport/verify_forward_noise_source_transport.py --json
+```
+
+The fine-field curvature complement under the original signed density, normalization and cutoff/depth-uniform tuned induction remain open. The theorem makes no score request.
