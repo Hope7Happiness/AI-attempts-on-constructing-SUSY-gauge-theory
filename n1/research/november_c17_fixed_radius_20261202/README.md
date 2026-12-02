@@ -47,3 +47,17 @@ python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transpor
 ```
 
 The fine-field curvature complement under the original signed density, normalization and cutoff/depth-uniform tuned induction remain open. The theorem makes no score request.
+
+## Fine-field and full Majorana integration
+
+The [reference-integrated extension](macroblock_transport/reference_integrated_source_transport.md) pays the initial fine-curvature exception in the actual positive regular-reference law. A half-stiffness partition comparison and translation give an explicit local probability bound. The original fine Majorana Gaussian is then integrated using complete undivided cofactors, eliminating the extensive generic Berezin extraction cost for a fixed macrocell and finitely many original marks.
+
+The bound retains all twelve terminal source coordinates, every contact degree, singular saturation, all actual gauge tags and both kinds of intermediate fields. In the terminal-Haar source norm it converges in regular-reference units at fixed blocking depth and fixed negative mass bounded away from zero, as the minimum actual stiffness increases. The inherited pure-pressure threshold is eventual and has no asserted numerical value.
+
+[Distinct internal AI review](macroblock_transport/reference_integrated_independent_review.md) records the precise scope. Author, reviewer and root replayed **523 exact assertions**, including **86,016 complete terminal-coefficient comparisons** and **32 native bordered-Pfaffian checks**. Eleven immutable source blobs were audited. Run:
+
+```sh
+python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transport/verify_reference_integrated_source_transport.py --json
+```
+
+The exact original signed conversion still multiplies the bound by `Z_*/|Z_N|`. This result does not close the tuned trajectory, physical signed normalization, fixed-terminal posterior or current-volume interacting induction. The [integration receipt](macroblock_transport/reference_integrated_integration_receipt.json) records the unchanged reviewed-draft score, `1012/25 = 40.48`, under map 1.5.0 and the first unpaid lower-side sign criterion. No ledger is modified.
