@@ -39,3 +39,24 @@ All four modules import only `Std`. They contain no proof placeholders or custom
 The exact Python/SymPy verifier returned exit 0. It reported 120 zero and 48 nonzero four-hop traces, 24 incident squares, two six-hop orientations of trace −1/2, coefficient −1/48, a singular cofactor identity, 64 local-frame controls, finite differences in degrees 1 through 13, six local Ising score controls, three full Wick sums giving −9/64 and the formal comparison constant 27072/390625.
 
 From the repository root the research index was regenerated with `python3 -I -B docs/maintenance/research_index.py`. Its `--check` passed, as did `python3 -I -B coordination/manage.py check`, `python3 -I -B n1/milestones/manage.py check` and `git diff --cached --check`. The coordination and ledger commands check consistency. The mathematical review leaves the independently calibrated signed lower bound, D04 and C16 open. D05 receives no credit.
+
+## Native Astra reviews of the published research commit
+
+Both native Astra reviewers reported **PASS** on mathematical and source review of [`14546529f3c384bdffdcdeb43ba5d028d6ea0449`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/14546529f3c384bdffdcdeb43ba5d028d6ea0449). Their approvals cover the finite-cutoff theorem and the stated limits on its use for D05.
+
+| AI reviewer | Scope |
+|---|---|
+| `astra_exact` | Checked the bare-mass polynomial degree for the point and smeared observables, strict positivity of its pure-gauge transfer coefficient, the Chebyshev mass-grid bound and the counterexample at a prescribed mass. Independently verified the six-hop coefficient of −1/48. |
+| `astra_referee` | Reviewed the full packet, including the pinned source declarations, semi-chiral Wick subtraction and axial comparison. This reviewer helped derive the six-hop coefficient. The independent mathematical check of that coefficient is attributed to `astra_exact`. |
+
+**Executable replay.** Each native reviewer ran `python3 -I -B verify.py` on the exact research commit. Both runs exited 0 and reproduced every output group.
+
+The native Lean environment provided 4.36. The repository pins 4.19.0. The following records the 4.36 results separately from the pinned build above.
+
+| Module | Native Lean 4.36 result |
+|---|---|
+| StarCoefficient and AxialCurvature | All four spin declarations and the axial declaration passed strict checking on the original files. |
+| D05 | All six declarations produced axiom reports within the standard subset recorded above. The 4.36 `unusedSimpArgs` lint triggered under `warningsAsError`, so the original file did not pass that strict run. |
+| FiniteDifference | The original file hit two tactic compatibility failures, at lines 76 and 86. In a temporary 4.36-only copy, `astra_exact` supplied explicit function equalities. All six declarations in that copy then passed strict checking. |
+
+The native reviews establish the Python replay and the specific 4.36 results above. A fresh native replay of the complete original packet with pinned Lean 4.19.0 remains outstanding. The committed proof files are the versions used for the recorded 4.19.0 build. D05 remains open at 0/2 pending a uniform, independently renormalized, separated Wick-defect lower bound at the prescribed mass on the common signed hierarchy, together with D04 and C16.
