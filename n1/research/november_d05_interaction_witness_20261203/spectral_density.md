@@ -46,7 +46,7 @@ With measure d³u/(2π)³, the integral of |u|e^(−|u|)/2 is 4π·3!/[2(2π)³]
 
 In the six increasing-orientation plane basis, p⁴Π tends to a diagonal matrix whose three electric entries are −1/π² and whose three magnetic entries are +1/π². There are 4×4 ordered anchor pairs in each matching plane. All other cross-plane entries have zero scaling limit. Therefore the scaled sum of squared face entries tends to 6·4²/π⁴. The exact character χ₁=3−4|v|² gives factor 16 in the covariance. Complete Wick contraction of three independent Maxwell colors gives factor 2·3. Their product is 96, so A=96·6·4²/π⁴=9216/π⁴. This leading coefficient agrees with the full Gaussian prediction in this window.
 
-If the positive canonical transfer difference measure of the mesoscopic calculation is used, the corresponding Laplace inverse has density A x⁷/7!. In particular the annulus a≤q_NE≤b carries asymptotic β²-normalized weight q_N^(−8) · [8/(35π⁴)](b⁸−a⁸) for 0<a<b, by continuity of the limit measure. The elementary harmonic coefficient is an input to that separate spectral-measure convergence argument. This is a mesoscopic gauge-sector statement.
+If the positive canonical transfer difference measure of the mesoscopic calculation is used, the corresponding Laplace inverse has density A x⁷/7!. In particular the annulus a≤q_NE≤b carries asymptotic β²-normalized weight q_N^(−8) · 8(b⁸−a⁸)/(35π⁴) for 0<a<b, by continuity of the limit measure. The elementary harmonic coefficient is an input to that separate spectral-measure convergence argument. This is a mesoscopic gauge-sector statement.
 
 ## Limit of the actual transition-energy distribution
 
