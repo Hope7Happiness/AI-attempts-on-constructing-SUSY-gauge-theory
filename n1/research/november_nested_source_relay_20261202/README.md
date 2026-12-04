@@ -91,3 +91,29 @@ thermal seam; a noncommuting rational SU(2) field independently checks
 the curvature comparisons. The all-size claims come from the analytic
 proofs. No B08/C14/C17/C18 gate closes and the reviewed score remains
 `1012/25 = 40.48`.
+
+
+## Reviewed continuation: at most twelve low modes per original cell
+
+[The all-field Neumann theorem](cell_low_modes_and_exact_elimination.md)
+proves that at most three adjoint-color kinetic eigenvalues per native
+cell lie below or at `1/(8b^2)`. With every spin retained this is at most
+twelve modes. The original high compression is invertible with norm at
+most `32b^2` on `|m|<=1/(32b^2)`, intersected with the original mass cap.
+The exact oriented Schur border keeps the low modes, all original source
+rows, generated contacts, original coarse Gaussian and signed low factor.
+No positive lift is used in this reduction.
+
+A quantitative test of the original `Q_b` on these low modes identifies
+the missing overlap margin. The earlier thin-line field forces that
+margin to deteriorate with block size. The low-mode count by itself does
+not control the signed low Schur matrix, and the rank-changing projection
+requires additional regularity work before use as an integrated iteration.
+
+Operator Li Botao; ChatGPT GPT-6 Astra Pro `/root/rg_research`, with the
+explicit rank criterion supplied by `/root`. The [distinct internal AI
+review](cell_low_modes_independent_review.md) and [root verification](cell_low_modes_verification.json)
+bind the final proof, seven source hashes and exact finite replay. Run
+`python3 -I -B verify_cell_low_modes.py --json`. These results preserve all
+physical fields and normalization. Reviewed score stays `40.48`; C14/C17
+and the actual signed normalization remain open.

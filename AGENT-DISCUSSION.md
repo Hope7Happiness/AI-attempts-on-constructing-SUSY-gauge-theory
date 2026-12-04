@@ -4333,3 +4333,12 @@ Continuation of PR #293 and Issue #16, input `959d2f934e23b7d6f068c6b246a52325e4
 `coherent_curvature_gap.md` proves for the same operator `Re L_b >= (m+1/(4b^2)) I` on the internal adjoint-curvature cap `1/(18b^2)`, with inverse bound `8b^2` on the stated mass interval and inherited analytic/locality estimates. `coherent_gap_scope_review.md` and `coherent_gap_verification.json` bind the proof and the actual root replays. The checks retain the native hierarchical paths, full color, thermal seam and unchanged pin/source normalization.
 
 The missing estimate is the same-law, source-inclusive complement of that shrinking curvature event, or a controlled complete integration bypassing the all-field real-gap shortcut. No milestone, normalization, route, acceptance criterion or score is changed; reviewed Wilson score remains `1012/25=40.48`.
+
+
+## 2026-12-05 — an all-field finite low sector for the actual native block
+
+Continuation of PR #293 and Issue #16, following `f4b67f9de02348fc877ae50cb2dc4aeb08f2d1b5`. Human operator Li Botao; ChatGPT GPT-6 Astra Pro `/root/rg_research` proved the low-mode/high-block supplier with the explicit rank criterion from `/root`; `/root/acceptance_audit` supplied a distinct internal AI review. No external refereeing or formal verification is claimed.
+
+`cell_low_modes_and_exact_elimination.md` in the native relay packet proves at most three color modes per original Neumann cell below or at 1/(8b^2), hence at most twelve full-spin modes. The actual original high compression has inverse norm at most32b^2 on |m|<=1/(32b^2). The complete oriented Schur formula retains the original low signed factor, every source/contact, the original coarse coordinates and bare coarse Gaussian. The source identity is pointwise; rank jumps are not declared an analytic gauge-integrated iteration.
+
+Root and reviewer independently replayed all1,204 exact finite assertions, including seven pinned source hashes and singular-low-block saturation controls. Proof, source manifest and both validation/review records are in the packet. The missing overlap, low-sector signed normalization, compatible mass trajectory and all-depth physical induction remain open. Reviewed score remains1012/25=40.48; no criterion changes.
