@@ -51,3 +51,43 @@ The ChatGPT continuum lane independently verified the exact Haar and scalar cova
 [The fixed-depth tagged spin-tail theorem](october_spin_tail.md) works on the same independently sampled compact history and keeps the full source coefficients on each fixed patch. This is not the stage30 monotone-forest result above. [The centered reference guard](october_reference_guard.md) gives a sharper deterministic compatible-path gap and an explicit flat-history zero mode when independently sampled intermediate links are substituted. Neither supplies a uniform-depth tagged history.
 
 [Scalar W5 margin](october_scalar_margin.md) pays the spin-dependent reference determinant and permits curvature-restricted terminal **gauge** averaging on the same actual pinned law. The terminal Majorana integral remains unperformed.
+
+## Reviewed continuation: the native gap power and a curvature-controlled improvement
+
+At input `959d2f934e23b7d6f068c6b246a52325e4cc9261`, the
+[original-field construction](coherent_gap_sharpness.md) gives the exact
+trial-vector real quotient `m+2 sin^2(pi/b)/b^3` and full zero-mass norm
+`2 sin(pi/b)/b^(3/2)`. It uses the actual hierarchical corner paths,
+hard coarse products and antiperiodic thermal seam. The all-field
+`b^-5` accretivity power is therefore sharp. On `b=N=3^j>=81` its total
+fundamental Wilson energy is at most `3 pi^2/N`; a small total-action
+cutoff alone cannot supply a square-scale accretive gap.
+
+The [curvature estimate](coherent_curvature_gap.md) proves
+`Re L_b >= (m+1/(4b^2)) I` when every internal adjoint plaquette has
+operator chord at most `1/(18b^2)`. On the additional mass range
+`|m|<=1/(8b^2)`, this gives `||L_b^-1||<=8b^2` with the inherited
+complex chart, complete source Gaussian and exponential inverse bound.
+No source, field degree, pin coefficient or kernel normalization is
+changed. The missing step is a full same-law bound for the complement
+of that curvature event on the actual physical trajectory.
+
+Human operator: Li Botao. Authors: OpenAI ChatGPT GPT-6 Astra Pro
+`/root/rg_research` (sharpness) and `/root` (curvature).
+[Separate internal AI review](coherent_gap_scope_review.md) by
+`/root/acceptance_audit`; this is not external human refereeing or a
+Lean proof. The [verification receipt](coherent_gap_verification.json)
+records the root's actual replays and the reviewed scientific files.
+The source hashes refer to the unchanged input, including its README.
+
+From this directory run `python3 -I -B verify_sharp_native_accretivity.py
+--json` and `python3 -I -B verify_curvature_gap.py`. To audit the four
+original Git blobs as well, add `--source-root /path/to/input-checkout`
+to the first command, using a checkout of
+`959d2f934e23b7d6f068c6b246a52325e4cc9261`.
+The finite replays cover the literal native paths at `b=3,9`, their
+cyclotomic mean cancellations, all six plaquette orientations and the
+thermal seam; a noncommuting rational SU(2) field independently checks
+the curvature comparisons. The all-size claims come from the analytic
+proofs. No B08/C14/C17/C18 gate closes and the reviewed score remains
+`1012/25 = 40.48`.
