@@ -14,6 +14,10 @@ is **unassessed**, and no Wilson points are added to overlap points.
 ## Task and immutable inputs
 
 - Live task: [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+- Research PR: [#306](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/306).
+- First published checkpoint: `0211c833324ee597dafa82a6422de23296102397`.
+  This second checkpoint adds quantitative normalization, the stronger source
+  estimate, the full graded density price, and a fixed-smooth-family index bridge.
 - Task ID: `overlap-adjoint-20261205`.
 - Branch: `work/305-adjoint-overlap-20261205`; PR base: `main`.
 - Actual input commit: `496b64b7c802cf87e13431a8b22630ea45a352a2`.
@@ -60,18 +64,41 @@ used for normalization.
 |---|---|---|
 | Admissible positive-type gauge weight | Full compact SU(2) link integral; donor kernel gap `H^2>=1/2`; positive **pure-gauge** transfer kernel and smooth Haar identity | [gauge_weight.md](gauge_weight.md) |
 | Single Majorana orientation and nonnegative massless weight | `Pf(CD_m)>0` for every admitted background and `m>0`; `Pf(CD_0)>=0`; all disconnected admitted components use the same polynomial orientation | [measure_and_chiral.md, sections 1–3](measure_and_chiral.md) |
-| Nonzero massless thermal normalization | Strictly positive partition integral at every specified finite lattice and finite `beta>=0`, with every saturated coefficient retained | [measure_and_chiral.md, sections 4–5](measure_and_chiral.md) |
-| Normalized massive source bound without a volume loss | Complete ordered `2k`-source bound `(2k-1)!! min(m,1)^(-k)` times the actual bounded row norms and spectator norm | [measure_and_chiral.md, section 6](measure_and_chiral.md) |
+| Quantitative massless thermal normalization | Explicit positive lower bound for the actual integral over all gauge links, obtained by integrating a positive neighborhood of the exact free anchor; temporal-cutoff dependence is retained | [free_anchor.md](free_anchor.md), [quantitative_normalization.md](quantitative_normalization.md) |
+| Normalized massive source bound without a factorial or volume loss | Complete ordered `2k`-source bound `min(m,1)^(-k) sqrt(det(FF^dagger))`, then the product of row norms, times the bounded gauge spectator norm | [pfaffian_gram_bound.md](pfaffian_gram_bound.md); strengthens the first-checkpoint Wick estimate |
 | All finite-order marked locality | Uniform complex link radius and exponential local-dependence bound, including repeated and noncommuting ordered link directions | [marked_locality.md](marked_locality.md) |
 | Local massive weight response | One unit adjoint link direction satisfies `||nabla D||_1<=4 sqrt(2)` and `|nabla log Pf(CD_m)|<=2 sqrt(2)|1-m|/min(m,1)`, independent of volume | [marked_locality.md, sections 3–4](marked_locality.md) |
 | Actual thermal zero-mode saturation example | Full `2^4` lattice: 8 zero modes, 120 charged unit modes and 64 neutral modes; the complete eight-source coefficient is an explicit positive radical expression | [flat_holonomy.md](flat_holonomy.md) |
 | Exact axial change-of-variables law | Full Majorana Jacobian and source law; even index proved, index divisible by four not assumed | [measure_and_chiral.md, sections 7–8](measure_and_chiral.md) |
+| Spectral mass polynomial | Nonnegative vacuum mass coefficients, `Z_m>=Z_0` for `m>=0`, and `Pf(CD_{-m})=(-1)^(index(D)/2) Pf(CD_m)` | [spectral_mass.md](spectral_mass.md) |
+| Complete microscopic source-density price | Every Grassmann grade, all admitted backgrounds and all `0<=m<=1`; the original unsquared integrated vacuum denominator; explicit exponential volume cost | [raw_full_density.md](raw_full_density.md) |
+| Fixed smooth-family index bridge | A gapped homotopy matches the published fixed-physical-mass Wilson index theorem to the literal donor mass parameter one; sufficiently fine refinements contain an open admitted set with absolute index eight | [smooth_index_bridge.md](smooth_index_bridge.md) |
+| Genuine massless source-measure obstruction | On that open nonzero-index set the vacuum density is zero but the complete top-degree source density is positive; the full source measure is not absolutely continuous with respect to the Pfaffian vacuum law | [smooth_index_bridge.md, sections 3–4](smooth_index_bridge.md); source degree grows with volume |
 
 The flat-holonomy example is particularly relevant to the massless endpoint:
 its source-to-vacuum ratio at positive mass is exactly `m^(-4)`. Thus even
 flat admissible thermal backgrounds prevent a pointwise massless extension
 of the massive inverse bound. The integrated source polynomial itself is
 well defined, including at zero mass.
+
+The stronger complete-density result retains that distinction. With the same
+`N_0`, `beta` and `delta=min(1/3840,sin(pi/N_0)/64)` as in the quantitative
+normalization proof, the normalized microscopic source coefficient vector
+has uniform pointwise norm at most
+
+\[
+\exp\!\left\{|\Lambda|\left[
+\left(21-\frac{12}{N_0}\right)\log2+10\log24+18\log960+4
+-12\log\delta+\frac{3\beta}{960^2}\right]\right\}
+\quad(0\le m\le1).
+\]
+
+The norm is the ordinary orthonormal monomial coefficient norm of the full
+microscopic Grassmann source polynomial. The displayed denominator is the
+actual integrated vacuum coefficient, never a pointwise Pfaffian. This proves
+an explicit one-scale price, including at zero mass. Its total-volume
+exponential and temporal-cutoff dependence prevent identifying it with a
+uniform physical-source or ultraviolet induction bound.
 
 ## How the November construction can actually be used
 
@@ -89,6 +116,12 @@ They do not instantiate the donor's coupled RG histories or its source-aware
 positive comparison. The SU(5) gauge-center mass prohibition also does not
 apply to the adjoint color metric.
 
+The later [smooth index bridge](smooth_index_bridge.md) resolves the donor
+mass-parameter match for a fixed smooth continuum family. It does not upgrade
+the source audit's all-admissible-domain caveat: its refinement threshold is
+family dependent, and its external theorem does not classify every field in
+the declared finite-lattice support.
+
 ## Exact remaining gates and score status
 
 1. **Mass protection:** prove the admitted-set index statement, or an
@@ -102,8 +135,8 @@ apply to the adjoint color metric.
    comparison with a vanishing error. The gauge-only transfer is insufficient.
 3. **Massless physical source estimates:** control the gauge-integrated
    saturated hierarchy at physical resolution with a common normalization
-   margin. Finite positive normalization and the massive bounds do not give
-   the necessary uniform rates.
+   margin. The quantitative finite normalization and full-density price now
+   specify their constants; they do not give the necessary uniform rates.
 4. **Actual multiscale closure:** prove the coupled one-step output bounds,
    physical running trajectory and arbitrary-depth induction for this measure.
    The smooth cutoff is not analytic near the identity; analytic gauge-weight
@@ -114,6 +147,8 @@ and C14–C18, followed by D/E/F. Their criteria and the Wilson ledger have not
 been edited. The complete finite-regulator results can be assessed for the
 new route through the normal separate scoring process; this research PR
 makes no score award or retrospective reclassification.
+The bounded next target and approaches already ruled out are recorded in
+[CONTINUE.md](CONTINUE.md).
 
 ## Reproduce and review
 
@@ -123,6 +158,10 @@ Dependencies: Python 3, NumPy and SymPy. From the repository root:
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B \
   n1/research/overlap_adjoint_20261205/verify_overlap.py \
   --output /tmp/overlap-replay.json
+
+python3 -I -B \
+  n1/research/overlap_adjoint_20261205/verify_pfaffian_gram.py \
+  --output /tmp/overlap-gram-replay.json
 ```
 
 The checker separates exact symbolic algebra from floating-point complete
@@ -131,12 +170,22 @@ computes direct Pfaffians by skew elimination, and evaluates the 200-by-200
 bordered matrix for the eight saturated sources. Its algebraic index-two
 negative control is explicitly a toy matrix, not a claimed admitted gauge
 field. Numerical residuals do not certify the analytic all-volume theorems.
+The separate Gram checker executes 28 exact rational/complex-rational
+identities, including the necessary distinction between transpose in the
+bilinear covariance and adjoint in the Hermitian Gram determinant.
 
 - Primary receipt: [verification_receipt.json](verification_receipt.json).
+- Independent execution of the same primary checker: [root_replay.json](root_replay.json); this is a replay, not a separate implementation.
 - Separately executed measure-review receipt: [measure_reviewer_replay.json](measure_reviewer_replay.json).
 - Gauge weight and marked-locality review: [review_gauge_and_locality.md](review_gauge_and_locality.md).
 - Measure and marked-locality review: [measure_and_marked_review.md](measure_and_marked_review.md).
 - Marked-locality and exact holonomy review, including the disclosed cross-check collaboration: [review_marked_and_holonomy.md](review_marked_and_holonomy.md).
+- Free-anchor review: [free_anchor_review.md](free_anchor_review.md).
+- Quantitative normalization and Gram review: [review_normalization_and_gram.md](review_normalization_and_gram.md), with [28-check receipt](pfaffian_gram_receipt.json) and [reviewer replay receipt](normalization_gram_reviewer_receipt.json).
+- Spectral mass-polynomial review: [spectral_mass_review.md](spectral_mass_review.md).
+- Complete-density review, including the final mass-uniform endpoint: [raw_full_density_review.md](raw_full_density_review.md).
+- Fixed-smooth-family index bridge and topology-source obstruction review: [smooth_index_bridge_review.md](smooth_index_bridge_review.md).
+- Integration and file hashes: [integration_receipt.json](integration_receipt.json); generated index provenance: [index_regeneration_receipt.json](index_regeneration_receipt.json).
 
 The reviews pin the proof files they actually read. Finite algebra checks,
 source-identity hashes, analytic proofs and open uniform estimates remain
