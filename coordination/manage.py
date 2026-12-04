@@ -559,7 +559,7 @@ def render(project, assessment, task_document):
             "Original map {} route scores: {}. ".format(
                 revision.get("original_map_version", revision["from_map_version"]),
                 "; ".join(route["title"] + " " + score_text(revision["original_route_scores"][route["id"]])
-                          for route in project["routes"]))
+                          for route in project["routes"] if route["id"] in revision["original_route_scores"]))
             + file_link(project, historical, source["commit"], "Original assessment")
             + ". The initial decimal increase is retrospective accounting for existing proof, not new mathematical credit. "
             + "This coordination page copies the pinned assessment and assigns no independent credit.", ""]
@@ -568,13 +568,16 @@ def render(project, assessment, task_document):
             def revision_scores(name):
                 return "; ".join(route["title"] + " " + score_text(rational_score(
                     revision[name][route["id"]], name, assessment["total_points"]))
+                    for route in project["routes"] if route["id"] in revision[name])
+            if "accounting_only_score_increment_rational" in revision:
+                accounting = revision_scores("accounting_only_score_increment_rational")
+            else:
+                accounting = "; ".join(route["title"] + " " + score_text(
+                    rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
+                                   "old evidence baseline", assessment["total_points"])
+                    - rational_score(revision["previous_route_scores_rational"][route["id"]],
+                                     "previous score", assessment["total_points"]))
                     for route in project["routes"])
-            accounting = "; ".join(route["title"] + " " + score_text(
-                rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
-                               "old evidence baseline", assessment["total_points"])
-                - rational_score(revision["previous_route_scores_rational"][route["id"]],
-                                 "previous score", assessment["total_points"]))
-                for route in project["routes"])
             lines += [
                 "Previous map {} route scores: {}. ".format(
                     revision["from_map_version"], revision_scores("previous_route_scores_rational"))
@@ -584,6 +587,10 @@ def render(project, assessment, task_document):
                 + "Historical accounting increase for this revision: {}. ".format(accounting)
                 + "Historical mathematical increase accepted with this refinement: {}.".format(
                     revision_scores("new_mathematical_score_increment_rational")), ""]
+            if revision.get("previously_unassessed_routes"):
+                lines += ["Previously unassessed routes: {}. No prior score of zero is asserted; their initial old-evidence baseline is recorded separately from new mathematical credit.".format(
+                    "; ".join(route["title"] for route in project["routes"]
+                              if route["id"] in revision["previously_unassessed_routes"])), ""]
             if "assessment_updates" in assessment:
                 updates = assessment["assessment_updates"]
                 lines += ["**Later reviewed proof updates under the unchanged map:**", "",

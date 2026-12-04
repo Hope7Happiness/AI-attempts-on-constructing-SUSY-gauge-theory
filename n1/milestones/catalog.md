@@ -10,7 +10,7 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 **86 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Historical map-refinement record: Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
+**Assessment state:** reviewed. Historical map-refinement record: Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
 
 [Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · [Independent overlap route and baseline](overlap_route_1_6.md)
 
@@ -29,7 +29,7 @@ Specify one normalized gauge and Majorana source functional, including zero mode
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -104,7 +104,7 @@ Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/README.md), sections Complete regulator and boundary prescription (assessed main; proof note) — Definition and intended limit order only; no thermal Hamiltonian or limit existence.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Full field, mass deformation, orientation and fixed finite matrix.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -115,7 +115,7 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 1,5,6 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/README.md), sections Complete regulator and boundary prescription (assessed main; proof note) — Definition and intended limit order only; no thermal Hamiltonian or limit existence.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Full field, mass deformation, orientation and fixed finite matrix.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A02
 
@@ -126,7 +126,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -198,7 +198,7 @@ Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1,4 (assessed main; proof note) — Full compact domain, complete density and smooth extension.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Full gauge congruence and all-source covariance.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -209,7 +209,7 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2,4 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1,4 (assessed main; proof note) — Full compact domain, complete density and smooth extension.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Full gauge congruence and all-source covariance.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A03
 
@@ -220,7 +220,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -290,7 +290,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Single-Majorana polynomial, gauge consistency and real mass continuation.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -299,7 +299,7 @@ Closure evidence:
 - [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/chiral_pair.md) (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2,3 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Single-Majorana polynomial, gauge consistency and real mass continuation.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A04
 
@@ -310,7 +310,7 @@ Closure evidence:
 | Native original | complete | 2/2 | Assessed main |
 | Native four-corner | complete | 2/2 | Assessed main |
 | Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -384,7 +384,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Complete arbitrary-row source polynomial, no pointwise vacuum division; exact bare-source coincidence rule.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -394,7 +394,7 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2,5 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/verify_source_signs.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/verify_source_signs.py) (open pull request #7; finite certificate)
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Complete arbitrary-row source polynomial, no pointwise vacuum division; exact bare-source coincidence rule.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A05
 
@@ -405,7 +405,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -472,7 +472,7 @@ Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Every declared plaquette factor retained without factorwise normalization.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Literal full finite matrix and original complete gauge integral.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -481,7 +481,7 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 3,4 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Every declared plaquette factor retained without factorwise normalization.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Literal full finite matrix and original complete gauge integral.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A06
 
@@ -492,7 +492,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -565,7 +565,7 @@ Closure evidence:
 - [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Exact finite spectral function and convergent full-operator series.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Finite polynomial and finite compact gauge integral.
 - [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — Uniform operator-series convergence on the declared support.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -575,7 +575,7 @@ Closure evidence:
 - [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Exact finite spectral function and convergent full-operator series.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Finite polynomial and finite compact gauge integral.
 - [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — Uniform operator-series convergence on the declared support.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A07
 
@@ -586,7 +586,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -661,7 +661,7 @@ Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 3-5 (assessed main; proof note) — Actual finite nonnegative gauge-Majorana integral with one unsquared denominator.
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Nonempty positive neighborhood and same gauge weight.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -672,7 +672,7 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 5,6 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 3-5 (assessed main; proof note) — Actual finite nonnegative gauge-Majorana integral with one unsquared denominator.
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Nonempty positive neighborhood and same gauge weight.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A08
 
@@ -683,7 +683,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -755,7 +755,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 4 (assessed main; proof note) — Complete source-inclusive Haar identity before normalization.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -765,7 +765,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 4 (assessed main; proof note) — Complete source-inclusive Haar identity before normalization.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A09
 
@@ -855,7 +855,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
 
@@ -873,7 +873,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/chiral_comparison_current.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/chiral_comparison_current.md), sections full note (assessed main; proof note) — Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration.
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## B
 
@@ -890,7 +890,7 @@ Connect the complete regulator to controlled physical time/source forms and a co
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -980,7 +980,7 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — All fixed marked-order full-operator locality.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Full fields and complete physical coordinate-source polynomial.
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Local plaquette product and exact support.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Supporting or partial evidence:**
 
@@ -992,7 +992,7 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — All fixed marked-order full-operator locality.
 - [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Full fields and complete physical coordinate-source polynomial.
 - [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Local plaquette product and exact support.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B02
 
@@ -1044,7 +1044,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: Positive pure-gauge transfer is proved. Joint gauge-Majorana reflected positivity for all physical words, or a vanishing normalized asymptotic defect, is missing.
 
@@ -1059,7 +1059,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/compact_reflection/magnetic_sum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/magnetic_sum.md) (assessed main; proof note) — Ordered finite-torus reflected expectation.
 - [n1/research/compact_reflection/infinite_volume.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/infinite_volume.md) (assessed main; proof note) — Ordered infinite-volume free curvature hierarchy.
 - [coordination/reviews/compact-reflection-matrix-34.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md) (assessed main; scope review) — Independent AI review of the matrix integral and order of limits.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B03
 
@@ -1117,7 +1117,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.
 
@@ -1126,7 +1126,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B04
 
@@ -1179,7 +1179,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The complete coordinate-source polynomial fixes bare coincidence signs, but the B03 temporal/reflected representation, its adjoint, time-word composition and contact map are not constructed.
 
@@ -1189,7 +1189,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/native_source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/native_source_module.md) (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B05
 
@@ -1241,7 +1241,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The complete massive Gram bound is volume independent, but the physical B04 temporal/reflected source norm and all time-word/contact structure required by this acceptance are missing. The massless microscopic density bound has an extensive volume loss.
 
@@ -1251,7 +1251,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 3, 6, 7 (assessed main; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B06
 
@@ -1304,7 +1304,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The microscopic overlap kernel has uniform local gauge dependence. The actual normalized physical source embeddings, temporal composition, contacts and reflected-norm approximation between boxes are missing.
 
@@ -1313,7 +1313,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B07
 
@@ -1368,7 +1368,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.
 
@@ -1378,7 +1378,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B08
 
@@ -1434,7 +1434,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
 
@@ -1615,7 +1615,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Versioned atomic credit within this unchanged parent:**
 
@@ -1719,7 +1719,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -1729,7 +1729,7 @@ Supporting evidence:
 - [n1/research/stage45_curved_20261124/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md), sections Wilson normalization; complete physical Ward residual (open pull request #101; scope review) — Distinct AI analytic review of the original normalization and complete mass response; no trajectory credit in its original map.
 - [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1-2 and 6; exact identities (10)-(16), (20)-(21) (open pull request #158; proof note) — Full finite compact source/parameter identities, original-contraction reality, explicit beta derivative of the cubic defect and normalized chain rules. A supplied output coordinate is only a conditional identity interface, not an actual interacting map supplier.
 - [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Scope accepted; independent derivation checks; original-source reality; acceptance decision (open pull request #158; scope review) — Separate ChatGPT GPT-6 Astra Pro curvature-agent review, distinct from the physical-mass author, accepting precisely the finite identity scope and retaining every physical supplier as open.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.2
 
 **Physical well-posedness and required Ward determinant conditioning — 1/5 point (0.2).**
@@ -1834,7 +1834,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -1898,7 +1898,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.2.1
 
 **Finite physical domains on one allowed simultaneous coupling family — 1/10 point (0.1).**
@@ -1991,7 +1991,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2001,7 +2001,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md), sections Decision and scope; complete scientific-conjunction review (open pull request #166; scope review) — Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained.
 - [n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md), sections Frozen candidate; code and preservation findings; finalization boundary (open pull request #166; scope review) — Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record.
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md), sections Complete integration review and final publication scope (open pull request #166; scope review) — Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.2.2
 
 **Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**
@@ -2106,7 +2106,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2170,7 +2170,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ###### B08.2.2.1
 
 **Quantitative absolute calibration of the physical mass prescription — 1/50 point (0.02).**
@@ -2259,7 +2259,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2272,7 +2272,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md), sections Complete stated proof and verification boundary (open pull request #166; scope review) — Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Original normalized fixed-grid and prescribed-measure determinant calibration, factorial margin improvement and simultaneous relative bound; strengthens an already completed leaf without actual tuned-domain inclusion.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the corrected closed-set, quantile, original normalization and component-counting arguments; no additional calibration credit.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ###### B08.2.2.2
 
 **Sufficient physical conditioning on the actual tuning and trajectory domains — 2/25 point (0.08).**
@@ -2369,7 +2369,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2405,7 +2405,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.3
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**
@@ -2483,7 +2483,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2498,7 +2498,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Complete original Ward numerator and quotient-response highest coefficients with explicit positive constants; no finite-mass root, slope sign, common-root exclusion or compatible trajectory.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the complete original numerator and response calculation; exact remaining tuning limits retained.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.1
 
 **Complete actual critical singularity and residual geometry — 1/100 point (0.01).**
@@ -2600,7 +2600,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2608,7 +2608,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.2
 
 **Strict actual electric and magnetic current responses — 1/100 point (0.01).**
@@ -2709,14 +2709,14 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md), sections Complete stated scope, proof and review boundary (open pull request #166; proof note) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.3
 
 **Actual negative-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2808,12 +2808,12 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.4
 
 **Actual positive-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2921,12 +2921,12 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.5
 
 **Admissible actual tuning and every remaining physical existence quantifier — 2/25 point (0.08).**
@@ -3020,12 +3020,12 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.6
 
 **Uniform actual complete-current normalization and local transport — 1/50 point (0.02).**
@@ -3136,11 +3136,11 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.4
 
 **Compatible interacting bare trajectory and additive tuning — 1/5 point (0.2).**
@@ -3214,11 +3214,11 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.5
 
 **Critical locality/source domain and physical soft-mass identification — 1/5 point (0.2).**
@@ -3294,7 +3294,7 @@ Next action: Supply a separately reviewed proof resolving the named remaining co
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -3345,7 +3345,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; proof note) — Volume-independent complete local-current norm at fixed coupling and nonnegative mass, explicit logarithmic running and signed-negative bounds, with all raw-source and physical prefactors retained; no critical-domain or full defect theorem.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B09
 
@@ -3383,7 +3383,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual common massless/coupling trajectory simultaneously satisfies physical-source, chiral and positivity hypotheses or the whole-space boundary prescription.
 
@@ -3394,7 +3394,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md) (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B10
 
@@ -3463,7 +3463,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete quantitative scale construction and joint positivity/chirality construction have been matched on this same source-complete regulator.
 
@@ -3477,7 +3477,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md) (open pull request #8; proof note) — New Wilson B10 closure; exact complete functional compatibility.
 - [n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md) (open pull request #8; scope review) — New Wilson B10 closure; exact complete functional compatibility.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — New Wilson B10 closure; exact complete functional compatibility.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## C
 
@@ -3570,7 +3570,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.
 
@@ -3585,7 +3585,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C02
 
@@ -3667,7 +3667,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.
 
@@ -3681,7 +3681,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 4-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C03
 
@@ -3771,7 +3771,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.
 
@@ -3784,7 +3784,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md), sections 1-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C04
 
@@ -3874,7 +3874,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.
 
@@ -3887,7 +3887,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/source_module.md), sections 1-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C05
 
@@ -3974,7 +3974,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No exact physical gauge-and-gluino blocking map with Haar disintegration, physical Majorana dilation, full contact normalization and complete coarse image is constructed.
 
@@ -3990,7 +3990,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C06
 
@@ -4075,7 +4075,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The finite microscopic axial/source law is exact. Its coefficientwise transport through normalized repeated non-Gaussian physical blocking, accumulated contacts and scale factors is missing.
 
@@ -4091,7 +4091,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C07
 
@@ -4187,7 +4187,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.
 
@@ -4246,7 +4246,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C08
 
@@ -4257,7 +4257,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -4340,8 +4340,8 @@ Outside this credit: No interacting critical-mass trajectory, convergence betwee
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (open pull request #308; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
-- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (open pull request #308; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (assessed main; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (assessed main; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
 
 **Supporting or partial evidence:**
 
@@ -4351,9 +4351,9 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md), sections full note (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json) (open pull request #8; finite certificate)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (open pull request #308; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
-- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (open pull request #308; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (assessed main; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (assessed main; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
 
 ### C09
 
@@ -4444,7 +4444,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.
 
@@ -4466,7 +4466,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/based_one_loop/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/README.md) (assessed main; proof note) — Based action, two angular logarithms and physical compact fiber.
 - [coordination/reviews/based-one-loop-37.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md) (assessed main; scope review) — Separate AI review of all three original-route C09 criteria.
 - [n1/research/based_one_loop/verify_based_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py) (assessed main; finite certificate) — Exact transverse dimensions and angular projections.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C10
 
@@ -4556,7 +4556,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The complete microscopic coefficient-vector norm is explicit and handles zero vacuum coefficients. The joint product, contraction, conditional integration and physical rescaling estimates for an actual coarse map are absent.
 
@@ -4578,7 +4578,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_followup_20261124/gauge/non_gaussian_majorana_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/non_gaussian_majorana_interface.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
 - [n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/product_measure_cluster.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/product_measure_cluster.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C11
 
@@ -4671,7 +4671,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied.
 
@@ -4718,7 +4718,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_followup_20261124/compact/curved_gauge_hessian_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_gauge_hessian_independent_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
 - [n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
 - [n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C12
 
@@ -4816,7 +4816,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied.
 
@@ -4935,7 +4935,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md), sections full note (open pull request #95; scope review) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
 - [n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md), sections full note (open pull request #95; proof note) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
 - [n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md), sections full note (open pull request #95; proof note) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C13
 
@@ -5029,7 +5029,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied.
 
@@ -5110,7 +5110,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md), sections full note or exact declared finite scope (open pull request #65; proof note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
 - [n1/research/stage40_joining_20261124/score_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/score_audit.md), sections full note or exact declared finite scope (open pull request #65; status note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
 - [n1/research/stage40_joining_20261124/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/verification_manifest.json), sections full note or exact declared finite scope (open pull request #65; status note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C14
 
@@ -5166,7 +5166,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: All source sectors and a mass-uniform one-scale coefficient-vector price are retained. Its extensive volume and temporal-cutoff dependence do not establish the required physical-resolution infrared/source integrability.
 
@@ -5298,7 +5298,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_review_snapshot.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_review_snapshot.json), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; exact certificate) — Frozen proof/source hashes and exact distinct 16+17 replays, including the local certificate serialization failure and repaired successful replay.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; exact certificate) — Exact 81-primary-check accounting, frozen artifacts, source pins, distinct internal AI attribution and unresolved physical-domain boundaries.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C15
 
@@ -5352,7 +5352,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete quantitative physical block proves actual output membership in every next-step input hypothesis.
 
@@ -5436,7 +5436,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json) (open pull request #109; finite certificate) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/independent_review.md) (open pull request #109; scope review) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C16
 
@@ -5476,7 +5476,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual nonperturbative ultraviolet recursion is solved at fixed physical renormalization data.
 
@@ -5485,7 +5485,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/joint_one_loop.md), sections 2 (assessed main; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C17
 
@@ -5523,7 +5523,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.
 
@@ -5532,7 +5532,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 5 (assessed main; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C18
 
@@ -5580,7 +5580,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.
 
@@ -5606,7 +5606,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage41_physical_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/scalar/independent_review.md) (open pull request #108; scope review) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
 - [n1/research/stage41_physical_20261125/final_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/final_criterion_review.md) (open pull request #108; scope review) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
 - [n1/research/stage41_physical_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/verification_manifest.json) (open pull request #108; verification record) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## D
 
@@ -5658,7 +5658,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.
 
@@ -5693,7 +5693,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D02
 
@@ -5731,7 +5731,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No higher-source physical test-space bounds and cutoff convergence/tightness uniform in the required limits are proved.
 
@@ -5744,7 +5744,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 3, 6, 7 (assessed main; proof note)
 - [n1/gluino_kernel_tails.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_kernel_tails.md) (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D03
 
@@ -5782,7 +5782,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.
 
@@ -5791,7 +5791,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D04
 
@@ -5829,7 +5829,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.
 
@@ -5837,7 +5837,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D05
 
@@ -5884,7 +5884,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No noncoincident renormalized interacting continuum witness is established against the complete relevant Gaussian/Wick prediction.
 
@@ -5914,7 +5914,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D06
 
@@ -5952,7 +5952,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.
 
@@ -5963,7 +5963,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D07
 
@@ -6000,7 +6000,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No same-hierarchy full graded continuum reflection positivity is established through the declared limits.
 
@@ -6009,7 +6009,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D08
 
@@ -6047,7 +6047,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.
 
@@ -6055,7 +6055,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D09
 
@@ -6093,7 +6093,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.
 
@@ -6103,7 +6103,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D10
 
@@ -6141,7 +6141,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.
 
@@ -6150,7 +6150,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D11
 
@@ -6188,7 +6188,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.
 
@@ -6197,7 +6197,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/center_axial_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/center_axial_response.md) (assessed main; proof note)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D12
 
@@ -6235,7 +6235,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No specified extremal/clustered positive-energy continuum vacuum representation is constructed.
 
@@ -6243,7 +6243,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## E
 
@@ -6336,7 +6336,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
 
@@ -6350,7 +6350,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E02
 
@@ -6434,7 +6434,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete separated bare supercurrent divergence identity with the actual fluctuating gauge-force coefficient and zero-mode source limits is derived.
 
@@ -6446,7 +6446,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 1-4 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E03
 
@@ -6532,7 +6532,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.
 
@@ -6543,7 +6543,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — Exact minus-one-quarter contact, zero-momentum curvature-energy matrix, and rapidly decreasing test-alias remainder after subtracting the exact spatial mean.
 - [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E04
 
@@ -6630,7 +6630,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: A generic smooth-source Haar identity is available, but the specified physical current/source rows and covariant average have not been constructed and differentiated with every required zero-, two- and four-position minor.
 
@@ -6643,7 +6643,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E05
 
@@ -6733,7 +6733,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.
 
@@ -6745,7 +6745,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/separated_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/separated_gluino_spectrum.md), sections 4-5 (assessed main; proof note) — Separated current source reduction with its retained low-energy part and normalized error.
 - [n1/research/stage35_20261124/currents/local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md) (open pull request #8; proof note) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E06
 
@@ -6843,7 +6843,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete regulated full untwisted supersymmetry Ward functional is derived with all action, measure, source, averaging and domain terms.
 
@@ -6867,7 +6867,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E07
 
@@ -6918,7 +6918,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.
 
@@ -6959,7 +6959,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; proof note) — Volume-independent complete local-current norm at fixed coupling and nonnegative mass, explicit logarithmic running and signed-negative bounds, with all raw-source and physical prefactors retained; no critical-domain or full defect theorem.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E08
 
@@ -7001,7 +7001,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established.
 
@@ -7016,7 +7016,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/chiral_comparison_current.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/chiral_comparison_current.md), sections full note (assessed main; proof note) — Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration.
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E09
 
@@ -7058,7 +7058,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed.
 
@@ -7072,7 +7072,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E10
 
@@ -7114,7 +7114,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.
 
@@ -7124,7 +7124,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 3-5,8 (assessed main; proof note) — Selected bare equations and contacts are established; the renormalized arbitrary-insertion assertion remains open.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Wilson coherent-source contact map is finite-cutoff evidence only.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E11
 
@@ -7164,7 +7164,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established.
 
@@ -7174,7 +7174,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 4,7 (assessed main; proof note) — Selected finite-cutoff identities reduce the problem to dynamical source integrals but do not prove conservation.
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E12
 
@@ -7214,7 +7214,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra.
 
@@ -7224,7 +7224,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — One bare current-spectator vacuum contact is known.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Exact coincident coherent-source ordering supplies regulator algebra, not the renormalized supercurrent contact theorem.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E13
 
@@ -7264,7 +7264,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed.
 
@@ -7273,7 +7273,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections full note (assessed main; proof note) — Only one current pairing is controlled; no complete overlapping multi-current hierarchy is proved.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E14
 
@@ -7315,7 +7315,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed.
 
@@ -7324,7 +7324,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 6-7 (open pull request #7; proof note) — A Wilson finite-volume Hamiltonian exists, but a renormalized local stress tensor is not constructed.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E15
 
@@ -7366,7 +7366,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No complete physical renormalized gauge/SUSY/translation consistency theorem removes or proves vanishing of every residual quantum breaking.
 
@@ -7376,7 +7376,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 6 (assessed main; proof note) — Two relevant original-action coefficients vanish only under explicit unproved local-expansion and consistency hypotheses.
 - [n1/finite_volume_quantum_bv.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/finite_volume_quantum_bv.md), sections full note (assessed main; proof note) — The local chosen-density quantum master solution is not matched to the global physical compact measure.
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E16
 
@@ -7416,7 +7416,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed.
 
@@ -7424,7 +7424,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## F
 
@@ -7467,7 +7467,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.
 
@@ -7475,7 +7475,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F02
 
@@ -7513,7 +7513,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No infrared convergence of charge approximants on a specified dense physical domain is proved.
 
@@ -7521,7 +7521,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F03
 
@@ -7558,7 +7558,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No limiting physical charge has proved time independence and controlled boundary flux.
 
@@ -7566,7 +7566,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F04
 
@@ -7603,7 +7603,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No physical supercharges have proved closability, closed domains and Majorana adjoint relations.
 
@@ -7611,7 +7611,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F05
 
@@ -7649,7 +7649,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No common dense domain invariant under physical charge products, translations and observables is constructed.
 
@@ -7657,7 +7657,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F06
 
@@ -7695,7 +7695,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra.
 
@@ -7703,7 +7703,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F07
 
@@ -7740,7 +7740,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.
 
@@ -7748,7 +7748,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F08
 
@@ -7786,7 +7786,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient.
 
@@ -7794,7 +7794,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F09
 
@@ -7832,7 +7832,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain.
 
@@ -7840,7 +7840,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F10
 
@@ -7878,7 +7878,7 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Remaining condition: No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.
 
@@ -7886,4 +7886,4 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Supporting or partial evidence:**
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (open pull request #308; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.

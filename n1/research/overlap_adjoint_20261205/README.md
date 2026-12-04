@@ -8,13 +8,19 @@ normalization `overlap=(1+chir polarity(H))/2`.
 
 The completed claims below are finite-regulator analytic theorems. The
 interaction-dependent continuum construction and a 51-point score have not
-been obtained. The reviewed Wilson score remains **40.48**; this new route
-is **unassessed**, and no Wilson points are added to overlap points.
+been obtained. The reviewed Wilson score remains **40.48**. A later distinct
+86-atom review establishes an overlap baseline of **10**, and the new full
+C08 auxiliary-mass theorem earns **1** additional point. Its independently
+reviewed tally is therefore **11**; canonical map1.6 registration is handled
+separately in [scoring PR #309](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/309).
+No Wilson points are added to overlap points. See the
+[continuation checkpoint](continuation_checkpoint.md) for the new proof pins.
 
 ## Task and immutable inputs
 
 - Live task: [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 - Research PR: [#306](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/306).
+- Reviewed continuation: [#308](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/308); independent scoring Issue #307 / PR #309.
 - First published checkpoint: `0211c833324ee597dafa82a6422de23296102397`.
   This second checkpoint adds quantitative normalization, the stronger source
   estimate, the full graded density price, and a fixed-smooth-family index bridge.
@@ -72,6 +78,8 @@ used for normalization.
 | Exact axial change-of-variables law | Full Majorana Jacobian and source law; even index proved, index divisible by four not assumed | [measure_and_chiral.md, sections 7–8](measure_and_chiral.md) |
 | Spectral mass polynomial | Nonnegative vacuum mass coefficients, `Z_m>=Z_0` for `m>=0`, and `Pf(CD_{-m})=(-1)^(index(D)/2) Pf(CD_m)` | [spectral_mass.md](spectral_mass.md) |
 | Complete microscopic source-density price | Every Grassmann grade, all admitted backgrounds and all `0<=m<=1`; the original unsquared integrated vacuum denominator; explicit exponential volume cost | [raw_full_density.md](raw_full_density.md) |
+| Common temporary-mass endpoint (C08) | A complete-polynomial derivative bound and one explicit source-independent mass trajectory control every fixed polynomially bounded smooth-row family, including gauge-dependent tests and saturated sectors, at the same cutoff | [density_continuation_mass_endpoint.md](density_continuation_mass_endpoint.md) |
+| Complete-field axial mass flip and actual locality obstruction | An exact order-four source-polynomial mass flip retains cutoff modes, but is discontinuous on an admitted flat family and has a temporal locality moment growing linearly with `N_0` | [axial_continuation.md](axial_continuation.md) |
 | Fixed smooth-family index bridge | A gapped homotopy matches the published fixed-physical-mass Wilson index theorem to the literal donor mass parameter one; sufficiently fine refinements contain an open admitted set with absolute index eight | [smooth_index_bridge.md](smooth_index_bridge.md) |
 | Genuine massless source-measure obstruction | On that open nonzero-index set the vacuum density is zero but the complete top-degree source density is positive; the full source measure is not absolutely continuous with respect to the Pfaffian vacuum law | [smooth_index_bridge.md, sections 3–4](smooth_index_bridge.md); source degree grows with volume |
 
@@ -130,6 +138,9 @@ the declared finite-lattice support.
    Moreover the symmetric Majorana axial generator has square
    `1-overlap^dagger overlap`, so its finite exponential is not automatically
    an order-four operation on every cutoff mode.
+   The continuation constructs a spectral order-four alternative, with a
+   different action on cutoff modes, and proves its actual discontinuity and
+   failure of volume-uniform locality. It supplies no local protection theorem.
 2. **Joint physical reflection positivity:** prove it for all required
    gauge–fermion words, or prove the donor-style normalized full-source
    comparison with a vanishing error. The gauge-only transfer is insufficient.
@@ -145,8 +156,9 @@ the declared finite-lattice support.
 These are existing scientific obligations associated with A09, B02, B08–B10
 and C14–C18, followed by D/E/F. Their criteria and the Wilson ledger have not
 been edited. The complete finite-regulator results can be assessed for the
-new route through the normal separate scoring process; this research PR
-makes no score award or retrospective reclassification.
+new route through the normal separate scoring process. The continuation
+independently reviews the baseline and completes C08; their canonical score
+changes occur in the separate scoring PR, with the criteria unchanged.
 The bounded next target and approaches already ruled out are recorded in
 [CONTINUE.md](CONTINUE.md).
 
@@ -162,6 +174,10 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B \
 python3 -I -B \
   n1/research/overlap_adjoint_20261205/verify_pfaffian_gram.py \
   --output /tmp/overlap-gram-replay.json
+
+python3 -I -B \
+  n1/research/overlap_adjoint_20261205/axial_continuation_check.py \
+  --output /tmp/overlap-axial-replay.json
 ```
 
 The checker separates exact symbolic algebra from floating-point complete
@@ -185,7 +201,11 @@ bilinear covariance and adjoint in the Hermitian Gram determinant.
 - Spectral mass-polynomial review: [spectral_mass_review.md](spectral_mass_review.md).
 - Complete-density review, including the final mass-uniform endpoint: [raw_full_density_review.md](raw_full_density_review.md).
 - Fixed-smooth-family index bridge and topology-source obstruction review: [smooth_index_bridge_review.md](smooth_index_bridge_review.md).
-- Integration and file hashes: [integration_receipt.json](integration_receipt.json); generated index provenance: [index_regeneration_receipt.json](index_regeneration_receipt.json).
+- Initial two-checkpoint integration and file hashes, frozen at the input main: [integration_receipt.json](integration_receipt.json); original generated-index provenance: [index_regeneration_receipt.json](index_regeneration_receipt.json).
+- Full independent baseline review: [overlap_baseline_review.md](overlap_baseline_review.md), with all 86 decisions in [JSON](overlap_baseline_review.json).
+- New C08 scope review: [density_continuation_mass_endpoint_review.md](density_continuation_mass_endpoint_review.md).
+- New full-field axial proof review and 47-exact-check replay: [axial_continuation_review.md](axial_continuation_review.md).
+- Continuation integration and current file identities: [continuation_receipt.json](continuation_receipt.json), with [index regeneration provenance](continuation_index_receipt.json).
 
 The reviews pin the proof files they actually read. Finite algebra checks,
 source-identity hashes, analytic proofs and open uniform estimates remain

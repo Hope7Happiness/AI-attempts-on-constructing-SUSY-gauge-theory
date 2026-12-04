@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.6.0 · assessed 2026-12-05.**
 
-**Map 1.6.0: independent adjoint overlap route; assessment state: proposed.**
+**Map 1.6.0: independent adjoint overlap route; assessment state: reviewed.**
 
 Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
 
@@ -47,7 +47,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 20 | 21 | 0 | 0 |
+| Assessed main only | 20 | 21 | 0 | 11 |
 | Assessed main plus reviewed open pull requests | 25 | 26 | 40.48 | 11 |
 
 The cross-route inventory covers **40.48/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
@@ -83,7 +83,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. P
 
 ## Evidence baseline and maintenance
 
-- Main: [`0c2c072c82f4277005d65c7e01bd26b176d83e1e`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0c2c072c82f4277005d65c7e01bd26b176d83e1e).
+- Main: [`4beeaaf737f96da10d1a6c67f8d8e3aeb238318a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4beeaaf737f96da10d1a6c67f8d8e3aeb238318a).
 - Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).

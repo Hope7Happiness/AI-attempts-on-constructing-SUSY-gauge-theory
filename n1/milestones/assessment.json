@@ -13,7 +13,7 @@
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0,
-    "adjoint_overlap": 0
+    "adjoint_overlap": 11
   },
   "headline_score": 40.48,
   "main_only_headline_score": 21,
@@ -176,7 +176,7 @@
     "numerator": 1012,
     "denominator": 25
   },
-  "assessment_state": "proposed",
+  "assessment_state": "reviewed",
   "scoring_revision": {
     "from_map_version": "1.5.0",
     "to_map_version": "1.6.0",
@@ -625,12 +625,17 @@
     "atomic_gate_count": 86,
     "category_budgets_unchanged": true,
     "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-    "review_status": "pending",
+    "review_status": "accepted",
     "review_evidence": [
       {
         "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
         "sections": "Full independent 86-atom review",
         "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+      },
+      {
+        "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+        "sections": "Actual implementation and output preservation review",
+        "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
       }
     ],
     "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."

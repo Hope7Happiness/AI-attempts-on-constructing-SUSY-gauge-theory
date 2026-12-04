@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""Independent map1.6 preservation and accounting regression tests.
+
+The scientific scope decisions are in the separately published overlap reviews.
+These tests assert only immutable inputs, exact bookkeeping, mutation rejection,
+and rendering. Synthetic invalid records exist only in memory and assert no
+mathematics. They borrow actual prior evidence commits, never prospective pins.
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+from fractions import Fraction
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import unittest
+from unittest import mock
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+FROZEN = HERE / 'history/map_1_5_0'
+PACKET = 'n1/research/overlap_adjoint_20261205/'
+BASELINE_IDS = ('A01', 'A02', 'A03', 'A04', 'A05', 'A06', 'A07', 'A08', 'B01')
+OLD_ROUTES = ('native_original', 'native_corners', 'wilson_majorana')
+ROUTES = (*OLD_ROUTES, 'adjoint_overlap')
+BASELINE_COMMIT = 'd712caa70bd46cc6ddf427afa395af3f0edb82f0'
+MASS_COMMIT = '292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9'
+
+
+def module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    result = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(result)
+    return result
+
+
+manager = module('overlap_independent_manager', HERE / 'manage.py')
+legacy = module('overlap_frozen_manager', FROZEN / 'manage.py')
+builder = module('overlap_independent_builder', HERE / 'apply_overlap_route_revision.py')
+coordination = module('overlap_independent_coordination', ROOT / 'coordination/manage.py')
+
+
+def read(path):
+    return json.loads(path.read_text(), parse_float=Fraction)
+
+
+def git_blob(raw):
+    return hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+
+
+def nodes(ledger):
+    result = {}
+    def visit(item):
+        if item['id'] in result:
+            raise AssertionError('Duplicate node: ' + item['id'])
+        result[item['id']] = item
+        for child in item.get('credit_parts', []):
+            visit(child)
+    for milestone in ledger['milestones']:
+        visit(milestone)
+    return result
+
+
+def atoms(ledger, routes=ROUTES):
+    return {route + ':' + item['id']: weight
+            for milestone in ledger['milestones']
+            for item, weight in manager.atomic_entries(milestone)
+            for route in routes if item['routes'][route]['status'] == 'complete'}
+
+
+def records(overlap=0):
+    return {route: manager.rational_record(overlap if route == 'adjoint_overlap' else 0)
+            for route in ROUTES}
+
+
+def build_args(ledger, mass=True):
+    source = next(source for source in ledger['evidence']
+                  if source['id'] == BASELINE_COMMIT + ':' + PACKET + 'overlap_baseline_review.md')
+    implementation = next((source['commit'] for source in ledger['evidence']
+                           if source['path'] == PACKET + 'overlap_scoring_implementation_review.md'), None)
+    return argparse.Namespace(
+        baseline_review_commit=BASELINE_COMMIT, mass_proof_commit=MASS_COMMIT if mass else None,
+        implementation_review_commit=implementation, assessed_main=ledger['assessed_main'],
+        assessed_main_tree=ledger['assessed_main_tree'], research_pr=source['pull_request'] or 308,
+        availability=source['availability'])
+
+
+def coordination_fixture(assessment):
+    """Adapt an unpublished in-memory registry copy; do not claim publication."""
+    project = read(ROOT / 'coordination/project.json')
+    task_document = read(ROOT / 'coordination/tasks.json')
+    if not any(route['id'] == 'adjoint_overlap' for route in project['routes']):
+        project['routes'].append({'id': 'adjoint_overlap', 'title': 'Adjoint overlap',
+                                  'scope': 'Independent adjoint overlap assessment fixture.'})
+    raw = (manager.exact_json(assessment) + '\n').encode()
+    project['milestone_source']['assessment_blob'] = git_blob(raw)
+    return project, assessment, task_document, raw
+
+
+class OverlapRouteScoring(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.previous = read(FROZEN / 'ledger.json')
+        cls.current = read(HERE / 'ledger.json')
+        cls.baseline_review = read(ROOT / PACKET / 'overlap_baseline_review.json')
+
+    def test_01_exact_published_input_bytes(self):
+        self.assertEqual(git_blob((FROZEN / 'ledger.json').read_bytes()),
+                         '054ebaff99a26dfeb422657887209afeaa043915')
+        self.assertEqual(git_blob((FROZEN / 'assessment.json').read_bytes()),
+                         'e253fdda1645619f74d8a6841bd0f99ff0d7bf1a')
+        self.assertEqual(hashlib.sha256((ROOT / PACKET / 'overlap_baseline_review.json').read_bytes()).hexdigest(),
+                         '3303bb0ac06fa451dcedf47779f7e4c74dbbc994cfcd2feb4cb6c57668033670')
+
+    def test_02_both_managers_validate_and_reproduce_all_legacy_products(self):
+        self.assertEqual(manager.validate(self.previous), [])
+        self.assertEqual(legacy.validate(self.previous), [])
+        old_products = legacy.products(self.previous)
+        self.assertEqual(set(old_products), {'README.md', 'catalog.md', 'assessment.json',
+                                             'obstructions.md', 'B08_refinement_1_5.md'})
+        self.assertEqual(manager.products(self.previous), old_products)
+        for name, content in old_products.items():
+            self.assertEqual(content.encode(), (FROZEN / name).read_bytes(), name)
+
+    def test_03_exact_counts_budgets_and_four_route_scores(self):
+        self.assertEqual(manager.validate(self.current), [])
+        result = manager.assess(self.current)
+        self.assertEqual((result['milestone_count'], result['atomic_gate_count'], result['total_points']), (75, 86, 100))
+        self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 11))))
+        self.assertEqual(result['headline_score_rational'], {'numerator': 1012, 'denominator': 25})
+        self.assertEqual([(c['id'], c['budget']) for c in result['categories']],
+                         [('A', 10), ('B', 10), ('C', 25), ('D', 20), ('E', 20), ('F', 15)])
+        self.assertEqual([c['scores']['adjoint_overlap'] for c in result['categories']], [9, 1, 1, 0, 0, 0])
+
+    def test_04_complete_old_node_payloads_and_acceptance_tree_are_preserved(self):
+        before, after = nodes(self.previous), nodes(self.current)
+        self.assertEqual(list(before), list(after))
+        def restored(old, new):
+            value = copy.deepcopy(new)
+            self.assertEqual(tuple(value['routes']), ROUTES)
+            value['routes'].pop('adjoint_overlap')
+            if 'route_acceptance' in value:
+                self.assertEqual(value['route_acceptance'].pop('adjoint_overlap'), old['acceptance'])
+            self.assertEqual(value['evidence'][:len(old.get('evidence', []))], old.get('evidence', []))
+            if 'evidence' in old:
+                value['evidence'] = old['evidence']
+            else:
+                value.pop('evidence')
+            if 'credit_parts' in value:
+                value['credit_parts'] = [restored(a, b) for a, b in zip(old['credit_parts'], new['credit_parts'])]
+            self.assertEqual(value, old, old['id'])
+            return value
+        for old, new in zip(self.previous['milestones'], self.current['milestones']):
+            restored(old, new)
+        for key in ('categories', 'completion_target', 'unscored_guardrails'):
+            self.assertEqual(self.current[key], self.previous[key], key)
+        self.assertEqual(self.current['routes'][:3], self.previous['routes'])
+
+    def test_05_old_evidence_and_all_history_are_preserved(self):
+        for key in ('evidence', 'assessment_updates', 'main_evidence_commits', 'priority_queue'):
+            self.assertEqual(self.current[key][:len(self.previous[key])], self.previous[key], key)
+        self.assertEqual(self.current['scoring_revision_history'],
+                         self.previous['scoring_revision_history'] + [self.previous['scoring_revision']])
+
+    def test_06_baseline_ten_and_only_new_C08_one_have_separate_accounting(self):
+        revision = self.current['scoring_revision']
+        expected_atoms = set(atoms(self.previous, OLD_ROUTES)) | {'adjoint_overlap:' + atom for atom in BASELINE_IDS}
+        self.assertEqual(set(revision['baseline_completed_route_atoms']), expected_atoms)
+        self.assertEqual(self.baseline_review['completed_atomic_ids'], list(BASELINE_IDS))
+        self.assertEqual(revision['new_mathematical_score_increment_rational'], records())
+        self.assertEqual(revision['accounting_only_score_increment_rational'], records(10))
+        updates = manager.post_revision_updates(self.current)
+        self.assertEqual(len(updates), 1)
+        self.assertEqual(updates[0]['commit'], MASS_COMMIT)
+        self.assertEqual(updates[0]['completed_route_atoms'], ['adjoint_overlap:C08'])
+        self.assertEqual(updates[0]['route_point_deltas_rational'], records(1))
+        self.assertEqual(updates[0]['accounting_only_point_deltas_rational'], records())
+        self.assertEqual(set(atoms(self.current)) - expected_atoms, {'adjoint_overlap:C08'})
+
+    def test_07_prior_overlap_is_unassessed_without_fabricated_zero(self):
+        revision = self.current['scoring_revision']
+        self.assertEqual(revision['added_routes'], ['adjoint_overlap'])
+        self.assertEqual(revision['previously_unassessed_routes'], ['adjoint_overlap'])
+        for key in ('previous_route_scores_rational', 'original_route_scores'):
+            self.assertEqual(set(revision[key]), set(OLD_ROUTES))
+        self.assertEqual(revision['no_new_proof_route_scores_rational']['adjoint_overlap'], manager.rational_record(10))
+
+    def test_08_frozen_baseline_source_blobs_are_not_replaced_by_live_bytes(self):
+        sources = {source['id']: source for source in self.current['evidence']}
+        for pin in self.baseline_review['evidence_pins']:
+            source = sources[pin['commit'] + ':' + pin['path']]
+            self.assertEqual(source['blob_sha'], pin['git_blob_sha'], pin['path'])
+            self.assertEqual(source['availability'], 'assessed_main')
+        actual_blob = builder.blob
+        frozen_paths = {pin['path'] for pin in self.baseline_review['evidence_pins']}
+        def prohibit_live_frozen_blob(path):
+            self.assertNotIn(path, frozen_paths, 'Historical inputs must use their published pins.')
+            return actual_blob(path)
+        with mock.patch.object(builder, 'blob', side_effect=prohibit_live_frozen_blob):
+            rebuilt = builder.build(build_args(self.current))
+        self.assertEqual(rebuilt, self.current)
+
+    def test_09_builder_reproduces_current_and_baseline_without_writing(self):
+        paths = (FROZEN / 'ledger.json', HERE / 'ledger.json')
+        before = {path: path.read_bytes() for path in paths}
+        self.assertEqual(builder.build(build_args(self.current)), self.current)
+        baseline = builder.build(build_args(self.current, mass=False))
+        self.assertEqual(manager.assess(baseline)['route_scores']['adjoint_overlap'], 10)
+        self.assertEqual(manager.post_revision_updates(baseline), [])
+        for path in paths:
+            self.assertEqual(path.read_bytes(), before[path])
+
+    def test_10_assessment_and_rendering_leave_history_unchanged(self):
+        data = copy.deepcopy(self.current)
+        original = manager.exact_json(data)
+        manager.assess(data)
+        products = manager.products(data)
+        self.assertEqual(manager.exact_json(data), original)
+        for name, content in products.items():
+            self.assertEqual(content.encode(), (HERE / name).read_bytes(), name)
+
+    def test_11_four_route_tables_and_separate_maximum_headline(self):
+        products = manager.products(self.current)
+        text = products['README.md']
+        self.assertIn('| Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |', text)
+        self.assertIn('| **Total** | **75** | **100** | **25** | **26** | **40.48** | **11** |', text)
+        self.assertIn('| Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |', text)
+        self.assertIn('Adjoint overlap', products['catalog.md'])
+        for line in text.splitlines():
+            if line.startswith('| [') and '#a)' in line:
+                self.assertEqual(line.count('|'), 8)
+        self.assertEqual(manager.assess(self.current)['headline_score'], Fraction(1012, 25))
+        self.assertNotIn('three routes', self.current['scoring']['headline'])
+
+    def test_12_coordination_accepts_complete_four_route_fixture(self):
+        assessment = manager.assess(self.current)
+        coordination.validate(*coordination_fixture(assessment))
+        self.assertEqual(coordination.post_revision_deltas(assessment, set(ROUTES),
+                         {m['id'] for m in self.current['milestones']}),
+                         dict(zip(ROUTES, (0, 0, 0, 1))))
+
+    def test_13_changed_criteria_weights_and_refinement_are_rejected(self):
+        for mode in ('acceptance', 'weight', 'conjunction', 'child', 'old_route_acceptance', 'overlap_acceptance'):
+            with self.subTest(mode=mode):
+                data = copy.deepcopy(self.current)
+                items = nodes(data)
+                if mode == 'acceptance':
+                    items['A01']['acceptance'].append('Synthetic weakened condition.')
+                elif mode == 'weight':
+                    items['A01']['weight'] += 1
+                    items['A02']['weight'] -= 1
+                elif mode == 'conjunction':
+                    items['B08']['credit_refinement_conjunction'] += ' Synthetic mutation.'
+                elif mode == 'child':
+                    items['B08.3']['credit_parts'].pop()
+                else:
+                    route = 'wilson_majorana' if mode == 'old_route_acceptance' else 'adjoint_overlap'
+                    items['B08.3.1']['route_acceptance'][route].append('Synthetic changed condition.')
+                self.assertTrue(manager.validate(data))
+
+    def test_14_history_mutation_and_fabricated_previous_score_are_rejected(self):
+        for mode in ('evidence', 'updates', 'revision_history', 'previous_zero', 'baseline_atom', 'registration_proof'):
+            with self.subTest(mode=mode):
+                data = copy.deepcopy(self.current)
+                revision = data['scoring_revision']
+                if mode == 'evidence':
+                    data['evidence'][0]['availability'] = 'open_pull_request'
+                    data['evidence'][0]['pull_request'] = 308
+                elif mode == 'updates':
+                    data['assessment_updates'][0]['summary'] += ' Synthetic changed history.'
+                elif mode == 'revision_history':
+                    data['scoring_revision_history'].pop()
+                elif mode == 'previous_zero':
+                    revision['previous_route_scores_rational']['adjoint_overlap'] = manager.rational_record(0)
+                elif mode == 'baseline_atom':
+                    revision['baseline_completed_route_atoms'].append('adjoint_overlap:A01')
+                else:
+                    revision['new_mathematical_score_increment_rational'] = records(10)
+                self.assertTrue(manager.validate(data))
+
+    def test_15_missing_distinct_review_or_hypotheses_rejects_overlap_credit(self):
+        kinds = {s['id']: s['kind'] for s in self.current['evidence']}
+        for mode in ('review', 'proof', 'hypotheses'):
+            with self.subTest(mode=mode):
+                data = copy.deepcopy(self.current)
+                state = nodes(data)['C08']['routes']['adjoint_overlap']
+                if mode == 'hypotheses':
+                    state['hypothesis_checks'] = []
+                else:
+                    kind = 'scope_review' if mode == 'review' else 'proof_note'
+                    state['closure_evidence'] = [r for r in state['closure_evidence'] if kinds[r['source']] != kind]
+                self.assertTrue(manager.validate(data))
+
+    def test_16_duplicate_commit_duplicate_atom_and_old_credit_replay_rejected(self):
+        for mode in ('commit', 'same_update', 'later_C08', 'baseline_A01', 'old_Wilson'):
+            with self.subTest(mode=mode):
+                data = copy.deepcopy(self.current)
+                if mode == 'commit':
+                    data['assessment_updates'].append(copy.deepcopy(data['assessment_updates'][-1]))
+                elif mode == 'same_update':
+                    data['assessment_updates'][-1]['completed_route_atoms'].append('adjoint_overlap:C08')
+                else:
+                    used = {update['commit'] for update in data['assessment_updates']}
+                    source = next(s for s in data['evidence'] if s['commit'] not in used)
+                    replay = ('wilson_majorana:A01' if mode == 'old_Wilson' else
+                              'adjoint_overlap:A01' if mode == 'baseline_A01' else 'adjoint_overlap:C08')
+                    delta = records(0 if mode == 'old_Wilson' else 1)
+                    if mode == 'old_Wilson':
+                        delta['wilson_majorana'] = manager.rational_record(1)
+                    data['assessment_updates'].append({
+                        'commit': source['commit'], 'previous_assessment': MASS_COMMIT,
+                        'change_type': 'Synthetic invalid replay; no scientific claim.',
+                        'route_point_deltas_rational': delta,
+                        'accounting_only_point_deltas_rational': records(), 'completed_route_atoms': [replay]})
+                self.assertTrue(manager.validate(data))
+
+    def test_17_unlogged_completion_wrong_delta_or_accounting_award_rejected(self):
+        for mode in ('completion', 'delta', 'accounting', 'anchor'):
+            with self.subTest(mode=mode):
+                data = copy.deepcopy(self.current)
+                if mode == 'completion':
+                    state = copy.deepcopy(nodes(data)['A01']['routes']['adjoint_overlap'])
+                    nodes(data)['A09']['routes']['adjoint_overlap'] = state
+                elif mode == 'delta':
+                    data['assessment_updates'][-1]['route_point_deltas_rational'] = records(2)
+                elif mode == 'accounting':
+                    data['assessment_updates'][-1]['accounting_only_point_deltas_rational'] = records(1)
+                else:
+                    data['scoring_revision']['accepted_revision_commit'] = MASS_COMMIT
+                self.assertTrue(manager.validate(data))
+
+    def test_18_coordination_rejects_previous_zero_replays_and_union_headline(self):
+        for mode in ('previous_zero', 'duplicate_atom', 'duplicate_commit', 'rational', 'union', 'accounting'):
+            with self.subTest(mode=mode):
+                assessment = copy.deepcopy(manager.assess(self.current))
+                if mode == 'previous_zero':
+                    assessment['scoring_revision']['previous_route_scores_rational']['adjoint_overlap'] = manager.rational_record(0)
+                elif mode == 'duplicate_atom':
+                    assessment['assessment_updates'][0]['completed_route_atoms'].append('adjoint_overlap:C08')
+                elif mode == 'duplicate_commit':
+                    assessment['assessment_updates'].append(copy.deepcopy(assessment['assessment_updates'][0]))
+                elif mode == 'rational':
+                    assessment['route_scores_rational']['adjoint_overlap'] = manager.rational_record(12)
+                elif mode == 'accounting':
+                    assessment['assessment_updates'][0]['accounting_only_point_deltas_rational'] = records(1)
+                else:
+                    # A pooled total is wrong even if its decimal and rational agree.
+                    assessment['headline_score'] = sum(assessment['route_scores'].values())
+                    assessment['headline_score_rational'] = manager.rational_record(assessment['headline_score'])
+                with self.assertRaises(coordination.Invalid):
+                    coordination.validate(*coordination_fixture(assessment))
+
+    def test_19_binary_floats_and_nonterminating_credits_are_not_score_tokens(self):
+        for value in (40.48, True, Fraction(1, 3)):
+            with self.assertRaises((TypeError, ValueError)):
+                manager.exact_decimal(value)
+        with self.assertRaises(TypeError):
+            manager.exact_json({'score': 40.48})
+        self.assertEqual(manager.exact_decimal(Fraction(1012, 25)), '40.48')
+
+    def test_20_coordination_renders_four_routes_with_three_route_history(self):
+        project, assessment, task_document, raw = coordination_fixture(manager.assess(self.current))
+        coordination.validate(project, assessment, task_document, raw)
+        rendered = coordination.render(project, assessment, task_document)
+        title = next(route['title'] for route in project['routes'] if route['id'] == 'adjoint_overlap')
+        lines = rendered.splitlines()
+        original = next(line for line in lines if line.startswith('Original map '))
+        previous = next(line for line in lines if line.startswith('Previous map '))
+        self.assertNotIn(title, original.split('. ', 1)[0])
+        self.assertNotIn(title, previous.split('. ', 1)[0])
+        self.assertIn(title + ' 10', rendered)
+        self.assertIn('Previously unassessed', rendered)
+        row = next(line for line in lines if line.startswith('| ' + title + ' | '))
+        self.assertIn('| 11/100 |', row)
+        self.assertIn('adjoint_overlap:C08', rendered)
+        self.assertIn(MASS_COMMIT, rendered)
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)

@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-05",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-  "assessed_main_tree": "368c4f873d4ffcd530c72125c8c3dc4de2e1e482",
+  "assessed_main": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
+  "assessed_main_tree": "4d12b18d596b70f69347e5be2b76088189456dfb",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -19,7 +19,10 @@
     "1a653ce4d07aa0460e0c5a172e780ac75ce9a908",
     "5f5c8b306aa5002b75af3037df357497f5962d90",
     "7c62ba71c9e4894236129c370281db5d34cac63b",
-    "0c2c072c82f4277005d65c7e01bd26b176d83e1e"
+    "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+    "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+    "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
+    "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d"
   ],
   "assessment_updates": [
     {
@@ -9574,8 +9577,8 @@
       "path": "n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
       "commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
       "blob_sha": "c5f665f32e4f47686fbbd2cf44f560d81ef6f66a",
-      "availability": "open_pull_request",
-      "pull_request": 308,
+      "availability": "assessed_main",
+      "pull_request": null,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md"
     },
@@ -9674,8 +9677,8 @@
       "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md",
       "commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
       "blob_sha": "8a421d4c3b8f375453c4ff45342c33c6b5f071fd",
-      "availability": "open_pull_request",
-      "pull_request": 308,
+      "availability": "assessed_main",
+      "pull_request": null,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md"
     },
@@ -9684,10 +9687,20 @@
       "path": "n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md",
       "commit": "292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9",
       "blob_sha": "a537f32fc0bd3145983cbfcb47e525216ef83c24",
-      "availability": "open_pull_request",
-      "pull_request": 308,
+      "availability": "assessed_main",
+      "pull_request": null,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md"
+    },
+    {
+      "id": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+      "commit": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d",
+      "blob_sha": "55e751ae559c355d09fd2b42fb5b055b6801c855",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c83df59a3b7a40b92f8895980ce5a9465f3eb2d/n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md"
     }
   ],
   "milestones": [
@@ -27257,12 +27270,17 @@
     "atomic_gate_count": 86,
     "category_budgets_unchanged": true,
     "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-    "review_status": "pending",
+    "review_status": "accepted",
     "review_evidence": [
       {
         "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
         "sections": "Full independent 86-atom review",
         "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+      },
+      {
+        "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+        "sections": "Actual implementation and output preservation review",
+        "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
       }
     ],
     "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."
@@ -28116,7 +28134,7 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "assessed_main": "4beeaaf737f96da10d1a6c67f8d8e3aeb238318a",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0"
     }
