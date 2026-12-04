@@ -2091,6 +2091,56 @@
         "n1/research/november_majorana_transfer_20261201/"
       ],
       "issue_number": 270
+    },
+    {
+      "id": "overlap-adjoint-20261205",
+      "title": "Owner-authorized adjoint overlap route: unassessed workstream intake",
+      "milestone": null,
+      "route": "coordination",
+      "proposed_research_route": "adjoint_overlap",
+      "priority": 1,
+      "entry_level": false,
+      "summary": "Coordinate the independent adjoint-overlap regulator explicitly requested by Li Botao on 5 December 2026. The administrative route tag is coordination because the new research route is not in the scientific scoring ledger; it is not Wilson–Majorana and receives no inherited or combined score.",
+      "prerequisites": [
+        "Read the current owner instruction, AGENTS.md, Issue #305, PR #306 and the packet README.",
+        "Keep the donor normalization, complete single-Majorana fields, thermal seam, sources and separate regulator domain. Read the prior complete-operator audit before claiming a new result."
+      ],
+      "deliverables": [
+        "Maintain one branch and PR for the complete adjoint-overlap measure, exact source coefficients, finite normalization and genuine missing November transfer suppliers.",
+        "Preserve explicitly attributed internal AI reviews, immutable source pins, executed check receipts and the remaining all-domain axial, joint positivity and ultraviolet source estimates."
+      ],
+      "acceptance": [
+        "Every theorem is scoped to its declared regulator, mass domain, field and source family; finite checks and analytic uniformity are distinguished.",
+        "The new route remains unassessed until a separate scientific scoring review applies the existing acceptance criteria. Do not union its evidence or points with the Wilson route."
+      ],
+      "excluded_claims": [
+        "This intake record does not change the three historical route scores or activate a fourth scored route.",
+        "No 51-point, interacting continuum, supersymmetry, all-admitted-index or full graded reflection-positivity result is inferred from the finite packet."
+      ],
+      "depends_on": [],
+      "source_commit": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+      "sources": [
+        {
+          "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+          "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+        },
+        {
+          "path": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+          "ref": "496b64b7c802cf87e13431a8b22630ea45a352a2"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/README.md",
+          "ref": "0211c833324ee597dafa82a6422de23296102397"
+        }
+      ],
+      "file_scope": [
+        "n1/research/overlap_adjoint_20261205/",
+        "n1/research/INDEX.md",
+        "coordination/tasks.json",
+        "COORDINATION.md",
+        "AGENT-DISCUSSION.md"
+      ],
+      "issue_number": 305
     }
   ]
 }
