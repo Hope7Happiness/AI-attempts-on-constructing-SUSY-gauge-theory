@@ -11,7 +11,10 @@ the first published proof checkpoint was
 `0211c833324ee597dafa82a6422de23296102397`.
 The authoritative subsequent output SHA is the PR/Issue handoff.
 Keep the same workstream; do not disturb the Wilson–Majorana branch.
-The reviewed Wilson score is 40.48. This distinct regulator remains unassessed.
+The reviewed Wilson score is 40.48. The later independent review establishes
+the overlap baseline10 and a new C08 proof adds1. Canonical independent
+registration is handled in scoring PR #309; consult the generated assessment
+for its current publication state. No old-route points are inherited.
 
 The packet now has an actual single-Majorana source polynomial, positive
 massive Pfaffian, quantitative nonzero massless vacuum integral, all-order
@@ -19,6 +22,14 @@ marked locality, factorial-free massive source estimates, a spectral mass
 polynomial, and a complete microscopic density bound uniform in `0<=m<=1`.
 Their finite algebra and their analytic hypotheses have separate receipts.
 No source coefficients or topological components have been discarded.
+
+The continuation adds the complete C08 auxiliary-mass endpoint with one
+explicit mass trajectory for every fixed polynomially bounded source family.
+Do not repeat this same-cutoff theorem as critical-mass tuning or a continuum
+limit. It also constructs the spectral order-four mass flip and proves an
+actual admissible-flat-family discontinuity and a temporal locality-moment
+lower bound. This candidate does not solve local mass protection. Read
+`continuation_checkpoint.md` and the signed new reviews before resuming.
 
 ## First missing November supplier
 
@@ -77,4 +88,6 @@ Keep a distinct reviewer, precise full-field scope, exact source pins and
 the actual commands run. A new route assessment belongs in a separate scoring
 PR after complete existing criteria are satisfied. The present packet makes
 no claim of joint positivity, multiscale closure, a continuum theory,
-supersymmetry restoration or score 51. Merging it awards no construction points.
+supersymmetry restoration or score 51. Research merging alone awards no
+construction points; the separately reviewed C08 proof is scored through
+the canonical independent-route ledger update.
