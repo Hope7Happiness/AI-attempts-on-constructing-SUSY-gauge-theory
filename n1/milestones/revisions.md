@@ -435,3 +435,32 @@ in [map1.4](history/map_1_4_0/README.md), with a full hash manifest. Current
 manager output preserves historical map rendering. The prior map1.4 tests
 retain their expectations and now read that explicit frozen fixture; new
 map1.5 controls cover preservation, rational sums and anchor/replay rejection.
+# 2026-12-05: map 1.6.0 adds the independently assessed adjoint overlap route
+
+Owner: Li Botao. Scoring Issue #307; research Issue #305, PR #308 after merged
+PR #306. Implementation: GPT-6 Astra Pro root; distinct internal AI scope and
+implementation reviews are pinned in the ledger. The complete preceding
+milestone tree is preserved at `history/map_1_5_0/` with Git tree
+`6cc4d2261c529f61fc26ea8fb279b1975c920817`.
+
+All 75 original identifiers map to themselves. All 86 atomic criteria,
+weights, dependencies, old route records and 100-point budgets remain.
+The fourth route is `adjoint_overlap`, the complete measure defined in its
+research packet. It receives no inherited Wilson/native points.
+
+The independently reviewed old-evidence baseline is A01–A08 plus B01,
+exactly10. Route registration recognizes this baseline with zero new
+mathematical increment. The new, separately reviewed full-source C08 mass
+endpoint earns exactly1 under unchanged criteria, yielding overlap11.
+Native25/26 and Wilson1012/25=40.48 are preserved; headline40.48 is their
+maximum, not a union. Overlap was previously unassessed, not scored zero.
+The 51-point target remains unproved.
+
+The canonical manager and coordinator support the fourth route and its
+distinct registration anchor, preserve exact rational arithmetic and reject
+baseline or proof replay. Generated tables derive their columns from the
+route registry. Previous evidence-availability labels are carried forward
+without a new main-only audit of the older routes. The coordinator's actual
+assessment commit/blob pins are refreshed only after publication of the
+generated assessment bytes. See [map1.6 scope](overlap_route_1_6.md).
+
