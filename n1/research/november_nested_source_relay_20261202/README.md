@@ -117,3 +117,36 @@ bind the final proof, seven source hashes and exact finite replay. Run
 `python3 -I -B verify_cell_low_modes.py --json`. These results preserve all
 physical fields and normalization. Reviewed score stays `40.48`; C14/C17
 and the actual signed normalization remain open.
+
+
+## Reviewed continuation: an analytic reference and complete coarse-volume compensator
+
+[The analytic cell-heat construction](analytic_heat_lift_complete_sources.md)
+uses the same native Neumann operator to define an analytic positive
+reference, with exact subtraction in a finite Grassmann compensator.
+The real reference inverse is bounded by `64b^2` on
+`|m|<=min(1/2592,1/(32b^2))`. For every `2r` original source rows, the
+complete bound is the reference Pfaffian times `(64b^2)^r`, the exact
+row Gram volume, and `exp(28V_b)`, with `V_b=(N/b)^4`. On the common
+complex chart of radius `1/(65536b^2)`, the inverse and compensator
+prices are `128b^2` and `exp(64V_b)`. The original coarse Gaussian,
+scalar kernel factor, source contacts, saturation and all degrees remain.
+Unlike the preceding sharp projection, this identity is on the original
+fixed fine module and has no spectral rank jump.
+
+The next required estimate is still the complete **normalized original**
+carried density after the remaining gauge and Majorana integrations and
+vacuum subtraction, on the same tuned trajectory. A coarse-volume
+absolute envelope is not a bound on the original signed denominator;
+no cancellation or all-depth induction is inferred from it.
+
+Operator Li Botao; ChatGPT GPT-6 Astra Pro `/root/rg_research`, with the
+heat-lift strategy supplied by `/root`. [Distinct internal AI review](analytic_heat_lift_independent_review.md)
+and [root verification](analytic_heat_lift_verification.json) bind the
+final proof and exact replay, which includes singular saturation, a
+negative original vacuum and complex source coefficients. Run
+`python3 -I -B verify_analytic_heat_lift.py --json`; the imported
+`verify_cell_low_modes.py` and seven-source manifest remain in this
+directory. No unrestricted physical integral, Lean proof or new scientific
+credit is claimed. The reviewed Wilson score remains `40.48`, below
+the requested `51`; all existing acceptance criteria are unchanged.
