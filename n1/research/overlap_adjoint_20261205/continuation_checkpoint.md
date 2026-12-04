@@ -14,7 +14,7 @@ remain inputs. No original source coefficient or regulator factor is changed.
 | Checkpoint | Immutable commit | Accepted scope |
 |---|---|---|
 | Independent baseline review | `d712caa70bd46cc6ddf427afa395af3f0edb82f0` | Every unchanged atomic gate reviewed; A01–A08 and B01 give old-evidence baseline10 |
-| Complete C08 endpoint | `292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9` | A common explicit auxiliary-mass trajectory for all fixed physical source families; one genuine new point |
+| Complete C08 endpoint | `292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9` | A common explicit auxiliary-mass trajectory for all fixed polynomially bounded physical source families; one genuine new point |
 | Axial mass flip and locality obstruction | `22f16d577253dc94e30c1c42c0b5af88cdc17bc3` | Full-field algebra and actual admitted discontinuity/nonlocality; no additional point |
 
 These results were pushed as separate checkpoints before final integration.
@@ -62,7 +62,7 @@ the desired full physical fermion-parity extension.
 The actual flat family `U_4(theta)=cos(theta)+i sigma_3 sin(theta)` on the full
 thermal `2^4` lattice has all plaquettes one. At a cutoff crossing its two
 one-sided quarter-turn limits differ by norm2. On the free finite thermal
-lattice its first temporal locality moment is at least
+lattice with even first spatial extent its first temporal locality moment is at least
 `N_0 sqrt(2+sqrt(3))/(2 pi)`. Thus the original overlap operator remains local
 while this proposed symmetry map fails volume-uniform locality. The proof
 keeps that distinction and cites the published Majorana branch-cut discussion.

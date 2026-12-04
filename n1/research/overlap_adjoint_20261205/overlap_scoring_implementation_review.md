@@ -121,6 +121,18 @@ The author additionally corrected baseline source registration to use its
 frozen proof pins. This was necessary because current packet documentation
 can change without changing the already-reviewed historical source.
 
+The final publication check found a separate rendering defect: the
+coordinator validated the four-route assessment but its renderer still
+indexed three-route historical dictionaries with every current route.
+I reproduced `KeyError('adjoint_overlap')` with the actual assessment and
+an in-memory four-route registry. The author corrected the renderer to
+iterate each historical record's own route domain, display the declared
+accounting increment, and identify the previously unassessed route.
+The new twentieth regression test executes the actual coordinator renderer
+and checks its three-route historical and four-route current output. The
+earlier 19-test suite tested coordinator validation but did not exercise
+that rendering path; the final 20-test suite does.
+
 ## Commands actually run and rejected mutations
 
 ```sh
@@ -128,7 +140,7 @@ python3 -I -B n1/milestones/test_overlap_route_scoring.py
 python3 -I -B n1/milestones/manage.py check
 ```
 
-The independent suite ran **19 tests: all passed**, with no skipped tests.
+The final independent suite ran **20 tests: all passed**, with no skipped tests.
 The manager check returned valid, 75 milestones, 86 atomic gates, 100 total
 points, route totals 25/26/40.48/11 and assessment state `proposed`.
 
@@ -141,8 +153,9 @@ incorrect proof deltas, later accounting-only awards, pooled headlines and
 binary-float/nonterminating score tokens. These synthetic invalid records
 exist only in memory and assert no mathematics.
 
-The coordinator test uses a copied in-memory project registry with the
-fourth route and the exact generated assessment blob. The published
+The coordinator tests use a copied in-memory project registry with the
+fourth route and the exact generated assessment blob, including actual
+rendering of its historical and current scores. The published
 `coordination/project.json` and assessment snapshot are deliberately not
 claimed refreshed by this fixture. Their real publication pins can only
 be set after an actual scoring commit exists.

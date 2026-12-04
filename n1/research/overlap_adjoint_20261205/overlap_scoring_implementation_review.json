@@ -26,15 +26,15 @@
     },
     {
       "path": "coordination/manage.py",
-      "bytes": 46220,
-      "sha256": "54ecf6b5e8e0a6dc677783929c422def52e5a512740be254b60fc58f15351a57",
-      "git_blob_sha": "dfd6ce018c0c1270ad7d4cd26da99c5fa15f92de"
+      "bytes": 46935,
+      "sha256": "5950c5ef9eeeadd50abd2743659b69b738be41b50a5a8a2898a0add96ae9756e",
+      "git_blob_sha": "c3c1c716904ddf7f5b61778e86f66a41fc2bcf08"
     },
     {
       "path": "n1/milestones/test_overlap_route_scoring.py",
-      "bytes": 20602,
-      "sha256": "17c14a1ca3ba781b966eebf9d85e590c417a805e6b8fd3dd3fca6688bab660cf",
-      "git_blob_sha": "29ffc25392cfdf3ef57592ecce483b27a4e465b0"
+      "bytes": 21690,
+      "sha256": "c71783c3bd014191ceb7c189a48c7076b0d149770c68b8e0f2643ab15b1f2563",
+      "git_blob_sha": "cbcfd94cc0edc900b95976fd47c552566b68cb87"
     },
     {
       "path": "n1/milestones/ledger.json",
@@ -69,9 +69,9 @@
   ],
   "review_document": {
     "path": "n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
-    "bytes": 8451,
-    "sha256": "8296743eb484fbb53fae4492b142f1c5a8de8d53cc77628abe510b8602d2ed3a",
-    "git_blob_sha": "bc566e21e8c7ecc3c7064cc3b4be2c537f80a91e"
+    "bytes": 9288,
+    "sha256": "46606402ce0d5775a786fc9dfb738a11af00649ce5805adc31a97545f7a52a53",
+    "git_blob_sha": "55e751ae559c355d09fd2b42fb5b055b6801c855"
   },
   "published_evidence_retrieved_and_matched": [
     {
@@ -223,14 +223,15 @@
     "frozen_baseline_source_pins_read_from_frozen_review_not_live_files": true,
     "current_builder_reproduction_and_baseline_without_C08": true,
     "assessment_rendering_do_not_mutate_input_history": true,
-    "four_route_readme_and_catalog_rendering": true
+    "four_route_readme_and_catalog_rendering": true,
+    "coordinator_four_route_rendering_with_three_route_historical_domain": true
   },
   "validation": [
     {
       "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
       "exit_code": 0,
-      "tests_run": 19,
-      "tests_passed": 19,
+      "tests_run": 20,
+      "tests_passed": 20,
       "failures": 0,
       "errors": 0,
       "skipped": 0,
@@ -253,7 +254,8 @@
         "test_16_duplicate_commit_duplicate_atom_and_old_credit_replay_rejected",
         "test_17_unlogged_completion_wrong_delta_or_accounting_award_rejected",
         "test_18_coordination_rejects_previous_zero_replays_and_union_headline",
-        "test_19_binary_floats_and_nonterminating_credits_are_not_score_tokens"
+        "test_19_binary_floats_and_nonterminating_credits_are_not_score_tokens",
+        "test_20_coordination_renders_four_routes_with_three_route_history"
       ]
     },
     {
@@ -281,12 +283,13 @@
       }
     }
   ],
-  "coordinator_validation_scope": "Actual generated assessment plus adapted in-memory registry copy. The published registry and copied assessment pins are not claimed refreshed by this review.",
+  "coordinator_validation_scope": "Actual generated assessment plus adapted in-memory registry copy; both validate() and render() executed. The published registry and copied assessment pins are not claimed refreshed by this review.",
   "corrected_during_review": [
     "Coordinator previous-score key domain and its iteration now retain the original three routes.",
     "Frozen acceptance preservation includes credit_refinement_conjunction.",
     "Headline metadata no longer fixes the route count at three.",
-    "Baseline source registration uses exact Git blobs from the frozen review JSON; later live README changes cannot overwrite historical proof pins."
+    "Baseline source registration uses exact Git blobs from the frozen review JSON; later live README changes cannot overwrite historical proof pins.",
+    "Final publication review reproduced coordinator render() KeyError for adjoint_overlap after successful validation. Historical score rendering now filters each record's own keys, accounting uses the declared accounting-only increment, and a twentieth regression exercises actual rendering and previously-unassessed labeling."
   ],
   "publication_transition_accepted": [
     "Publish this review at an actual immutable commit, bind that real source and mark registration accepted.",
@@ -299,5 +302,6 @@
     "No new mathematical points from implementation or tests.",
     "No target51, interacting critical tuning, joint positivity, continuum, renormalized SUSY or supercharge completion.",
     "No replay of all historical scientific test suites or a formal proof build."
-  ]
+  ],
+  "review_continuation": "The initial19-test implementation review is superseded for final coordinator rendering by this20-test review; candidate scientific ledger and assessment hashes remain identical."
 }
