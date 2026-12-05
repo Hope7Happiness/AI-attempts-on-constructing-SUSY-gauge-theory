@@ -632,8 +632,24 @@ class OverlapNineGateIncrement(unittest.TestCase):
 
     def test_32_live_accounting_is_exact_baseline_or_the_reviewed_increment(self):
         live = read(HERE / 'ledger.json')
-        if git_blob(incremental.encoded(live)) == incremental.INPUT_BLOB:
+        live_blob = git_blob(incremental.encoded(live))
+        if live_blob == incremental.INPUT_BLOB:
             self.assertEqual(live, self.baseline)
+        elif live_blob == '330a3051a6d91a83b73a7d6bf4409ad7e7a3352c':
+            # Exact separately audited successor, not an exception for arbitrary later ledgers.
+            first_block = module('overlap_first_block', HERE / 'apply_overlap_first_block_update.py')
+            packet_path = HERE / 'reviews/overlap_first_block_20261205/exact_first_overlap_block.json'
+            self.assertEqual(hashlib.sha256(packet_path.read_bytes()).hexdigest(), first_block.PACKET_DIGEST)
+            packet = read(packet_path)
+            self.assertEqual(set(packet['gates']), {'C01', 'C02', 'C03', 'C04', 'C09', 'E03'})
+            updates = manager.post_revision_updates(live)
+            self.assertEqual([x['commit'] for x in updates[-3:]], [x['commit'] for x in packet['updates']])
+            self.assertEqual([x['route_point_deltas_rational'] for x in updates[-3:]],
+                             [records(3), records(2), records(1)])
+            self.assertTrue(all(x['accounting_only_point_deltas_rational'] == records() for x in updates[-3:]))
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 26))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 20))))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
