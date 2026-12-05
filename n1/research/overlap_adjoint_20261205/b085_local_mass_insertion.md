@@ -10,10 +10,10 @@ Date: 5 December 2026 (Asia/Shanghai).
 
 This note identifies the local microscopic insertion conjugate to the original
 overlap soft-mass parameter, derives its exact image under the existing
-Gaussian blocking identity, and gives the complete gauge-integrated source
-polynomial derivative. It does not change the donor normalization, the
-Majorana field, the positive Berezin exponent, the physical Ward prescription,
-or the source family.
+physical Gaussian blocking kernel, and gives the complete gauge-integrated
+source-polynomial derivative. It does not change the donor normalization,
+the Majorana field, the positive Berezin exponent, the physical Ward
+prescription, or the source family.
 
 The insertion is not the bare onsite bilinear. In the donor half-normalized
 overlap convention it is the bilinear with kernel C(1-D):
@@ -28,12 +28,13 @@ overlap convention it is the bilinear with kernel C(1-D):
 The sum over y is essential. D is exponentially local, not ultralocal.
 Equation (1) is the exact derivative of the microscopic exponent. The
 blocked derivative contains both the fine Pfaffian derivative and the
-coarse Schur-kernel derivative. After the gauge integral, the logarithm of
-the complete source polynomial contains every induced even-fermion degree.
+coarse Schur-kernel derivative. After the gauge integral, the full
+source-polynomial derivative retains every induced even-fermion degree.
 
 The result closes the finite-regulator operator-identification calculation.
 It does **not** close B08.5: uniform locality of the actual changing-resolution
-blocked inverse, all-degree connected source bounds, and the uniform
+blocked inverse, nonvanishing of the coarse density body where a logarithmic
+effective action is used, all-degree connected source bounds, and uniform
 transversality of the physical Ward mass coordinate on the interacting
 critical trajectory remain open.
 
@@ -122,41 +123,69 @@ The ordered source convention and all coincident Berezin contacts are
 unchanged. Equation (5) is not permission to discard the explicit
 mass-derivative of a current, source row, Ward defect, or reference factor.
 
-## 2. Exact blocked insertion
+## 2. Exact blocked insertion for the actual physical kernel
 
-Use the existing physical Gaussian-block notation Q, s, L_m, G_m and D'_m:
+Use the physical Q and chi of uv20_exact_blocking.md. The normalized
+kernel is
 
 \[
-L_m=D_m+sQ^\dagger Q,\qquad
-G_m=L_m^{-1},\qquad
-D'_m=1-sQG_mQ^\dagger.
+K(\chi,\lambda;U)=3^{-6V_c}
+\exp\left[
+ \frac32\left(\chi-\frac{Q\lambda}{\sqrt3}\right)^T
+ C\left(\chi-\frac{Q\lambda}{\sqrt3}\right)
+\right].
 \tag{6}
 \]
 
-For invertible L_m the exact finite Gaussian integration gives the
-coarse source density at fixed gauge field U:
+Its normalization, \(QQ^\dagger=1\), and \(QC^{-1}Q^T=C^{-1}\)
+are those already proved in uv20_exact_blocking.md. Expanding its exponent
+gives, term by term,
+
+\[
+\begin{aligned}
+&\frac32\left(\chi-\frac{Q\lambda}{\sqrt3}\right)^T
+ C\left(\chi-\frac{Q\lambda}{\sqrt3}\right)\\
+&\qquad=\frac32\chi^TC\chi
+ -\sqrt3\,\chi^TCQ\lambda
+ +\frac12\lambda^TQ^TCQ\lambda.
+\end{aligned}
+\tag{7}
+\]
+
+Thus the fine quadratic operator in the fiber integral is
+
+\[
+CL_m,\qquad L_m=D_m+Q^\dagger Q.
+\tag{8}
+\]
+
+For invertible L_m put \(G_m=L_m^{-1}\) and
+
+\[
+D'_m=1-QG_mQ^\dagger,\qquad C'=3C.
+\tag{9}
+\]
+
+Completing the finite Grassmann square gives the exact fixed-U density
 
 \[
 \rho_c^U(\chi;m)
 =\operatorname{Pf}(CL_m)
  \exp\left(\frac12\chi^TC'D'_m\chi\right).
-\tag{7}
+\tag{10}
 \]
 
-Here C' is the charge matrix at the retained resolution, with the
-normalization fixed by the same blocking identity. Formula (7) is an
-identity of finite Grassmann polynomials, not a Gaussian approximation
-to the gauge-integrated theory.
+This is the Schur form of the actual physical kernel (6): its factor 3
+is fixed by the original Gaussian kernel and is not a new normalization.
 
 The inverse derivative is
 
 \[
 \begin{aligned}
-\partial_mG_m
-&=-G_m(\partial_mL_m)G_m\\
-&=-G_m(1-D)G_m.
+\partial_mL_m&=1-D,\\
+\partial_mG_m&=-G_m(1-D)G_m.
 \end{aligned}
-\tag{8}
+\tag{11}
 \]
 
 Consequently,
@@ -164,10 +193,10 @@ Consequently,
 \[
 \begin{aligned}
 \partial_mD'_m
-&=-sQ(\partial_mG_m)Q^\dagger\\
-&=sQG_m(1-D)G_mQ^\dagger.
+&=-Q(\partial_mG_m)Q^\dagger\\
+&=QG_m(1-D)G_mQ^\dagger.
 \end{aligned}
-\tag{9}
+\tag{12}
 \]
 
 For invertible L_m, the Pfaffian derivative is
@@ -180,10 +209,10 @@ For invertible L_m, the Pfaffian derivative is
 &=\frac12\operatorname{Pf}(CL_m)
  \operatorname{Tr}[G_m(1-D)].
 \end{aligned}
-\tag{10}
+\tag{13}
 \]
 
-Combining (7), (9), and (10) gives the exact fixed-U blocked insertion:
+Combining (10), (12), and (13) gives the exact fixed-U blocked insertion:
 
 \[
 \begin{aligned}
@@ -191,10 +220,10 @@ Combining (7), (9), and (10) gives the exact fixed-U blocked insertion:
 ={}&\rho_c^U(\chi;m)\Bigg\{
  \frac12\operatorname{Tr}[G_m(1-D)]\\
 &\qquad+\frac12\chi^TC'
- sQG_m(1-D)G_mQ^\dagger\chi
+ QG_m(1-D)G_mQ^\dagger\chi
  \Bigg\}.
 \end{aligned}
-\tag{11}
+\tag{14}
 \]
 
 Both terms are mandatory.
@@ -207,21 +236,21 @@ Both terms are mandatory.
 
 ### Singular L_0 and physical zero modes
 
-Equation (11) is first derived for m>0 (or whenever L_m is invertible).
+Equation (14) is first derived for m>0 (or whenever L_m is invertible).
 If L_0 is singular, do not define the massless insertion by dividing by
 the massless Pfaffian or by substituting a nonexistent inverse G_0.
-Instead differentiate the undivided polynomial in (7) at m>0 and take
+Instead differentiate the undivided polynomial in (10) at m>0 and take
 m down to zero only after multiplication by the Pfaffian.
 
 This order is essential. On N_0=ker D intersect ker Q, L_m has eigenvalue
-m, so the trace in (11) can contain a term proportional to 1/m. The
+m, so the trace in (14) can contain a term proportional to 1/m. The
 Pfaffian in front carries the corresponding zero-mode power. Their product
 has a finite polynomial limit, including the source-saturated coefficients.
 The same procedure retains all physical zero modes in the original
 Berezin integral. No vacuum-null field or saturated source sector is
 discarded.
 
-## 3. Gauge integration generates the complete higher-fermion insertion
+## 3. Gauge integration and all induced source degrees
 
 Keep the original positive gauge factor and integrate the full fixed-U
 polynomial:
@@ -229,14 +258,22 @@ polynomial:
 \[
 \rho_c(\chi;m)=
 \int dU\,\prod_pW_\beta(U_p)\,\rho_c^U(\chi;m).
-\tag{12}
+\tag{15}
 \]
 
-The scalar body of \(\rho_c(\chi;0)\) is the original massless partition
-function, which is strictly positive by measure_and_chiral.md. Therefore
-\(\rho_c(\chi;0)\) is invertible as an element of the finite Grassmann
-algebra. The complete effective insertion in the positive-density
-convention is
+Equation (15), and especially its undivided derivative, is defined without
+dividing by any fixed-U Pfaffian. It is an exact finite Grassmann polynomial
+and contains all source degrees. Integrating over chi with the normalized
+kernel recovers the original source polynomial and the original massless
+partition function. The scalar body of rho_c at chi=0 is instead the
+separate fiber integral of Pf(C L_0); it is **not** the original partition
+function. A logarithmic coarse effective action is defined only when this
+fiber-integrated scalar body is nonzero. A uniform lower bound for that
+body is not proved here.
+
+Whenever this scalar body is nonzero, rho_c is invertible in the finite
+Grassmann algebra, and the complete effective insertion in the
+positive-density convention is
 
 \[
 \left.\partial_m\log\rho_c(\chi;m)\right|_{m=0}
@@ -244,18 +281,19 @@ convention is
 \left.
 \frac{\partial_m\rho_c(\chi;m)}{\rho_c(\chi;m)}
 \right|_{m=0}.
-\tag{13}
+\tag{16}
 \]
 
-At singular fixed-U configurations, the numerator in (13) means the
-integral of the undivided polynomial derivative described after (11);
+At singular fixed-U configurations, the numerator in (16) means the
+integral of the undivided polynomial derivative described after (14);
 it is not a pointwise logarithmic derivative of a vanishing Pfaffian.
 
-Equation (13) is a finite Grassmann polynomial with all even source degrees.
-At fixed U, (11) has only a scalar and a quadratic term. The gauge integral
-is a sum of such Gaussian polynomials, and the logarithm of that sum
-contains connected products of arbitrarily many bilinears. These are the
-induced four-gluino, six-gluino, and higher insertions required by B08.5.
+Equation (16), when defined, is a finite Grassmann polynomial with all
+even source degrees. At fixed U, (14) has only a scalar and a quadratic
+term. The gauge integral is a sum of such Gaussian polynomials, and the
+logarithm of that sum contains connected products of arbitrarily many
+bilinears. These are the induced four-gluino, six-gluino, and higher
+insertions required by B08.5.
 
 A two-pair algebra check makes the first induced term explicit. Put
 x=chi_1 chi_2 and y=chi_3 chi_4, so x^2=y^2=0. If two gauge sectors
@@ -276,16 +314,16 @@ and direct Grassmann multiplication gives
 
 \[
 \log\rho_c=\log Z+Ax+By+(C-AB)xy.
-\tag{14}
+\tag{17}
 \]
 
 The coefficient C-AB is the connected covariance of the two quadratic
 coefficients under the Pfaffian-weighted gauge average. It is not zero
 in general. An exact rational two-sector check in
 check_b085_local_mass_insertion.py gives 108/28561 for one explicit
-admissible algebraic choice. This finite algebra example illustrates the
-mechanism; it is not asserted to be an estimate for the actual SU(2)
-gauge law. The all-degree identity is (13), not the two-pair example.
+algebraic choice. This finite algebra example illustrates the mechanism;
+it is not an estimate for the actual SU(2) gauge law. The all-degree
+identity is the undivided derivative of (15), not the two-pair example.
 
 ## 4. Original physical mass and its conversion factor
 
@@ -297,7 +335,7 @@ declared Ward mass is
 a=\frac{\ell}{N},\qquad
 m_{\rm phys}=\frac{\mathfrak m}{a}
              =\frac{N\mathfrak m}{\ell}.
-\tag{15}
+\tag{18}
 \]
 
 The zero-soft-mass condition is the original one:
@@ -312,7 +350,7 @@ On a regular differentiable family, at fixed physical output coupling
 =\partial_m\mathfrak m
 -\frac{\partial_m\beta_0}{\partial_\beta\beta_0}
  \partial_\beta\mathfrak m,
-\tag{16}
+\tag{19}
 \]
 
 where
@@ -323,7 +361,7 @@ where
 \qquad
 P=s_2\tau_1-s_1\tau_2,\qquad
 \delta=c_1\tau_2-c_2\tau_1.
-\tag{17}
+\tag{20}
 \]
 
 At m=0, P=0 and therefore
@@ -338,7 +376,7 @@ transverse, the derivative with respect to the physical mass is
 =
 \frac{a}{\left.\partial_m\mathfrak m\right|_{\beta_0}}
 \left.\partial_m\right|_{\beta_0}.
-\tag{18}
+\tag{21}
 \]
 
 Thus the integrated physical insertion is a times the original
@@ -352,10 +390,10 @@ renormalization is a^{-3} divided by the same response. This follows from
 =
 \sum_x a^4
  \frac{a^{-3}}{\left.\partial_m\mathfrak m\right|_{\beta_0}}f_x.
-\tag{19}
+\tag{22}
 \]
 
-If \(\beta_0\) changes along the bare-mass variation, (16) also requires
+If \(\beta_0\) changes along the bare-mass variation, (19) also requires
 the original gauge-action insertion
 \(\frac12\sum_p\operatorname{Tr}U_p\) with its coefficient
 \(-(\partial_m\beta_0)/(\partial_\beta\beta_0)\). It must not be silently
@@ -363,7 +401,7 @@ dropped. The explicit variations of current rows, Ward defects, reference
 factors, and their coincident contacts remain those in
 ward_mass_response.md.
 
-Equations (15)–(19) identify the exact normalization needed to compare the
+Equations (18)–(22) identify the exact normalization needed to compare the
 blocked local insertion with the declared physical zero-soft-mass
 condition. They do not by themselves prove a uniform nonzero lower bound
 for \(\left.\partial_m\mathfrak m\right|_{\beta_0}\) along the interacting
@@ -382,16 +420,16 @@ therefore leaves the complete massless gauge-integrated density invariant:
 
 \[
 \mathcal Z_{\pi/2}\rho_c(\chi;0)=\rho_c(\chi;0).
-\tag{20}
+\tag{23}
 \]
 
 This is an all-degree statement. It is stronger than checking only the
 same-chirality quadratic coefficient. It forbids an additive soft-mass
-term in the massless local output, while allowing the derivative (13) to
-transform as the mass-spurion insertion. The quadratic identity
+term in the massless local output, while allowing the derivative of the
+density to transform as the mass-spurion insertion. The quadratic identity
 massTest(m)=m checkZ(m) in the separate C15 transfer packet is consistent
-with (20), but by itself is not the all-degree conclusion; (13) and (20)
-are the complete source-polynomial statements.
+with (23), but by itself is not the all-degree conclusion; the undivided
+derivative of (15) and (23) are the complete source-polynomial statements.
 
 ## 6. What is proved, conditional, and still open
 
@@ -399,12 +437,12 @@ are the complete source-polynomial statements.
 
 1. The microscopic insertion is exactly the local overlap bilinear
    (1), with the original Majorana factor and positive-exponent sign.
-2. The complete fixed-U blocked derivative is (11), including the
-   fine Pfaffian term.
+2. The complete fixed-U blocked derivative is (14), for the actual
+   physical Gaussian kernel with s=1 and C'=3C.
 3. The undivided derivative extends through singular L_0 after
    multiplication by the Pfaffian; zero-mode saturation is retained.
-4. Gauge integration followed by the Grassmann logarithm gives the
-   all-degree insertion (13), including induced higher-fermion terms.
+4. Gauge integration gives the exact all-degree source-polynomial
+   derivative (15), including induced higher-fermion terms.
 5. The physical conversion is fixed by the existing Ward quotient and
    \(m_{\rm phys}=\mathfrak m/a\), not by a free-pole mass.
 
@@ -413,10 +451,11 @@ are the complete source-polynomial statements.
 If the actual physical blocking family has a volume- and scale-uniform
 accretivity bound for L_m, together with the stated locality bounds for
 Q and D, then the resolvent G_m is exponentially local by the
-Combes–Thomas argument. Equation (9) is then an exponentially local
-coarse mass kernel. To make (13) a local renormalized output, one also
-needs uniform spatial summability of the connected gauge cumulants of
-all source degrees.
+Combes–Thomas argument. Equation (12) is then an exponentially local
+coarse mass kernel. To make the logarithmic effective insertion (16) a
+local renormalized output, one also needs a nonzero scalar body and
+uniform spatial summability of the connected gauge cumulants of all
+source degrees.
 
 ### Remaining B08.5 obligations
 
@@ -427,14 +466,18 @@ all source degrees.
    repeated-history closure are explicitly open. It does not yet prove
    that the actual critical trajectory stays in the domain where the
    physical G_m and complete source family are uniformly local.
-2. **Uniform all-degree locality.** The full gauge-integrated logarithm
-   (13) contains connected coefficients at every even degree. A
-   finite-volume identity does not give the required uniform spatial
+2. **Uniform all-degree locality.** The full gauge-integrated density
+   derivative (15) contains connected coefficients at every even degree.
+   A finite-volume identity does not give the required uniform spatial
    summability or physical-scale bounds for these coefficients.
-3. **Physical transversality.** The Ward quotient fixes the conversion
-   factor in (18), but a uniform nonzero response
+3. **Physical transversality and normalization.** The Ward quotient fixes
+   the conversion factor in (21), but a uniform nonzero response
    \(\left.\partial_m\mathfrak m\right|_{\beta_0}\) on the same
    interacting trajectory has not been established here.
+4. **Coarse density body.** The scalar body of the coarse density is the
+   fiber integral of Pf(C L_0), not the original partition function.
+   A uniform nonzero lower bound for this body is required wherever the
+   logarithmic effective action is used.
 
 Accordingly this note identifies the correct local insertion and proves
 its exact finite blocked image. It does not claim B08.5 complete and
@@ -459,9 +502,9 @@ Run with:
 
     python3 -I -B n1/research/overlap_adjoint_20261205/check_b085_local_mass_insertion.py
 
-This replay checks finite matrix identities and a small Grassmann
-polynomial example. It does not prove the analytic locality, transversality,
-or trajectory statements above.
+This replay checks exact two-pair Schur/Pfaffian identities and a small
+Grassmann polynomial example. It does not prove the analytic locality,
+transversality, coarse-body lower bound, or trajectory statements above.
 
 Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro.
 No external human refereeing, Lean elaboration, or formal verification
