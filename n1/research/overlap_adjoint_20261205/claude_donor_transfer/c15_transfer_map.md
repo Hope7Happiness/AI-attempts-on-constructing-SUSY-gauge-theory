@@ -1,0 +1,85 @@
+# Donor single-step closure (C15 analogue) and its adjoint-overlap transfer map
+
+Issue #305, route `adjoint_overlap`, gate C15. Human operator: Li Botao. Extraction: Claude subagent (Anthropic); host spot-check of `YM/CF/Operator/Series.lean:72-75`, `YM/CF/Operator/Gap.lean:198-200`, `YM/CF/Tulip/Cloud.lean:24-27`, `YM/CF/Vp929/Stage/API.lean:122-126` against the donor blobs. Source audit only; no gate is claimed.
+
+Donor `yang-mills-group/OpenAI-chiral-20261115@986dd35e0c0c930b90b0cd5886fb066ff7126be0`. Tags: `[A]` `YM/CF/Vp929/Stage/API.lean`, `[I]` `…/Stage/Issue.lean`, `[Fa]` `…/Stage/Factory.lean`, `[Ma]` `…/Stage/Manufacture.lean`, `[Pl]` `…/Stage/Plant.lean`, `[In]` `…/Stage/Institute.lean`, `[Mt]` `…/Stage/Mantel.lean`, `[Bh]` `…/Stage/Branch.lean`, `[Sp]` `…/Stage/Spine.lean`, `[Re]` `…/Stage/Real.lean`, `[Th]` `…/Stage/Thatch.lean`, `[Lo]` `YM/CF/Scree/Locus.lean`, `[Br]` `YM/CF/Scree/Brief.lean`, `[Tu]` `YM/CF/Scree/Tune.lean`, `[Co]` `YM/CF/Vp929/Budget/Correction.lean`, `[Mk]` `YM/RG/Masks.lean`, `[Ac]` `YM/RG/Activities.lean`, `[Hi]` `YM/RG/History.lean`, `[Cr]` `YM/Shoot/Criteria.lean`, `[Rc]` `YM/Shoot/Reach.lean`, `[Gp]` `YM/CF/Operator/Gap.lean`, `[Se]` `YM/CF/Operator/Series.lean`, `[Ov]` `YM/CF/Lattice/Overlap.lean`, `[Cl]` `YM/CF/Tulip/Cloud.lean`, `[Me]` `YM/CF/Tulip/Metro.lean`, `[Vw]` `YM/CF/Tulip/View.lean`, `[Gd]` `YM/CF/Tulip/Guard.lean`, `[Pi]` `YM/CF/Pastry/Pie.lean`, `[Rp]` `YM/CF/Matter/Rep.lean`, `[Rf]` `YM/CF/Cubes/Refine.lean`, `[Bd]` `YM/CF/Paige/Bound.lean`, `[Pa]` `YM/CF/Vale/Palm.lean`, `[Pr]` `YM/SU5/FiniteGaugeData/LocalLimit/Transfer/Prices.lean`, `[Vo]` `YM/SU5/FiniteGaugeData/LocalLimit/Voyage.lean`.
+
+## 1. The step theorem
+
+\[
+\texttt{assemble}\,[\mathrm{Ma}:63\text{–}75]\Rightarrow\exists S,\ \texttt{Ready}\,\delta\,C\,S
+\xrightarrow{\texttt{Shop.worn}\,[\mathrm I:80\text{–}86]}\texttt{Certified}\,[\mathrm A:122\text{–}141]
+\xrightarrow{\texttt{supply}\Lambda\,[\mathrm{Pl}:56\text{–}71]}\texttt{Service}\,[\mathrm A:145\text{–}151]
+\xrightarrow{\texttt{appoint}\,[\mathrm{In}:51\text{–}57]}\texttt{Appointed}.
+\]
+
+Density (Fock-vector valued, \(\mathrm{Phys}\,n=\mathrm{Wave}(\mathrm{Single}\,n)\) [Lo:31,45]):
+
+\[
+\mathrm{den}_X(V)=e^{\,v-\sum\mathrm{inCh}_\beta(V)-\mathrm{pigment}_J(AV)}\;\mathrm{tank}(P_J(AV))\Big[e^{\sum_X\mathbf 1_{\rm ping}E_X(V)}\sum_{\text{disj. covers of flags}}\prod K_Y(V)\Big]\mathrm{relV}_J(AV)
+\quad[\mathrm{Lo}:9\text{–}14,35\text{–}45],
+\]
+
+\(Z_X=\int\langle\mathrm{mateK},\mathrm{den}_X\rangle\,d\,\mathrm{city}\) [Lo:48–50]; step \((\mathcal SX')(V)=\int dW\,|\mathrm{Forest}|^{-1}\sum_FT.\mathrm{density}_{\beta'}(W,V)\,\mathrm{scaleZ}_Q\,\mathrm{fire}(\ldots)(\mathrm{cartsL}\,\mathrm{den}_{X'}(W))\) [Lo:61–65], \(Z_X=Z_{X'}\) [Tu:12,21].
+
+Hypotheses with \(y=x+\mathrm{billX}\), \(\mathrm{billX}=\tfrac{11C_A}{24\pi^2}\log L\) [Pa:16], \(d(x)=g(x)\,\mathrm{temp}(x)\), \(\mathrm{temp}(x)=x^{-1/2}e^{(\log\log x)^2}\), \(\mathrm{radiusB}(x)=\lceil(\log x)^2\rceil\) [YM/Pressure/Seeds.lean:22,25]: `Location.Request` [A:91–106], `Capsule` [I:48–54] (eventually in \(x\) [I:60–63]), `Ready` [I:68–72].
+
+Conclusion `Certified` [A:122–141]:
+
+1. cost: \(0.53y\le\mathrm{Re}\,b\le1.75y\), \(|\mathrm{Im}\,b|\le3y(1+\log y)^{-30}\), input \(\mathrm{Charged}(3d(x))\Rightarrow\) output \(\mathrm{Charged}(d(x)/1000)\), \(|\Delta|\le\delta(x)\);
+2. analytic in \(b\);
+3. real: \(\mathrm{gaugeTest}_q=\mathrm{waveTest}_q=0\), \(\mathrm{den}_Z=\mathcal S(X)\) a.e., \(|\mathrm{Re\,off}-\mathrm{Re}\,v|\le C(x)|\Lambda_m|\);
+4. stars: \(\|\Delta\mathrm{arr}\|\le d(x)(a+c)/4\), \(|\Delta\Delta|\le100\delta(a+c)\).
+
+Closure: \(\hat x_i=x+i\,\mathrm{billX}\), \(\mathrm{Charged}(d(\hat x_{i+1})/1000)\Rightarrow\mathrm{Charged}(3d(\hat x_i))\) [Bh:78–81], \(\beta\in[\tfrac34,\tfrac32]\hat x_i\subset[0.53,1.75]\hat x_i\) [Sp:57–58], induction `costs` [Bh:85–91]. Pure-YM form: `Recipe.Issues.advances` [Cr:102–106].
+
+## 2. Fermions in the step
+
+Grassmann activities, not determinants: \(\mathrm{Cipher}=\mathrm{ribbon}(\mathrm{Single})\) [Br:17; Pi:11,20], weight \((1+\mathrm{endL})^2h^{|v|}\) [Br:27]; Berezin integral as a Fock matrix element through anticommuting \(\mathrm{drawT}_P(\pm,i)\) for a star projection \(P\) [Pi:21–31; Lo:44]; Pfaffian minors in Fock form [YM/CF/Fock/PfMinor.lean:30,52].
+
+| property | donor statement | cite |
+|---|---|---|
+| gap | \(\|[T_\mu,T_\nu]\|\le e\Rightarrow H^2\ge1-30e\) | [Gp:198–200] |
+| Safe | \(H^*=H,\ \|H\|\le16,\ H^2\ge\tfrac12\) | [Se:72–75] |
+| admissibility | \(256e\le1/60\) on the refined lattice \(\Rightarrow\) Safe | [Cl:24–25] |
+| complex slack | \(\exists r<1,e:\ \|\mathrm{slack}\,H(z)\|\le r\) on `Openc` | [Cl:26–27] |
+| sign series | \(\mathrm{pol}=\tfrac A{16}\sum c_k(1-A^2/256)^k\), \(P=\tfrac12(1+\mathrm{pol})\) | [Se:18–26] |
+| GW | \(\gamma_5D+D\gamma_5=2D\gamma_5D\); inverse-free \(DP_H=P^+P_H\) | [Ov:52–63] |
+| chiral phase | relV, changeM, `Phase.orbit` | [Lo:29,41; YM/CF/Phase/Global.lean:91–95] |
+
+Small/large field: flags [Mk:35–42], exact disjoint covers by forced activities \(K\) bounded by `Dark` [Br:69–75; Lo:14–15]; nothing discarded.
+
+## 3. Representation-specific entries
+
+SU(5) [Rp:18,35–39]; Slot \(=\mathrm{Fin}\,3\times(\Lambda^2F\oplus F)\) [Rp:19–24]; Guard in both representations [Rf:61–62]; \(H_W\) on the doubled lattice [Cl:20; Rf:13–23]; billX, billC [Pa:16–18]; \(g_{SU(5)}\) in dleaf; SpaceM/waveTest [A:39–48]; chiral phase objects; anomaly identity [YM/CF/Matter/Anomaly.lean:96–104].
+
+SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tfrac{4/3}{22/3}=\tfrac2{11}\); \(\|\mathrm{Ad}\,U-1\|\le2\|U-1\|\le\tfrac1{60}\) at the route's cap \(\tfrac1{120}\Rightarrow H^2\ge1-\tfrac{30}{60}=\tfrac12\) on the unrefined lattice, equality with Safe's margin.
+
+## 4. Transfer table
+
+| component | donor | status | statement needed for `adjoint_overlap` |
+|---|---|---|---|
+| one-step interface | [A:122–151]; [I:80] | b | four clauses with the Majorana correlation and a mass coordinate; explicit \(R_0,\delta,C\) |
+| closure | [Bh:78–91]; [Sp:57–58] | a | — |
+| exact blocking identity | [Mt:86–87]; [Lo:61–76] | b | \(\mathrm{den}_Z=\mathcal S\,\mathrm{den}_X\) a.e. with the Pfaffian Fock vector (route C05/C06 in Fock form) |
+| partition preservation | [Tu:12–21] | a | — |
+| gauge blocking kernel | YM/CF/Skye/Hark.lean:34–36 | b | SU(2) fundamental and adjoint |
+| Wilson gap, sign series, GW | [Gp]; [Se]; [Ov] | a | — |
+| admissibility ⇒ Safe, complex slack | [Cl:24–27]; [Rf:62] | b | unrefined adjoint at cap \(1/120\): Safe at equality on the real set; explicit \(r<1\) on a complex neighbourhood |
+| projector locality | [Me:10–20; Vw:27–28] | b | adjoint constants |
+| blocked-level projector | [Gd:35–36; Me:21] | b | \(CP^TC^{-1}=1-P\) |
+| Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b | self-dual CAR; \(\int e^{\lambda^TCD\lambda/2}F=\mathrm{Pf}(CD)\langle F\rangle\) as a Fock element |
+| activity norms, small/large field, thresholds | [Br]; [Mk]; [Seeds] | a | — |
+| symmetry laws, gauge covariance | [Br:58–75; Co:41–42] | b | Majorana \(C\)-action; \(\mathrm{Ad}\) |
+| bare weight \(w=f*f\) | [A:162–163] | b | \(\log w=-c_2|F|^2+R\), \(c_2\) into \(\beta\), \(R\) inside \(\mathrm{Charged}(d(y)/1000)\) for \(x\ge x_0\) |
+| coupling flow | [Pa:16–19; A:76,125] | b | \(C_A=2\), ratio \(2/11\), \(b_0=6\) |
+| operator extraction | [A:43–49; Fa:112–113] | b | one real scalar SpaceM |
+| mass / axial law | none | c | \(\mathrm{massTest}_q(Z)=0\); \(m_{\rm out}=Z_m(x)\,m_{\rm in}\) with no additive term |
+| Pfaffian sign / block factorization | replaces [Lo:29,41; Global:91–95; Bd:20–23] | c | \(\mathrm{Pf}=\mathrm{Pf}_{\rm fl}\,\mathrm{Pf}_{\rm coarse}\,e^{\mathrm{tr}}\) with fixed sign per component |
+| index mod 4 | none | c | \(\mathrm{ind}\,D_{\rm adj}\in4\mathbb Z\) on admitted backgrounds (needed for the \(\mathbb Z_4\) mass protection) |
+| sources | [Vo:148–154]; Transfer/Bridge.lean:144–153 | b | full vector density with Majorana source coefficients; \(\|\mathrm{den}/Z\|\le e^{v|\Lambda|}\), \(|Z|\ge e^{-w|\Lambda|}\) at \(m=0\) |
+| offset, level costs, Lipschitz, shooting, uniform constants | [A:135–141]; [Pr:63–117]; [Re:39–40]; [Ma:82–92] | a | constants re-derived |
+| initial representation | [A:156–163]; Retag/Arrival.lean:52 | b | bare \(W_\beta\otimes\mathrm{Pf}\) in the input class at the top level, holomorphic in the aperture |
+| lattice refinement | [Rf:13–23] | b | none (unrefined lattice) |
+
+Not decoded: definitions of `spiceM`, `Interest`, and the `Shop` fields `Cease`, `Mood`, `Coin`, `Technique`.
