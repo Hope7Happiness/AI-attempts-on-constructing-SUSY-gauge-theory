@@ -4618,3 +4618,11 @@ OpenAI Codex under Li Botao. Separate internal AI reviews by scope_review (smoot
 OpenAI Codex under Li Botao. The seed and its physical detection retain their PR #336 attribution.
 
 Codex thermal_scope independently checked the seed spectrum, translated collar, complementary Pfaffians, integration with the original denominator, and the rate on the rough four-mode sector. [Signed internal review](n1/research/overlap_adjoint_20261205/charge_four_relative_pressure_review.md).
+
+## All one-chirality saturation sectors at the original physical resolution (#305)
+
+At terminal period 32 the Weyl target has quaternionic dimension $3\cdot32^4$. Independent real color test rows can be realized by the unchanged hierarchical transport of a single smooth connection at each chosen charge. This proves eventual detection of all $4k$ kernel modes for every integer $1\le k\le1{,}572{,}864$ in either chirality, including the square endpoint. Each physical chiral coefficient then has the free vacuum bulk pressure up to $C_k V\beta^{-1/40}$ in the log. The four-mode pressure supplier is the concurrent merged #335. [Detection and integrated hierarchy](n1/research/overlap_adjoint_20261205/full_chiral_saturation.md).
+
+On this family the Wilson action $E=S_W/4$ bounds the absolute overlap index by $128E/\pi$ on the whole supported link space. Smooth fields detected by the canonical terminal source approach Wilson action $2\pi^2 k$ from within any fixed tolerance. At fixed cutoff the weak-coupling exponential suppression is the exact infimum of the action on the contributing open set. The ordered weak-coupling thermal inverse-square coefficient also has a quadratically bounded cutoff error and a directed MPFR enclosure. Unscaled saturation probabilities and the full uniform running-family normalization are open. [Activation energy](n1/research/overlap_adjoint_20261205/chiral_activation_energy.md) · [Thermal coefficient](n1/research/overlap_adjoint_20261205/thermal_angular_cubature.md).
+
+Li Botao, operator. OpenAI Codex, derivation and implementation. Distinct internal AI reviews are in the packet. The sharp resolvent estimate was contributed by the Ward calibration reviewer and checked by the transfer reviewer; the quadratic thermal rate was contributed by the transfer reviewer and checked by the scope reviewer.
