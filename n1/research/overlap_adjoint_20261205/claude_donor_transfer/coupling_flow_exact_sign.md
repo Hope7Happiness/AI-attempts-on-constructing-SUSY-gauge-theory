@@ -154,11 +154,11 @@ same at \(x+te_a\), \(\lambda^2g=\omega\big/\tfrac{\omega+\kappa}{\lambda^2}\), 
 \lambda^2t_2=(\lambda^2g)\cdot\frac{[\cdots]}{\omega^3\omega'(\omega+\omega')^2},\qquad \lambda^2t_3=\tfrac12(\lambda^2g)(\lambda^2g')\,\frac{\alpha^2/\lambda^2+(b^2/\lambda^2)/(\omega\omega')^2}{(\omega+\omega')^2};
 \]
 evenness from (a).
-(c) \(\varphi(\lambda x,\lambda t)=\lambda^{-2}[G_0-G_1](\lambda;x,t)\Rightarrow\Phi(\lambda x)=\lambda^{-4}\,\partial_t^2[G_0-G_1](\lambda;x,0)=\lambda^{-4}\big[\Phi^c(x)+\lambda^2\rho\big]\); \(\Phi^c=F\): Check C4 (numerical; no symbolic proof).
+(c) \(\varphi(\lambda x,\lambda t)=\lambda^{-2}[G_0-G_1](\lambda;x,t)\Rightarrow\Phi(\lambda x)=\lambda^{-4}\,\partial_t^2[G_0-G_1](\lambda;x,0)=\lambda^{-4}\big[\Phi^c(x)+\lambda^2\rho\big]\); \(\Phi^c=F\): [coupling_flow_certified_constants.md](coupling_flow_certified_constants.md) Theorem 1.2 (symbolic); Check C4.
 (d) On \(S^3\), \(u=x_0^2\), \(v=x_1^2\): \(|x|^4F=8v+16uv-16v^2\), extremes \(\tfrac92\) (\(v=\tfrac38,u=\tfrac58\)), \(-8\) (\(v=1\)); \(|\nabla F|^2=1024u^2v-1024uv^2+1024uv+2048v^3-1280v^2+256v\), increasing in \(u\), on \(u=1-v\): \(2304v-5376v^2+4096v^3\le1024\) (\(v=1\)); \(\langle v\rangle=\tfrac14\), \(\langle uv\rangle=\tfrac1{24}\), \(\langle v^2\rangle=\tfrac18\Rightarrow\langle|x|^4F\rangle=2+\tfrac23-2=\tfrac23\); \(\int_{a<|x|<b}F=2\pi^2\cdot\tfrac23\log\tfrac ba\).
 (e) \(|k|\le\lambda_0\): (c) and Cauchy estimates for \(\partial_t^4[G_0-G_1]\) on \(|t|\le\tfrac14\); \(|k|\ge\lambda_0\): continuity on a compact set (only singularity of \(\beta_a\) on \([-\pi,\pi]^4\) at \(0\)). ∎
 
-Sampled, not certified (C5–C6): \(E_1=\tfrac{7\pi^2}8=8.636\) at \(k=(\pi,0,0,0)\) (\(\Phi=\tfrac78\), \(F=0\)), \(E_2\approx184\), \(E_2'\approx114\).
+Certified ([coupling_flow_certified_constants.md](coupling_flow_certified_constants.md) §4–6): \(\tfrac{7\pi^2}8\le E_1\le8.63620\) (\(\Phi=\tfrac78\), \(F=0\) at \(k=(\pi,0,0,0)\)), \(438.92\le E_2\le1000\), \(290.49\le E_2'\le320\). The sampled \(E_2\approx184\), \(E_2'\approx114\) (C6) are below attained values.
 
 ## 4. Route `campU`, `pyrite`, `frosted`
 
@@ -173,7 +173,7 @@ on \([-\pi,\pi]^4\) the `MapH.scale` shape [Hp:11] with \(A=4\).
 \[
 |c_N-r\log N|\le F_{\rm free}:=\frac{7\bar\omega}{4\pi^2}Z(5)+0.83085\,E_1+4.4735\cdot10^{-4}E_2+6.4256\cdot10^{-3}E_2'+3.4747+0.4822+r\log8\pi
 \]
-\(=51.198+0.83085E_1+4.4735\cdot10^{-4}E_2+6.4256\cdot10^{-3}E_2'\) (\(59.19\) at the sampled \(E\)'s).
+\(=51.198+0.83085E_1+4.4735\cdot10^{-4}E_2+6.4256\cdot10^{-3}E_2'\) \(\le60.877\) at the certified \(E\)'s ([coupling_flow_certified_constants.md](coupling_flow_certified_constants.md) §7). The earlier figure \(59.19\) used the sampled \(E_2,E_2'\) and is not a bound.
 (d) \(c_\infty:=\lim_{N\to\infty}(c_N-r\log N)\) exists.
 (e) \(\big|\Pi^{\rm Maj,adj}_N(0;1)/(N^4p^2)-\tfrac8{12\pi^2}\log N\big|\le4F_{\rm free}\).
 Proof. (a) T1, Lemma 2.2:
@@ -263,10 +263,10 @@ Proof. (b) T1(8): the gauge transform commutes with a constant Cartan background
 | `chill_mag` [Cn:56–67] | \(\omega+\kappa\ge\tfrac12\hat k^2\ge\tfrac2{\pi^2}\|k\|^2\) | verbatim, explicit |
 | Tween `witness` [Rm:51–53] | pure gauge \(w(px_1)\), \(\sum\pi_1=0\) | verbatim (T1(8)) |
 | `sunS` [Lt:73], `SnowH` [Dr:8–11] | T2(d), \(r=1/6\pi^2\) per Dirac | verbatim |
-| `aureole` [Lt:51–72] via `rhub` | T2(c),(e): \(\|\Phi-F\|\le E_1\|k\|^{-2}\) | exact sign; finiteness proved, \(E_1\) sampled |
+| `aureole` [Lt:51–72] via `rhub` | T2(c),(e): \(\|\Phi-F\|\le E_1\|k\|^{-2}\) | exact sign; finiteness proved, \(E_1\le8.63620\) certified |
 | `pyrite` [Sh:20] | T3(b), exponent \(-2\) | redone |
 | `campU` [Cg:54] | T3(a), \(B=56\pi^2\bar\omega\) | redone, explicit |
-| `frosted` [Hp:12] (Even N, all antiperiodic, `More N`) | T3(c),(d): route BC, gauge = fermion lattice, \(N\ge32\) | redone; \(E\)'s sampled |
+| `frosted` [Hp:12] (Even N, all antiperiodic, `More N`) | T3(c),(d): route BC, gauge = fermion lattice, \(N\ge32\) | redone; \(E\)'s certified, \(F_{\rm free}\le60.877\) |
 | `sap`, `fossil`, `moisten`, `chillL`, `stormL`, `quake`, `levy` | closed forms + Taylor/Cauchy in \(q\) | not needed |
 | `Foot`/`infrared` [Ta:13–20; Pl:11–12], \(M>1\) | blocked \(D'_m\) levels | open |
 | `full` [Ee:41] | — | not addressed |
@@ -280,8 +280,8 @@ C2: matrix DK = brute to \(10^{-9}\) (\(N=4,8\)); \(|\sum\pi_1|/(N^4p^2)\approx1
 C3 (route BC): \(N=8,16,32,64,128,256\): \(c_N=-0.0034132396,\ 0.0073500249,\ 0.0187643036,\ 0.0303935066,\ 0.0420816152,\ 0.0537831132\); \(c_N-r\log N=-0.0397611,-0.0398370,-0.0398540,-0.0398575\) (\(N\ge32\)). All antiperiodic \(N=8,\dots,128\): \(-0.0057524129,\ 0.0021215726,\ 0.0128723113,\ 0.0243572038,\ 0.0360105418\) (= [coupling_flow_and_extraction.md](coupling_flow_and_extraction.md) 58–64). Richardson slopes per \(\log2\): 0.0168907 (32,64,128), 0.0168881 (64,128,256); \(r=0.0168869\); increment ratios 4.47, 4.74; \(c_\infty=-0.0398587\).
 C4 (40 digits): \((\lambda^4\Phi(\lambda x)-F(x))/\lambda^2\) constant to 5 digits for \(\lambda=10^{-2},10^{-3},10^{-4}\) (0.15003, −1.2799, 0.92595, −1.09025 in four directions).
 C5 (Cauchy radius \(\le0.05\)): \(\sup|k|^2|\Phi-F|=8.6359=7\pi^2/8\) at \((\pi,0,0,0)\) (\(\Phi=0.875\)); 1.71 on \(|k|<0.1\); 5.36 at \((0,\pi,0,0)\), 3.70 at \((0,0,\pi,0)\).
-C6: \(E_2\approx183.9\), \(E_2'\approx113.5\) (an earlier run with radius \(|k|/4\) hit branch points of \(\omega'\) near \(|\mathrm{Im}\,q|\approx0.7\); discarded).
+C6: \(E_2\approx183.9\), \(E_2'\approx113.5\) (an earlier run with radius \(|k|/4\) hit branch points of \(\omega'\) near \(|\mathrm{Im}\,q|\approx0.7\); discarded). Underestimates: attained \(|k|^6\partial_q^4\varphi=-438.92\), \(\partial_q^4\varphi=-290.49\) ([coupling_flow_certified_constants.md](coupling_flow_certified_constants.md) §5–6).
 C7: \(\max|t_2|/g=0.564\le3\), \(\max t_3/(g+g')=0.478\le2\) (\(4\cdot10^4\) points × 40 \((a,q)\)).
 C8: \(|\nabla F|\) grid max 32.0 (from the polynomial \(|\nabla F|^2\) of T2(d)); \(|x|^4F\in[-8,4.5]\); \(\langle|x|^4F\rangle=2/3\).
 C9: \(Z(4)=155.3585\), \(Z(5)=244.2095\) (2998 points), \(Z(6)=353.7741\).
-These finite checks do not replace certification of \(E_1,E_2,E_2'\) or a proof of \(\Phi^c=F\).
+Certification of \(E_1,E_2,E_2'\) and the symbolic proof of \(\Phi^c=F\): [coupling_flow_certified_constants.md](coupling_flow_certified_constants.md).

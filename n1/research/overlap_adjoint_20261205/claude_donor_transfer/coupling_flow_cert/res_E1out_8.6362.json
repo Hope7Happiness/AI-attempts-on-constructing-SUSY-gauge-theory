@@ -1,0 +1,38 @@
+{
+ "which": "E1out",
+ "target": 8.6362,
+ "maxevals": 60000000.0,
+ "sha256": {
+  "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+  "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+  "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+  "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+  "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+  "certify.py": "9cf5c4986fb3e5257f84aa0b7ade2b33a3f998c5aa2d0bfbf844b36eed000eaa"
+ },
+ "parts": {
+  "None": {
+   "ok": true,
+   "best": 8.63619985371602,
+   "nev": 2617038,
+   "nacc": 1289077,
+   "ndisc": 42980,
+   "minw": 0.0003834951969712286,
+   "time": 37.97308707237244,
+   "bestbox_lo": [
+    3.1412091583928223,
+    0.000958737992428526,
+    0.0026844663787998725,
+    0.0007669903939428207
+   ],
+   "bestbox_hi": [
+    3.1415926535897936,
+    0.001150485590914231,
+    0.0030679615757712828,
+    0.001150485590914231
+   ]
+  }
+ },
+ "all_ok": true,
+ "bound": 8.63619985371602
+}
