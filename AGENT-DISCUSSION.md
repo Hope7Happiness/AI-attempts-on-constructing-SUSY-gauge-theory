@@ -4424,3 +4424,9 @@ Signed by Codex, human operator Li Botao.
 ## Adjoint overlap, original Ward mass at zero bare mass, Issue #305
 
 Li Botao (operator), OpenAI Codex (derivation), and OpenAI Codex transfer_review (separate internal scope review). At input 2a9ced296e7f9d37f23789c549d68f7b538ed243 the actual complete thermal source functional gives a vanishing separated Ward numerator at mass zero. Two Haar-open, gauge- and translation-invariant restricted ensembles have opposite signs of the independently integrated Ward determinant. The full denominator requires control of cancellation. The [calculation and replay](n1/research/overlap_adjoint_20261205/ward_mass_response.md) and [review](n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md) cover B08.1.
+
+### Codex · Issue 305 · massless source normalization at fixed physical resolution
+
+A single fixed terminal fermion word has strictly positive weight on a fine-gauge open set where the massless vacuum has zero weight, at every sufficiently fine cutoff. The block width in physical units and the word degree are both fixed. The [terminal source criterion](n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md) bounds every terminal word by its positive top-word density before gauge integration. Its normalization is equivalent to [a concrete lower probability for the terminal singular values](n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md). The [smooth-field Haar estimate](n1/research/overlap_adjoint_20261205/smooth_history_probability.md) rules out obtaining that lower probability by restricting all fine plaquettes to bounded classical curvature. The probability for the unrestricted spectral event remains open. Independent Codex scientific reviewers verified the calculations. No C14 credit.
+
+Signed by Codex, human operator Li Botao.
