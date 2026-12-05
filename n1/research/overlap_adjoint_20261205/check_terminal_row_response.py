@@ -2,6 +2,7 @@
 
 from fractions import Fraction
 from itertools import product
+from math import prod
 from pathlib import Path
 from runpy import run_path
 
@@ -58,6 +59,91 @@ def quartet_identity():
     assert cross == -Fraction(41472, 528125)
     assert vacuum * (first_amplitude + second_amplitude)**2 == Fraction(36864, 2640625)
     print("Exact rational quartet self terms and their signed interference passed")
+
+
+def sector_mass_fixture():
+    # Each entry is (charge, quartet spectrum, Haar-test weight, projection
+    # volume). A zero quartet in excess of |charge| is an accidental kernel.
+    third = Fraction(1, 3)
+    fields = ((0, (third, third, 1), 2, 0), (0, (0, third, 1), 1, 0),
+              (1, (0, third, 1), 3, Fraction(1, 4)),
+              (1, (0, 0, third), 2, 0), (-1, (0, third, third), 1, third),
+              (2, (0, 0, third), 3, 0))
+    vacuum = sum(weight * prod(spectrum) for _, spectrum, weight, _ in fields)
+    for mass in (Fraction(1, 8), Fraction(1, 32), Fraction(1, 256)):
+        total = 0
+        for charge_sector in (-1, 0, 1, 2):
+            sector = leading = projected = projected_leading = 0
+            for charge, spectrum, weight, volume in fields:
+                if charge != charge_sector:
+                    continue
+                remaining = spectrum[abs(charge):]
+                assert all(value == 0 for value in spectrum[:abs(charge)])
+                reduced = prod(value + (1-value)*mass**2 for value in remaining)
+                full = prod(value + (1-value)*mass**2 for value in spectrum)
+                assert full == mass**(2*abs(charge)) * reduced
+                sector += weight * full
+                leading += weight * prod(remaining)
+                projected += weight * reduced * volume
+                projected_leading += weight * prod(remaining) * volume
+            assert leading > 0
+            assert 0 <= sector/mass**(2*abs(charge_sector)) - leading <= 36*mass**2
+            assert 0 <= (projected - projected_leading)/vacuum <= 36*mass**2/vacuum
+            total += sector
+        assert 0 <= total/vacuum - 1 <= 36*mass**2/vacuum
+    print("Four exact charge-sector comparisons at three masses, including accidental zeros, passed")
+
+
+def massive_quadratic_fixture(fixture):
+    # Rank twelve gives a centered polynomial of degree at most six, so
+    # eight Fourier phases recover its quadratic coefficient exactly in
+    # exact arithmetic. Include a field with an eight-dimensional kernel.
+    for kind in ("curved_rational", "flat_holonomy_with_zero_modes"):
+        matrices = fixture["matrices"](fixture["links"](kind))
+        d, charge = matrices["overlap"], matrices["C"]
+        fine = np.eye(len(d))
+        rows = fine[:12]
+        measured = []
+        coefficients_by_mass = []
+        for mass in (-0.2, 0.2):
+            dm = mass*fine + (1-mass)*d
+            a = rows @ (fine-d) @ np.linalg.solve(dm, rows.T)
+            hermitian = (a + a.conj().T)/2
+            skew = (a - a.conj().T)/2
+            h = np.linalg.eigvalsh(hermitian)
+            if mass > 0:
+                assert min(h) >= -1e-12
+            assert max(abs(h[::2] - h[1::2])) < 1e-11
+            value = np.linalg.norm(skew)**2/4 + (h.sum()**2 - 2*(h @ h))/8
+            measured.append(value)
+            vacuum = fixture["pfaffian"](charge @ dm)
+            samples = []
+            for j in range(8):
+                phase = np.exp(2j*np.pi*j/8)
+                strength = phase/3
+                shifted = dm + strength/(1-strength)*(rows.T @ rows)
+                centered = (1-strength)**6 * fixture["pfaffian"](charge @ shifted)/vacuum
+                samples.append(centered)
+            coefficients = np.fft.fft(samples)[:7]/8 * (3/(1-mass))**np.arange(7)
+            assert max(abs(coefficients.imag)) < 1e-9
+            coefficients = coefficients.real
+            coefficients_by_mass.append(coefficients)
+            assert abs(coefficients[2] - value) < 1e-9
+            if mass > 0:
+                assert min(coefficients) > -1e-9
+                for radius in (0.125, 0.9):
+                    responses = []
+                    for sign in (-1, 1):
+                        x = sign*radius/(1-mass)
+                        shifted = dm + x/(1-x)*(rows.T @ rows)
+                        responses.append((1-x)**6 * fixture["pfaffian"](charge @ shifted)/vacuum)
+                    average = sum(responses)/2
+                    even = sum(coefficients[j]*radius**j for j in (0, 2, 4, 6))
+                    assert even >= 1-1e-9 and abs(average-even) < 1e-8
+        assert abs(measured[0] - measured[1]) < 1e-10
+        assert max(abs(coefficients_by_mass[0] - (-1)**np.arange(7)*coefficients_by_mass[1])) < 1e-8
+    print("Four quadratic-observable checks and 28 mass-parity slots from 32 Pfaffian phases passed")
+    print("Four all-degree even projections recomputed from eight real signed Pfaffians passed")
 
 
 def thermal_plane(fixture):
@@ -187,4 +273,7 @@ def check_response(fixture):
 if __name__ == "__main__":
     check_carry_examples()
     quartet_identity()
-    check_response(run_path(str(Path(__file__).with_name("verify_overlap.py"))))
+    sector_mass_fixture()
+    fixture = run_path(str(Path(__file__).with_name("verify_overlap.py")))
+    massive_quadratic_fixture(fixture)
+    check_response(fixture)
