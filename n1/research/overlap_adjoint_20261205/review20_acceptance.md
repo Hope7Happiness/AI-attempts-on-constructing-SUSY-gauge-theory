@@ -1,7 +1,7 @@
-# Distinct review of the complete overlap temporal-source and blocking results
+# Distinct review of complete overlap temporal sources, blocking and Ward identities
 
 Reviewer: ChatGPT GPT-6 Astra Pro `/root/overlap_review20`.
-Authors: `/root/overlap_sources20` and `/root/overlap_uv20`.
+Authors: `/root/overlap_sources20`, `/root/overlap_uv20` and `/root`.
 Human operator: Li Botao (李博滔). Date: 5 December 2026, Asia/Shanghai.
 Task: Issue #305. Route: `adjoint_overlap`.
 Input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
@@ -14,15 +14,23 @@ receipts are in [review20_acceptance.json](review20_acceptance.json).
 
 ## Verdict and unchanged scope
 
-**Accept B04, B05, B06, C05, C06 and C10 in full on this route.** Each is an
-existing one-point gate. This supplies six additional points above the input
-score11, hence a reviewed checkpoint of17. No gate is split, reweighted or
-credited from another route. The existing C08 proof is not counted again.
-The Wilson and native routes receive no changes from this review.
+**Accept B04, B05, B06, C05, C06, C10, E02, E04 and E06 in full on this
+route.** Each is an existing one-point gate. This supplies nine additional
+points above the input score11, hence the reviewed score20. No gate is split,
+reweighted or credited from another route. The existing C08 proof is not
+counted again. The Wilson and native routes receive no changes from this
+review.
 
-E02, E04 and E06 receive **no credit in this six-gate snapshot**. Their
-unchanged proofs and successful independent replay are handled by the
-separate final combined review. No Ward point enters this checkpoint.
+The first six B/C gates have a separately published, byte-corrected
+score17 research checkpoint in commit
+[`8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a).
+That checkpoint's review Markdown SHA-256 is
+`45515487a7f3a6c5d592882a2089ad7d5811af17251f0e891dd30952db7ea856`, and
+its review JSON SHA-256 is
+`cb2e4f08cce94abc75907823297a7a0f939146a9722e99e8f31ddb20c5f82113`.
+The present combined review adds the three Ward gates after their complete
+analytic review and independent successful replay. The earlier publication
+binding error and its zero-credit correction are preserved below.
 
 The review compares each theorem to the original `acceptance` array in
 `n1/milestones/ledger.json`, not merely to its title or dependencies. Under
@@ -44,8 +52,14 @@ The following points explain precisely why no missing theorem is assumed:
 - C10 gives a norm and estimates for this actual complete map. Its extensive
   density cost is explicit; a normalized critical induction estimate is not
   asserted.
+- E04's specified covariant average is an exactly normalized same-resolution
+  source lift. Its gap is proved directly, not borrowed from the missing
+  dimension-reducing C01 estimate. E06 is the actual finite-regulator
+  change-of-variables identity with its full defect; no counterterm tuning,
+  continuum closure or restored supercharge is assumed.
 
 ## Publication binding correction, with no additional mathematics
+
 
 The earlier six-gate publication `61242d2e5dd580fce85cf9ba88379de67981b388`
 and combined review `e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36` exposed a
@@ -69,11 +83,13 @@ passed with exit0. Both receipts and this review now bind those exact bytes.
 The unchanged UV4408/62592 and Ward375/832 checks were not rerun merely for
 this display-label repair.
 
-This corrected six-gate snapshot supersedes the previous publication's
-source-byte binding for the same six conclusions. It supplies **no extra
+The corrected six-gate snapshot and this final nine-gate review supersede
+the previous publication's source-byte binding for the same conclusions. It supplies **no extra
 point** for the repair. The historical commits and their original review
 hashes remain recorded; the actual ledger is still based on its frozen
-score11 until the corrected scientific publications are scored.
+score11 until the corrected scientific publications are scored. The earlier
+six-gate and nine-gate publication attempts are not added again as score
+increments; the corrected sequence remains exactly6+3.
 
 ## Original regulator and signs retained
 
@@ -352,16 +368,189 @@ Zero scalar coefficients, singular physical propagators and the full rough
 coarse image are allowed throughout. This is not a small-polymer estimate,
 a critical trajectory theorem or an arbitrary-depth normalized source bound.
 
+## E02: complete two-fermion current divergence and its zero-mass endpoint
+
+Proof: [ward20_current_and_defect.md](ward20_current_and_defect.md),
+sections1–3.
+
+The current contains the entire four-component clover-curvature/gluino
+spinor. The proof expands the central product rule and the three-gamma
+identity, retaining the product defect, clover Bianchi defect and actual
+force defect. The full force differentiates the original Wilson factor and
+the smooth positive-type collar. Its globally defined insertion is the
+derivative of the weighted density; the logarithmic display is never used
+to divide by a zero collar.
+
+The literal overlap normalization gives the exact term
+
+\[
+ -\gamma^\nu E_\nu^a\lambda^a
+       +2\gamma(F^a)(D_m\lambda)^a,
+\]
+
+with force coefficient `-1` and Dirac coefficient2. The identity
+`K=2D_m-2m+[K-2(1-m)D]` leaves the mass and complete kinetic mismatch
+visible. Neither the coupling force nor the mismatch is replaced by a
+continuum expression. The smeared separated two-source formula retains
+every dynamical defect.
+
+I checked the positive-exponent Berezin equation and its ordered contacts:
+
+\[
+ \langle(D_m\lambda)_iO\rangle
+ =-\sum_j(C^{-1})_{ij}\langle\partial_jO\rangle.
+\]
+
+During review, the overlapping-support display initially placed the
+fluctuating curvature outside the normalized expectation. The author
+corrected it before acceptance. The final contact is exactly
+
+\[
+ -2\sum_{x,i,j}f(x)(C^{-1})_{ij}
+       \left\langle[\gamma(F(U))]_{x,i}\,\partial_jO\right\rangle.
+\]
+
+The curvature remains in the original gauge integral. The disjoint-support
+contact vanishes by the actual row support condition, not a background
+substitution.
+
+All source coefficients are complementary minors on the common compact
+collar. Their mass dependence is continuous, and the previously proved
+positive integrated `Z_0` permits the normalized endpoint by dominated
+convergence. Kernel strata are retained: an ordered two-source coefficient
+can survive only at an invertible background or by saturating a complete
+two-dimensional kernel. The latter has index `+2` or `-2` because each
+chiral zero space has even dimension. No occurrence or exclusion of that
+stratum is assumed. Kernels of dimension at least four require additional
+spectators; their complete higher-source coefficients remain. This proves
+the fixed-cutoff gate, not an index-mod-four or continuum theorem.
+
+## E04: full original-link derivative, scalar lift and every minor
+
+Proof: [ward20_source_derivative.md](ward20_source_derivative.md).
+
+The actual gauge-covariant average has weights `3/4,1/8,1/8` on a site and
+its two parallel-transported neighbors:
+
+\[
+ Q=\frac14[3+(T_1+T_1^\dagger)/2],
+ \qquad \frac12\le Q\le1.
+\]
+
+The complete auxiliary Gaussian is inserted only as an identity of integral
+one, with the original `Pf(C)=1`. Its same-resolution lift gives
+
+\[
+ L=D_m+Q^\dagger Q,\qquad
+ \operatorname{Re}L\ge(m+1/4)1,
+ \qquad G=L^{-1},\qquad \|G\|\le4.
+\]
+
+This is an actual proved scalar-lift gap. It is not a claim about the
+dimension-reducing fluctuation inverse or a projected physical measure.
+I expanded the plus-sign Grassmann square and checked its cross term,
+the sign of the conditional two-source contraction, and the full Pfaffian
+factor. The scalar `Pf(CL)` remains in every source formula, with its
+derivative. Physical zero modes are in bijection with the zeros of
+`D'=1-QGQ^dagger`; the auxiliary Gaussian does not remove them.
+
+The derivative formula explicitly contains all of the following:
+
+- the scalar derivative `Pf(CL) Tr(G XL)/2`;
+- both differentiated physical source rows and all original-link clover
+  derivatives;
+- `XQ`, `XQ^dagger`, `XL`, `XG` and the full nonlocal overlap response;
+- the zero-, two- and four-position complementary Pfaffian minors, in their
+  displayed order, including the terms that survive when a two-source
+  value is zero.
+
+These are the exact current and covariantly averaged curvature-source rows.
+The argument applies to arbitrary additional gauge-dependent rows and
+spectators, without a physical propagator inverse.
+
+I independently verified the complete actual thermal `2^4` diagnostic:
+with all192 original modes, `m=1/2` and the specified fixed external tensor
+rows, the two-source coefficient vanishes at the flat field but
+
+\[
+ X_{e,3}P_2(1)=\frac{i}{64}\operatorname{Pf}(CD_{1/2}(1))\ne0.
+\]
+
+The proof's full positive Pfaffian product has powers6,18,18,6 from all
+spatial and thermal momenta. The global toron derivative is `i Pf/4`, and
+translation covariance gives the factor1/16 for one original link. This is
+an actual coefficient diagnostic with external color frames, correctly
+distinguished from a nonzero gauge-averaged colored observable. The full
+minor derivative formula already covers the physical gauge-invariant
+current contractions.
+
+Finally, the supported Haar identity differentiates the test, the source
+coefficient, the Wilson exponential and the actual convolution collar in
+one globally smooth integral. No moving-domain distribution or collar log
+division is used. The common lifted gap and complementary minors give the
+mass-zero limit, including every physical kernel. This meets every E04
+clause as written; no ultraviolet subtraction or uniform current bound is
+credited.
+
+## E06: the full untwisted regulated source identity
+
+Proof: current/defect note sections4–6.
+
+The actual odd vector field has the full arbitrary four-component commuting
+spinor parameter, the two endpoint link average and
+
+\[
+ Q_\xi\lambda=+\frac2g\gamma(F)\xi .
+\]
+
+The plus sign follows from the fixed positive quadratic exponent, and the
+factor2 from the literal overlap kinetic symbol. All four spin components,
+all gauge coordinates and the thermal spin structure remain. The proof
+calculates the product Haar/Berezin divergence: the fermionic shift has no
+fermion derivative, while the endpoint link derivative vanishes by the
+repeated-index SU(2) structure constant. The original site frame is fixed,
+so the zero bundle-identification contribution is justified, and every
+gauge-dependent source transport is still varied.
+
+I checked the odd Leibniz rule and the ordering of the link tangent past a
+fermion. The action variation contains the complete nonlocal resolvent
+derivative of `D_m`, with the required negative cubic action term. The
+index-free supersymmetry change does not borrow the axial transformation.
+The full weighted collar force, mass term, overlap kinetic mismatch,
+point-split cubic term, central-product defect and Bianchi defect are all
+retained in `B`. Hence the exact normalized source identity is
+
+\[
+ -\sum_{x,\mu}(\partial_\mu^c\xi_x)^TC
+          \langle S_\mu(x)O\rangle
+ =g\langle Q_\xi O\rangle
+       -\sum_x\xi_x^TC\langle B(x)O\rangle.
+\]
+
+The proof expands `Q_xi O` for every ordered finite row word, differentiating
+all smearing rows, curvature loops and covariant averages, with the correct
+sign for an external odd source placed on the left. The compact supported
+Haar density is differentiated before extension by zero. Antiperiodic test
+parameters retain the thermal seam term, even if a parameter was written
+constant on a fundamental interval. The separately scaled `beta=0` endpoint
+contains no inverse coupling coefficient. These facts supply all action,
+measure, source, averaging, frame and domain terms requested by E06.
+
+The defect is not asserted to vanish. This exact finite identity neither
+constructs continuum supercharges nor proves their algebra or a tuned
+supersymmetric continuum limit.
+
 ## Independent replay and primary-source check
 
-I read both complete checkers before replaying them, then executed:
+I read all three complete checkers before replaying them, then executed:
 
 ```text
 python n1/research/overlap_adjoint_20261205/sources20_temporal_check.py --output n1/research/overlap_adjoint_20261205/review20_sources_replay.json
 python n1/research/overlap_adjoint_20261205/uv20_exact_blocking_check.py --output n1/research/overlap_adjoint_20261205/review20_uv_replay.json
+python n1/research/overlap_adjoint_20261205/ward20_check.py --output n1/research/overlap_adjoint_20261205/review20_ward_replay.json
 ```
 
-Both exit codes were0 on the frozen versions. The source replay passed31
+All three exit codes were0 on the frozen versions. The source replay passed31
 exact checks, including the actual192-coordinate interacting thermal Wilson
 and positive-action reflection identities, plus complete eight-variable
 contact/inverse/saturation controls. An initial Python/SymPy Boolean-index
@@ -377,6 +566,15 @@ intermediate odd-source contacts, conditional covariance and noncommuting
 ordered SU(2)-subgroup fibers. Its small matrices are labeled algebraic
 controls. The81-site geometry, continuous Haar theorem and all-volume norm
 are established in the analytic proof, not by extrapolating these controls.
+
+The Ward replay passed375 exact checks and832 exterior coefficient
+comparisons. It covers every donor Clifford product used in the current,
+the positive-exponent Berezin equation on all finite exterior monomials,
+complete singular/nonsingular plus-Schur source lifts and differentiated
+0/2/4-minor formulas, the odd linear/cubic ordering, and the full192-mode
+thermal coefficient diagnostic. The stated actual Haar/collar theorem,
+all-field current identity and all-source Ward identity were also reviewed
+analytically. The checker alone awards no scientific points.
 
 I separately fetched and read the complete pinned donor `Fock/Rows.lean`,
 `Fock/Semig.lean` and `Ave/Home.lean`. Their reported Git blob identities
