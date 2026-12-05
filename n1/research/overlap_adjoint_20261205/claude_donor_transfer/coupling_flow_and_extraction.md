@@ -36,7 +36,7 @@ SU(5): \(\tfrac{55}3\cdot\tfrac{12}{55}=4\), \(\tfrac{55}3-4=\tfrac{43}3\) [UV:2
 
 ## T2. SU(2), one adjoint Majorana
 
-\(-\log\mathrm{Pf}(CD_m)=-\tfrac12\log\det D_m\) = one Weyl fermion in the adjoint (Cartan check: weight \(\tfrac12(4+0+4)=4=\tfrac12T_d(\mathrm{adj})\cdot\ldots\), equivalently \(\log\mathrm{Pf}=\tfrac12\log\det D^{(0)}+\log\det D^{(2)}\)).
+\(-\log\mathrm{Pf}(CD_m)=-\tfrac12\log\det D_m\) = one Weyl fermion in the adjoint. Cartan check (\(U\in e^{\mathbb RX}\), charges \(e\in\{2,0,-2\}\)): \(\log\mathrm{Pf}=\tfrac12\log\det D^{(0)}+\log\det D^{(2)}\), weight \(\tfrac12\sum_ee^2=\tfrac12(4+0+4)=4=\tfrac12T_d(\mathrm{adj})\).
 \[
 C_{A,d}=8,\quad T_d(\mathrm{adj})=\mathrm{tr}\,\texttt{ting}^2_{\rm adj}=8,\qquad
 \texttt{spiceM}_{\rm adj}=\tfrac{2}{3\pi^2},\quad \texttt{slopeConstant}_{SU(2)}=\tfrac{11}{3\pi^2},\quad \mathrm{net}=\tfrac3{\pi^2}\ (\times\log L),
