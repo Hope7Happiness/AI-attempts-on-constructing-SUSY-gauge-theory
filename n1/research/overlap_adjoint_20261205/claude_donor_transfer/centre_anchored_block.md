@@ -161,7 +161,7 @@ uv20 corner tree [gr 16–30]: chords \((6,4,2,0)e\), \(\sqrt{56}=7.483\), \(D^\
 | ingredient | used at | uv20 \(Q\) | \(Q''\) |
 |---|---|---|---|
 | \(\int d\chi\,K=1\), (F2), \(Z_{j+1}=Z_j\) | uv 105–112; os 21, 29 | yes | yes (\(Q\)-independent) |
-| Haar fibres, solved crossing link, 320 free links per cell | uv 66–79; ra 266–270 | yes | yes (Thm 2) |
+| Haar fibres, solved crossing link, 320 free links per cell | uv 66–79; ra 266–270 | yes | yes (Thm 2); fibres factor by lines, not by cells (third link of \(\ell(X,\mu)\) based in \(\Lambda_{X+\hat\mu}\)): [centre_block_c05_c06_transfer.md](centre_block_c05_c06_transfer.md) (2.3) |
 | \(Q\) real, \(Q^\dagger=Q^T\) | uv 37–38; nm 96–99 | yes | yes |
 | \(QQ^\dagger=1\) | uv 39–41, 176–180; nm 104–110; pb 22 | yes (weight \(1/9\), one transport per site) | yes (polar, Thm 4) |
 | literal "row weight 1/9", "exactly one such path" | ra 261–264; uv 167–168 | yes | no: rows \(\frac19A_X^{-1/2}\bar T_x\), \(\frac1{81}\sum_xA_X^{-1/2}\bar T_x\bar T_x^TA_X^{-1/2}=1\) |
@@ -175,7 +175,7 @@ uv20 corner tree [gr 16–30]: chords \((6,4,2,0)e\), \(\sqrt{56}=7.483\), \(D^\
 | real structure (L2) | os 61 | yes | yes |
 | cell support, internal links only, independent of solved links | uv 37–38, 78 | yes | yes |
 | seam | uv 61–64 | yes | yes (Thm 8) |
-| (F4) polynomial in \(\mathrm{Ad}\,U\) | os 21 | yes | no: real-analytic |
+| (F4) polynomial in \(\mathrm{Ad}\,U\) | os 21 | yes | no: real-analytic; C05/C06 use only boundedness and continuity, from \(A_X\ge\frac19\) ([centre_block_c05_c06_transfer.md](centre_block_c05_c06_transfer.md) §4) |
 | translations (L4) | os 63 | yes | yes |
 | point group (L5) | os 64 | fails | exact for \(\mathfrak A\) (block), \(\mathcal P_{\rm th}\) (density) |
 | all-collar gap; kernel margin | gr 16–30 | \(>\frac1{156}\); \(>\frac15\) | \(>\frac1{116}\); \(>\frac14\) |
