@@ -53,7 +53,7 @@ Small/large field: flags [Mk:35–42], exact disjoint covers by forced activitie
 
 SU(5) [Rp:18,35–39]; Slot \(=\mathrm{Fin}\,3\times(\Lambda^2F\oplus F)\) [Rp:19–24]; Guard in both representations [Rf:61–62]; \(H_W\) on the doubled lattice [Cl:20; Rf:13–23]; billX, billC [Pa:16–18]; \(g_{SU(5)}\) in dleaf; SpaceM/waveTest [A:39–48]; chiral phase objects; anomaly identity [YM/CF/Matter/Anomaly.lean:96–104].
 
-SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tfrac{4/3}{22/3}=\tfrac2{11}\); \(\|\mathrm{Ad}\,U-1\|\le2\|U-1\|\le\tfrac1{60}\) at the route's cap \(\tfrac1{120}\Rightarrow H^2\ge1-\tfrac{30}{60}=\tfrac12\) on the unrefined lattice, equality with Safe's margin.
+SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tfrac{4/3}{22/3}=\tfrac2{11}\); \(\|1-\mathrm{Ad}\,U\|=g(\|1-U\|)\), \(g(a)=a\sqrt{4-a^2}<2a\), so at the route's cap \(\tfrac1{120}\): \(H^2\ge\tfrac12+\varepsilon_1\), \(\varepsilon_1=4.34\times10^{-6}\), a strict margin ([adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md), T1).
 
 ## 4. Transfer table
 
@@ -65,8 +65,8 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 | partition preservation | [Tu:12–21] | a | — |
 | gauge blocking kernel | YM/CF/Skye/Hark.lean:34–36 | b | SU(2) fundamental and adjoint |
 | Wilson gap, sign series, GW | [Gp]; [Se]; [Ov] | a | — |
-| admissibility ⇒ Safe, complex slack | [Cl:24–27]; [Rf:62] | b | unrefined adjoint at cap \(1/120\): Safe at equality on the real set; explicit \(r<1\) on a complex neighbourhood |
-| projector locality | [Me:10–20; Vw:27–28] | b | adjoint constants |
+| admissibility ⇒ Safe, complex slack | [Cl:24–27]; [Rf:62] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md): \(H^2\ge\tfrac12+\varepsilon_1\), \(\|H\|\le7\), \(r(\rho)<1\) for \(\rho<0.0089\); open: Safe for the blocked-level `art` |
+| projector locality | [Me:10–20; Vw:27–28] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md) T3: \(\|P(y,y')\|\le e^{-d/1023}\) real, \(15e^{-d/8322}\) on \(N_{1/128}\) |
 | blocked-level projector | [Gd:35–36; Me:21] | b | \(CP^TC^{-1}=1-P\) |
 | Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b | self-dual CAR; \(\int e^{\lambda^TCD\lambda/2}F=\mathrm{Pf}(CD)\langle F\rangle\) as a Fock element |
 | activity norms, small/large field, thresholds | [Br]; [Mk]; [Seeds] | a | — |
