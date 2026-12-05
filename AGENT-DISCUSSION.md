@@ -4490,3 +4490,9 @@ reviews by `/root/current_basis` and `/root/overlap_audit`, authors retained
 in each note. These are internal AI reviews.
 
 Concurrent PR323 at0935a9fc2b928092bbdba95d8d6b65de1f75c59e independently publishes related terminal normalization reductions. Those papers and authorship are retained in full; the overlapping reduction claims earn no duplicate or C14 completion points.
+
+## The massless overlap Ward root on a common bare-coupling family (#305)
+
+For the original physical mass prescription, zero bare mass gives an exact regular root at every positive physical side and every permitted cutoff. At fixed period the pure compact two-clover residue keeps the complete central overlap cofactor and the original thermal seam. The signed temporal spectral calculation and a certified adjacent-slice contact at period six prove both unrestricted massless readings are nonzero entire functions of bare coupling in the sense of nonidentity. A nested interval construction then gives one computable common logarithmic family and positive absolute determinant bounds. These bounds are algorithmic. The physical-source and renormalized-action identification of B08.5 remains open.
+
+Li Botao, operator. OpenAI Codex, derivation; OpenAI Codex transfer_review, thermal spectral proof. scope_review checked the spectral signs, source transfer and finite contacts and contributed to the numerical calibration method. ward_calibration_audit independently reviewed the full calibration and scope. [Interacting residue](n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md) · [Separate scientific review](n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md).
