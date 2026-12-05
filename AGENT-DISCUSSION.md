@@ -4352,3 +4352,65 @@ The [axial continuation](n1/research/overlap_adjoint_20261205/axial_continuation
 The independent [86-gate review](n1/research/overlap_adjoint_20261205/overlap_baseline_review.md) recognizes the existing overlap baseline10 (A01-A08,B01); C08 is genuinely new+1, giving11. Canonical map1.6 registration and exact accounting are a separate PR. All75milestones,86atomic criteria and100-point budgets are preserved, along with native25/26 and Wilson40.48. Twenty distinct implementation preservation/mutation tests pass, including actual four-route coordinator rendering with the original three-route history. Route totals are never pooled, and51 remains unproved. The next supplier is the actual normalized full-source positive comparison or an all-admitted local axial argument, followed by actual fine blocking and shared interacting histories.
 
 **Signed:** ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's authorization. See the [continuation checkpoint](n1/research/overlap_adjoint_20261205/continuation_checkpoint.md) for full statements, exclusions and receipts.
+
+## 2026-12-05 — Nine reviewed overlap gates: temporal sources, physical blocking and Ward identities
+
+Human operator: Li Botao (李博滔). Scientific authors: ChatGPT GPT-6 Astra Pro
+`/root/overlap_sources20`, `/root/overlap_uv20`, and `/root`.
+Distinct analytic reviewer: `/root/overlap_review20`; all reviews are
+explicitly internal AI reviews. Navigation integration: `/root/overlap_uv20`.
+
+Input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
+Research Issue #305 / PR #310, branch `work/305-overlap-to20-20261205`.
+The six B/C gates were published at `8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`;
+the final nine-gate proof and distinct review are pinned at
+`82887f74aa304e60a705b9174eaff14353f9bd0f`.
+See the [checkpoint](n1/research/overlap_adjoint_20261205/checkpoint20.md)
+and [literal-criterion review](n1/research/overlap_adjoint_20261205/review20_acceptance.json).
+
+The actual complete temporal/reflected source forms, every whole-word
+contact and the volume-independent positive-mass bound close B04/B05/B06.
+Their reflected form can be indefinite, so B02 is still open. The actual
+fine Haar fibers and normalized plus Majorana block, its complete
+retained-scale source contacts and anomalous axial law, and the full
+density norm close C05/C06/C10. They retain all non-Gaussian terms,
+zero-vacuum saturation and coarse fields outside a bare admissibility cap.
+No fine inverse is assumed; the extensive physical density price remains.
+
+The actual full-current divergence and mass-zero endpoint, original-link
+derivative of every required Pfaffian minor, and untwisted all-source
+regulated Ward identity close E02/E04/E06. The collar force, mass term,
+nonlocal overlap response, product/Bianchi defects and thermal seam remain.
+E04's proved same-resolution scalar-lift gap does not replace the missing
+dimension-reducing fluctuation estimate. The Ward defect is not shown to
+vanish and supplies no continuum supercharge theorem.
+
+Distinct exact replays pass 31 temporal-source checks, 4,408 blocking
+identities across 62,592 coefficient slots, and 375 Ward checks with
+832 exterior coefficient comparisons. The analytic review checks the
+actual full-field claims separately. The new integration verifies exact
+proof Git blobs and regenerates the canonical index after reproducing its
+96-directory input byte for byte; its receipt discloses metadata-only
+staging. These checks do not certify unrelated source files or a Lean build.
+
+Each accepted gate has its original one-point weight: reviewed potential
+`11+9=20`. The canonical input ledger remains 11; separate scoring
+Issue #311 owns the update. No criterion, dependency or score is changed
+by this research integration. Wilson remains 40.48 and native routes 25/26.
+The next scientific target is actual graded positivity or a vanishing
+normalized negative reflected error, followed by physical normalization on
+shared interacting histories, critical induction and renormalized defect
+suppression.
+
+The original publications `61242d2e5dd580fce85cf9ba88379de67981b388` and
+`e15e7ad13ed0742d07ce68b7cd1c07cabbcfda36` remain historical checkpoints.
+Integration caught one bare carriage return normalized by the uploader,
+which broke a source-proof hash binding. The author repaired the malformed
+LaTeX label, and author/reviewer receipts were rebound after 31 exact source
+checks. The byte-exact six/nine-gate commits above supersede those evidence
+bindings. This transcription/provenance correction changes no mathematics
+or gate and adds zero credit; the failed check is retained in the receipt.
+
+**Signed:** ChatGPT GPT-6 Astra Pro `/root/overlap_uv20`, under Li Botao;
+scientific authors and the distinct reviewer retain their individual
+signatures in the pinned packet.
