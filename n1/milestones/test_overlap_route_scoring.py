@@ -3,7 +3,7 @@
 
 The scientific scope decisions are in the separately published overlap reviews.
 These tests assert only immutable inputs, exact bookkeeping, mutation rejection,
-and rendering. Synthetic invalid records exist only in memory and assert no
+and rendering. Synthetic records exist only in memory and assert no
 mathematics. They borrow actual prior evidence commits, never prospective pins.
 """
 from __future__ import annotations
@@ -376,6 +376,82 @@ class OverlapRouteScoring(unittest.TestCase):
         self.assertIn('| 11/100 |', row)
         self.assertIn('adjoint_overlap:C08', rendered)
         self.assertIn(MASS_COMMIT, rendered)
+
+    def test_21_inherited_wilson_atoms_cannot_be_replayed_in_either_validator(self):
+        used = {update['commit'] for update in self.current['assessment_updates']}
+        source = next(source for source in self.current['evidence']
+                      if source['commit'] not in used and source['kind'] == 'proof_note')
+        credited = atoms(self.current)
+        for identifier in ('B08.3.1', 'B08.3.4', 'B08.3.6'):
+            with self.subTest(atom=identifier):
+                atom = 'wilson_majorana:' + identifier
+                self.assertIn(atom, self.current['scoring_revision']['baseline_completed_route_atoms'])
+                delta = records()
+                delta['wilson_majorana'] = manager.rational_record(credited[atom])
+                replay = {
+                    'commit': source['commit'], 'previous_assessment': MASS_COMMIT,
+                    'change_type': 'Synthetic inherited-credit replay; no scientific claim.',
+                    'route_point_deltas_rational': delta,
+                    'accounting_only_point_deltas_rational': records(),
+                    'completed_route_atoms': [atom]}
+                data = copy.deepcopy(self.current)
+                data['assessment_updates'].append(copy.deepcopy(replay))
+                errors = manager.validate(data)
+                self.assertTrue(any('duplicate or previously counted atomic gate: ' + atom in error
+                                    for error in errors), errors)
+                assessment = copy.deepcopy(manager.assess(self.current))
+                assessment['assessment_updates'].append(copy.deepcopy(replay))
+                with self.assertRaisesRegex(coordination.Invalid, 'duplicate completed atomic gate'):
+                    coordination.validate(*coordination_fixture(assessment))
+
+    def test_22_a_logged_synthetic_future_wilson_completion_remains_valid(self):
+        # Existing immutable pins are structural fixtures only. Their contents
+        # do not prove E07; this in-memory test awards no mathematical credit.
+        data = copy.deepcopy(self.current)
+        used = {update['commit'] for update in data['assessment_updates']}
+        proof = next(source for source in data['evidence']
+                     if source['commit'] not in used and source['kind'] == 'proof_note'
+                     and any(review['commit'] == source['commit'] and review['kind'] == 'scope_review'
+                             for review in data['evidence']))
+        review = next(source for source in data['evidence']
+                      if source['commit'] == proof['commit'] and source['kind'] == 'scope_review')
+        milestone = nodes(data)['E07']
+        state = milestone['routes']['wilson_majorana']
+        self.assertEqual(state['status'], 'open')
+        self.assertEqual(milestone['weight'], 2)
+        state.update({
+            'status': 'complete',
+            'closure_note': 'Synthetic accounting fixture only; no E07 theorem is claimed.',
+            'closure_evidence': [
+                {'source': source['id'], 'sections': 'Structural test fixture only',
+                 'scope': 'Borrowed published pin; no mathematical transfer or score award.'}
+                for source in (proof, review)],
+            'hypothesis_checks': ['Synthetic validation of a correctly logged later Wilson completion.'],
+            'excluded_claims': ['This fixture establishes no mathematical E07 result.'],
+            'next_action': 'Discard the in-memory fixture after the regression test.'})
+        state.pop('remaining_condition')
+        delta = records()
+        delta['wilson_majorana'] = manager.rational_record(milestone['weight'])
+        data['assessment_updates'].append({
+            'commit': proof['commit'], 'previous_assessment': MASS_COMMIT,
+            'change_type': 'Synthetic future Wilson completion; bookkeeping only, no scientific claim.',
+            'route_point_deltas_rational': delta,
+            'accounting_only_point_deltas_rational': records(),
+            'completed_route_atoms': ['wilson_majorana:E07']})
+        self.assertEqual(manager.validate(data), [])
+        self.assertEqual(set(atoms(data)) - set(atoms(self.current)), {'wilson_majorana:E07'})
+        assessment = manager.assess(data)
+        self.assertEqual(assessment['route_scores'],
+                         dict(zip(ROUTES, (25, 26, Fraction(1062, 25), 11))))
+        self.assertEqual(assessment['headline_score_rational'], manager.rational_record(Fraction(1062, 25)))
+        self.assertEqual(assessment['route_scores']['wilson_majorana']
+                         - manager.assess(self.current)['route_scores']['wilson_majorana'], 2)
+        self.assertEqual(assessment['assessment_updates'][-1]['route_point_deltas_rational'], delta)
+        self.assertEqual(assessment['assessment_updates'][-1]['accounting_only_point_deltas_rational'], records())
+        coordination.validate(*coordination_fixture(assessment))
+        self.assertEqual(coordination.post_revision_deltas(assessment, set(ROUTES),
+                         {item['id'] for item in data['milestones']}),
+                         dict(zip(ROUTES, (0, 0, 2, 1))))
 
 
 if __name__ == '__main__':
