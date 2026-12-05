@@ -45,7 +45,7 @@ Polynomial forms (no invertibility): (i) \(\int d\lambda\,Ke^{\frac12\lambda^TCD
 
 Invertibility: \(\mathcal A_{cc}=aC'\) always; \(\mathrm{Re}L=m+(1-m)D^\dagger D+sQ^\dagger Q\).
 - (E): \(\mathrm{Re}L\ge\min(m,1)+\tfrac14\), \(\|L^{-1}\|\le4\) for all \(m\ge0\), all \(U\).
-- (P), (P\(_b\)): \(\|L^{-1}\|\le\min(m,1)^{-1}\) (\(m>0\)); \(\ker L_0=\ker D\cap\ker Q\); \(\mu_s(U)=\lambda_{\min}(D^\dagger D+s\Pi)\ge\min(s,1)\frac{\kappa^2\delta^2}{2+\delta^2}\), \(\kappa=\min_{u\in E_\delta,\|u\|=1}\|Qu\|\), \(E_\delta=1_{[0,\delta^2)}(D^\dagger D)\) (if \(E_\delta=0\): \(D^\dagger D\ge\delta^2\) directly). No \(U\)-uniform lower bound for \(\mu_s\) is supplied here; for (P) on all of Adm the reviewer's calculation in [`overlap334-gap-review.md`](../overlap334-gap-review.md) gives \(D^\dagger D+Q^\dagger Q\ge\tfrac1{156}\) (Codex, awaiting distinct review; C01 bound 29241 for the inverse).
+- (P), (P\(_b\)): \(\|L^{-1}\|\le\min(m,1)^{-1}\) (\(m>0\)); \(\ker L_0=\ker D\cap\ker Q\); \(\mu_s(U)=\lambda_{\min}(D^\dagger D+s\Pi)\ge\min(s,1)\frac{\kappa^2\delta^2}{2+\delta^2}\), \(\kappa=\min_{u\in E_\delta,\|u\|=1}\|Qu\|\), \(E_\delta=1_{[0,\delta^2)}(D^\dagger D)\) (if \(E_\delta=0\): \(D^\dagger D\ge\delta^2\) directly). No \(U\)-uniform lower bound for \(\mu_s\) is supplied here; for (P) on all of Adm the reviewer's calculation in [`overlap334-gap-review.md`](../overlap334-gap-review.md) gives \(D^\dagger D+Q^\dagger Q\ge\tfrac1{156}\) (Codex; distinct Claude review [distinct_review_first_step_gap.md](distinct_review_first_step_gap.md): pass with qualification; C01 bound 29241 for the inverse).
 - Coarse kernel: \(\det L\ne0\Rightarrow\ker D'=Q\ker D_m\).
 
 ## T2. Signs
