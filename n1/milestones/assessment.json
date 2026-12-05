@@ -7,18 +7,18 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 30
+    "adjoint_overlap": 30.2
   },
   "main_only_route_scores": {
     "native_original": 20,
     "native_corners": 21,
     "wilson_majorana": 0,
-    "adjoint_overlap": 22
+    "adjoint_overlap": 22.2
   },
   "headline_score": 40.48,
-  "main_only_headline_score": 22,
+  "main_only_headline_score": 22.2,
   "cross_route_coverage": 40.48,
-  "main_only_cross_route_coverage": 26,
+  "main_only_cross_route_coverage": 26.2,
   "categories": [
     {
       "id": "A",
@@ -42,7 +42,7 @@
         "native_original": 1,
         "native_corners": 1,
         "wilson_majorana": 8.48,
-        "adjoint_overlap": 4
+        "adjoint_overlap": 4.2
       },
       "atomic_gate_count": 21
     },
@@ -121,8 +121,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 29,
-      "open": 43,
-      "partial": 3
+      "open": 42,
+      "partial": 4
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
@@ -149,8 +149,8 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 29,
-      "open": 54,
+      "complete": 30,
+      "open": 53,
       "partial": 3
     }
   },
@@ -168,8 +168,8 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 30,
-      "denominator": 1
+      "numerator": 151,
+      "denominator": 5
     }
   },
   "headline_score_rational": {
@@ -648,13 +648,13 @@
         "native_original": "partial",
         "native_corners": "partial",
         "wilson_majorana": "open",
-        "adjoint_overlap": "open"
+        "adjoint_overlap": "partial"
       },
       "route_credit": {
         "native_original": 0,
         "native_corners": 0,
         "wilson_majorana": 0.48,
-        "adjoint_overlap": 0
+        "adjoint_overlap": 0.2
       },
       "route_credit_rational": {
         "native_original": {
@@ -670,8 +670,8 @@
           "denominator": 25
         },
         "adjoint_overlap": {
-          "numerator": 0,
-          "denominator": 1
+          "numerator": 1,
+          "denominator": 5
         }
       },
       "part_route_statuses": {
@@ -679,7 +679,7 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.2": {
           "native_original": "partial",
@@ -711,7 +711,7 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "complete",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "complete"
         },
         "B08.2.1": {
           "native_original": "partial",
@@ -1367,6 +1367,50 @@
       "completed_route_atoms": [
         "adjoint_overlap:A09",
         "adjoint_overlap:E01"
+      ]
+    },
+    {
+      "commit": "80ba820edd50aa6db812c763453a0e2443e43c0b",
+      "previous_assessment": "2a9ced296e7f9d37f23789c549d68f7b538ed243",
+      "change_type": "reviewed_overlap_B08_1_physical_response",
+      "route_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 5
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:B08.1"
       ]
     }
   ]
