@@ -104,7 +104,7 @@ from \(\mathrm{slack}H(x)=\mathrm{slack}H(U)-(H\Delta+\Delta H+\Delta^2)/256\), 
 | `calm` [Cl:26–42] | \(\exists r<1,e\le(1/60)/256\) | \(\rho<\rho_{\max}\), \(r(\rho)\); \(\rho=1/128\), \(r=1-63/262144\) |
 | `Openc` [Ln:34] | radius = Guard cap | \(N_\rho\): base all of Adm, radius independent |
 | `funde_q` [Me:15–20] | \(d=\min(e,(1/60)/256)\) | Adm ⇒ star projection \(P(U)\) [Se:158] |
-| `painter` [Vw:27–39] | non-explicit \(e\) | **open**: Safe for the blocked-level `art` on all of Adm not established |
+| `painter` [Vw:27–39] | non-explicit \(e\) | [blocked_art_safe.md](blocked_art_safe.md): Safe for \(e(V)\le1/(2K_b)\) (\(b=3\): fine plaquettes \(\le1/6275\), \(K_3\) numerical); all of Adm open (factor 52.3) |
 | `gap`, `bounded`, `band`, `cost_approx`, `locality` [Gp; Fr:92–124; Lc:122–147] | PlaqBound \(1/60\) | \(e=g(1/120)\); \(\|H\|\le7\); tail \(\tfrac12\rho_\mu^k\); dependence \(\rho_\mu^k\); range \(2k-1\) |
 
 ## Checks

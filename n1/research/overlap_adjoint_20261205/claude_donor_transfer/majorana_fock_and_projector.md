@@ -57,7 +57,7 @@ then \(\int d\lambda\,e^{\frac12\lambda^TCD'_m\lambda}=\mathrm{Pf}(CD'_m)\), \(\
 \]
 (e) with \(CP^TC^{-1}=1-P\) and \(N=C\), \(\hat\theta(x)=0\) for \(x\in\mathrm{ran}P\) and the top degree vanishes: (d) fails.
 
-**T2.5 (blocked level).** `art = reserveP + pale reserveP − 1` [Guard:36]; for \(\tau\)-real \(R\) (e.g. \(R=Q_bXQ_b^T\), \(\tau X=X\)): \(\tau(\mathrm{art})=\mathrm{art}\), \(\Pi=\texttt{projector}\,\mathrm{art}\) satisfies \(\tau(\Pi)=\Pi\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\); where `art` is Hermitian and Safe, T2.4(a)–(d) hold with \(P=\Pi\) or \(1-\Pi\), \(N=C\,\mathrm{chir}\).
+**T2.5 (blocked level).** `art = reserveP + pale reserveP − 1` [Guard:36]; for \(\tau\)-real \(R\) (e.g. \(R=Q_bXQ_b^T\), \(\tau X=X\); note: the τ-relation holds for this example but \(R=Q_bP_HQ_b^T\) is not Safe even at \(U=1\), see [blocked_art_safe.md](blocked_art_safe.md)): \(\tau(\mathrm{art})=\mathrm{art}\), \(\Pi=\texttt{projector}\,\mathrm{art}\) satisfies \(\tau(\Pi)=\Pi\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\); where `art` is Hermitian and Safe, T2.4(a)–(d) hold with \(P=\Pi\) or \(1-\Pi\), \(N=C\,\mathrm{chir}\).
 
 ## 3. Transfer table
 
