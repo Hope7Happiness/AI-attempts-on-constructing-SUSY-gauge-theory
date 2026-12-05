@@ -71,7 +71,7 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 | Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b, proved | [majorana_fock_and_projector.md](majorana_fock_and_projector.md) T1: \(\int d\lambda\,P\,e^{\frac12\lambda^TCD_m\lambda}=\langle\Omega_{\rm top}|\hat P|\texttt{pairWave}(CD_m)\rangle\); Majorana draw with \(N=C\,\mathrm{chir}\) |
 | activity norms, small/large field, thresholds | [Br]; [Mk]; [Seeds] | a | — |
 | symmetry laws, gauge covariance | [Br:58–75; Co:41–42] | b | Majorana \(C\)-action; \(\mathrm{Ad}\) |
-| bare weight \(w=f*f\) | [A:162–163] | b | \(\log w=-c_2|F|^2+R\), \(c_2\) into \(\beta\), \(R\) inside \(\mathrm{Charged}(d(y)/1000)\) for \(x\ge x_0\) |
+| bare weight \(w=f*f\) | [A:162–163] | b, analysed | [gauge_weight_analyticity.md](gauge_weight_analyticity.md): \(w\) not analytic at \(1\), but the donor step needs only \(b\)-holomorphy; \(\log w=\log w(1)-\kappa(2-\mathrm{Tr}U)+R\), \(\kappa=1.18\times10^5\); open (M1): \(R\) in the Charged budget on Calm, large-field complement bound |
 | coupling flow | [Pa:16–19; A:76,125] | b | \(C_A=2\), ratio \(2/11\), \(b_0=6\) |
 | operator extraction | [A:43–49; Fa:112–113] | b | one real scalar SpaceM |
 | mass / axial law | none | c | \(\mathrm{massTest}_q(Z)=0\); \(m_{\rm out}=Z_m(x)\,m_{\rm in}\) with no additive term |
