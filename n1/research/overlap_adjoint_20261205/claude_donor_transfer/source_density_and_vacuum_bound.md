@@ -114,8 +114,13 @@ Block: \(D'^{-1}_m=1+sQD_m^{-1}Q^\dagger\); at \(U=1\), \(\sigma_{\min}(D'_0)=0.
 | `Priced.rate`, `produced` [EL:101,104] | T1: \(v'=3\log2+|\Lambda|^{-1}\log\sup\|\hat\rho_0(O)\|\), all \(m\in[0,1]\), all \(U\) | proved |
 | `Priced.lower`, compensated [EL:98,83] | T2: \(\bar Z_0\ge e^{-w|\Lambda|}\), \(w\) uniform in \(L_i\), \(\tfrac{147}{16}\log N_0\) for \(N_0>1250\) | proved; not \(N_0\)-uniform |
 | `Priced.valid`, `permits` [EL:99–100] | \(Z_m\ge Z_0>0\); \(\mathrm{den}_0\) Borel bounded | proved |
-| `Tape.lower` at the coarsest level, one \(\tau\) [Vo:73,90–93]; `level_secured` [Pr:70–81] | only the bare (finest) level, fine sites | not supplied; T3 |
+| `Tape.lower` at the coarsest level, one \(\tau\) [Vo:73,90–93]; `level_secured` [Pr:70–81] | only the bare (finest) level, fine sites | not supplied; T3; donor mechanism below |
 | `thaw`, `mark_bound`, `shrinks` [Vo:148–154; Br:144–153,99–110] | `Priced` at every level, divisionBill \(\to0\) | not addressed |
+
+## Donor mechanism for `Tape.lower`
+
+[Vo:95–109] `enroll`: `lower` from `nominated` \(=\) `DActual` [Ledger:104–105]. [`YM/CF/Vp929/Fixed/Tower.lean`:32–45] `DActual.earn`: \(\exists E\ge0\), \(\forall i\), \(\forall^{\!f}t\): \(e^{-E\,\mathrm{sites}(\mathrm{cell}(A_i)\,0)}\le\|\mathrm{compensated}\|\). [Tower:81–98] `interval_choice`, inputs: \(p_0\): \(\exists u>0\ \forall X_b,S\) with `RoomAt` at the coarsest cell, \(u\le\|\mathrm{compensated}\,U\,X_b\,S\|\) [Tower:81]; \(f_{ik}=(Z\,i\,(n\,k)).f\) holomorphic on \(B(0,1)\), \(\|f_{ik}\|\le e^{\mathrm{stopEarn}\,v_i}\), \(\exists|y|\le\tfrac18\): \(e^{-av_i}\le\|f_{ik}(y)\|\) (`uniform_slit`) [Tower:90–95], \(v_i=\mathrm{sites}(\mathrm{cell}(A_i)\,0)\). [`YM/CF/Vp929/Analysis/Pivot.lean`:73–110] `paid_points`: \(\int_{(0,1/8]}\mathrm{loss}\le4\big((M-a)v_i/\log\tfrac32+1\big)\) [`Analysis/LogSlit.lean`:99, 141] \(\Rightarrow\) for a.e. \(\tau\in(0,\tfrac18]\), \(\exists C\), \(\exists^{\!f}i\ \forall^{\!f}n\): \(e^{Cv_i}/2\le\|f_{i\varphi(n)}(\tau)\|\). [Tower:62–79] `bought`: coupling \(x+\tau R_x(x)\). [`YM/CF/Vp929/Fixed/AETail.lean`:43–60] `from_service`: a.e. \(x\) in a tail; [`YM/CF/Vp929/RATE.lean`:59–72] `denominator`: one \(x\).
+Route: \(\beta\mapsto Z_m(\beta)\) entire (`gauge_weight.md` 22–45; \(\mathrm{Pf}\) \(\beta\)-independent); needed: holomorphy of the coarsest compensated density in a coupling disc with bound \(e^{Mv}\), and \(p_0\) on the route's coarsest controlled class. T2 (fine sites, bare level) does not supply \(p_0\).
 
 ## Checks
 
