@@ -1,10 +1,10 @@
 # Directed enclosure of the ordered thermal inverse-square coefficient
 
-Issue #305, C14. Li Botao (operator), OpenAI Codex (calculation). The coefficient $I$ is the right side of [the thermal angular integral, equation (1)](thermal_flat_continuum_coefficient.md). Use its [folded product and endpoint cancellations](thermal_angular_product.md). The certified result on a four-dimensional mesh of side $1/64$ is
+Issue #305, C14. Li Botao (operator), OpenAI Codex (calculation). The coefficient $I$ is the right side of [the thermal angular integral, equation (1)](thermal_flat_continuum_coefficient.md). Use its [folded product and endpoint cancellations](thermal_angular_product.md). The certified result on a four-dimensional mesh of side $1/256$ is
 $$
- \frac{360786030509752949}{562949953421312}
+ \frac{1657898527339834837}{2251799813685248}
  \ \le\ I\ \le\
- \frac{526562188888280343}{562949953421312}.
+ \frac{911627235784210421}{1125899906842624}.
 $$
 For the finite-period coefficient obtained by taking the weak-coupling limit first, [the angular-rate proof](thermal_angular_rate.md) bounds the absolute difference from $I$ by $C/N^2$.
 
@@ -18,4 +18,4 @@ Here $[z]_+=\max(z,0)$. The three spatial pivot integrals coincide by permutatio
 
 The program bounds each remaining log ratio by expanding $\operatorname{atanh}(v)$ through its cubic term with $0\le v\le\operatorname{sech}\pi<1/10$, so the correction to its linear term lies between $v^3/3$ and $100v^3/297$. For first omitted cubic momentum shell $h=K+1$, the log error of the unsquared normalized ratio is at most $32(24h^2+2)16^{-(2h-1)}$. Indeed each shell has $24m^2+2$ modes; the product and its normalization each have log modulus per mode at most $4e^{-\pi(2m-1)}/(1-e^{-2\pi(2m-1)})$. Use $e^{-\pi}<1/16$ and sum the resulting polynomially weighted geometric series. Square the ratio only after applying the two-sided tail bound. The interval code uses MPFR-directed transcendental evaluations and outward-rounded binary64 arithmetic.
 
-The cluster pilot used 32 subdivisions per axis and $K=3$. The refinement in job 6159287 used 64 per axis at the same cutoff. Each recorded row integrates one radial slab on all eight charts. The reducer checks the source digest, mesh, cutoff, endpoints and the set of slab labels, then sums the hexadecimal endpoints as exact rationals. It reproduced the fraction above from [all 64 returned slabs](thermal_m64.rows). The code and the analysis have [a distinct numerical and mathematical review](thermal_coefficient_cubature_review.md). The uniform remainder on the running gauge family remains open.
+The cluster pilot used 32 subdivisions per axis and $K=3$. Jobs 6159287 and 6159386 used 64 and 256 subdivisions per axis at the same cutoff. Each recorded row integrates one radial slab on all eight charts. The reducer checks the source digest, mesh, cutoff, endpoints and the set of slab labels, then sums the hexadecimal endpoints as exact rationals. It reproduced the fraction above from [all 256 returned slabs](thermal_m256.rows), which tighten the independently summed [64-slab enclosure](thermal_m64.rows). The code and the analysis have [a distinct numerical and mathematical review](thermal_coefficient_cubature_review.md). The uniform remainder on the running gauge family remains open.

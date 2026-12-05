@@ -140,16 +140,22 @@ std::array<Interval,2> cell(const Modes& modes,Interval s,std::array<Interval,4>
 }
 
 int main(int argc,char** argv) {
-    if(argc!=5) {std::cerr<<"usage: thermal subdivisions cutoff first_radial_slice end_radial_slice\n";return 2;}
+    if(argc!=5 && argc!=7) {
+        std::cerr<<"usage: thermal subdivisions cutoff radial_start radial_end [second_start second_end]\n";
+        return 2;
+    }
     int m=std::stoi(argv[1]),k=std::stoi(argv[2]),first=std::stoi(argv[3]),end=std::stoi(argv[4]);
-    if(m<1||m>256||(m&(m-1))||k<1||k>6||first<0||first>=end||end>m) return 2;
+    int second_first=argc==7?std::stoi(argv[5]):0;
+    int second_end=argc==7?std::stoi(argv[6]):m;
+    if(second_first<0||second_first>=second_end||second_end>m) return 2;
+    if(m<1||m>1024||(m&(m-1))||k<1||k>6||first<0||first>=end||end>m) return 2;
     if(!std::numeric_limits<double>::is_iec559) return 2;
     Modes modes(k);
     auto tile=[m](int i)->Interval {return {double(i)/m,double(i+1)/m};};
     auto volume=point(std::ldexp(1.,-4*std::ilogb(double(m))));
     for(int i=first;i<end;++i) {
         Interval total{0.,0.};
-        for(int j=0;j<m;++j) for(int l=0;l<m;++l) for(int h=0;h<m;++h) {
+        for(int j=second_first;j<second_end;++j) for(int l=0;l<m;++l) for(int h=0;h<m;++h) {
             for(int pivot:{0,3}) {
                 auto y=pivot==0? std::array<Interval,4>{point(1.),tile(j),tile(l),tile(h)}
                                : std::array<Interval,4>{tile(j),tile(l),tile(h),point(1.)};
@@ -159,6 +165,8 @@ int main(int argc,char** argv) {
             }
         }
         // Hexadecimal binary64 bounds round-trip exactly in the reducer.
-        std::cout<<m<<" "<<k<<" "<<i<<" "<<std::hexfloat<<total.lo<<" "<<total.hi<<std::endl;
+        std::cout<<m<<" "<<k<<" "<<i<<" "<<std::hexfloat<<total.lo<<" "<<total.hi;
+        if(argc==7) std::cout<<" "<<second_first<<" "<<second_end;
+        std::cout<<std::endl;
     }
 }
