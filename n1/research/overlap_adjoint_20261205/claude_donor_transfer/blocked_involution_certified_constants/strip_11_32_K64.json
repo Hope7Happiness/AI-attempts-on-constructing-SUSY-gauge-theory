@@ -1,0 +1,19 @@
+{
+ "eta": [
+  11,
+  32
+ ],
+ "K": 64,
+ "boxes": 766480,
+ "refined": 0,
+ "max_level": 0,
+ "min_Re_rho2_lo": 0.2597348869200267,
+ "min_absrho2_lo": 0.25973488692002666,
+ "max_hs": 8.594328774616285,
+ "weight_check": 1.0,
+ "time_s": 3.499613046646118,
+ "tube_min_Re_rho2_lo": 0.240147964493148,
+ "tube_refinement_levels": 0,
+ "avg_s_upper": 1.6912110012826627,
+ "sup_s_upper": 4.123900137416527
+}
