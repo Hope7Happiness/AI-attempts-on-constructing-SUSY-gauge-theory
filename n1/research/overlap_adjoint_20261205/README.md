@@ -1,6 +1,18 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
-## Current continuation: complete mass sources and compensation
+## Current continuation: complete-row normalization and a smaller comparison
+
+The [new continuation](normalization_continuation.md) proves the exact
+overlap-circle normalization on all adaptive rows, a strictly decreasing
+compensation hierarchy with the original source constant, and the critical
+mass-response identity at fixed gauge calibration. The limiting comparison
+also has an explicit magnetic obstruction to an action-only pointwise bound.
+Every proof has a separately tasked internal AI review; the exact checkers
+retain full spin-color spaces and original source orientations.
+The unrestricted gauge-integrated source estimate and actual next-input
+closure remain open. These bounded results alone make no score change.
+
+## Prior continuation: complete mass sources and compensation
 
 At input main `5a620493a0e5f4989ec6ce00855f7a285c111afc`, the canonical
 overlap score is **36.8**, and Wilson Majorana is **40.48**. Under the
