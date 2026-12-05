@@ -75,7 +75,7 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 | coupling flow | [Pa:16–19; A:76,125] | b | \(C_A=2\), ratio \(2/11\), \(b_0=6\) |
 | operator extraction | [A:43–49; Fa:112–113] | b | one real scalar SpaceM |
 | mass / axial law | none | c | \(\mathrm{massTest}_q(Z)=0\); \(m_{\rm out}=Z_m(x)\,m_{\rm in}\) with no additive term |
-| Pfaffian sign / block factorization | replaces [Lo:29,41; Global:91–95; Bd:20–23] | c | \(\mathrm{Pf}=\mathrm{Pf}_{\rm fl}\,\mathrm{Pf}_{\rm coarse}\,e^{\mathrm{tr}}\) with fixed sign per component |
+| Pfaffian sign / block factorization | replaces [Lo:29,41; Global:91–95; Bd:20–23] | c, proved | [pfaffian_block_factorization.md](pfaffian_block_factorization.md): \(\mathrm{Pf}(CD_m)=\mathrm{Pf}(CL)\mathrm{Pf}(C'D')\), all factors \(+1\) for \(m>0\); open: \(U\)-uniform physical fine-block gap \(\mu_s\) |
 | index mod 4 | none | c | \(\mathrm{ind}\,D_{\rm adj}\in4\mathbb Z\) on admitted backgrounds (needed for the \(\mathbb Z_4\) mass protection) |
 | sources | [Vo:148–154]; Transfer/Bridge.lean:144–153 | b | full vector density with Majorana source coefficients; \(\|\mathrm{den}/Z\|\le e^{v|\Lambda|}\), \(|Z|\ge e^{-w|\Lambda|}\) at \(m=0\) |
 | offset, level costs, Lipschitz, shooting, uniform constants | [A:135–141]; [Pr:63–117]; [Re:39–40]; [Ma:82–92] | a | constants re-derived |
