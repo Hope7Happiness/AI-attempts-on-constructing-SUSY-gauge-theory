@@ -4667,6 +4667,14 @@ At period 32 prescribe each fundamental gauge link, even when its plaquettes are
 
 Li Botao, operator. OpenAI Codex, proof; Codex scope and transfer reviewers, separate signed internal AI reviews.
 
+## Fundamental terminal links and the cost of changing their products (#305)
+
+Under the original pure gauge law and the massless first-block scalar law, the $4\cdot32^4$ straight fundamental terminal links converge jointly to independent Haar measure. The convergence holds in mean total variation after conditioning on all but a sparse set of links on the lines. For the original massive vacuum and its complete physical top insertion, this holds uniformly for $(\log N)^{28}/N\le m\le1$. The proof uses a complex one-link Pfaffian estimate, a polynomial derivative bound on its real slice, and the exact $SU(2)$ character multipliers. The original vacuum at bounded physical mass lies outside this measure theorem. [Haar limit](n1/research/overlap_adjoint_20261205/terminal_link_haar_limit.md) · [Vanishing bare masses](n1/research/overlap_adjoint_20261205/terminal_link_vanishing_mass.md).
+
+For the original zero-mass overlap on a smooth seed, every terminal field also admits a pointwise realization with the same fine index, the same continuum singular spectrum and an unscaled change in each detected physical log weight bounded by $C b^{-1/4}$. This holds for the free vacuum and complete top insertion, and for lifted detected chiral kernels on smooth nontrivial bundles. One microscopic link current on the smooth seed, with the physical source projection frozen, is bounded by $C/N$. The probability of these realizations' neighborhoods under the running gauge law remains open. [Thin lines](n1/research/overlap_adjoint_20261205/thin_terminal_lines.md) · [Physical link current](n1/research/overlap_adjoint_20261205/smooth_seed_link_current.md).
+
+Li Botao, operator. OpenAI Codex, proofs. Separate Codex AI reviews are signed alongside the calculations.
+
 ## A massless vacuum comparison for index-four source patches (#305)
 
 On an open patch with exactly four detected zero modes, the physical four-row coefficient and the complete terminal source each integrate to between fixed positive multiples of the geometric mean of two ordinary massless vacuum integrals. The two neutral patches are the reflected doubles of the charged time halves. Rotation on the two copies controls the three positive-mass determinants before integration. The restricted charged vacuum vanishes identically. [Sewing calculation](n1/research/overlap_adjoint_20261205/two_copy_source_sewing.md) · [Charged and neutral patches](n1/research/overlap_adjoint_20261205/charged_double_vacuum_patches.md).
