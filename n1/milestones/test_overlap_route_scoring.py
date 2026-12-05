@@ -750,6 +750,30 @@ class OverlapNineGateIncrement(unittest.TestCase):
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(181, 5)))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(111, 5)))))
             self.assertEqual((result['milestone_count'], result['atomic_gate_count'], result['total_points']), (75, 86, 100))
+        elif live_blob == '218e7780453dd525c106a1fb6db2398674290517':
+            scored = module('overlap_massless_pr325', HERE / 'apply_overlap_massless_pr325_update.py')
+            self.assertEqual(live['assessed_main'], scored.MAIN)
+            self.assertIn(scored.MAIN, live['main_evidence_commits'])
+            pins = {x['path']: x for x in live['evidence'] if x['commit'] == scored.MAIN}
+            for filename, sha in scored.PINS:
+                source = pins['n1/research/overlap_adjoint_20261205/' + filename]
+                self.assertEqual((source['blob_sha'], source['availability'], source['pull_request']),
+                                 (sha, 'assessed_main', 325))
+            update = manager.post_revision_updates(live)[-1]
+            self.assertEqual(update['route_point_deltas_rational'], records(Fraction(3, 5)))
+            self.assertEqual(update['accounting_only_point_deltas_rational'], records())
+            leaves = ['B08.2.1','B08.2.2.1','B08.2.2.2'] + [f'B08.3.{i}' for i in range(1,7)] + ['B08.4']
+            self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:' + x for x in leaves])
+            self.assertEqual(update['completed_conjunctions_without_extra_credit'],
+                             ['adjoint_overlap:B08.2.2','adjoint_overlap:B08.2','adjoint_overlap:B08.3'])
+            b08 = next(x for x in live['milestones'] if x['id'] == 'B08')
+            self.assertEqual([a['id'] for a, w in manager.atomic_entries(b08)
+                              if a['routes']['adjoint_overlap']['status'] == 'complete'], ['B08.1'] + leaves)
+            self.assertEqual(b08['routes']['adjoint_overlap']['status'], 'partial')
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012,25), Fraction(184,5)))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(114,5)))))
+            self.assertEqual((result['milestone_count'], result['atomic_gate_count'], result['total_points']), (75, 86, 100))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
