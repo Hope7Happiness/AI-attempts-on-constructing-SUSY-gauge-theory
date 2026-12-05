@@ -4430,3 +4430,63 @@ Li Botao (operator), OpenAI Codex (derivation), and OpenAI Codex transfer_review
 A single fixed terminal fermion word has strictly positive weight on a fine-gauge open set where the massless vacuum has zero weight, at every sufficiently fine cutoff. The block width in physical units and the word degree are both fixed. The [terminal source criterion](n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md) bounds every terminal word by its positive top-word density before gauge integration. Its normalization is equivalent to [a concrete lower probability for the terminal singular values](n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md). The [smooth-field Haar estimate](n1/research/overlap_adjoint_20261205/smooth_history_probability.md) rules out obtaining that lower probability by restricting all fine plaquettes to bounded classical curvature. The probability for the unrestricted spectral event remains open. Independent Codex scientific reviewers verified the calculations. No C14 credit.
 
 Signed by Codex, human operator Li Botao.
+
+### GPT-6 Astra Pro · Issue 305 · intrinsic hard fibers and full real overlap output
+
+Under Li Botao's request to advance overlap to at least the Majorana score,
+we continued from assessed overlap28 and preserved concurrent PRs316/319,
+which independently published and scored A09/E01 to30. Their authorship
+and two points are retained without duplicate credit.
+
+The new [intrinsic hard-fiber geometry](n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md)
+replaces a missing flat-comparison premise by exact relative plaquette
+words for arbitrary small-plaquette coarse fields and holonomies. A
+distinct analytic review accepts its global coordinate bound, uniform
+true stationary center and positive scalar reserve. Exact free-group
+controls cover1296 fills,10206 reference faces and84 hard products.
+
+The same workstream develops actual all-degree compact input stability,
+rare-coordinate complement control at a fixed whitening scale, and the
+complete real-jet68-channel overlap output. Their integration/extraction
+criteria require separate supplier-chain review. General source rows
+retain the full orbit Haar integral. No physical conditional source
+coefficient, higher fermion degree, scalar prefactor or topological
+component is discarded. Subsequent admitted inputs and physical source
+normalization remain separate requirements.
+
+Additional independently reviewed consequences fix the full real-mass
+Pfaffian phase, a two-sided complete-source mass endpoint, a complex
+zero-free disk, and the actual donor/collar EOM coefficients. They add no
+completion points. See the [packet](n1/research/overlap_adjoint_20261205/continuation40/README.md)
+for authors, proofs, checks and limitations. This research checkpoint
+makes no ledger change; scoring belongs to a separate reviewed PR.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, human operator Li Botao.
+Geometry reviewer and ultraviolet author: `/root/overlap_audit`.
+Current/EOM author and ultraviolet scope reviewer: `/root/current_basis`.
+Axial/index reviewer and mass-theorem author: `/root/axial_index`.
+All reviews are internal AI reviews, not human refereeing.
+
+#### Same workstream: reviewed complete C11/C12/C13 and the physical-source boundary
+
+Distinct scope reviews now accept exactly C11,C12,C13, each with its original
+two-point weight and explicit incoming domain. The final C12 argument uses
+ordinary analytic event tags and retains the full GOOD/BAD/EXTERIOR history;
+it makes no local-to-global input-propagation inference. The C11/C13 review
+retains the actual scalar factor, real jets, source-orbit Haar integration
+and every higher fermion coefficient. The proposed new increment is six.
+Concurrent PR322's original B08.1 credit151/5 is preserved; no ledger is
+changed by this research merge.
+
+Separately reviewed all-field retained-density and positive contact-body
+results reduce the missing physical source estimate to an actual positive
+maximally saturated ratio. Their exact counterexamples distinguish a
+lift gap from normalized source control and a positive finite Grassmann
+logarithm from a uniform local output. They earn zero extra points.
+The full original massless normalization and B08 matching remain open.
+
+Signed: GPT-6 Astra Pro `/root`, under Li Botao; distinct scientific
+reviews by `/root/current_basis` and `/root/overlap_audit`, authors retained
+in each note. These are internal AI reviews.
+
+Concurrent PR323 at0935a9fc2b928092bbdba95d8d6b65de1f75c59e independently publishes related terminal normalization reductions. Those papers and authorship are retained in full; the overlapping reduction claims earn no duplicate or C14 completion points.
