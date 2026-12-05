@@ -173,7 +173,7 @@ Theorem 2.2 is void for \(e\ge e_0\). Adm cap: \(g(\frac1{120})=1.66665\cdot10^{
 
 (4.4) Theorem 2.2 on all of Adm needs both (i) \(L\le14D^\dagger D+B'\) with \(B'<\frac{\lambda_9}2(1-\kappa_9e)^2\) and (ii) \(\kappa_9e<1\). [ag 44–50] gives \(B'=B(e)\), \(=0.2929\) at the cap; (2.1)–(2.5) give \(\kappa_9e\ge1.13\) at the cap. Open statement on Adm: \(\inf_{\mathrm{Adm}}\mu_9>0\), equivalent to \(\inf_{\mathrm{Adm}}c_2>0\) (Corollary 1.3).
 
-(4.5) \(\mathrm{rank}\,P_9=12|\Lambda|/9^4\). \(\dim\ker D(U)>12|\Lambda|/9^4\Rightarrow\ker D\cap\ker Q_9\ne0\overset{\text{L. 1.4}}\Longrightarrow c_2(U)=0\). Level \(j+1\) (Lemma 5.4): \(\dim\ker D>12|\Lambda|/3^{4(j+1)}\Rightarrow\min_{2\le k\le j+1}c_k(U)=0\). Existence of such \(U\in\mathrm{Adm}\): not decided.
+(4.5) \(\mathrm{rank}\,P_9=12|\Lambda|/9^4\). \(\dim\ker D(U)>12|\Lambda|/9^4\Rightarrow\ker D\cap\ker Q_9\ne0\overset{\text{L. 1.4}}\Longrightarrow c_2(U)=0\). Level \(j+1\) (Lemma 5.4): \(\dim\ker D>12|\Lambda|/3^{4(j+1)}\Rightarrow\min_{2\le k\le j+1}c_k(U)=0\). Existence of such \(U\in\mathrm{Adm}\): [zero_mode_obstruction.md](zero_mode_obstruction.md): yes at \(B=27\) (six-plane constant flux, \(L_\mu\in756\mathbb Z\), \(\min(c_2,c_3)=0\)) and \(B=81\); \(B=9\) undecided.
 
 ## 5. Level \(j\)
 
