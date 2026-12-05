@@ -764,7 +764,7 @@ class OverlapNineGateIncrement(unittest.TestCase):
             self.assertEqual(update['accounting_only_point_deltas_rational'], records())
             leaves = ['B08.2.1','B08.2.2.1','B08.2.2.2'] + [f'B08.3.{i}' for i in range(1,7)] + ['B08.4']
             self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:' + x for x in leaves])
-            self.assertEqual(update['completed_conjunctions_without_extra_credit'],
+            self.assertEqual(live['assessment_updates'][-1]['completed_conjunctions_without_extra_credit'],
                              ['adjoint_overlap:B08.2.2','adjoint_overlap:B08.2','adjoint_overlap:B08.3'])
             b08 = next(x for x in live['milestones'] if x['id'] == 'B08')
             self.assertEqual([a['id'] for a, w in manager.atomic_entries(b08)
