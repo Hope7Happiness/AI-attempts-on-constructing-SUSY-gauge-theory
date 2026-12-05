@@ -678,6 +678,27 @@ class OverlapNineGateIncrement(unittest.TestCase):
             result = manager.assess(live)
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 28))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 20))))
+        elif live_blob == '0e11a9da2ace218beba985fdaf6dca46a75d5057':
+            assessed = module('overlap_a09_e01', HERE / 'apply_overlap_a09_e01_update.py')
+            self.assertEqual(assessed.BASELINE, '00146e898eef008eeaa0c99a22bff5063f11e864')
+            self.assertEqual(live['assessed_main'], assessed.MAIN)
+            self.assertEqual(live['assessed_main_tree'], assessed.TREE)
+            self.assertIn(assessed.MAIN, live['main_evidence_commits'])
+            pins = {x['path']: x for x in live['evidence'] if x['commit'] == assessed.MAIN}
+            self.assertEqual(set(pins), {assessed.PREFIX + k for k in assessed.PINS})
+            for filename, (sha, kind) in assessed.PINS.items():
+                item = pins[assessed.PREFIX + filename]
+                self.assertEqual((item['blob_sha'], item['kind'], item['availability'], item['pull_request']),
+                                 (sha, kind, 'assessed_main', 316))
+            self.assertEqual(manager.post_revision_updates(live)[-1]['completed_route_atoms'],
+                             ['adjoint_overlap:A09', 'adjoint_overlap:E01'])
+            self.assertEqual(manager.post_revision_updates(live)[-1]['route_point_deltas_rational'], records(2))
+            self.assertEqual(manager.post_revision_updates(live)[-1]['accounting_only_point_deltas_rational'], records())
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 30))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 22))))
+            self.assertEqual(result['headline_score'], Fraction(1012, 25))
+            self.assertEqual(result['main_only_headline_score'], 22)
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
