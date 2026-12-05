@@ -1390,7 +1390,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0.48/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | partial | 0.2/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1424,7 +1424,7 @@ Next route action: Fix one nonperturbative soft-mass renormalization condition a
 
 Remaining condition: Complete B08.3-B08.5 on the same original Wilson law and physical mass condition.
 
-**Adjoint overlap assessment.** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+**Adjoint overlap assessment.** The two-spin overlap Ward mass has a complete normalized finite-regulator response and a vanishing numerator at zero bare mass. Its full determinant still requires conditioning.
 
 Hypothesis checks:
 
@@ -1436,10 +1436,14 @@ Outside this credit: No automatic Wilson/native transfer, interacting critical t
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_response.md), sections Entire file (assessed main; proof note) — Original Ward quotient, thermal physical scaling and complete finite response.
+- [n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md), sections Entire file (assessed main; proof note) — Contrasting determinant signs on two invariant restricted ensembles.
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/check_ward_mass_response.py), sections Entire file (assessed main; verification script) — Seven thermal kernels, mass-reflection signs and exact Cartan rows.
+- [n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md), sections Entire file (assessed main; scope review) — Separate internal review of all three B08.1 clauses and restricted signs.
 
 Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Bound the two unrestricted massless readings on a common coupling family.
 
 **Supporting or partial evidence:**
 
@@ -1633,7 +1637,7 @@ The parent acceptance and original aggregate route records above are retained. O
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | complete | 0.2/0.2 |
-| Adjoint overlap | open | 0/0.2 |
+| Adjoint overlap | complete | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -1705,22 +1709,22 @@ Closure evidence:
 - Derive its exact finite-regulator source and bare-parameter response, retaining the complete density, every source degree, all coincident contacts and normalization derivatives. Exact blocking or reference changes retain all compensation and source terms; a coordinate chain rule is stated only on its own explicit differentiability domain.
 - State the intended zero-soft-mass scaling condition without inferring actual denominator conditioning, critical-mass existence, a common trajectory or renormalized-output matching from these identities.
 
-**Assessment:** No gauge-invariant physical soft-mass renormalization prescription with complete finite-regulator responses is fixed for this overlap route; the bare scalar parameter and finite axial Jacobian do not supply it.
+**Assessment:** The two-spin overlap Ward mass has a complete normalized finite-regulator response and a vanishing numerator at zero bare mass. Its full determinant still requires conditioning.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Untwisted thermal box with 6 dividing N, original clover, t=N/3, positive beta, full Grassmann and Haar integrations, and nonzero fitted determinant.
 
-Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this part: The two invariant restricted determinant signs supply no full-law margin.
 
-Remaining condition: No gauge-invariant physical soft-mass renormalization prescription with complete finite-regulator responses is fixed for this overlap route; the bare scalar parameter and finite axial Jacobian do not supply it.
-
-Next action: Supply a separately reviewed proof resolving the named remaining condition.
+Next action: Bound the two unrestricted massless readings on a common coupling family.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_response.md), sections Entire file (assessed main; proof note) — Original Ward quotient, thermal physical scaling and complete finite response.
+- [n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md), sections Entire file (assessed main; proof note) — Contrasting determinant signs on two invariant restricted ensembles.
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/check_ward_mass_response.py), sections Entire file (assessed main; verification script) — Seven thermal kernels, mass-reflection signs and exact Cartan rows.
+- [n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md), sections Entire file (assessed main; scope review) — Separate internal review of all three B08.1 clauses and restricted signs.
 
 Supporting evidence:
 
@@ -1731,6 +1735,10 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1-2 and 6; exact identities (10)-(16), (20)-(21) (open pull request #158; proof note) — Full finite compact source/parameter identities, original-contraction reality, explicit beta derivative of the cubic defect and normalized chain rules. A supplied output coordinate is only a conditional identity interface, not an actual interacting map supplier.
 - [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Scope accepted; independent derivation checks; original-source reality; acceptance decision (open pull request #158; scope review) — Separate ChatGPT GPT-6 Astra Pro curvature-agent review, distinct from the physical-mass author, accepting precisely the finite identity scope and retaining every physical supplier as open.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/ward_mass_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_response.md), sections Entire file (assessed main; proof note) — Original Ward quotient, thermal physical scaling and complete finite response.
+- [n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md), sections Entire file (assessed main; proof note) — Contrasting determinant signs on two invariant restricted ensembles.
+- [n1/research/overlap_adjoint_20261205/check_ward_mass_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/check_ward_mass_response.py), sections Entire file (assessed main; verification script) — Seven thermal kernels, mass-reflection signs and exact Cartan rows.
+- [n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md), sections Entire file (assessed main; scope review) — Separate internal review of all three B08.1 clauses and restricted signs.
 #### B08.2
 
 **Physical well-posedness and required Ward determinant conditioning — 1/5 point (0.2).**
