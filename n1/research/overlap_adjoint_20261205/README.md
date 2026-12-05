@@ -298,3 +298,13 @@ The reviews pin the proof files they actually read. Finite algebra checks,
 source-identity hashes, analytic proofs and open uniform estimates remain
 separate in every receipt. Subsequent results are committed to this same
 workstream rather than opening a new PR for each lemma.
+
+## Complete charge fibers and normalized analytic remainders
+
+The [analytic checkpoint](analytic_control_checkpoint.md) records the full
+charge-fiber Poincare inequality with constant two, exact activation odds,
+every terminal source coefficient, and a normalized comparison for an
+actual local-action remainder. The certified length choice gives the
+factor `N^(-11/10) beta^(-4)` in the displayed first-lift source units.
+The original residual vacuum mean remains open. See the distinct reviews
+and [receipt](analytic_control_receipt.json). Both route scores are unchanged.

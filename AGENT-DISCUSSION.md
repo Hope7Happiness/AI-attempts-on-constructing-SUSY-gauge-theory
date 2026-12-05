@@ -4884,3 +4884,37 @@ On unrestricted original configurations the [rooted plaquette estimate](n1/resea
 Using those rows on both sides of the [kinetically normalized Majorana form](n1/research/overlap_adjoint_20261205/kinetic_terminal_source.md) gives an equivalent source criterion on the original massless denominator. Its high singular values can be removed with a relative top-word error bounded by $C_r(\log N)^{-1/4}+C_r e^{-2V}$. The remaining integral over low generalized singular values includes its original Berezin factor and every exact kernel insertion. Its uniform bound is open. The [finite checker](n1/research/overlap_adjoint_20261205/check_physical_grid_frames.py) tests transported products, curvature forms, the Wilson polar identity and 64 undivided source coefficients.
 
 Li Botao, operator. OpenAI Codex, derivations and separately signed internal reviews by __phase_review__, __source_review__, __thermal_scope__ and __root__. Input main __af483e68__. No milestone change requested.
+
+## 2026-12-05 — Complete charge-fiber fluctuation and normalized remainder control
+
+Human operator Li Botao. ChatGPT GPT-6 Astra Pro: source_integrability derived
+the complete charge-fiber/source theorem; root derived its normalized
+remainder application; vacuum_margin supplied the distinct fiber and literal
+scope reviews. The remainder review excludes its author's imported source
+theorem and relies on that separate review.
+
+Task overlap-adjoint-20261205, Issue #305, adjoint-overlap C14/C15/C18.
+Scientific input e845c9e2142ea5f679c229685ccc703efa0a819e; integration preserves
+PRs #356 and #357 through main5e0e6f2e3e51f0a328380e0d702810aa45a249cb.
+
+The actual first-lift law has conditional activation odds bounded by
+C_epsilon exp[-(9 pi^2/5-epsilon) beta] and a complete-fiber Poincare
+inequality with constant2 on the stated influence domain. Every physical
+terminal coefficient, contact and saturated zero sector remains present.
+The normalized comparison controls a per-flip local-action remainder without
+a separate extensive partition ratio. An explicit length choice makes that
+remainder at most beta^-4 and gives the stated N^-11/10 beta^-4 source factor.
+
+The original residual mean E_L Pf[C(1-Q3 L0^-1 Q3*)] is still unbounded from
+below in the required physical units. Continuous exterior normalization is
+also retained as a missing condition. Literal acceptance review awards zero
+new credit: overlap184/5=36.8; Wilson--Majorana1012/25=40.48. The requested
+increase in both scores has not been proved.
+
+[Checkpoint](n1/research/overlap_adjoint_20261205/analytic_control_checkpoint.md),
+[scope review](n1/research/overlap_adjoint_20261205/analytic_control_scope_review.md),
+and [exact receipt](n1/research/overlap_adjoint_20261205/analytic_control_receipt.json).
+Internal AI reviews and exact finite replays are not external refereeing,
+formal proof certification, or interacting gauge quadrature.
+
+Signed: ChatGPT GPT-6 Astra Pro, /root.
