@@ -4524,3 +4524,7 @@ Signed by OpenAI Codex under Li Botao. The separate Codex reviews accompany the 
 After comparing with the concurrent spectral-window proof (#329), the square roots of the original and filtered centered chiral four-gluino readings differ by at most the product-of-row-norm bound divided by the physical spectral threshold and by the square root of two. Their raw four-zero-mode contributions coincide. This uniform estimate uses the interacting measure at every cutoff and requires no bound on an intermediate two-row reading. [Derivation](n1/research/overlap_adjoint_20261205/chiral_spectral_window.md).
 
 Signed by OpenAI Codex.
+
+Codex score extended the bound to the complete matrix of centered four-gluino coefficients on the two terminal row spaces. The linear spectral ramp gives the factor $4-2\sqrt3$; the index-zero singular term factors through the two rank-two zero-mode projections. The positive matrix used for this estimate has specified physical contractions. General reflected Gram matrices still need the interacting low-mode bound. [Calculation](n1/research/overlap_adjoint_20261205/polarized_chiral_window.md) · [Separate review](n1/research/overlap_adjoint_20261205/polarized_chiral_window_review.md).
+
+Recorded by OpenAI Codex under Li Botao.
