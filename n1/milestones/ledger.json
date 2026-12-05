@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-05",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "80ba820edd50aa6db812c763453a0e2443e43c0b",
-  "assessed_main_tree": "70b893b9ad29f96545d8ee2ea0666751a3abdb68",
+  "assessed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+  "assessed_main_tree": "747dfbcf6bc8d33f7da81bfd0a53bc0ce3fdaf4f",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -26,7 +26,8 @@
     "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
     "82887f74aa304e60a705b9174eaff14353f9bd0f",
     "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f",
-    "80ba820edd50aa6db812c763453a0e2443e43c0b"
+    "80ba820edd50aa6db812c763453a0e2443e43c0b",
+    "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095"
   ],
   "assessment_updates": [
     {
@@ -1407,6 +1408,53 @@
       "completed_route_atoms": [
         "adjoint_overlap:B08.1"
       ]
+    },
+    {
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "previous_assessment": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "change_type": "reviewed_overlap_complete_real_C11_C12_C13",
+      "summary": "Distinctly reviewed original C11/C12/C13 proofs add exactly 2+2+2 for adjoint overlap: complete real compact integration, all-source complement and full output extraction. Explicit open PR268 supplier provenance remains.",
+      "route_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:C11",
+        "adjoint_overlap:C12",
+        "adjoint_overlap:C13"
+      ]
     }
   ],
   "evidence_branches": [
@@ -1546,6 +1594,12 @@
       "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
       "state_at_assessment": "open",
       "branch": "work/149-bv-two-gap-20261129"
+    },
+    {
+      "pull_request": 268,
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "state_at_assessment": "open",
+      "branch": "work/dot-openai-november-to-n1-20261201"
     }
   ],
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
@@ -10481,6 +10535,256 @@
       "pull_request": 320,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/80ba820edd50aa6db812c763453a0e2443e43c0b/n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "id": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "a76dcaede34cd6937a0e54a1248c0a24b291a87d",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "id": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/C07_EXACT_QUARTIC_HARD_FIBER_CHART.md"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "id": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "076f60f1139c421823687f582f4d9afa046122e6",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "id": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "blob_sha": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "availability": "open_pull_request",
+      "pull_request": 268,
+      "kind": "proof_note",
+      "id": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "5b8c72856e6fd3c9f4e526fb3f6f2720e9044f5f",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/check_closure_suppliers.py"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d4cc22f04923ec64f3fecb81af96831b68c81bce",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "2dc83544d9e1d77ea362cc83a09c7d230c596e4b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "546352679838f042d444beaaa962aec63f65589b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d7a725748709c6716f04f67032c0ee7fee73c8ea",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "10f631c2eeafa44a1cdeeac235b3e93e025c69af",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_exact_controls_replay.json"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "07caf0ce8d72ab5cb19570454aed0bcbd12d44ef",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "d1af72aece0417379fe188d941534f2701f4c666",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "b9f03cca635ca0720361e9cf3c80dad138fcb118",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/verify_overlap.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/overlap_adjoint_20261205/verify_overlap.py"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "scope_review",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "4d7d4cac645fbbbff8a41714a8ae44df8e96c615",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "finite_certificate",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/finite_cutoff_gauge_probes_certificate.json"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
+      "blob_sha": "cb52063324be09f56871f9149d9218d4f744de34",
+      "availability": "assessed_main",
+      "pull_request": 321,
+      "kind": "proof_note",
+      "id": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6893ea6b1ddaade4a07e1bf34d35a4c49ae75095/n1/research/stage40_connected_20261124/extraction/summed_scalar_ward_and_chern_simons.md"
     }
   ],
   "milestones": [
@@ -19904,24 +20208,61 @@
           "next_action": "Combine this complete small-field component with relative complementary activities, operator extraction and critical physical-source control, then verify every next-step input in C15."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied.",
+          "status": "complete",
+          "closure_note": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+              "sections": "Full proof and reviewed unchanged C11 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "Actual normalized hard gauge products, all 240 independent free links and 80 orbit Haar variables per cell; original smooth collar and positive-exponent adjoint Majorana source law.",
+            "Arbitrary coarse holonomies with the declared sufficiently small intrinsic plaquette cap, bounded nonnegative mass, small positive coupling and the explicit complete-interaction primitive budget. Every supported fine component is integrated.",
+            "Every desired finite real-jet order has its stated positive radius; later inherited quadratic/scalar data must meet the same explicit pre-integration hypotheses rather than being replaced by a new bare action."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No credit for A09/E01 again, no native/Wilson dynamical transfer, and no criterion or weight revision.",
+            "No interacting reflection positivity, B08 renormalized soft-mass identification, C14 physical massless normalization, C15 actual reentry, C16 physical running, C17 induction or C18 normalized-history closure.",
+            "The original open-PR supplier availability remains explicit; a merged review does not relabel its unmerged inputs as assessed main."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied."
+          "next_action": "Prove actual inherited outputs satisfy every stated next-input hypothesis together with critical physical source normalization (C14/C15)."
         }
       },
       "evidence": [
@@ -20124,6 +20465,46 @@
           "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
           "sections": "Full independent 86-atom review",
           "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "The actual compact factor-three overlap gauge integration preserves its full scalar, lifted Pfaffian, retained and original-source coefficients in a common connected norm with finite real jets. Intrinsic hard-fiber charts, nonlinear reconstruction and the true stationary center give volume- and step-label-independent bounds on an explicit incoming interaction domain containing the original bare input."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+          "sections": "Full proof and reviewed unchanged C11 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C11."
         }
       ],
       "dependencies": [
@@ -20321,24 +20702,66 @@
           "next_action": "Use the complete component and exact source/history maps in C15, after the separate C14 critical physical-source estimate, and prove actual output-to-input membership with every parameter and radius; then solve C16 with fixed physical renormalization conditions."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied.",
+          "status": "complete",
+          "closure_note": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+              "sections": "Full proof and reviewed unchanged C12 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "One fixed whitening polynomial and ordinary internal partition, with physical GOOD radius R(g); no increasing-threshold residual quadratic error is discarded.",
+            "All original rough, topological, saturated-source and orbit-Haar terms remain. Exterior coarse histories are explicitly retained with no asserted rare suppression.",
+            "The local geometric accumulation is conditional on the stated admitted input schedule. The exact global density recursion uses the original C10 norms and its explicit extensive envelope; a local log bound is not substituted for a global next-input estimate."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No credit for A09/E01 again, no native/Wilson dynamical transfer, and no criterion or weight revision.",
+            "No interacting reflection positivity, B08 renormalized soft-mass identification, C14 physical massless normalization, C15 actual reentry, C16 physical running, C17 induction or C18 normalized-history closure.",
+            "The original open-PR supplier availability remains explicit; a merged review does not relabel its unmerged inputs as assessed main."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied."
+          "next_action": "Prove actual coarse-domain admission and physical running on common histories; retain the separately proved local complement price in the full C15-C18 induction."
         }
       },
       "evidence": [
@@ -20901,6 +21324,51 @@
           "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
           "sections": "Full independent 86-atom review",
           "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/rare_tags_with_fixed_whitening.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "On the same actual compact incoming domain, fixed whitening and ordinary analytic event tags bound the complete scalar and all-source full-to-GOOD logarithm difference by C exp(-c delta^2/g^2). Finite incidence controls spatial entropy, the stated input schedule gives an explicit local scale sum, and the separate exact C10 history retains all compact GOOD/BAD/EXTERIOR labels and their full coefficient envelope."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_review.md",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C12_scope_receipt.json",
+          "sections": "Full proof and reviewed unchanged C12 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C12."
         }
       ],
       "dependencies": [
@@ -21090,24 +21558,66 @@
           "next_action": "Use the fixed complete extraction with the proved C12 component and actual all-depth reference budgets in C15; establish every next-input condition and the separate C16 physical recursion."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied.",
+          "status": "complete",
+          "closure_note": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient.",
           "closure_evidence": [
             {
-              "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-              "sections": "Full independent 86-atom review",
-              "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+              "sections": "Full proof and reviewed unchanged C13 component scope",
+              "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
             }
           ],
           "hypothesis_checks": [
-            "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The same complete compact incoming domain and original source normalization as C11; no hidden collar holomorphy or division by a physical retained Pfaffian.",
+            "Actual asymmetric-forest symmetries, six full mass channels, forty derivative channels, twenty-one curvature pairs and the vacuum. The scalar mass and dimension-four orientation-odd term are retained.",
+            "Full reference determinant/Haar/collar factors, mixed and coincident-source contacts, source-orbit integration and complete generated higher fermion degrees. Fixed real-jet cover estimates exclude only bulk degree-three Chern-Simons coefficients."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No credit for A09/E01 again, no native/Wilson dynamical transfer, and no criterion or weight revision.",
+            "No interacting reflection positivity, B08 renormalized soft-mass identification, C14 physical massless normalization, C15 actual reentry, C16 physical running, C17 induction or C18 normalized-history closure.",
+            "The original open-PR supplier availability remains explicit; a merged review does not relabel its unmerged inputs as assessed main."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied."
+          "next_action": "Use these actual running coefficients and full remainder in a proved mass prescription and output-to-next-input theorem; no critical trajectory is supplied by extraction alone."
         }
       },
       "evidence": [
@@ -21480,6 +21990,51 @@
           "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
           "sections": "Full independent 86-atom review",
           "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_intrinsic_geometry_review.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "The entire actual compact overlap output has a fixed 68-channel relevant/marginal extraction with complete scalar prefactor, real finite-jet coefficient bounds and an exact bounded all-degree remainder. Exact full-spin/color and clover tests, actual AP lifts and the small-torus dependent-basis prescription retain every higher fermion and original-source coefficient."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_review.md",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
+        },
+        {
+          "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/independent_C11_C13_scope_receipt.json",
+          "sections": "Full proof and reviewed unchanged C13 component scope",
+          "scope": "Distinct internal AI analytic acceptance and exact provenance for C13."
         }
       ],
       "dependencies": [
@@ -28154,7 +28709,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability.",
   "scoring_revision": {
     "from_map_version": "1.5.0",
     "to_map_version": "1.6.0",
@@ -29467,10 +30022,10 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "80ba820edd50aa6db812c763453a0e2443e43c0b",
+      "assessed_main": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "80ba820edd50aa6db812c763453a0e2443e43c0b",
+      "latest_scope_review_commit": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095",
       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a"
     }
   }
