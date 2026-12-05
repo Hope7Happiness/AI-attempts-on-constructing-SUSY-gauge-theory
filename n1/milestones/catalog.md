@@ -776,7 +776,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -844,22 +844,20 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
-**Adjoint overlap assessment.** The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
+**Adjoint overlap assessment.** On every component of the actual closed center-twisted overlap collar, the true donor index obeys the mod-four center flux law. Exact cochain changes, Ward/mass terms, zero-mode saturation and the undivided quarter-turn sign are retained.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Actual adjoint gap and represented plaquette cap 1/60, exact trisection and smooth real bundle comparison, periodic rectangular gauge data and the original AP line.
+- Exact full overlap kernel in one adjoint Majorana orientation; all source coefficients and zero-vacuum sectors. The mass sign law is an undivided polynomial identity.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No native/Wilson credit transfer, renormalized mass or interacting continuum Ward closure.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/overlap_adjoint_20261205/nonabelian_center_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md), sections Full proved and reviewed scope for A09 (assessed main; proof note) — On every component of the actual closed center-twisted overlap collar, the true donor index obeys the mod-four center flux law. Exact cochain changes, Ward/mass terms, zero-mode saturation and the undivided quarter-turn sign are retained.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full proved and reviewed scope for A09 (assessed main; proof note) — On every component of the actual closed center-twisted overlap collar, the true donor index obeys the mod-four center flux law. Exact cochain changes, Ward/mass terms, zero-mode saturation and the undivided quarter-turn sign are retained.
+- [n1/research/overlap_adjoint_20261205/nonabelian_index_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/nonabelian_index_review.md), sections Full proved and reviewed scope for A09 (assessed main; scope review) — Distinct internal scope review of unchanged A09.
 
 **Supporting or partial evidence:**
 
@@ -874,6 +872,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/nonabelian_center_index.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md), sections Full proved and reviewed scope for A09 (assessed main; proof note) — On every component of the actual closed center-twisted overlap collar, the true donor index obeys the mod-four center flux law. Exact cochain changes, Ward/mass terms, zero-mode saturation and the undivided quarter-turn sign are retained.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full proved and reviewed scope for A09 (assessed main; proof note) — On every component of the actual closed center-twisted overlap collar, the true donor index obeys the mod-four center flux law. Exact cochain changes, Ward/mass terms, zero-mode saturation and the undivided quarter-turn sign are retained.
+- [n1/research/overlap_adjoint_20261205/nonabelian_index_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/nonabelian_index_review.md), sections Full proved and reviewed scope for A09 (assessed main; scope review) — Distinct internal scope review of unchanged A09.
 
 ## B
 
@@ -6262,7 +6263,7 @@ Remove regulator defects and establish the complete local Ward identities, colli
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -6327,22 +6328,20 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
-**Adjoint overlap assessment.** No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
+**Adjoint overlap assessment.** The actual thermal rectangular overlap symmetries give the complete spinor mixing basis through dimension 9/2, including mass-spurion channels and cubic Fierz terms; separate divergences, Bianchi identities, target-equation relations and potential anomaly representatives are recorded.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Zero-background thermal rectangular torus, equal-spatial-period permutations only, four reflections, actual AP time and odd physical sources; general center backgrounds act by pullback.
+- Exact overlap axial law and invertible raw source contact; local target-jet quotients with the stated continuum equations, distinct from finite-cutoff contact identities.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No claim of values of mixing coefficients, an interacting insertion expansion, renormalized Ward restoration or continuum supersymmetry.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md), sections Full proved and reviewed scope for E01 (assessed main; proof note) — The actual thermal rectangular overlap symmetries give the complete spinor mixing basis through dimension 9/2, including mass-spurion channels and cubic Fierz terms; separate divergences, Bianchi identities, target-equation relations and potential anomaly representatives are recorded.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full proved and reviewed scope for E01 (assessed main; proof note) — The actual thermal rectangular overlap symmetries give the complete spinor mixing basis through dimension 9/2, including mass-spurion channels and cubic Fierz terms; separate divergences, Bianchi identities, target-equation relations and potential anomaly representatives are recorded.
+- [n1/research/overlap_adjoint_20261205/e01_rectangular_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/e01_rectangular_review.md), sections Full proved and reviewed scope for E01 (assessed main; scope review) — Distinct internal scope review of unchanged E01.
 
 **Supporting or partial evidence:**
 
@@ -6353,6 +6352,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md), sections Full proved and reviewed scope for E01 (assessed main; proof note) — The actual thermal rectangular overlap symmetries give the complete spinor mixing basis through dimension 9/2, including mass-spurion channels and cubic Fierz terms; separate divergences, Bianchi identities, target-equation relations and potential anomaly representatives are recorded.
+- [n1/research/overlap_adjoint_20261205/onsite_axial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/onsite_axial_sources.md), sections Full proved and reviewed scope for E01 (assessed main; proof note) — The actual thermal rectangular overlap symmetries give the complete spinor mixing basis through dimension 9/2, including mass-spurion channels and cubic Fierz terms; separate divergences, Bianchi identities, target-equation relations and potential anomaly representatives are recorded.
+- [n1/research/overlap_adjoint_20261205/e01_rectangular_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/16b339afb085c1c1a8dfa6ca6f02ec49f55d221f/n1/research/overlap_adjoint_20261205/e01_rectangular_review.md), sections Full proved and reviewed scope for E01 (assessed main; scope review) — Distinct internal scope review of unchanged E01.
 
 ### E02
 
