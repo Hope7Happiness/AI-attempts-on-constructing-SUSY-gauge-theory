@@ -189,7 +189,7 @@
   "files": [
     {
       "path": "sources20_temporal_forms.md",
-      "sha256": "5ceb247d19e663d2fe98fb81182256a31372d750b9279df207f681a2ca9dc00b"
+      "sha256": "eab45726590f377f8005744889ee1043f70eb77ba8ec4e2758c644697d234c5d"
     },
     {
       "path": "sources20_temporal_check.py",

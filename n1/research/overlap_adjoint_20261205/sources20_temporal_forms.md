@@ -322,8 +322,7 @@ For positive-time words, the actual reflected-form defect is stated without
 assuming its sign:
 
 \[
- 0\le\sup_{\substack{P\ {
-m supported\ at}\ 1\le t\le N_0/2\\
+ 0\le\sup_{\substack{P\ \mathrm{supported\ at}\ 1\le t\le N_0/2\\
                      \|P\|_\mu\le1}}
        \max\{0,-\langle\Theta P\,P\rangle_m\}\le1.
 \tag{19}
