@@ -7,6 +7,8 @@ $$
 $$
 This can be infinite. Every field with more than $d$ exact zero coordinates has zero weight for that word by the complementary minor. Statements about the logarithm under its absolute measure may assign it any value on this null set. The vacuum uses $d=0$.
 
+The [earlier integrated rank proof](integrated_subsupport_rank.md) already gives the vacuum and top count at the larger thresholds $N^{-\alpha}$ for $0<\alpha<1$, and the two corresponding exponential moments at the larger floor $\beta^{-1/30}$. Here the degree of each absolute signed word fixes its own trimming, and the same mass comparison controls the errors of the rational operator on fields discarded by the rank test.
+
 ### Exponential moment in the original gauge law
 
 Let $I_J$ denote the undivided terminal word, including all noise contacts, with row norms at most one. For every sufficiently large $N$,
@@ -27,6 +29,10 @@ $$
  \frac{2C\beta^{-1/40}+O_r(V^{-1})}{\alpha\log N}.                   \tag{2}
 $$
 Only the normalized top uses removed coordinates in (2). The unrestricted original vacuum estimate retains the entire spectrum. Pointwise on the vacuum support [the count can grow as $V/\beta$ even on low-action fields](physical_low_mode_multiplicity.md). Equation (2) gains a further power $\beta^{-1/40}$ in the mean at a subphysical threshold.
+
+### Necessity of the omitted coordinates on charged gauge fields
+
+For every $d=4j$, $1\le j\le r/8$, both index sectors $\nu=\pm d$ have a strictly positive integral of the matching pure-chirality degree-$d$ saturation against the original gauge weight at each sufficiently large cutoff. This also holds on every prescribed terminal gauge fiber by the [charged pressure theorem (1)](conditional_charged_pressure.md). That saturation is a finite sum of participating $d$-row terms, times physical strength factors strictly positive at finite $N$. In the sector $|\nu|=d$, all lower-degree contractions of such a word vanish because they leave an unsaturated zero coordinate. At least one physical $d$-row word therefore has strictly positive absolute integral there. The choice of word may depend on the fiber and cutoff. For every field in the sector the fine nullity is at least $d$ by the index inequality. Trimming any $s<d$ singular values leaves at least one exact zero on this set of positive word measure. Its logarithmic deficit has infinite mean for any positive floor, even at fixed cutoff. Thus (1) has the least possible trim for a uniform statement over physical degree-$d$ words at each of these degrees. In the full normalized top law the sector $|\nu|=r/2$ also has strictly positive mass by the same charged pressure theorem. Removing fewer than $r/2$ singular values there gives infinite mean. The sufficiency of removing exactly $r/2$ under the full top law is open.
 
 ### Trading auxiliary thickness for the number of exact modes
 

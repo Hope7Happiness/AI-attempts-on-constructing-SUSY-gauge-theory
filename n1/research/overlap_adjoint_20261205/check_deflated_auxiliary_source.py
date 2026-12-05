@@ -1,6 +1,6 @@
 """Exact small quaternionic-line models for the physical low-mode correction."""
 
-from sympy import Matrix, Rational, diag, eye, zeros
+from sympy import Matrix, Poly, Rational, diag, eye, symbols, zeros
 
 
 def rotate(size, i, j):
@@ -48,6 +48,35 @@ def protected_words():
                 assert (modified+source).det() == scalar*(exact+source).det()
                 checks += 1
     return checks
+
+
+def massive_trace_and_chiral_coefficients():
+    # Complex quaternionic multiplicity doubles the trace of these line matrices.
+    chir = diag(1, -1, 1, -1)
+    basis = rotate(4, 0, 1)*rotate(4, 2, 3)
+    free = (eye(4)+chir*basis*chir*basis.T)/2
+    inv_free = free.inv()
+    free_shift = inv_free-eye(4)
+    assert free_shift.T == -free_shift
+    marker = symbols("s")
+    checked = 0
+    for wilson_sign in (chir, -chir, diag(-1, -1, 1, 1)):
+        operator = (eye(4)+chir*wilson_sign)/2
+        increment = (operator-free)*inv_free
+        for mass in (0, Rational(1, 16), Rational(2, 5), 1):
+            massive = mass*eye(4)+(1-mass)*operator
+            difference = massive*inv_free-eye(4)
+            assert difference == (1-mass)*increment+mass*free_shift
+            assert difference.trace() == (1-mass)*increment.trace()
+        for tested in (operator, (eye(4)+Rational(7, 8)*chir*wilson_sign)/2):
+            plus = (eye(4)+chir)/2
+            centered = tested+marker*plus*(eye(4)-tested)
+            additive = Poly((tested+marker*plus).det(), marker)
+            restored = sum(additive.nth(i)*marker**i*(1-marker)**(2-i)
+                           for i in range(3))
+            assert Poly(centered.det()-restored, marker).is_zero
+            checked += 1
+    return checked
 
 
 def main():
@@ -106,9 +135,11 @@ def main():
                 schur += 1
     assert noncommuting and resolved
     protected = protected_words()
+    mass_checks = massive_trace_and_chiral_coefficients()
     print(f"PASS: {cases} vacuum and additive-source comparisons, {resolved} exact zeros "
           f"lifted by the plain rational operator, {schur} terminal Schur comparisons, "
-          f"{noncommuting} noncommuting low projections, {protected} protected source readings")
+          f"{noncommuting} noncommuting low projections, {protected} protected source readings, "
+          f"{mass_checks} exact and rational chiral polynomials")
 
 
 if __name__ == "__main__":
