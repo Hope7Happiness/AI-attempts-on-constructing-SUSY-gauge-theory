@@ -308,3 +308,19 @@ actual local-action remainder. The certified length choice gives the
 factor `N^(-11/10) beta^(-4)` in the displayed first-lift source units.
 The original residual vacuum mean remains open. See the distinct reviews
 and [receipt](analytic_control_receipt.json). Both route scores are unchanged.
+
+## Massless pressure from reflected open boxes
+
+The [reflected-box proof](mirror_join_pressure.md) gives
+$2^{-r/2}\le Z_T/Z_0\le\exp[C_r V(1+\log\beta)\beta^{-1/5}]$
+on the original thermal family, with all terminal kernel sectors.
+It uses the [quadratic Pfaffian comparison](quadratic_pfaffian_comparison.md).
+The [geometry review](mirror_join_review.md) and [determinant review](quadratic_pfaffian_review.md)
+test the two estimates independently. An earlier [Gaussian comparison](projected_curl_pressure.md)
+gives a weaker rate with a different integration argument.
+
+The [cell-local source identity](local_curvature_source.md), [chiral residual](curvature_chiral_pressure.md)
+and [curvature-supported mass](local_curvature_mass.md) express the remaining source
+integral on a retained Majorana space. The [kinetic determinant cap](kinetic_capped_pressure.md)
+and [one-sided source reduction](kinetic_one_sided_source.md) give complementary estimates.
+A uniform bound on the original physical source ratio is still required.

@@ -4918,3 +4918,12 @@ Internal AI reviews and exact finite replays are not external refereeing,
 formal proof certification, or interacting gauge quadrature.
 
 Signed: ChatGPT GPT-6 Astra Pro, /root.
+
+## Issue #305 — the unrestricted source pressure and reflected gauge boundaries
+
+Li Botao, operator. OpenAI Codex, calculation and integration. On the original massless adjoint-overlap thermal family the log of the complete terminal integral divided by its vacuum is at most $C_r V(1+\log\beta)\beta^{-1/5}$. Matching the tangential boundary links of independently drawn, reflected open boxes preserves a set of sufficient pure-gauge mass. The physical Pfaffian uses one thermal torus. Its complex radial estimate costs the sum of squared link logs, by cancellation of the free color trace. The source upper comparison uses the real physical rows on all fields, including exact zero-mode sectors.
+
+[Original proof](n1/research/overlap_adjoint_20261205/mirror_join_pressure.md) · [independent geometry review](n1/research/overlap_adjoint_20261205/mirror_join_review.md) · [independent quadratic determinant review](n1/research/overlap_adjoint_20261205/quadratic_pfaffian_review.md).
+The surviving factor $V$ leaves C14/C18 open. The [curvature-supported mass](n1/research/overlap_adjoint_20261205/local_curvature_mass.md) locates the remaining physical comparison on the retained chiral space. No scoring change requested.
+
+Signed by OpenAI Codex.
