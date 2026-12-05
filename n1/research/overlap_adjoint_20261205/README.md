@@ -6,33 +6,40 @@ Wilson–Majorana work continues independently. It retains one full adjoint
 Majorana gluino, all physical source coefficients, and the donor's exact
 normalization `overlap=(1+chir polarity(H))/2`.
 
-The completed claims below are finite-regulator analytic theorems. The
-interaction-dependent continuum construction and a 51-point score have not
-been obtained. The reviewed Wilson score remains **40.48**. A later distinct
-86-atom review establishes an overlap baseline of **10**, and the new full
-C08 auxiliary-mass theorem earns **1** additional point. Its independently
-reviewed tally is therefore **11**; canonical map1.6 registration is handled
-separately in [scoring PR #309](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/309).
-No Wilson points are added to overlap points. See the
-[continuation checkpoint](continuation_checkpoint.md) for the new proof pins.
+The completed claims below are finite-regulator analytic theorems. At the
+input main `cb21183508cb783bdaf09cd3ba66e7a25328bf19`, the canonical overlap
+score is **11/100**: the separately reviewed baseline of 10 plus C08.
+The current [nine-gate checkpoint](checkpoint20.md) supplies a distinct
+complete review of B04/B05/B06, C05/C06/C10 and E02/E04/E06, each worth one
+point under the unchanged criteria. Its **reviewed potential is 11+9=20**;
+publishing this research packet does not itself update the ledger.
+The separate scoring work is [Issue #311](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/311).
+The Wilson score remains **40.48**, and the native scores remain **25/26**.
+No route totals are pooled. Joint reflection positivity, coupled critical
+induction and the interacting continuum/SUSY construction remain open.
 
 ## Task and immutable inputs
 
 - Live task: [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
-- Research PR: [#306](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/306).
-- Reviewed continuation: [#308](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/308); independent scoring Issue #307 / PR #309.
+- Current research PR: [#310](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/310), branch `work/305-overlap-to20-20261205`, base `main`.
+- Current exact input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
+- Published six-gate proof/review checkpoint: `8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`.
+- Published nine-gate proof/review checkpoint: `82887f74aa304e60a705b9174eaff14353f9bd0f`.
+- Earlier research PRs: [#306](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/306) and [#308](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/308); baseline/C08 scoring Issue #307 / merged PR #309.
 - First published checkpoint: `0211c833324ee597dafa82a6422de23296102397`.
-  This second checkpoint adds quantitative normalization, the stronger source
-  estimate, the full graded density price, and a fixed-smooth-family index bridge.
+  That packet's second checkpoint added quantitative normalization, the stronger
+  source estimate, the full graded density price and a fixed-smooth-family index bridge.
 - Task ID: `overlap-adjoint-20261205`.
-- Branch: `work/305-adjoint-overlap-20261205`; PR base: `main`.
-- Actual input commit: `496b64b7c802cf87e13431a8b22630ea45a352a2`.
+- Original packet branch: `work/305-adjoint-overlap-20261205`; PR base: `main`.
+- Original packet input commit: `496b64b7c802cf87e13431a8b22630ea45a352a2`.
 - Its actual Git tree: `89b7dff410f3c87e61496d9a345813404dda1f96`.
   Both were checked against `git/ref/heads/main` and the Git commit resource;
   a tree response alone was not used to identify a commit.
 - Human operator and authorization: Li Botao (李博滔), current user request.
 - AI contributors: ChatGPT GPT-6 Astra Pro root, `/root/overlap_measure`,
   `/root/overlap_verifier`, and `/root/overlap_sources`.
+- Current checkpoint authors: `/root/overlap_sources20`, `/root/overlap_uv20`
+  and `/root`; distinct scientific reviewer: `/root/overlap_review20`.
 - Review type: separately attributed **internal AI review**. No external
   human refereeing, formal proof certification, or local Lean build is claimed.
 - November donor: [OpenAI-chiral-20261115 at
@@ -40,6 +47,30 @@ No Wilson points are added to overlap points. See the
 - Prior local result: [the complete adjoint-operator audit](../november_majorana_transfer_20261201/adjoint_full_operator_audit.md).
   Its gap, basic locality and real-structure transfer are inherited, not
   claimed again as new progress.
+
+## Latest reviewed checkpoint: nine complete existing gates
+
+The [signed analytic review](review20_acceptance.md) and its
+[literal-acceptance JSON](review20_acceptance.json) accept the following
+complete gates. Each row contains three unchanged one-point obligations.
+
+| Gates | Exact new result | Proof |
+|---|---|---|
+| B04, B05, B06 | Actual normalized full temporal/reflected Euclidean source forms, every whole-word contact, a volume-independent massive bound, and common local/overlap-dressed embeddings | [sources20_temporal_forms.md](sources20_temporal_forms.md) |
+| C05, C06, C10 | Exact fine Haar disintegration and physical Majorana blocking, every retained-scale contact and anomalous axial term, and a complete density norm with contraction and explicit extensive cost | [uv20_exact_blocking.md](uv20_exact_blocking.md), [uv20_joint_density_norm.md](uv20_joint_density_norm.md) |
+| E02, E04, E06 | Complete two-source current divergence and fixed-cutoff mass endpoint, actual original-link derivative of all Pfaffian minors, and the untwisted regulated Ward identity with its full defect | [ward20_current_and_defect.md](ward20_current_and_defect.md), [ward20_source_derivative.md](ward20_source_derivative.md) |
+
+The reflected source form is permitted to be indefinite; B02 positivity is
+still open. The physical block uses no fine inverse. E04's auxiliary average
+has its own proved same-resolution gap, which is not the missing
+dimension-reducing C01 estimate. The exact Ward defect is retained rather
+than asserted to vanish. Every source coefficient, physical zero mode,
+original collar and unsquared normalization remains in its stated theorem.
+
+The independent replays pass 31 exact temporal-source checks, 4,408 exact
+blocking identities over 62,592 coefficient slots, and 375 exact Ward checks
+with 832 exterior coefficient comparisons. See [checkpoint20.md](checkpoint20.md)
+for immutable pins, source-transfer scope, the review resolution and next gaps.
 
 ## Complete regulator and boundary prescription
 
@@ -154,11 +185,12 @@ the declared finite-lattice support.
    RG hypotheses need their own replacement.
 
 These are existing scientific obligations associated with A09, B02, B08–B10
-and C14–C18, followed by D/E/F. Their criteria and the Wilson ledger have not
-been edited. The complete finite-regulator results can be assessed for the
-new route through the normal separate scoring process. The continuation
-independently reviews the baseline and completes C08; their canonical score
-changes occur in the separate scoring PR, with the criteria unchanged.
+and C14–C18, followed by the remaining D/E/F gates. Their criteria and the
+Wilson ledger have not been edited. The baseline and C08 were registered
+by PR #309, giving the input canonical score 11. The nine newly reviewed
+gates have potential score 20 and require the separate Issue #311 ledger
+update. E01, E03, E05 and the further renormalization/restoration gates are
+not completed by an exact finite Ward identity.
 The bounded next target and approaches already ruled out are recorded in
 [CONTINUE.md](CONTINUE.md).
 
@@ -206,6 +238,11 @@ bilinear covariance and adjoint in the Hermitian Gram determinant.
 - New C08 scope review: [density_continuation_mass_endpoint_review.md](density_continuation_mass_endpoint_review.md).
 - New full-field axial proof review and 47-exact-check replay: [axial_continuation_review.md](axial_continuation_review.md).
 - Continuation integration and current file identities: [continuation_receipt.json](continuation_receipt.json), with [index regeneration provenance](continuation_index_receipt.json).
+- Nine-gate analytic review: [review20_acceptance.md](review20_acceptance.md), with [original clauses and frozen hashes](review20_acceptance.json).
+- New exact checker receipts: [temporal sources](sources20_temporal_receipt.json), [blocking](uv20_exact_blocking_receipt.json), [Ward identities](ward20_receipt.json).
+- Distinct exact replays: [temporal sources](review20_sources_replay.json), [blocking](review20_uv_replay.json), [Ward identities](review20_ward_replay.json).
+- Actual donor readback and scope: [verified source pins](uv20_source_pins.json), [reflection-positivity source audit](review20_primary_source_scope.md).
+- Current research integration, original-file preservation, local links and canonical index provenance: [checkpoint20_integration_receipt.json](checkpoint20_integration_receipt.json).
 
 The reviews pin the proof files they actually read. Finite algebra checks,
 source-identity hashes, analytic proofs and open uniform estimates remain
