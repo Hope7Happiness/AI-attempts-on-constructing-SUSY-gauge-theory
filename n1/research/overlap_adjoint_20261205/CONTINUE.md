@@ -7,16 +7,21 @@ Date: 5 December 2026 (Asia/Shanghai). Task #305, current research PR #310.
 ## Resume from the nine-gate proof and separate score state
 
 Read this packet's README, the live Issue and the newest main revision first.
-Current branch: `work/305-overlap-to20-20261205`, based on main
+Merged research branch: `work/305-overlap-to20-20261205`, based on main
 `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
 The six-gate B/C proof checkpoint is
 `8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`; the complete nine-gate proof and
 distinct review are pinned at `82887f74aa304e60a705b9174eaff14353f9bd0f`.
 Read [checkpoint20.md](checkpoint20.md) and the [signed review](review20_acceptance.md).
-The input canonical overlap score is **11**, registered by merged PR #309.
-New complete B04/B05/B06, C05/C06/C10 and E02/E04/E06 give **reviewed
-potential 20**. The separate [scoring Issue #311](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/311)
-owns the ledger update. Research publication or merging alone changes no score.
+The input canonical overlap score was **11**, registered by merged PR #309.
+New complete B04/B05/B06, C05/C06/C10 and E02/E04/E06 are now recorded in
+the separate published **20-point scoring checkpoint**
+[`a905311353a44b5a1f2ada90d032f6bf88018248`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a905311353a44b5a1f2ada90d032f6bf88018248/n1/milestones/assessment.json),
+in [PR #312](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/312)
+for [Issue #311](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/311).
+Research PR #310 merged at `beb10b7a1afeb099cbf613cef5b964d003d16038`.
+Its historical score11/potential20 statements describe the research publication
+before this separate accounting update; the nine gates must not be credited again.
 Wilson remains 40.48 and native routes remain 25/26; their work stays separate.
 
 The packet now has an actual single-Majorana source polynomial, positive
@@ -121,8 +126,9 @@ Keep a distinct reviewer, precise full-field scope, exact source pins and
 the actual commands run. A new route assessment belongs in a separate scoring
 PR after complete existing criteria are satisfied. The present packet makes
 no claim of joint positivity, multiscale closure, a continuum theory or
-supersymmetry restoration. Its nine accepted gates give reviewed potential
-20; the input canonical ledger remains 11 until the separate scoring update.
+supersymmetry restoration. Its nine accepted gates are recorded in the
+separate published score-20 checkpoint pinned above; the research input's
+score11 remains a historical baseline, not the current scoring checkpoint.
 Research merging alone awards no construction points. C08 is already scored
 and is not counted again. The current integration receipt records immutable
 proof inputs and index provenance without assigning credit.

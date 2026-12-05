@@ -8,12 +8,16 @@ normalization `overlap=(1+chir polarity(H))/2`.
 
 The completed claims below are finite-regulator analytic theorems. At the
 input main `cb21183508cb783bdaf09cd3ba66e7a25328bf19`, the canonical overlap
-score is **11/100**: the separately reviewed baseline of 10 plus C08.
+score was **11/100**: the separately reviewed baseline of 10 plus C08.
 The current [nine-gate checkpoint](checkpoint20.md) supplies a distinct
 complete review of B04/B05/B06, C05/C06/C10 and E02/E04/E06, each worth one
-point under the unchanged criteria. Its **reviewed potential is 11+9=20**;
-publishing this research packet does not itself update the ledger.
-The separate scoring work is [Issue #311](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/311).
+point under the unchanged criteria. The separate published scoring checkpoint
+now records **20/100 = 11+6+3**, at actual commit
+[`a905311353a44b5a1f2ada90d032f6bf88018248`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a905311353a44b5a1f2ada90d032f6bf88018248/n1/milestones/assessment.json).
+See scoring [PR #312](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/312)
+and [Issue #311](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/311).
+Research PR #310 was merged at `beb10b7a1afeb099cbf613cef5b964d003d16038`;
+its historical checkpoint records correctly distinguish research from accounting.
 The Wilson score remains **40.48**, and the native scores remain **25/26**.
 No route totals are pooled. Joint reflection positivity, coupled critical
 induction and the interacting continuum/SUSY construction remain open.
@@ -21,8 +25,8 @@ induction and the interacting continuum/SUSY construction remain open.
 ## Task and immutable inputs
 
 - Live task: [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
-- Current research PR: [#310](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/310), branch `work/305-overlap-to20-20261205`, base `main`.
-- Current exact input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
+- Merged research PR: [#310](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/310), branch `work/305-overlap-to20-20261205`, base `main`.
+- Research input main: `cb21183508cb783bdaf09cd3ba66e7a25328bf19`.
 - Published six-gate proof/review checkpoint: `8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a`.
 - Published nine-gate proof/review checkpoint: `82887f74aa304e60a705b9174eaff14353f9bd0f`.
 - Earlier research PRs: [#306](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/306) and [#308](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/308); baseline/C08 scoring Issue #307 / merged PR #309.
@@ -188,8 +192,8 @@ These are existing scientific obligations associated with A09, B02, B08–B10
 and C14–C18, followed by the remaining D/E/F gates. Their criteria and the
 Wilson ledger have not been edited. The baseline and C08 were registered
 by PR #309, giving the input canonical score 11. The nine newly reviewed
-gates have potential score 20 and require the separate Issue #311 ledger
-update. E01, E03, E05 and the further renormalization/restoration gates are
+gates are recorded at score 20 by the separate Issue #311 / PR #312 scoring
+checkpoint pinned above. E01, E03, E05 and the further renormalization/restoration gates are
 not completed by an exact finite Ward identity.
 The bounded next target and approaches already ruled out are recorded in
 [CONTINUE.md](CONTINUE.md).

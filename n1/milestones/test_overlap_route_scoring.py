@@ -15,6 +15,7 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import tempfile
 import unittest
 from unittest import mock
 
@@ -40,6 +41,7 @@ manager = module('overlap_independent_manager', HERE / 'manage.py')
 legacy = module('overlap_frozen_manager', FROZEN / 'manage.py')
 builder = module('overlap_independent_builder', HERE / 'apply_overlap_route_revision.py')
 coordination = module('overlap_independent_coordination', ROOT / 'coordination/manage.py')
+incremental = module('overlap_independent_increment', HERE / 'apply_overlap_proof_update.py')
 
 
 def read(path):
@@ -103,7 +105,9 @@ class OverlapRouteScoring(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.previous = read(FROZEN / 'ledger.json')
-        cls.current = read(HERE / 'ledger.json')
+        # Preserve all original eleven-point assertions against the exact
+        # published ledger. Later proof awards are tested independently below.
+        cls.current = incremental.frozen_baseline()
         cls.baseline_review = read(ROOT / PACKET / 'overlap_baseline_review.json')
 
     def test_01_exact_published_input_bytes(self):
@@ -219,7 +223,8 @@ class OverlapRouteScoring(unittest.TestCase):
         products = manager.products(data)
         self.assertEqual(manager.exact_json(data), original)
         for name, content in products.items():
-            self.assertEqual(content.encode(), (HERE / name).read_bytes(), name)
+            self.assertEqual(git_blob(content.encode()),
+                             incremental.read_manifest()['baseline']['product_blobs'][name], name)
 
     def test_11_four_route_tables_and_separate_maximum_headline(self):
         products = manager.products(self.current)
@@ -452,6 +457,188 @@ class OverlapRouteScoring(unittest.TestCase):
         self.assertEqual(coordination.post_revision_deltas(assessment, set(ROUTES),
                          {item['id'] for item in data['milestones']}),
                          dict(zip(ROUTES, (0, 0, 2, 1))))
+
+
+class OverlapNineGateIncrement(unittest.TestCase):
+    """Published proof pins; in-memory availability fixtures make no publication claim."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.baseline = incremental.frozen_baseline()
+        cls.arguments = {
+            'assessed_main': cls.baseline['assessed_main'],
+            'assessed_main_tree': cls.baseline['assessed_main_tree'],
+            'availability': 'open_pull_request',
+        }
+        cls.candidate = incremental.build(cls.baseline, **cls.arguments)
+
+    def test_23_exact_nine_gate_change_and_unchanged_all_route_payloads(self):
+        incremental.audit_increment(self.baseline, self.candidate)
+        self.assertEqual(manager.validate(self.candidate), [])
+        result = manager.assess(self.candidate)
+        self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 20))))
+        self.assertEqual([category['scores']['adjoint_overlap'] for category in result['categories']],
+                         [9, 4, 4, 0, 3, 0])
+        self.assertEqual(result['atomic_status_counts']['adjoint_overlap']['complete'], 19)
+        self.assertEqual(set(atoms(self.candidate)) - set(atoms(self.baseline)),
+                         {'adjoint_overlap:' + name for name in incremental.NINE})
+        before, after = nodes(self.baseline), nodes(self.candidate)
+        for identifier in before:
+            for route in OLD_ROUTES:
+                self.assertEqual(before[identifier]['routes'][route], after[identifier]['routes'][route])
+        for identifier in ('A09', 'B02', 'B03', 'B07', 'B08', 'B09', 'B10', 'C01', 'C14', 'E01', 'E03', 'E05'):
+            self.assertEqual(before[identifier]['routes']['adjoint_overlap'], after[identifier]['routes']['adjoint_overlap'])
+
+    def test_24_two_distinct_actual_updates_keep_the_baseline_and_C08_history(self):
+        before = self.baseline['assessment_updates']
+        self.assertEqual(self.candidate['assessment_updates'][:len(before)], before)
+        updates = manager.post_revision_updates(self.candidate)
+        self.assertEqual([update['commit'] for update in updates],
+                         [MASS_COMMIT, incremental.CHECKPOINT_COMMIT, incremental.FINAL_COMMIT])
+        self.assertEqual([update['route_point_deltas_rational'] for update in updates],
+                         [records(1), records(6), records(3)])
+        self.assertTrue(all(update['accounting_only_point_deltas_rational'] == records() for update in updates))
+        for key in ('scoring_revision', 'scoring_revision_history', 'unscored_guardrails', 'priority_queue'):
+            self.assertEqual(self.candidate[key], self.baseline[key], key)
+
+    def test_25_changed_input_or_repeated_application_cannot_award_credit(self):
+        for mode in ('criterion', 'weight', 'old_route', 'history', 'revision'):
+            changed = copy.deepcopy(self.baseline)
+            if mode == 'criterion':
+                nodes(changed)['B04']['acceptance'].append('Synthetic changed criterion.')
+            elif mode == 'weight':
+                nodes(changed)['B04']['weight'] = 2
+            elif mode == 'old_route':
+                nodes(changed)['E07']['routes']['wilson_majorana']['closure_note'] += ' Changed.'
+            elif mode == 'history':
+                changed['assessment_updates'][0]['summary'] += ' Changed.'
+            else:
+                changed['scoring_revision']['review_status'] = 'pending'
+            with self.subTest(mode=mode), self.assertRaisesRegex(ValueError, 'exact published overlap11'):
+                incremental.build(changed, **self.arguments)
+        with self.assertRaisesRegex(ValueError, 'already applied'):
+            incremental.build(self.candidate, **self.arguments)
+        self.assertEqual(git_blob(incremental.encoded(self.baseline)), incremental.INPUT_BLOB)
+
+    def test_26_incorrect_publication_manifest_and_source_bytes_are_rejected(self):
+        for mode in ('duplicate_commit', 'wrong_blob', 'wrong_gate', 'wrong_increment'):
+            manifest = incremental.read_manifest()
+            if mode == 'duplicate_commit':
+                manifest['updates'][1]['commit'] = manifest['updates'][0]['commit']
+            elif mode == 'wrong_blob':
+                manifest['source_pins'][0]['blob_sha'] = manifest['source_pins'][1]['blob_sha']
+            elif mode == 'wrong_gate':
+                manifest['updates'][0]['atomic_ids'][0] = 'B02'
+            else:
+                manifest['updates'][0]['increment'] = 7
+            with self.subTest(mode=mode), self.assertRaisesRegex(ValueError, 'manifest changed'):
+                incremental.build(self.baseline, manifest=manifest, **self.arguments)
+        target = incremental.read_manifest()['source_pins'][0]['local_path']
+        def altered_reader(path):
+            raw = (ROOT / path).read_bytes()
+            return raw + b'\n' if path == target else raw
+        with self.assertRaisesRegex(ValueError, 'Published source blob mismatch'):
+            incremental.build(self.baseline, reader=altered_reader, **self.arguments)
+        for value in ('', 'pending', '0' * 40, 'a' * 40, incremental.FINAL_COMMIT[:12]):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, 'observed full immutable SHA'):
+                incremental.build(self.baseline, **{**self.arguments, 'assessed_main': value})
+
+    def test_27_distinct_review_must_match_every_literal_acceptance_and_dependency(self):
+        review = json.loads((ROOT / PACKET / 'review20_acceptance.json').read_text())
+        incremental.validate_review(self.baseline, review, incremental.NINE)
+        for mode in ('acceptance', 'dependency', 'partial', 'weight', 'missing_atom', 'reviewer', 'increment'):
+            changed = copy.deepcopy(review)
+            if mode == 'acceptance':
+                changed['atomic_review'][0]['acceptance'][0] += ' Changed.'
+            elif mode == 'dependency':
+                changed['atomic_review'][0]['dependencies_unchanged'].pop()
+            elif mode == 'partial':
+                changed['atomic_review'][0]['status'] = 'partial'
+            elif mode == 'weight':
+                changed['atomic_review'][0]['credit_rational'] = '2'
+            elif mode == 'missing_atom':
+                changed['completed_atomic_ids'].pop()
+            elif mode == 'reviewer':
+                changed['reviewer'] = changed['authors'][0]
+            else:
+                changed['new_mathematical_increment_rational'] = '10'
+            with self.subTest(mode=mode), self.assertRaises(ValueError):
+                incremental.validate_review(self.baseline, changed, incremental.NINE)
+
+    def test_28_output_guard_rejects_extra_credit_replays_and_old_payload_mutations(self):
+        for mode in ('old_route', 'criterion', 'delta', 'accounting', 'commit', 'atom', 'old_evidence', 'old_history'):
+            changed = copy.deepcopy(self.candidate)
+            if mode == 'old_route':
+                nodes(changed)['E07']['routes']['wilson_majorana']['closure_note'] += ' Changed.'
+            elif mode == 'criterion':
+                nodes(changed)['B04']['dependencies'].pop()
+            elif mode == 'delta':
+                changed['assessment_updates'][-1]['route_point_deltas_rational'] = records(4)
+            elif mode == 'accounting':
+                changed['assessment_updates'][-1]['accounting_only_point_deltas_rational'] = records(1)
+            elif mode == 'commit':
+                changed['assessment_updates'][-1]['commit'] = incremental.CHECKPOINT_COMMIT
+            elif mode == 'atom':
+                changed['assessment_updates'][-1]['completed_route_atoms'][0] = 'adjoint_overlap:C08'
+            elif mode == 'old_evidence':
+                changed['evidence'][0]['kind'] = 'finite_certificate'
+            else:
+                changed['assessment_updates'][0]['summary'] += ' Changed.'
+            with self.subTest(mode=mode), self.assertRaises(ValueError):
+                incremental.audit_increment(self.baseline, changed)
+
+    def test_29_candidate_output_never_writes_live_ledger_or_history(self):
+        watched = (HERE / 'ledger.json', HERE / 'assessment.json', FROZEN / 'ledger.json')
+        original = {path: path.read_bytes() for path in watched}
+        with tempfile.TemporaryDirectory(prefix='overlap20-scoring-') as directory:
+            output = Path(directory) / 'candidate'
+            products = incremental.write_candidate(self.candidate, output)
+            self.assertEqual(set(products), {'ledger.json', 'README.md', 'catalog.md', 'assessment.json', 'obstructions.md'})
+            self.assertEqual(read(output / 'ledger.json'), self.candidate)
+            for name, expected in manager.products(self.candidate).items():
+                self.assertEqual((output / name).read_text(), expected, name)
+            with self.assertRaisesRegex(ValueError, 'new or empty'):
+                incremental.write_candidate(self.candidate, output)
+        with self.assertRaisesRegex(ValueError, 'outside the repository'):
+            incremental.write_candidate(self.candidate, HERE / 'candidate')
+        for path, raw in original.items():
+            self.assertEqual(path.read_bytes(), raw)
+
+    def test_30_availability_is_explicit_and_never_relabels_old_evidence(self):
+        # These are in-memory structural availability fixtures. They do not
+        # assert that the new proof was on the historical observed main.
+        opened = manager.assess(self.candidate)
+        self.assertEqual(opened['main_only_route_scores']['adjoint_overlap'], 11)
+        merged = incremental.build(self.baseline, **{**self.arguments, 'availability': 'assessed_main'})
+        result = manager.assess(merged)
+        self.assertEqual(result['main_only_route_scores']['adjoint_overlap'], 20)
+        self.assertEqual(merged['evidence'][:len(self.baseline['evidence'])], self.baseline['evidence'])
+        self.assertEqual(result['headline_score'], Fraction(1012, 25))
+        previous = manager.assess(self.baseline)
+        for route in OLD_ROUTES:
+            self.assertEqual(result['main_only_route_scores'][route], previous['main_only_route_scores'][route])
+        self.assertEqual(result['main_only_headline_score'],
+                         max(Fraction(20), *(previous['main_only_route_scores'][route] for route in OLD_ROUTES)))
+
+    def test_31_coordination_accepts_exact_twenty_without_pooling_routes(self):
+        assessment = manager.assess(self.candidate)
+        coordination.validate(*coordination_fixture(assessment))
+        self.assertEqual(coordination.post_revision_deltas(assessment, set(ROUTES),
+                         {item['id'] for item in self.candidate['milestones']}),
+                         dict(zip(ROUTES, (0, 0, 0, 10))))
+        assessment['assessment_updates'].append(copy.deepcopy(assessment['assessment_updates'][-1]))
+        with self.assertRaises(coordination.Invalid):
+            coordination.validate(*coordination_fixture(assessment))
+
+    def test_32_live_accounting_is_exact_baseline_or_the_reviewed_increment(self):
+        live = read(HERE / 'ledger.json')
+        if git_blob(incremental.encoded(live)) == incremental.INPUT_BLOB:
+            self.assertEqual(live, self.baseline)
+        else:
+            incremental.audit_increment(self.baseline, live)
+        self.assertEqual(manager.validate(live), [])
+        for name, expected in manager.products(live).items():
+            self.assertEqual((HERE / name).read_text(), expected, name)
 
 
 if __name__ == '__main__':
