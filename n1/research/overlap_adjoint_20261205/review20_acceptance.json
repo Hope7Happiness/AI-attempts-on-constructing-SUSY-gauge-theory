@@ -2,7 +2,8 @@
   "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_review20",
   "authors": [
     "ChatGPT GPT-6 Astra Pro /root/overlap_sources20",
-    "ChatGPT GPT-6 Astra Pro /root/overlap_uv20"
+    "ChatGPT GPT-6 Astra Pro /root/overlap_uv20",
+    "ChatGPT GPT-6 Astra Pro root"
   ],
   "human_operator": "Li Botao (李博滔)",
   "date": "2026-12-05",
@@ -10,23 +11,22 @@
   "review_type": "Distinct-agent internal analytic acceptance with independent checker replay; no external referee or Lean certification.",
   "input_main": "cb21183508cb783bdaf09cd3ba66e7a25328bf19",
   "route": "adjoint_overlap",
-  "decision": "Accept six unchanged complete one-point gates B04,B05,B06,C05,C06,C10. Ward candidates not yet accepted by this checkpoint.",
+  "decision": "Accept nine unchanged complete one-point gates B04,B05,B06,C05,C06,C10,E02,E04,E06, with their exact finite/massive scope and explicitly retained defects.",
   "baseline_score_rational": "11",
-  "new_mathematical_increment_rational": "6",
-  "reviewed_checkpoint_score_rational": "17",
+  "new_mathematical_increment_rational": "9",
+  "reviewed_checkpoint_score_rational": "20",
   "completed_atomic_ids": [
     "B04",
     "B05",
     "B06",
     "C05",
     "C06",
-    "C10"
-  ],
-  "pending_candidates_without_credit": [
+    "C10",
     "E02",
     "E04",
     "E06"
   ],
+  "pending_candidates_without_credit": [],
   "unchanged_other_route_totals": {
     "native_original": "25",
     "native_corners": "26",
@@ -142,6 +142,62 @@
         "C05"
       ],
       "decision_reason": "Explicit complete gauge-dependent exterior/source norm, product/Gram contraction/conditional Haar-and-fermion integration/physical-rescaling bounds for the actual map, with explicit extensive density cost and no physical inverse."
+    },
+    {
+      "id": "E02",
+      "title": "Derive the exact separated bare-current defect on the joint fluctuating measure",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Derive the complete smeared two-fermion current divergence identity with its exact gauge-force coefficient on the fluctuating gauge integral.",
+        "Justify the zero-mass limit with source minors, including all kernel strata, and identify which topological sectors contribute.",
+        "Retain the nonzero dynamical defect instead of labeling the bare current conserved."
+      ],
+      "acceptance_sha256": "1943ba85b8ab76b7a3610eb07172a8e61eb1a025b4cdc4665fa4044aafd21b9d",
+      "dependencies_unchanged": [
+        "A04",
+        "A07"
+      ],
+      "decision_reason": "Full smeared actual clover-current divergence with exact fluctuating Wilson-plus-collar force, literal-overlap factor2, correct positive-exponent source contacts inside the gauge average, all dynamic defects and the raw-minor normalized mass-zero limit on all kernel strata."
+    },
+    {
+      "id": "E04",
+      "title": "Differentiate the physical two-source functional through its zero modes and Haar collar",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Write the first original-link derivative of the unnormalized current-source coefficient as a finite sum of Pfaffian minors, differentiating both test rows and the covariant average.",
+        "Retain the derivative of the gapped scalar weight and all zero-, two-, and four-position minors, including a nonzero derivative of a vanishing two-source coefficient.",
+        "Prove the finite-cutoff source-inclusive Haar integration-by-parts identity with the actual admissibility collar and actual gauge action."
+      ],
+      "acceptance_sha256": "2951c13b0c71b834ff9914f2c0638c6bf9b787628ac4c7c6bd6edeb85fce8a4c",
+      "dependencies_unchanged": [
+        "E02",
+        "A04",
+        "A08"
+      ],
+      "decision_reason": "Exact same-resolution covariant source lift with proved gap m+1/4, retained scalar Pfaffian and physical zero-mode bijection, complete original-link differentiated tests/average/resolvent and all0/2/4 minors, actual192-mode vanishing-coefficient derivative and full supported Haar/collar identity."
+    },
+    {
+      "id": "E06",
+      "title": "Write the full regulated supersymmetry Ward functional for arbitrary physical sources",
+      "weight_rational": "1",
+      "status": "complete",
+      "credit_rational": "1",
+      "acceptance": [
+        "Choose an actual change of the regulated gauge and Majorana variables, or an equivalent exact source identity, representing the full untwisted supersymmetry parameter.",
+        "Derive all action, measure, source, bundle-identification, averaging, and domain terms for an arbitrary finite list of physical insertions.",
+        "State one exact regulator-level defect functional; do not infer it from the algebraic square of a continuum variation evaluated on bosonic probes."
+      ],
+      "acceptance_sha256": "4e3c4ccfece7b4367e7b334f4a18ce5b4eadd541608f962cec42905ba2333d64",
+      "dependencies_unchanged": [
+        "E02",
+        "E04",
+        "A04"
+      ],
+      "decision_reason": "Actual full four-component untwisted gauge/Majorana variation with zero explicit product divergence, exact complete action/source/frame/average/domain variation and all retained mass/kinetic/product/Bianchi/cubic/collar defects; arbitrary finite parity and thermal seam retained."
     }
   ],
   "replay": [
@@ -157,6 +213,13 @@
       "exact_identities": 4408,
       "coefficient_slots": 62592,
       "fixture_scope": "Rectangular complete algebraic controls and noncommuting SU(2)-subgroup fibers; all-volume physical geometry/Haar/norm supplied analytically."
+    },
+    {
+      "command": "python n1/research/overlap_adjoint_20261205/ward20_check.py --output n1/research/overlap_adjoint_20261205/review20_ward_replay.json",
+      "exit_code": 0,
+      "exact_checks": 375,
+      "full_exterior_coefficient_comparisons": 832,
+      "fixture_scope": "Complete donor Clifford/current and odd-derivative signs, all singular/nonsingular finite plus-Schur/minor controls, and actual192-mode thermal coefficient response. All-field Haar/collar/Ward results also reviewed analytically."
     }
   ],
   "source_files_independently_read": [
@@ -250,9 +313,56 @@
     },
     {
       "path": "review20_acceptance.md",
-      "sha256": "765a426b0498cf0a2ab6b06f63020888867390134bc2a66ff04aa5ba0ae078da",
-      "bytes": 16408
+      "sha256": "4d12ba0d86f2799304c3bb7b455547beef36905f99ed39143dfd6e3e746827d0",
+      "bytes": 25446
+    },
+    {
+      "path": "ward20_current_and_defect.md",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "bytes": 17934
+    },
+    {
+      "path": "ward20_source_derivative.md",
+      "sha256": "b02f63285117a581b6028fd7d3957ca5a93ae01e0f06a3f10e12b083267a4e2e",
+      "bytes": 14794
+    },
+    {
+      "path": "ward20_check.py",
+      "sha256": "220459982359c786963ddac1b1701385d9f4775181185f592c94a3e82f02778d",
+      "bytes": 13330
+    },
+    {
+      "path": "ward20_receipt.json",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "bytes": 16576
+    },
+    {
+      "path": "review20_ward_replay.json",
+      "sha256": "6378a871a782be246d1d7ef72896b4d335442e167c9e8ee64bd5d606add7f176",
+      "bytes": 16576
     }
   ],
-  "signed": "ChatGPT GPT-6 Astra Pro /root/overlap_review20, under Li Botao"
+  "signed": "ChatGPT GPT-6 Astra Pro /root/overlap_review20, under Li Botao",
+  "target20_reached": true,
+  "six_gate_checkpoint": {
+    "commit": "61242d2e5dd580fce85cf9ba88379de67981b388",
+    "reviewed_score_rational": "17",
+    "completed_atomic_ids": [
+      "B04",
+      "B05",
+      "B06",
+      "C05",
+      "C06",
+      "C10"
+    ],
+    "review_md_sha256": "765a426b0498cf0a2ab6b06f63020888867390134bc2a66ff04aa5ba0ae078da",
+    "review_json_sha256": "1935737c7ce6024285ae539dfdf092edf1df5520bc6b6cf23044df76c310bb65",
+    "scope": "Frozen six-gate scientific-review checkpoint published before the Ward candidates received any review credit."
+  },
+  "review_resolutions": [
+    "B05 physical-spacing conversion and sampled-source norms expanded explicitly before acceptance.",
+    "Source checker SymPy Boolean-index compatibility issue corrected before independent successful replay; no analytic theorem change.",
+    "Ward overlapping-support contact corrected to retain fluctuating gamma(F(U)) inside the normalized gauge expectation before acceptance.",
+    "Complete derivative/current/collar signs checked in the fixed PLUS Gaussian convention; no Wilson sign substitution."
+  ]
 }
