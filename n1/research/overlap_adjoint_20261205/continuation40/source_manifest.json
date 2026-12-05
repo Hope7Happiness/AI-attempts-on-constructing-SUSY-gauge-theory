@@ -670,6 +670,56 @@
       "git_blob_sha1": "cb52063324be09f56871f9149d9218d4f744de34",
       "sha256": "781066cbbbb9a51eaf0c488611579625f89e6993caf451e309c63c7846d5553f",
       "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_ward_mass_response.py",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "76e412e4ec6a94d73991c38c30bc5e3df4dd72c0",
+      "sha256": "227a085f50f348bb1702f5e811eaa6d368b7ccdc2372221aa5ea48489f5d9b47",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "0cc1b38a7d200f061d327672fd5fe32d018522dd",
+      "sha256": "110285da06b0800afbd615f02e24fe2c6672d1acec230553858acd80a2e1ac25",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_response.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "bfeb3590a2e32586bb552a71563ea9ea547b0acd",
+      "sha256": "7437b5e86fe19784ecea6171135ed5014cfebee539b6643b9e9f1a4b240b56f8",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "fc1c39faf64bc4b5cce671e96d3e1a71420d1e04",
+      "sha256": "87b32e1cf63e0f12a8b4657abd61a34dd846b101ca36657c876477df150194dd",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "83ea69001d9182be90bd69ea759b6ae159521cc6",
+      "sha256": "66e1e30b3dafe3d53b2618d7dd86a93731ea8dead0e6acc376536c9391f6408b",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/c13_criterion_review.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "4e7c03f860ddf612eb9c8f2b387fd921939a82fb",
+      "sha256": "34497546d07870f66665617a1db25740f039655a9e14a15493c2756ca2382ae8",
+      "availability": "observed_main"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/cover_templates_and_bulk_jets.md",
+      "commit": "6efdd39587b3e389dc55120e251261527efd5f2a",
+      "git_blob_sha1": "3ff20beb76acd33692f4183f245df5f404adf714",
+      "sha256": "81c4565f2ea9dbc3c71250737c0d224b72f984f2acbfd95be3434da1940e040d",
+      "availability": "observed_main"
     }
-  ]
+  ],
+  "latest_observed_main": "0935a9fc2b928092bbdba95d8d6b65de1f75c59e"
 }

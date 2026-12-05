@@ -276,18 +276,52 @@ Thus (13) applies to the *complete* physical relative density
 with all event and source tags present, not just to a scalar or
 a quadratic truncation.
 
-At a finite number of actual steps insert (6) at each chosen
-step into the exact physical Haar/Berezin integral, keeping its
-step label. Coefficientwise Fubini and the normalized kernels
-give exactly the same tagged integral whether one integrates
-step by step or retains all intermediate scales first. The
-cross-scale contacts are those already calculated in C06; in
-particular their centered accumulated covariance is
-`-c_b C^{-1}`, `c_b=(1-b^{-1})/2`, and no intermediate source
-contact is discarded. Equation (13) applies successively to
-every complete tagged coefficient. There is no additional
-degree-dependent combinatorial source factor produced by this
-history transport.
+The coordinates in (1) are initially defined only on the
+intrinsic coarse domain. They must not silently be evaluated
+on its exterior in a global history identity. Extend their
+*region labels* measurably to the entire compact history as
+follows. On the declared coarse domain and the fixed principal
+fiber chart, label each independent coordinate GOOD when
+`|phi_e|<=R`, and BAD otherwise. If that coarse domain or chart
+condition fails, label it EXTERIOR. The exact forest gauge
+fixing is an algebraic compact map, the principal logarithm is
+continuous on its fixed chart, and the stationary reference
+and inverse whitening are smooth on the declared coarse
+domain. These labels are therefore measurable. They form a
+disjoint positive partition everywhere. For an admitted coarse
+field, every physical configuration with nonzero original
+collar weight lies in the proved chart, so the EXTERIOR part
+of that fiber integral is zero. Outside the admitted coarse
+domain no rare price is assigned to EXTERIOR, and it is kept.
+
+Put one independent ordinary tag on each of the three labels
+at each chosen coordinate and step. The exact local factor is
+`z_GOOD 1_GOOD + z_BAD 1_BAD + z_EXTERIOR 1_EXTERIOR`.
+At unit tag radius its absolute coefficient norm is exactly
+one pointwise, because exactly one of the indicators is one.
+The product over all coordinates and chosen steps has the
+same property; it records every region history with its
+original spatial and step labels. Coefficientwise Fubini and
+the normalized kernels give exactly the same full tagged
+Haar/Berezin integral whether one integrates step by step or
+retains all intermediate scales first. The cross-scale
+contacts are those already calculated in C06; in particular
+their centered accumulated covariance is `-c_b C^{-1}`,
+`c_b=(1-b^{-1})/2`, and no intermediate source contact is
+discarded. Equation (13) applies successively to this complete
+tagged density. No additional degree-dependent combinatorial
+source factor is produced by that global history transport.
+
+For general partition-tag radii bounded by `rho_tag>=1`, the
+pointwise factor is at most `rho_tag` per coordinate. There
+are exactly 240 such independent coordinates per coarse
+cell. Thus the additional density envelope per current
+coarse cell is at most `240 log(rho_tag)`. If the optional
+event factors (6) are used instead of the positive partition,
+their exact elementary envelope is `240 log(1+rho_tag)`.
+These charges belong to `delta_j` in (14); they are not
+treated as rare-event probabilities. Unit positive partition
+tags have zero such extra charge.
 
 There is no hidden conversion from C10's projective row norm to
 a volume-dependent canonical coefficient norm. If the gas is
@@ -312,30 +346,35 @@ The original source radii remain fixed in either norm. One may
 therefore use the actual representation of the existing gas;
 no unproved norm equivalence is needed.
 
-For rooted *spatial* budgets, map a connected fine support to
-the coarse cells it meets, retaining every original tag label.
-The image is connected and contains no more vertices. All
-averaging paths and the conditional covariance remain within
-their actual factor-three cells. Thus the same support exponent
-is allowed. A fixed coarse root has 81 possible fine roots;
-the rooted coefficient price of this exact transport is at
-most 81 per step. This is a spatial counting price, independent
-of fermion degree. If a change of the connected interaction is
-read after the scalar logarithm, its one-step marked cluster
-bound has an additional uniform constant fixed by the strict
-primitive reserve: insert one marked primitive, sum its rooted
-tree attachments using (4) of the stability note, and integrate
-the marked derivative from zero to one. Call this fixed finite
-constant `C` as in (8a). Transport of a marked connected defect
-through `j` admitted steps is consequently bounded by
-`(81 max(1,C))^j` times its original rooted coefficient price.
-This is derived from the actual map and the actual strict
-input domain, not an assumed unspecified source weight.
+For rooted *spatial* budgets, the finite whitening incidence
+and witness counting in Section 4 have already paid every
+local enlargement. At each admitted current input the strict
+primitive reserve gives the same connected bound (8a): insert
+one marked primitive, sum its rooted tree attachments using
+(4) of the stability note, and integrate the marked derivative
+from zero to one. Its constant `C` is uniform in the current
+step label. This is a local component estimate in the declared
+rooted joint norm. Separately, a connected fine support maps
+to a connected set of no more coarse cells; the averaging
+paths and conditional covariance stay within the actual
+factor-three cells, and a coarse root has 81 possible fine
+roots. This describes the elementary spatial price when an
+admitted global atom is transported.
+
+The global density contraction (13) does not turn a bound
+known only on the weak coarse domain into a global next-input
+atom bound. In particular no repeated `(81 C)^j` propagation
+of the local logarithmic defect is inferred. The exact global
+tagged-history statement and the uniform local component
+estimates remain separate. Proving the global coefficient
+envelope of every actually propagated interaction, and its
+membership in the next local input class, is C15.
 
 Every extensive scalar reference is kept separately. If `k_j`
 is a chosen envelope coefficient per current cell and `delta_j`
-is the nonnegative bound for the actual scalar extraction and
-reference reattachment at that step, the exact envelope ledger is
+is the nonnegative bound for the actual scalar extraction,
+reference reattachment and any general-radius region-tag
+charge at that step, the exact envelope ledger is
 
 \[
  k_{j+1}=81 k_j+\delta_j,\qquad
@@ -365,8 +404,9 @@ scale. Any comparison that fixes physical source radii across
 an unbounded range of degrees must explicitly transport those
 radii; no single degree-independent scaling exponent is
 invented. Within the complete dimensionless coefficient norm
-at admitted inputs, (13) is the all-degree source bound and
-the only derived repeated rooted price is the one above.
+at admitted inputs, (13) is the all-degree source bound for
+the exact global density history. The local rooted price is
+the uniform one-step component price (10).
 
 ## 6. Explicit scale accumulation and its hypotheses
 
@@ -379,41 +419,44 @@ obey the stated sufficient schedule
 \]
 
 Here `j` is ultraviolet depth measured from the fixed retained
-physical scale, so a defect introduced at depth `j` crosses
-`j` physical blocks. This is a hypothesis about a potential
+physical scale. This is a hypothesis about a potential
 physical induction, not a solution of its running-coupling
-equation. Section 5 gives the actual all-degree source-history
-price with `M=1` and `omega=log(81 max(1,C))` in its complete
-dimensionless rooted norm. For an additional specified physical
-row comparison its exact known factor can be included in
-`M exp(omega j)`; it must be derived from those rows, not from
-an assertion uniform in unbounded physical degree. Require
-`c delta^2/kappa>omega`.
-Then (10) has the exact geometric total
+equation. In the same fixed current-input rooted norm at every
+step, (10) has the exact geometric component total
 
 \[
- \sum_{j=0}^{\infty} MC e^{\omega j-c\delta^2/g_j^2}
+ \sum_{j=0}^{\infty} C e^{-c\delta^2/g_j^2}
  \le
- \frac{MC\,e^{-c\delta^2 j_0/\kappa}}
-             {1-e^{\omega-c\delta^2/\kappa}} .              \tag{17}
+ \frac{C\,e^{-c\delta^2 j_0/\kappa}}
+             {1-e^{-c\delta^2/\kappa}} .                   \tag{17}
 \]
 
-The source price must be the price of the *same* complete source
-transport used in the actual history. For a fixed physical word
-its exact powers of spacing can be inserted into `omega`; for
-an all-degree generating norm those powers must instead be paid
-by its transported radii. An arbitrary uniform `omega` for
-unbounded physical degree is not asserted.
+Its finite-depth version replaces the numerator by
+`C exp(-c delta^2 j_0/kappa)(1-exp(-c delta^2 J/kappa))`.
+This is the sum of the same complete local component norms;
+it is not a propagated physical-correlation estimate. The
+exact global history in Section 5 retains all GOOD, BAD and
+EXTERIOR labels, all original sources and every cross-scale
+contact independently of this local summability statement.
+It assigns no unproved product of rare probabilities to
+different scales, and no local logarithm is substituted for
+the full global tagged density.
 
-Joint rare tags at multiple admitted steps may be retained with
-their full history labels before the connected logarithm. The
-product of the corresponding geometric majorants bounds their
-sum; it does not assert stochastic independence of histories.
-The identities are exact at every finite sequence of admitted
-inputs. Proving that the actual generated inputs stay admitted,
-that (16) follows from fixed physical renormalization data, and
-that all needed physical source radii obey their declared price
-remains C15--C18.
+If a separately proved comparison to a specified physical
+word has price `M exp(omega j)`, the same calculation gives
+`MC exp(-c delta^2 j_0/kappa)/(1-exp(omega-c delta^2/kappa))`
+provided `omega<c delta^2/kappa`. Such a price must be derived
+from that word and its actual transport. For an all-degree
+generating norm, physical spacing powers must instead be
+paid by the declared transported source radii; no arbitrary
+uniform `omega` for unbounded physical degree is asserted.
+
+The global tagged identities hold on every finite full
+compact history; the local rare estimates hold at every
+admitted current input. Proving that the actual generated
+inputs stay admitted, that (16) follows from fixed physical
+renormalization data, and that all needed physical source
+radii obey their declared price remains C15--C18.
 
 ## 7. What has and has not been supplied
 

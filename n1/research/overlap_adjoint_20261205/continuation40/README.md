@@ -6,10 +6,11 @@ Authors and distinct reviewers are named in each note. Date: 5 December
 positive Majorana exponent, physical factor-three block and complete
 source polynomial. It changes no physical normalization or rubric.
 
-The observed assessment is 30 at main
-`2a9ced296e7f9d37f23789c549d68f7b538ed243`: concurrent PR #319 accepted
-A09 and E01 after the research in PR #316. Those two points belong to
-those publications and are not claimed again here. The requested
+The observed assessment is `151/5=30.2` at main
+`6efdd39587b3e389dc55120e251261527efd5f2a`: concurrent PR #319 accepted
+A09/E01 after PR #316, and PR #322 accepted the original B08.1 Ward
+prescription after PR #320. Their results and points belong to those
+publications and are not claimed again here. The requested
 comparison threshold is Wilson--Majorana's `1012/25`, not merely 40.
 This research packet makes no ledger change.
 
@@ -31,8 +32,8 @@ This research packet makes no ledger change.
   reentry is a separate obligation.
 * [Fixed-whitening rare tags](uv/rare_tags_with_fixed_whitening.md)
   retain the full compact complement and all fermion coefficients while
-  exposing a stronger rare-coordinate tail. Its source/history and
-  original C12 scope are under distinct review in this checkpoint.
+  exposing a stronger rare-coordinate tail. Its corrected ordinary event logarithm, exact global tagged history
+  and original C12 scope have a [distinct acceptance](uv/independent_C12_scope_review.md).
 * [Full real output extraction](uv/full_real_output_extraction.md)
   retains the entire scalar reference, mixed and contact source blocks,
   and every generated higher fermion degree. It provides the actual
@@ -41,8 +42,11 @@ This research packet makes no ledger change.
   replay all-degree event coefficients, literal Clifford traces and
   both exact 21-channel gauge-response inverse identities.
 
-C11 and C13 require the full supplier-chain review, not just these finite
-tests. No claim of C15 reentry, C16 physical running, C17 induction or C18
+[The distinct C11/C13 review](uv/independent_C11_C13_scope_review.md)
+and the separate C12 review accept the three unchanged two-point gates.
+Their proposed mathematical increment is exactly six, to be assessed
+separately: `151/5+6=181/5`. These finite tests alone do not certify the
+analytic suppliers. No claim of C15 reentry, C16 physical running, C17 induction or C18
 normalized physical histories is made. The geometry does not restrict
 the actual coarse pushforward to its declared incoming domain.
 
@@ -64,6 +68,30 @@ in the original positive-exponent convention.
 [Their distinct review](independent_mass_and_EOM_review.md) accepts these
 supporting results with zero additional score. They do not establish an
 interacting reflection-positive law or a renormalized soft-mass trajectory.
+
+## Physical massless source reduction and its remaining ratio
+
+[The all-field retained-density theorem](axial/all_field_retained_density_reduction.md)
+removes the fine-volume cost from the retained numerator, including the
+exact vanishing polynomial at singular lifts. At a fixed retained physical
+box, a single actual positive maximally saturated source expectation is
+necessary and sufficient for its integrated full-vector bound. Its C08
+Hilbert and C10 projective norms, physical mean factors and the stronger
+conditional-fiber supremum are distinguished. An exact counterexample
+shows why a fine-lift gap alone cannot bound that expectation.
+
+[The positive contact-body theorem](axial/positive_contact_body_and_locality_boundary.md)
+constructs a finite all-degree contact-density logarithm with onsite axial
+selection under the full original gauge integral. Its explicit free
+cutoff-corner bound shows that this does not supply a volume-uniform local
+action. Neither result closes B08 or C14; the actual gauge ratio and local
+renormalized-output identification remain unproved. Their [distinct acceptance](axial/independent_retained_and_contact_review.md)
+is bound to the corrected final proof bytes.
+
+Concurrent PR #323 at `0935a9fc2b928092bbdba95d8d6b65de1f75c59e`
+independently publishes related fixed-resolution normalization reductions.
+Its papers and attribution are preserved. Overlapping reductions earn no
+duplicate or C14 completion credit here.
 
 ## Provenance and checks
 
