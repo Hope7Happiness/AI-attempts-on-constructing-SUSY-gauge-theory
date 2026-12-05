@@ -1,5 +1,23 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
+## Current continuation: complete mass sources and compensation
+
+At input main `5a620493a0e5f4989ec6ce00855f7a285c111afc`, the canonical
+overlap score is **36.8**, and Wilson Majorana is **40.48**. Under the
+unchanged atomic weights, the first attainable overlap score meeting the
+comparison is **40.8**. The [acceptance map](score_40_8_acceptance_map.md)
+records the exact remaining criteria and links six new proof notes, five
+exact checkers, and five separately attributed internal AI scope reviews.
+
+The new results control complete local mass sources, all first-block mass
+derivatives, conditional source-column box comparisons, sharp three-mass
+compensation, its least free thermal order, and the first-block scalar
+compensation error `583717365024768/N^2` for `N>=468`. The remaining original
+gauge-integrated normalization and complete next-step output estimates are
+explicitly open. This research continuation makes no score change.
+
+The earlier checkpoint descriptions below are preserved as historical records.
+
 **Independent regulator route requested by the owner, 5 December 2026.**
 This packet starts an actual adjoint overlap construction while the existing
 Wilson–Majorana work continues independently. It retains one full adjoint
