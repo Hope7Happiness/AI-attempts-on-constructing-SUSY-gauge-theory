@@ -407,6 +407,62 @@ condition. They do not by themselves prove a uniform nonzero lower bound
 for \(\left.\partial_m\mathfrak m\right|_{\beta_0}\) along the interacting
 critical trajectory.
 
+The original Ward calculation also gives the exact defect decomposition
+
+\[
+\mathfrak m
+=2m+\frac{b_1\tau_2-b_2\tau_1}{\delta},
+\tag{23}
+\]
+
+where b_i is the original reading of B-2m chi with the same probe, and
+the factor 2 is fixed by the half-normalized overlap. Since the exact
+massless Ward numerator vanishes, \(b_1\tau_2-b_2\tau_1=0\) at m=0.
+Differentiating (23) therefore gives
+
+\[
+\left.\partial_m\mathfrak m\right|_{m=0}
+=
+2+
+\left.
+\frac{
+ \tau_2\partial_m b_1+b_1\partial_m\tau_2
+-\tau_1\partial_m b_2-b_2\partial_m\tau_1
+}{\delta}
+\right|_{m=0}.
+\tag{24}
+\]
+
+Every derivative of b_i in (24) is itself an insertion formula, not a
+bare derivative of a current coefficient. In the notation of
+ward_mass_response.md, for the complete ordered probe O_i,
+
+\[
+\partial_m b_i
+=
+\langle\partial_m O_i+O_i L\rangle
+-\langle O_i\rangle\langle L\rangle,
+\qquad
+L=\frac12\lambda^TC(1-D)\lambda
+\tag{25}
+\]
+
+at fixed beta, with \(O_i\) including the full product of the current
+probe and \(B-2m\chi\). Thus \(\partial_mO_i\) contains the explicit
+\(\partial_mB-2\chi\), all row variations, and all coincident contacts.
+Along fixed \(\beta_0\), add the original gauge-action insertion with
+coefficient \(-(\partial_m\beta_0)/(\partial_\beta\beta_0)\).
+The local formula for \(\partial_mB\) is the full expression (17) of
+ward_mass_response.md, including its cubic overlap-link derivative and
+collar-force term.
+
+Equations (24)–(25) give the finite-regulator Ward calibration of the
+microscopic insertion. The factor multiplying the physical insertion is
+therefore the actual response of the complete two-spin Ward fit, not an
+assumed wavefunction factor. The remaining problem is to prove a
+trajectory-uniform lower bound for this response and to show that the
+same normalized insertion belongs to the complete local RG output.
+
 ## 5. Microscopic axial selection and its blocked limitation
 
 The exact fine source law is proved in onsite_axial_sources.md. For the
