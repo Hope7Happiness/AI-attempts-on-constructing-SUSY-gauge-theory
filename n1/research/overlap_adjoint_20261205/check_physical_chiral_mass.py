@@ -60,6 +60,30 @@ def verify(singular, row):
             assert actual == comparison
 
 
+def verify_equation_of_motion(singular):
+    operator, _, _ = model(singular)
+    unit = eye(operator.rows)
+    direction = Matrix([Rational(3, 5), 0, Rational(4, 5)])
+    projector = kronecker_product(eye(4), direction * direction.T)
+    curvature = Rational(3, 4) * projector
+    metric = unit + projector / 4
+    half = Rational(3, 5) * projector
+    inverse = (operator + curvature**2).inv()
+    residual = metric * (unit - curvature * inverse * curvature) * metric
+    even = (inverse + inverse.T) * curvature * metric / 2
+    right = metric * curvature * inverse
+    assert residual * half == right * operator
+    for strength in (Rational(1, 5), Rational(1, 3)):
+        shifted = strength * unit + (1-strength) * residual
+        square_inverse = shifted.inv() * shifted.inv().T
+        soft = strength**2 * square_inverse
+        coefficient = (inverse + inverse.T * (2*operator-unit).T) / 2
+        coefficient += (1-strength**2) * even * square_inverse * residual.T * right
+        assert unit - even * soft * half == coefficient * operator
+        for vector in operator.nullspace():
+            assert even * soft * half * vector == vector
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
@@ -67,3 +91,6 @@ if __name__ == "__main__":
         for row in [[Rational(3, 5), 0, Rational(4, 5)], [1, 0, 0]]:
             verify(singular, row)
     print("12 exact top/mass comparisons on invertible, detected and undetected fixtures passed.")
+    for singular in [False, True]:
+        verify_equation_of_motion(singular)
+    print("Four exact soft-row equations of motion passed, including the kernel pairing.")

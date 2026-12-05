@@ -326,3 +326,5 @@ and [one-sided source reduction](kinetic_one_sided_source.md) give complementary
 A uniform bound on the original physical source ratio is still required.
 
 The [physical chiral mass theorem](physical_chiral_mass.md) replaces the complete top word by a positive fine mass of at most the physical terminal rank, with two-sided relative error. It gives the exact original terminal pairing on every fine zero mode. Restricting that mass to the low singular band of the cell residual costs a factor independent of the cutoff. [Chiral mass review](physical_chiral_mass_review.md) · [positive mass and threshold review](physical_row_mass_review.md).
+
+The [smooth filter](smooth_physical_mass_locality.md) controls the endpoints and exterior-field dependence of the physical rows. The [equations-of-motion representation](physical_eom_row.md) gives smooth finite-range coefficients for the original fine Dirac operators on a shrinking physical collar. Its relative mass comparison is uniform through exact kernels. [Weighted locality review](smooth_physical_mass_locality_review.md) · [equations-of-motion review](physical_eom_row_review.md).
