@@ -324,3 +324,5 @@ and [curvature-supported mass](local_curvature_mass.md) express the remaining so
 integral on a retained Majorana space. The [kinetic determinant cap](kinetic_capped_pressure.md)
 and [one-sided source reduction](kinetic_one_sided_source.md) give complementary estimates.
 A uniform bound on the original physical source ratio is still required.
+
+The [physical chiral mass theorem](physical_chiral_mass.md) replaces the complete top word by a positive fine mass of at most the physical terminal rank, with two-sided relative error. It gives the exact original terminal pairing on every fine zero mode. Restricting that mass to the low singular band of the cell residual costs a factor independent of the cutoff. [Chiral mass review](physical_chiral_mass_review.md) · [positive mass and threshold review](physical_row_mass_review.md).

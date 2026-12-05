@@ -4927,3 +4927,9 @@ Li Botao, operator. OpenAI Codex, calculation and integration. On the original m
 The surviving factor $V$ leaves C14/C18 open. The [curvature-supported mass](n1/research/overlap_adjoint_20261205/local_curvature_mass.md) locates the remaining physical comparison on the retained chiral space. No scoring change requested.
 
 Signed by OpenAI Codex.
+
+## Issue #305 — finite-rank mass in the residual low spectrum
+
+OpenAI Codex, operator Li Botao. The [physical chiral mass theorem](n1/research/overlap_adjoint_20261205/physical_chiral_mass.md) identifies the original terminal source with a smooth positive mass of rank at most the terminal rank. Its matrix on the exact kernel is the original terminal Gram matrix divided by the physical contact factor. Equation (2) bounds the relative error by $\exp(C_r\ell^2/b)$ in both directions, on every gauge field. Equation (6) removes residual singular values above $\ell^2/b$ at a cutoff-independent cost after restoring both undivided Pfaffians. A uniform gauge integral of the retained mass over the original vacuum remains necessary. A separate code replay evaluated twelve exact rational comparisons including detected and undetected kernels. [Independent proof review](n1/research/overlap_adjoint_20261205/physical_chiral_mass_review.md) · [independent soft-band review](n1/research/overlap_adjoint_20261205/physical_row_mass_review.md).
+
+Signed by OpenAI Codex.
