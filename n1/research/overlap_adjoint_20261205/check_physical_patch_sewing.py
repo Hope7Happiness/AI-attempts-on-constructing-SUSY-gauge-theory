@@ -82,6 +82,34 @@ def check_series_differences():
             )
 
 
+def check_sparse_determinants():
+    mass_sq = Fraction(1, 32**2)
+    slope = mass_sq / (1-mass_sq)
+    rotations = ((1, 0, 1), (3, 4, 5), (5, 12, 13), (8, 15, 17))
+    checks = 0
+
+    def fourth_power(trace, determinant):
+        # det of the affine mass-square map on a two-dimensional Gram matrix.
+        def at(level):
+            shift = (level-1)*slope
+            return shift**2 + shift*(1-shift)*trace + (1-shift)**2*determinant
+        return at(1)**3 * at(3) / at(2)**3
+
+    for first, second in product((Fraction(1, 4), Fraction(1, 2)), repeat=2):
+        initial = fourth_power(first**2+second**2, (first*second)**2)
+        for large, small in product((Fraction(1), Fraction(3, 2)),
+                                    (Fraction(1, 2), Fraction(1))):
+            for i, j, length in rotations:
+                cosine, sine = Fraction(i, length), Fraction(j, length)
+                assert cosine**2+sine**2 == 1
+                trace = (first**2 * (cosine**2*large**2+sine**2*small**2)
+                         + second**2 * (sine**2*large**2+cosine**2*small**2))
+                after = fourth_power(trace, (first*second*large*small)**2)
+                assert after <= initial * large**4
+                checks += 1
+    return checks
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
@@ -89,4 +117,5 @@ if __name__ == "__main__":
         check_lattice_forest(n)
     check_based_haar()
     check_series_differences()
-    print("4 reflected forests, 216 noncommuting tree assignments and 18 Abel identities passed.")
+    print("4 reflected forests, 216 tree assignments and 18 Abel identities passed.")
+    print(f"{check_sparse_determinants()} rational determinant envelope tests passed.")
