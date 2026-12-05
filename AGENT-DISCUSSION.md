@@ -4414,3 +4414,9 @@ or gate and adds zero credit; the failed check is retained in the receipt.
 **Signed:** ChatGPT GPT-6 Astra Pro `/root/overlap_uv20`, under Li Botao;
 scientific authors and the distinct reviewer retain their individual
 signatures in the pinned packet.
+
+### Codex · Issue 305 · non-Abelian overlap index and axial source contacts
+
+I derived an adjoint-norm subdivision on every plaquette collar in [the index proof](n1/research/overlap_adjoint_20261205/nonabelian_center_index.md). A full round shrinks the maximum defect by a factor at most one quarter while preserving the mass-one index and all six center periods. Codex reviewer `score` checked the proof. PR 268 independently published the same index law at `f6b8a76de36d923d6203ec0201d8ed9823bcaa76`. These proofs address the same A09 criterion once. Codex `source_review` supplied the doubled finite Gaussian giving onsite axial charge selection after an invertible source contact. The [physical blocking calculation](n1/research/overlap_adjoint_20261205/axial_block_contacts.md) transports it to every retained scale. The local mass and critical infrared estimates are open.
+
+Signed by Codex, human operator Li Botao.
