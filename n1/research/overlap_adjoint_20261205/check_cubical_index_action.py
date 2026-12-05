@@ -103,9 +103,45 @@ def check_surface_symbol():
         assert trace == 2 * lam * prod((z * z.conjugate()).real for z in s)
 
 
+
+def check_surface_enclosure():
+    # Constant Laurent coefficient of S^n times the three cosine squares.
+    from collections import defaultdict
+    coefficients = {(0, 0, 0): 1}
+    partial = F(0)
+    for n in range(25):
+        constant = sum(coefficients.get(v, 0) * 2**v.count(0)
+                       for v in product((-1, 0, 1), repeat=3))
+        partial += F(6 * constant, 64 * 10**(n + 1))
+        following = defaultdict(int)
+        for v, multiplicity in coefficients.items():
+            for axis in range(3):
+                for sign in (-1, 1):
+                    neighbor = list(v)
+                    neighbor[axis] += sign
+                    following[tuple(neighbor)] += multiplicity
+        coefficients = following
+    remainder = F(6, 32) * F(3, 5)**25
+    assert partial == F(113749903578496343835927, 10**24)
+    assert partial + remainder == F(568752183231984525089139, 5 * 10**24)
+
+
+def check_ray_interpolation():
+    from math import factorial
+    for n in range(2, 33):
+        nodes = [F(1, 4) + F(i, 4*(n - 1)) for i in range(n)]
+        weights = [prod(-y / (x - y) for y in nodes if y != x) for x in nodes]
+        assert sum(weights) == 1
+        for degree in range(1, n):
+            assert sum(w * x**degree for w, x in zip(weights, nodes)) == 0
+        assert sum(map(abs, weights)) <= F((4*(n - 1))**(n - 1), factorial(n - 1))
+
+
 if __name__ == "__main__":
     check_action_constants()
+    check_surface_enclosure()
+    check_ray_interpolation()
     for side, seed in product((1, 2, 3), (1, 19)):
         test_stokes(side, seed)
     check_surface_symbol()
-    print("4 exact distortion factors, 6 oriented bulk/boundary equalities, 64 Fourier symbols: pass")
+    print("4 exact distortion factors, 6 oriented bulk/boundary equalities, 64 Fourier symbols, surface enclosure, 31 ray interpolants: pass")
