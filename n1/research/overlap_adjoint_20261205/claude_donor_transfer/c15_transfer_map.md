@@ -67,8 +67,8 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 | Wilson gap, sign series, GW | [Gp]; [Se]; [Ov] | a | — |
 | admissibility ⇒ Safe, complex slack | [Cl:24–27]; [Rf:62] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md): \(H^2\ge\tfrac12+\varepsilon_1\), \(\|H\|\le7\), \(r(\rho)<1\) for \(\rho<0.0089\); open: Safe for the blocked-level `art` |
 | projector locality | [Me:10–20; Vw:27–28] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md) T3: \(\|P(y,y')\|\le e^{-d/1023}\) real, \(15e^{-d/8322}\) on \(N_{1/128}\) |
-| blocked-level projector | [Gd:35–36; Me:21] | b | \(CP^TC^{-1}=1-P\) |
-| Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b | self-dual CAR; \(\int e^{\lambda^TCD\lambda/2}F=\mathrm{Pf}(CD)\langle F\rangle\) as a Fock element |
+| blocked-level projector | [Gd:35–36; Me:21] | b, proved | [majorana_fock_and_projector.md](majorana_fock_and_projector.md) T2: \(CP^TC^{-1}=\mathrm{chir}\,P\,\mathrm{chir}\) (\(\tau(P)=P\)); the relation \(1-P\) is false here |
+| Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b, proved | [majorana_fock_and_projector.md](majorana_fock_and_projector.md) T1: \(\int d\lambda\,P\,e^{\frac12\lambda^TCD_m\lambda}=\langle\Omega_{\rm top}|\hat P|\texttt{pairWave}(CD_m)\rangle\); Majorana draw with \(N=C\,\mathrm{chir}\) |
 | activity norms, small/large field, thresholds | [Br]; [Mk]; [Seeds] | a | — |
 | symmetry laws, gauge covariance | [Br:58–75; Co:41–42] | b | Majorana \(C\)-action; \(\mathrm{Ad}\) |
 | bare weight \(w=f*f\) | [A:162–163] | b | \(\log w=-c_2|F|^2+R\), \(c_2\) into \(\beta\), \(R\) inside \(\mathrm{Charged}(d(y)/1000)\) for \(x\ge x_0\) |
