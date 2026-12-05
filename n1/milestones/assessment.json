@@ -7,7 +7,7 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 26
+    "adjoint_overlap": 27
   },
   "main_only_route_scores": {
     "native_original": 20,
@@ -81,7 +81,7 @@
         "native_original": 5,
         "native_corners": 6,
         "wilson_majorana": 6,
-        "adjoint_overlap": 4
+        "adjoint_overlap": 5
       },
       "atomic_gate_count": 16
     },
@@ -120,8 +120,8 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 25,
-      "open": 46,
+      "complete": 26,
+      "open": 45,
       "partial": 4
     }
   },
@@ -149,8 +149,8 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 25,
-      "open": 57,
+      "complete": 26,
+      "open": 56,
       "partial": 4
     }
   },
@@ -168,7 +168,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 26,
+      "numerator": 27,
       "denominator": 1
     }
   },
@@ -1234,6 +1234,50 @@
       },
       "completed_route_atoms": [
         "adjoint_overlap:C09"
+      ]
+    },
+    {
+      "commit": "9aff3d193b84ed43b391d880cbf8002a843569e1",
+      "previous_assessment": "1b9218c3617f3ee430d083337779a104d99bf9a1",
+      "change_type": "reviewed_overlap_E05_first_lift_current_subtraction",
+      "route_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:E05"
       ]
     }
   ]

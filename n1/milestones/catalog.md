@@ -6652,7 +6652,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -6720,22 +6720,21 @@ Closure evidence:
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E05 acceptance, coefficient total variation and source scope.
 - [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite moments, matrix identities and rational powers only.
 
-**Adjoint overlap assessment.** No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.
+**Adjoint overlap assessment.** The actual overlap first physical lift gives a gauge-covariant local high-current subtraction before gauge integration, while preserving the full retained AP source and every physical zero-mode stratum. The normalized fixed-volume remainder is O(a^2 log N) with optional physical g^-2, and the locality radius is O(a(log N)^2).
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use original regulated E02 currents, original positive gauge/Pfaffian normalization, full C04 source-level blocking and C01/C02 actual uniform gap/locality. Geometry admits the first factor-three block, real m≥0 on the stated bounded same physical domain, and physical AP tests on a fixed four-torus.
+- Local fixed-coefficient gauge-covariant endpoint rows; arbitrary bounded gauge spectator as an external factor under the same original measure. All signed source and scalar terms proven before integration, no physical-inverse division.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No assertion of a physical spectral projector, uniform all-scale RG, new critical mass, arbitrary operator-valued contacts, continuum current conservation or Wilson transfer.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9aff3d193b84ed43b391d880cbf8002a843569e1/n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md), sections Complete original first-lift conditional contraction, AP Taylor subtraction and spectral/finite-path locality (open pull request #268; proof note) — Exact physical high-covariance contraction and full source retention through zero modes.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/36869335b88483138338c0d01c9f582b265069a5/n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md), sections AP endpoint sheets and all ordered left tags (open pull request #268; proof note) — Exact scalar source factor and sign, including raw partition zeros.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_E05_LITERAL.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/36869335b88483138338c0d01c9f582b265069a5/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_E05_LITERAL.md), sections Literal E05 criteria and exact independent replay (open pull request #268; scope review) — Distinct analytic scope review including 4,781 assertions.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9aff3d193b84ed43b391d880cbf8002a843569e1/n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md), sections Amended author source byte acceptance (open pull request #268; scope review) — Independent amended AP/source verdict tied to exact author blob a394fa5d0ee7113ad2e95b3e26e2b2327f7fab25.
 
 **Supporting or partial evidence:**
 
@@ -6744,6 +6743,10 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_20261124/currents/local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md) (open pull request #8; proof note) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9aff3d193b84ed43b391d880cbf8002a843569e1/n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md), sections Complete original first-lift conditional contraction, AP Taylor subtraction and spectral/finite-path locality (open pull request #268; proof note) — Exact physical high-covariance contraction and full source retention through zero modes.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/36869335b88483138338c0d01c9f582b265069a5/n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md), sections AP endpoint sheets and all ordered left tags (open pull request #268; proof note) — Exact scalar source factor and sign, including raw partition zeros.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_E05_LITERAL.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/36869335b88483138338c0d01c9f582b265069a5/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_E05_LITERAL.md), sections Literal E05 criteria and exact independent replay (open pull request #268; scope review) — Distinct analytic scope review including 4,781 assertions.
+- [n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9aff3d193b84ed43b391d880cbf8002a843569e1/n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md), sections Amended author source byte acceptance (open pull request #268; scope review) — Independent amended AP/source verdict tied to exact author blob a394fa5d0ee7113ad2e95b3e26e2b2327f7fab25.
 
 ### E06
 
