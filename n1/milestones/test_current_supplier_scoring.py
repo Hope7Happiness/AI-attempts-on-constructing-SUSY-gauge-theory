@@ -2,8 +2,10 @@
 """Frozen map1.5 refinement and later unchanged-map proof accounting.
 
 Historical refinement assertions read the exact accepted map1.5 supplier
-baseline at input38a. Later physical proofs are tested separately against
-the live ledger; they cannot rewrite the historical supplier increment.
+baseline at input38a. Later map1.5 proofs use its live ledger while that map
+is current, or its exact frozen final ledger after the map1.6 registration.
+Live map1.6 updates and inherited-credit replay are tested separately in
+test_overlap_route_scoring.py; no historical supplier increment is rewritten.
 
 Synthetic status fixtures below assert no mathematics and are never written.
 Their immutable identifiers are borrowed from actual prior evidence, rather
@@ -41,7 +43,16 @@ def read(relative=SUPPLIER_BASELINE):
 
 
 def current():
-    return read('ledger.json')
+    data=read('ledger.json')
+    if data['map_version']=='1.6.0':
+        # These assertions compare successive proofs under unchanged map1.5.
+        # Its endpoint becomes baseline evidence when a new route is registered.
+        raw=(HERE/'history/map_1_5_0/ledger.json').read_bytes()
+        expected='054ebaff99a26dfeb422657887209afeaa043915'
+        if application.blob(raw)!=expected or data['scoring_revision']['previous_ledger_blob']!=expected:
+            raise AssertionError('The map1.5 continuation fixture must retain its exact published blob.')
+        return json.loads(raw,parse_float=Fraction)
+    return data
 
 
 def group(ledger):

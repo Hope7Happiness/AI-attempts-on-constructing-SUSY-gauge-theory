@@ -121,8 +121,8 @@ def post_revision_deltas(assessment, route_ids, milestone_ids):
     require(isinstance(updates, list), "assessment.assessment_updates: expected a list")
     seen_commits, seen_atoms = {anchor}, set()
     refined = assessment.get("refined_milestones", {})
-    if assessment["map_version"] in {"1.4.0", "1.5.0"}:
-        expected_anchor = "accepted_revision_commit" if assessment["map_version"] == "1.4.0" else "accepted_proof_commit"
+    if assessment["map_version"] in {"1.4.0", "1.5.0", "1.6.0"}:
+        expected_anchor = "accepted_proof_commit" if assessment["map_version"] == "1.5.0" else "accepted_revision_commit"
         require(anchor_fields == [expected_anchor],
                 "map" + assessment["map_version"] + " requires its declared accepted anchor")
         baseline_atoms = revision.get("baseline_completed_route_atoms")
@@ -333,6 +333,13 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             require("accepted_proof_commit" in revision and "accepted_revision_commit" not in revision
                     and "assessment_updates" in assessment,
                     "reviewed map1.5.0 needs its new-proof anchor and update list")
+        if assessment["map_version"] == "1.6.0" and assessment.get("assessment_state") == "reviewed":
+            require("accepted_revision_commit" in revision and "accepted_proof_commit" not in revision
+                    and "assessment_updates" in assessment,
+                    "reviewed map1.6.0 needs its independent-route anchor and update list")
+            require(revision.get("added_routes") == ["adjoint_overlap"]
+                    and revision.get("previously_unassessed_routes") == ["adjoint_overlap"],
+                    "map1.6.0 must declare the independent previously unassessed route")
         fields(revision, ("from_map_version", "original_route_scores", "original_assessment_path",
                           "revised_accounting_baseline_rational", "accounting_change_reason"), "scoring_revision")
         string(revision["from_map_version"], "scoring_revision.from_map_version")
@@ -340,21 +347,25 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             string(revision["original_map_version"], "scoring_revision.original_map_version")
         string(revision["accounting_change_reason"], "scoring_revision.accounting_change_reason")
         path(revision["original_assessment_path"], "scoring_revision.original_assessment_path")
-        require(set(revision["original_route_scores"]) == route_ids
-                == set(revision["revised_accounting_baseline_rational"]),
+        original_routes = (route_ids - {"adjoint_overlap"}
+                           if assessment["map_version"] == "1.6.0" else route_ids)
+        require(set(revision["original_route_scores"]) == original_routes
+                and route_ids == set(revision["revised_accounting_baseline_rational"]),
                 "assessment: historical accounting routes disagree")
         for route in route_ids:
-            score(revision["original_route_scores"][route], "scoring_revision.original_route_scores." + route,
-                  assessment["total_points"])
+            if route in original_routes:
+                score(revision["original_route_scores"][route], "scoring_revision.original_route_scores." + route,
+                      assessment["total_points"])
             rational_score(revision["revised_accounting_baseline_rational"][route],
                            "scoring_revision.revised_accounting_baseline_rational." + route,
                            assessment["total_points"])
         later_increments = post_revision_deltas(assessment, route_ids, milestone_ids)
-        if assessment["map_version"] in {"1.4.0", "1.5.0"}:
+        if assessment["map_version"] in {"1.4.0", "1.5.0", "1.6.0"}:
             fields(revision, ("previous_route_scores_rational", "accounting_only_score_increment_rational",
                               "no_new_proof_route_scores_rational"), "hundredth-unit revision")
             for route in route_ids:
-                previous = rational_score(revision["previous_route_scores_rational"][route], "previous score", 100)
+                previous = (Fraction(0) if assessment["map_version"] == "1.6.0" and route == "adjoint_overlap"
+                            else rational_score(revision["previous_route_scores_rational"][route], "previous score", 100))
                 accounting = rational_score(revision["accounting_only_score_increment_rational"][route], "accounting change", 100)
                 baseline = rational_score(revision["no_new_proof_route_scores_rational"][route], "revised baseline", 100)
                 declared = rational_score(revision["revised_accounting_baseline_rational"][route], "declared baseline", 100)
@@ -372,8 +383,9 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             path(revision["previous_assessment_path"], "scoring_revision.previous_assessment_path")
             for name in ("previous_route_scores_rational", "no_new_proof_route_scores_rational",
                          "new_mathematical_score_increment_rational"):
-                require(set(revision[name]) == route_ids, "scoring_revision." + name + ": routes disagree")
-                for route in route_ids:
+                expected_routes = original_routes if name == "previous_route_scores_rational" else route_ids
+                require(set(revision[name]) == expected_routes, "scoring_revision." + name + ": routes disagree")
+                for route in expected_routes:
                     rational_score(revision[name][route], "scoring_revision." + name + "." + route,
                                    assessment["total_points"])
             for route in route_ids:
@@ -547,7 +559,7 @@ def render(project, assessment, task_document):
             "Original map {} route scores: {}. ".format(
                 revision.get("original_map_version", revision["from_map_version"]),
                 "; ".join(route["title"] + " " + score_text(revision["original_route_scores"][route["id"]])
-                          for route in project["routes"]))
+                          for route in project["routes"] if route["id"] in revision["original_route_scores"]))
             + file_link(project, historical, source["commit"], "Original assessment")
             + ". The initial decimal increase is retrospective accounting for existing proof, not new mathematical credit. "
             + "This coordination page copies the pinned assessment and assigns no independent credit.", ""]
@@ -556,13 +568,16 @@ def render(project, assessment, task_document):
             def revision_scores(name):
                 return "; ".join(route["title"] + " " + score_text(rational_score(
                     revision[name][route["id"]], name, assessment["total_points"]))
+                    for route in project["routes"] if route["id"] in revision[name])
+            if "accounting_only_score_increment_rational" in revision:
+                accounting = revision_scores("accounting_only_score_increment_rational")
+            else:
+                accounting = "; ".join(route["title"] + " " + score_text(
+                    rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
+                                   "old evidence baseline", assessment["total_points"])
+                    - rational_score(revision["previous_route_scores_rational"][route["id"]],
+                                     "previous score", assessment["total_points"]))
                     for route in project["routes"])
-            accounting = "; ".join(route["title"] + " " + score_text(
-                rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
-                               "old evidence baseline", assessment["total_points"])
-                - rational_score(revision["previous_route_scores_rational"][route["id"]],
-                                 "previous score", assessment["total_points"]))
-                for route in project["routes"])
             lines += [
                 "Previous map {} route scores: {}. ".format(
                     revision["from_map_version"], revision_scores("previous_route_scores_rational"))
@@ -572,6 +587,10 @@ def render(project, assessment, task_document):
                 + "Historical accounting increase for this revision: {}. ".format(accounting)
                 + "Historical mathematical increase accepted with this refinement: {}.".format(
                     revision_scores("new_mathematical_score_increment_rational")), ""]
+            if revision.get("previously_unassessed_routes"):
+                lines += ["Previously unassessed routes: {}. No prior score of zero is asserted; their initial old-evidence baseline is recorded separately from new mathematical credit.".format(
+                    "; ".join(route["title"] for route in project["routes"]
+                              if route["id"] in revision["previously_unassessed_routes"])), ""]
             if "assessment_updates" in assessment:
                 updates = assessment["assessment_updates"]
                 lines += ["**Later reviewed proof updates under the unchanged map:**", "",

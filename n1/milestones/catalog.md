@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.5.0 · 75 milestones · 100 points · assessed 2026-12-01.**
+**Map 1.6.0 · 75 milestones · 100 points · assessed 2026-12-05.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -10,9 +10,9 @@ Each atomic gate receives its whole weight only on routes marked complete. Parti
 
 **86 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Historical map-refinement record: Map1.5.0 preserves the full original B08.3 acceptance and one-fifth budget. The already complete 1/100+1/100 leaves keep their prior credit; the unfinished sign budgets become4/100 each and the whole admissibility or controlled-residual remainder remains8/100. One separately reviewed new complete-current normalization and local-transport theorem earns the shared2/100 supplier. Old evidence alone remains2021/50=40.42; accounting increment0; new mathematical increment1/50; candidate Wilson1011/25=40.44. Native25/26 and all earlier histories remain. Actual signs, tuning and the requested40.50 remain unproved; general theta is unassessed.
+**Assessment state:** reviewed. Historical map-refinement record: Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
 
-[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · [Previous map 1.4.0 assessment](history/map_1_4_0/assessment.json) · [Complete-current supplier refinement and scope](B08_refinement_1_5.md)
+[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · [Independent overlap route and baseline](overlap_route_1_6.md)
 
 ## A
 
@@ -29,6 +29,7 @@ Specify one normalized gauge and Majorana source functional, including zero mode
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -90,6 +91,21 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 1-2,4 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 1,5-7 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The packet fixes SU(2), one complete adjoint Majorana field, the explicit compact supported gauge weight, donor overlap normalization, real nonnegative mass range, site-spin-color orientation, thermal seam and intended fixed-volume ultraviolet then spatial-volume/zero-temperature limit prescription.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/README.md), sections Complete regulator and boundary prescription (assessed main; proof note) — Definition and intended limit order only; no thermal Hamiltonian or limit existence.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Full field, mass deformation, orientation and fixed finite matrix.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/gauge_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_block.md) (assessed main; proof note)
@@ -97,6 +113,9 @@ Closure evidence:
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md) (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 1,5,6 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/README.md), sections Complete regulator and boundary prescription (assessed main; proof note) — Definition and intended limit order only; no thermal Hamiltonian or limit existence.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Full field, mass deformation, orientation and fixed finite matrix.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A02
 
@@ -107,6 +126,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -165,6 +185,21 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 1-2,4 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 5, equations 20-23 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The complete compact-link Haar domain and weight are explicit. Central plaquette weights are gauge invariant; the full overlap matrix transforms by the actual adjoint orthogonal congruence, whose determinant is one. The same transformation transports every source row and the Berezin orientation.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1,4 (assessed main; proof note) — Full compact domain, complete density and smooth extension.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Full gauge congruence and all-source covariance.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/gauge_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_measure.md) (assessed main; proof note)
@@ -172,6 +207,9 @@ Closure evidence:
 - [n1/center_plaquettes.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/center_plaquettes.md) (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2,4 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1,4 (assessed main; proof note) — Full compact domain, complete density and smooth extension.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Full gauge congruence and all-source covariance.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A03
 
@@ -182,6 +220,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -239,12 +278,28 @@ Closure evidence:
 
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2, equations 2-7 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The complete CD_m is skew; its Pfaffian is the finite polynomial with one fixed Berezin orientation. The real positive-mass path to m=1 fixes the same orientation on every admitted component, including zero crossings and topological components.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Single-Majorana polynomial, gauge consistency and real mass continuation.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/gauge_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_measure.md) (assessed main; proof note)
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 3 (assessed main; proof note)
 - [n1/chiral_pair.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/chiral_pair.md) (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2,3 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-3 (assessed main; proof note) — Single-Majorana polynomial, gauge consistency and real mass continuation.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A04
 
@@ -255,6 +310,7 @@ Closure evidence:
 | Native original | complete | 2/2 | Assessed main |
 | Native four-corner | complete | 2/2 | Assessed main |
 | Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -316,6 +372,20 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2,5 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/verify_source_signs.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/verify_source_signs.py), sections algebraic replay (open pull request #7; finite certificate)
 
+**Adjoint overlap assessment.** Every ordered insertion is a complementary Pfaffian minor or its full-row multilinear expansion. This fixes odd parity, permutations, repeated/coincident coordinates and all zero-mode saturations; the same source rows transform covariantly under finite gauge transformations.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Complete arbitrary-row source polynomial, no pointwise vacuum division; exact bare-source coincidence rule.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md), sections 1 (assessed main; proof note)
@@ -323,6 +393,8 @@ Closure evidence:
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 3 (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2,5 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/verify_source_signs.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/verify_source_signs.py) (open pull request #7; finite certificate)
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 2,4 (assessed main; proof note) — Complete arbitrary-row source polynomial, no pointwise vacuum division; exact bare-source coincidence rule.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A05
 
@@ -333,6 +405,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -386,11 +459,29 @@ Closure evidence:
 
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2-4 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The finite-matrix alternative applies to this exact finite overlap functional: the complete declared plaquette product and direct finite Majorana polynomial are retained with their fixed normalization. The smooth gauge cutoff is explicitly part of every numerator and denominator; no infinite determinant, fine factor or field-dependent normalization is removed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Every declared plaquette factor retained without factorwise normalization.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Literal full finite matrix and original complete gauge integral.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 2,3 (assessed main; proof note)
 - [n1/smooth_gluino_force.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/smooth_gluino_force.md) (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 3,4 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Every declared plaquette factor retained without factorwise normalization.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Literal full finite matrix and original complete gauge integral.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A06
 
@@ -401,6 +492,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -459,11 +551,31 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 2-4 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2,5 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** At fixed physical gauge spacing the operator is an exact finite matrix function of uniformly gapped H. The uniformly convergent binomial formula represents that same spectral function; no unresolved auxiliary cutoff or formal infinite determinant is part of the physical definition. Every finite source coefficient therefore has an exact finite definition.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Exact finite spectral function and convergent full-operator series.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Finite polynomial and finite compact gauge integral.
+- [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — Uniform operator-series convergence on the declared support.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 2–4 (assessed main; proof note)
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md), sections 1,2 (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2,5 (open pull request #7; proof note)
+- [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Exact finite spectral function and convergent full-operator series.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Finite polynomial and finite compact gauge integral.
+- [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — Uniform operator-series convergence on the declared support.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A07
 
@@ -474,6 +586,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -535,6 +648,21 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 1,4-6 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 5, equations 19-21 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** For every declared finite lattice, beta>=0 and real m>=0, the full vacuum integral is finite and strictly positive. Positive m uses one globally oriented positive Pfaffian; at m=0 the free thermal operator is invertible and an open positive-weight neighborhood has positive Haar measure. The rest of the admitted domain and saturated sources remain.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 3-5 (assessed main; proof note) — Actual finite nonnegative gauge-Majorana integral with one unsquared denominator.
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Nonempty positive neighborhood and same gauge weight.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/massless_partition_bound.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/massless_partition_bound.md) (assessed main; proof note)
@@ -542,6 +670,9 @@ Closure evidence:
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2 (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections 1,4,5 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 5,6 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 3-5 (assessed main; proof note) — Actual finite nonnegative gauge-Majorana integral with one unsquared denominator.
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Nonempty positive neighborhood and same gauge weight.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A08
 
@@ -552,6 +683,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -611,6 +743,20 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
+**Adjoint overlap assessment.** The full smooth gauge weight times every smooth-row source minor extends smoothly by zero inside a larger kernel-gap collar. Differentiating its complete Haar integral gives all test, gauge-weight and fermion-source derivatives, including the new cutoff-factor derivative, without a dropped boundary term or division by its zeroes.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 4 (assessed main; proof note) — Complete source-inclusive Haar identity before normalization.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 5 (assessed main; proof note)
@@ -618,6 +764,8 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/haar_identity.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/haar_identity.md), sections full note (open pull request #8; proof note)
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 4 (assessed main; proof note) — Complete source-inclusive Haar identity before normalization.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### A09
 
@@ -628,6 +776,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -695,6 +844,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/scope_and_packets.md), sections One common model throughout (open pull request #8; scope review) — Same compact Wilson model and physical normalization for every new Wilson point.
 
+**Adjoint overlap assessment.** The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The exact axial source law and even-index statement are proved, but the external one-form-center background, its gauge consistency and the mixed center-axial response are not yet constructed for this regulator.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 1 (assessed main; proof note)
@@ -707,6 +873,7 @@ Closure evidence:
 - [n1/chiral_comparison_current.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/chiral_comparison_current.md), sections full note (assessed main; proof note) — Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration.
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## B
 
@@ -723,6 +890,7 @@ Connect the complete regulator to controlled physical time/source forms and a co
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -797,12 +965,34 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/11cdc3207decc85fb4fb053057bf122dde6e9be2/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Sections 1–4; equations (2)–(9), (11)–(15) (open pull request #6; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Sections 1–2 and 5; equations (4)–(10), (21)–(23) (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The exact full overlap kernel has an explicit finite-hop polynomial approximation and exponential operator/local-dependence tail with constants independent of volume. The complete plaquette product has finite local dependence; all spin, color, topological components and zero-mode source minors remain in the same declared regulator.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Literal donor normalization, actual adjoint support and complete kernel locality.
+- [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — All fixed marked-order full-operator locality.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Full fields and complete physical coordinate-source polynomial.
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Local plaquette product and exact support.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 **Supporting or partial evidence:**
 
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 2, 3 (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
 - [n1/gauge_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_block.md) (assessed main; proof note)
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/11cdc3207decc85fb4fb053057bf122dde6e9be2/n1/research/continuum_20261124/all_slab_majorana_transfer.md) (open pull request #6; proof note)
+- [n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md), sections 2-4 (assessed main; proof note) — Literal donor normalization, actual adjoint support and complete kernel locality.
+- [n1/research/overlap_adjoint_20261205/marked_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/marked_locality.md), sections 1-2 (assessed main; proof note) — All fixed marked-order full-operator locality.
+- [n1/research/overlap_adjoint_20261205/measure_and_chiral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/measure_and_chiral.md), sections 1-5 (assessed main; proof note) — Full fields and complete physical coordinate-source polynomial.
+- [n1/research/overlap_adjoint_20261205/gauge_weight.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0c2c072c82f4277005d65c7e01bd26b176d83e1e/n1/research/overlap_adjoint_20261205/gauge_weight.md), sections 1 (assessed main; proof note) — Local plaquette product and exact support.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B02
 
@@ -813,6 +1003,7 @@ Closure evidence:
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -842,6 +1033,23 @@ Closure evidence:
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/11cdc3207decc85fb4fb053057bf122dde6e9be2/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Sections 3–4; equations (9)–(15) (open pull request #6; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Section 2 after equation (9), Section 6 final paragraph, Section 7 properties 1–5 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** Positive pure-gauge transfer is proved. Joint gauge-Majorana reflected positivity for all physical words, or a vanishing normalized asymptotic defect, is missing.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: Positive pure-gauge transfer is proved. Joint gauge-Majorana reflected positivity for all physical words, or a vanishing normalized asymptotic defect, is missing.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/11cdc3207decc85fb4fb053057bf122dde6e9be2/n1/research/continuum_20261124/all_slab_majorana_transfer.md) (open pull request #6; proof note)
@@ -851,6 +1059,7 @@ Closure evidence:
 - [n1/research/compact_reflection/magnetic_sum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/magnetic_sum.md) (assessed main; proof note) — Ordered finite-torus reflected expectation.
 - [n1/research/compact_reflection/infinite_volume.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/n1/research/compact_reflection/infinite_volume.md) (assessed main; proof note) — Ordered infinite-volume free curvature hierarchy.
 - [coordination/reviews/compact-reflection-matrix-34.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1a653ce4d07aa0460e0c5a172e780ac75ce9a908/coordination/reviews/compact-reflection-matrix-34.md) (assessed main; scope review) — Independent AI review of the matrix integral and order of limits.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B03
 
@@ -861,6 +1070,7 @@ Closure evidence:
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -896,9 +1106,27 @@ Closure evidence:
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Sections 5–6; equations (19)–(29), especially (25)–(27) (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B04
 
@@ -909,6 +1137,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -939,10 +1168,28 @@ Closure evidence:
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Section 2; equations (4)–(10); Section 5 equations (22)–(23); Section 8 zero-Pfaffian source check (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The complete coordinate-source polynomial fixes bare coincidence signs, but the B03 temporal/reflected representation, its adjoint, time-word composition and contact map are not constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The complete coordinate-source polynomial fixes bare coincidence signs, but the B03 temporal/reflected representation, its adjoint, time-word composition and contact map are not constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/native_source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/native_source_module.md) (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B05
 
@@ -953,6 +1200,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -982,10 +1230,28 @@ Closure evidence:
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Sections 3–5; equations (11)–(18), (22)–(24) (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The complete massive Gram bound is volume independent, but the physical B04 temporal/reflected source norm and all time-word/contact structure required by this acceptance are missing. The massless microscopic density bound has an extensive volume loss.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The complete massive Gram bound is volume independent, but the physical B04 temporal/reflected source norm and all time-word/contact structure required by this acceptance are missing. The massless microscopic density bound has an extensive volume loss.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 3, 6, 7 (assessed main; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B06
 
@@ -996,6 +1262,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1026,9 +1293,27 @@ Closure evidence:
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md), sections Sections 1–4; equations (1)–(14) (open pull request #7; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Section 2 equations (8)–(10), Section 3 equations (14)–(16) (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** The microscopic overlap kernel has uniform local gauge dependence. The actual normalized physical source embeddings, temporal composition, contacts and reflected-norm approximation between boxes are missing.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The microscopic overlap kernel has uniform local gauge dependence. The actual normalized physical source embeddings, temporal composition, contacts and reflected-norm approximation between boxes are missing.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B07
 
@@ -1039,6 +1324,7 @@ Closure evidence:
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1071,10 +1357,28 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Section 6 equations (28)–(29), all of Section 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md), sections Sections 3–4 (open pull request #7; proof note)
 
+**Adjoint overlap assessment.** No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B08
 
@@ -1085,6 +1389,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0.48/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1117,6 +1422,23 @@ Next route action: Fix one nonperturbative soft-mass renormalization condition a
 **Wilson–Majorana assessment.** The original prescription and complete conditioning are proved through B08.1-B08.2; the full original B08 remains open because actual tuning, compatible trajectory and critical-source identification in B08.3-B08.5 are unproved.
 
 Remaining condition: Complete B08.3-B08.5 on the same original Wilson law and physical mass condition.
+
+**Adjoint overlap assessment.** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -1293,6 +1615,7 @@ Remaining condition: Complete B08.3-B08.5 on the same original Wilson law and ph
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 **Versioned atomic credit within this unchanged parent:**
 
@@ -1309,6 +1632,7 @@ The parent acceptance and original aggregate route records above are retained. O
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | complete | 0.2/0.2 |
+| Adjoint overlap | open | 0/0.2 |
 
 **Full part acceptance:**
 
@@ -1374,6 +1698,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/signal/reviews/scoring_scope_review.md), sections Decision and scope of independence; sections 1-5 (open pull request #166; scope review) — Distinct scientific scope review accepts the corrected five-part conjunction, original controlled-residual physical limit, bounded Wilson B08.1 evidence and unchanged native assessments. Original B08 and the four remaining Wilson parts stay unclosed.
 - [n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b488e320a1a0b61d99ebbba9f1a5845a1796a245/n1/research/cliff40_20261126/15/b08_finite_response/reviews/scoring_implementation_review.md), sections Decision; sections 1-4 (open pull request #166; scope review) — Distinct coordinating-agent review accepts the bounded scientific refinement and independently reviewed/replayed exact-rational implementation, original-record preservation and retrospective accounting interpretation. It authorizes only actual review-pin metadata finalization and regeneration.
 
+**Adjoint overlap part acceptance:**
+
+- Specify one gauge-invariant physical soft-mass prescription from the complete normalized source functional, including regulator, boundary conditions, fields, physical units, source contacts and the exact domain on which any quotient is defined.
+- Derive its exact finite-regulator source and bare-parameter response, retaining the complete density, every source degree, all coincident contacts and normalization derivatives. Exact blocking or reference changes retain all compensation and source terms; a coordinate chain rule is stated only on its own explicit differentiability domain.
+- State the intended zero-soft-mass scaling condition without inferring actual denominator conditioning, critical-mass existence, a common trajectory or renormalized-output matching from these identities.
+
+**Assessment:** No gauge-invariant physical soft-mass renormalization prescription with complete finite-regulator responses is fixed for this overlap route; the bare scalar parameter and finite axial Jacobian do not supply it.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No gauge-invariant physical soft-mass renormalization prescription with complete finite-regulator responses is fixed for this overlap route; the bare scalar parameter and finite axial Jacobian do not supply it.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/team_20261124/b08/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/437bce05fdfb2d49052d14d78b1ffa0555028145/n1/research/team_20261124/b08/README.md), sections Sections 1-3, equations (1.1)-(3.3) (open pull request #75; proof note) — Original physical Ward mass prescription and exact mass response. Author: Claude Code (Anthropic, claude-fable-5-2), under Li Botao. The physical N normalization is retained; no physical endpoint, slope or trajectory is imported.
@@ -1382,6 +1729,7 @@ Supporting evidence:
 - [n1/research/stage45_curved_20261124/mass/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/69a7af9016b7a02a9df451631da2b36521117231/n1/research/stage45_curved_20261124/mass/independent_review.md), sections Wilson normalization; complete physical Ward residual (open pull request #101; scope review) — Distinct AI analytic review of the original normalization and complete mass response; no trajectory credit in its original map.
 - [n1/research/cliff40_20261126/13/coupled_physical_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/coupled_physical_response.md), sections Sections 1-2 and 6; exact identities (10)-(16), (20)-(21) (open pull request #158; proof note) — Full finite compact source/parameter identities, original-contraction reality, explicit beta derivative of the cubic defect and normalized chain rules. A supplied output coordinate is only a conditional identity interface, not an actual interacting map supplier.
 - [n1/research/cliff40_20261126/13/independent_curvature_agent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e1e1902bcf11ccf742f343225146f2ba6a837b8/n1/research/cliff40_20261126/13/independent_curvature_agent_review.md), sections Scope accepted; independent derivation checks; original-source reality; acceptance decision (open pull request #158; scope review) — Separate ChatGPT GPT-6 Astra Pro curvature-agent review, distinct from the physical-mass author, accepting precisely the finite identity scope and retaining every physical supplier as open.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.2
 
 **Physical well-posedness and required Ward determinant conditioning — 1/5 point (0.2).**
@@ -1391,6 +1739,7 @@ Supporting evidence:
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | complete | 0.2/0.2 |
+| Adjoint overlap | open | 0/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -1464,6 +1813,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct unchanged-criterion conjunction acceptance of WilsonB08.2.2.2 only; exact2/25 new atomic credit, derived parents no extra credit, later existence and identification gates retained.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct internal AI full-code review and successful frozen21-group replay, separate from analytic acceptance of the root-authored theorem.
 
+**Adjoint overlap part acceptance:**
+
+- Prove actual physical normalization and the nondegeneracy needed to evaluate the declared mass prescription on the parameter domains used for tuning and the required trajectory, with cutoff dependence sufficient for those uses.
+- For the original Wilson Ward quotient, control its original normalized determinant at the original physical separation and scale. Any reference comparison must establish the actual complete physical coefficient comparison on the same domain.
+- A proved equivalent physical prescription may use its own necessary well-posedness statement; this part does not require a physical spectral gap, an arbitrarily larger parameter strip or a particular proof method.
+
+**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md), sections Complete stated scope and verification boundary (open pull request #166; proof note) — Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points.
@@ -1526,6 +1898,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.2.1
 
 **Finite physical domains on one allowed simultaneous coupling family — 1/10 point (0.1).**
@@ -1535,6 +1908,7 @@ Supporting evidence:
 | Native original | partial | 0/0.1 |
 | Native four-corner | partial | 0/0.1 |
 | Wilson–Majorana | complete | 0.1/0.1 |
+| Adjoint overlap | open | 0/0.1 |
 
 **Full part acceptance:**
 
@@ -1596,6 +1970,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/running_domain_review.md), sections Decision; sections 1-5 (open pull request #166; scope review) — Distinct analytic review and frozen replay of the complete original running-domain theorem; no absolute conditioning or critical trajectory is inferred.
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md), sections Decision and scope; complete scientific-conjunction review (open pull request #166; scope review) — Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained.
 
+**Adjoint overlap part acceptance:**
+
+- Prove actual physical normalization and nonempty regular domains of the declared mass prescription at every required cutoff on one allowed simultaneous coupling family. A coupling threshold chosen independently at each fixed period is insufficient. State any exceptional parameter set and the quantifiers for choosing one family.
+- Give the finite parameter-neighborhood and relative-response control needed to evaluate the complete normalized prescription, with explicit cutoff dependence. For the original Wilson quotient this includes a positive-width mass interval, relative mass conditioning, and a nonempty complex mass neighborhood for the complete finite physical source hierarchy. Equivalent methods may supply the same necessary finite-domain conclusion; no particular polynomial factorization, universal strip, or cutoff-independent radius is mandatory. A proved equivalent physical prescription may instead supply its own necessary domain and regularity theorem; a complex disk is not mandatory for that alternative.
+- Retain the original physical source, every contact and source degree, and all independent integrations in products of amplitudes. Distinguish a regular domain from an actual critical domain; no absolute physical determinant scale, mass zero, physical residual limit, trajectory or continuum identification is inferred from nonvacuity alone.
+
+**Assessment:** No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No actual finite regular domains of such a physical mass prescription on one simultaneous coupling family are proved; vacuum nonvanishing alone is insufficient.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md), sections Sections 1-5, equations (1)-(14), and complete finite-source extension (open pull request #166; proof note) — New separated-support mass degrees, one simultaneous running family outside a countable exceptional set, positive-width real domains, relative mass conditioning and a zero-free complex mass neighborhood for all original finite sources. Imported polynomiality and fixed-period nonvanishing retain their earlier attribution.
@@ -1604,6 +2001,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/scoring_scope_review.md), sections Decision and scope; complete scientific-conjunction review (open pull request #166; scope review) — Distinct acceptance of the unchanged parent conjunction and the new theorem as exactly the Wilson B08.2.1 obligation, with all other obligations retained.
 - [n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/reviews/scoring_implementation_review.md), sections Frozen candidate; code and preservation findings; finalization boundary (open pull request #166; scope review) — Distinct review of exact recursive accounting, historical rendering, immutable evidence controls and preservation of every original record.
 - [n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f93e673a00254e362fda297b2ba8ff8b993837d1/n1/research/cliff40_20261126/15/b08_running_domain/signal/reviews/integration_review.md), sections Complete integration review and final publication scope (open pull request #166; scope review) — Distinct integration review of the accepted scientific packet, original sources, final score boundary and unchanged open B08 obligations.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.2.2
 
 **Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**
@@ -1613,6 +2011,7 @@ Supporting evidence:
 | Native original | partial | 0/0.1 |
 | Native four-corner | partial | 0/0.1 |
 | Wilson–Majorana | complete | 0.1/0.1 |
+| Adjoint overlap | open | 0/0.1 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -1686,6 +2085,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct unchanged-criterion conjunction acceptance of WilsonB08.2.2.2 only; exact2/25 new atomic credit, derived parents no extra credit, later existence and identification gates retained.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct internal AI full-code review and successful frozen21-group replay, separate from analytic acceptance of the root-authored theorem.
 
+**Adjoint overlap part acceptance:**
+
+- Supply the remaining original B08.2 nondegeneracy and conditioning on the actual parameter domains used by the mass-tuning argument and the required trajectory, with cutoff dependence sufficient for those uses. Establish the relation of those domains to the same physical prescription and simultaneous coupling data from B08.2.1.
+- For the original Wilson quotient, establish the original normalized determinant scale and conditioning needed by the chosen tuning argument at the original physical separation. A relative logarithmic response bound without its necessary physical absolute anchor does not suffice. Every reference comparison must control the actual complete physical coefficients on that same domain after all required independent integrals.
+- Retain all unchanged original B08.2 acceptance and route restrictions in the parent record. No physical spectral gap, arbitrarily enlarged strip, compulsory endpoint bracket, exact root at every cutoff, fixed-terminal-coupling coordinate, or extra C14/C15 theorem is imposed. A proved equivalent physical mass prescription may use its own sufficient well-posedness theorem.
+
+**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md), sections Complete stated scope and verification boundary (open pull request #166; proof note) — Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points.
@@ -1748,6 +2170,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ###### B08.2.2.1
 
 **Quantitative absolute calibration of the physical mass prescription — 1/50 point (0.02).**
@@ -1757,6 +2180,7 @@ Supporting evidence:
 | Native original | partial | 0/0.02 |
 | Native four-corner | partial | 0/0.02 |
 | Wilson–Majorana | complete | 0.02/0.02 |
+| Adjoint overlap | open | 0/0.02 |
 
 **Full part acceptance:**
 
@@ -1814,6 +2238,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_scope_review.md), sections Complete stated proof and verification boundary (open pull request #166; scope review) — New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.
 - [n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md), sections Complete stated proof and verification boundary (open pull request #166; scope review) — Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review.
 
+**Adjoint overlap part acceptance:**
+
+- Prove a quantitative absolute scale for the nondegeneracy required by the same original physical mass prescription, on a nonempty admitted parameter domain at each required cutoff of one allowed simultaneous coupling family. State its cutoff dependence and retain the original physical normalization and complete source conventions.
+- For the original Wilson prescription, supply a proved positive lower bound for the modulus of the original normalized Ward determinant at its original separation on the stated domain, after all required independent integrations. A bound only relative to an unknown determinant value, generic nonvanishing, a source-free partition bound or positivity of an auxiliary kernel does not supply this absolute calibration.
+- A proved equivalent physical mass prescription may supply the corresponding absolute well-posedness scale it actually needs. No particular closed-form expression, coefficient-extraction argument, all-coupling theorem, every-interval theorem, or prescribed decay rate is required. Relating the calibrated domain to actual critical tuning and proving that its losses suffice there remain in B08.2.2.2.
+
+**Assessment:** No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No absolute nondegeneracy calibration for an actual physical mass prescription is proved; the source-free partition lower bound is explicitly not that calibration.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/scope/absolute_original_determinant_anchor.md), sections Complete stated proof and verification boundary (open pull request #166; proof note) — New separately reviewed quantitative absolute calibration of the original theta-zero normalized determinant, with exact degree and explicit positive margin on admitted same-family candidate subintervals. Actual tuned-mass inclusion and sufficient conditioning there remain unproved. This supports only B08.2.2.1 after the reviewed refinement; it does not close original B08.
@@ -1825,6 +2272,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5e00d7b396f2292603f10d290053175e56e2f2a2/n1/research/cliff40_20261126/15/b08_theta_interface_control/reviews/absolute_anchor_implementation_review.md), sections Complete stated proof and verification boundary (open pull request #166; scope review) — Distinct static implementation, isolated pending preparation and accounting review; no actual later accepting execution or remote publication is certified by this review.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Original normalized fixed-grid and prescribed-measure determinant calibration, factorial margin improvement and simultaneous relative bound; strengthens an already completed leaf without actual tuned-domain inclusion.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/conditioning_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the corrected closed-set, quantile, original normalization and component-counting arguments; no additional calibration credit.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ###### B08.2.2.2
 
 **Sufficient physical conditioning on the actual tuning and trajectory domains — 2/25 point (0.08).**
@@ -1834,6 +2282,7 @@ Supporting evidence:
 | Native original | partial | 0/0.08 |
 | Native four-corner | partial | 0/0.08 |
 | Wilson–Majorana | complete | 0.08/0.08 |
+| Adjoint overlap | open | 0/0.08 |
 
 **Full part acceptance:**
 
@@ -1899,6 +2348,29 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/conditioning_conjunction_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct unchanged-criterion conjunction acceptance of WilsonB08.2.2.2 only; exact2/25 new atomic credit, derived parents no extra credit, later existence and identification gates retained.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/conditioning_checks/engine_implementation_review.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Distinct internal AI full-code review and successful frozen21-group replay, separate from analytic acceptance of the root-authored theorem.
 
+**Adjoint overlap part acceptance:**
+
+- Supply every remaining unchanged B08.2.2 acceptance clause. Establish that the absolute calibration and complete physical response bounds apply on the actual parameter domains used by the original mass-tuning argument and compatible trajectory, with cutoff dependence sufficient for those uses.
+- Relate these actual domains to the same physical prescription and simultaneous coupling data from B08.2.1. For the Wilson quotient, control the original normalized determinant and every necessary complete coefficient comparison on those domains after all independent integrations. A denominator-selected candidate interval, even with an absolute lower bound, does not establish this relation or sufficiency.
+- Retain all original parent route restrictions and equivalent-prescription options. No physical spectral gap, arbitrary global strip, compulsory bracket, exact root at every cutoff, fixed-terminal coordinate or extra C14/C15 theorem is added. The critical-root or physical-residual and trajectory conclusions remain assigned to B08.3-B08.5.
+
+**Assessment:** No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No conditioning theorem on actual critical tuning/trajectory domains of an overlap physical mass prescription is proved.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/conditioning/constructive_original_mass_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Original normalized fixed-grid and prescribed-measure determinant calibration, factorial margin improvement and simultaneous relative bound; strengthens an already completed leaf without actual tuned-domain inclusion.
@@ -1933,6 +2405,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/electric/strictness_algebra_check.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Disclosed development contribution checking both coherent orders, all clover leaves and full-spinor pole; not mislabeled independent whole-proof review.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/scope/equivalent_prescription_and_domain_audit.md), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; scope review) — Initial frozen acceptance and exact original-domain/equivalence audit; no independent completion claim or new primary checks.
 - [n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/adc1a824abc067c719c812d7ccc8070c79e58d0a/n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/verification_manifest.json), sections Complete stated proof, review, hypotheses and verification boundary (open pull request #166; exact certificate) — Consolidated52 primary exact groups, separate reviews, complete provenance and the strict finite-versus-analytic verification boundary.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.3
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**
@@ -1942,6 +2415,7 @@ Supporting evidence:
 | Native original | open | 0/0.2 |
 | Native four-corner | open | 0/0.2 |
 | Wilson–Majorana | partial | 0.08/0.2 |
+| Adjoint overlap | open | 0/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -1988,6 +2462,29 @@ Remaining condition: Fixed-period small-coupling roots do not give actual physic
 
 Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
 
+**Adjoint overlap part acceptance:**
+
+- Prove actual physical mass tuning at every regulator required by the construction and its specified coupling data, either by exact critical roots or by quantitatively controlled residuals sufficient for the original physical zero-soft-mass limit. Fixed-period ordered weak-coupling roots alone are insufficient.
+- Supply the existence estimates used by the chosen construction on the actual physical law. Opposite endpoint signs and a controlled response are a sufficient method, not additional mandatory assumptions when another complete existence proof is supplied.
+- If an output coupling is prescribed, solve the mass condition at that same physical coupling rather than at a different held-fixed parameter. A zero of a named auxiliary scalar coordinate is insufficient without its exact physical relation.
+
+**Assessment:** The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: The complete original physical tuning conjunction is unproved for this independent regulator; every unchanged child condition and every alternative complete-proof option remains.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce484408d3e157644ee381843ac26c27d084bafb/n1/research/cliff40_20261126/15/b08_critical_control/coupling/full_complex_coupling_response.md), sections Complete stated scope and verification boundary (open pull request #166; proof note) — Separately reviewed complete physical complex coupling and all-order response bounds, electric determinant/Wronskian control, and precisely scoped continuation obstructions. The original absolute determinant conditioning on the actual tuning domain, the mass residual and compatible critical trajectory remain unproved. No new points.
@@ -2001,6 +2498,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/mass/full_ward_numerator_calibration.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; proof note) — Complete original Ward numerator and quotient-response highest coefficients with explicit positive constants; no finite-mass root, slope sign, common-root exclusion or compatible trajectory.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/mass_analytic_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Distinct internal AI analytic review of the complete original numerator and response calculation; exact remaining tuning limits retained.
 - [n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f8a66b7bac4860f046683220c4a23f2fb3bf5db2/n1/research/cliff40_20261126/15/b08_numerator_conditioning/reviews/continuation_scope_review.md), sections Complete proof, explicit hypotheses and limits (open pull request #166; scope review) — Unchanged original-gate assessment: no new complete atomic gate; exact score40.32, native25/26, general theta unassessed. Explicit extensive comparison cost and physical linear-Ward limitation.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.1
 
 **Complete actual critical singularity and residual geometry — 1/100 point (0.01).**
@@ -2010,6 +2508,7 @@ Supporting evidence:
 | Native original | open | 0/0.01 |
 | Native four-corner | open | 0/0.01 |
 | Wilson–Majorana | complete | 0.01/0.01 |
+| Adjoint overlap | open | 0/0.01 |
 
 **Full part acceptance:**
 
@@ -2079,12 +2578,37 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 
+**Adjoint overlap part acceptance:**
+
+- On the same admitted actual physical mass domain and coupling data, prove the exact relation between common numerator/denominator zeros and the complete current responses that control critical admissibility; retain the analytic multiplicities and physical normalization.
+- For the original Wilson quotient, identify the local analytic ideals and minimum vanishing orders of (P, widehat delta) and (widehat tau_1, widehat tau_2), prove the genuine mixing pole at every determinant zero, and classify exactly when nearby regular masses can have arbitrarily small original physical mass. Excluded common-zero points must not be accepted as roots; nearby regular residual witnesses must not be discarded by an added bounded-mixing assumption.
+- The underlying strict full-current Wronskian, source identities and physical conditioning are imported B08.1/B08.2 inputs and receive no credit again here.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No complete actual physical critical singularity/residual geometry or alternative full physical tuning theorem is supplied.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/original_ward_common_zero_geometry.md), sections Complete stated scope, proof and review boundary (open pull request #166; proof note) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/tuning/common_zero_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_actual_tuning_20261128/scope/tuning_scope_novelty_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The complete local ideal, multiplicity, nonremovable mixing-pole and residual-branch classification were not the accepted full-current conditioning criterion. They are assessed together as one theorem, not as separate algebra fragments.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.2
 
 **Strict actual electric and magnetic current responses — 1/100 point (0.01).**
@@ -2094,6 +2618,7 @@ Supporting evidence:
 | Native original | open | 0/0.01 |
 | Native four-corner | open | 0/0.01 |
 | Wilson–Majorana | complete | 0.01/0.01 |
+| Adjoint overlap | open | 0/0.01 |
 
 **Full part acceptance:**
 
@@ -2162,11 +2687,36 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
 
+**Adjoint overlap part acceptance:**
+
+- On the actual admitted signed mass/coupling domain, establish that every nonzero real combination of the complete original electric and magnetic marked columns is noncommuting and excludes the full constant-spinor-twist equality case, retaining every original source term and the coherent adjoint.
+- Deduce the positive definite real centered-derivative Gram form and strict self-Wronskian for every such real combination, with both thermal orientations and the exact centered difference. Retain the exact full mixed readouts; a positive selfresponse must not be substituted for tau_1 or tau_2.
+- The previously accepted strictness and faithfulness of the full chi alone, undifferentiated Gram positivity, and the inherited transfer construction are supporting inputs without new credit. All electric, magnetic and real-pencil conclusions in this statement count together as one child.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No actual complete electric/magnetic current-response theorem or alternative full physical tuning theorem is supplied.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/physical/original_electric_magnetic_derivative_gram.md), sections Complete stated scope, proof and review boundary (open pull request #166; proof note) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1f014a7797c1b7c8b9208652b4343c710bf8ae8f/n1/research/cliff40_20261126/15/b08_electric_response_20261128/reviews/electric_magnetic_gram_analytic_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — The electric extension and separate nonflat magnetic witness establish strictness of the complete real two-current span, beyond the already credited full-current theorem. The resulting support and Gram conclusions are one bundled result.
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.3
 
 **Actual negative-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2176,6 +2726,7 @@ Supporting evidence:
 | Native original | open | 0/0.04 |
 | Native four-corner | open | 0/0.04 |
 | Wilson–Majorana | open | 0/0.04 |
+| Adjoint overlap | open | 0/0.04 |
 
 **Full part acceptance:**
 
@@ -2234,9 +2785,35 @@ Remaining condition: No inspected evidence proves the negative signal on the pre
 
 Next action: Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof.
 
+**Adjoint overlap part acceptance:**
+
+- On one declared actual construction family with the common coupling data fixed, prove a strictly negative complete original physical numerator at the declared lower side of each required mass-search interval, for every required cutoff. Supply strict margins with sufficient cutoff dependence for their stated use.
+- The lower and upper search sides must belong to the same nonempty verified parameter interval and the same original physical coupling constraint. A constant K0, if used in g_N^2=K0/log N, is fixed once for the entire family and all children; it may not shrink with N or be chosen independently for this side. A finite prefix may be treated separately only if the whole declared required regulator set is covered.
+- Retain the complete signed gauge/Majorana law, all original current terms and every independent integration in P. Ordered reference signs, fixed-period weak-coupling neighborhoods, an unproved relative-current hypothesis or an auxiliary scalar sign do not complete this child.
+- If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No actual negative-side physical tuning signal on a common required construction family, or alternative complete physical tuning proof, is supplied.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.4
 
 **Actual positive-side physical tuning signal on the common family — 1/25 point (0.04).**
@@ -2246,6 +2823,7 @@ Supporting evidence:
 | Native original | open | 0/0.04 |
 | Native four-corner | open | 0/0.04 |
 | Wilson–Majorana | complete | 0.04/0.04 |
+| Adjoint overlap | open | 0/0.04 |
 
 **Full part acceptance:**
 
@@ -2321,9 +2899,34 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/verify_explicit_positive_endpoint.py), sections Complete stated theorem, construction, checks and review scope (open pull request #239; verification script) — Two primary exact finite groups: complete source rows and paired Wilson hopping, then coefficient-budget and endpoint-margin arithmetic.
 - [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/mass/explicit_positive_endpoint_receipt.json), sections Complete stated theorem, construction, checks and review scope (open pull request #239; finite certificate) — Frozen exact finite checks with all four spinor outputs and original input pins; no physical gauge integration or finite substitution for the all-cutoff theorem.
 
+**Adjoint overlap part acceptance:**
+
+- On exactly the construction family, coupling data and paired mass-search intervals declared for B08.3.3, prove a strictly positive complete original physical numerator at the declared upper side of every required interval. Supply strict margins with sufficient cutoff dependence for their stated use.
+- Use the same fixed positive K0 if that running-family parameter is chosen, the same full physical prescription and the same prescribed output coupling if present. Independent upper-side couplings or cutoff-dependent weakening do not qualify. The two sides must be ordered within one actual search interval.
+- Retain every field, source, clover term, thermal image and independent integration. An ordered reference endpoint, finite-period weak-coupling nonvanishing, a conditional comparison lemma or positivity of the source-free partition alone does not complete this actual sign statement.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No actual positive-side physical tuning signal on the same family, or alternative complete physical tuning proof, is supplied.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.5
 
 **Admissible actual tuning and every remaining physical existence quantifier — 2/25 point (0.08).**
@@ -2333,6 +2936,7 @@ Supporting evidence:
 | Native original | open | 0/0.08 |
 | Native four-corner | open | 0/0.08 |
 | Wilson–Majorana | open | 0/0.08 |
+| Adjoint overlap | open | 0/0.08 |
 
 **Full part acceptance:**
 
@@ -2392,9 +2996,36 @@ Remaining condition: The actual same-family masses or sufficient residual witnes
 
 Next action: Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof.
 
+**Adjoint overlap part acceptance:**
+
+- Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.
+- If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.
+- Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.
+- For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.
+- Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No admissible exact physical masses or quantitatively controlled residual witnesses satisfying the complete existence quantifiers are constructed.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
 Supporting evidence:
 
 - [n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/33ccfa53546e17686c81176be135f445759b14af/n1/research/cliff40_20261126/15/b08_tuning_refinement_20261128/refinement/scientific_scope_review.md), sections Complete stated scope, proof and review boundary (open pull request #166; scope review) — Distinct review of the unchanged-parent conjunction, common-family requirement, exact old-evidence application and no duplicate B08.1/B08.2 credit. Accepts only two earlier actual-model theorems.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 ##### B08.3.6
 
 **Uniform actual complete-current normalization and local transport — 1/50 point (0.02).**
@@ -2404,6 +3035,7 @@ Supporting evidence:
 | Native original | open | 0/0.02 |
 | Native four-corner | open | 0/0.02 |
 | Wilson–Majorana | complete | 0.02/0.02 |
+| Adjoint overlap | open | 0/0.02 |
 
 **Full part acceptance:**
 
@@ -2479,6 +3111,36 @@ Closure evidence:
 - [n1/research/cliff40_20261126/15/b08_current_refinement_20261128/reviews/distinct_refinement_implementation_design_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_current_refinement_20261128/reviews/distinct_refinement_implementation_design_review.md), sections Complete frozen design and preservation review (open pull request #166; scope review) — Distinct static implementation/preservation review of the final frozen candidate and32 required tests; actual bound output is reviewed separately.
 - [n1/research/cliff40_20261126/15/b08_complete_current_20261128/concurrent_integration/criterion_review/distinct_concurrent_supplier_scope_addendum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_20261128/concurrent_integration/criterion_review/distinct_concurrent_supplier_scope_addendum.md), sections Complete distinct concurrent supplier scope addendum (open pull request #166; scope review) — Distinct concurrent supplier scope addendum: both independently reviewed proof packets establish the same single B08.3.6 supplier, with exact one-award recognition and unchanged actual signs and admissibility; no duplicate credit.
 - [n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e9f165bab5eae628409d158ba6c9ec9f38cc2ce/n1/research/cliff40_20261126/15/b08_complete_current_energy_20261128/complete_current_transport_limit.md), sections Complete stated claim and scope (open pull request #166; proof note) — Separately reviewed overlapping complete-current energy, transport and curvature supplier, first published at 899195dfc5db0604bcdcc30679b64127c5f8117d and retained byte-for-byte here; evidence for the same single B08.3.6 award without duplicate credit.
+
+**Adjoint overlap part acceptance:**
+
+- For the original complete two-step current and physical normalization, establish an explicit uniform upper bound for 18+6 log(m+7)+3 log(lambda_0(beta)) + log[sum_a ||(T T_chi_a T) T^((N-t-4)/2)||_2^2/(N^3 Z_N c_2(t))]/[(t-4)N^3]. The upper bound must be an explicitly given function of beta independent of N and m whose quotient by beta tends to zero. Retain the actual complete current in the denominator; a bare-reference scale or an unspecified common amplitude is insufficient.
+- Prove explicit bounds tending to zero for both the normalized squared kinetic half-conjugation difference (K^(-1/2) U_e K^(1/2)-U_e) applied to the entire original current column in its declared kinetic-centered presentation, and the original spatial plaquette multiplication 1-tr(U_p)/2 in the full potential-centered current norm at the specified cut. Every original spinor row, source term, link representation and Fock occupation must remain. Transform the whole source and transfer by the same polar unitary; do not identify an untransformed composite with a bare multiplier.
+- The quantitative statement must hold uniformly in |m|<=1/2592 and every 3-divisible N>=36 at t=N/3 for beta>=4, and consequently on every prescribed fixed-positive-K0 logarithmic tail beta_N=4 log N/K0, including K0=1. Finite cutoffs outside this tail remain subject to every unchanged original physical tuning requirement. The same original full gauge/Majorana law and all normalization factors are used. This theorem does not solve a prescribed physical output-coupling constraint.
+- The actual source normalization, fractional smoothing, physical short-source lower anchor, complete density/coefficient estimates, spatial-volume cancellation and the kinetic/plaquette consequences count together as this single supplier. Previously credited positivity, source faithfulness, finite conditioning, local common-zero geometry and strict electric/magnetic response receive no additional credit.
+- The local moments concern exactly the stated positive current norms. A complete mixed Ward-error source, an arbitrary ordered inserted event, a numerator sign or an admissible mass may not be inferred without its separate complete proof. All B08.3.3-B08.3.5 actual-sign, common-family, admissibility, output-coupling and physical-residual clauses remain in force.
+- A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
+
+**Assessment:** No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No actual complete-current normalization/local transport supplier in its stated physical source form, or alternative complete physical tuning proof, is supplied.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Supporting evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.4
 
 **Compatible interacting bare trajectory and additive tuning — 1/5 point (0.2).**
@@ -2488,6 +3150,7 @@ Closure evidence:
 | Native original | open | 0/0.2 |
 | Native four-corner | open | 0/0.2 |
 | Wilson–Majorana | open | 0/0.2 |
+| Adjoint overlap | open | 0/0.2 |
 
 **Full part acceptance:**
 
@@ -2529,6 +3192,33 @@ Next action: Supply and separately review this exact native physical statement o
 Remaining condition: No compatible full interacting critical bare trajectory on the prescribed cutoff sequence has been proved with the required additive tuning and common parameter domain.
 
 Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+
+**Adjoint overlap part acceptance:**
+
+- Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.
+- Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.
+- A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem.
+
+**Assessment:** No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No compatible interacting mass/coupling trajectory has been constructed with the required physical soft-mass limit.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Supporting evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 #### B08.5
 
 **Critical locality/source domain and physical soft-mass identification — 1/5 point (0.2).**
@@ -2538,6 +3228,7 @@ Next action: Prove the stated actual physical supplier on one admitted domain; r
 | Native original | partial | 0/0.2 |
 | Native four-corner | partial | 0/0.2 |
 | Wilson–Majorana | partial | 0/0.2 |
+| Adjoint overlap | open | 0/0.2 |
 
 **Full part acceptance:**
 
@@ -2581,6 +3272,29 @@ Next action: Supply and separately review this exact native physical statement o
 Remaining condition: Actual full source/locality control on the shifted trajectory and physical identification of the complete renormalized soft-mass coefficient are not supplied by the finite source or normalized-kernel estimates.
 
 Next action: Prove the stated actual physical supplier on one admitted domain; retain all source terms and original normalization.
+
+**Adjoint overlap part acceptance:**
+
+- Prove that the actual critical trajectory remains in the locality and complete physical-source domain needed by its interacting construction, with the normalization, contacts and uniformities used there.
+- Identify the declared physical zero-soft-mass condition with the soft-gluino-mass coefficient of the complete renormalized local output, including all induced higher-fermion terms and the original conversion to physical units.
+- Retain the route-specific native axial-symmetry clause and the Wilson additive-tuning/source-domain clause of original B08. Bare mass zero, a free pole or an unrelated conditional source norm does not close this part.
+
+**Assessment:** No critical full-source domain and no identification of the declared physical zero-soft-mass condition with the complete renormalized output coefficient, including induced higher-fermion terms, are proved.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this part: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Remaining condition: No critical full-source domain and no identification of the declared physical zero-soft-mass condition with the complete renormalized output coefficient, including induced higher-fermion terms, are proved.
+
+Next action: Supply a separately reviewed proof resolving the named remaining condition.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 Supporting evidence:
 
@@ -2631,6 +3345,7 @@ Supporting evidence:
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; proof note) — Volume-independent complete local-current norm at fixed coupling and nonnegative mass, explicit logarithmic running and signed-negative bounds, with all raw-source and physical prefactors retained; no critical-domain or full defect theorem.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B09
 
@@ -2641,6 +3356,7 @@ Supporting evidence:
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -2656,11 +3372,29 @@ Supporting evidence:
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No actual common massless/coupling trajectory simultaneously satisfies physical-source, chiral and positivity hypotheses or the whole-space boundary prescription.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual common massless/coupling trajectory simultaneously satisfies physical-source, chiral and positivity hypotheses or the whole-space boundary prescription.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md) (assessed main; proof note)
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### B10
 
@@ -2671,6 +3405,7 @@ Supporting evidence:
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -2717,6 +3452,23 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md) (open pull request #8; scope review) — Complete single-regulator compatibility and independent scope review.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — Complete single-regulator compatibility and independent scope review.
 
+**Adjoint overlap assessment.** No complete quantitative scale construction and joint positivity/chirality construction have been matched on this same source-complete regulator.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete quantitative scale construction and joint positivity/chirality construction have been matched on this same source-complete regulator.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
@@ -2725,6 +3477,7 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md) (open pull request #8; proof note) — New Wilson B10 closure; exact complete functional compatibility.
 - [n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/wilson_compatibility_independent_review.md) (open pull request #8; scope review) — New Wilson B10 closure; exact complete functional compatibility.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — New Wilson B10 closure; exact complete functional compatibility.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## C
 
@@ -2741,6 +3494,7 @@ Control actual gauge-and-gluino blocking, every induced interaction, and an arbi
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -2805,6 +3559,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/flat_background_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/flat_background_block.md), sections 3 (assessed main; proof note)
@@ -2814,6 +3585,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C02
 
@@ -2824,6 +3596,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -2883,6 +3656,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
+**Adjoint overlap assessment.** Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/fermion_refinement.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/fermion_refinement.md), sections 5 (assessed main; proof note)
@@ -2891,6 +3681,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/gap_and_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md), sections 4-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C03
 
@@ -2901,6 +3692,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -2968,6 +3760,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
+**Adjoint overlap assessment.** No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/full_native_determinant.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/full_native_determinant.md), sections 1–6 (open pull request #7; proof note)
@@ -2975,6 +3784,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md), sections 1-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C04
 
@@ -2985,6 +3795,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3052,6 +3863,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
+**Adjoint overlap assessment.** A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/native_source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/native_source_module.md), sections 1–4 (open pull request #7; proof note)
@@ -3059,6 +3887,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/source_module.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/source_module.md), sections 1-5 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C05
 
@@ -3069,6 +3898,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3133,6 +3963,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** No exact physical gauge-and-gluino blocking map with Haar disintegration, physical Majorana dilation, full contact normalization and complete coarse image is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No exact physical gauge-and-gluino blocking map with Haar disintegration, physical Majorana dilation, full contact normalization and complete coarse image is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/gauge_spacing.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gauge_spacing.md), sections 2,3 (assessed main; proof note)
@@ -3143,6 +3990,7 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C06
 
@@ -3153,6 +4001,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3215,6 +4064,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** The finite microscopic axial/source law is exact. Its coefficientwise transport through normalized repeated non-Gaussian physical blocking, accumulated contacts and scale factors is missing.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The finite microscopic axial/source law is exact. Its coefficientwise transport through normalized repeated non-Gaussian physical blocking, accumulated contacts and scale factors is missing.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 2,5 (assessed main; proof note)
@@ -3225,6 +4091,7 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/exact_reference_transport.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
 - [n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/averaged_kernel_source_corollary.md) (open pull request #8; proof note) — Exact averaged auxiliary block and complete-source composition; no extra point.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C07
 
@@ -3235,6 +4102,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3308,6 +4176,23 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 
+**Adjoint overlap assessment.** No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 3,4 (assessed main; proof note)
@@ -3361,6 +4246,7 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/actual_matching_independent_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C08
 
@@ -3371,6 +4257,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -3441,6 +4328,21 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** The complete finite Grassmann Gaussian derivative and the actual positive vacuum anchor give normalized full-vector mass error at most12|Lambda|m exp(2S|Lambda|), where S is the fully expanded prior microscopic expense. One source-independent mass trajectory gives full-vector error12N^(4-N); every fixed polynomially bounded smooth-row family has error at mostN^(-N/2) beyond its explicit family threshold.
+
+Hypothesis checks:
+
+- Complete original adjoint-overlap measure on even cubicN refinements at fixed physical period; arbitrary specified beta_N>=0 enters the explicit mass trajectory.
+- Fixed finite source lists with polynomially bounded row norms, gauge-dependent coefficients, numbers of terms and physical rescaling factors; every zero-mode saturation is retained.
+- C01 is an architectural dependency, not an assumed fine inverse in this direct polynomial proof.
+
+Outside this credit: No interacting critical-mass trajectory, convergence between different spacings, uniform infrared bound, joint positivity or ultraviolet induction.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (assessed main; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (assessed main; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
+
 **Supporting or partial evidence:**
 
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md), sections 1–3 (assessed main; proof note)
@@ -3449,6 +4351,9 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md), sections full note (open pull request #8; proof note)
 - [n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/axial_mass_independent_review.md), sections full note (open pull request #8; scope review) — Independent center/axial and thermal mass-endpoint review.
 - [n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/axial_mass/axial_mass_verification.json) (open pull request #8; finite certificate)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint.md), sections Complete theorem and explicit common mass trajectory (assessed main; proof note) — All microscopic source grades, actual unsquared denominators, gauge-dependent tests and saturated sectors.
+- [n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/292c6fc89a707bb38a19bf7f69b0deb72c1dbdf9/n1/research/overlap_adjoint_20261205/density_continuation_mass_endpoint_review.md), sections Full distinct unchanged-C08 scope review (assessed main; scope review) — One new point for C08 only; same-cutoff mass comparison, not critical tuning or continuum convergence.
 
 ### C09
 
@@ -3459,6 +4364,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3527,6 +4433,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md), sections full note (open pull request #8; scope review)
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/joint_one_loop.md), sections 1–3 (assessed main; proof note)
@@ -3543,6 +4466,7 @@ Closure evidence:
 - [n1/research/based_one_loop/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/README.md) (assessed main; proof note) — Based action, two angular logarithms and physical compact fiber.
 - [coordination/reviews/based-one-loop-37.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md) (assessed main; scope review) — Separate AI review of all three original-route C09 criteria.
 - [n1/research/based_one_loop/verify_based_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py) (assessed main; finite certificate) — Exact transverse dimensions and angular projections.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C10
 
@@ -3553,6 +4477,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3620,6 +4545,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md), sections 1-6 (open pull request #8; scope review) — Independent acceptance of A08, C05, C06 and C10 with normalization and radius corrections incorporated.
 - [n1/research/stage30_20261124/wilson/exact_blocking_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/exact_blocking_verification.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** The complete microscopic coefficient-vector norm is explicit and handles zero vacuum coefficients. The joint product, contraction, conditional integration and physical rescaling estimates for an actual coarse map are absent.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The complete microscopic coefficient-vector norm is explicit and handles zero vacuum coefficients. The joint product, contraction, conditional integration and physical rescaling estimates for an actual coarse map are absent.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/gluino_kernel_tails.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_kernel_tails.md) (assessed main; proof note)
@@ -3636,6 +4578,7 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/gauge/non_gaussian_majorana_interface.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/non_gaussian_majorana_interface.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
 - [n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
 - [n1/research/stage35_followup_20261124/kernel_normalization/product_measure_cluster.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/kernel_normalization/product_measure_cluster.md) (open pull request #8; proof note) — Stronger complete coefficient companion used by C11; no additional C10 point.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C11
 
@@ -3646,6 +4589,7 @@ Closure evidence:
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -3716,6 +4660,23 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md) (open pull request #8; scope review) — Full curved-background C11 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md) (open pull request #8; scope review) — Full curved-background C11 theorem, constituent proof or independent acceptance review.
 
+**Adjoint overlap assessment.** No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual physical blocking good-field charts and volume/step-uniform full-source gauge-integration theorem are supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/vacuum_gauge_integral.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/vacuum_gauge_integral.md) (assessed main; proof note)
@@ -3757,6 +4718,7 @@ Closure evidence:
 - [n1/research/stage35_followup_20261124/compact/curved_gauge_hessian_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/compact/curved_gauge_hessian_independent_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
 - [n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_fermion_reference_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
 - [n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/sources/curved_reconstruction_review.md) (open pull request #8; scope review) — New Wilson C11 closure on the actual curved-background small-field domain.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C12
 
@@ -3767,6 +4729,7 @@ Closure evidence:
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -3841,6 +4804,23 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/exact_tagged_history_independent_review.md) (open pull request #35; scope review) — Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review.
 - [n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/c12_criterion_review.md) (open pull request #35; scope review) — Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review.
 - [n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md) (open pull request #35; scope review) — Complete uniform interacting compact component, exact global tagged history, explicit scale sums or separate mathematical/scope review.
+
+**Adjoint overlap assessment.** No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complement/rough-sector estimate in the complete joint blocking norm with source weights and summable scale/spatial combinatorics is supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -3955,6 +4935,7 @@ Closure evidence:
 - [n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/reviews/scalar_energy_review.md), sections full note (open pull request #95; scope review) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
 - [n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/classical_energy_component.md), sections full note (open pull request #95; proof note) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
 - [n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/51eed26cea31f52bb42cce5756032b9149c377b2/n1/research/stage45_energy_rough_20261124/scalar/linear_classical_energy.md), sections full note (open pull request #95; proof note) — Separately reviewed Issue91 contribution at its explicit reference or admitted-input scope; no additional milestone credit.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C13
 
@@ -3965,6 +4946,7 @@ Closure evidence:
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4035,6 +5017,23 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/quartic/summed_ward_second_review.md) (open pull request #35; scope review) — Second independent review of the complete summed Ward and bulk large-gauge classification.
 - [n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/extraction/all_depth_reference_budget.md) (open pull request #35; proof note) — Full reference budget for each admitted later-depth input; actual successive-input membership remains C15.
 - [n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/060bbb817a775fdffec43e2393f6dc53f626bba1/n1/research/stage40_connected_20261124/compact/crosspacket_scope_review.md) (open pull request #35; scope review) — Exact comparison of the concurrent normalized-kernel pole with the actual fixed-base guarded contour.
+
+**Adjoint overlap assessment.** No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual post-integration relevant/marginal extraction and bound on every generated higher-fermion interaction are supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -4111,6 +5110,7 @@ Closure evidence:
 - [n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/review/uniform_reference_moments_and_compensation.md), sections full note or exact declared finite scope (open pull request #65; proof note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
 - [n1/research/stage40_joining_20261124/score_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/score_audit.md), sections full note or exact declared finite scope (open pull request #65; status note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
 - [n1/research/stage40_joining_20261124/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b/n1/research/stage40_joining_20261124/verification_manifest.json), sections full note or exact declared finite scope (open pull request #65; status note) — Separately reviewed bounded or explicitly conditional Wilson joining evidence; no new completion credit. Actual physical scalar compensation and scale-compatible later-family joining remain open.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C14
 
@@ -4121,6 +5121,7 @@ Closure evidence:
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | partial | 0/2 | Not closed |
+| Adjoint overlap | partial | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4153,6 +5154,23 @@ Next route action: Bound the complete finite-rank probe partition ratio uniforml
 **Wilson–Majorana assessment.** Actual hierarchical physical mean-source rows have complete normalized bounds at nonnegative bare mass, using an explicit conditional gauge density and local inverse moments. Every fixed finite source degree, gauge spectator and saturation sector is retained, and all auxiliary gauge histories obey the exact contact dictionary. The stated bounded-row nonempty coefficients vanish along the specified nonnegative-mass sequence. Signed negative mass retains the absolute-Pfaffian density estimate, but the physical normalization comparison and the required critical conditional/composite bounds remain unproved.
 
 Outside this credit: Completion from an identity-background marginal tail, a positive auxiliary law, or a bounded-row mean-source theorem alone.; An interacting critical trajectory or complete continuum hierarchy.
+
+**Adjoint overlap assessment.** All source sectors and a mass-uniform one-scale coefficient-vector price are retained. Its extensive volume and temporal-cutoff dependence do not establish the required physical-resolution infrared/source integrability.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: All source sectors and a mass-uniform one-scale coefficient-vector price are retained. Its extensive volume and temporal-cutoff dependence do not establish the required physical-resolution infrared/source integrability.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -4280,6 +5298,7 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_review_snapshot.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_review_snapshot.json), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; exact certificate) — Frozen proof/source hashes and exact distinct 16+17 replays, including the local certificate serialization failure and repaired successful replay.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/verification_manifest.json), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; exact certificate) — Exact 81-primary-check accounting, frozen artifacts, source pins, distinct internal AI attribution and unresolved physical-domain boundaries.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C15
 
@@ -4290,6 +5309,7 @@ Outside this credit: Completion from an identity-background marginal tail, a pos
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4320,6 +5340,23 @@ Remaining condition: Exact algebraic composition is established on the native ro
 Next route action: Assemble one complete quantitative blocking inequality and verify every next-step input constant, including the small-field, complementary-field, induced-interaction and source-normalization contributions.
 
 **Wilson–Majorana assessment.** The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved.
+
+**Adjoint overlap assessment.** No complete quantitative physical block proves actual output membership in every next-step input hypothesis.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete quantitative physical block proves actual output membership in every next-step input hypothesis.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -4399,6 +5436,7 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 - [n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/intrinsic_flat_tube_certificate.json) (open pull request #109; finite certificate) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/independent_review.md) (open pull request #109; scope review) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C16
 
@@ -4409,6 +5447,7 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4426,9 +5465,27 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Scope restriction:** Existence/control of the running mass recursion is here; proving that its selected trajectory realizes the required chiral critical surface belongs to the separate mass/chirality gate.
 
+**Adjoint overlap assessment.** No actual nonperturbative ultraviolet recursion is solved at fixed physical renormalization data.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual nonperturbative ultraviolet recursion is solved at fixed physical renormalization data.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/joint_one_loop.md), sections 2 (assessed main; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C17
 
@@ -4439,6 +5496,7 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4454,9 +5512,27 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Difficulty:** uniform multiscale induction and normalization gate.
 
+**Adjoint overlap assessment.** No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 5 (assessed main; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### C18
 
@@ -4467,6 +5543,7 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4492,6 +5569,23 @@ Remaining condition: Existing partition and local-sector estimates are valuable 
 
 Remaining condition: Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.
 
+**Adjoint overlap assessment.** The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/sector_normalization.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/sector_normalization.md) (assessed main; proof note)
@@ -4512,6 +5606,7 @@ Remaining condition: Existing partition and local-sector estimates are valuable 
 - [n1/research/stage41_physical_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/scalar/independent_review.md) (open pull request #108; scope review) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
 - [n1/research/stage41_physical_20261125/final_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/final_criterion_review.md) (open pull request #108; scope review) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
 - [n1/research/stage41_physical_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e381edb5441c9ff0dd4d900a9e31cf32453f075a/n1/research/stage41_physical_20261125/verification_manifest.json) (open pull request #108; verification record) — Original complete-source normalization on the specified mass windows, full normalized thermal-state response and complete scalar vacuum bookkeeping for one admitted output. No common induction or actual critical-domain normalization theorem; the displaced negative-mass source cost and the thermal volume factor remain explicit. Zero completion points.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## D
 
@@ -4528,6 +5623,7 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | partial | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4550,6 +5646,23 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 **Wilson–Majorana assessment.** The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
 
 Remaining condition: The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
+
+**Adjoint overlap assessment.** No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -4580,6 +5693,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D02
 
@@ -4590,6 +5704,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | partial | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4605,6 +5720,23 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No higher-source physical test-space bounds and cutoff convergence/tightness uniform in the required limits are proved.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No higher-source physical test-space bounds and cutoff convergence/tightness uniform in the required limits are proved.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/gluino_source_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_source_mass_endpoint.md) (assessed main; proof note)
@@ -4612,6 +5744,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 - [n1/infrared_gluino_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/infrared_gluino_sources.md), sections 3, 6, 7 (assessed main; proof note)
 - [n1/gluino_kernel_tails.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/gluino_kernel_tails.md) (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D03
 
@@ -4622,6 +5755,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4637,9 +5771,27 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D04
 
@@ -4650,6 +5802,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4665,7 +5818,26 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 
 **Difficulty:** hierarchy consistency and diagonal extraction.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D05
 
@@ -4676,6 +5848,7 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4699,6 +5872,23 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 **Wilson–Majorana assessment.** The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
 
 Remaining condition: The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
+
+**Adjoint overlap assessment.** No noncoincident renormalized interacting continuum witness is established against the complete relevant Gaussian/Wick prediction.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No noncoincident renormalized interacting continuum witness is established against the complete relevant Gaussian/Wick prediction.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -4724,6 +5914,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D06
 
@@ -4734,6 +5925,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | partial | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4749,11 +5941,29 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/plaquette_rotations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/plaquette_rotations.md), sections 2, 3 (assessed main; proof note)
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D07
 
@@ -4764,6 +5974,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | partial | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4778,9 +5989,27 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** passage of positivity through a distributional limit.
 
+**Adjoint overlap assessment.** No same-hierarchy full graded continuum reflection positivity is established through the declared limits.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No same-hierarchy full graded continuum reflection positivity is established through the declared limits.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D08
 
@@ -4791,6 +6020,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4806,7 +6036,26 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** constructive field-theory reconstruction.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D09
 
@@ -4817,6 +6066,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4832,10 +6082,28 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** unbounded operator and locality estimates.
 
+**Adjoint overlap assessment.** No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D10
 
@@ -4846,6 +6114,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | partial | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4861,9 +6130,27 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D11
 
@@ -4874,6 +6161,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -4889,9 +6177,27 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** major nonperturbative theorem.
 
+**Adjoint overlap assessment.** No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/center_axial_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/center_axial_response.md) (assessed main; proof note)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### D12
 
@@ -4902,6 +6208,7 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4917,7 +6224,26 @@ Remaining condition: The interacting logarithmic trajectory lacks the required n
 
 **Difficulty:** vacuum-sector and infrared analysis.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No specified extremal/clustered positive-energy continuum vacuum representation is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No specified extremal/clustered positive-energy continuum vacuum representation is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## E
 
@@ -4934,6 +6260,7 @@ Remove regulator defects and establish the complete local Ward identities, colli
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -4998,6 +6325,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete dimension-nine-halves current-breaking/mixing basis for the actual overlap regulator symmetries is classified.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 1-3,6 (assessed main; proof note) — Complete proper-hypercubic basis for the repaired action; two dimension-seven-halves channels for the original action with only conditional consistency elimination.
@@ -5006,6 +6350,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E02
 
@@ -5016,6 +6361,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5077,12 +6423,30 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 
+**Adjoint overlap assessment.** No complete separated bare supercurrent divergence identity with the actual fluctuating gauge-force coefficient and zero-mode source limits is derived.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete separated bare supercurrent divergence identity with the actual fluctuating gauge-force coefficient and zero-mode source limits is derived.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 4 (assessed main; proof note) — Charge-zero numerator and denominator, exact coefficient plus two, and massless source domination at fixed cutoff.
 - [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections 1-4 (open pull request #8; proof note)
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E03
 
@@ -5093,6 +6457,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5156,11 +6521,29 @@ Closure evidence:
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E03 acceptance and mass-domain review.
 - [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite identities and exponents only; not an analytic certificate.
 
+**Adjoint overlap assessment.** No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — Exact minus-one-quarter contact, zero-momentum curvature-energy matrix, and rapidly decreasing test-alias remainder after subtracting the exact spatial mean.
 - [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E04
 
@@ -5171,6 +6554,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5235,6 +6619,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** A generic smooth-source Haar identity is available, but the specified physical current/source rows and covariant average have not been constructed and differentiated with every required zero-, two- and four-position minor.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: A generic smooth-source Haar identity is available, but the specified physical current/source rows and covariant average have not been constructed and differentiated with every required zero-, two- and four-position minor.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_link_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_link_variation.md), sections 1-2,6 (assessed main; proof note) — Bordered Pfaffian derivative, exact source Haar identity, gauge-force decomposition, and the rank-four derivative example.
@@ -5242,6 +6643,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E05
 
@@ -5252,6 +6654,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5319,12 +6722,30 @@ Closure evidence:
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E05 acceptance, coefficient total variation and source scope.
 - [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite moments, matrix identities and rational powers only.
 
+**Adjoint overlap assessment.** No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No actual local gauge-covariant high-energy current-pair subtraction with a vanishing normalized physical-trajectory remainder is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections 1-6 (assessed main; proof note) — Degree-three physical-spectrum and degree-four site subtractions, quantified remainders, bounded gauge spectators, and shrinking physical locality.
 - [n1/separated_gluino_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/separated_gluino_spectrum.md), sections 4-5 (assessed main; proof note) — Separated current source reduction with its retained low-energy part and normalized error.
 - [n1/research/stage35_20261124/currents/local_high_energy_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/local_high_energy_subtraction.md) (open pull request #8; proof note) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E05 closure; all low-energy sources retained, nonnegative bare-mass family.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E06
 
@@ -5335,6 +6756,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5410,6 +6832,23 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
+**Adjoint overlap assessment.** No complete regulated full untwisted supersymmetry Ward functional is derived with all action, measure, source, averaging and domain terms.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete regulated full untwisted supersymmetry Ward functional is derived with all action, measure, source, averaging and domain terms.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 7 (assessed main; proof note) — Only the algebraic squared continuum variation on bosonic probes is established.
@@ -5428,6 +6867,7 @@ Closure evidence:
 - [n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/infrared/wilson_ward_independent_review.md), sections full note (open pull request #8; scope review) — Independent literal E01/E02/E04/E06 acceptance, including actual Wilson derivative example and bare-zero kernel correction.
 - [n1/research/stage30_20261124/wilson/fine/ward_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/ward_independent_review.md), sections full note (open pull request #8; scope review) — Additional independent thermal-channel, current, source-minor and graded-sign review.
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E07
 
@@ -5438,6 +6878,7 @@ Closure evidence:
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5465,6 +6906,23 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 **Wilson–Majorana assessment.** The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
 
 Remaining condition: The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
+
+**Adjoint overlap assessment.** No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
 
 **Supporting or partial evidence:**
 
@@ -5501,6 +6959,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/physical_current/volume_uniform_current_sources.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; proof note) — Volume-independent complete local-current norm at fixed coupling and nonnegative mass, explicit logarithmic running and signed-negative bounds, with all raw-source and physical prefactors retained; no critical-domain or full defect theorem.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E08
 
@@ -5511,6 +6970,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5530,6 +6990,23 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Finite-dimensional operator classification is not an expansion theorem for a quantum insertion.
 
+**Adjoint overlap assessment.** No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 3,6 (assessed main; proof note) — The local expansion and consistency hypotheses are explicitly still conditional.
@@ -5539,6 +7016,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/chiral_comparison_current.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/chiral_comparison_current.md), sections full note (assessed main; proof note) — Original native finite-cutoff axial density/current comparison, exponentially local dependence and full polynomial Majorana axial Ward law; no physical supersymmetry restoration.
 - [n1/local_pontryagin_charge.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.md), sections full note (assessed main; proof note) — Updated reference to the exponentially local axial comparison current.
 - [n1/local_pontryagin_charge.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2e481fa5653aebfe6736e47b9dfef44e2fb295e7/n1/local_pontryagin_charge.py) (assessed main; finite certificate) — Exact comparison-cone and local Majorana axial-source checks; analytic statements remain in the proof note.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E09
 
@@ -5549,6 +7027,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5568,6 +7047,23 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** This milestone fixes the common continuum current correlation distribution and its physical normalization. Its realization as a local operator and the general energy/domain bounds are audited in D09; global charges are audited in F.
 
+**Adjoint overlap assessment.** No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections 4-6 (assessed main; proof note) — Local subtractions for a specified bare pairing do not yet give the full renormalized current distribution.
@@ -5576,6 +7072,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 - [n1/supercurrent_local_spectrum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/supercurrent_local_spectrum.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E10
 
@@ -5586,6 +7083,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | partial | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5605,10 +7103,28 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.
 
+**Adjoint overlap assessment.** No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 3-5,8 (assessed main; proof note) — Selected bare equations and contacts are established; the renormalized arbitrary-insertion assertion remains open.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Wilson coherent-source contact map is finite-cutoff evidence only.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E11
 
@@ -5619,6 +7135,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5636,10 +7153,28 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** The algebraic square on bosonic Fourier probes does not imply the single-variation identity on fermionic observables.
 
+**Adjoint overlap assessment.** No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 4,7 (assessed main; proof note) — Selected finite-cutoff identities reduce the problem to dynamical source integrals but do not prove conservation.
 - [n1/weak_coupling_measure.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0807675f124c27be485c4fbb7f84976ba4956c5/n1/weak_coupling_measure.md), sections 1–4 (assessed main; proof note) — Original native measure, fixed lattice size: exact small-coupling partition asymptotics and cancellation of the leading signed Ward term. No uniform physical-spacing limit is established.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E12
 
@@ -5650,6 +7185,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/2 | Not closed |
 | Native four-corner | partial | 0/2 | Not closed |
 | Wilson–Majorana | partial | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5667,10 +7203,28 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** The numerical contact coefficient for one vacuum pairing is not the normalization of every supersymmetry transformation.
 
+**Adjoint overlap assessment.** No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 8 (assessed main; proof note) — One bare current-spectator vacuum contact is known.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Exact coincident coherent-source ordering supplies regulator algebra, not the renormalized supercurrent contact theorem.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E13
 
@@ -5681,6 +7235,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5698,9 +7253,27 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.
 
+**Adjoint overlap assessment.** No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_contact_subtraction.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_contact_subtraction.md), sections full note (assessed main; proof note) — Only one current pairing is controlled; no complete overlapping multi-current hierarchy is proved.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E14
 
@@ -5711,6 +7284,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5730,9 +7304,27 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Kinematic translation generators and their local stress-tensor identification are distinct theorems.
 
+**Adjoint overlap assessment.** No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 6-7 (open pull request #7; proof note) — A Wilson finite-volume Hamiltonian exists, but a renormalized local stress tensor is not constructed.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E15
 
@@ -5743,6 +7335,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5762,10 +7355,28 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.
 
+**Adjoint overlap assessment.** No complete physical renormalized gauge/SUSY/translation consistency theorem removes or proves vanishing of every residual quantum breaking.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No complete physical renormalized gauge/SUSY/translation consistency theorem removes or proves vanishing of every residual quantum breaking.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 6 (assessed main; proof note) — Two relevant original-action coefficients vanish only under explicit unproved local-expansion and consistency hypotheses.
 - [n1/finite_volume_quantum_bv.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/finite_volume_quantum_bv.md), sections full note (assessed main; proof note) — The local chosen-density quantum master solution is not matched to the global physical compact measure.
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### E16
 
@@ -5776,6 +7387,7 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5793,7 +7405,26 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 **Scope restriction:** Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ## F
 
@@ -5810,6 +7441,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5824,7 +7456,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** operator-valued distribution estimate.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F02
 
@@ -5835,6 +7486,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5850,7 +7502,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** hard infrared and domain theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No infrared convergence of charge approximants on a specified dense physical domain is proved.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No infrared convergence of charge approximants on a specified dense physical domain is proved.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F03
 
@@ -5861,6 +7532,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5875,7 +7547,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** surface-term and domain estimate.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No limiting physical charge has proved time independence and controlled boundary flux.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No limiting physical charge has proved time independence and controlled boundary flux.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F04
 
@@ -5886,6 +7577,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5900,7 +7592,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** unbounded-operator theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No physical supercharges have proved closability, closed domains and Majorana adjoint relations.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No physical supercharges have proved closability, closed domains and Majorana adjoint relations.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F05
 
@@ -5911,6 +7622,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5926,7 +7638,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** common-domain and product-limit theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No common dense domain invariant under physical charge products, translations and observables is constructed.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No common dense domain invariant under physical charge products, translations and observables is constructed.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F06
 
@@ -5937,6 +7668,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5952,7 +7684,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** major nonperturbative theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F07
 
@@ -5963,6 +7714,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/1 | Not closed |
 | Native four-corner | open | 0/1 | Not closed |
 | Wilson–Majorana | open | 0/1 | Not closed |
+| Adjoint overlap | open | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5977,7 +7729,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** covariance of unbounded symmetry generators.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F08
 
@@ -5988,6 +7759,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6003,7 +7775,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** central operator-algebra theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F09
 
@@ -6014,6 +7805,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6029,7 +7821,26 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** operator algebra with global boundary data.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
 
 ### F10
 
@@ -6040,6 +7851,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 | Native original | open | 0/2 | Not closed |
 | Native four-corner | open | 0/2 | Not closed |
 | Wilson–Majorana | open | 0/2 | Not closed |
+| Adjoint overlap | open | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6055,4 +7867,23 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Difficulty:** supersymmetric vacuum and infrared charge theorem.
 
-**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.
+**Adjoint overlap assessment.** No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.
+
+Hypothesis checks:
+
+- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
+- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+
+Closure evidence:
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+
+Remaining condition: No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.
+
+Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+
+**Supporting or partial evidence:**
+
+- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.

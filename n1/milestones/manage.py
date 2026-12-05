@@ -7,6 +7,7 @@ truth. It has no third-party dependencies and makes no network requests.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -109,7 +110,7 @@ def post_revision_updates(ledger):
     anchor_fields = [name for name in ('accepted_proof_commit', 'accepted_revision_commit')
                      if name in revision]
     if not anchor_fields:
-        if ledger.get('map_version') in {'1.4.0', '1.5.0'} and revision.get('review_status') == 'accepted':
+        if ledger.get('map_version') in {'1.4.0', '1.5.0', '1.6.0'} and revision.get('review_status') == 'accepted':
             raise ValueError('Post-revision assessment updates: accepted map ' + ledger['map_version']
                              + ' requires its revision anchor.')
         return None  # Historical assessments retain their original schema.
@@ -184,6 +185,15 @@ def post_revision_updates(ledger):
         require(all(atom in atoms and atoms[atom][0] == 'complete' for atom in canonical_atoms),
                 'unknown or incomplete credited baseline atom.')
         seen_atoms.update(canonical_atoms)
+    if ledger['map_version'] == '1.6.0':
+        require(anchor_fields == ['accepted_revision_commit'],
+                'map 1.6.0 requires its route-registration anchor.')
+        require(anchor in evidence_commits, 'route-registration anchor has no pinned scope review.')
+        baseline_credit = {route: Fraction(0) for route in routes}
+        for atom in canonical_atoms:
+            baseline_credit[atom.split(':', 1)[0]] += atoms[atom][1]
+        require(baseline_credit == deltas(revision.get('no_new_proof_route_scores_rational'), 'route baseline'),
+                'credited baseline atoms disagree with the independently assessed route baseline.')
     if ledger['map_version'] == '1.5.0':
         require(anchor_fields == ['accepted_proof_commit'], 'map 1.5.0 requires its new-proof anchor.')
         require(anchor in evidence_commits, 'accepted proof commit has no pinned ledger evidence.')
@@ -256,6 +266,88 @@ def post_revision_updates(ledger):
         compact.append(record)
     # Return independent records; assessment rendering must not mutate history.
     return json.loads(exact_json(compact))
+
+
+def validate_overlap_route_revision(ledger):
+    """Check map 1.6's preserved obligations and independently assessed baseline.
+
+    This checks provenance/accounting, not the truth of the referenced proofs.
+    Later new proofs still pass the unchanged post_revision_updates gate.
+    """
+    errors = []
+    prefix = 'Map 1.6.0 route addition: '
+    def require(condition, message):
+        if not condition:
+            errors.append(prefix + message)
+    try:
+        raw = (HERE / 'history/map_1_5_0/ledger.json').read_bytes()
+        blob = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+        require(blob == '054ebaff99a26dfeb422657887209afeaa043915',
+                'frozen previous ledger bytes differ from the reviewed input.')
+        previous = json.loads(raw, parse_float=Fraction)
+        previous_ids = [route['id'] for route in previous['routes']]
+        current_ids = [route['id'] for route in ledger['routes']]
+        revision = ledger['scoring_revision']
+        require(current_ids == previous_ids + ['adjoint_overlap'],
+                'the only route addition must be adjoint_overlap.')
+        require(ledger['routes'][:len(previous_ids)] == previous['routes'],
+                'previous route definitions changed.')
+        require(ledger['categories'] == previous['categories'], 'category budgets or definitions changed.')
+        require(revision.get('added_routes') == ['adjoint_overlap']
+                and revision.get('previously_unassessed_routes') == ['adjoint_overlap'],
+                'declare the newly assessed route without inventing a previous zero score.')
+        require(set(revision['previous_route_scores_rational']) == set(previous_ids)
+                and set(revision['original_route_scores']) == set(previous_ids),
+                'historical score records must retain exactly their original route domain.')
+        require(ledger['assessment_updates'][:len(previous['assessment_updates'])]
+                == previous['assessment_updates'], 'previous proof-update history changed.')
+        require(ledger['evidence'][:len(previous['evidence'])] == previous['evidence'],
+                'previous immutable evidence records changed.')
+        require(ledger['scoring_revision_history'] == previous['scoring_revision_history']
+                + [previous['scoring_revision']], 'previous accepted revision history changed.')
+        old_scores = assess(previous)['route_scores']
+        require(revision['previous_route_scores_rational'] == {
+                    route: rational_record(old_scores[route]) for route in previous_ids},
+                'previous exact scores differ from the frozen assessment.')
+        require(revision['no_new_proof_route_scores_rational'] == {
+                    **{route: rational_record(old_scores[route]) for route in previous_ids},
+                    'adjoint_overlap': rational_record(10)},
+                'the frozen independent old-evidence baseline is exactly ten.')
+        require(all(Fraction(value['numerator'], value['denominator']) == 0
+                    for value in revision['new_mathematical_score_increment_rational'].values()),
+                'route registration itself cannot claim new mathematical credit.')
+        old_milestones = {m['id']: m for m in previous['milestones']}
+        require([m['id'] for m in ledger['milestones']] == list(old_milestones),
+                'stable milestone identifiers changed.')
+        fields = ('id', 'category', 'title', 'weight', 'acceptance', 'dependencies',
+                  'credit_units', 'credit_divisor', 'credit_conjunction', 'credit_refinement_conjunction',
+                  'common_witness_rule', 'scope_boundary', 'depends_on_parts')
+        def compare(old, current):
+            for field in fields:
+                require(current.get(field) == old.get(field), old['id'] + ': changed ' + field + '.')
+            if 'route_acceptance' in old:
+                require({route: current['route_acceptance'].get(route) for route in previous_ids}
+                        == old['route_acceptance'], old['id'] + ': old route acceptance changed.')
+                require(current['route_acceptance'].get('adjoint_overlap') == old['acceptance'],
+                        old['id'] + ': overlap must retain every unchanged common clause.')
+            old_parts, new_parts = old.get('credit_parts', []), current.get('credit_parts', [])
+            require([p['id'] for p in old_parts] == [p['id'] for p in new_parts],
+                    old['id'] + ': the atomic refinement tree changed.')
+            for left, right in zip(old_parts, new_parts):
+                compare(left, right)
+        for milestone in ledger['milestones']:
+            compare(old_milestones[milestone['id']], milestone)
+        kinds = {source['id']: source['kind'] for source in ledger['evidence']}
+        for milestone in ledger['milestones']:
+            for atom, _ in atomic_entries(milestone):
+                state = atom['routes']['adjoint_overlap']
+                if state['status'] == 'complete':
+                    supplied = {kinds.get(ref['source']) for ref in state['closure_evidence']}
+                    require({'proof_note', 'scope_review'} <= supplied and state.get('hypothesis_checks'),
+                            atom['id'] + ': overlap credit needs proof, distinct review and actual hypotheses.')
+    except (OSError, KeyError, TypeError, ValueError, ZeroDivisionError) as exc:
+        errors.append(prefix + 'invalid frozen-baseline metadata: ' + str(exc))
+    return errors
 
 
 def validate(ledger):
@@ -346,8 +438,8 @@ def validate(ledger):
             return
         if schema != 2:
             errors.append(f'{owner}: nested credit requires schema 2.')
-        if '.' in owner and ledger['map_version'] not in {'1.2.0', '1.3.0', '1.4.0', '1.5.0'}:
-            errors.append(f'{owner}: recursively refined parts require map 1.2.0 through 1.5.0.')
+        if '.' in owner and ledger['map_version'] not in {'1.2.0', '1.3.0', '1.4.0', '1.5.0', '1.6.0'}:
+            errors.append(f'{owner}: recursively refined parts require map 1.2.0 through 1.6.0.')
         divisor = parent.get('credit_divisor')
         valid_divisor = type(divisor) is int and divisor > 0
         if not valid_divisor:
@@ -446,8 +538,8 @@ def validate(ledger):
         revision = ledger.get('scoring_revision', {})
         if (revision.get('from_map_version'), ledger['map_version']) not in {
                 ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0'), ('1.2.0', '1.3.0'), ('1.3.0', '1.4.0'),
-                ('1.4.0', '1.5.0')}:
-            errors.append('Schema 2 supports the declared map 1.1.0 through 1.5.0 refinements.')
+                ('1.4.0', '1.5.0'), ('1.5.0', '1.6.0')}:
+            errors.append('Schema 2 supports the declared map 1.1.0 through 1.6.0 revisions.')
         if revision.get('to_map_version') != ledger['map_version']:
             errors.append('The scoring revision must name the current target map.')
         if revision.get('review_status') not in {'pending', 'accepted'}:
@@ -459,18 +551,23 @@ def validate(ledger):
             errors.append('An accepted scoring revision needs a pinned distinct scope review.')
         if not revision.get('accounting_change_reason', '').strip():
             errors.append('The revision must distinguish revised accounting from new science.')
-        if ledger['map_version'] in {'1.4.0', '1.5.0'}:
+        if ledger['map_version'] in {'1.4.0', '1.5.0', '1.6.0'}:
             if ledger['map_version'] == '1.4.0' and revision.get('review_status') == 'accepted' and (
                     'accepted_revision_commit' not in revision or 'accepted_proof_commit' in revision):
                 errors.append('Accepted map 1.4.0 requires exactly its accounting-revision anchor.')
             if ledger['map_version'] == '1.5.0' and revision.get('review_status') == 'accepted' and (
                     'accepted_proof_commit' not in revision or 'accepted_revision_commit' in revision):
                 errors.append('Accepted map 1.5.0 requires exactly its new-proof anchor.')
+            if ledger['map_version'] == '1.6.0' and revision.get('review_status') == 'accepted' and (
+                    'accepted_revision_commit' not in revision or 'accepted_proof_commit' in revision):
+                errors.append('Accepted map 1.6.0 requires exactly its route-registration anchor.')
             try:
                 for route in routes:
                     def value(record):
                         return Fraction(record['numerator'], record['denominator'])
-                    prior = value(revision['previous_route_scores_rational'][route])
+                    prior = (Fraction(0) if ledger['map_version'] == '1.6.0'
+                             and route in revision.get('previously_unassessed_routes', [])
+                             else value(revision['previous_route_scores_rational'][route]))
                     accounting = value(revision['accounting_only_score_increment_rational'][route])
                     baseline = value(revision['no_new_proof_route_scores_rational'][route])
                     declared = value(revision['revised_accounting_baseline_rational'][route])
@@ -480,6 +577,8 @@ def validate(ledger):
                         errors.append('Map 1.5.0 supplier subdivision cannot award accounting-only credit.')
             except (KeyError, TypeError, ValueError, ZeroDivisionError):
                 errors.append('Map ' + ledger['map_version'] + ' needs valid exact prior, accounting and baseline records.')
+        if ledger['map_version'] == '1.6.0':
+            errors.extend(validate_overlap_route_revision(ledger))
         if not errors:
             try:
                 updates = post_revision_updates(ledger)
@@ -612,7 +711,7 @@ def assess(ledger):
         updates = post_revision_updates(ledger)
         if updates is not None:
             result['assessment_updates'] = updates
-        if ledger['map_version'] in {'1.2.0', '1.3.0', '1.4.0', '1.5.0'}:
+        if ledger['map_version'] in {'1.2.0', '1.3.0', '1.4.0', '1.5.0', '1.6.0'}:
             for m in ledger['milestones']:
                 if 'credit_parts' not in m:
                     continue
@@ -722,6 +821,9 @@ def render_catalog(ledger, result):
             out[-2] = ('[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                        '[Previous map 1.4.0 assessment](history/map_1_4_0/assessment.json) · '
                        '[Complete-current supplier refinement and scope](B08_refinement_1_5.md)')
+        elif ledger['map_version'] == '1.6.0':
+            out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
+                       '[Independent overlap route and baseline](overlap_route_1_6.md)')
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
@@ -792,11 +894,12 @@ def render_readme(ledger, result):
            'A mass-gap theorem, confinement, an exact condensate value, and a classification of every vacuum are outside this completion target. They can be added by a justified map revision.', '',
            '## Current score', '',
            f'**Strongest coherent route: {exact_decimal(result["headline_score"])}/100, including scoped proof evidence in open pull requests. Main-only strongest route: {exact_decimal(result["main_only_headline_score"])}/100.**', '',
-           '| Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|---:|---:|']
+           '| Area | Milestones | Budget | ' + ' | '.join(names[r] for r in routes) + ' |',
+           '|---|---:|---:|' + '---:|' * len(routes)]
     for g in result['categories']:
         out.append(f'| [{g["id"]}: {g["title"]}](catalog.md#{g["id"].lower()}) | {g["count"]} | {g["budget"]} | ' + ' | '.join(exact_decimal(g['scores'][r]) for r in routes) + ' |')
     out += [f'| **Total** | **{result["milestone_count"]}** | **100** | ' + ' | '.join(f'**{exact_decimal(result["route_scores"][r])}**' for r in routes) + ' |', '',
-            '| Evidence included | Native original | Native four-corner | Wilson–Majorana |', '|---|---:|---:|---:|',
+            '| Evidence included | ' + ' | '.join(names[r] for r in routes) + ' |', '|---|' + '---:|' * len(routes),
             '| Assessed main only | ' + ' | '.join(exact_decimal(result['main_only_route_scores'][r]) for r in routes) + ' |',
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
             f'The cross-route inventory covers **{exact_decimal(result["cross_route_coverage"])}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.', '',
@@ -940,6 +1043,18 @@ def render_readme(ledger, result):
                 'additional proved original obligations; the general-theta family remains unassessed.', '',
                 '[Frozen map 1.4.0](history/map_1_4_0/assessment.json) · '
                 '[Complete-current supplier and evidence](B08_refinement_1_5.md)', '',
+            ]
+        if ledger['map_version'] == '1.6.0':
+            banner = [
+                '**Map 1.6.0: independent adjoint overlap route; assessment state: '
+                + result['assessment_state'] + '.**', '',
+                ledger['scoring_revision']['accounting_change_reason'], '',
+                'The 75 existing milestone identifiers, 86 atomic gates and all six category budgets '
+                'are unchanged. The overlap route has its own evidence and score; no Wilson or native '
+                'credit is transferred automatically. Earlier routes retain their recorded evidence '
+                'availability; their historical main-only labels were not re-audited by this route addition.', '',
+                '[Frozen map 1.5.0](history/map_1_5_0/README.md) · '
+                '[Overlap route specification](overlap_route_1_6.md)', '',
             ]
         if 'assessment_updates' in result:
             revision = result['scoring_revision']

@@ -60,7 +60,7 @@ alone cannot close a milestone whose acceptance statement is analytic.
 An unmerged proof can receive research credit if it passes the same
 scope audit; its availability remains labeled as an open pull request.
 
-## 3. Three separately scored routes
+## 3. Four separately scored routes
 
 The current routes are:
 
@@ -72,14 +72,19 @@ The current routes are:
 - `wilson_majorana`: ordinary Wilson gauge action and one Wilson
   adjoint Majorana field, with its stated time boundary conditions and
   a mass trajectory still to be constructed.
+- `adjoint_overlap`: the independently assessed full adjoint overlap
+  Majorana measure, with its specified smooth positive-type gauge weight,
+  literal donor normalization, thermal seam and complete source polynomial.
+  Its physical mass domain is real nonnegative mass; it inherits no points
+  or normalized-measure theorem from the other routes.
 
-The last route is not the older Wilson-gauge/overlap-fermion example.
+The Wilson–Majorana route is not the older Wilson-gauge/overlap-fermion example.
 The local joint Batalin–Vilkovisky construction is an auxiliary method
 until it is matched to a complete physical measure; it is not a source
 of automatically transferable physical credit.
 
 For each route, add the weights of its complete atomic gates. The
-headline construction score is the largest of those three sums. The
+headline construction score is the largest of those four sums. The
 research-coverage score counts an atomic gate once if any route completes
 it. Coverage is displayed separately and must never be reported as the
 completion percentage of one constructed theory.
@@ -308,3 +313,29 @@ validators reject replay of either the new supplier or any baseline atom.
 Application requires actual published proof, analytic/scope, criterion and
 distinct implementation review evidence. Coordination is refreshed only
 after a later actual commit contains the exact generated assessment bytes.
+
+## 12. Map 1.6.0: independent overlap baseline and unchanged proof obligations
+
+The owner authorized an independently scored overlap route on 5 December
+2026. The fourth route uses every existing acceptance clause and weight:
+75 stable milestones, 86 atomic gates and category budgets 10/10/25/20/20/15.
+Map1.5 and its complete history remain reproducible under `history/map_1_5_0/`.
+The version change adds a route; it does not relax or subdivide a criterion.
+
+The distinct full-scope review of already-published overlap evidence accepts
+A01–A08 and B01, exactly ten points. This is its first assessed baseline;
+there was no earlier overlap score of zero. Native25/26 and Wilson40.48 are
+preserved. The route-registration event has zero new mathematical increment.
+A separately published and reviewed C08 auxiliary-mass theorem then earns
+one new point under the unchanged map, producing overlap11. Its same-cutoff
+mass endpoint does not establish B08 tuning, C14 integrability or continuum
+convergence. See [the exact route specification](overlap_route_1_6.md).
+
+Every later award must still name an actual new proof commit, complete
+previously uncredited atoms on its own route, preserve zero accounting-only
+increment and pass distinct review. A route's historical baseline atoms and
+proof updates cannot be replayed. The prior three-route score dictionaries
+retain their original domain; the newly assessed route is recorded separately.
+The new validator also checks the frozen map's acceptance/weight/dependency
+tree and requires both proof and distinct scope-review evidence for overlap
+credit. Research and scoring PRs remain separate.
