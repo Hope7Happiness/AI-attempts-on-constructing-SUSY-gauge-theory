@@ -61,16 +61,16 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 |---|---|---|---|
 | one-step interface | [A:122–151]; [I:80] | b | four clauses with the Majorana correlation and a mass coordinate; explicit \(R_0,\delta,C\) |
 | closure | [Bh:78–91]; [Sp:57–58] | a | — |
-| exact blocking identity | [Mt:86–87]; [Lo:61–76] | b | \(\mathrm{den}_Z=\mathcal S\,\mathrm{den}_X\) a.e. with the Pfaffian Fock vector (route C05/C06 in Fock form) |
-| partition preservation | [Tu:12–21] | a | — |
-| gauge blocking kernel | YM/CF/Skye/Hark.lean:34–36 | b | SU(2) fundamental and adjoint |
+| exact blocking identity | [Mt:86–87]; [Lo:61–76] | b, proved | [one_step_identity.md](one_step_identity.md) T1: \(\mathrm{den}_{j+1}=\mathsf S_j\mathrm{den}_j\) at every \(V\), all sources retained |
+| partition preservation | [Tu:12–21] | a, proved | [one_step_identity.md](one_step_identity.md) T1(ii) |
+| gauge blocking kernel | `YM/RG/Block.lean`:66–67 (`StepData.density`; Hark.lean is the fermion background) | b, proved | [one_step_identity.md](one_step_identity.md) T2: \(\kappa_j=\delta_{\Phi_j}\), covariance, centre, adjoint, inner charge conjugation |
 | Wilson gap, sign series, GW | [Gp]; [Se]; [Ov] | a | — |
 | admissibility ⇒ Safe, complex slack | [Cl:24–27]; [Rf:62] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md): \(H^2\ge\tfrac12+\varepsilon_1\), \(\|H\|\le7\), \(r(\rho)<1\) for \(\rho<0.0089\); open: Safe for the blocked-level `art` |
 | projector locality | [Me:10–20; Vw:27–28] | b, proved | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md) T3: \(\|P(y,y')\|\le e^{-d/1023}\) real, \(15e^{-d/8322}\) on \(N_{1/128}\) |
 | blocked-level projector | [Gd:35–36; Me:21] | b, proved | [majorana_fock_and_projector.md](majorana_fock_and_projector.md) T2: \(CP^TC^{-1}=\mathrm{chir}\,P\,\mathrm{chir}\) (\(\tau(P)=P\)); the relation \(1-P\) is false here |
 | Grassmann/Fock | [Pi:11–32; Lo:44]; Fock/PfMinor | b, proved | [majorana_fock_and_projector.md](majorana_fock_and_projector.md) T1: \(\int d\lambda\,P\,e^{\frac12\lambda^TCD_m\lambda}=\langle\Omega_{\rm top}|\hat P|\texttt{pairWave}(CD_m)\rangle\); Majorana draw with \(N=C\,\mathrm{chir}\) |
 | activity norms, small/large field, thresholds | [Br]; [Mk]; [Seeds] | a | — |
-| symmetry laws, gauge covariance | [Br:58–75; Co:41–42] | b | Majorana \(C\)-action; \(\mathrm{Ad}\) |
+| symmetry laws, gauge covariance | [Br:58–75; Co:41–42] | b, partly | [one_step_identity.md](one_step_identity.md) T3: gauge, real structure, \(\mathbb Z_2^4\) centre, translations proved; **point group fails for the uv20 block** (fixed transport tree); activity-class form open |
 | bare weight \(w=f*f\) | [A:162–163] | b, analysed | [gauge_weight_analyticity.md](gauge_weight_analyticity.md): \(w\) not analytic at \(1\), but the donor step needs only \(b\)-holomorphy; \(\log w=\log w(1)-\kappa(2-\mathrm{Tr}U)+R\), \(\kappa=1.18\times10^5\); open (M1): \(R\) in the Charged budget on Calm, large-field complement bound |
 | coupling flow | [Pa:16–19; A:76,125] | b, derived | [coupling_flow_and_extraction.md](coupling_flow_and_extraction.md): \(\texttt{spiceM}=\sum T_d/12\pi^2\); SU(2) adj \(2/3\pi^2\) vs \(11/3\pi^2\), ratio \(2/11\), slopes \(22/3,4/3,6\); free-overlap vacuum polarization confirms; open: `pyrite`/`campU` for the overlap |
 | operator extraction | [A:43–49; Fa:112–113] | b, derived | same file T4: SpaceM \(=\mathbb R1_3\); mass coordinate protected by \(\mathbb Z_4\); `Frequency.matter` does not transfer (periodic gauge, antiperiodic fermion): replacement \((q_g,q_t,q_s)\) |
