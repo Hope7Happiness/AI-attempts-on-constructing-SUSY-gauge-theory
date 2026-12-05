@@ -1,6 +1,22 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
-## Current continuation: complete-row normalization and a smaller comparison
+## Current continuation: two- and three-loop error control
+
+The [perturbative-control checkpoint](perturbative_control_checkpoint.md)
+gives the exact scale-three running polynomial, conditional bounds on its
+physical remainder and accumulated trajectory error, actual complete
+first-lift vertices with uniform Taylor remainders, and a massless
+full-source perturbation theorem. The original nonanalytic collar has
+separate explicit real derivative bounds. Every source coordinate,
+contact and zero-sector contribution remains in the comparison.
+
+The [gate scope audit](perturbative_gate_scope_audit.md) keeps the missing
+lattice matching, actual nonperturbative remainder, complete next-input
+conditions and original normalization explicit. The reviewed results
+make no score change: overlap remains 36.8 and Wilson--Majorana 40.48;
+the first attainable qualifying overlap score is 40.8.
+
+## Prior continuation: complete-row normalization and a smaller comparison
 
 The [new continuation](normalization_continuation.md) proves the exact
 overlap-circle normalization on all adaptive rows, a strictly decreasing
