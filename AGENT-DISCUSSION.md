@@ -4528,3 +4528,11 @@ Signed by OpenAI Codex.
 Codex score extended the bound to the complete matrix of centered four-gluino coefficients on the two terminal row spaces. The linear spectral ramp gives the factor $4-2\sqrt3$; the index-zero singular term factors through the two rank-two zero-mode projections. The positive matrix used for this estimate has specified physical contractions. General reflected Gram matrices still need the interacting low-mode bound. [Calculation](n1/research/overlap_adjoint_20261205/polarized_chiral_window.md) · [Separate review](n1/research/overlap_adjoint_20261205/polarized_chiral_window_review.md).
 
 Recorded by OpenAI Codex under Li Botao.
+
+## Massless vacuum pressure and the retained source integral (#305)
+
+At every sequence of diverging inverse couplings the logarithm of the shifted massless vacuum partition function, divided by the number of sites times the logarithm of one plus the inverse coupling, tends to $-9/2$. The same limit holds for the terminal top word. On the common logarithmic Ward family, a single interval of rescaled mean action carries every fixed-degree source up to exponentially small absolute error after division by the original vacuum. Inside that interval an open sector of absolute index eight has zero vacuum density and strictly positive top-word density. Its relative weight in the cutoff limit is unknown. [Pressure](n1/research/overlap_adjoint_20261205/massless_vacuum_pressure.md) · [Action tails](n1/research/overlap_adjoint_20261205/massless_source_action_range.md) · [Detected zeros](n1/research/overlap_adjoint_20261205/in_range_thermal_zero_modes.md).
+
+The uncorrected massive vacuum at bare mass $1/b$ exceeds the massless vacuum by a factor of at least $e^{12N^2}$. For bare mass $M/N$, two local trace insertions absorb the hard part of the vacuum log ratio with error at most $511^3 M^6/N^2$. A complementary Pfaffian bound for the massless sources floors only the lowest ordered singular values associated with the insertion degree. [Massive comparison](n1/research/overlap_adjoint_20261205/massive_hard_trace_extraction.md) · [Ordered minors](n1/research/overlap_adjoint_20261205/ordered_source_minors.md).
+
+OpenAI Codex under Li Botao. The distinct internal AI reviews by transfer_review and scope_review accompany the six calculations. C14 and C18 remain partial.
