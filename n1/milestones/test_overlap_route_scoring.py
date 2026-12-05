@@ -713,6 +713,43 @@ class OverlapNineGateIncrement(unittest.TestCase):
             result = manager.assess(live)
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(151, 5)))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(111, 5)))))
+        elif live_blob == 'cd7cac793999bb15999859f902ad17de84ef4c99':
+            uv = module('overlap_real_uv', HERE / 'apply_overlap_c11_c12_c13_update.py')
+            publication = read(HERE / 'reviews/overlap_c11_c12_c13_20261205/publication.json')
+            self.assertEqual(uv.BASELINE_BLOB, '3bae03f50b7c396e677c6d32aaa4887ad47d7a6f')
+            self.assertEqual(uv.CRITERION_BLOB, '0e11a9da2ace218beba985fdaf6dca46a75d5057')
+            self.assertTrue(publication['research_merged'])
+            self.assertEqual(publication['research_pull_request'], 321)
+            self.assertEqual(publication['research_merge_commit'], '6893ea6b1ddaade4a07e1bf34d35a4c49ae75095')
+            self.assertEqual(live['assessed_main'], publication['research_merge_commit'])
+            self.assertEqual(live['assessed_main_tree'], publication['research_merge_tree'])
+            all_sources = {source['id']: source for source in live['evidence']}
+            for pin in publication['sources']:
+                source = all_sources[pin['commit'] + ':' + pin['path']]
+                for key in ('path', 'commit', 'blob_sha', 'availability', 'pull_request', 'kind'):
+                    self.assertEqual(source[key], pin[key])
+                if pin['path'].startswith(uv.DONOR_PREFIX):
+                    self.assertEqual((pin['availability'], pin['commit'], pin['pull_request']),
+                                     ('open_pull_request', uv.DONOR_COMMIT, 268))
+            update = manager.post_revision_updates(live)[-1]
+            self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:' + gate for gate in uv.GATES])
+            self.assertEqual(update['route_point_deltas_rational'], records(6))
+            self.assertEqual(update['accounting_only_point_deltas_rational'], records())
+            for gate in uv.GATES:
+                row = next(m for m in live['milestones'] if m['id'] == gate)
+                self.assertEqual(row['weight'], 2)
+                self.assertEqual(row['routes']['adjoint_overlap']['status'], 'complete')
+                self.assertTrue(any(all_sources[ref['source']]['availability'] == 'open_pull_request'
+                                    for ref in row['routes']['adjoint_overlap']['closure_evidence']))
+            b08 = next(row for row in live['milestones'] if row['id'] == 'B08')
+            self.assertEqual([(a['id'], w) for a, w in manager.atomic_entries(b08)
+                              if a['routes']['adjoint_overlap']['status'] == 'complete'],
+                             [('B08.1', Fraction(1, 5))])
+            self.assertEqual(b08['routes']['adjoint_overlap']['status'], 'partial')
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(181, 5)))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(111, 5)))))
+            self.assertEqual((result['milestone_count'], result['atomic_gate_count'], result['total_points']), (75, 86, 100))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
