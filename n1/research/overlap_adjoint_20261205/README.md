@@ -1,6 +1,10 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
-## Current continuation: two- and three-loop error control
+## Current continuation — original massless source moments
+
+The [three-flux angular theorem](magnetic_two_angle_source_moment.md) gives the sharp conditional weak $7/6$ tail for the physical source. It extends to a [rough magnetic field at the limiting mean Wilson energy](magnetic_rough_source_moment.md). The [orbit-mass calculation](magnetic_orbit_source_weight.md) quantifies the small vacuum weight of the covered region, and the [four-flux example](magnetic_four_flux_weak_obstruction.md) excludes that conditional exponent uniformly over all fields. For the unrestricted problem the [physical time-slice comparison](coherent_time_slice_sources.md) retains the terminal rank on every field; its gauge-averaged one-slice moments still need a cutoff-uniform upper bound. Conditional [pressure at prescribed gauge links](conditional_charged_pressure.md) controls all allowed charge sectors with an extensive log error.
+
+## Earlier continuation: two- and three-loop error control
 
 The [perturbative-control checkpoint](perturbative_control_checkpoint.md)
 gives the exact scale-three running polynomial, conditional bounds on its
