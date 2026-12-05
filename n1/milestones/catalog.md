@@ -3494,7 +3494,7 @@ Control actual gauge-and-gluino blocking, every induced interaction, and an arbi
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3559,22 +3559,19 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
 
-**Adjoint overlap assessment.** The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.
+**Adjoint overlap assessment.** Uniform first dimension-reducing overlap lift inverse and adjoint norm at most 29241, using the actual 81-site transport average and the normalized factor-three precision.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Full original donor and smooth compact Wilson collar; H²>=1/2, actual adjoint plaquette cap 1/60, with the thermal seam and every component retained.
+- Periods admit the first physical factor-three block and the prescribed even AP retained time; real m>=0.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: The negative-mass Wilson kernel H is uniformly gapped, and the massive physical matrix has a positive-mass inverse bound. Neither is the actual fine fluctuation operator of a specified first physical blocking map with its averaging normalization.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md), sections Complete actual first-block accretivity and adjoint (open pull request #268; proof note) — Uniform first dimension-reducing overlap lift inverse and adjoint norm at most 29241, using the actual 81-site transport average and the normalized factor-three precision.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections C01 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -3586,6 +3583,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/stage30_20261124/wilson/fine/fine_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/fine_certificate.json) (open pull request #8; finite certificate)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md), sections Complete actual first-block accretivity and adjoint (open pull request #268; proof note) — Uniform first dimension-reducing overlap lift inverse and adjoint norm at most 29241, using the actual 81-site transport average and the normalized factor-three precision.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections C01 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### C02
 
@@ -3596,7 +3595,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3656,22 +3655,19 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
-**Adjoint overlap assessment.** Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.
+**Adjoint overlap assessment.** Complete lifted propagator and adjoint are exponentially local; separated Schatten estimates and every ordered marked derivative of the original transport average and overlap kernel are controlled independently of volume.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The actual C01 inverse and original marked overlap holomorphic chart; real mass is bounded on each fixed parameter range.
+- The fine/coarse weight uses the actual periodic graph distance and AP signs; no physical inverse is used.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: Full overlap locality and a one-link trace-norm response are proved. The complete fine inverse and actual averaging maps, separated trace ideals and all their derivatives are not yet specified.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md), sections Weighted inverse and original-link derivatives of the full physical lift (open pull request #268; proof note) — Complete lifted propagator and adjoint are exponentially local; separated Schatten estimates and every ordered marked derivative of the original transport average and overlap kernel are controlled independently of volume.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections C02 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -3682,6 +3678,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md), sections Weighted inverse and original-link derivatives of the full physical lift (open pull request #268; proof note) — Complete lifted propagator and adjoint are exponentially local; separated Schatten estimates and every ordered marked derivative of the original transport average and overlap kernel are controlled independently of volume.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections C02 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### C03
 
@@ -3692,7 +3690,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3760,22 +3758,19 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
-**Adjoint overlap assessment.** No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.
+**Adjoint overlap assessment.** First four complete local vertices and the convergent tail of the actual first fine lifted log Pfaffian are governed by a volume-uniform rooted norm. The flat vacuum is the specified scalar subtraction and is retained in the exact block normalization.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Actual C01-C02 overlap lift and same analytic rooted chart, not the on-site E04 lift.
+- Exact plus Berezin orientation; includes all nonlinear original-link and averaging marks and no compact gauge integration.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No full renormalized fine determinant for an actual blocking map, its subtraction prescription, all first-four-link vertices and rooted remainder bound is supplied.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cdd662f8b3790a1e5a2241f22244d74822337f92/n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md), sections Cyclic vertices, absolute anchored norm, contour local density and remainder (open pull request #268; proof note) — First four complete local vertices and the convergent tail of the actual first fine lifted log Pfaffian are governed by a volume-uniform rooted norm. The flat vacuum is the specified scalar subtraction and is retained in the exact block normalization.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c39f0229b5991c5a1dc557943bfe65fb2512405/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md), sections C03 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -3785,6 +3780,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cdd662f8b3790a1e5a2241f22244d74822337f92/n1/research/openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md), sections Cyclic vertices, absolute anchored norm, contour local density and remainder (open pull request #268; proof note) — First four complete local vertices and the convergent tail of the actual first fine lifted log Pfaffian are governed by a volume-uniform rooted norm. The flat vacuum is the specified scalar subtraction and is retained in the exact block normalization.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c39f0229b5991c5a1dc557943bfe65fb2512405/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md), sections C03 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### C04
 
@@ -3795,7 +3792,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3863,22 +3860,19 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 
-**Adjoint overlap assessment.** A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.
+**Adjoint overlap assessment.** The actual first physical block gives the complete coarse quadratic and mixed-source Schur kernels, factorial-free coefficient bounds, rooted response on the determinant chart and exact retention of every physical zero-mode coefficient.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- C01-C03 actual domain/radius and A04 original Grassmann algebra; induced covariant paths for local determined source rows.
+- The scalar Pfaffian and complete coarse algebra are kept; no coarse physical propagator inverse or vacuum division.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: A factorial-free microscopic Pfaffian Gram estimate is proved, but no actual complete coarse quadratic/mixed-source fine-integration output with rooted derivatives and a common determinant/source radius is supplied.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cdd662f8b3790a1e5a2241f22244d74822337f92/n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md), sections Exact Grassmann completion, all-block kernels, source norm and zero modes (open pull request #268; proof note) — The actual first physical block gives the complete coarse quadratic and mixed-source Schur kernels, factorial-free coefficient bounds, rooted response on the determinant chart and exact retention of every physical zero-mode coefficient.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c39f0229b5991c5a1dc557943bfe65fb2512405/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md), sections C04 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -3888,6 +3882,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage30_20261124/wilson/fine_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine_independent_review.md), sections full note (open pull request #8; scope review) — Independent review of the all-compact gap, locality, complete determinant and source module.
 - [n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/fine/perturbative_independent_review.md), sections full note (open pull request #8; scope review) — Separate review of C01-C04, including the common complex-chart source bound.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cdd662f8b3790a1e5a2241f22244d74822337f92/n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md), sections Exact Grassmann completion, all-block kernels, source norm and zero modes (open pull request #268; proof note) — The actual first physical block gives the complete coarse quadratic and mixed-source Schur kernels, factorial-free coefficient bounds, rooted response on the determinant chart and exact retention of every physical zero-mode coefficient.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c39f0229b5991c5a1dc557943bfe65fb2512405/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C03_C04.md), sections C04 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### C05
 
@@ -4364,7 +4360,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Includes open pull-request evidence |
 | Native four-corner | complete | 1/1 | Includes open pull-request evidence |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4433,22 +4429,20 @@ Closure evidence:
 - [n1/research/stage30_20261124/wilson/one_loop_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/one_loop_independent_review.md), sections full note (open pull request #8; scope review)
 - [n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8dacbdc8b7edef99362347318f66de3fa810fbcd/n1/research/stage30_20261124/wilson/ward/wilson_ward_certificate.json) (open pull request #8; finite certificate)
 
-**Adjoint overlap assessment.** The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.
+**Adjoint overlap assessment.** The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Actual one-adjoint-Majorana overlap symbol and its 1/2 normalization, original Wilson/collar/O(1) shift, complete Haar/fermion Schur factors.
+- Finite-volume normalized one-loop matching with a common physical reference; only one perturbative logarithmic coefficient.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: The actual compact overlap regulator has no computed complete one-loop logarithmic coefficient including its full blocking factors and declared normalization. The continuum adjoint coefficient alone is insufficient.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md), sections Complete Wilson and overlap transverse logarithms; actual compact fiber and exact retained Schur factors (open pull request #268; proof note) — The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.
+- [n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9b6e980b75ff8cc95e2fecec01ebc6441101f8c0/n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md), sections Complete Wilson and overlap transverse logarithms; actual compact fiber and exact retained Schur factors (open pull request #268; proof note) — The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md), sections C09 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -4467,6 +4461,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [coordination/reviews/based-one-loop-37.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/coordination/reviews/based-one-loop-37.md) (assessed main; scope review) — Separate AI review of all three original-route C09 criteria.
 - [n1/research/based_one_loop/verify_based_response.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f5c8b306aa5002b75af3037df357497f5962d90/n1/research/based_one_loop/verify_based_response.py) (assessed main; finite certificate) — Exact transverse dimensions and angular projections.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_COMPACT_ONE_LOOP.md), sections Complete Wilson and overlap transverse logarithms; actual compact fiber and exact retained Schur factors (open pull request #268; proof note) — The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.
+- [n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9b6e980b75ff8cc95e2fecec01ebc6441101f8c0/n1/research/openai_november_reproduction_20261201/overlap/C09_ACTUAL_RETAINED_SCHUR_LOG_SUBTRACTION.md), sections Complete Wilson and overlap transverse logarithms; actual compact fiber and exact retained Schur factors (open pull request #268; proof note) — The original compact overlap regulator has the pure SU(2) one-loop numerator six. The retained Schur comparison and normalized fixed-volume compact fiber preserve the same physical logarithm and complete source factors.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C09.md), sections C09 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### C10
 
@@ -6459,7 +6456,7 @@ Closure evidence:
 | Native original | complete | 1/1 | Assessed main |
 | Native four-corner | complete | 1/1 | Assessed main |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -6523,22 +6520,19 @@ Closure evidence:
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — Independent literal E03 acceptance and mass-domain review.
 - [n1/research/stage35_20261124/currents/current_subtraction_verification.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/current_subtraction_verification.json) (open pull request #8; finite certificate) — Finite identities and exponents only; not an analytic certificate.
 
-**Adjoint overlap assessment.** No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.
+**Adjoint overlap assessment.** The specified vacuum contact is +2 times the actual expected curvature energy times the spin identity, with exact Majorana/color/Clifford factors and a quantified O(N^-2) smooth-test remainder.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Original E02 ordering and literal overlap coefficient, complete gauge normalization on the positive Pfaffian collar, reflection and AP conventions.
+- The actual plaquette cap supplies the uniform energy bound; disjoint-support contacts and other operators are not substituted.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No cross-route proof transfer, critical mass, full reflection positivity, interacting continuum or continuum SUSY claim.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No actual supercurrent-spectator coincident contact coefficient, vacuum diagonal subtraction and quantified smooth-test remainder are derived.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md), sections Exact oriented vacuum current–spectator contact and arbitrary fixed smooth test diagonal subtraction (open pull request #268; proof note) — The specified vacuum contact is +2 times the actual expected curvature energy times the spin identity, with exact Majorana/color/Clifford factors and a quantified O(N^-2) smooth-test remainder.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections E03 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 **Supporting or partial evidence:**
 
@@ -6546,6 +6540,8 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage35_20261124/currents/positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/currents/positive_mass_contact.md) (open pull request #8; proof note) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
 - [n1/research/stage35_20261124/quartic/current_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/255e23b6e4dfc9ea0522f70b12f82e95eaeb534a/n1/research/stage35_20261124/quartic/current_scope_review.md) (open pull request #8; scope review) — New Wilson E03 closure on the explicitly nonnegative bare-mass family.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf725256ec10b54dd856de1b31521df7cfd25844/n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md), sections Exact oriented vacuum current–spectator contact and arbitrary fixed smooth test diagonal subtraction (open pull request #268; proof note) — The specified vacuum contact is +2 times the actual expected curvature energy times the spin identity, with exact Majorana/color/Clifford factors and a quantified O(N^-2) smooth-test remainder.
+- [n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/45b715ec19f56cbb829a3d6868da497a4934ed94/n1/research/openai_november_reproduction_20261201/overlap/INDEPENDENT_REVIEW_C01_C02_E03.md), sections E03 literal acceptance and independent replay (open pull request #268; scope review) — Distinct internal analytic scope review tied to the exact research bytes.
 
 ### E04
 

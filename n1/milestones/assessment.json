@@ -7,7 +7,7 @@
     "native_original": 25,
     "native_corners": 26,
     "wilson_majorana": 40.48,
-    "adjoint_overlap": 20
+    "adjoint_overlap": 26
   },
   "main_only_route_scores": {
     "native_original": 20,
@@ -55,7 +55,7 @@
         "native_original": 9,
         "native_corners": 9,
         "wilson_majorana": 16,
-        "adjoint_overlap": 4
+        "adjoint_overlap": 9
       },
       "atomic_gate_count": 18
     },
@@ -81,7 +81,7 @@
         "native_original": 5,
         "native_corners": 6,
         "wilson_majorana": 6,
-        "adjoint_overlap": 3
+        "adjoint_overlap": 4
       },
       "atomic_gate_count": 16
     },
@@ -120,9 +120,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 19,
-      "open": 49,
-      "partial": 7
+      "complete": 25,
+      "open": 46,
+      "partial": 4
     }
   },
   "scope": "Proof-obligation accounting under this map; no probability, duration, or fraction of known proof length is inferred.",
@@ -149,9 +149,9 @@
     },
     "adjoint_overlap": {
       "blocked": 0,
-      "complete": 19,
-      "open": 60,
-      "partial": 7
+      "complete": 25,
+      "open": 57,
+      "partial": 4
     }
   },
   "route_scores_rational": {
@@ -168,7 +168,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 20,
+      "numerator": 26,
       "denominator": 1
     }
   },
@@ -1099,6 +1099,141 @@
         "adjoint_overlap:E02",
         "adjoint_overlap:E04",
         "adjoint_overlap:E06"
+      ]
+    },
+    {
+      "commit": "45b715ec19f56cbb829a3d6868da497a4934ed94",
+      "previous_assessment": "7e29e6bac07ac0f74df05908bc2b79a8cc87256c",
+      "change_type": "reviewed_overlap_C01_C02_E03_new_mathematical_proofs",
+      "route_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:C01",
+        "adjoint_overlap:C02",
+        "adjoint_overlap:E03"
+      ]
+    },
+    {
+      "commit": "5c39f0229b5991c5a1dc557943bfe65fb2512405",
+      "previous_assessment": "45b715ec19f56cbb829a3d6868da497a4934ed94",
+      "change_type": "reviewed_overlap_C03_C04_new_mathematical_proofs",
+      "route_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:C03",
+        "adjoint_overlap:C04"
+      ]
+    },
+    {
+      "commit": "1bbdea20c1e3cdcf7dfabfefac51c2787f2018a2",
+      "previous_assessment": "5c39f0229b5991c5a1dc557943bfe65fb2512405",
+      "change_type": "reviewed_overlap_C09_new_mathematical_proofs",
+      "route_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_point_deltas_rational": {
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "completed_route_atoms": [
+        "adjoint_overlap:C09"
       ]
     }
   ]
