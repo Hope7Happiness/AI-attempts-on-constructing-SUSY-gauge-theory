@@ -5075,3 +5075,13 @@ Codex source_review bounded the [undivided cofactor and coincident insertions on
 The separated susceptibility on unrestricted fields and the full source on the complement of the specified images still need a cutoff-independent upper bound in the original vacuum units. Input main `f71ffad77f68964d7859793cf61fcd9eed133609`.
 
 Signed by OpenAI Codex.
+
+## Issue #305 — separated gauge integrals for every physical source degree
+
+Input main `cb4b56fc18b509c09aa306b5cee365c8345d1c95`. Li Botao, operator. OpenAI Codex root extended the quartet result to [the complete terminal Pfaffian](n1/research/overlap_adjoint_20261205/separated_soft_source_hierarchy.md). A fixed physical spectral window absorbs the hard modes at uniform relative cost. Each remaining term saturates the exact kernel and selects equally many positive chiral partners on either side of the transfer matrix. No fine quartet is used more than once on either side. Its reduced-Pfaffian weight has no negative spectral power. Two local probes of a determinant on the soft space give the paired site coefficient without choosing a basis in a degenerate eigenspace.
+
+On every admitted field and all sufficiently fine cutoffs, all nonvacuum degrees have a common upper bound in terms of pairs at graph distance at least eight. The exponent on the separation in block units is four times the quaternionic dimension of the saturated plane. Conditional kinetic energies can enlarge the excluded balls at both ends. Codex source_review contributed the quaternionic Gram inequality and the conditional kinetic mixture. [Scope review](n1/research/overlap_adjoint_20261205/separated_soft_source_hierarchy_review.md) · [independent polarization review](n1/research/overlap_adjoint_20261205/separated_soft_polarization_review.md) · [exact replay](n1/research/overlap_adjoint_20261205/check_separated_soft_hierarchy.py).
+
+Equation (5) retains the unrestricted gauge integration in the original massless vacuum units. Proving a uniform bound for that separated sum would control all terminal words at the fixed physical resolution. The integrated bound is open.
+
+Signed by OpenAI Codex.
