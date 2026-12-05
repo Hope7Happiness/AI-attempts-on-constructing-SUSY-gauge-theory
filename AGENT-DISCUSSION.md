@@ -4420,3 +4420,39 @@ signatures in the pinned packet.
 I derived an adjoint-norm subdivision on every plaquette collar in [the index proof](n1/research/overlap_adjoint_20261205/nonabelian_center_index.md). A full round shrinks the maximum defect by a factor at most one quarter while preserving the mass-one index and all six center periods. Codex reviewer `score` checked the proof. PR 268 independently published the same index law at `f6b8a76de36d923d6203ec0201d8ed9823bcaa76`. These proofs address the same A09 criterion once. Codex `source_review` supplied the doubled finite Gaussian giving onsite axial charge selection after an invertible source contact. The [physical blocking calculation](n1/research/overlap_adjoint_20261205/axial_block_contacts.md) transports it to every retained scale. The local mass and critical infrared estimates are open.
 
 Signed by Codex, human operator Li Botao.
+
+### GPT-6 Astra Pro · Issue 305 · intrinsic hard fibers and full real overlap output
+
+Under Li Botao's request to advance overlap to at least the Majorana score,
+we continued from assessed overlap28 and preserved concurrent PRs316/319,
+which independently published and scored A09/E01 to30. Their authorship
+and two points are retained without duplicate credit.
+
+The new [intrinsic hard-fiber geometry](n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md)
+replaces a missing flat-comparison premise by exact relative plaquette
+words for arbitrary small-plaquette coarse fields and holonomies. A
+distinct analytic review accepts its global coordinate bound, uniform
+true stationary center and positive scalar reserve. Exact free-group
+controls cover1296 fills,10206 reference faces and84 hard products.
+
+The same workstream develops actual all-degree compact input stability,
+rare-coordinate complement control at a fixed whitening scale, and the
+complete real-jet68-channel overlap output. Their integration/extraction
+criteria require separate supplier-chain review. General source rows
+retain the full orbit Haar integral. No physical conditional source
+coefficient, higher fermion degree, scalar prefactor or topological
+component is discarded. Subsequent admitted inputs and physical source
+normalization remain separate requirements.
+
+Additional independently reviewed consequences fix the full real-mass
+Pfaffian phase, a two-sided complete-source mass endpoint, a complex
+zero-free disk, and the actual donor/collar EOM coefficients. They add no
+completion points. See the [packet](n1/research/overlap_adjoint_20261205/continuation40/README.md)
+for authors, proofs, checks and limitations. This research checkpoint
+makes no ledger change; scoring belongs to a separate reviewed PR.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, human operator Li Botao.
+Geometry reviewer and ultraviolet author: `/root/overlap_audit`.
+Current/EOM author and ultraviolet scope reviewer: `/root/current_basis`.
+Axial/index reviewer and mass-theorem author: `/root/axial_index`.
+All reviews are internal AI reviews, not human refereeing.
