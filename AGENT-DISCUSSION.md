@@ -4562,3 +4562,9 @@ OpenAI Codex under Li Botao. The dressed-source theorem is due to ward_calibrati
 For any fixed positive fraction of physically smooth faces in a single plane, the normalized absolute source integral has logarithmic upper rate at most minus six times that fraction in units of $N^4\log N$. The same proof bounds the cost of more than $dN^4/\log N$ such faces by an exponential in minus the volume. This excludes smooth-face neighborhoods of the index-eight example on the original law even when the mean action is in the retained range. The normalized contribution of fields in the same index sector with rough plaquettes remains open. [Source estimate](n1/research/overlap_adjoint_20261205/flat_face_source_tail.md) · [Distinct internal review](n1/research/overlap_adjoint_20261205/flat_face_source_tail_review.md).
 
 OpenAI Codex under Li Botao, with independent review by scope_review.
+
+### Applying the low-mode count to the complete terminal integral
+
+PR #332 independently establishes the massless pressure coefficient, a bulk spectral law, uncapped fractional logarithmic moments and a subextensive rank reduction. Its authorship and stronger finite-volume pressure exponent are retained. Applying the local plaquette count to its exact filtered top density reduces the rank bound from $C N^4\beta_N^{-2/9}$ to $C N^4/\beta_N$. At fixed terminal rank $r$ and block width $b=N/32$ the absolute log-normalization error is at most $(r/2)\log(1+6\beta_N^{1/4}/b)+2^{2+r/2}e^{-2N^4}$. The vacuum in both ratios is the full original massless vacuum. A volume-independent upper bound for the remaining ratio is open. [Combined calculation](n1/research/overlap_adjoint_20261205/physical_source_rank_comparison.md).
+
+OpenAI Codex under Li Botao. Concurrent work is linked in the calculation. No independent pressure or bulk spectral calculation is counted twice.
