@@ -37,7 +37,7 @@ N_\rho=\{x:\exists U\in\mathrm{Adm},\ \|x-\mathrm{profile}_U\|_\infty<\rho\}.
 \[
 a=2\sin\tfrac\theta2,\qquad\|1-\mathrm{Ad}V\|=|1-e^{2i\theta}|=2\sin\theta=a\sqrt{4-a^2}=:g(a),
 \]
-\(g'>0\) on \([0,\sqrt2)\), \(g(a)<2a\).
+\(g'>0\) on \([0,\sqrt2)\), \(g(a)<2a\) for \(a>0\), \(g(0)=0\).
 
 **Lemma 1.4.** \(\theta(V)=\arccos(\tfrac12\mathrm{Tr}V)\), \(\theta_0=2\arcsin\tfrac1{480}\): \(w(U)>0\iff\theta(U)<2\theta_0\). Hence \(\mathrm{supp}\prod_pW_\beta\subset\mathrm{Adm}^\sharp=\{\theta(U_p)\le2\theta_0\}\), on which \(\|1-U_p\|\le a_*=2\sin\theta_0=\tfrac{\sqrt{230399}}{57600}\).
 
@@ -45,9 +45,9 @@ a=2\sin\tfrac\theta2,\qquad\|1-\mathrm{Ad}V\|=|1-e^{2i\theta}|=2\sin\theta=a\sqr
 \[
 e_{\rm adj}(U)=\max_{\mu<\nu}\|[T_\mu,T_\nu]\|=g\big(\max_p\|1-U_p\|\big),\qquad H(U)^2\ge\big(1-30\,g(\max_p\|1-U_p\|)\big)1.
 \]
-On Adm:
+On Adm (supremum; fieldwise \(\le\)):
 \[
-e_{\rm adj}=g(\tfrac1{120})=\frac{\sqrt{57599}}{14400},\qquad H^2\ge\tfrac12+\varepsilon_1,\quad\varepsilon_1=\frac1{480(240+\sqrt{57599})}=4.3402966\times10^{-6}.
+e_{\rm adj}\le g(\tfrac1{120})=\frac{\sqrt{57599}}{14400},\qquad H^2\ge\tfrac12+\varepsilon_1,\quad\varepsilon_1=\frac1{480(240+\sqrt{57599})}=4.3402966\times10^{-6}.
 \]
 On \(\mathrm{Adm}^\sharp\): \(e^\sharp=g(a_*)\), \(H^2\ge\tfrac12+\varepsilon_2\), \(\varepsilon_2=5.4253390\times10^{-6}\). Both suprema are attained by a single nontrivial link \(e^{i\alpha\sigma_3}\).
 
@@ -68,9 +68,9 @@ On \(\mathrm{Adm}^\sharp\): \(e^\sharp=g(a_*)\), \(H^2\ge\tfrac12+\varepsilon_2\
 \[
 \|\mathrm{slack}H(x)\|\le r(\rho)=1-\frac{49+\mu-(7+4\rho)^2}{256},\qquad r(\rho)<1\iff\rho<\rho_{\max}=\frac{\sqrt{49+\mu}-7}{4}=0.0089060,
 \]
-from \(\mathrm{slack}H(x)=\mathrm{slack}H(U)-(H\Delta+\Delta H+\Delta^2)/256\), \(\|\Delta\|<4\rho\). Instance \(\rho=1/128\): \(r\le1-\tfrac{63}{262144}-\tfrac{\varepsilon_1}{256}\). In the route's marked-locality coordinates \(x(\ell,1)=\mathrm{Ad}U_\ell e^{Z_\ell}\): \(|z_{\ell,a}|\le\tfrac1{387}\Rightarrow x\in N_{1/128}\); largest coordinate radius \(\log(1+\rho_{\max})/3=0.0029555\) (route value \(1/6144\) [marked_locality.md:28–64] is valid and 15.9 times smaller). Bracket for the true volume-uniform radius: \(\rho_{\max}\le\rho_{\rm true}\le0.17669\) (free antiperiodic plane wave, \(L_0\to\infty\)).
+from \(\mathrm{slack}H(x)=\mathrm{slack}H(U)-(H\Delta+\Delta H+\Delta^2)/256\), \(\|\Delta\|<4\rho\). Instance \(\rho=1/128\): \(r\le1-\tfrac{63}{262144}-\tfrac{\varepsilon_1}{256}\). In the route's marked-locality coordinates \(x(\ell,1)=\mathrm{Ad}U_\ell e^{Z_\ell}\): \(|z_{\ell,a}|\le\tfrac1{387}\Rightarrow x\in N_{1/128}\); sufficient coordinate radius from this norm comparison \(\log(1+\rho_{\max})/3=0.0029555\) (route value \(1/6144\) [marked_locality.md:28–64] is valid and 15.9 times smaller). Bracket for the true volume-uniform radius: \(\rho_{\max}\le\rho_{\rm true}\le\sqrt2/8\): profiles \((1+z)1\) in every direction at \(U=1\), \(z=(-1+i)/8\), spatial-zero lowest temporal momentum, \(L_0\to\infty\): \(H^2\to(1+4z)^2=\tfrac i2\), \(|1-\tfrac i{512}|>1\) (review [`overlap334-gap-review.md`](../overlap334-gap-review.md), Codex; the earlier \(0.17669\) is unsupported).
 
-**T2(c).** Downstream donor uses of Safe go through `rho` \(=511/512<1\) [Se:81–165; Ov:55–63; Fr:120; Lc:122–147; Dw:41; Cl:24–43; Me:19; Vw:20–39]; the only strict ingredient is \(r<1\) on the complex neighbourhood [Cl:29–42]. The route has the strict margin \(\varepsilon_1\) in any case. For \(\mathrm{Safe}_\nu\) (\(\|A\|\le M\), \(A^2\ge\nu\)): \(\rho_\nu=1-\nu/256\), tail \(\tfrac{8M}{\nu}\rho_\nu^k\), complex radius \((\sqrt{M^2+\nu}-M)/4\).
+**T2(c).** Downstream donor uses of Safe go through `rho` \(=511/512<1\) [Se:81–165; Ov:55–63; Fr:120; Lc:122–147; Dw:41; Cl:24–43; Me:19; Vw:20–39]; the only strict ingredient is \(r<1\) on the complex neighbourhood [Cl:29–42]. The route has the strict margin \(\varepsilon_1\) in any case. For \(\mathrm{Safe}_\nu\) (\(\|A\|\le M\), \(A^2\ge\nu\)): \(\rho_\nu=1-\nu/256\), tail \(\tfrac{8M}{\nu}\rho_\nu^k\), complex radius \((\sqrt{M^2+\nu}-M)/4\), assuming \(M\le16\) (or \(M^2+\nu\le512\) for a two-sided bound).
 
 ## T3. Locality of \(P=\mathrm{projector}(H)\)
 

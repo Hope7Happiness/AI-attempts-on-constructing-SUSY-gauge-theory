@@ -38,26 +38,26 @@ Hand checks: \(N=2\): \(\Psi_A=|\emptyset\rangle+a|12\rangle\), \(\int=a\); \(N=
 \]
 \(CP_H^TC^{-1}=1-P_H\iff P_+\varepsilon P_+=0=P_-\varepsilon P_-\), false at \(U=1\): with \(H(p)=\mathrm{chir}(b+is\cdot\gamma)\), \(b=-1+\sum_\mu(1-\cos p_\mu)\), \(P_+\varepsilon(p)P_+=b(b^2+s^2)^{-1/2}P_+\), and \(b(p^*)\ge\tfrac12\) at \(p^*=(\pi/L_0,2\pi\lfloor L_1/2\rfloor/L_1,0,0)\).
 
-**T2.2.** \(\varepsilon'\) a Hermitian involution, \(D'_m=\tfrac{1+m}2+\tfrac{1-m}2\mathrm{chir}\,\varepsilon'\), \(m\ne1\):
+**T2.2.** \(\varepsilon'\) a Hermitian involution, \(P'=(1+\varepsilon')/2\), \(D'_m=\tfrac{1+m}2+\tfrac{1-m}2\mathrm{chir}\,\varepsilon'\), \(m\ne1\):
 \[
 (CD'_m)^T=-CD'_m\iff\tau(P')=P'\iff CP'^TC^{-1}=\mathrm{chir}\,P'\,\mathrm{chir};
 \]
-then \(\int d\lambda\,e^{\frac12\lambda^TCD'_m\lambda}=\mathrm{Pf}(CD'_m)\), \(\mathrm{Pf}^2=\det D'_m\), and \(\bar\psi D'_m\psi=\tfrac12\lambda^{(1)T}CD'_m\lambda^{(1)}+\tfrac12\lambda^{(2)T}CD'_m\lambda^{(2)}\) for \(\psi=(\lambda^{(1)}+i\lambda^{(2)})/\sqrt2\).
+then \(\int d\lambda\,e^{\frac12\lambda^TCD'_m\lambda}=\mathrm{Pf}(CD'_m)\), \(\mathrm{Pf}^2=\det D'_m\), and \(\bar\psi D'_m\psi=\tfrac12\lambda^{(1)T}CD'_m\lambda^{(1)}+\tfrac12\lambda^{(2)T}CD'_m\lambda^{(2)}\) for \(\psi=(\lambda^{(1)}+i\lambda^{(2)})/\sqrt2\), \(\bar\psi=(\lambda^{(1)T}-i\lambda^{(2)T})C/\sqrt2\).
 
-**T2.3.** If \(P^2=P\), \(CP^TC^{-1}=1-P\), \([D,P]=0\), \(CD\) skew, then \(\mathrm{ran}P,\ker P\) are \(C\)-isotropic of dimension \(n\) and \(\mathrm{Pf}(CD)=(-1)^{n(n-1)/2}\det X/\det S\), \(X=s_L^TCDs_{L'}\): the relation \(1-P\) is the Dirac-type determinant reduction. The route's projectors satisfy \(CP_\pm^TC^{-1}=P_\pm\) instead.
+**T2.3.** If \(P^2=P\), \(CP^TC^{-1}=1-P\), \([D,P]=0\), \(CD\) skew, then \(\mathrm{ran}P,\ker P\) are \(C\)-isotropic of dimension \(n\) and \(\mathrm{Pf}(CD)=(-1)^{n(n-1)/2}\det X/\det S\), \(X=s_L^TCDs_{L'}\), \(S=[s_L\ s_{L'}]\) (ordered bases of \(\mathrm{ran}P,\ker P\)): the relation \(1-P\) is the Dirac-type determinant reduction. The route's projectors satisfy \(CP_\pm^TC^{-1}=P_\pm\) instead.
 
 **T2.4 (Majorana draw).** \(\hat\theta_i=a^\dagger((1-P)e_i)+a(P\bar Ne_i)\) (`seekF`, `hideF` [Dyad:85–86; Pie:21]):
-(a) pairwise anticommutation \(\iff\) \(P\) a star projection;
-(b) CAR \(\iff N^\dagger\bar PN=P\);
+(a) \(P\) a star projection \(\Rightarrow\) pairwise anticommutation. The converse is false (review [`donor334-four-reviews.md`](../donor334-four-reviews.md), [`donor334-fock-review.md`](../donor334-fock-review.md), Codex): anticommutator matrix \(=(1-P)^TV+V^T(1-P)\), \(V=\bar PN\); \(E=\begin{pmatrix}1&1\\0&0\end{pmatrix}\), \(P=\mathrm{diag}(E,1-E)\), \(N=\begin{pmatrix}0&I_2\\-I_2&0\end{pmatrix}\): \(P^2=P\ne P^T\), matrix \(=0\). (b)–(d) assume \(P=P^\dagger=P^2\) [Pie:21–32];
+(b) CAR \(\iff N^\dagger\bar PN=P\) (adjoint anticommutators \((1-P)+N^\dagger\bar PN\));
 (c) with \(N=C\,\mathrm{chir}=\mathrm{spinJ}^{-1}\): \(N^\dagger\bar PN=\tau(P)\), so CAR \(\iff\tau(P)=P\);
-(d) under (b): \(\Omega_P=a^\dagger(u_1)\cdots a^\dagger(u_r)|\emptyset\rangle\) (\(u_k\) an orthonormal basis of \(\mathrm{ran}P\)) is annihilated by \(\hat\theta_i^*\), \(U_P|s\rangle=\hat\theta_{s_1}\cdots\hat\theta_{s_k}\Omega_P\) is unitary, and
+(d) under (b): \(\Omega_P=a^\dagger(u_1)\cdots a^\dagger(u_r)|\emptyset\rangle\) (\(u_k\) an orthonormal basis of \(\mathrm{ran}P\)) is annihilated by \(\hat\theta_i^*\), \(U_P|s\rangle=\hat\theta_{s_1}\cdots\hat\theta_{s_k}\Omega_P\) is unitary, \(\Omega^P_{\rm ref}:=U_P|I\rangle\), and
 \[
 \int d\lambda\,P(U,\lambda)e^{\frac12\lambda^TA\lambda}=\langle\Omega^P_{\rm ref}|\rho_\theta(P(U,\cdot))|\Psi^P_A\rangle,\quad
 \Psi^P_A=\exp\big(\texttt{inning}(\texttt{hideF}\,P,\texttt{seekF}\,P,NAN^T,NA,A)\big)\Omega_P,\quad \mathrm{Pf}A=\langle\Omega^P_{\rm ref}|\Psi^P_A\rangle;
 \]
 (e) with \(CP^TC^{-1}=1-P\) and \(N=C\), \(\hat\theta(x)=0\) for \(x\in\mathrm{ran}P\) and the top degree vanishes: (d) fails.
 
-**T2.5 (blocked level).** `art = reserveP + pale reserveP − 1` [Guard:36]; for \(\tau\)-real \(R\) (e.g. \(R=Q_bXQ_b^T\), \(\tau X=X\); note: the τ-relation holds for this example but \(R=Q_bP_HQ_b^T\) is not Safe even at \(U=1\), see [blocked_art_safe.md](blocked_art_safe.md)): \(\tau(\mathrm{art})=\mathrm{art}\), \(\Pi=\texttt{projector}\,\mathrm{art}\) satisfies \(\tau(\Pi)=\Pi\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\); where `art` is Hermitian and Safe, T2.4(a)–(d) hold with \(P=\Pi\) or \(1-\Pi\), \(N=C\,\mathrm{chir}\).
+**T2.5 (blocked level).** `art = reserveP + pale reserveP − 1` [Guard:36]; for \(\tau\)-real \(R\) (e.g. \(R=Q_bXQ_b^T\), \(\tau X=X\); note: the τ-relation holds for this example but \(R=Q_bP_HQ_b^T\) is not Safe even at \(U=1\), see [blocked_art_safe.md](blocked_art_safe.md)): \(\tau(\mathrm{art})=\mathrm{art}\), \(\Pi=\texttt{projector}\,\mathrm{art}\) satisfies \(\tau(\Pi)=\Pi\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\); where `art` is Hermitian and Safe, T2.4(a)–(d) hold with \(P=\Pi\) or \(1-\Pi\), \(N=C\,\mathrm{chir}\). \(\mathrm{pale}\,R(x)=R(\mathrm{ice}\,x)^\dagger\) [Tag:49]: \(\tau\)-reality is required of both \(R(x)\) and \(R(\mathrm{ice}\,x)\) (automatic on an ice-fixed profile). Hermiticity and Safe of the admitted physical `art` are open.
 
 ## 3. Transfer table
 
@@ -70,10 +70,10 @@ then \(\int d\lambda\,e^{\frac12\lambda^TCD'_m\lambda}=\mathrm{Pf}(CD'_m)\), \(\
 | hideF, seekF, inning; drawT, rind | Dyad 52,85–88; Pie 21–32 | verbatim; single Majorana family needs \(N=C\,\mathrm{chir}\) and T2.4(b)(c) |
 | quilt, hang, stitchP; thread, closeV | Pie 33–66 | verbatim; new identity \(j_N(\tfrac12\lambda^TA\lambda)=\texttt{hang}(NAN^T,NA,A)\) |
 | Phys, denZ, partitionZ | Locus 31,45,47,50 | change: `mateK` → \(\Omega^P_{\rm ref}\); `relV` → \(\Psi^P_m\); no division |
-| relV, changeM | Locus 41 | replaced by real \(\mathrm{Pf}(CD_m)>0\) and fixed orientation |
+| relV, changeM | Locus 41 | replaced by real \(\mathrm{Pf}(CD_m)>0\) for \(m>0\) (\(\ge0\), possibly \(0\), at \(m=0\)) and fixed orientation |
 | art, reserveP, pale, ice; funde, skewE | Guard 35–36; Tag 49; Lens 54; Metro 8–9 | form verbatim for \(\tau\)-real \(R\); relation \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\) |
 | funde_q | Metro 15–20 | adjoint constants needed (see `adjoint_gap_slack_locality.md`, open: Safe for `art`) |
 
 ## 4. Checks
 
-Scripts `check_t1.py`, `check_t2.py`, `check_hang.py`, `check_hand.py`, `check_art.py` (Claude scratch, not committed). Exact: CAR for \(N=2,4\); all 5 and 65 ordered words, all minors \(\langle s|\Psi\rangle=\mathrm{Pf}(A_{ss})\); quaternionic projector: \(\tau(\Pi)=\Pi\), \(CD_m\) skew for symbolic \(m\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\) true and \(=1-\Pi\) false, \(\det D_m-\mathrm{Pf}^2=0\); draw identity (d) on all 65 words; failures with \(N=1\) and with \(\tau\)-violating \(P\) (37/65 words). Float (12-dim spin ⊗ adjoint colour): \(|\tau\Pi-\Pi|=3.6\times10^{-16}\), \(|C\Pi^TC^{-1}-(1-\Pi)|=0.663\). Free field: \(b(p^*)\ge\tfrac12\) for \(L_0\in\{2,4,6,8\}\), \(L_1\in\{2,3,4,5\}\).
+Scripts `check_t1.py`, `check_t2.py`, `check_hang.py`, `check_hand.py`, `check_art.py` (Claude scratch, not committed). Exact: CAR for \(N=2,4\); all 5 and 65 ordered words, all minors \(\langle s|\Psi\rangle=\mathrm{Pf}(A_{ss})\); quaternionic projector: \(\tau(\Pi)=\Pi\), \(CD_m\) skew for symbolic \(m\), \(C\Pi^TC^{-1}=\mathrm{chir}\,\Pi\,\mathrm{chir}\) true and \(=1-\Pi\) false, \(\det D_m-\mathrm{Pf}^2=0\); draw identity (d) on all 65 words; failures with \(N=1\) and with \(\tau\)-violating \(P\) (37/65 words). Host (sympy, exact): both review counterexamples to the converse of T2.4(a) verified. Float (12-dim spin ⊗ adjoint colour): \(|\tau\Pi-\Pi|=3.6\times10^{-16}\), \(|C\Pi^TC^{-1}-(1-\Pi)|=0.663\). Free field: \(b(p^*)\ge\tfrac12\) for \(L_0\in\{2,4,6,8\}\), \(L_1\in\{2,3,4,5\}\).

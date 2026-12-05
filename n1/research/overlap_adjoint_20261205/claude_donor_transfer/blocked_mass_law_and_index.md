@@ -16,7 +16,7 @@ Issue #305, route `adjoint_overlap`, C15 transfer rows "mass / axial law" and "i
 \]
 (Expand \(\Delta_1(X)\) with \(X=L-s\Pi\); the seven sandwiched terms are \(\tilde K\gamma_5',\gamma_5'\tilde K,\tilde K\gamma_5'\tilde K,\gamma_5'S,\gamma_5'S\tilde K,\tilde K\gamma_5'S,\tilde K\gamma_5'S\tilde K\), \(\tilde K=QGQ^\dagger\); both sides agree using \([S,\gamma_5']=0\).)
 
-**Theorem T1.** (a) \(L_0\) invertible ⇒ \(\Delta'_{1+sS}(D'_0)=0\); no inverse of \(D\). (b) \(L_0\) singular ((P), (P\(_b\)) only): \(D'_0=\lim_{m\downarrow0}D'_m=1-sQ(L_0|_{N_0^\perp})^{-1}Q^\dagger\), \(N_0=\ker D\cap\ker Q\), and \(\Delta'_{1+sS}(D'_0)=0\). (c) \(S=1\): \(\hat D'_0=(1+s)D'_0\) satisfies the GW relation; (P): \(R'=2\); (P\(_b\)): \(R'=\tfrac{b+1}{b-1}\); (E): \(R'=1+Q^2\). (d) \(D'^\dagger_m=\gamma_5'D'_m\gamma_5'\), \((C'D'_m)^T=-C'D'_m\); \(\hat D'_0\) normal, \(\mathrm{spec}\subset\{|2z-1|=1\}\); \(\ker D'_0=Q\ker D\) chirality by chirality; \(\mathrm{Tr}\,\gamma_5'(1-\hat D'_0)=\nu\) when \(L_0\) invertible.
+**Theorem T1.** (a) \(L_0\) invertible ⇒ \(\Delta'_{1+sS}(D'_0)=0\); no inverse of \(D\). (b) \(L_0\) singular ((P), (P\(_b\)) only): \(D'_0=\lim_{m\downarrow0}D'_m=1-sQ(L_0|_{N_0^\perp})^{-1}Q^\dagger\), \(N_0=\ker D\cap\ker Q\), and \(\Delta'_{1+sS}(D'_0)=0\). (c) \(S=1\): \(\hat D'_0=(1+s)D'_0\) satisfies the GW relation (general \(S=QQ^\dagger\): \((1+sS)^{1/2}D'_0(1+sS)^{1/2}\)); (P): \(R'=2\); (P\(_b\)): \(R'=\tfrac{b+1}{b-1}\); (E): \(R'=1+Q^2\). (d) \(D'^\dagger_m=\gamma_5'D'_m\gamma_5'\), \((C'D'_m)^T=-C'D'_m\); \(\hat D'_0\) normal, \(\mathrm{spec}\subset\{|2z-1|=1\}\); \(\ker D'_0=Q\ker D\) chirality by chirality; \(\mathrm{Tr}\,\gamma_5'(1-\hat D'_0)=\nu\) when \(L_0\) invertible.
 
 ## T2. Massive blocking law
 
@@ -28,7 +28,7 @@ Issue #305, route `adjoint_overlap`, C15 transfer rows "mass / axial law" and "i
 
 **T2.3.** (P), (P\(_b\)), \(m\in[0,1)\): \(\Delta'_{1+s}(D'_m)=0\iff m=0\) or \(\mathrm{ran}Q^\dagger\subset\ker(1-D)\) (then \(D'_m=(1+s)^{-1}\)). No additive mass term, pointwise in \(U\).
 
-**T2.4.** (P), \(L_0\) invertible: \(\mathrm{spec}\,\hat D'_m\ni\frac{(1+s)m}{s\gamma_k}+o(m)\), \(\gamma_k\in\mathrm{spec}\,\Gamma\subset(0,1]\), \(\Gamma_{ij}=\langle Qv_i,Qv_j\rangle\), \(v_j\) an orthonormal basis of \(\ker D\).
+**T2.4.** (P), \(L_0\) invertible: \(\mathrm{spec}\,\hat D'_m\ni\frac{(1+s)m}{s\gamma_k}+o(m)\), \(\gamma_k\in\mathrm{spec}\,\Gamma\subset(0,1]\), \(\Gamma_{ij}=\langle Qv_i,Qv_j\rangle\), \(v_j\) an orthonormal basis of \(\ker D\). On all of Adm \(\gamma_k\in(\tfrac15,1]\), slopes \(2/\gamma_k\in[2,10)\) ([`overlap334-gap-review.md`](../overlap334-gap-review.md), Codex).
 
 **T2.5.** \(\mathrm{Ev}(D'^{-1}_m)-(1+s)=sQ[\mathrm{Ev}(D_m^{-1})-1]Q^\dagger\), \(\mathrm{Ev}(D_m^{-1})-1=m(1-m)F_m\), \(F_m=(1-D^\dagger D)[D^\dagger D+m^2(1-D^\dagger D)]^{-1}\succeq0\).
 
@@ -38,6 +38,8 @@ Issue #305, route `adjoint_overlap`, C15 transfer rows "mass / axial law" and "i
 \]
 
 ## T3. Gauge-averaged statement
+
+Hypothesis: \(QQ^\dagger=1\) ((P)), or \(QQ^\dagger\) a \(U\)-independent scalar. Completing the fine and coarse source contacts gives \(a^{-1}1+\beta^2QQ^\dagger\); for (E), \(QQ^\dagger=Q^2\) depends on the gauge translations and T3 is not proved (review [`donor334-four-reviews.md`](../donor334-four-reviews.md), Codex).
 
 Per \(U\) with \(N_0=0\): \(T'_U=\gamma_5'(1-(1+s)D'_0(U))\) satisfies \(T'^T_UC'D'_0+C'D'_0T'_U=0\), \(\mathrm{Tr}\,T'_U=\nu(U)\); it depends on \(U\) and does not pass through \(\int dU\).
 
@@ -61,6 +63,7 @@ If \(\nu\in4\mathbb Z\) on \(\mathrm{supp}\,w\): \(\mathcal Z_{\pi/2}\rho_c=\rho
 \[
 \mathrm{massTest}(m)=m\,\check Z(m),\qquad m_{\rm out}=Z_m\,m_{\rm in},\ \text{no additive term}.
 \]
+This is a finite-cutoff selection rule conditional on the index input; \(m_{\rm out}=Z_mm_{\rm in}\) for a local renormalized coefficient further needs the extraction of that coefficient and the uniform renormalization construction.
 Iterated steps: \(\kappa_{k+1}=a_{k+1}^{-1}+\beta^2_{k+1}\kappa_k\) ((P): \(\kappa_1=\tfrac23\), \(\kappa_k\to\tfrac12\)); \(\mathcal Z\) commutes with every step.
 
 ## T4. Index mod 4

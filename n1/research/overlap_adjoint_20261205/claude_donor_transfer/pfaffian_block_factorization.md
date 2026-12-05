@@ -13,6 +13,12 @@ Block data \((a,\beta,Q)\): \(Q:\mathbb C^N\to\mathbb C^{N'}\) real, spin-trivia
 K_{a,\beta,Q}=a^{-N'/2}\exp\big[\tfrac a2(\chi-\beta Q\lambda)^TC'(\chi-\beta Q\lambda)\big],\quad
 L=D_m+sQ^\dagger Q,\quad G=L^{-1},\quad D'=1-sQGQ^\dagger .
 \]
+\(D'\) as written needs \(\det L\ne0\); for singular \(L_0\) (P): \(N_0=\ker D\cap\ker Q\) reduces \(D\) and \(Q^\dagger Q\), \(L_m|_{N_0}=m\), and
+\[
+D'_0:=\lim_{m\to0^+}D'_m=1-sQ\,(L_0|_{N_0^\perp})^{-1}Q^\dagger\quad(\text{inverse extended by }0\text{ on }N_0)
+\]
+(review [`donor334-fock-review.md`](../donor334-fock-review.md), [`donor334-four-reviews.md`](../donor334-four-reviews.md), Codex).
+
 Instances: (P) physical step \(a=3,\beta=3^{-1/2},s=1\), \(\Pi=Q^\dagger Q\) a rank-\(N'\) projection; (P\(_b\)) \(a=c_b^{-1},\beta=b^{-1/2}\), \(s=2/(b-1)\); (E) E04 \(a=\beta=s=1\), \(\tfrac12\le Q\le1\).
 
 (F1) \(\mathrm{Re}D_m=m+(1-m)D^\dagger D\ge\min(m,1)\). (F2) \(\overline X=\mathrm{spinJ}^{-1}X\mathrm{spinJ}\) for \(X=D_m,Q^\dagger Q\).
@@ -39,7 +45,7 @@ Polynomial forms (no invertibility): (i) \(\int d\lambda\,Ke^{\frac12\lambda^TCD
 
 Invertibility: \(\mathcal A_{cc}=aC'\) always; \(\mathrm{Re}L=m+(1-m)D^\dagger D+sQ^\dagger Q\).
 - (E): \(\mathrm{Re}L\ge\min(m,1)+\tfrac14\), \(\|L^{-1}\|\le4\) for all \(m\ge0\), all \(U\).
-- (P), (P\(_b\)): \(\|L^{-1}\|\le\min(m,1)^{-1}\) (\(m>0\)); \(\ker L_0=\ker D\cap\ker Q\); \(\mu_s(U)=\lambda_{\min}(D^\dagger D+s\Pi)\ge\min(s,1)\frac{\kappa^2\delta^2}{2+\delta^2}\), \(\kappa=\min_{u\in E_\delta,\|u\|=1}\|Qu\|\), \(E_\delta=1_{[0,\delta^2)}(D^\dagger D)\). **No \(U\)-uniform lower bound for \(\mu_s\) is supplied**: this is the open physical fine-block gap (`uv20_exact_blocking.md` 360–363).
+- (P), (P\(_b\)): \(\|L^{-1}\|\le\min(m,1)^{-1}\) (\(m>0\)); \(\ker L_0=\ker D\cap\ker Q\); \(\mu_s(U)=\lambda_{\min}(D^\dagger D+s\Pi)\ge\min(s,1)\frac{\kappa^2\delta^2}{2+\delta^2}\), \(\kappa=\min_{u\in E_\delta,\|u\|=1}\|Qu\|\), \(E_\delta=1_{[0,\delta^2)}(D^\dagger D)\) (if \(E_\delta=0\): \(D^\dagger D\ge\delta^2\) directly). No \(U\)-uniform lower bound for \(\mu_s\) is supplied here; for (P) on all of Adm the reviewer's calculation in [`overlap334-gap-review.md`](../overlap334-gap-review.md) gives \(D^\dagger D+Q^\dagger Q\ge\tfrac1{156}\) (Codex, awaiting distinct review; C01 bound 29241 for the inverse).
 - Coarse kernel: \(\det L\ne0\Rightarrow\ker D'=Q\ker D_m\).
 
 ## T2. Signs
@@ -52,13 +58,15 @@ Invertibility: \(\mathcal A_{cc}=aC'\) always; \(\mathrm{Re}L=m+(1-m)D^\dagger D
 
 (2.3) \(m=0\), (E) or (P) with \(\ker D\cap\ker Q=0\): \(\mathrm{Pf}(CL_0)>0\), \(\mathrm{Pf}(C'D'_0)=\mathrm{Pf}(CD_0)/\mathrm{Pf}(CL_0)\ge0\), \(\ker D'_0=Q\ker D\), \(\dim=2r\).
 
-(2.4) \(m=0\), (P), \(N_0=\ker D\cap\ker Q\ne0\), \(\dim N_0=2r'\): \(\mathrm{Pf}(CL_m)=m^{r'}p_{\rm fl}(m)\), \(p_{\rm fl}(0)>0\); \(\mathrm{Pf}(C'D'_m)=m^{r-r'}p(m)/p_{\rm fl}(m)\); \(\ker D'_0=Q\ker D\), \(\dim=2(r-r')\).
+(2.4) \(m=0\), (P), \(N_0=\ker D\cap\ker Q\ne0\), \(\dim N_0=2r'\): \(\mathrm{Pf}(CL_m)=m^{r'}p_{\rm fl}(m)\), \(p_{\rm fl}(0)>0\); \(\mathrm{Pf}(C'D'_m)=m^{r-r'}p(m)/p_{\rm fl}(m)\); \(\ker D'_0=Q\ker D\), \(\dim=2(r-r')\), with \(D'_0\) the limit above: \(D'_0y=0\Rightarrow v=s(L_0|_{N_0^\perp})^{-1}Q^\dagger y\), \(Qv=y\), \(Dv=0\); conversely \(Dw=0\), \(w\perp N_0\Rightarrow D'_0Qw=0\). At \(m=0\) exactly, every fine-containing minor of (i) vanishes when \(N_0\ne0\); \(D'_0\) is defined only as the limit.
 
 (2.5) Vacuum-null backgrounds: zero of order \(r\) splits \(r'+(r-r')\); every coefficient is the polynomial form (i).
 
 (2.6) Fiber density (P), \(m>0\): \(\rho_c(\chi)=\int dU_{\rm free}\prod_pW_\beta\,a^{-N'/2}\mathrm{Pf}(CL_m)e^{\frac12\chi^TaC'D'_m\chi}\), with \(\prod_pW_\beta\,\mathrm{Pf}(CL_m)\ge0\).
 
 ## T3. Pfaffian analogues of the donor identities
+
+The \(\mathrm{Tr\,Log}\) forms below hold on the nonsingular spectral domain (\(m>0\), or \(m=0\) with \(N_0=0\)).
 
 \[
 \int d\chi\,K=a^{-N'/2}\mathrm{Pf}(aC')=1,\qquad

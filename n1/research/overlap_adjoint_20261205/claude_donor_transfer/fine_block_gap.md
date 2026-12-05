@@ -49,7 +49,7 @@ Instances: \((w_c,R)=(282467,160)\), \(\eta\le10^{-10}\), \(L_0>n\): \(\mu_s\ge0
 
 ## T3. Large-field blocks
 
-Not covered: plaquettes with \(\eta_*<\|1-U_p\|\le1/120\); spatial periods \(L_i\le n\). Missing uniform statement (\(G_{LF}\)): \(\inf_{\mathrm{supp}\phi\subset B}\langle\phi,A_U\phi\rangle/\|\phi\|^2\ge c_1>0\) for all \(U\in\mathrm{Adm}\). Numerically rough fields give \(\mu_s\approx0.77\).
+Not covered: plaquettes with \(\eta_*<\|1-U_p\|\le1/120\); spatial periods \(L_i\le n\). Missing uniform statement (\(G_{LF}\)): \(\inf_{\mathrm{supp}\phi\subset B}\langle\phi,A_U\phi\rangle/\|\phi\|^2\ge c_1>0\) for all \(U\in\mathrm{Adm}\). Numerically rough fields give \(\mu_s\approx0.77\). Update: for the physical first step (\(s=1\)) the reviewer's calculation in [`overlap334-gap-review.md`](../overlap334-gap-review.md) (Codex) gives \(c_1=\tfrac1{156}\) on all of Adm (tree-frame internal chords \((6,4,2,0)e\), \(e\le\tfrac1{60}\); polar identity [`plaquette_low_mode_count.md`](../plaquette_low_mode_count.md) (3)); earlier all-field inverse bound 29241 under C01. T3(a)–(e) below remain the route without (\(G_{LF}\)); T2.5 constants apply only to the covered boxes, slabs and admitted spatial periods.
 
 The donor needs no gap there. Route analogue without (\(G_{LF}\)): \(F=\{p:\|1-U_p\|>\eta_*\}\), \(F_+\) the cells within distance \(n\) of \(F\), \(S=\Lambda\setminus F_+\):
 (a) \(\mathrm{Re}(1_SL1_S)\ge(1-m)\mu_S+m\), \(\mu_S\ge0.1398\);
@@ -58,7 +58,7 @@ The donor needs no gap there. Route analogue without (\(G_{LF}\)): \(F=\{p:\|1-U
 (d) \(W_\beta(U)/W_\beta(1)\le e^{-(\beta/2)\|1-U\|^2}\); sufficient: \((\beta/2)\eta_*^2>6(2n+1)^4\log(2+4/\mu_S)+\) (cover entropy);
 (e) still required: flag and exact-cover bookkeeping across steps, locality of \((CL_{SS})^{-1}\), the coarse coupling kept polynomial, the explicit entropy in (d).
 
-The thresholds of T2.5 (\(\eta\le10^{-10}\)) are far below the route's per-step small-field scale; a usable step needs a sharper local constant or a different gauge-fixing estimate.
+The thresholds of T2.5 (\(\eta\le10^{-10}\)) are far below the route's per-step small-field scale; at the first step this is superseded by the all-collar \(c_1=\tfrac1{156}\) above (pending distinct review).
 
 ## Checks
 

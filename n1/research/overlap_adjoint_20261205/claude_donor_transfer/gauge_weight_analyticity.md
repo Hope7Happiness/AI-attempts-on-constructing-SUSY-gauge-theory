@@ -37,11 +37,16 @@ Remarks: (i) the input is \(a_n\ge0\) (positive type); decay alone would not dec
 **Theorem 3.** (a) \(w\) is real-analytic exactly on \(\{0<\theta<2\theta_0\}\cup\{\theta>2\theta_0\}\), not analytic at \(1\) and on \(\{\theta=2\theta_0\}\). (b) \(\log w\) is real-analytic exactly on \(0<\theta<2\theta_0\); no \(\theta_1>0\) makes \(\log w\) analytic on \(\{\theta\le\theta_1\}\). (c) Germ:
 \[
 \log w(U)=\log w(1)-\kappa(2-\mathrm{Tr}U)+R(U),\qquad
-\kappa=\frac{\|\psi_0'\|^2/\|\psi_0\|^2-1}{6}=1.18096\times10^5,\qquad R=O(\theta^4)\ (\approx2.4(\theta/\theta_0)^4),
+\kappa=\frac{\|\psi_0'\|^2/\|\psi_0\|^2-1}{6}=1.18096\times10^5,\qquad R=O(\theta^4),
 \]
 \[
 W_\beta=w(1)\,e^\beta\exp\big[-(\beta/2+\kappa)(2-\mathrm{Tr}U)+R\big].
 \]
+Correction (review [`donor334-four-reviews.md`](../donor334-four-reviews.md), [`donor334-full-gauge-proof.md`](../donor334-full-gauge-proof.md), Codex): with \(z=\theta/\theta_0\), \(A=\theta_0^2\kappa\in[2.05007,2.05051]\), \(B\in[4.52458,4.53103]\),
+\[
+\lim_{z\to0}\frac{R(z\theta_0)}{z^4}=B-\frac{A^2}2-\frac{A\theta_0^2}{12}\in[2.42318,2.42875],\qquad |R(z\theta_0)|\le\tfrac{13}5z^4\ (0<z\le\tfrac1{10}),\qquad -1.02\times10^{-4}<R<0.189\ (0<z\le1).
+\]
+The earlier coefficient \(2.4\) is false.
 The factor \(w\) contributes an effective Wilson coupling \(2\kappa\approx2.36\times10^5\), large compared with \(\beta_N=4\log N/K_0\) at every practical \(N\).
 
 ## Q3. Donor's small-field step
@@ -51,11 +56,11 @@ Donor `OpenAI-chiral-20261115@986dd35e`:
 - bare weight \(\mathrm{primal}=1_{\mathrm{Calm}(x)}e^{-\beta\,\mathrm{basicP}_q}\) [`YM/CF/Nova/Rune.lean:10`], \(\mathrm{Calm}=\{u:\mathrm{flags}\,x\,u=\emptyset\}\) [`YM/CF/Nova/Era.lean:43-49`], Calm ⇒ \(\|U_p-1\|\le Cx\) [`Era.lean:18-28`], basicP continuous only [`YM/CF/Vale/Bob.lean:13-14`; `Era.lean:38-42`];
 - holomorphy: "Holo on configurations, not asking for holomorphy in the gauge argument" [`YM/CF/Vp929/Budget/Correction.lean:62-68`]; `Certified.analytic` in \((b(z),F(z))\) [`YM/CF/Vp929/Stage/API.lean:122-129`]; `Retag` HoloCorr in \(b\) on the aperture \(x/3\le\mathrm{Re}\,b,\ |b|\le3x\) [API:155-164]; b-holomorphy only in `Pre/Subwindow.lean:88`, `Stage/Branch.lean:67`, `Stage/Banker.lean:104`, `Stage/Walk.lean:63`; `Technique` fields contain no complexified link [`Match/Page.lean:35-55`].
 
-(A) In the cited code the step uses holomorphy in the coupling \(b\) and along complex lines in activity space, pointwise in the configuration; it does not use analyticity of the bare action in the links. Definitions of `IncX`, `Dark`, `Flour` were not traced: if one is a derivative norm \(\sum_kh^k\|D^k\cdot\|/k!\) in link directions, \(R\) fails it at \(U_p=1\) for every \(h>0\) (Theorem 1).
+(A) In the cited code the step uses holomorphy in the coupling \(b\) and along complex lines in activity space, pointwise in the configuration; it does not use analyticity of the bare action in the links. `IncX`, `Dark`: real link derivatives of order \(\le p.\mathrm{order}\) with weighted incidence sums (`Signs` [`YM/CF/Scree/Brief.lean`:29–32], [Brief:51–75]); `Flour`: even exterior support [`YM/CF/Pastry/Puff.lean`:14–15]. Theorem 1 is no obstruction; open: the derivative budgets of \(R\) up to order \(p.\mathrm{order}\) on \(\mathrm{Calm}(x)\).
 
 Absorbing \(w\):
 - holomorphy in \(b\): \(\kappa,R\) are \(b\)-independent; satisfied;
-- \(R\) is bounded only inside the support: on \(\mathrm{Calm}(x)\subset\{\theta(U_p)\le\theta_*<2\theta_0\}\), \(\sup|R|\le0.19\) (\(\theta_*=\theta_0\)), \(\le2.4(\theta_*/\theta_0)^4\) (\(\theta_*\le0.1\theta_0\));
+- \(R\) is bounded only inside the support: on \(\mathrm{Calm}(x)\subset\{\theta(U_p)\le\theta_*<2\theta_0\}\), \(\sup|R|<0.189\) (\(\theta_*=\theta_0\)), \(\le\tfrac{13}5(\theta_*/\theta_0)^4\) (\(\theta_*\le0.1\theta_0\));
 - support mismatch: \(W_\beta>0\) on \(\prod_p\{\theta(U_p)<2\theta_0\}\supsetneq\mathrm{Calm}(x)\); the donor's bare specialization has no large-field complement.
 
 | option | change | cost |
@@ -69,4 +74,4 @@ M1 is the minimal compatible modification.
 
 ## Checks
 
-Scripts `check.py`, `coef.py`, `kappa.py` (Claude scratch, not committed). \(W(0)=\int f^2dU=3.5218587\times10^{-10}\); 1-D reduction vs direct Haar integral to 10 digits at \(\theta/\theta_0=0.3,1,1.5\); Parseval \(\sum_{n\le10^5}\hat f_n^2/W(0)-1=-4\times10^{-13}\); \(A<0\) on \((\theta_0,2\theta_0)\), \(A=0\) beyond; \(-\log|\hat f_n|/\sqrt n\) decreasing towards the saddle value \(0.0645\); \(\kappa\) by finite differences \(1.1776\times10^5\) at \(0.05\theta_0\); \(R/(\theta/\theta_0)^4=2.36,\dots,0.19\) at \(0.05,\dots,1\). These finite checks do not replace the proofs.
+Scripts `check.py`, `coef.py`, `kappa.py` (Claude scratch, not committed). \(W(0)=\int f^2dU=3.5218587\times10^{-10}\); 1-D reduction vs direct Haar integral to 10 digits at \(\theta/\theta_0=0.3,1,1.5\); Parseval \(\sum_{n\le10^5}\hat f_n^2/W(0)-1=-4\times10^{-13}\); \(A<0\) on \((\theta_0,2\theta_0)\), \(A=0\) beyond; \(-\log|\hat f_n|/\sqrt n\) decreasing towards the saddle value \(0.0645\); \(\kappa\) by finite differences \(1.1776\times10^5\) at \(0.05\theta_0\); \(R/(\theta/\theta_0)^4=2.36,\dots,0.19\) at \(0.05,\dots,1\) (finite differences, superseded by the certified enclosure above). These finite checks do not replace the proofs.
