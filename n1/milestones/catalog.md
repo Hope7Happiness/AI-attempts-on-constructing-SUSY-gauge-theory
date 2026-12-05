@@ -4098,7 +4098,7 @@ Closure evidence:
 | Native original | partial | 0/1 | Not closed |
 | Native four-corner | partial | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4172,22 +4172,21 @@ Closure evidence:
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 
-**Adjoint overlap assessment.** No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.
+**Adjoint overlap assessment.** The full compact physical first hard fiber on a genuine fixed-real small curved coarse neighborhood gives the complete fourth Grassmann-degree coefficient with all three signed pairings. Factoring the exact averaged quadratic leaves a connected four-gluino interaction whose full spin/color/position kernel is bounded in an exponentially weighted rooted norm by C g^2, uniform in lattice volume, on the original conditional lift.
 
 Hypothesis checks:
 
-- Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Actual exact factor-three hard products and based forest, original Wilson factor, compact smooth gauge collar, AP time, complete positive source-free lifted Pfaffian Pf(C_f L_U), and closed C04/C05. The retained Grassmann and mixed-source factors stay exact.
+- A fixed uniform nonzero real coarse link neighborhood of each flat toron after its true stationary fine recenter, with gauge saturation, bounded admitted nonnegative m and sufficiently weak g. Disconnected raw pair products are recorded separately; the original physical unlifted Pfaffian is retained under exact coarse Grassmann integration.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No transfer to native routes or Wilson, no claim on arbitrary plaquette-small coarse fields, all-degree coarse analytic closure, physical signed marginal covariance, later-step trajectory, or continuum Ward conservation.
 
 Closure evidence:
 
-- [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
-
-Remaining condition: No actual gauge-integrated complete coarse fourth-degree coefficient or rooted full spin/color/position interaction bound is derived.
-
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+- [n1/research/openai_november_reproduction_20261201/overlap/C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/79e9a5928e8d38413b1769e44d37c2ac7a2a311d/n1/research/openai_november_reproduction_20261201/overlap/C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md), sections Actual normalized Peierls construction and joint local energy moments (open pull request #268; proof note) — Original hard fiber, actual compact collar and full positive lifted Pfaffian; local weight cost without volume suppression.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md), sections Endpoint atom locality, exact whitening, replica bounds, and all signed quartic pairings (open pull request #268; proof note) — Complete raw interleaved Grassmann density, connected rooted spin/color/position bound under the whole compact conditional measure.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md), sections Genuine open real curved stationary recentering and gauge saturation (open pull request #268; proof note) — Uniform nonzero coarse-link neighborhood of flat torons, with radius independent of coupling and volume, not just a flat locus.
+- [n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md), sections All three unchanged original C07 clauses and independent curved proof replay (open pull request #268; scope review) — Distinct analytic review; accepted C07 on adjoint overlap only.
 
 **Supporting or partial evidence:**
 
@@ -4243,6 +4242,10 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/full_compact_quartic.md) (open pull request #35; proof note) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c541e289bbaa8c7c63d74beb61802ea6d5ce7494/n1/research/stage40_connected_20261124/quartic/c07_criterion_review.md) (open pull request #35; scope review) — Complete fixed-real curved-domain first-step C07 theorem, constituent proof or independent acceptance review.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/openai_november_reproduction_20261201/overlap/C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/79e9a5928e8d38413b1769e44d37c2ac7a2a311d/n1/research/openai_november_reproduction_20261201/overlap/C07_ACTUAL_LOCAL_PEIERLS_EXPONENTIAL_MOMENTS.md), sections Actual normalized Peierls construction and joint local energy moments (open pull request #268; proof note) — Original hard fiber, actual compact collar and full positive lifted Pfaffian; local weight cost without volume suppression.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_FULL_COMPACT_FLAT_HARD_REPLICA.md), sections Endpoint atom locality, exact whitening, replica bounds, and all signed quartic pairings (open pull request #268; proof note) — Complete raw interleaved Grassmann density, connected rooted spin/color/position bound under the whole compact conditional measure.
+- [n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/OVERLAP_C07_OPEN_CURVED_HARD_FIBER_EXTENSION.md), sections Genuine open real curved stationary recentering and gauge saturation (open pull request #268; proof note) — Uniform nonzero coarse-link neighborhood of flat torons, with radius independent of coupling and volume, not just a flat locus.
+- [n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64178ed36569f648975bedcbabf28ec0d0949a8c/n1/research/openai_november_reproduction_20261201/overlap/C07_OPEN_CURVED_INDEPENDENT_ACCEPTANCE.md), sections All three unchanged original C07 clauses and independent curved proof replay (open pull request #268; scope review) — Distinct analytic review; accepted C07 on adjoint overlap only.
 
 ### C08
 

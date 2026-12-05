@@ -664,6 +664,20 @@ class OverlapNineGateIncrement(unittest.TestCase):
             result = manager.assess(live)
             self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 27))))
             self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 20))))
+        elif live_blob == '00146e898eef008eeaa0c99a22bff5063f11e864':
+            c07 = module('overlap_c07', HERE / 'apply_overlap_c07_update.py')
+            path = HERE / 'reviews/overlap_c07_20261205/c07_exact.json'
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), c07.PACKET_SHA)
+            packet = read(path)
+            self.assertEqual(packet['gate'], 'C07')
+            update = manager.post_revision_updates(live)[-1]
+            self.assertEqual(update['commit'], packet['scope_review'].split(':', 1)[0])
+            self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:C07'])
+            self.assertEqual(update['route_point_deltas_rational'], records(1))
+            self.assertEqual(update['accounting_only_point_deltas_rational'], records())
+            result = manager.assess(live)
+            self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), 28))))
+            self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, 20))))
         else:
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
