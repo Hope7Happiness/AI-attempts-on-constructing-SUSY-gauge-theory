@@ -1,6 +1,6 @@
 """Exact Pauli transfer and seam Schur checks in the physical color frames."""
 
-from sympy import I, Matrix, Rational, diag, eye, simplify, zeros
+from sympy import I, Matrix, Rational, diag, eye, kronecker_product, simplify, zeros
 
 
 def main():
@@ -40,8 +40,25 @@ def main():
         expected = (1 - cosine) * identity + sine**2 * (hard + (1 - cosine) * identity).inv()
         assert (schur - expected).applyfunc(simplify) == zeros(2)
 
+    # Lift the fundamental pivot directly by Pauli conjugation.
+    pauli = (spin_one, spin_two, spin_three)
+    evolution = even.row_join(-I * odd).col_join((I * odd).row_join(even))
+    evolution = diag(evolution, identity)
+    for first, third in ((0, 0), (2, 1), (0, 3), (-1, 2), (1, 0)):
+        squared = first**2 + third**2
+        x = Rational(2 * first, 1 + squared)
+        z = Rational(2 * third, 1 + squared)
+        horizontal = Rational(1 - squared, 1 + squared)
+        pivot = x * identity + I * (horizontal * spin_one + z * spin_three)
+        rotation = Matrix(3, 3, lambda i, j:
+                          (pauli[i] * pivot * pauli[j] * pivot.H).trace() / 2)
+        full = evolution + kronecker_product(rotation, identity)
+        c = cosh_u * cosh_v
+        assert simplify(full.det()) == 16 * ((c + 1) * x**2 + (c - 1) * z**2)**2
+        assert full.rank() == (4 if squared == 0 else 6)
+
     print("Charged trace -2, two Weyl Cartan columns, seam coefficient 37i sigma_3/24, "
-          "and three exact displaced Schur checks passed.")
+          "three displaced Schur checks and five full SU(2) pivot determinants passed.")
 
 
 if __name__ == "__main__":
