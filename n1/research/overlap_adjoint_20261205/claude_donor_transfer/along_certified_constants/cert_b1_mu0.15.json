@@ -1,0 +1,34 @@
+{
+ "b": 1,
+ "mu": 0.15,
+ "m": 8,
+ "maxdepth": 16,
+ "NS": 4,
+ "certified": true,
+ "stats": {
+  "boxes_tested": 203339,
+  "certified_direct": 0,
+  "certified_meanvalue_only": 146762,
+  "certified_by_depth": {
+   "0": 0,
+   "1": 3,
+   "2": 118,
+   "3": 5181,
+   "4": 26066,
+   "5": 62524,
+   "6": 43380,
+   "7": 9490
+  },
+  "failed_at_maxdepth": 0
+ },
+ "failed_boxes_first50": [],
+ "time_s": 3319.30370593071,
+ "implies": {
+  "min_k lambda_min(Re X_K) >": 0.15,
+  "sup_k ||b_hat|| <": 2.581988897471612,
+  "sup_k ||H_b|| <": 2.3804761428476175,
+  "delta_free <": 0.9219544457292889,
+  "min_k sigma_min(X_K) >": 0.38729833462074165
+ },
+ "rigor": "binary64; outward rounding by nextafter (w26_ivl_w11 R); libm sin/cos widened 2e-15 rel + 1e-15 abs; float sums inflated by 2 n 2^-53; eigh only for congruence matrices (V^H V - I certified)"
+}
