@@ -340,7 +340,9 @@ class GradedScoring(unittest.TestCase):
         four_space = {'D03', 'D06', 'D10'}
         previous_eleven = previous_six | four_space | {'D07', 'D11'}
         ward_valence = {'B09', 'B10', 'D02', 'E15'}
-        expected = previous_eleven | ward_valence
+        previous_fifteen = previous_eleven | ward_valence
+        retained = {'C15', 'C17'}
+        expected = previous_fifteen | retained
         signed_blobs = dict.fromkeys(earlier, '61224c51789f3ab58ba9a34f380f5759db404b58')
         signed_blobs.update(dict.fromkeys({'D01', 'E07'}, '3ed30c886f804869332b8f37d924e77ac31d99ec'))
         signed_blobs.update(dict.fromkeys(four_space, 'd32c8bdab37f6d9bafd137376ac839241bff7287'))
@@ -349,6 +351,8 @@ class GradedScoring(unittest.TestCase):
         signed_blobs['B09'] = '225dece79924f86cdb30e525c850286d1a3af6ec'
         signed_blobs['B10'] = signed_blobs['E15'] = '7e3d33d44df00bfbb8236a3ef6a2ed01204fe76c'
         signed_blobs['D02'] = 'a57bc865e3ab6c08adb2485ffce1ad2e32e11975'
+        signed_blobs['C15'] = '5706e1b885886d2cec0e993da72ebdb58ad7ede2'
+        signed_blobs['C17'] = 'dacb3a470ca127d2ac6ea840f788670d97c55ac9'
         refs = sources(data)
         previous, actual = {}, {}
         for ledger, records in ((initial, previous), (data, actual)):
@@ -374,6 +378,12 @@ class GradedScoring(unittest.TestCase):
                          '143d2f1918e8f406bbb9abd53a56afe3d8067816')
         self.assertEqual({gate: previous['adjoint_overlap', gate][0] for gate in ward_valence},
                          {'B09': 1, 'B10': 1, 'D02': 2, 'E15': 1})
+        fifteen_records = {m['id']: m['routes']['adjoint_overlap']
+                           for m in data['milestones'] if m['id'] in previous_fifteen}
+        self.assertEqual(manager.git_blob((manager.exact_json(fifteen_records) + '\n').encode()),
+                         'fe9e84d20bfcf297e2f8119f5cdbca40cf92bab1')
+        self.assertEqual({gate: previous['adjoint_overlap', gate][0] for gate in retained},
+                         {'C15': 2, 'C17': 2})
         for entry in changes:
             gate = entry['atom']
             expected_weight = previous['adjoint_overlap', gate][0]
@@ -382,10 +392,10 @@ class GradedScoring(unittest.TestCase):
                               entry['previous_grade'], entry['grade']),
                              ('adjoint_overlap', expected_weight, 'open', 'partial', 0, Fraction(1, 2)))
             self.assertEqual(refs[entry['scope_review']]['blob_sha'], review_blob)
-        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(493, 10)})
-        self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] | {'adjoint_overlap': Fraction(353, 10)})
+        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(513, 10)})
+        self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] | {'adjoint_overlap': Fraction(373, 10)})
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
-        self.assertEqual(result['headline_score'], Fraction(493, 10))
+        self.assertEqual(result['headline_score'], Fraction(513, 10))
         self.assertEqual(result['scoring_revision'], before['scoring_revision'])
         self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
         for gate in sorted(expected):

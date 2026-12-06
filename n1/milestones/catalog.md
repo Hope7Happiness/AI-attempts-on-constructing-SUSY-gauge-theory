@@ -5529,7 +5529,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | open | 0 | 0/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5561,22 +5561,26 @@ Next route action: Assemble one complete quantitative blocking inequality and ve
 
 **Wilson–Majorana assessment.** The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved.
 
-**Adjoint overlap assessment.** No complete quantitative physical block proves actual output membership in every next-step input hypothesis.
+**Adjoint overlap assessment.** One coarse Weyl pair remains in the normalized marginal. The exact ternary step bounds every scalar, linear and quadratic coefficient of its retained-field logarithm on the next input domain.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Keep the original massless vacuum and pull back the frame through the same blocking kernel. The additional valence rows annihilate the fine kernel; the two retained coordinates alone cannot saturate it. Uniform estimates use a positive physical valence mass floor, an input physical spacing bounded below and the stated budget on the physical row norms.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block.md), sections Unintegrated pair transform and next-input bounds (assessed main; proof note) — One coarse Weyl pair remains in the normalized marginal. The exact ternary step bounds every scalar, linear and quadratic coefficient of its retained-field logarithm on the next input domain.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_review.md), sections Analytic review (assessed main; scope review) — Keep the original massless vacuum and pull back the frame through the same blocking kernel. The additional valence rows annihilate the fine kernel; the two retained coordinates alone cannot saturate it. Uniform estimates use a positive physical valence mass floor, an input physical spacing bounded below and the stated budget on the physical row norms.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_scope_review.md), sections C15 (assessed main; scope review) — One coarse Weyl pair remains in the normalized marginal. The exact ternary step bounds every scalar, linear and quadratic coefficient of its retained-field logarithm on the next input domain. Remaining condition: Four unmodified rows may saturate a charged kernel. The full spin-color Grassmann algebra, local gauge-link dependence, running gauge couplings and all generated local interactions remain open.
 
-Remaining condition: No complete quantitative physical block proves actual output membership in every next-step input hypothesis.
+Remaining condition: Four unmodified rows may saturate a charged kernel. The full spin-color Grassmann algebra, local gauge-link dependence, running gauge couplings and all generated local interactions remain open.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control the next input for the unrestricted joint coarse interaction and its running gauge couplings.
 
 **Supporting or partial evidence:**
 
@@ -5657,6 +5661,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/stage41_domain_20261125/scalar/independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/scalar/independent_review.md) (open pull request #109; scope review) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/stage41_domain_20261125/verification_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/38750b16933fdfb1198d8f589f0586d5e6f6af02/n1/research/stage41_domain_20261125/verification_manifest.json) (open pull request #109; verification record) — Exact compact background-domain noninclusion: the fixed intrinsic small-plaquette domain is not covered by shrinking flat-link charts, even with arbitrary gauge transformations, all flat torons and both original displacement slots. The actual stationary-output graph is not identified with that background domain. Full intrinsic scalar control or a smaller domain with its complete complement and every source/force budget remains required. Zero completion credit.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block.md), sections Unintegrated pair transform and next-input bounds (assessed main; proof note) — One coarse Weyl pair remains in the normalized marginal. The exact ternary step bounds every scalar, linear and quadratic coefficient of its retained-field logarithm on the next input domain.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_review.md), sections Analytic review (assessed main; scope review) — Keep the original massless vacuum and pull back the frame through the same blocking kernel. The additional valence rows annihilate the fine kernel; the two retained coordinates alone cannot saturate it. Uniform estimates use a positive physical valence mass floor, an input physical spacing bounded below and the stated budget on the physical row norms.
+- [n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/retained_weyl_pair_block_scope_review.md), sections C15 (assessed main; scope review) — One coarse Weyl pair remains in the normalized marginal. The exact ternary step bounds every scalar, linear and quadratic coefficient of its retained-field logarithm on the next input domain. Remaining condition: Four unmodified rows may saturate a charged kernel. The full spin-color Grassmann algebra, local gauge-link dependence, running gauge couplings and all generated local interactions remain open.
 
 ### C16
 
@@ -5716,7 +5723,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | open | 0 | 0/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5732,27 +5739,34 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** uniform multiscale induction and normalization gate.
 
-**Adjoint overlap assessment.** No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.
+**Adjoint overlap assessment.** After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the same marked dictionary throughout conditional expectation, with at most three bare same-Weyl rows, positive physical valence masses and bounded physical row spacings. The analytic reviewer contributed the conditional-log argument; the separate signed scope reviewer independently checked the martingale and connected-drift estimates.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md), sections Conditional source tower and connected drift over blocking steps (assessed main; proof note) — After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md), sections Analytic review (assessed main; scope review) — Use the same marked dictionary throughout conditional expectation, with at most three bare same-Weyl rows, positive physical valence masses and bounded physical row spacings. The analytic reviewer contributed the conditional-log argument; the separate signed scope reviewer independently checked the martingale and connected-drift estimates.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md), sections C17 (assessed main; scope review) — After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound. Remaining condition: A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open.
 
-Remaining condition: No actual common one-step theorem is iterated with cutoff/depth-independent constants and summable physical-unit remainders.
+Remaining condition: A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Prove quantitative scale-tail and derivative-loss estimates for the full local effective interaction.
 
 **Supporting or partial evidence:**
 
 - [n1/physical_gluino_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/physical_gluino_block.md), sections 5 (assessed main; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md), sections Conditional source tower and connected drift over blocking steps (assessed main; proof note) — After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md), sections Analytic review (assessed main; scope review) — Use the same marked dictionary throughout conditional expectation, with at most three bare same-Weyl rows, positive physical valence masses and bounded physical row spacings. The analytic reviewer contributed the conditional-log argument; the separate signed scope reviewer independently checked the martingale and connected-drift estimates.
+- [n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ab34ad288be3f76198814a383de415471c896e3c/n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md), sections C17 (assessed main; scope review) — After all retained fermions are integrated, the normalized marked-source polynomial has one physical source radius through arbitrary finite gauge-blocking depth. The source increments are square summable in mean, and the expected norms of the conditional logarithmic drifts have a finite sum with a cutoff- and depth-independent bound. Remaining condition: A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open.
 
 ### C18
 
