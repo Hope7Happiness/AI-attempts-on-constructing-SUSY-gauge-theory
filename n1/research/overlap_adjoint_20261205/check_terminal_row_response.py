@@ -20,6 +20,51 @@ def carried_paths(position, side):
     return directions
 
 
+def check_omitted_spatial_bonds():
+    for side in (3, 9):
+        # A positive first-axis edge with two nonzero transverse ternary digits.
+        marks = {(i, j + 1, k + 1, t + 1)
+                 for i, j, k, t in product(range(0, side, 3), repeat=4)}
+        for endpoint in product(range(side), repeat=4):
+            site = [0] * 4
+            for axis in carried_paths(endpoint, side):
+                assert axis != 0 or tuple(site) not in marks
+                site[axis] += 1
+            assert tuple(site) == endpoint
+        assert all(0 < mark[3] < side - 1 for mark in marks)
+        assert all((*mark[:3], mark[3] + 1) not in marks for mark in marks)
+    print("Omitted spatial bonds and nonadjacent temporal midpoints passed at sides 3 and 9")
+
+
+def check_polar_derivative_and_filter():
+    from sympy import I, Rational, cancel, diff, limit, symbols
+
+    phase = symbols("phase", nonzero=True)
+    # Along one spatial momentum axis the free Wilson modulus is one.
+    for spin in (-1, 1):
+        spin_plus = Rational(1 + spin, 2)
+        spin_minus = 1 - spin_plus
+        polar = -(phase ** (-spin))
+        forward = -spin_minus + spin_plus / phase
+        adjoint = -spin_plus + spin_minus / phase
+        derivative = (forward + polar * adjoint) / 4
+        overlap = (1 + polar) / 2
+        assert cancel((1 - phase) * derivative + overlap) == 0
+        assert limit(derivative, phase, 1) == Rational(spin, 2)
+
+    overlap = (1 - phase) / 2
+    for degree in (1, 2, 5):
+        kernel = sum(phase**j for j in range(-degree, degree + 1)) / (2 * degree + 1)
+        expected = (phase**(-degree) - phase**(degree + 1)) / (2 * (2 * degree + 1))
+        assert cancel(overlap * kernel - expected) == 0
+        for spectral_filter in (kernel, kernel**2):
+            contact = cancel((1 - spectral_filter**2) / overlap)
+            assert cancel(overlap * contact + spectral_filter**2 - 1) == 0
+            assert limit(contact, phase, 1) == 0
+            assert diff(spectral_filter, phase).subs(phase, 1) == 0
+    print("Both free Ward multipliers and six Laurent source-contact identities passed")
+
+
 def check_carry_examples():
     for side in (3, 9, 27, 81):
         child = side // 3
@@ -271,6 +316,8 @@ def check_response(fixture):
 
 
 if __name__ == "__main__":
+    check_omitted_spatial_bonds()
+    check_polar_derivative_and_filter()
     check_carry_examples()
     quartet_identity()
     sector_mass_fixture()
