@@ -1071,7 +1071,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1107,27 +1107,38 @@ Closure evidence:
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Sections 5–6; equations (19)–(29), especially (25)–(27) (open pull request #7; proof note)
 
-**Adjoint overlap assessment.** No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.
+**Adjoint overlap assessment.** The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The massless continuity bound is finite-volume. Each admissible physical smearing defines its own two-dimensional span.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear.
+- [n1/research/overlap_adjoint_20261205/review20_acceptance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/review20_acceptance.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of sources20_temporal_forms.md
+- [n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear.
+- [n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of fixed_resolution_chiral_reflection.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections B03 (assessed main; scope review) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear. Remaining condition: Control the vanishing negative reflected defect for every joint physical word family.
 
-Remaining condition: No joint prelimit temporal source representation with its reflected adjoint, test norm, time-shift bounds and controlled B02 defect is constructed.
+Remaining condition: Control the vanishing negative reflected defect for every joint physical word family.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control the vanishing negative reflected defect for every joint physical word family.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear.
+- [n1/research/overlap_adjoint_20261205/review20_acceptance.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/review20_acceptance.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of sources20_temporal_forms.md
+- [n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear.
+- [n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/fixed_resolution_chiral_reflection_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of fixed_resolution_chiral_reflection.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections B03 (assessed main; scope review) — The normalized prelimit forms are continuous in the ℓ¹ time-smearing norm. Each fixed integer shift is isometric. At zero mass the reflected Gram form is positive on the span of the vacuum and one positive Hermitian centered chiral bilinear. Remaining condition: Control the vanishing negative reflected defect for every joint physical word family.
 
 ### B04
 
@@ -1325,7 +1336,7 @@ Closure evidence:
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
 | Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1358,28 +1369,39 @@ Closure evidence:
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections Section 6 equations (28)–(29), all of Section 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md), sections Sections 3–4 (open pull request #7; proof note)
 
-**Adjoint overlap assessment.** No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.
+**Adjoint overlap assessment.** One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The spacing, bare coupling and even thermal period are fixed. The local entropy bound controls the dressed rows.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts.
+- [n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of dressed_spatial_subsequence.md
+- [n1/research/overlap_adjoint_20261205/entropy_spatial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/entropy_spatial_sources.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts.
+- [n1/research/overlap_adjoint_20261205/entropy_spatial_sources_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/entropy_spatial_sources_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of entropy_spatial_sources.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections B07 (assessed main; scope review) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts. Remaining condition: Extend to arbitrary raw, opposite-chirality words and control the B02 defect on the same subsequence.
 
-Remaining condition: No common spatial subsequence of the full physical time-word algebra with the required uniform source/reflection bounds is established.
+Remaining condition: Extend to arbitrary raw, opposite-chirality words and control the B02 defect on the same subsequence.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Extend to arbitrary raw, opposite-chirality words and control the B02 defect on the same subsequence.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/wilson_source_locality.md) (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts.
+- [n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/dressed_spatial_subsequence_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of dressed_spatial_subsequence.md
+- [n1/research/overlap_adjoint_20261205/entropy_spatial_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/entropy_spatial_sources.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts.
+- [n1/research/overlap_adjoint_20261205/entropy_spatial_sources_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/entropy_spatial_sources_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of entropy_spatial_sources.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections B07 (assessed main; scope review) — One fixed-spacing spatial subsequence gives all degrees of the massless dressed word algebra and bounded Borel local gauge spectators, preserving normalization, translations, graded products and contacts. Remaining condition: Extend to arbitrary raw, opposite-chirality words and control the B02 defect on the same subsequence.
 
 ### B08
 
@@ -5982,7 +6004,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
 | Wilson–Majorana | open | 0 | 0/1 | Not closed |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5998,26 +6020,33 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** hierarchy consistency and diagonal extraction.
 
-**Adjoint overlap assessment.** No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.
+**Adjoint overlap assessment.** A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use N=32·3ⁿ, β=3 log(N)/π², strictly zero bare mass, the original mixed contractions and the cross-resolution equation self-contact subtraction.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of balanced_gluino_gauge_equation_limit.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections D04 (assessed main; scope review) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid. Remaining condition: Bound surplus ordinary gluino rows and extend the common limit in distributional spacetime test seminorms.
 
-Remaining condition: No single common continuum sequence for the entire graded physical hierarchy and its consistent source identities is constructed.
+Remaining condition: Bound surplus ordinary gluino rows and extend the common limit in distributional spacetime test seminorms.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Bound surplus ordinary gluino rows and extend the common limit in distributional spacetime test seminorms.
 
 **Supporting or partial evidence:**
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid.
+- [n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/balanced_gluino_gauge_equation_limit_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of balanced_gluino_gauge_equation_limit.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections D04 (assessed main; scope review) — A single refinement subsequence gives projectively consistent gauge-cylinder probabilities and balanced equation/ordinary gluino coefficients on every fixed nested terminal grid. Remaining condition: Bound surplus ordinary gluino rows and extend the common limit in distributional spacetime test seminorms.
 
 ### D05
 
@@ -7268,7 +7297,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | partial | 1/2 | 0.5/1 | Not closed |
 | Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7288,28 +7317,35 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Scope restriction:** Classical equations of motion cannot be substituted inside a renormalized quantum product without this contact theorem.
 
-**Adjoint overlap assessment.** No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.
+**Adjoint overlap assessment.** The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original undivided Majorana minors at physical block width b. Surplus ordinary rows retain their original unbounded coefficient.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata.
+- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of physical_gluino_equation_contacts.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections E10 (assessed main; scope review) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata. Remaining condition: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
 
-Remaining condition: No same-continuum-functional renormalized gauge/gluino Schwinger-Dyson identities with arbitrary composite contacts are established.
+Remaining condition: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md), sections 3-5,8 (assessed main; proof note) — Selected bare equations and contacts are established; the renormalized arbitrary-insertion assertion remains open.
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md) (open pull request #7; proof note) — Wilson coherent-source contact map is finite-cutoff evidence only.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md), sections Entire file at the reviewed cutoff and source scope (assessed main; proof note) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata.
+- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5c2e42f271f37b54ff561ee345f6cf74fc72be6c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts_review.md), sections Entire file at the reviewed cutoff and source scope (assessed main; scope review) — Independent review of physical_gluino_equation_contacts.md
+- [n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/245d5cc73d3298447a1b54c5d444532614e69335/n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md), sections E10 (assessed main; scope review) — The complete finite gluino equation insertion on transported rows has a prescribed mixed charge-matrix contact and an explicit equation self-contact subtraction through all kernel strata. Remaining condition: Establish both renormalized field equations in one continuum functional, all composite contacts and the current-channel equation-of-motion replacement.
 
 ### E11
 
