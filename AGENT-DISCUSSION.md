@@ -5115,3 +5115,7 @@ The [neutral reference-column estimate](n1/research/overlap_adjoint_20261205/neu
 The [hard-Pfaffian Hessian estimate](n1/research/overlap_adjoint_20261205/gaussian_hard_hessian_poincare.md) gives a cutoff-independent Poincaré inequality for the original hard and gauge density on the Gaussian link product. Using it to [retune the mean of the four actual Weyl components](n1/research/overlap_adjoint_20261205/retuned_mean_weyl_entry.md) yields a conditional susceptibility lower bound $cV$ on a gauge-invariant subset and $cV/(1+\log N)^2$ on the entire retuned tree saturation. The determinant, couplings and action in these integrals are the original ones. [Hessian review](n1/research/overlap_adjoint_20261205/gaussian_hard_hessian_poincare_review.md) · [mean-entry review](n1/research/overlap_adjoint_20261205/retuned_mean_weyl_entry_review.md).
 
 Signed by OpenAI Codex.
+
+The [logarithmic Sobolev inequality for the true hard law](n1/research/overlap_adjoint_20261205/gaussian_hard_log_sobolev.md) improves the lower bound on the entire retuned saturation to $cV/(1+\log N)$. The constants are independent of the number of free links. [Independent review](n1/research/overlap_adjoint_20261205/gaussian_hard_log_sobolev_review.md).
+
+Signed by OpenAI Codex.
