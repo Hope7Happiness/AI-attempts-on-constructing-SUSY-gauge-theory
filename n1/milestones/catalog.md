@@ -5964,7 +5964,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | open | 0 | 0/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5980,27 +5980,34 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** major nonperturbative theorem.
 
-**Adjoint overlap assessment.** No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.
+**Adjoint overlap assessment.** On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The equation-equation contact is subtracted in the stated scheme. The mixed contact is retained. Each paired site has cell volume a^4, and each pairing is bounded by its diagonal test L1 norm times the charge-matrix norm to the pairing degree and the gauge-cylinder suprema.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Physical spacetime contacts (assessed main; proof note) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — The equation-equation contact is subtracted in the stated scheme. The mixed contact is retained. Each paired site has cell volume a^4, and each pairing is bounded by its diagonal test L1 norm times the charge-matrix norm to the pairing degree and the gauge-cylinder suprema.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D03 (assessed main; scope review) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit. Remaining condition: The opposite-Weyl, higher ordinary-surplus and general composite insertions require uniform spacetime bounds and compatible coincident extensions.
 
-Remaining condition: No continuum distributional seminorm bounds and compatible coincident extensions of the generating hierarchy are constructed.
+Remaining condition: The opposite-Weyl, higher ordinary-surplus and general composite insertions require uniform spacetime bounds and compatible coincident extensions.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Establish uniform spacetime seminorm bounds and contact subtractions for the remaining physical insertions.
 
 **Supporting or partial evidence:**
 
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Physical spacetime contacts (assessed main; proof note) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — The equation-equation contact is subtracted in the stated scheme. The mixed contact is retained. Each paired site has cell volume a^4, and each pairing is bounded by its diagonal test L1 norm times the charge-matrix norm to the pairing degree and the gauge-cylinder suprema.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D03 (assessed main; scope review) — On arbitrary compactly supported smooth joint position tests, balanced equation and ordinary gluino rows admit order-zero distributions with explicit mixed charge contacts on the pairing diagonals. Two excess ordinary rows of one Weyl chirality vanish in the limit. Remaining condition: The opposite-Weyl, higher ordinary-surplus and general composite insertions require uniform spacetime bounds and compatible coincident extensions.
 
 ### D04
 
@@ -6141,7 +6148,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | partial | 1/2 | 0.5/1 | Not closed |
 | Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6157,22 +6164,26 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** major nonperturbative theorem.
 
-**Adjoint overlap assessment.** No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.
+**Adjoint overlap assessment.** The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D06 (assessed main; scope review) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation. Remaining condition: General rotations of the fixed-axis polygons, Spin(4) covariance of the full fluctuating source hierarchy, and anisotropy counterterms and source mixing remain uncontrolled.
 
-Remaining condition: No full Euclidean four-space hierarchy with continuous translation and Spin(4) covariance is constructed.
+Remaining condition: General rotations of the fixed-axis polygons, Spin(4) covariance of the full fluctuating source hierarchy, and anisotropy counterterms and source mixing remain uncontrolled.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control rotated physical readings and anisotropy and source mixing for the full hierarchy.
 
 **Supporting or partial evidence:**
 
@@ -6180,6 +6191,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/supercurrent_channels.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/supercurrent_channels.md) (assessed main; proof note)
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Approximate each real translation by fine-lattice translations preserving the finite law. The smeared error is bounded by the cylinder supremum times the L1 difference of translated tests. The same shift preserves each mixed pairing diagonal and its constant charge coefficient.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D06 (assessed main; scope review) — The joint four-space law of the translated gauge cylinders and balanced equation contacts is invariant under every common continuous spacetime translation. Remaining condition: General rotations of the fixed-axis polygons, Spin(4) covariance of the full fluctuating source hierarchy, and anisotropy counterterms and source mixing remain uncontrolled.
 
 ### D07
 
@@ -6190,7 +6204,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6205,27 +6219,34 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** passage of positivity through a distributional limit.
 
-**Adjoint overlap assessment.** No same-hierarchy full graded continuum reflection positivity is established through the declared limits.
+**Adjoint overlap assessment.** On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Exact transfer of the reflected average and strictly positive-time smooth probes (assessed main; proof note) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md), sections D07 (assessed main; scope review) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property. Remaining condition: Arbitrary positive-time histories, independent time profiles, odd gluino reflection and the full zero-mode-saturated and contact contributions remain open.
 
-Remaining condition: No same-hierarchy full graded continuum reflection positivity is established through the declared limits.
+Remaining condition: Arbitrary positive-time histories, independent time profiles, odd gluino reflection and the full zero-mode-saturated and contact contributions remain open.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Establish reflected lower bounds for arbitrary physical histories and the full graded source form.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Exact transfer of the reflected average and strictly positive-time smooth probes (assessed main; proof note) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless thermal gauge marginal, bounded spatial words and exact time translation and reflection. In the specified profile the two finite reflected spectral errors vanish as the spacing decreases and the physical time period diverges. Smooth approximation preserves the null space and positivity on its finite-dimensional complement.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md), sections D07 (assessed main; scope review) — On the joint four-space hierarchy, the reflected Gram matrix is positive semidefinite for each finite dictionary of spatial Wilson words with a common positive-time smearing. Each such dictionary admits a smooth compact positive-time profile with this property. Remaining condition: Arbitrary positive-time histories, independent time profiles, odd gluino reflection and the full zero-mode-saturated and contact contributions remain open.
 
 ### D08
 
@@ -6330,7 +6351,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6346,27 +6367,34 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** major nonperturbative theorem.
 
-**Adjoint overlap assessment.** No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.
+**Adjoint overlap assessment.** One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D10 (assessed main; scope review) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests. Remaining condition: The full generating hierarchy, including four charged ordinary rows and higher surplus insertions, and a fixed interacting physical-scale condition remain open. Uniqueness and nondegeneracy of the gauge law have not been proved.
 
-Remaining condition: No common controlled physical-volume/joint limit with volume-uniform distributional source bounds is established.
+Remaining condition: The full generating hierarchy, including four charged ordinary rows and higher surplus insertions, and a fixed interacting physical-scale condition remain open. Uniqueness and nondegeneracy of the gauge law have not been proved.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control the remaining ordinary-source sectors on this trajectory and certify a physical interaction scale.
 
 **Supporting or partial evidence:**
 
 - [n1/research/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md), sections 2, 3, 4, 5, 6, 7 (open pull request #7; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Translated physical gauge tests and physical spacetime contacts (assessed main; proof note) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_review.md), sections Independent analytic review (assessed main; scope review) — Use the original massless, zero-center thermal SU(2) law with periodic gauge links and an antiperiodic gluino, spacing 1/(32*3^n), physical side 3^n and beta=3 log(1/a)/pi^2. Fixed supports eventually avoid the seam. Undivided contractions include every fine kernel stratum for the stated insertions. Prescribed coincident gauge products have their own cylinder readings.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md), sections D10 (assessed main; scope review) — One joint vanishing-spacing and expanding-volume subsequence yields all translated axis-aligned gauge-cylinder moments and balanced equation contacts on compact four-space tests. Remaining condition: The full generating hierarchy, including four charged ordinary rows and higher surplus insertions, and a fixed interacting physical-scale condition remain open. Uniqueness and nondegeneracy of the gauge law have not been proved.
 
 ### D11
 
@@ -6377,7 +6405,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | open | 0 | 0/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6393,27 +6421,34 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Difficulty:** major nonperturbative theorem.
 
-**Adjoint overlap assessment.** No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.
+**Adjoint overlap assessment.** At zero theta the compact exact center-background change preserves the complete vacuum integral and adjoint sources. Fundamental SU(2) transports survive the joint limit, and a closed polygon disjoint from the center surface acquires its mod-two linking sign.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- The background is the coboundary of the bond intersections with a specified compact dual three-chain. Multiplying links by these central signs preserves Haar and the entire twisted weight on every kernel stratum. The translated-loop collision sets are Lebesgue-null also in the independent gauge positions of each mixed pairing diagonal.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md), sections Open paths at fixed grid vertices and compact background on the actual gauge measure (assessed main; proof note) — At zero theta the compact exact center-background change preserves the complete vacuum integral and adjoint sources. Fundamental SU(2) transports survive the joint limit, and a closed polygon disjoint from the center surface acquires its mod-two linking sign.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces_review.md), sections Independent analytic review (assessed main; scope review) — The background is the coboundary of the bond intersections with a specified compact dual three-chain. Multiplying links by these central signs preserves Haar and the entire twisted weight on every kernel stratum. The translated-loop collision sets are Lebesgue-null also in the independent gauge positions of each mixed pairing diagonal.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces_scope_review.md), sections D11 (assessed main; scope review) — At zero theta the compact exact center-background change preserves the complete vacuum integral and adjoint sources. Fundamental SU(2) transports survive the joint limit, and a closed polygon disjoint from the center surface acquires its mod-two linking sign. Remaining condition: Nonexact thermal flux, physical renormalization conditions, a renormalized interaction witness and reflection-positive reconstruction of the full source family remain open.
 
-Remaining condition: No constructed full-space limit is proved to preserve the interaction witness, normalization, renormalization conditions and complete target-theory data.
+Remaining condition: Nonexact thermal flux, physical renormalization conditions, a renormalized interaction witness and reflection-positive reconstruction of the full source family remain open.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control nonexact sectors and match the physical renormalization and reconstruction data on this trajectory.
 
 **Supporting or partial evidence:**
 
 - [n1/center_axial_response.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2/n1/center_axial_response.md) (assessed main; proof note)
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md), sections Open paths at fixed grid vertices and compact background on the actual gauge measure (assessed main; proof note) — At zero theta the compact exact center-background change preserves the complete vacuum integral and adjoint sources. Fundamental SU(2) transports survive the joint limit, and a closed polygon disjoint from the center surface acquires its mod-two linking sign.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces_review.md), sections Independent analytic review (assessed main; scope review) — The background is the coboundary of the bond intersections with a specified compact dual three-chain. Multiplying links by these central signs preserves Haar and the entire twisted weight on every kernel stratum. The translated-loop collision sets are Lebesgue-null also in the independent gauge positions of each mixed pairing diagonal.
+- [n1/research/overlap_adjoint_20261205/four_space_center_surfaces_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9e2c304a0486e29dbb836d120b43c9756568f90c/n1/research/overlap_adjoint_20261205/four_space_center_surfaces_scope_review.md), sections D11 (assessed main; scope review) — At zero theta the compact exact center-background change preserves the complete vacuum integral and adjoint sources. Fundamental SU(2) transports survive the joint limit, and a closed polygon disjoint from the center surface acquires its mod-two linking sign. Remaining condition: Nonexact thermal flux, physical renormalization conditions, a renormalized interaction witness and reflection-positive reconstruction of the full source family remain open.
 
 ### D12
 

@@ -8,18 +8,18 @@
     "native_original": 39.8,
     "native_corners": 37.8,
     "wilson_majorana": 47.08,
-    "adjoint_overlap": 42.8
+    "adjoint_overlap": 46.8
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
     "wilson_majorana": 6.6,
-    "adjoint_overlap": 28.8
+    "adjoint_overlap": 32.8
   },
   "headline_score": 47.08,
   "main_only_headline_score": 34.8,
-  "cross_route_coverage": 52.9,
-  "main_only_cross_route_coverage": 42.9,
+  "cross_route_coverage": 54.9,
+  "main_only_cross_route_coverage": 44.9,
   "categories": [
     {
       "id": "A",
@@ -69,7 +69,7 @@
         "native_original": 3.5,
         "native_corners": 1.5,
         "wilson_majorana": 4,
-        "adjoint_overlap": 1.5
+        "adjoint_overlap": 5.5
       },
       "atomic_gate_count": 12
     },
@@ -122,8 +122,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 32,
-      "open": 33,
-      "partial": 10
+      "open": 28,
+      "partial": 15
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -151,8 +151,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 34,
-      "partial": 9
+      "open": 29,
+      "partial": 14
     }
   },
   "route_scores_rational": {
@@ -169,7 +169,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 214,
+      "numerator": 234,
       "denominator": 5
     }
   },
@@ -187,7 +187,7 @@
       "denominator": 5
     },
     "adjoint_overlap": {
-      "numerator": 144,
+      "numerator": 164,
       "denominator": 5
     }
   },
@@ -210,7 +210,7 @@
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 6
+      "graded_incomplete_credit": 10
     }
   },
   "grade_counts": {
@@ -238,9 +238,9 @@
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 9,
+      "1/2": 14,
       "1/4": 0,
-      "0": 34
+      "0": 29
     }
   },
   "explicit_grade_count": 0,
@@ -1823,6 +1823,18 @@
     },
     {
       "route": "adjoint_overlap",
+      "atom": "D03",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
       "atom": "D04",
       "weight": 1,
       "previous_status": "open",
@@ -1832,6 +1844,54 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "245d5cc73d3298447a1b54c5d444532614e69335:n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D06",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D07",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D10",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D11",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_center_surfaces_scope_review.md"
     },
     {
       "route": "adjoint_overlap",
