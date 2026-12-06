@@ -8,13 +8,13 @@
     "native_original": 39.8,
     "native_corners": 37.8,
     "wilson_majorana": 47.08,
-    "adjoint_overlap": 40.8
+    "adjoint_overlap": 42.8
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
     "wilson_majorana": 6.6,
-    "adjoint_overlap": 26.8
+    "adjoint_overlap": 28.8
   },
   "headline_score": 47.08,
   "main_only_headline_score": 34.8,
@@ -69,7 +69,7 @@
         "native_original": 3.5,
         "native_corners": 1.5,
         "wilson_majorana": 4,
-        "adjoint_overlap": 0.5
+        "adjoint_overlap": 1.5
       },
       "atomic_gate_count": 12
     },
@@ -82,7 +82,7 @@
         "native_original": 10.5,
         "native_corners": 11,
         "wilson_majorana": 7.5,
-        "adjoint_overlap": 6.5
+        "adjoint_overlap": 7.5
       },
       "atomic_gate_count": 16
     },
@@ -122,8 +122,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 32,
-      "open": 35,
-      "partial": 8
+      "open": 33,
+      "partial": 10
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -151,8 +151,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 36,
-      "partial": 7
+      "open": 34,
+      "partial": 9
     }
   },
   "route_scores_rational": {
@@ -169,7 +169,7 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 204,
+      "numerator": 214,
       "denominator": 5
     }
   },
@@ -187,7 +187,7 @@
       "denominator": 5
     },
     "adjoint_overlap": {
-      "numerator": 134,
+      "numerator": 144,
       "denominator": 5
     }
   },
@@ -210,7 +210,7 @@
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 4
+      "graded_incomplete_credit": 6
     }
   },
   "grade_counts": {
@@ -238,9 +238,9 @@
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 7,
+      "1/2": 9,
       "1/4": 0,
-      "0": 36
+      "0": 34
     }
   },
   "explicit_grade_count": 0,
@@ -1811,6 +1811,18 @@
     },
     {
       "route": "adjoint_overlap",
+      "atom": "D01",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "5f17e3dc2178d484df3300248314b1abc383ce5e:n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
       "atom": "D04",
       "weight": 1,
       "previous_status": "open",
@@ -1820,6 +1832,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "245d5cc73d3298447a1b54c5d444532614e69335:n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E07",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "5f17e3dc2178d484df3300248314b1abc383ce5e:n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md"
     },
     {
       "route": "adjoint_overlap",

@@ -335,7 +335,8 @@ class GradedScoring(unittest.TestCase):
         if not changes:
             self.assertEqual(data, initial)
             return
-        expected = {'B03', 'B07', 'D04', 'E10'}
+        earlier = {'B03', 'B07', 'D04', 'E10'}
+        expected = earlier | {'D01', 'E07'}
         refs = sources(data)
         previous, actual = {}, {}
         for ledger, records in ((initial, previous), (data, actual)):
@@ -347,17 +348,24 @@ class GradedScoring(unittest.TestCase):
                          {('adjoint_overlap', atom) for atom in expected})
         self.assertEqual(len(changes), len(expected))
         self.assertEqual({entry['atom'] for entry in changes}, expected)
+        earlier_records = {m['id']: m['routes']['adjoint_overlap'] for m in data['milestones'] if m['id'] in earlier}
+        self.assertEqual(manager.git_blob((manager.exact_json(earlier_records) + '\n').encode()),
+                         '0a821cec66e9d3adcef8e11136f79d48efe632e1')
         for entry in changes:
+            expected_weight = 1 if entry['atom'] in earlier else 2
+            review_blob = ('61224c51789f3ab58ba9a34f380f5759db404b58' if entry['atom'] in earlier
+                           else '3ed30c886f804869332b8f37d924e77ac31d99ec')
             self.assertEqual((entry['route'], entry['weight'], entry['previous_status'], entry['status'],
                               entry['previous_grade'], entry['grade']),
-                             ('adjoint_overlap', 1, 'open', 'partial', 0, Fraction(1, 2)))
-            self.assertEqual(refs[entry['scope_review']]['blob_sha'], '61224c51789f3ab58ba9a34f380f5759db404b58')
-        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(204, 5)})
+                             ('adjoint_overlap', expected_weight, 'open', 'partial', 0, Fraction(1, 2)))
+            self.assertEqual(refs[entry['scope_review']]['blob_sha'], review_blob)
+        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(214, 5)})
+        self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] | {'adjoint_overlap': Fraction(144, 5)})
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
         self.assertEqual(result['headline_score'], Fraction(1177, 25))
         self.assertEqual(result['scoring_revision'], before['scoring_revision'])
         self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
-        for gate in ('B03', 'E10'):
+        for gate in ('B03', 'E10', 'D01', 'E07'):
             bad = copy.deepcopy(data)
             state = next(m for m in bad['milestones'] if m['id'] == gate)['routes']['adjoint_overlap']
             state.pop('partial_status_review')

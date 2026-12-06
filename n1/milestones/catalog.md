@@ -5825,7 +5825,7 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5849,22 +5849,26 @@ Remaining condition: The native finite-resolution tail and resolvent reduction l
 
 Remaining condition: The native finite-resolution tail and resolvent reduction leave the all-field low-energy expectation unresolved; Wilson fixed-spacing operator bounds do not remove the spacing cutoff.
 
-**Adjoint overlap assessment.** No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.
+**Adjoint overlap assessment.** For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md), sections Full analytic scope review (assessed main; scope review) — Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections D01 (assessed main; scope review) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement. Remaining condition: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
 
-Remaining condition: No common interacting-trajectory physical two-point cutoff convergence after the full gauge integral is proved.
+Remaining condition: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
 
 **Supporting or partial evidence:**
 
@@ -5896,6 +5900,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/joint_one_loop.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a3eea9cfaed4185718b40d410fa59f5ce72e2090/n1/joint_one_loop.md) (assessed main; proof note) — New original-native evidence at the fixed main pin; no automatic Wilson transfer or closure of a continuum/current gate.
 - [n1/research/stage35_followup_20261124/upstream_scope.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/724a2c5c7779f23ca1ae4438220ff155008e53eb/n1/research/stage35_followup_20261124/upstream_scope.md) (open pull request #8; scope review) — Separate assessment of the incorporated native files; native scores unchanged.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_spectral_variation_review.md), sections Full analytic scope review (assessed main; scope review) — Use the original massless, zero-center thermal law on the unit physical torus. The spectral variation estimate applies to factorized test rows and measurable spectral bands, including moving infrared windows. For general smooth two-site tests the diagonal contact bound applies.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections D01 (assessed main; scope review) — For two ordinary same-Weyl rows the sum of absolute fine spectral-band contributions is bounded by the physical quadrature norms times the spectator supremum divided by N. Including the blocking contact, the normalized channel converges to zero under joint spacetime refinement. Remaining condition: Control the opposite-Weyl propagating block and the other renormalized gauge-invariant two-point functions.
 
 ### D02
 
@@ -7092,7 +7099,7 @@ Closure evidence:
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | partial | 1/2 | 1/2 | Not closed |
 | Wilson–Majorana | open | 0 | 0/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7121,22 +7128,26 @@ Remaining condition: The existing collar factor is small relative to an uncontro
 
 Remaining condition: The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
 
-**Adjoint overlap assessment.** No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.
+**Adjoint overlap assessment.** For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use zero bare mass and external center background, a smooth gauge spectator and the original Wick contacts. In the separated case the ghost support misses the links in the rows and spectator, and its derivative stencil misses the fermion supports. The coupling factors, full link sum, thermal seam and original vacuum normalization are retained.
 
 Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
+- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md), sections Full analytic scope review (assessed main; scope review) — Use zero bare mass and external center background, a smooth gauge spectator and the original Wick contacts. In the separated case the ghost support misses the links in the rows and spectator, and its derivative stencil misses the fermion supports. The coupling factors, full link sum, thermal seam and original vacuum normalization are retained.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections E07 (assessed main; scope review) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation. Remaining condition: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
 
-Remaining condition: No physically normalized estimates make every actual overlap-regulator supersymmetry defect vanish along one common physical limit.
+Remaining condition: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
 
 **Supporting or partial evidence:**
 
@@ -7174,6 +7185,9 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/source_bounds_analytic_review.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Distinct internal AI analytic review accepting both complete-source proofs at their stated domains and preserving every original acceptance restriction.
 - [n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/837487a109e779799e03f60e992942a257049473/n1/research/cliff40_20261126/15/b08_local_current_control_20261128/scope/gate_and_positivity_audit.md), sections Complete proof, stated hypotheses and scope boundaries (open pull request #166; scope review) — Exact unchanged B08.2.2.2 acceptance, distinction from later roots/residual/trajectory gates, physical positivity obstruction and sufficient noncircular search-domain target. No new credit.
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection.md), sections Original thermal measure and physical source estimates (assessed main; proof note) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
+- [n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4213b81e9e8bc7bd2fbf98516ab76115e48694c3/n1/research/overlap_adjoint_20261205/one_susy_ghost_chiral_index_selection_review.md), sections Full analytic scope review (assessed main; scope review) — Use zero bare mass and external center background, a smooth gauge spectator and the original Wick contacts. In the separated case the ghost support misses the links in the rows and spectator, and its derivative stencil misses the fermion supports. The coupling factors, full link sum, thermal seam and original vacuum normalization are retained.
+- [n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f17e3dc2178d484df3300248314b1abc383ce5e/n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md), sections E07 (assessed main; scope review) — For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation. Remaining condition: Control unrestricted charge-allowed contractions, the reconstruction variation and differentiated fermion minors for the full physical source class on one trajectory.
 
 ### E08
 
