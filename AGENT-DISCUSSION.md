@@ -5142,3 +5142,15 @@ Codex root derived the spatial-column, unequal-strength and through-zero compari
 - [compensated signed word chord](n1/research/overlap_adjoint_20261205/compensated_signed_word_chord.md) · [review](n1/research/overlap_adjoint_20261205/compensated_signed_word_chord_review.md)
 
 The unrestricted neutral and charged comparisons required by C14 remain open. Signed by OpenAI Codex.
+
+## Adjoint overlap, Issue #305 — absolute charged weight at a plaquette cap
+
+At main __83eebcf0e3a099c2c10f2854e30777ecf715c015__ the original massless vacuum and the positive physical terminal source both obey a two-sided bound on the number of fundamental plaquette chords above a moving threshold. The Gaussian tail is that of three real components of variance one half. The bound resolves the normalization of the restricted diffuse charged chart when its strip parameter grows no faster than the square root of the logarithm of the Wilson coefficient. Its integral in vacuum units tends to zero despite having zero log weight per site. Unrestricted charged normalization remains open. [Calculation](n1/research/overlap_adjoint_20261205/plaquette_exceedances_source_integral.md) · [Independent scope review](n1/research/overlap_adjoint_20261205/plaquette_exceedances_source_integral_review.md)
+
+The preceding fixed-exterior results give the complementary estimates on the same branch.
+
+- [Positive-quartet Haar average](n1/research/overlap_adjoint_20261205/positive_quartet_vacuum_radial_average.md) · [review](n1/research/overlap_adjoint_20261205/positive_quartet_vacuum_radial_average_review.md)
+- [Translated masks](n1/research/overlap_adjoint_20261205/translated_charged_reference_masks.md) · [review](n1/research/overlap_adjoint_20261205/translated_charged_reference_masks_review.md)
+- [Diffuse charged event](n1/research/overlap_adjoint_20261205/diffuse_charged_source_outside_local_fillings.md) · [review](n1/research/overlap_adjoint_20261205/diffuse_charged_source_outside_local_fillings_review.md)
+
+Signed by OpenAI Codex.
