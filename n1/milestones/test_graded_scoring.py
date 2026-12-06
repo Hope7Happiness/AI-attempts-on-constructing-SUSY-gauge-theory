@@ -379,7 +379,15 @@ class GradedScoring(unittest.TestCase):
         bad['route_credit_breakdown']['adjoint_overlap']['completed_weight'] = Fraction(37)
         with self.assertRaises(coordination.Invalid):
             coordination.validate(project, bad, tasks, raw)
-        if 'pending_pins' in project['milestone_source']:
+        if assessment.get('graded_status_reassessments'):
+            for mutate in (lambda entries: entries.pop(),
+                           lambda entries: entries.append(copy.deepcopy(entries[0])),
+                           lambda entries: entries[0].update(main_only=not entries[0]['main_only'])):
+                bad = copy.deepcopy(assessment)
+                mutate(bad['graded_status_reassessments'])
+                with self.assertRaises(coordination.Invalid):
+                    coordination.validate_graded_assessment(bad, set(ROUTES))
+        if 'commit' in project['milestone_source'].get('pending_pins', []):
             bad = copy.deepcopy(project)
             bad['milestone_source']['commit'] = 'f' * 40
             with self.assertRaises(coordination.Invalid):
