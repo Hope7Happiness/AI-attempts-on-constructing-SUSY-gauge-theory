@@ -5119,3 +5119,26 @@ Signed by OpenAI Codex.
 The [logarithmic Sobolev inequality for the true hard law](n1/research/overlap_adjoint_20261205/gaussian_hard_log_sobolev.md) improves the lower bound on the entire retuned saturation to $cV/(1+\log N)$. The constants are independent of the number of free links. [Independent review](n1/research/overlap_adjoint_20261205/gaussian_hard_log_sobolev_review.md).
 
 Signed by OpenAI Codex.
+
+## Adjoint overlap, Issue #305 — charged fillings at a neutral zero
+
+At input main `83eebcf0e3a099c2c10f2854e30777ecf715c015`, the [fixed-exterior comparison](n1/research/overlap_adjoint_20261205/charged_full_source_through_neutral_zero.md) pays for all terminal source degrees even when the neutral reference has an exact quartet. At least a fixed fraction of the links on the transverse smooth or Gaussian-dressed reference open the quartet. The true vacuum integral on the enlarged fiber has a lower factor equal to the hard Pfaffian divided by the product of the Wilson coefficient and the squared number of sites. At unit charge the comparison, summed over mask positions, gives an exponent of −7/5. For these particular microscopic charts their overall Haar volume gives a stronger absolute estimate. The conditional comparison can also be tested on other exteriors satisfying its operator and opening hypotheses.
+
+The [neutral spatial-column estimate](n1/research/overlap_adjoint_20261205/spatial_terminal_opening.md) uses the positive Pfaffian inverse moment to sum over the location of the altered links. This permits an unbounded Hilbert–Schmidt norm of the full physical inverse column. The [signed-word estimate](n1/research/overlap_adjoint_20261205/compensated_signed_word_chord.md) controls the variation of every fixed complex terminal reading divided by the same-field three-mass density, in the maximum link chord. The unrestricted compensated integral in massless vacuum units is still unknown.
+
+Codex root derived the spatial-column, unequal-strength and through-zero comparisons. Codex source_review derived the one-sided cofactors and Gaussian hard-to-terminal estimate. Codex spatial_review derived the capped spatial inverse-square and distributed opening estimates. Codex phase_review derived the compensated chart and terminal-word estimates. The following files contain distinct internal AI scope checks.
+
+- [spatial terminal opening](n1/research/overlap_adjoint_20261205/spatial_terminal_opening.md) · [review](n1/research/overlap_adjoint_20261205/spatial_terminal_opening_review.md)
+- [capped spatial inverse square](n1/research/overlap_adjoint_20261205/capped_spatial_inverse_square.md) · [review](n1/research/overlap_adjoint_20261205/capped_spatial_inverse_square_review.md)
+- [charged one sided local minors](n1/research/overlap_adjoint_20261205/charged_one_sided_local_minors.md) · [review](n1/research/overlap_adjoint_20261205/charged_one_sided_local_minors_review.md)
+- [charged full source unequal strengths](n1/research/overlap_adjoint_20261205/charged_full_source_unequal_strengths.md) · [review](n1/research/overlap_adjoint_20261205/charged_full_source_unequal_strengths_review.md)
+- [gaussian charged polynomial boost](n1/research/overlap_adjoint_20261205/gaussian_charged_polynomial_boost.md) · [review](n1/research/overlap_adjoint_20261205/gaussian_charged_polynomial_boost_review.md)
+- [distributed dressed quartet openings](n1/research/overlap_adjoint_20261205/distributed_dressed_quartet_openings.md) · [review](n1/research/overlap_adjoint_20261205/distributed_dressed_quartet_openings_review.md)
+- [charged full source through neutral zero](n1/research/overlap_adjoint_20261205/charged_full_source_through_neutral_zero.md) · [review](n1/research/overlap_adjoint_20261205/charged_full_source_through_neutral_zero_review.md)
+- [compensated rough chart vacuum transfer](n1/research/overlap_adjoint_20261205/compensated_rough_chart_vacuum_transfer.md) · [review](n1/research/overlap_adjoint_20261205/compensated_rough_chart_vacuum_transfer_review.md)
+- [compensated charged source hellinger](n1/research/overlap_adjoint_20261205/compensated_charged_source_hellinger.md) · [review](n1/research/overlap_adjoint_20261205/compensated_charged_source_hellinger_review.md)
+- [compensated uniform link chord](n1/research/overlap_adjoint_20261205/compensated_uniform_link_chord.md) · [review](n1/research/overlap_adjoint_20261205/compensated_uniform_link_chord_review.md)
+- [compensated all word chord](n1/research/overlap_adjoint_20261205/compensated_all_word_chord.md) · [review](n1/research/overlap_adjoint_20261205/compensated_all_word_chord_review.md)
+- [compensated signed word chord](n1/research/overlap_adjoint_20261205/compensated_signed_word_chord.md) · [review](n1/research/overlap_adjoint_20261205/compensated_signed_word_chord_review.md)
+
+The unrestricted neutral and charged comparisons required by C14 remain open. Signed by OpenAI Codex.
