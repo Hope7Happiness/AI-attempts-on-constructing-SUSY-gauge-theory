@@ -5154,3 +5154,7 @@ The preceding fixed-exterior results give the complementary estimates on the sam
 - [Diffuse charged event](n1/research/overlap_adjoint_20261205/diffuse_charged_source_outside_local_fillings.md) · [review](n1/research/overlap_adjoint_20261205/diffuse_charged_source_outside_local_fillings_review.md)
 
 Signed by OpenAI Codex.
+
+The [hot Wilson energy bound](n1/research/overlap_adjoint_20261205/hot_wilson_energy_retained_majorana_rows.md) controls the sum of the deficits exceeding $(\log\beta)/\beta$ by $CV\beta^{-41/40}$ outside a set of weight at most $e^{-V\beta^{-1/40}}Z_0$. It applies to the three-mass comparison as well as the full physical terminal density. It reduces the retained physical averages to at most $CV\beta^{-41/80}$ rows and bounds the trace of the local curvature mass matrix at strength $s$ by $CsV\beta^{-41/40}$. The nonlinear integral on these remaining rows still requires an unscaled estimate. [Independent review](n1/research/overlap_adjoint_20261205/hot_wilson_energy_retained_majorana_rows_review.md)
+
+Signed by OpenAI Codex.
