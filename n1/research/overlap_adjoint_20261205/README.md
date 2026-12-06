@@ -332,3 +332,51 @@ A uniform bound on the original physical source ratio is still required.
 The [physical chiral mass theorem](physical_chiral_mass.md) replaces the complete top word by a positive fine mass of at most the physical terminal rank, with two-sided relative error. It gives the exact original terminal pairing on every fine zero mode. Restricting that mass to the low singular band of the cell residual costs a factor independent of the cutoff. [Chiral mass review](physical_chiral_mass_review.md) · [positive mass and threshold review](physical_row_mass_review.md).
 
 The [smooth filter](smooth_physical_mass_locality.md) controls the endpoints and exterior-field dependence of the physical rows. The [equations-of-motion representation](physical_eom_row.md) gives smooth finite-range coefficients for the original fine Dirac operators on a shrinking physical collar. Its relative mass comparison is uniform through exact kernels. [Weighted locality review](smooth_physical_mass_locality_review.md) · [equations-of-motion review](physical_eom_row_review.md).
+
+
+## 7 December 2026: complete source amputation on the actual Ward family
+
+[full_source_legendre_axial_dec07.md](full_source_legendre_axial_dec07.md)
+constructs the complete fermionic Legendre transform after the original full
+gauge integral, retaining the scalar body and all higher source coefficients.
+The actual terminal two-source matrix has Hermitian part
+`(1+b^{-1})/2` times the identity. Its inverse therefore obeys
+`||G_b^{-1}|| <= 2b/(b+1) <= 2` at every ternary depth, with all field
+coordinates retained. The full nonlinear order-four axial identity controls
+the transformation of every induced Legendre interaction. The complete
+amputated mass derivative retains the original insertion and vacuum
+subtraction.
+
+The theorem applies to the already constructed Ward-critical massless family
+and has quadratic physical amputation bound `2/ell` at terminal spacing at
+least `ell>0`. It supplies a missing inversion step explicitly left open by
+[axial_block_contacts.md](axial_block_contacts.md). It is distinct from the
+microscopic mass-insertion and density-logarithm calculation in open PR #340,
+which remains independently attributed. Locality, a physical low-momentum
+expansion, all higher-interaction bounds and identification of the local
+soft-mass coefficient remain open. The pure-contact counterexample in the
+proof prevents mistaking the axial circle for a massless pole theorem.
+
+The [independent analytic review](full_source_legendre_analytic_review_dec07.md)
+and the separately signed [B08.5 scope review](full_source_legendre_axial_dec07_scope_review.md) record the exact acceptance
+boundary. Only default partial credit is proposed; the research contribution
+does not change the ledger. The original body and complete source hierarchy
+can be recovered from the body together with the Legendre functional.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py
+```
+
+The [actual receipt](full_source_legendre_axial_dec07_checks.json) contains four
+complete rational-complex exterior fixtures at block widths 1 and 9, including
+a vacuum-zero charge-four summand and nonzero induced quartics. It checks both
+inverse compositions and all nonlinear axial identities. Matrix-uniform
+bounds and the actual-family application are proved analytically. Review is
+internal AI review, without external human or formal proof certification.
+
+The exchanged inverse-matrix argument also gives the
+[original Wilson full-field inverse bound](../november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md)
+`||G^{-1}|| <= m+8` at nonnegative bare mass, with its separately signed
+[review](../november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07_review.md).
+The Wilson sign is derived in that original measure. This companion carries
+no additional score and asserts no extension to negative critical mass.

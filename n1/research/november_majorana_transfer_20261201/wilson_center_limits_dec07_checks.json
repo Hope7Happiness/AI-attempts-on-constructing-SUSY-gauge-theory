@@ -1,0 +1,21 @@
+{
+  "cochains": {
+    "closed_flux_checks_after_bond_changes": 4096,
+    "elementary_bond_changes_per_representative": 64,
+    "scope": "The 64 elementary changes generate all bond cochains; the general statement is algebraic.",
+    "thermal_flux_representatives": 64
+  },
+  "complete_wilson_and_loops": {
+    "all_bond_adjoint_matrices_checked": 64,
+    "complete_thermal_wilson_matrix_unchanged": true,
+    "full_action_equalities_in_flux_backgrounds": 64,
+    "full_majorana_dimension": 192,
+    "fundamental_loop_identities": 12,
+    "plaquette_matrix_identities": 96,
+    "rational_noncommuting_fundamental_link_types": 4,
+    "spatial_sites_times_thermal_extent": 16,
+    "unsquared_majorana_matrix_unchanged": true
+  },
+  "passed": true,
+  "scope": "Exact finite lattice identities. No gauge integral, flux free energy, or continuum limit evaluated."
+}

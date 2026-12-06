@@ -104,3 +104,61 @@ The written proof establishes the regulator-uniform estimate; these finite check
 On the actual Ward-tuned Wilson–Majorana history, estimate the complete mass response after subtracting the derivative of the specified accumulated vacuum scalar. Prove its coarse-volume bound together with the full integrated Grassmann density norm, all transported physical source radii and the required reflection property. Section 5 of [critical_pressure_transfer.md](critical_pressure_transfer.md) gives the exact sufficient inequalities and resulting local-source cost. A bare fine-volume bound or an independently selected mass does not establish this estimate.
 
 Then carry the complete paired-source comparison on that same history into the common limit. The subsequent reconstruction, current contacts and four real supercharges must refer to that one witness. Issue270 remains the handoff for the missing physical supplier; accepting this bounded packet awards no construction credit.
+
+
+## 7 December 2026: physical equation contacts and global center data
+
+Under Li Botao's instruction to advance both regulator routes through exchanged
+methods, the complete overlap equation-source mechanism has been re-derived
+for the original negative-exponent Wilson–Majorana measure. The proof
+[wilson_equation_distributions_dec07.md](wilson_equation_distributions_dec07.md)
+gives explicit cutoff- and volume-independent physical test bounds for the
+balanced equation/ordinary-gluino subfamily, its local collision prescription,
+and one common vanishing-spacing, expanding-volume limiting hierarchy with
+bounded physical Wilson cylinders. The raw physical mixed delta coefficient
+is exactly `+C^{-1}`; its left odd-source coefficient has the opposite sign.
+The uncontrolled ordinary surplus remains in the full source polynomial.
+
+[wilson_center_limits_dec07.md](wilson_center_limits_dec07.md) preserves
+fundamental SU(2) transport, exact compact center-surface linking identities,
+and the original normalization through the same sequence. It also constructs
+positive finite-volume Wilson measures for all 64 center-flux labels and a
+common subsequence for their separately normalized laws. Their relative
+continuum weights and nontriviality are not inferred. Arbitrary gauge-dependent
+source coefficients transform by their actual pullback; only rows built from
+adjoint links are asserted to be center blind. Theta is fixed to zero.
+
+The separately attributed internal AI
+[equation analytic review](wilson_equation_distributions_dec07_review.md),
+[equation scope review](wilson_equation_distributions_dec07_scope_review.md),
+[center analytic review](wilson_center_limits_dec07_review.md), and
+[center scope review](wilson_center_limits_dec07_scope_review.md)
+pin the final proof blobs. They recommend default partial status for D03,
+D04 and D11 under unchanged map 1.7.0; none is completed. Scores are recorded
+only by the later, separate canonical assessment.
+
+Commands actually replayed by the authors, root and independent AI reviewer:
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_center_limits_dec07.py
+```
+
+The receipts retain 20 direct exterior-algebra fixtures, three complete
+24-coordinate Wilson fixtures including a singular saturated case, and
+4,096 center-cochain cases with a complete 192-coordinate thermal Wilson
+matrix. These checks evaluate finite exact algebra. The physical distribution
+bounds and joint limit are written analytic proofs, not numerical Haar
+integrals or formal proof-kernel certification. Full critical tuning, the
+unrestricted physical source hierarchy and an interacting renormalized
+continuum theory remain open.
+
+The reverse exchange produces
+[wilson_quadratic_amputation_dec07.md](wilson_quadratic_amputation_dec07.md):
+the original full Wilson two-source matrix has
+`Re G >= 1/(m+8)` and `||G^{-1}|| <= m+8` for every nonnegative bare mass.
+The zero-mass inverse bound is exactly eight. The complete negative-exponent
+Legendre transform retains its scalar body and every higher source degree.
+The [independent overlap-author review](wilson_quadratic_amputation_dec07_review.md)
+binds the final proof. This companion is unscored; it does not establish the
+negative critical-mass trajectory or transfer an overlap block-noise formula.

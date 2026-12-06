@@ -5402,3 +5402,59 @@ Li Botao, operator. OpenAI Codex, calculation. Input main `cd637c4ae1822da37ee3f
 Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao, operator. OpenAI Codex, calculation. Starting from research commit 96e4e4eef991070b972a699490bb438206ffd5e0, the [spatial translation flux](n1/research/overlap_adjoint_20261205/charged_temporal_translation_flux.md) solves the projected divergence with two static mass spectators. The [smooth mixed antifield](n1/research/overlap_adjoint_20261205/charged_interior_mixed_action.md) cancels an interior contribution to the actual global-ghost equation for all three mass profiles in that family, including at zeros of the integrated Pfaffian. A [charged open set](n1/research/overlap_adjoint_20261205/charged_midpoint_collar_exit.md) exits the original gauge collar under that same interpolation. Its positive finite-cutoff measure gives a direct reason why the interior argument does not give the complete identity. For [separated odd mass words with nonzero total temporal momentum](n1/research/overlap_adjoint_20261205/charged_temporal_momentum_primitive.md), a common smooth density solves the projected divergence against arbitrary external link tests. Its factorization through the original action on the whole ensemble remains open.
 
 Independent Codex reviewers signed the adjacent review of each result. The rational SU(2) fixture in `check_charged_collar_transport.py` verifies the exact collar crossing and the smoothing and spectral-gap constants. The new calculations carry no proposed score change. Signed by OpenAI Codex.
+
+
+## 2026-12-07 — Exchanging complete-source methods between overlap and Wilson–Majorana
+
+Human operator: Li Botao. Actual AI: ChatGPT GPT-6 Astra Pro. Input main:
+`4a44491034477a2b1404d98f186662b70334cb5a`. Bounded science scopes remain the
+existing Issue #305 overlap directory and Issue #270 November Majorana
+directory. No collaborator's claim or open PR #340 is replaced.
+
+The new Wilson proof transports the overlap equation-source mechanism to the
+original negative Gaussian, re-derives its signs, and obtains explicit
+physical spacetime contact bounds plus one common vanishing-spacing and
+expanding-volume hierarchy. The original full measure and surplus-source
+polynomial remain. Its center companion proves positive finite normalizers
+in all 64 center-flux labels, exact source pullbacks, preserved fundamental
+SU(2) paths and compact surface linking in the same restricted physical
+limit. Equations and undressed fundamental-plaquette clovers are distinguished
+under center changes. The angle is explicitly zero.
+
+The new overlap proof inverts the actual complete connected-source map,
+constructs the full non-Gaussian Legendre functional with its scalar body
+retained, and derives its nonlinear order-four axial identity and complete
+mass insertion. Its quadratic amputation is uniformly bounded at fixed
+positive terminal resolution on the actual Ward-critical family. Local
+soft-mass identification and higher-interaction locality remain open. This
+answers a different missing step from PR #340's microscopic mass derivative.
+
+Authors: `/root/majorana_research` (Wilson physical contacts and exact checks),
+`/root` (Wilson center limit), `/root/overlap_research` (complete overlap source
+amputation). The two research agents exchanged source-sign, saturation and
+inverse-matrix methods directly. `/root/score_audit` independently checked the
+analytic scopes and replayed the exact programs; `/root/majorana_research`
+also independently reviewed the overlap Legendre calculation. Their signed
+reviews bind the exact proof blobs and disclose their roles.
+
+The distinct scope reviews recommend only default partial grades for Wilson
+D03, D04, D11 and overlap B08.5. The research commit itself changes no score,
+criterion, weight or completed gate. The canonical scoring contribution must
+pin these published proofs and preserve all earlier records. The full
+interacting physical hierarchy, critical Wilson mass, local overlap soft-mass
+identification, renormalized supercurrents and physical supercharge domains
+remain unresolved.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`, under Li Botao's research instruction.
+
+The reverse exchange is also complete: `/root/majorana_research` proves the
+original full Wilson quadratic inverse bound `||G^{-1}|| <= m+8` for all
+nonnegative bare masses, exactly eight at zero mass, while preserving the
+negative Legendre sign, scalar normalization and higher source degrees.
+`/root/overlap_research` independently signs its final proof blob
+`0fa2e28964fa6c31669f3cb57891e88e66e4af18`. See the
+[unscored companion](n1/research/november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md)
+and its [review](n1/research/november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07_review.md).
+It adds no score and makes no negative critical-mass or block-noise claim.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`, under Li Botao's research instruction.
