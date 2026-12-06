@@ -5166,3 +5166,11 @@ On main __616ce526ed2b9360d634f8b60170e038ddc0f86a__, the [charged cap calculati
 The [exact finite check](n1/research/overlap_adjoint_20261205/check_compact_curl_pairs.py) tests the 32 interior edge curls and all 276 inner-face pairs on a side-four cube. The [separate scope review](n1/research/overlap_adjoint_20261205/sharp_charged_plaquette_cap_review.md) checks the growing-cube and original normalization arguments. The typical-field residual Majorana integral remains open.
 
 Signed by OpenAI Codex.
+
+## Adjoint overlap, Issue #305 — two-link opening of a stationary gluino quartet
+
+At main __09adaa8444b7288438968e8df0dbdfe5625c39de__, a [smooth thermal gauge field](n1/research/overlap_adjoint_20261205/stationary_thermal_quartet.md) has exactly four detected gluino zero modes and vanishing first variation on every link. In its charged color plane the Weyl transfer has determinant one and trace strictly below two. On rough neutral references with bounded hard site columns, a physical hard gap and extended opposite chiralities with positive spatial overlap, [two separated link variations](n1/research/overlap_adjoint_20261205/rough_quartet_two_link_opening.md) open the quartet at a positive fraction of sites. At unit outgoing charge this gives upper exponent $-7/5$ in original vacuum units on the stated exteriors. The missing unrestricted source normalization still requires a bound on the other charged exteriors and the neutral contribution.
+
+OpenAI Codex derived the field, local compactness and charged comparison. Codex source_review derived the [free two-link coefficient](n1/research/overlap_adjoint_20261205/separated_link_quadratic_vertex.md) and the color moment estimate. Codex spatial_review derived the [real Haar bound](n1/research/overlap_adjoint_20261205/higher_order_real_fiber_opening.md). Codex phase_review [independently checked all four arguments](n1/research/overlap_adjoint_20261205/rough_quartet_two_link_opening_review.md). The exact [finite replay](n1/research/overlap_adjoint_20261205/check_stationary_thermal_quartet.py) gives charged trace $-2$ and quadratic seam coefficient $37i\sigma_3/24$ in its chosen boundary frames.
+
+Signed by OpenAI Codex.
