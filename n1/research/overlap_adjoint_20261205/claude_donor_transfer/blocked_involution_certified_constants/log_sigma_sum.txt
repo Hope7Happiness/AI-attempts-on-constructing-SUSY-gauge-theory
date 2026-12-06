@@ -1,0 +1,33 @@
+{
+ "Sigma_s_upper": 44.50949300505058,
+ "body_upper": 44.508532137151754,
+ "tail_upper": 0.0009608678988243615,
+ "Y": 100.16590919044239,
+ "nodes": 106,
+ "plan": {
+  "h": "1/20",
+  "Y": 100.0,
+  "J": 4,
+  "Nm": 112,
+  "N3": 80,
+  "strip": "strip_11_32_K64"
+ }
+}
+        0.09 real         0.04 user         0.01 sys
+            38256640  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3465  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 303  voluntary context switches
+                  12  involuntary context switches
+           759573061  instructions retired
+           276764206  cycles elapsed
+            24658352  peak memory footprint

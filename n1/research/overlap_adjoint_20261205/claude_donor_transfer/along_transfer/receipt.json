@@ -1,0 +1,94 @@
+{
+ "superseded_runs_peak_rss_MB (earlier probes / partial runs, outputs not used)": {
+  "log_free7.txt": 115.7,
+  "log_lat_probe.txt": 1820.5,
+  "log_lat_probe2.txt": 1029.8,
+  "log_lattice.txt": 1067.3,
+  "log_lattice2.txt": 1008.4,
+  "log_lattice2_first.txt": 1016.2
+ },
+ "author": "Claude subagent W27 (Anthropic)",
+ "issue": "#305",
+ "route": "adjoint_overlap",
+ "row": "C15 coarse-level gaps",
+ "python": "3.13.2",
+ "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+ "w27_files_sha256": {
+  "along_transfer.md": "d5661dc8daad6da6947f8147f3b46e807eea37aab05c613624e4b4cc4b2dca70",
+  "free_out_13.json": "7956bb988ef8d5507eaedee34fd6cdce22f18e95d2c9acbbf04a8694fd8c3443",
+  "free_sym_out.json": "02c9fd9d0227599ebaac8da9b2760825769349f2ff743f4ddf161ddbe563f203",
+  "lattice_out_all.json": "c0445af7cb64f16cbc72a4e56ff1c7cb3eebdde1179bac22c331cf83417b0fa7",
+  "lattice_table.json": "27b5b822dab65c4a5501aadef41de04f588a791c6a7937852ec4a5efa2dcdfe5",
+  "log_free13.txt": "3d0da72b68ab33433cc67e16410bf4de24aa2bc9f05022e480a1a5c89396ea4d",
+  "log_free_sym.txt": "36c8f1931c29544640b58adb5988409d6bc82548b946619076b2d3414ce4be96",
+  "log_lattice.txt": "f1c6ee8af117b014d0f1803aff980d6f8933ed801c6b513dbb2605750e439553",
+  "log_synth.txt": "99020b213f8dd66cb8eb9630bc438f3b77fd37c0cf9c56939b3c5f89edec1e28",
+  "log_thresholds.txt": "089f65ca5ccf15db0f790413cdf66f6d77e01fd8b70263cf752265056be6c72c",
+  "synth_out.json": "69996252bf1c8e35a07d8908a1e7d343ed15ac7bf1758eef00fa3657fdb74115",
+  "thresholds_out.json": "fca49fe60bb2dbc6d8546c9e310801ed8d76677ae9f31465dc338084ea4e3452",
+  "w27_free.py": "405a066eae8c3fdd41b64dcc99b3da93602f0c63c0f82f8ffe58bd72f2fcfbd7",
+  "w27_free_sym.py": "886f6831cdf400d13386236b3cdb506ad10ddb2b87b9d1532342cbaad314b2c2",
+  "w27_lattice.py": "b41fa862f783eb49f560957d700fbc2afe65ad3a5c875c5858c334b344cbe89b",
+  "w27_receipt.py": "aace65b3d1b67e47aac6bfa913016d56edc180bc012892753b282b9805f8612a",
+  "w27_synth.py": "6c4983a1f235791d62ead420ddabdca30367b3c240e5b58661db1eaae6a70eb1",
+  "w27_table.py": "795207165a82007852c6dbce1753c7a129f55391eb5b566a4b13e39562675903",
+  "w27_thresholds.py": "2d068acb1921b86a4ee9c377eeca76244fa3c0b8618e76b7fba43e7454ccf9a8"
+ },
+ "w24_inputs_sha256": {
+  "w24_lattice.py": "d54a551d8494a75718dec5c1be54fb51f39700ac3c8e0d065ed3a8fac3f752a0",
+  "w24_assemble.py": "765bef12f9dbc8885b96e150359c638a17355a4e1bedf6574c2948ee8092bc98",
+  "ekernel_N48_R24.npz": "a00aed3df148dc41bc8c2a0f92b161dd46cfe68e33fbceef710505ac90e0b4ea",
+  "ekernel_N48_R24.json": "852ca4baa4e33025c80fe1d0e8eefc4a3f4afe22430a5c375cc9eb3b4f99230f",
+  "free_s_N40.json": "af1f55d3f0dc30a28d398fa961116303f961c0a1bf6191cb47a47737fe5cdfb6",
+  "free_y_N32_n32.json": "4d3593f55231c672b67e0fe521b124655295e3a1c61439d2dd0f700fe11665c6",
+  "free_g_Nc12.json": "897e50105a0b85664fa94e16adfa50c837b87d94379f321bde5e3d4bd116079f",
+  "exact_out.json": "12b554d595d0d56b267d85ce125d8906bc71f9c5d63230f53a2c547db5f18630"
+ },
+ "runs": [
+  {
+   "cmd": "/usr/bin/time -l python3 -I w27_thresholds.py ",
+   "log": "log_thresholds.txt",
+   "output": "thresholds_out.json",
+   "peak_rss_bytes": 28852224,
+   "peak_rss_MB": 27.5,
+   "real_s": 0.08
+  },
+  {
+   "cmd": "/usr/bin/time -l python3 -I w27_synth.py ",
+   "log": "log_synth.txt",
+   "output": "synth_out.json",
+   "peak_rss_bytes": 40632320,
+   "peak_rss_MB": 38.8,
+   "real_s": 0.14
+  },
+  {
+   "cmd": "/usr/bin/time -l python3 -I w27_free.py 13",
+   "log": "log_free13.txt",
+   "output": "free_out_13.json",
+   "peak_rss_bytes": 135774208,
+   "peak_rss_MB": 129.5,
+   "real_s": 56.89
+  },
+  {
+   "cmd": "/usr/bin/time -l python3 -I w27_free_sym.py ",
+   "log": "log_free_sym.txt",
+   "output": "free_sym_out.json",
+   "peak_rss_bytes": 138166272,
+   "peak_rss_MB": 131.8,
+   "real_s": 24.73
+  },
+  {
+   "cmd": "/usr/bin/time -l python3 -I w27_lattice.py all",
+   "log": "log_lattice.txt",
+   "output": "lattice_out_all.json",
+   "peak_rss_bytes": 1153253376,
+   "peak_rss_MB": 1099.8,
+   "real_s": 595.51
+  },
+  {
+   "cmd": "python3 -I w27_table.py (post-processing of lattice_out_all.json -> lattice_table.json)",
+   "peak_rss_MB": "< 100 (not timed)"
+  }
+ ],
+ "limit": "every process < 2 GB RSS; at most 2 compute processes at a time"
+}
