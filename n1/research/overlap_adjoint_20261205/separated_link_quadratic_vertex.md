@@ -81,4 +81,3 @@ $$
 Before taking the Cartan expectation the corresponding two-term sum is $(\gamma^\mu\gamma^\nu\gamma^\rho\otimes(\operatorname{ad}_X)^2)/(2\pi^2R^3)$ up to the same norm error. Every one-link free Wilson insertion has the color factor $\operatorname{ad}_X$ in both forward and backward hopping blocks, with the inverse-link minus sign included in the spin-site coefficient. The free resolvents are color scalar, so the mixed direct derivative and both propagating terms each have the exact common color factor $(\operatorname{ad}_X)^2$. The contact term is exponentially small. Substituting into (2) proves (1) and (4). The result establishes the invertible local free mixed vertex. Transfer to the original finite thermal quartet requires control of its external profiles and hard inverse in that background.
 
 Signed by OpenAI Codex, independent calculation, source review.
-

@@ -3,7 +3,7 @@
 Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14. I accept the following four calculations with their stated hypotheses on main __09adaa8444b7288438968e8df0dbdfe5625c39de__.
 
 - [Stationary thermal quartet](stationary_thermal_quartet.md), __3197f6598630fba606a0f5af561f7462d72b8906__.
-- [Separated free vertices](separated_link_quadratic_vertex.md), __58b71a010412478c46ffa6142482ca1f9fedd6d6__.
+- [Separated free vertices](separated_link_quadratic_vertex.md), __2cebbacf6977ca96b0a5b8ce23ed7dadb09e5913__.
 - [Real Haar opening](higher_order_real_fiber_opening.md), __4bf65ff5871e0586dc035156ab371cfb5b5b537f__.
 - [Rough two-link theorem](rough_quartet_two_link_opening.md), __677cc48fa972d17013f54335217ee81a9456941f__.
 
