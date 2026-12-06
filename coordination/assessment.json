@@ -8,18 +8,18 @@
     "native_original": 39.8,
     "native_corners": 37.8,
     "wilson_majorana": 47.08,
-    "adjoint_overlap": 46.8
+    "adjoint_overlap": 49.3
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
     "wilson_majorana": 6.6,
-    "adjoint_overlap": 32.8
+    "adjoint_overlap": 35.3
   },
-  "headline_score": 47.08,
-  "main_only_headline_score": 34.8,
-  "cross_route_coverage": 54.9,
-  "main_only_cross_route_coverage": 44.9,
+  "headline_score": 49.3,
+  "main_only_headline_score": 35.3,
+  "cross_route_coverage": 55.4,
+  "main_only_cross_route_coverage": 45.9,
   "categories": [
     {
       "id": "A",
@@ -43,7 +43,7 @@
         "native_original": 2.8,
         "native_corners": 2.8,
         "wilson_majorana": 8.58,
-        "adjoint_overlap": 6.3
+        "adjoint_overlap": 7.3
       },
       "atomic_gate_count": 21
     },
@@ -69,7 +69,7 @@
         "native_original": 3.5,
         "native_corners": 1.5,
         "wilson_majorana": 4,
-        "adjoint_overlap": 5.5
+        "adjoint_overlap": 6.5
       },
       "atomic_gate_count": 12
     },
@@ -82,7 +82,7 @@
         "native_original": 10.5,
         "native_corners": 11,
         "wilson_majorana": 7.5,
-        "adjoint_overlap": 7.5
+        "adjoint_overlap": 8
       },
       "atomic_gate_count": 16
     },
@@ -122,8 +122,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 32,
-      "open": 28,
-      "partial": 15
+      "open": 24,
+      "partial": 19
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -151,8 +151,8 @@
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 29,
-      "partial": 14
+      "open": 25,
+      "partial": 18
     }
   },
   "route_scores_rational": {
@@ -169,8 +169,8 @@
       "denominator": 25
     },
     "adjoint_overlap": {
-      "numerator": 234,
-      "denominator": 5
+      "numerator": 493,
+      "denominator": 10
     }
   },
   "main_only_route_scores_rational": {
@@ -187,13 +187,13 @@
       "denominator": 5
     },
     "adjoint_overlap": {
-      "numerator": 164,
-      "denominator": 5
+      "numerator": 353,
+      "denominator": 10
     }
   },
   "headline_score_rational": {
-    "numerator": 1177,
-    "denominator": 25
+    "numerator": 493,
+    "denominator": 10
   },
   "route_credit_breakdown": {
     "native_original": {
@@ -210,7 +210,7 @@
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 10
+      "graded_incomplete_credit": 12.5
     }
   },
   "grade_counts": {
@@ -238,9 +238,9 @@
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 14,
+      "1/2": 18,
       "1/4": 0,
-      "0": 29
+      "0": 25
     }
   },
   "explicit_grade_count": 0,
@@ -1811,6 +1811,30 @@
     },
     {
       "route": "adjoint_overlap",
+      "atom": "B09",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "B10",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/reflected_blocking_and_bracket_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
       "atom": "D01",
       "weight": 2,
       "previous_status": "open",
@@ -1820,6 +1844,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "5f17e3dc2178d484df3300248314b1abc383ce5e:n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "D02",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/physical_valence_rows_scope_review.md"
     },
     {
       "route": "adjoint_overlap",
@@ -1916,6 +1952,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "245d5cc73d3298447a1b54c5d444532614e69335:n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E15",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/reflected_blocking_and_bracket_scope_review.md"
     }
   ]
 }
