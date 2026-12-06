@@ -7,6 +7,7 @@ truth. It has no third-party dependencies and makes no network requests.
 from __future__ import annotations
 
 import argparse
+import copy
 import hashlib
 import json
 import re
@@ -17,6 +18,27 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 STATUS = {'complete', 'partial', 'open', 'blocked'}
+GRADED_RULE = 'graded_v1'
+GRADES = (Fraction(0), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1))
+DEFAULT_GRADE = {'complete': Fraction(1), 'partial': Fraction(1, 2), 'open': Fraction(0), 'blocked': Fraction(0)}
+ALLOWED_GRADES = {'complete': {Fraction(1)}, 'partial': {Fraction(1, 4), Fraction(1, 2), Fraction(3, 4)},
+                  'open': {Fraction(0), Fraction(1, 4)}, 'blocked': {Fraction(0), Fraction(1, 4)}}
+GRADE_FIELDS = ('grade', 'grade_basis', 'grade_review')
+FROZEN_MAP_1_6_0_LEDGER_BLOB = '218e7780453dd525c106a1fb6db2398674290517'
+# The only criterion-text exception of map 1.7.0: in these three conjunctions one
+# whole-weight-only accounting sentence is replaced by graded wording. The legacy
+# view restores the frozen sentence, so every other character is still checked.
+GRADED_TEXT_REPLACEMENTS = {
+    ('B08', 'credit_refinement_conjunction'): (
+        'The complete atomic leaves earn their whole declared weights; no B08.2 or B08 parent credit is added.',
+        'Each atomic leaf earns its declared weight times its grade; no B08.2 or B08 parent credit is added.'),
+    ('B08.2', 'credit_conjunction'): (
+        'The parent receives only its complete leaf weights and no separate credit;',
+        'The parent receives only the graded credit of its leaves and no separate credit;'),
+    ('B08.3', 'credit_conjunction'): (
+        'Only complete leaf weights are summed, without extra parent credit.',
+        'Leaf weights times grades are summed, without extra parent credit.'),
+}
 
 
 def exact_decimal(value):
@@ -91,12 +113,62 @@ def atomic_entries(milestone):
     return [(milestone, Fraction(milestone['weight']))]
 
 
-def route_credit(milestone, route, sources, main_only=False):
-    return sum((weight for part, weight in atomic_entries(milestone)
-                if part['routes'][route]['status'] == 'complete'
-                and (not main_only or all(
-                    sources[ref['source']]['availability'] == 'assessed_main'
-                    for ref in part['routes'][route]['closure_evidence']))), Fraction(0))
+def is_graded(ledger):
+    scoring = ledger.get('scoring')
+    return isinstance(scoring, dict) and scoring.get('rule') == GRADED_RULE
+
+
+def grade_of(state):
+    """Explicit grade, or the default grade of the record's status."""
+    if 'grade' in state:
+        return Fraction(state['grade'])
+    return DEFAULT_GRADE[state['status']]
+
+
+def grade_label(value):
+    value = Fraction(value)
+    return str(value.numerator) if value.denominator == 1 else f'{value.numerator}/{value.denominator}'
+
+
+def on_main(state, sources):
+    return all(sources[ref['source']]['availability'] == 'assessed_main'
+               for ref in state['closure_evidence'])
+
+
+def route_credit(milestone, route, sources, main_only=False, graded=False):
+    """Whole weight of complete atoms, or weight times grade under graded_v1."""
+    total = Fraction(0)
+    for part, weight in atomic_entries(milestone):
+        state = part['routes'][route]
+        factor = grade_of(state) if graded else Fraction(int(state['status'] == 'complete'))
+        if factor and (not main_only or on_main(state, sources)):
+            total += weight * factor
+    return total
+
+
+def legacy_view(ledger):
+    """Map 1.6.0 view of a graded ledger: legacy scoring, completion audit, no grades."""
+    view = copy.deepcopy(ledger)
+    view['map_version'] = '1.6.0'
+    view['scoring'] = view['scoring']['legacy_map_1_6_0']
+    view['scoring_revision'] = view['scoring_revision']['completion_audit']
+    def strip(record):
+        for state in record.get('routes', {}).values():
+            for field in GRADE_FIELDS:
+                state.pop(field, None)
+        for field in ('credit_conjunction', 'credit_refinement_conjunction'):
+            legacy, graded = GRADED_TEXT_REPLACEMENTS.get((record.get('id'), field), (None, None))
+            if graded and isinstance(record.get(field), str) and record[field].count(graded) == 1:
+                record[field] = record[field].replace(graded, legacy)
+        for part in record.get('credit_parts', []):
+            strip(part)
+    for milestone in view['milestones']:
+        strip(milestone)
+    return view
+
+
+def git_blob(raw):
+    return hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
 
 
 def rational_record(value):
@@ -106,6 +178,8 @@ def rational_record(value):
 
 def post_revision_updates(ledger):
     """Copy only later proof updates; the accepted refinement is already counted."""
+    if is_graded(ledger):
+        ledger = legacy_view(ledger)
     revision = ledger.get('scoring_revision', {})
     anchor_fields = [name for name in ('accepted_proof_commit', 'accepted_revision_commit')
                      if name in revision]
@@ -351,6 +425,8 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger):
+    if is_graded(ledger):
+        return validate_graded(ledger)
     errors = []
     routes = [r['id'] for r in ledger['routes']]
     groups = {g['id']: g for g in ledger['categories']}
@@ -538,8 +614,10 @@ def validate(ledger):
         revision = ledger.get('scoring_revision', {})
         if (revision.get('from_map_version'), ledger['map_version']) not in {
                 ('1.0.0', '1.1.0'), ('1.1.0', '1.2.0'), ('1.2.0', '1.3.0'), ('1.3.0', '1.4.0'),
-                ('1.4.0', '1.5.0'), ('1.5.0', '1.6.0')}:
+                ('1.4.0', '1.5.0'), ('1.5.0', '1.6.0'), ('1.6.0', '1.7.0')}:
             errors.append('Schema 2 supports the declared map 1.1.0 through 1.6.0 revisions.')
+        if ledger['map_version'] == '1.7.0':
+            errors.append('Map 1.7.0 requires scoring.rule ' + GRADED_RULE + '.')
         if revision.get('to_map_version') != ledger['map_version']:
             errors.append('The scoring revision must name the current target map.')
         if revision.get('review_status') not in {'pending', 'accepted'}:
@@ -596,6 +674,16 @@ def validate(ledger):
             except (KeyError, TypeError, ValueError) as error:
                 errors.append(str(error))
 
+    def stray_grades(record):
+        for route, state in record.get('routes', {}).items():
+            if isinstance(state, dict) and any(field in state for field in GRADE_FIELDS):
+                errors.append(f'{record.get("id")}/{route}: grade fields require scoring.rule {GRADED_RULE}.')
+        for part in record.get('credit_parts', []) if isinstance(record.get('credit_parts'), list) else []:
+            if isinstance(part, dict):
+                stray_grades(part)
+    for m in milestones:
+        stray_grades(m)
+
     # Dependencies describe the declared proof architecture, so a cycle must
     # be resolved explicitly rather than hidden by a favorable point total.
     graph = {m['id']: list(m['dependencies']) + [part.get('id', '')
@@ -636,7 +724,248 @@ def validate(ledger):
     return errors
 
 
+def validate_graded(ledger):
+    """Map 1.7.0: every map 1.6.0 check on the legacy view, plus graded-credit checks.
+
+    The legacy view keeps the completion history audit (status changes, proof
+    anchors and accounting) in force. This checks accounting, not proofs.
+    """
+    prefix = 'Map 1.7.0 graded credit: '
+    try:
+        view = legacy_view(ledger)
+    except (KeyError, TypeError, AttributeError) as exc:
+        return [prefix + 'missing legacy_map_1_6_0 scoring or completion_audit: ' + str(exc)]
+    errors = validate(view)
+    def require(condition, message):
+        if not condition:
+            errors.append(prefix + message)
+    routes = [route['id'] for route in ledger['routes']]
+    sources = {source['id']: source for source in ledger['evidence']}
+    kinds = {key: source.get('kind') for key, source in sources.items()}
+    scoring = ledger['scoring']
+    require(ledger.get('map_version') == '1.7.0' and ledger.get('schema_version') == 2,
+            'graded_v1 is defined for schema 2 map 1.7.0.')
+    require(scoring.get('total') == 100, 'the declared target must be 100.')
+    for field in ('atomic_credit', 'grades', 'grade_raise', 'headline', 'coverage', 'main_only', 'interpretation'):
+        require(isinstance(scoring.get(field), str) and scoring[field].strip(), 'missing scoring text ' + field + '.')
+
+    def check_state(state, owner, atomic):
+        present = [field for field in GRADE_FIELDS if field in state]
+        if not atomic:
+            require(not present, owner + ': a refined group has no grade; its leaves carry the credit.')
+            return
+        if 'grade' not in state:
+            require(not present, owner + ': grade_basis or grade_review without an explicit grade.')
+            return
+        value = state['grade']
+        if type(value) not in (int, Fraction) or Fraction(value) not in GRADES:
+            errors.append(prefix + owner + ': grade must be 0, 1/4, 1/2, 3/4 or 1.')
+            return
+        value, status = Fraction(value), state.get('status')
+        if status not in STATUS:
+            return
+        require(value in ALLOWED_GRADES[status],
+                owner + ': grade ' + grade_label(value) + ' is not allowed for status ' + status + '.')
+        if value == DEFAULT_GRADE[status]:
+            return
+        basis = state.get('grade_basis')
+        require(isinstance(basis, str) and basis.strip(),
+                owner + ': a non-default grade needs grade_basis (clauses met and what remains).')
+        review = state.get('grade_review')
+        if not isinstance(review, dict):
+            errors.append(prefix + owner + ': a non-default grade needs grade_review.')
+            return
+        for field in ('reviewer', 'reviewer_family', 'author_family'):
+            require(isinstance(review.get(field), str) and review[field].strip(),
+                    owner + ': grade_review needs ' + field + '.')
+        if all(isinstance(review.get(field), str) for field in ('reviewer_family', 'author_family')):
+            require(review['reviewer_family'].strip().casefold() != review['author_family'].strip().casefold(),
+                    owner + ': the grade reviewer must be from a different model family than the author.')
+        refs = review.get('evidence')
+        valid_refs = isinstance(refs, list) and bool(refs) and all(
+            isinstance(ref, dict) and ref.get('source') in sources for ref in refs)
+        require(valid_refs, owner + ': grade_review evidence must resolve in ledger evidence.')
+        require(valid_refs and any(kinds.get(ref['source']) == 'scope_review' for ref in refs),
+                owner + ': grade_review needs pinned scope_review evidence.')
+
+    def visit(record, owner):
+        atomic = 'credit_parts' not in record
+        for route, state in record.get('routes', {}).items():
+            if isinstance(state, dict):
+                check_state(state, owner + '/' + route, atomic)
+        for part in record.get('credit_parts', []) if isinstance(record.get('credit_parts'), list) else []:
+            if isinstance(part, dict):
+                visit(part, str(part.get('id')))
+    for milestone in ledger['milestones']:
+        visit(milestone, milestone['id'])
+
+    revision = ledger.get('scoring_revision', {})
+    require((revision.get('from_map_version'), revision.get('to_map_version'), ledger.get('map_version'))
+            == ('1.6.0', '1.7.0', '1.7.0'), 'the scoring revision must be map 1.6.0 -> 1.7.0.')
+    require(revision.get('review_status') in {'pending', 'accepted'}, 'the revision needs an explicit review status.')
+    require(revision.get('distinct_code_review') in {'pending', 'accepted'},
+            'the revision must record its distinct code review state.')
+    review_refs = revision.get('review_evidence', [])
+    require(isinstance(review_refs, list) and all(
+        isinstance(ref, dict) and ref.get('source') in sources for ref in review_refs),
+        'revision review evidence must resolve in ledger evidence.')
+    if revision.get('review_status') == 'accepted':
+        directive = revision.get('owner_directive')
+        by_owner = (revision.get('review_basis') == 'owner_directive' and isinstance(directive, dict)
+                    and isinstance(directive.get('date'), str)
+                    and re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', directive['date']) is not None
+                    and isinstance(directive.get('text'), str) and bool(directive['text'].strip()))
+        by_review = isinstance(review_refs, list) and any(
+            isinstance(ref, dict) and kinds.get(ref.get('source')) == 'scope_review' for ref in review_refs)
+        require(by_owner or by_review,
+                'an accepted revision needs a dated owner directive basis or a pinned distinct scope review.')
+    require(isinstance(revision.get('accounting_change_reason'), str)
+            and revision['accounting_change_reason'].strip(),
+            'the revision must distinguish revised accounting from new science.')
+
+    def exact(name):
+        value = revision.get(name)
+        if not isinstance(value, dict) or set(value) != set(routes):
+            raise ValueError(name + ': routes disagree.')
+        result = {}
+        for route, record in value.items():
+            if (not isinstance(record, dict) or set(record) != {'numerator', 'denominator'}
+                    or type(record['numerator']) is not int or type(record['denominator']) is not int
+                    or record['denominator'] <= 0):
+                raise ValueError(name + ': expected exact rational records.')
+            result[route] = Fraction(record['numerator'], record['denominator'])
+            exact_decimal(result[route])
+        return result
+    try:
+        raw = (HERE / 'history/map_1_6_0/ledger.json').read_bytes()
+        require(git_blob(raw) == FROZEN_MAP_1_6_0_LEDGER_BLOB,
+                'frozen map 1.6.0 ledger bytes differ from the reviewed input.')
+        frozen = json.loads(raw, parse_float=Fraction)
+        require(scoring.get('legacy_map_1_6_0') == frozen['scoring'],
+                'legacy_map_1_6_0 must keep the map 1.6.0 scoring block verbatim.')
+        require(revision.get('completion_audit') == frozen['scoring_revision'],
+                'completion_audit must keep the map 1.6.0 scoring revision verbatim.')
+        def node_map(milestones):
+            found = {}
+            def walk(record):
+                found[record.get('id')] = record
+                for part in record.get('credit_parts', []):
+                    walk(part)
+            for milestone in milestones:
+                walk(milestone)
+            return found
+        live_nodes, frozen_nodes, view_nodes = (node_map(ledger['milestones']), node_map(frozen['milestones']),
+                                                node_map(view['milestones']))
+        for (node, field), (legacy, graded_text) in GRADED_TEXT_REPLACEMENTS.items():
+            text = live_nodes.get(node, {}).get(field)
+            require(isinstance(text, str) and text.count(graded_text) == 1 and legacy not in text,
+                    node + ' ' + field + ': state the graded sentence in place of the whole-weight sentence.')
+            require(view_nodes.get(node, {}).get(field) == frozen_nodes[node][field],
+                    node + ' ' + field + ': only the whole-weight sentence may change.')
+        old = assess(frozen)
+        for kind, frozen_key in (('', 'route_scores'), ('main_only_', 'main_only_route_scores')):
+            previous = exact('previous_' + kind + 'route_scores_rational')
+            increment = exact('graded_' + kind + 'increment_rational')
+            revised = exact('revised_' + kind + 'route_scores_rational')
+            require(previous == {route: old[frozen_key][route] for route in routes},
+                    'previous ' + (kind or 'route ') + 'scores differ from the frozen map 1.6.0 assessment.')
+            require(all(previous[route] + increment[route] == revised[route] for route in routes),
+                    'previous plus graded increment differs from the revised ' + (kind or 'route ') + 'scores.')
+            require(all(value >= 0 for value in increment.values()),
+                    'the rule change cannot lower a ' + (kind or 'route ') + 'score.')
+    except (OSError, KeyError, TypeError, ValueError, ZeroDivisionError) as exc:
+        errors.append(prefix + 'invalid revision records: ' + str(exc))
+    return errors
+
+
+def assess_graded(ledger):
+    """Route score = sum of weight x grade over atomic route records (graded_v1)."""
+    view = legacy_view(ledger)
+    legacy = assess(view)
+    sources = {s['id']: s for s in ledger['evidence']}
+    routes = [r['id'] for r in ledger['routes']]
+    scores = {r: Fraction(0) for r in routes}
+    merged = dict(scores)
+    completed = dict(scores)
+    grade_counts = {r: Counter() for r in routes}
+    coverage = Fraction(0)
+    main_coverage = Fraction(0)
+    explicit = 0
+    groups = []
+    for group in ledger['categories']:
+        items = [m for m in ledger['milestones'] if m['category'] == group['id']]
+        group_scores = {r: Fraction(0) for r in routes}
+        group_atomic_count = 0
+        for m in items:
+            for part, weight in atomic_entries(m):
+                group_atomic_count += 1
+                best = best_main = Fraction(0)
+                for route, state in part['routes'].items():
+                    grade = grade_of(state)
+                    explicit += 'grade' in state
+                    grade_counts[route][grade] += 1
+                    credit = weight * grade
+                    scores[route] += credit
+                    group_scores[route] += credit
+                    if state['status'] == 'complete':
+                        completed[route] += weight
+                    best = max(best, grade)
+                    if on_main(state, sources):
+                        merged[route] += credit
+                        best_main = max(best_main, grade)
+                coverage += weight * best
+                main_coverage += weight * best_main
+        groups.append({'id': group['id'], 'title': group['title'], 'count': len(items),
+                       'budget': group['weight'], 'scores': group_scores,
+                       'atomic_gate_count': group_atomic_count})
+    refined = legacy['refined_milestones']
+    for m in ledger['milestones']:
+        if 'credit_parts' not in m:
+            continue
+        record = refined[m['id']]
+        record['route_credit'] = {r: route_credit(m, r, sources, graded=True) for r in routes}
+        record['route_credit_rational'] = {r: rational_record(record['route_credit'][r]) for r in routes}
+        record['atomic_part_route_grades'] = {
+            part['id']: {route: grade_label(grade_of(state)) for route, state in part['routes'].items()}
+            for part, _ in atomic_entries(m)}
+        for part, _ in part_entries(m):
+            if 'credit_parts' in part:
+                nested = record['nested_refinements'][part['id']]
+                nested['route_credit'] = {r: route_credit(part, r, sources, graded=True) for r in routes}
+                nested['route_credit_rational'] = {r: rational_record(nested['route_credit'][r]) for r in routes}
+    result = {
+        'map_version': ledger['map_version'], 'assessment_date': ledger['assessment_date'],
+        'scoring_rule': GRADED_RULE,
+        'milestone_count': legacy['milestone_count'], 'total_points': legacy['total_points'],
+        'route_scores': scores, 'main_only_route_scores': merged,
+        'headline_score': max(scores.values()), 'main_only_headline_score': max(merged.values()),
+        'cross_route_coverage': coverage, 'main_only_cross_route_coverage': main_coverage,
+        'categories': groups,
+        'status_counts': legacy['status_counts'],
+        'scope': ('Graded proof-obligation accounting under this map: each atomic route record earns its weight '
+                  'times its grade. No probability, duration, or fraction of known proof length is inferred.'),
+        'schema_version': 2,
+        'atomic_gate_count': legacy['atomic_gate_count'],
+        'atomic_status_counts': legacy['atomic_status_counts'],
+        'route_scores_rational': {r: rational_record(scores[r]) for r in routes},
+        'main_only_route_scores_rational': {r: rational_record(merged[r]) for r in routes},
+        'headline_score_rational': rational_record(max(scores.values())),
+        'route_credit_breakdown': {r: {'completed_weight': completed[r],
+                                       'graded_incomplete_credit': scores[r] - completed[r]} for r in routes},
+        'grade_counts': {r: {grade_label(g): grade_counts[r][g] for g in reversed(GRADES)} for r in routes},
+        'explicit_grade_count': explicit,
+        'assessment_state': 'proposed' if ledger['scoring_revision']['review_status'] == 'pending' else 'reviewed',
+        'scoring_revision': ledger['scoring_revision'],
+        'refined_milestones': refined,
+    }
+    if 'assessment_updates' in legacy:
+        result['assessment_updates'] = legacy['assessment_updates']
+    return result
+
+
 def assess(ledger):
+    if is_graded(ledger):
+        return assess_graded(ledger)
     sources = {s['id']: s for s in ledger['evidence']}
     routes = [r['id'] for r in ledger['routes']]
     scores = {r: Fraction(0) for r in routes}
@@ -744,18 +1073,29 @@ def evidence_text(ref, sources):
     return text
 
 
-def render_credit_parts(milestone, names, sources):
+def render_credit_parts(milestone, names, sources, graded=False):
     out = ['', '**Versioned atomic credit within this unchanged parent:**', '',
            milestone.get('credit_refinement_conjunction', milestone['credit_conjunction']), '',
            'The parent acceptance and original aggregate route records above are retained. '
            'Only complete parts earn their whole declared weight; the parent is not counted again.', '']
+    if graded:
+        out[-2] = ('The parent acceptance and original aggregate route records above are retained. '
+                   'Each leaf part earns its weight times its grade; the parent is not counted again.')
     for part, weight in part_entries(milestone):
         refined = 'credit_parts' in part
         heading = '#' * (3 + part['id'].count('.'))
         out += [f'{heading} {part["id"]}', '',
                 f'**{part["title"]} — {weight.numerator}/{weight.denominator} point ({exact_decimal(weight)}).**', '',
-                '| Route | Part status | Earned |', '|---|---|---:|']
+                '| Route | Part status | Grade | Earned |' if graded else '| Route | Part status | Earned |',
+                '|---|---|---:|---:|' if graded else '|---|---|---:|']
         for route, state in part['routes'].items():
+            if graded:
+                earned = (route_credit(part, route, sources, graded=True) if refined
+                          else weight * grade_of(state))
+                grade = 'sum of parts' if refined else grade_label(grade_of(state))
+                out.append(f'| {names[route]} | {state["status"]} | {grade} | '
+                           f'{exact_decimal(earned)}/{exact_decimal(weight)} |')
+                continue
             earned = (route_credit(part, route, sources) if refined
                       else weight if state['status'] == 'complete' else Fraction(0))
             out.append(f'| {names[route]} | {state["status"]} | {exact_decimal(earned)}/{exact_decimal(weight)} |')
@@ -795,13 +1135,20 @@ def render_catalog(ledger, result):
            'Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.', '',
            'A milestone receives its whole weight only on routes marked **complete**. Partial, open, and blocked receive zero. Evidence is pinned; an open pull request is explicitly labeled. Dependencies state the intended proof architecture, not a requirement to postpone every preliminary calculation.', '',
            ' | '.join(f'[{g["id"]}: {g["title"]}](#{g["id"].lower()})' for g in ledger['categories']), '']
+    graded = is_graded(ledger)
     if ledger['schema_version'] == 2:
         out[6] = ('Each atomic gate receives its whole weight only on routes marked complete. '
                   'Partial, open and blocked atoms receive zero. A refined parent earns only the sum of its complete parts; '
                   'its unchanged original aggregate status does not add a second credit.')
+        if graded:
+            out[6] = ('Each atomic gate earns its weight times its grade on each route. Default grades: complete 1, '
+                      'partial 1/2, open 0, blocked 0. A different grade (partial 1/4 or 3/4; open or blocked 1/4) '
+                      'needs a stated basis and sign-off by a reviewer from a different model family than the author. '
+                      'A refined parent earns the sum of its parts; its aggregate status adds no second credit. '
+                      'Evidence is pinned; an open pull request is explicitly labeled.')
         out += [f'**{result["atomic_gate_count"]} atomic gates within {result["milestone_count"]} stable milestone identifiers.**', '',
-                '**Assessment state:** ' + result['assessment_state'] + '. Historical map-refinement record: '
-                + ledger['scoring_revision']['accounting_change_reason'], '',
+                '**Assessment state:** ' + result['assessment_state'] + ('. Scoring revision: ' if graded else
+                '. Historical map-refinement record: ') + ledger['scoring_revision']['accounting_change_reason'], '',
                 '[Original map 1.0.0 assessment](history/map_1_0_0/assessment.json) · '
                 '[B08 refinement and scope](B08_refinement_1_1.md)', '']
         if ledger['map_version'] == '1.2.0':
@@ -824,11 +1171,16 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif ledger['map_version'] == '1.7.0':
+            out[-2] = ('[Frozen map 1.6.0 assessment](history/map_1_6_0/assessment.json) · '
+                       '[Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)')
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:
             out += [f'### {m["id"]}', '', f'**{m["title"]} — {m["weight"]} ' + ('point.**' if m['weight'] == 1 else 'points.**'), '',
                     '| Route | Status | Earned | Closure evidence availability |', '|---|---|---:|---|']
+            if graded:
+                out[-2:] = ['| Route | Status | Grade | Earned | Closure evidence availability |', '|---|---|---:|---:|---|']
             for route, state in m['routes'].items():
                 earned = route_credit(m, route, sources)
                 if not earned:
@@ -837,6 +1189,11 @@ def render_catalog(ledger, result):
                     availability = 'Assessed main'
                 else:
                     availability = 'Includes open pull-request evidence'
+                if graded:
+                    grade = 'sum of parts' if 'credit_parts' in m else grade_label(grade_of(state))
+                    out.append(f'| {names[route]} | {state["status"]} | {grade} | '
+                               f'{exact_decimal(route_credit(m, route, sources, graded=True))}/{m["weight"]} | {availability} |')
+                    continue
                 out.append(f'| {names[route]} | {state["status"]} | {exact_decimal(earned)}/{m["weight"]} | {availability} |')
             out += ['', '**Full credit requires:**', '']
             out += [f'{i}. {item}' for i, item in enumerate(m['acceptance'], 1)]
@@ -870,7 +1227,7 @@ def render_catalog(ledger, result):
             else:
                 out += ['', '**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.']
             if 'credit_parts' in m:
-                out += render_credit_parts(m, names, sources)
+                out += render_credit_parts(m, names, sources, graded)
             out += ['']
     return '\n'.join(out).rstrip() + '\n'
 
@@ -929,6 +1286,15 @@ def render_readme(ledger, result):
     if ledger['schema_version'] == 2:
         old_rule = ('Complete milestones have a scoped proof and route-specific closure evidence. Partial, open, and blocked milestones receive zero until their full acceptance statements are met. Difficulty labels describe the kind of missing theorem; they are not calendar estimates.')
         new_rule = ('Complete atomic gates have a scoped proof and route-specific closure evidence. Partial, open and blocked atoms receive zero. A refined parent records the sum of its complete parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.')
+        graded = is_graded(ledger)
+        if graded:
+            new_rule = ('Complete atomic gates have a scoped proof and route-specific closure evidence. Each atomic gate earns its weight times its grade (default: complete 1, partial 1/2, open 0, blocked 0). A refined parent records the sum of its parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.')
+            old_points = next(line for line in out if line.startswith('These are declared weights of proof obligations.'))
+            out[out.index(old_points)] = (
+                'These are declared weights of proof obligations. They do not estimate a probability of success, '
+                'elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser '
+                'cross-route rubric. A score changes through a reviewed status change or an other-family reviewed '
+                'grade change. The assessment updates below distinguish new proofs from changes of accounting.')
         out = [new_rule if line == old_rule else line for line in out]
         b08 = next(m for m in ledger['milestones'] if m['id'] == 'B08')
         complete_parts = [p['id'] for p, _ in atomic_entries(b08)
@@ -1056,7 +1422,52 @@ def render_readme(ledger, result):
                 '[Frozen map 1.5.0](history/map_1_5_0/README.md) · '
                 '[Overlap route specification](overlap_route_1_6.md)', '',
             ]
-        if 'assessment_updates' in result:
+        if ledger['map_version'] == '1.7.0':
+            breakdown = result['route_credit_breakdown']
+            banner = [
+                '**Map 1.7.0: graded credit; assessment state: ' + result['assessment_state'] + '.**', '',
+                ledger['scoring_revision']['accounting_change_reason'], '',
+                'Each atomic route record earns its exact weight times a grade. Allowed grades: complete 1; '
+                'partial 1/4, 1/2 or 3/4; open or blocked 0 or 1/4. Defaults: complete 1, partial 1/2, open 0, '
+                'blocked 0. A grade other than the default needs a stated basis (clauses met and what remains) '
+                'and sign-off by a reviewer from a different model family than the author. '
+                f'Explicit grades in this ledger: {result["explicit_grade_count"]}.', '',
+                '| Route | Complete gates | Graded credit of incomplete gates | Route score | Main-only score |',
+                '|---|---:|---:|---:|---:|']
+            for route in routes:
+                banner.append('| {} | {} | {} | {} | {} |'.format(
+                    names[route], exact_decimal(breakdown[route]['completed_weight']),
+                    exact_decimal(breakdown[route]['graded_incomplete_credit']),
+                    exact_decimal(result['route_scores'][route]),
+                    exact_decimal(result['main_only_route_scores'][route])))
+            banner += ['', '| Route | ' + ' | '.join('grade ' + label for label in result['grade_counts'][routes[0]])
+                       + ' |', '|---|' + '---:|' * len(result['grade_counts'][routes[0]])]
+            for route in routes:
+                banner.append('| ' + names[route] + ' | ' + ' | '.join(
+                    str(count) for count in result['grade_counts'][route].values()) + ' |')
+            banner += ['', '[Frozen map 1.6.0](history/map_1_6_0/README.md) · '
+                       '[Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)', '']
+        if 'assessment_updates' in result and graded:
+            audit = result['scoring_revision']['completion_audit']
+            banner += ['**Completion record (status changes and proof anchors kept from map 1.6.0):**', '',
+                       '| Route | Old-evidence baseline | Historical accepted proof | Later accepted proofs | '
+                       'Complete gates | Graded credit of incomplete gates | Current score |',
+                       '|---|---:|---:|---:|---:|---:|---:|']
+            for route in routes:
+                def value(record):
+                    return Fraction(record['numerator'], record['denominator'])
+                later = sum((value(update['route_point_deltas_rational'][route])
+                             for update in result['assessment_updates']), Fraction(0))
+                banner.append('| {} | {} | {} | {} | {} | {} | {} |'.format(
+                    names[route], exact_decimal(value(audit['no_new_proof_route_scores_rational'][route])),
+                    exact_decimal(value(audit['new_mathematical_score_increment_rational'][route])),
+                    exact_decimal(later), exact_decimal(result['route_credit_breakdown'][route]['completed_weight']),
+                    exact_decimal(result['route_credit_breakdown'][route]['graded_incomplete_credit']),
+                    exact_decimal(result['route_scores'][route])))
+            banner += ['', 'Only ledger updates strictly after the accepted map 1.6.0 accounting revision '
+                       f'`{audit["accepted_revision_commit"]}` appear in the assessment update list. '
+                       'Every later accounting-only increment is zero; completed parents receive no additional credit.', '']
+        elif 'assessment_updates' in result:
             revision = result['scoring_revision']
             banner += ['**Post-refinement proof accounting under the unchanged map:**', '',
                        '| Route | Historical old-evidence baseline | Historical accepted proof | Later accepted proofs | Current score |',

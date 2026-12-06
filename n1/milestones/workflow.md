@@ -35,19 +35,30 @@ unrefined leaf inside B08. All five original B08 parts retain their
 acceptance and one-fifth budgets. B08.2 is divided into two atomic
 tenths: finite physical domains on one allowed simultaneous coupling
 family, and the remaining physical conditioning on actual tuning domains.
-Each complete leaf earns its whole weight; every incomplete leaf earns
-zero. Refined groups sum descendant leaf credit without an additional
+Refined groups sum descendant leaf credit without an additional
 parent award. The full original B08 and retained B08.2 scope remain
 uncompleted until their entire conjunctions are proved. The prior maps
 remain reproducible in [map 1.0.0](history/map_1_0_0/assessment.json) and
 [map 1.1.0](history/map_1_1_0/assessment.json).
 
-| Status | Meaning | Credit |
-|---|---|---:|
-| complete | A proof in the recorded evidence supplies every acceptance condition at the stated scope, and the scope audit has passed | Full weight |
-| partial | Useful results exist, but a named hypothesis, uniformity statement, part of the source family, or limit is still missing | 0 |
-| open | The required proof is not supplied by the assessed evidence | 0 |
-| blocked | A named obstruction or unresolved prerequisite currently prevents the proposed route from meeting the statement | 0 |
+| Status | Meaning | Default grade | Allowed grades |
+|---|---|---:|---|
+| complete | A proof in the recorded evidence supplies every acceptance condition at the stated scope, and the scope audit has passed | 1 | 1 |
+| partial | Useful results exist, but a named hypothesis, uniformity statement, part of the source family, or limit is still missing | 1/2 | 1/4, 1/2, 3/4 |
+| open | The required proof is not supplied by the assessed evidence | 0 | 0, 1/4 |
+| blocked | A named obstruction or unresolved prerequisite currently prevents the proposed route from meeting the statement | 0 | 0, 1/4 |
+
+Since map 1.7.0 (rule `graded_v1`) every atomic route record earns its
+exact weight times its grade. A record without a `grade` field has the
+default grade of its status. A grade other than the default needs:
+
+- `grade_basis`: which acceptance clauses are met and what remains;
+- `grade_review`: `reviewer`, `reviewer_family`, `author_family` and
+  `evidence` (pinned ledger sources, at least one `scope_review`). The
+  reviewer must be from a different model family than the author.
+
+A status change still needs the full acceptance statement and a
+separate scope review. A refined parent has no grade of its own.
 
 “Complete” records the assessed research evidence. It does not imply
 external human refereeing or machine-checked formalization. Explicitly
@@ -83,11 +94,13 @@ The local joint Batalin–Vilkovisky construction is an auxiliary method
 until it is matched to a complete physical measure; it is not a source
 of automatically transferable physical credit.
 
-For each route, add the weights of its complete atomic gates. The
+For each route, add weight times grade over its atomic gates. The
 headline construction score is the largest of those four sums. The
-research-coverage score counts an atomic gate once if any route completes
-it. Coverage is displayed separately and must never be reported as the
-completion percentage of one constructed theory.
+research-coverage score adds, for each atomic gate, its weight times its
+highest grade on any route. The main-only score counts a record only when
+all its closure evidence is on the assessed main commit. Coverage is
+displayed separately and must never be reported as the completion
+percentage of one constructed theory.
 
 Theorems can sometimes be applied separately to two measures. For
 example, a pointwise fermionic identity may not use the gauge action,
@@ -171,6 +184,9 @@ version introduces an atomic ledger and separately coherent route
 totals. It must not be forced to reproduce that number.
 
 ## 7. Exact recursive accounting in schema 2
+
+Sections 7–12 record maps 1.1.0–1.6.0, which used whole-weight credit.
+Section 13 gives the current graded rule.
 
 Each refined record retains its declared point budget. Each child has
 a positive integer `credit_units`, and its absolute point weight is
@@ -274,7 +290,7 @@ mathematical increment in the revision. The map-1.3.0 assessment remains
 `5/100+5/100+8/100=9/50` is unproved actual tuning, so refinement alone
 cannot give `203/5 = 40.60`.
 
-Only complete leaf weights are summed, with no parent bonus. The proposal
+Map 1.4.0 summed only complete leaf weights, with no parent bonus. The proposal
 has 85 atomic gates in the same 75 milestones and 100-point total. All
 previous credit and native totals25/26 remain. The revision stays pending
 until distinct scientific and implementation reviews, actual immutable
@@ -331,11 +347,24 @@ one new point under the unchanged map, producing overlap11. Its same-cutoff
 mass endpoint does not establish B08 tuning, C14 integrability or continuum
 convergence. See [the exact route specification](overlap_route_1_6.md).
 
-Every later award must still name an actual new proof commit, complete
-previously uncredited atoms on its own route, preserve zero accounting-only
-increment and pass distinct review. A route's historical baseline atoms and
+Every later status change to complete must still name an actual new proof
+commit, complete previously uncredited atoms on its own route, preserve
+zero accounting-only increment and pass distinct review. A route's historical baseline atoms and
 proof updates cannot be replayed. The prior three-route score dictionaries
 retain their original domain; the newly assessed route is recorded separately.
 The new validator also checks the frozen map's acceptance/weight/dependency
 tree and requires both proof and distinct scope-review evidence for overlap
 credit. Research and scoring PRs remain separate.
+
+## 13. Map 1.7.0: graded credit
+
+The owner directive of 6 December 2026 replaces whole-weight-only credit
+with graded steps (section 2). No status, weight, acceptance clause,
+dependency, evidence pin or route changed. Default grades give native
+39.8/37.8, Wilson 47.08 and overlap 38.8 (main-only 34.8/32.8/6.6/24.8;
+coverage 52.4). Map 1.6.0 is frozen in `history/map_1_6_0/` and still
+scores 25/26/40.48/36.8. Its scoring block and accepted revision are kept
+in the ledger as `scoring.legacy_map_1_6_0` and
+`scoring_revision.completion_audit`; the validator runs every map 1.6.0
+check on that legacy view, so status changes and proof anchors keep
+their audit.

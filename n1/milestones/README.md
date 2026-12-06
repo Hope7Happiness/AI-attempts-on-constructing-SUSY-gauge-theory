@@ -1,25 +1,39 @@
 # N=1 SU(2): a revisable 100-point construction map
 
-**75 concrete milestones · 100 points · version 1.6.0 · assessed 2026-12-05.**
+**75 concrete milestones · 100 points · version 1.7.0 · assessed 2026-12-06.**
 
-**Map 1.6.0: independent adjoint overlap route; assessment state: reviewed.**
+**Map 1.7.0: graded credit; assessment state: reviewed.**
 
-Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
+Map 1.7.0 changes only the credit rule. Each atomic route record earns its exact weight times a grade (default: complete 1, partial 1/2, open 0, blocked 0); this replaces whole-weight-only accounting. No status, weight, acceptance clause, dependency, evidence pin or route changed, and no new science is claimed. The map 1.6.0 completion record is kept as the completion audit.
 
-The 75 existing milestone identifiers, 86 atomic gates and all six category budgets are unchanged. The overlap route has its own evidence and score; no Wilson or native credit is transferred automatically. Earlier routes retain their recorded evidence availability; their historical main-only labels were not re-audited by this route addition.
+Each atomic route record earns its exact weight times a grade. Allowed grades: complete 1; partial 1/4, 1/2 or 3/4; open or blocked 0 or 1/4. Defaults: complete 1, partial 1/2, open 0, blocked 0. A grade other than the default needs a stated basis (clauses met and what remains) and sign-off by a reviewer from a different model family than the author. Explicit grades in this ledger: 0.
 
-[Frozen map 1.5.0](history/map_1_5_0/README.md) · [Overlap route specification](overlap_route_1_6.md)
-
-**Post-refinement proof accounting under the unchanged map:**
-
-| Route | Historical old-evidence baseline | Historical accepted proof | Later accepted proofs | Current score |
+| Route | Complete gates | Graded credit of incomplete gates | Route score | Main-only score |
 |---|---:|---:|---:|---:|
-| Native original | 25 | 0 | 0 | 25 |
-| Native four-corner | 26 | 0 | 0 | 26 |
-| Wilson–Majorana | 1012/25 | 0 | 0 | 40.48 |
-| Adjoint overlap | 10 | 0 | 134/5 | 36.8 |
+| Native original | 25 | 14.8 | 39.8 | 34.8 |
+| Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
+| Wilson–Majorana | 40.48 | 6.6 | 47.08 | 6.6 |
+| Adjoint overlap | 36.8 | 2 | 38.8 | 24.8 |
 
-Only ledger updates strictly after the unique accepted accounting revision `d712caa70bd46cc6ddf427afa395af3f0edb82f0` appear in the assessment update list. Every later accounting-only increment is zero. The original refinement and full ledger history remain unchanged; completed parents receive no additional credit.
+| Route | grade 1 | grade 3/4 | grade 1/2 | grade 1/4 | grade 0 |
+|---|---:|---:|---:|---:|---:|
+| Native original | 24 | 0 | 25 | 0 | 37 |
+| Native four-corner | 25 | 0 | 21 | 0 | 40 |
+| Wilson–Majorana | 44 | 0 | 9 | 0 | 33 |
+| Adjoint overlap | 43 | 0 | 3 | 0 | 40 |
+
+[Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
+
+**Completion record (status changes and proof anchors kept from map 1.6.0):**
+
+| Route | Old-evidence baseline | Historical accepted proof | Later accepted proofs | Complete gates | Graded credit of incomplete gates | Current score |
+|---|---:|---:|---:|---:|---:|---:|
+| Native original | 25 | 0 | 0 | 25 | 14.8 | 39.8 |
+| Native four-corner | 26 | 0 | 0 | 26 | 11.8 | 37.8 |
+| Wilson–Majorana | 40.48 | 0 | 0 | 40.48 | 6.6 | 47.08 |
+| Adjoint overlap | 10 | 0 | 26.8 | 36.8 | 2 | 38.8 |
+
+Only ledger updates strictly after the accepted map 1.6.0 accounting revision `d712caa70bd46cc6ddf427afa395af3f0edb82f0` appear in the assessment update list. Every later accounting-only increment is zero; completed parents receive no additional credit.
 
 [Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)
 
@@ -33,26 +47,26 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route: 40.48/100, including scoped proof evidence in open pull requests. Main-only strongest route: 22.8/100.**
+**Strongest coherent route: 47.08/100, including scoped proof evidence in open pull requests. Main-only strongest route: 34.8/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
 | [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 10 | 10 |
-| [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 1 | 1 | 8.48 | 4.8 |
-| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 9 | 9 | 16 | 16 |
-| [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 0 | 0 | 0 | 0 |
-| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 5 | 6 | 6 | 6 |
+| [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 8.58 | 5.3 |
+| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 17 | 17.5 |
+| [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 3.5 | 1.5 | 4 | 0 |
+| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 7.5 | 6 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 0 | 0 |
-| **Total** | **75** | **100** | **25** | **26** | **40.48** | **36.8** |
+| **Total** | **75** | **100** | **39.8** | **37.8** | **47.08** | **38.8** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 20 | 21 | 0 | 22.8 |
-| Assessed main plus reviewed open pull requests | 25 | 26 | 40.48 | 36.8 |
+| Assessed main only | 34.8 | 32.8 | 6.6 | 24.8 |
+| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 47.08 | 38.8 |
 
-The cross-route inventory covers **40.8/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
+The cross-route inventory covers **52.4/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
 
-These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.
+These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. A score changes through a reviewed status change or an other-family reviewed grade change. The assessment updates below distinguish new proofs from changes of accounting.
 
 **No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.
 
@@ -79,7 +93,7 @@ C11–C18 organize the critical local domain, actual small-field and complementa
 
 The identifiers are stable labels, not a chronological sorting rule. D10 removes the physical-volume boundary in Euclidean space. D06–D07 then establish full covariance and positivity of that whole-space hierarchy; D11 identifies the intended global theory and surviving interaction witness. D08 performs the spacetime reconstruction, after those hypotheses are proved. Controlled volume-first or joint limits are permitted when their compatibility is established.
 
-Complete atomic gates have a scoped proof and route-specific closure evidence. Partial, open and blocked atoms receive zero. A refined parent records the sum of its complete parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.
+Complete atomic gates have a scoped proof and route-specific closure evidence. Each atomic gate earns its weight times its grade (default: complete 1, partial 1/2, open 0, blocked 0). A refined parent records the sum of its parts while retaining the original aggregate scientific status; it is not counted twice. Difficulty labels describe the missing theorem and are not calendar estimates.
 
 ## Evidence baseline and maintenance
 

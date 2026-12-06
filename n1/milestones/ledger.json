@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "map_version": "1.6.0",
-  "assessment_date": "2026-12-05",
+  "map_version": "1.7.0",
+  "assessment_date": "2026-12-06",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "assessed_main": "f5a70c8095f2c7d8b055e1ace2926872500021e4",
@@ -1665,13 +1665,26 @@
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with a complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "scoring": {
     "total": 100,
-    "atomic_credit": "Each unrefined milestone or nested part earns its whole exact weight only when complete; partial, open and blocked atoms earn zero. A refined parent receives the sum of complete parts and no additional parent credit.",
+    "rule": "graded_v1",
+    "atomic_credit": "Each unrefined milestone or leaf part earns its exact weight times its route grade. A refined parent receives the sum of its leaves and no additional parent credit.",
+    "grades": "A grade is 0, 1/4, 1/2, 3/4 or 1. Default by status: complete 1, partial 1/2, open 0, blocked 0. Allowed explicit grades: complete 1; partial 1/4, 1/2 or 3/4; open or blocked 0 or 1/4.",
+    "grade_raise": "A grade other than the status default needs grade_basis (the acceptance clauses met and what remains) and grade_review signed by a reviewer from a different model family than the author, citing pinned scope_review evidence.",
     "headline": "Maximum of the coherent route totals, never their union.",
-    "coverage": "Sum of milestone weights completed on at least one route; an inventory, not a constructed-theory percentage.",
-    "main_only": "Count a complete route milestone only when all its closure evidence is present at the assessed main commit.",
+    "coverage": "Sum over atomic gates of weight times the highest grade on any route; an inventory, not a constructed-theory percentage.",
+    "main_only": "Count a route record's graded credit only when all its closure evidence is present at the assessed main commit.",
     "interpretation": "Declared proof-obligation weights; neither success probability, work time, nor fraction of a known proof length.",
     "historical_25": "Earlier cross-route research-program assessment under a different rubric; retained historically and not arithmetically comparable with this map.",
-    "nested_credit": "Part weights are positive integer credit_units divided by their parent credit_divisor; they sum exactly to the unchanged parent weight. All sums use Fraction arithmetic and terminating exact decimal serialization."
+    "nested_credit": "Part weights are positive integer credit_units divided by their parent credit_divisor; they sum exactly to the unchanged parent weight. All sums use Fraction arithmetic and terminating exact decimal serialization.",
+    "legacy_map_1_6_0": {
+      "total": 100,
+      "atomic_credit": "Each unrefined milestone or nested part earns its whole exact weight only when complete; partial, open and blocked atoms earn zero. A refined parent receives the sum of complete parts and no additional parent credit.",
+      "headline": "Maximum of the coherent route totals, never their union.",
+      "coverage": "Sum of milestone weights completed on at least one route; an inventory, not a constructed-theory percentage.",
+      "main_only": "Count a complete route milestone only when all its closure evidence is present at the assessed main commit.",
+      "interpretation": "Declared proof-obligation weights; neither success probability, work time, nor fraction of a known proof length.",
+      "historical_25": "Earlier cross-route research-program assessment under a different rubric; retained historically and not arithmetically comparable with this map.",
+      "nested_credit": "Part weights are positive integer credit_units divided by their parent credit_divisor; they sum exactly to the unchanged parent weight. All sums use Fraction arithmetic and terminating exact decimal serialization."
+    }
   },
   "categories": [
     {
@@ -16488,7 +16501,7 @@
               ]
             }
           ],
-          "credit_conjunction": "The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only its complete leaf weights and no separate credit; it becomes complete only when both atoms and its original full scope are complete."
+          "credit_conjunction": "The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only the graded credit of its leaves and no separate credit; it becomes complete only when both atoms and its original full scope are complete."
         },
         {
           "id": "B08.3",
@@ -17840,7 +17853,7 @@
               ]
             }
           ],
-          "credit_conjunction": "All six children together must satisfy every unchanged original B08.3 generic, route-specific and scope clause. The original parent acceptance, scope, route acceptance, dependencies and one-fifth budget are retained. B08.3.5 retains the entire actual admissible tuning or controlled-residual remainder and all physical quantifiers. The shared current supplier is counted once and cannot discharge the actual signs or existence. Each child admits discharge by a complete alternative original B08.3 proof, including a controlled-residual construction; no particular current norm or sign route becomes mandatory for such a complete proof. Only complete leaf weights are summed, without extra parent credit.",
+          "credit_conjunction": "All six children together must satisfy every unchanged original B08.3 generic, route-specific and scope clause. The original parent acceptance, scope, route acceptance, dependencies and one-fifth budget are retained. B08.3.5 retains the entire actual admissible tuning or controlled-residual remainder and all physical quantifiers. The shared current supplier is counted once and cannot discharge the actual signs or existence. Each child admits discharge by a complete alternative original B08.3 proof, including a controlled-residual construction; no particular current norm or sign route becomes mandatory for such a complete proof. Leaf weights times grades are summed, without extra parent credit.",
           "common_witness_rule": "Every actual-sign or tuning claim refers to the same construction manifest, required regulator family, physical prescription, coupling data and ordered intervals. In particular, if K0 is chosen it is a single fixed positive constant shared by all cutoffs and children. Separate existential choices of K0 for different children cannot be combined. No manifest statement or choice itself earns points."
         },
         {
@@ -18315,7 +18328,7 @@
         }
       ],
       "credit_conjunction": "The five complete parts together must meet every unchanged original B08 acceptance clause on the same regulator route. They separate the physical prescription and exact finite response; well-posedness; actual tuning or quantitatively sufficient physical residuals at each required regulator; one compatible interacting trajectory with additive tuning; and its required locality/full-source domain with physical soft-mass identification. Exact roots, endpoint brackets, a particular coupled blocking map and any specific comparison norm are proof methods, not new universal requirements. For the original Wilson RC, a quantitatively controlled residual with N times the original Ward mass tending to zero is allowed throughout parts 3-5. The original B01/C13/A09 dependency links are retained. No complete C14/C15 theorem, physical mass gap or extra continuum theorem is added. The whole original parent is complete only when every part and the original aggregate scope are complete. While the parent is incomplete, complete parts receive their declared whole weights under map 1.1 only; the parent is never counted again.",
-      "credit_refinement_conjunction": "All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. The complete atomic leaves earn their whole declared weights; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text."
+      "credit_refinement_conjunction": "All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. Each atomic leaf earns its declared weight times its grade; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text."
     },
     {
       "id": "B09",
@@ -29593,27 +29606,25 @@
   ],
   "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route.",
   "scoring_revision": {
-    "from_map_version": "1.5.0",
-    "to_map_version": "1.6.0",
-    "kind": "independent_route_addition_with_old_evidence_baseline",
-    "date": "2026-12-05",
+    "from_map_version": "1.6.0",
+    "to_map_version": "1.7.0",
+    "kind": "graded_credit_rule",
+    "date": "2026-12-06",
     "timezone": "Asia/Shanghai",
-    "human_operator": "Li Botao",
-    "implementation_author": "ChatGPT GPT-6 Astra Pro root",
-    "scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
-    "user_request": "Define an independent overlap score and continue research toward51; submit checkpoints.",
-    "parent_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-    "previous_assessment_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
-    "previous_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
-    "previous_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
-    "previous_assessment_path": "history/map_1_5_0/assessment.json",
-    "original_map_version": "1.5.0",
-    "original_assessment_path": "history/map_1_5_0/assessment.json",
-    "original_route_scores": {
-      "native_original": 25,
-      "native_corners": 26,
-      "wilson_majorana": 40.48
+    "review_status": "accepted",
+    "review_basis": "owner_directive",
+    "owner_directive": {
+      "date": "2026-12-06",
+      "text": "change the score system: completely avoid \"A milestone scores only when it is fully complete\" like terms. Owner choices: credit rule = Graded steps; who may raise a grade = Other-family review (a reviewer from a different model family than the author must sign off a grade raise, as for status changes)."
     },
+    "implementation_author": "Claude Opus 5.5 (Anthropic)",
+    "implementation_author_family": "Claude",
+    "distinct_code_review": "pending",
+    "review_evidence": [],
+    "parent_commit": "ea3890d56f78fd25f3803146ed8a6b1e797dc404",
+    "previous_ledger_blob": "218e7780453dd525c106a1fb6db2398674290517",
+    "previous_assessment_path": "history/map_1_6_0/assessment.json",
+    "accounting_change_reason": "Map 1.7.0 changes only the credit rule. Each atomic route record earns its exact weight times a grade (default: complete 1, partial 1/2, open 0, blocked 0); this replaces whole-weight-only accounting. No status, weight, acceptance clause, dependency, evidence pin or route changed, and no new science is claimed. The map 1.6.0 completion record is kept as the completion audit.",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 25,
@@ -29626,51 +29637,55 @@
       "wilson_majorana": {
         "numerator": 1012,
         "denominator": 25
+      },
+      "adjoint_overlap": {
+        "numerator": 184,
+        "denominator": 5
       }
     },
-    "revised_accounting_baseline_rational": {
+    "graded_increment_rational": {
       "native_original": {
-        "numerator": 25,
-        "denominator": 1
+        "numerator": 74,
+        "denominator": 5
       },
       "native_corners": {
-        "numerator": 26,
-        "denominator": 1
+        "numerator": 59,
+        "denominator": 5
       },
       "wilson_majorana": {
-        "numerator": 1012,
+        "numerator": 33,
+        "denominator": 5
+      },
+      "adjoint_overlap": {
+        "numerator": 2,
+        "denominator": 1
+      }
+    },
+    "revised_route_scores_rational": {
+      "native_original": {
+        "numerator": 199,
+        "denominator": 5
+      },
+      "native_corners": {
+        "numerator": 189,
+        "denominator": 5
+      },
+      "wilson_majorana": {
+        "numerator": 1177,
         "denominator": 25
       },
       "adjoint_overlap": {
-        "numerator": 10,
-        "denominator": 1
+        "numerator": 194,
+        "denominator": 5
       }
     },
-    "no_new_proof_route_scores_rational": {
+    "previous_main_only_route_scores_rational": {
       "native_original": {
-        "numerator": 25,
+        "numerator": 20,
         "denominator": 1
       },
       "native_corners": {
-        "numerator": 26,
-        "denominator": 1
-      },
-      "wilson_majorana": {
-        "numerator": 1012,
-        "denominator": 25
-      },
-      "adjoint_overlap": {
-        "numerator": 10,
-        "denominator": 1
-      }
-    },
-    "new_mathematical_score_increment_rational": {
-      "native_original": {
-        "numerator": 0,
-        "denominator": 1
-      },
-      "native_corners": {
-        "numerator": 0,
+        "numerator": 21,
         "denominator": 1
       },
       "wilson_majorana": {
@@ -29678,382 +29693,509 @@
         "denominator": 1
       },
       "adjoint_overlap": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 114,
+        "denominator": 5
       }
     },
-    "accounting_only_score_increment_rational": {
+    "graded_main_only_increment_rational": {
       "native_original": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 74,
+        "denominator": 5
       },
       "native_corners": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 59,
+        "denominator": 5
       },
       "wilson_majorana": {
-        "numerator": 0,
-        "denominator": 1
+        "numerator": 33,
+        "denominator": 5
       },
       "adjoint_overlap": {
-        "numerator": 10,
+        "numerator": 2,
         "denominator": 1
       }
     },
-    "added_routes": [
-      "adjoint_overlap"
-    ],
-    "previously_unassessed_routes": [
-      "adjoint_overlap"
-    ],
-    "old_to_new": {
-      "A01": [
-        "A01"
-      ],
-      "A02": [
-        "A02"
-      ],
-      "A03": [
-        "A03"
-      ],
-      "A04": [
-        "A04"
-      ],
-      "A05": [
-        "A05"
-      ],
-      "A06": [
-        "A06"
-      ],
-      "A07": [
-        "A07"
-      ],
-      "A08": [
-        "A08"
-      ],
-      "A09": [
-        "A09"
-      ],
-      "B01": [
-        "B01"
-      ],
-      "B02": [
-        "B02"
-      ],
-      "B03": [
-        "B03"
-      ],
-      "B04": [
-        "B04"
-      ],
-      "B05": [
-        "B05"
-      ],
-      "B06": [
-        "B06"
-      ],
-      "B07": [
-        "B07"
-      ],
-      "B08": [
-        "B08"
-      ],
-      "B09": [
-        "B09"
-      ],
-      "B10": [
-        "B10"
-      ],
-      "C01": [
-        "C01"
-      ],
-      "C02": [
-        "C02"
-      ],
-      "C03": [
-        "C03"
-      ],
-      "C04": [
-        "C04"
-      ],
-      "C05": [
-        "C05"
-      ],
-      "C06": [
-        "C06"
-      ],
-      "C07": [
-        "C07"
-      ],
-      "C08": [
-        "C08"
-      ],
-      "C09": [
-        "C09"
-      ],
-      "C10": [
-        "C10"
-      ],
-      "C11": [
-        "C11"
-      ],
-      "C12": [
-        "C12"
-      ],
-      "C13": [
-        "C13"
-      ],
-      "C14": [
-        "C14"
-      ],
-      "C15": [
-        "C15"
-      ],
-      "C16": [
-        "C16"
-      ],
-      "C17": [
-        "C17"
-      ],
-      "C18": [
-        "C18"
-      ],
-      "D01": [
-        "D01"
-      ],
-      "D02": [
-        "D02"
-      ],
-      "D03": [
-        "D03"
-      ],
-      "D04": [
-        "D04"
-      ],
-      "D05": [
-        "D05"
-      ],
-      "D06": [
-        "D06"
-      ],
-      "D07": [
-        "D07"
-      ],
-      "D08": [
-        "D08"
-      ],
-      "D09": [
-        "D09"
-      ],
-      "D10": [
-        "D10"
-      ],
-      "D11": [
-        "D11"
-      ],
-      "D12": [
-        "D12"
-      ],
-      "E01": [
-        "E01"
-      ],
-      "E02": [
-        "E02"
-      ],
-      "E03": [
-        "E03"
-      ],
-      "E04": [
-        "E04"
-      ],
-      "E05": [
-        "E05"
-      ],
-      "E06": [
-        "E06"
-      ],
-      "E07": [
-        "E07"
-      ],
-      "E08": [
-        "E08"
-      ],
-      "E09": [
-        "E09"
-      ],
-      "E10": [
-        "E10"
-      ],
-      "E11": [
-        "E11"
-      ],
-      "E12": [
-        "E12"
-      ],
-      "E13": [
-        "E13"
-      ],
-      "E14": [
-        "E14"
-      ],
-      "E15": [
-        "E15"
-      ],
-      "E16": [
-        "E16"
-      ],
-      "F01": [
-        "F01"
-      ],
-      "F02": [
-        "F02"
-      ],
-      "F03": [
-        "F03"
-      ],
-      "F04": [
-        "F04"
-      ],
-      "F05": [
-        "F05"
-      ],
-      "F06": [
-        "F06"
-      ],
-      "F07": [
-        "F07"
-      ],
-      "F08": [
-        "F08"
-      ],
-      "F09": [
-        "F09"
-      ],
-      "F10": [
-        "F10"
-      ]
-    },
-    "baseline_completed_route_atoms": [
-      "adjoint_overlap:A01",
-      "adjoint_overlap:A02",
-      "adjoint_overlap:A03",
-      "adjoint_overlap:A04",
-      "adjoint_overlap:A05",
-      "adjoint_overlap:A06",
-      "adjoint_overlap:A07",
-      "adjoint_overlap:A08",
-      "adjoint_overlap:B01",
-      "native_corners:A01",
-      "native_corners:A02",
-      "native_corners:A03",
-      "native_corners:A04",
-      "native_corners:A05",
-      "native_corners:A06",
-      "native_corners:A07",
-      "native_corners:A08",
-      "native_corners:A09",
-      "native_corners:B01",
-      "native_corners:C01",
-      "native_corners:C02",
-      "native_corners:C03",
-      "native_corners:C04",
-      "native_corners:C05",
-      "native_corners:C06",
-      "native_corners:C08",
-      "native_corners:C09",
-      "native_corners:C10",
-      "native_corners:E01",
-      "native_corners:E02",
-      "native_corners:E03",
-      "native_corners:E04",
-      "native_corners:E05",
-      "native_corners:E06",
-      "native_original:A01",
-      "native_original:A02",
-      "native_original:A03",
-      "native_original:A04",
-      "native_original:A05",
-      "native_original:A06",
-      "native_original:A07",
-      "native_original:A08",
-      "native_original:A09",
-      "native_original:B01",
-      "native_original:C01",
-      "native_original:C02",
-      "native_original:C03",
-      "native_original:C04",
-      "native_original:C05",
-      "native_original:C06",
-      "native_original:C08",
-      "native_original:C09",
-      "native_original:C10",
-      "native_original:E02",
-      "native_original:E03",
-      "native_original:E04",
-      "native_original:E05",
-      "native_original:E06",
-      "wilson_majorana:A01",
-      "wilson_majorana:A02",
-      "wilson_majorana:A03",
-      "wilson_majorana:A04",
-      "wilson_majorana:A05",
-      "wilson_majorana:A06",
-      "wilson_majorana:A07",
-      "wilson_majorana:A08",
-      "wilson_majorana:A09",
-      "wilson_majorana:B01",
-      "wilson_majorana:B02",
-      "wilson_majorana:B03",
-      "wilson_majorana:B04",
-      "wilson_majorana:B05",
-      "wilson_majorana:B06",
-      "wilson_majorana:B07",
-      "wilson_majorana:B08.1",
-      "wilson_majorana:B08.2.1",
-      "wilson_majorana:B08.2.2.1",
-      "wilson_majorana:B08.2.2.2",
-      "wilson_majorana:B08.3.1",
-      "wilson_majorana:B08.3.2",
-      "wilson_majorana:B08.3.4",
-      "wilson_majorana:B08.3.6",
-      "wilson_majorana:B10",
-      "wilson_majorana:C01",
-      "wilson_majorana:C02",
-      "wilson_majorana:C03",
-      "wilson_majorana:C04",
-      "wilson_majorana:C05",
-      "wilson_majorana:C06",
-      "wilson_majorana:C07",
-      "wilson_majorana:C08",
-      "wilson_majorana:C09",
-      "wilson_majorana:C10",
-      "wilson_majorana:C11",
-      "wilson_majorana:C12",
-      "wilson_majorana:C13",
-      "wilson_majorana:E01",
-      "wilson_majorana:E02",
-      "wilson_majorana:E03",
-      "wilson_majorana:E04",
-      "wilson_majorana:E05",
-      "wilson_majorana:E06"
-    ],
-    "atomic_gate_count": 86,
-    "category_budgets_unchanged": true,
-    "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-    "review_status": "accepted",
-    "review_evidence": [
-      {
-        "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
-        "sections": "Full independent 86-atom review",
-        "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+    "revised_main_only_route_scores_rational": {
+      "native_original": {
+        "numerator": 174,
+        "denominator": 5
       },
-      {
-        "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
-        "sections": "Actual implementation and output preservation review",
-        "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
+      "native_corners": {
+        "numerator": 164,
+        "denominator": 5
+      },
+      "wilson_majorana": {
+        "numerator": 33,
+        "denominator": 5
+      },
+      "adjoint_overlap": {
+        "numerator": 124,
+        "denominator": 5
       }
-    ],
-    "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."
+    },
+    "completion_audit": {
+      "from_map_version": "1.5.0",
+      "to_map_version": "1.6.0",
+      "kind": "independent_route_addition_with_old_evidence_baseline",
+      "date": "2026-12-05",
+      "timezone": "Asia/Shanghai",
+      "human_operator": "Li Botao",
+      "implementation_author": "ChatGPT GPT-6 Astra Pro root",
+      "scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_score_review",
+      "user_request": "Define an independent overlap score and continue research toward51; submit checkpoints.",
+      "parent_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "previous_assessment_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
+      "previous_ledger_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+      "previous_assessment_blob": "e253fdda1645619f74d8a6841bd0f99ff0d7bf1a",
+      "previous_assessment_path": "history/map_1_5_0/assessment.json",
+      "original_map_version": "1.5.0",
+      "original_assessment_path": "history/map_1_5_0/assessment.json",
+      "original_route_scores": {
+        "native_original": 25,
+        "native_corners": 26,
+        "wilson_majorana": 40.48
+      },
+      "previous_route_scores_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1012,
+          "denominator": 25
+        }
+      },
+      "revised_accounting_baseline_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1012,
+          "denominator": 25
+        },
+        "adjoint_overlap": {
+          "numerator": 10,
+          "denominator": 1
+        }
+      },
+      "no_new_proof_route_scores_rational": {
+        "native_original": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 26,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 1012,
+          "denominator": 25
+        },
+        "adjoint_overlap": {
+          "numerator": 10,
+          "denominator": 1
+        }
+      },
+      "new_mathematical_score_increment_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 0,
+          "denominator": 1
+        }
+      },
+      "accounting_only_score_increment_rational": {
+        "native_original": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "native_corners": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "wilson_majorana": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "adjoint_overlap": {
+          "numerator": 10,
+          "denominator": 1
+        }
+      },
+      "added_routes": [
+        "adjoint_overlap"
+      ],
+      "previously_unassessed_routes": [
+        "adjoint_overlap"
+      ],
+      "old_to_new": {
+        "A01": [
+          "A01"
+        ],
+        "A02": [
+          "A02"
+        ],
+        "A03": [
+          "A03"
+        ],
+        "A04": [
+          "A04"
+        ],
+        "A05": [
+          "A05"
+        ],
+        "A06": [
+          "A06"
+        ],
+        "A07": [
+          "A07"
+        ],
+        "A08": [
+          "A08"
+        ],
+        "A09": [
+          "A09"
+        ],
+        "B01": [
+          "B01"
+        ],
+        "B02": [
+          "B02"
+        ],
+        "B03": [
+          "B03"
+        ],
+        "B04": [
+          "B04"
+        ],
+        "B05": [
+          "B05"
+        ],
+        "B06": [
+          "B06"
+        ],
+        "B07": [
+          "B07"
+        ],
+        "B08": [
+          "B08"
+        ],
+        "B09": [
+          "B09"
+        ],
+        "B10": [
+          "B10"
+        ],
+        "C01": [
+          "C01"
+        ],
+        "C02": [
+          "C02"
+        ],
+        "C03": [
+          "C03"
+        ],
+        "C04": [
+          "C04"
+        ],
+        "C05": [
+          "C05"
+        ],
+        "C06": [
+          "C06"
+        ],
+        "C07": [
+          "C07"
+        ],
+        "C08": [
+          "C08"
+        ],
+        "C09": [
+          "C09"
+        ],
+        "C10": [
+          "C10"
+        ],
+        "C11": [
+          "C11"
+        ],
+        "C12": [
+          "C12"
+        ],
+        "C13": [
+          "C13"
+        ],
+        "C14": [
+          "C14"
+        ],
+        "C15": [
+          "C15"
+        ],
+        "C16": [
+          "C16"
+        ],
+        "C17": [
+          "C17"
+        ],
+        "C18": [
+          "C18"
+        ],
+        "D01": [
+          "D01"
+        ],
+        "D02": [
+          "D02"
+        ],
+        "D03": [
+          "D03"
+        ],
+        "D04": [
+          "D04"
+        ],
+        "D05": [
+          "D05"
+        ],
+        "D06": [
+          "D06"
+        ],
+        "D07": [
+          "D07"
+        ],
+        "D08": [
+          "D08"
+        ],
+        "D09": [
+          "D09"
+        ],
+        "D10": [
+          "D10"
+        ],
+        "D11": [
+          "D11"
+        ],
+        "D12": [
+          "D12"
+        ],
+        "E01": [
+          "E01"
+        ],
+        "E02": [
+          "E02"
+        ],
+        "E03": [
+          "E03"
+        ],
+        "E04": [
+          "E04"
+        ],
+        "E05": [
+          "E05"
+        ],
+        "E06": [
+          "E06"
+        ],
+        "E07": [
+          "E07"
+        ],
+        "E08": [
+          "E08"
+        ],
+        "E09": [
+          "E09"
+        ],
+        "E10": [
+          "E10"
+        ],
+        "E11": [
+          "E11"
+        ],
+        "E12": [
+          "E12"
+        ],
+        "E13": [
+          "E13"
+        ],
+        "E14": [
+          "E14"
+        ],
+        "E15": [
+          "E15"
+        ],
+        "E16": [
+          "E16"
+        ],
+        "F01": [
+          "F01"
+        ],
+        "F02": [
+          "F02"
+        ],
+        "F03": [
+          "F03"
+        ],
+        "F04": [
+          "F04"
+        ],
+        "F05": [
+          "F05"
+        ],
+        "F06": [
+          "F06"
+        ],
+        "F07": [
+          "F07"
+        ],
+        "F08": [
+          "F08"
+        ],
+        "F09": [
+          "F09"
+        ],
+        "F10": [
+          "F10"
+        ]
+      },
+      "baseline_completed_route_atoms": [
+        "adjoint_overlap:A01",
+        "adjoint_overlap:A02",
+        "adjoint_overlap:A03",
+        "adjoint_overlap:A04",
+        "adjoint_overlap:A05",
+        "adjoint_overlap:A06",
+        "adjoint_overlap:A07",
+        "adjoint_overlap:A08",
+        "adjoint_overlap:B01",
+        "native_corners:A01",
+        "native_corners:A02",
+        "native_corners:A03",
+        "native_corners:A04",
+        "native_corners:A05",
+        "native_corners:A06",
+        "native_corners:A07",
+        "native_corners:A08",
+        "native_corners:A09",
+        "native_corners:B01",
+        "native_corners:C01",
+        "native_corners:C02",
+        "native_corners:C03",
+        "native_corners:C04",
+        "native_corners:C05",
+        "native_corners:C06",
+        "native_corners:C08",
+        "native_corners:C09",
+        "native_corners:C10",
+        "native_corners:E01",
+        "native_corners:E02",
+        "native_corners:E03",
+        "native_corners:E04",
+        "native_corners:E05",
+        "native_corners:E06",
+        "native_original:A01",
+        "native_original:A02",
+        "native_original:A03",
+        "native_original:A04",
+        "native_original:A05",
+        "native_original:A06",
+        "native_original:A07",
+        "native_original:A08",
+        "native_original:A09",
+        "native_original:B01",
+        "native_original:C01",
+        "native_original:C02",
+        "native_original:C03",
+        "native_original:C04",
+        "native_original:C05",
+        "native_original:C06",
+        "native_original:C08",
+        "native_original:C09",
+        "native_original:C10",
+        "native_original:E02",
+        "native_original:E03",
+        "native_original:E04",
+        "native_original:E05",
+        "native_original:E06",
+        "wilson_majorana:A01",
+        "wilson_majorana:A02",
+        "wilson_majorana:A03",
+        "wilson_majorana:A04",
+        "wilson_majorana:A05",
+        "wilson_majorana:A06",
+        "wilson_majorana:A07",
+        "wilson_majorana:A08",
+        "wilson_majorana:A09",
+        "wilson_majorana:B01",
+        "wilson_majorana:B02",
+        "wilson_majorana:B03",
+        "wilson_majorana:B04",
+        "wilson_majorana:B05",
+        "wilson_majorana:B06",
+        "wilson_majorana:B07",
+        "wilson_majorana:B08.1",
+        "wilson_majorana:B08.2.1",
+        "wilson_majorana:B08.2.2.1",
+        "wilson_majorana:B08.2.2.2",
+        "wilson_majorana:B08.3.1",
+        "wilson_majorana:B08.3.2",
+        "wilson_majorana:B08.3.4",
+        "wilson_majorana:B08.3.6",
+        "wilson_majorana:B10",
+        "wilson_majorana:C01",
+        "wilson_majorana:C02",
+        "wilson_majorana:C03",
+        "wilson_majorana:C04",
+        "wilson_majorana:C05",
+        "wilson_majorana:C06",
+        "wilson_majorana:C07",
+        "wilson_majorana:C08",
+        "wilson_majorana:C09",
+        "wilson_majorana:C10",
+        "wilson_majorana:C11",
+        "wilson_majorana:C12",
+        "wilson_majorana:C13",
+        "wilson_majorana:E01",
+        "wilson_majorana:E02",
+        "wilson_majorana:E03",
+        "wilson_majorana:E04",
+        "wilson_majorana:E05",
+        "wilson_majorana:E06"
+      ],
+      "atomic_gate_count": 86,
+      "category_budgets_unchanged": true,
+      "accepted_revision_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
+      "review_status": "accepted",
+      "review_evidence": [
+        {
+          "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+          "sections": "Full independent 86-atom review",
+          "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+        },
+        {
+          "source": "3c83df59a3b7a40b92f8895980ce5a9465f3eb2d:n1/research/overlap_adjoint_20261205/overlap_scoring_implementation_review.md",
+          "sections": "Actual implementation and output preservation review",
+          "scope": "Distinct internal AI review of validator, builder, generated exact accounting and unchanged old routes."
+        }
+      ],
+      "accounting_change_reason": "Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed."
+    }
   },
   "scoring_revision_history": [
     {

@@ -121,9 +121,12 @@ full claim, assumptions, finite checks, analytic uniformities, known
 counterexamples and excluded conclusions. A reviewer independently checks the
 argument at that scope and signs the review.
 
-Task completion and milestone completion are different decisions. Only a
-proof satisfying the full existing criterion with separate scope review can
-update the canonical milestone ledger. The score snapshot here changes only
+Task completion and milestone completion are different decisions. A status
+change to complete needs a proof satisfying the full existing criterion with
+separate scope review. Each atomic gate earns its weight times a grade
+(default: complete 1, partial 1/2, open or blocked 0); a different grade needs
+a stated basis and sign-off by a reviewer from a different model family than
+the author. Both are recorded only in the canonical milestone ledger. The score snapshot here changes only
 after a new upstream assessment is reviewed and pinned. Planning, documentation
 and reproduction alone receive no construction points.
 
