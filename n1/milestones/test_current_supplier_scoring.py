@@ -43,7 +43,8 @@ def read(relative=SUPPLIER_BASELINE):
 
 
 def current():
-    data=read('ledger.json')
+    # Map 1.7.0 changed only the credit rule; the final map 1.6.0 ledger is frozen.
+    data=read('history/map_1_6_0/ledger.json')
     if data['map_version']=='1.6.0':
         # These assertions compare successive proofs under unchanged map1.5.
         # Its endpoint becomes baseline evidence when a new route is registered.

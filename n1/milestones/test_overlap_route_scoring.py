@@ -22,6 +22,7 @@ from unittest import mock
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 FROZEN = HERE / 'history/map_1_5_0'
+FINAL_1_6_0 = HERE / 'history/map_1_6_0'
 PACKET = 'n1/research/overlap_adjoint_20261205/'
 BASELINE_IDS = ('A01', 'A02', 'A03', 'A04', 'A05', 'A06', 'A07', 'A08', 'B01')
 OLD_ROUTES = ('native_original', 'native_corners', 'wilson_majorana')
@@ -631,7 +632,8 @@ class OverlapNineGateIncrement(unittest.TestCase):
             coordination.validate(*coordination_fixture(assessment))
 
     def test_32_live_accounting_is_exact_baseline_or_the_reviewed_increment(self):
-        live = read(HERE / 'ledger.json')
+        # Map 1.7.0 changed only the credit rule; the final map 1.6.0 ledger is frozen.
+        live = read(FINAL_1_6_0 / 'ledger.json')
         live_blob = git_blob(incremental.encoded(live))
         if live_blob == incremental.INPUT_BLOB:
             self.assertEqual(live, self.baseline)
@@ -778,7 +780,7 @@ class OverlapNineGateIncrement(unittest.TestCase):
             incremental.audit_increment(self.baseline, live)
         self.assertEqual(manager.validate(live), [])
         for name, expected in manager.products(live).items():
-            self.assertEqual((HERE / name).read_text(), expected, name)
+            self.assertEqual((FINAL_1_6_0 / name).read_text(), expected, name)
 
 
 if __name__ == '__main__':

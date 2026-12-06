@@ -6,13 +6,13 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 ## Status
 
-Milestone map 1.5.0: 75 milestones, 86 atomic gates, 100 points. A route scores an atomic gate only when its full acceptance text is met and separately reviewed.
+Milestone map 1.7.0: 75 milestones, 86 atomic gates, 100 points. On each route an atomic gate earns its weight times a grade: by default complete 1, partial 1/2, open or blocked 0. A different grade needs a stated basis and sign-off by a reviewer from a different model family than the author.
 
 | Route | Regulator | Status | Score |
 |---|---|---|---:|
-| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **40.48** |
-| Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 26 |
-| Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 25 |
+| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **47.08** |
+| Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 37.8 |
+| Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 39.8 |
 
 Scores, evidence pins and acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), overview [`n1/milestones/README.md`](n1/milestones/README.md). The open Wilson–Majorana milestones are B08, B09, C14–C18 (10.52 uncompleted points: critical mass trajectory and the multiscale ultraviolet induction), then D (continuum limit, 20), E (supersymmetry Ward identities, 14), F (supercharges, 15).
 

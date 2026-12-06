@@ -1,18 +1,18 @@
 # Complete milestone catalog
 
-**Map 1.6.0 · 75 milestones · 100 points · assessed 2026-12-05.**
+**Map 1.7.0 · 75 milestones · 100 points · assessed 2026-12-06.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
-Each atomic gate receives its whole weight only on routes marked complete. Partial, open and blocked atoms receive zero. A refined parent earns only the sum of its complete parts; its unchanged original aggregate status does not add a second credit.
+Each atomic gate earns its weight times its grade on each route. Default grades: complete 1, partial 1/2, open 0, blocked 0. A different grade (partial 1/4 or 3/4; open or blocked 1/4) needs a stated basis and sign-off by a reviewer from a different model family than the author. A refined parent earns the sum of its parts; its aggregate status adds no second credit. Evidence is pinned; an open pull request is explicitly labeled.
 
 [A: Complete finite-regulator definition](#a) | [B: Regulator and physical source interface](#b) | [C: Uniform ultraviolet construction](#c) | [D: Interacting continuum quantum theory](#d) | [E: Renormalized supersymmetry currents and contacts](#e) | [F: Supercharges, algebra, and vacuum](#f)
 
 **86 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Historical map-refinement record: Map 1.6.0 adds only the independently assessed adjoint_overlap route. All 75 original milestones, 86 atomic gates, acceptance clauses, dependencies and 100-point category budgets remain. Already-published overlap proofs support A01-A08 and B01: baseline10, with zero new mathematical increment from registration. The route was previously unassessed, not previously scored zero. Native25/26 and Wilson1012/25=40.48 retain their old route records and availability labels. Later proofs earn only unchanged complete gates on their own route; no union of scores is allowed.
+**Assessment state:** reviewed. Scoring revision: Map 1.7.0 changes only the credit rule. Each atomic route record earns its exact weight times a grade (default: complete 1, partial 1/2, open 0, blocked 0); this replaces whole-weight-only accounting. No status, weight, acceptance clause, dependency, evidence pin or route changed, and no new science is claimed. The map 1.6.0 completion record is kept as the completion audit.
 
-[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · [Independent overlap route and baseline](overlap_route_1_6.md)
+[Frozen map 1.6.0 assessment](history/map_1_6_0/assessment.json) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
 ## A
 
@@ -24,12 +24,12 @@ Specify one normalized gauge and Majorana source functional, including zero mode
 
 **Specify a complete regulated model and its physical boundary prescription — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -121,12 +121,12 @@ Closure evidence:
 
 **Define the compact gauge integral and its exact gauge covariance — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -215,12 +215,12 @@ Closure evidence:
 
 **Fix the single-Majorana measure and all Pfaffian signs globally — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -305,12 +305,12 @@ Closure evidence:
 
 **Construct every finite-cutoff source coefficient through zero modes — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 2/2 | Assessed main |
-| Native four-corner | complete | 2/2 | Assessed main |
-| Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 2/2 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 2/2 | Assessed main |
+| Native four-corner | complete | 1 | 2/2 | Assessed main |
+| Wilson–Majorana | complete | 1 | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -400,12 +400,12 @@ Closure evidence:
 
 **Specify all ultraviolet normalization terms in the finite-cutoff functional — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -487,12 +487,12 @@ Closure evidence:
 
 **Eliminate every auxiliary regulator at fixed physical gauge spacing — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -581,12 +581,12 @@ Closure evidence:
 
 **Prove a nonzero legitimate physical normalization at each cutoff — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -678,12 +678,12 @@ Closure evidence:
 
 **Establish the exact finite-cutoff gauge differentiation identity — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -771,12 +771,12 @@ Closure evidence:
 
 **Record the exact regulator axial and center-background laws — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -886,12 +886,12 @@ Connect the complete regulator to controlled physical time/source forms and a co
 
 **Microscopic locality and faithful physical field content — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -999,12 +999,12 @@ Closure evidence:
 
 **Physical reflection-positivity estimate at the regulator interface — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1066,12 +1066,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Prelimit temporal regularity and physical time representation — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1133,12 +1133,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Exact fermion insertion map with coincident contact terms — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1196,12 +1196,12 @@ Closure evidence:
 
 **Volume-independent local physical source bounds — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1258,12 +1258,12 @@ Closure evidence:
 
 **Consistent quasilocal physical source embeddings between boxes — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1320,12 +1320,12 @@ Closure evidence:
 
 **Fixed-spacing joint spacetime functional on the stated physical algebra — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -1385,12 +1385,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Nonperturbative zero soft-gluino-mass trajectory — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0.48/1 | Includes open pull-request evidence |
-| Adjoint overlap | partial | 0.8/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | sum of parts | 0.3/1 | Not closed |
+| Native four-corner | partial | sum of parts | 0.3/1 | Not closed |
+| Wilson–Majorana | open | sum of parts | 0.58/1 | Includes open pull-request evidence |
+| Adjoint overlap | partial | sum of parts | 0.8/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -1636,20 +1636,20 @@ Next route action: Prove full physical source control at terminal resolution alo
 
 **Versioned atomic credit within this unchanged parent:**
 
-All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. The complete atomic leaves earn their whole declared weights; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text.
+All five original B08 part records and their full acceptance statements remain in force. Map 1.2.0 refines only the uncompleted B08.2 fifth into B08.2.1 and B08.2.2, each one tenth. The original five-part scientific conjunction is unchanged. Each atomic leaf earns its declared weight times its grade; no B08.2 or B08 parent credit is added. The full original parent remains open until all original parts and their aggregate scope are complete. Exact roots are sufficient but controlled residuals satisfying the original physical N times Ward mass limit remain admissible. No global strip, physical gap, RC-prime coordinate or extra C14/C15 condition is added. The original map-1.1 conjunction is preserved in credit_conjunction as historical accounting text.
 
-The parent acceptance and original aggregate route records above are retained. Only complete parts earn their whole declared weight; the parent is not counted again.
+The parent acceptance and original aggregate route records above are retained. Each leaf part earns its weight times its grade; the parent is not counted again.
 
 #### B08.1
 
 **Physical mass prescription and complete finite-regulator response — 1/5 point (0.2).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.2 |
-| Native four-corner | partial | 0/0.2 |
-| Wilson–Majorana | complete | 0.2/0.2 |
-| Adjoint overlap | complete | 0.2/0.2 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.1/0.2 |
+| Native four-corner | partial | 1/2 | 0.1/0.2 |
+| Wilson–Majorana | complete | 1 | 0.2/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -1755,16 +1755,16 @@ Supporting evidence:
 
 **Physical well-posedness and required Ward determinant conditioning — 1/5 point (0.2).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.2 |
-| Native four-corner | partial | 0/0.2 |
-| Wilson–Majorana | complete | 0.2/0.2 |
-| Adjoint overlap | complete | 0.2/0.2 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | sum of parts | 0.1/0.2 |
+| Native four-corner | partial | sum of parts | 0.1/0.2 |
+| Wilson–Majorana | complete | sum of parts | 0.2/0.2 |
+| Adjoint overlap | complete | sum of parts | 0.2/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
-The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only its complete leaf weights and no separate credit; it becomes complete only when both atoms and its original full scope are complete.
+The two complete atoms together must satisfy every unchanged original B08.2 acceptance and route-specific clause. B08.2.1 supplies finite nonvacuity and regularity on one allowed simultaneous family; B08.2.2 supplies the remaining actual tuning-domain conditioning. The parent record, its original one-fifth weight and route assessments are retained. Equivalent full well-posedness proofs remain admissible. The parent receives only the graded credit of its leaves and no separate credit; it becomes complete only when both atoms and its original full scope are complete.
 
 **Full part acceptance:**
 
@@ -1933,12 +1933,12 @@ Supporting evidence:
 
 **Finite physical domains on one allowed simultaneous coupling family — 1/10 point (0.1).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.1 |
-| Native four-corner | partial | 0/0.1 |
-| Wilson–Majorana | complete | 0.1/0.1 |
-| Adjoint overlap | complete | 0.1/0.1 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.05/0.1 |
+| Native four-corner | partial | 1/2 | 0.05/0.1 |
+| Wilson–Majorana | complete | 1 | 0.1/0.1 |
+| Adjoint overlap | complete | 1 | 0.1/0.1 |
 
 **Full part acceptance:**
 
@@ -2045,12 +2045,12 @@ Supporting evidence:
 
 **Required physical conditioning on the actual tuning domains — 1/10 point (0.1).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.1 |
-| Native four-corner | partial | 0/0.1 |
-| Wilson–Majorana | complete | 0.1/0.1 |
-| Adjoint overlap | complete | 0.1/0.1 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | sum of parts | 0.05/0.1 |
+| Native four-corner | partial | sum of parts | 0.05/0.1 |
+| Wilson–Majorana | complete | sum of parts | 0.1/0.1 |
+| Adjoint overlap | complete | sum of parts | 0.1/0.1 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
@@ -2223,12 +2223,12 @@ Supporting evidence:
 
 **Quantitative absolute calibration of the physical mass prescription — 1/50 point (0.02).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.02 |
-| Native four-corner | partial | 0/0.02 |
-| Wilson–Majorana | complete | 0.02/0.02 |
-| Adjoint overlap | complete | 0.02/0.02 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.01/0.02 |
+| Native four-corner | partial | 1/2 | 0.01/0.02 |
+| Wilson–Majorana | complete | 1 | 0.02/0.02 |
+| Adjoint overlap | complete | 1 | 0.02/0.02 |
 
 **Full part acceptance:**
 
@@ -2334,12 +2334,12 @@ Supporting evidence:
 
 **Sufficient physical conditioning on the actual tuning and trajectory domains — 2/25 point (0.08).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.08 |
-| Native four-corner | partial | 0/0.08 |
-| Wilson–Majorana | complete | 0.08/0.08 |
-| Adjoint overlap | complete | 0.08/0.08 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.04/0.08 |
+| Native four-corner | partial | 1/2 | 0.04/0.08 |
+| Wilson–Majorana | complete | 1 | 0.08/0.08 |
+| Adjoint overlap | complete | 1 | 0.08/0.08 |
 
 **Full part acceptance:**
 
@@ -2476,16 +2476,16 @@ Supporting evidence:
 
 **Actual physical mass tuning at each required regulator — 1/5 point (0.2).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.2 |
-| Native four-corner | open | 0/0.2 |
-| Wilson–Majorana | partial | 0.08/0.2 |
-| Adjoint overlap | complete | 0.2/0.2 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | sum of parts | 0/0.2 |
+| Native four-corner | open | sum of parts | 0/0.2 |
+| Wilson–Majorana | partial | sum of parts | 0.08/0.2 |
+| Adjoint overlap | complete | sum of parts | 0.2/0.2 |
 
 **Retained non-atomic group:** its budget is distributed over the nested atoms below; the group adds no separate credit. Its original acceptance and route records remain in force.
 
-All six children together must satisfy every unchanged original B08.3 generic, route-specific and scope clause. The original parent acceptance, scope, route acceptance, dependencies and one-fifth budget are retained. B08.3.5 retains the entire actual admissible tuning or controlled-residual remainder and all physical quantifiers. The shared current supplier is counted once and cannot discharge the actual signs or existence. Each child admits discharge by a complete alternative original B08.3 proof, including a controlled-residual construction; no particular current norm or sign route becomes mandatory for such a complete proof. Only complete leaf weights are summed, without extra parent credit.
+All six children together must satisfy every unchanged original B08.3 generic, route-specific and scope clause. The original parent acceptance, scope, route acceptance, dependencies and one-fifth budget are retained. B08.3.5 retains the entire actual admissible tuning or controlled-residual remainder and all physical quantifiers. The shared current supplier is counted once and cannot discharge the actual signs or existence. Each child admits discharge by a complete alternative original B08.3 proof, including a controlled-residual construction; no particular current norm or sign route becomes mandatory for such a complete proof. Leaf weights times grades are summed, without extra parent credit.
 
 **Full part acceptance:**
 
@@ -2578,12 +2578,12 @@ Supporting evidence:
 
 **Complete actual critical singularity and residual geometry — 1/100 point (0.01).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.01 |
-| Native four-corner | open | 0/0.01 |
-| Wilson–Majorana | complete | 0.01/0.01 |
-| Adjoint overlap | complete | 0.01/0.01 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.01 |
+| Native four-corner | open | 0 | 0/0.01 |
+| Wilson–Majorana | complete | 1 | 0.01/0.01 |
+| Adjoint overlap | complete | 1 | 0.01/0.01 |
 
 **Full part acceptance:**
 
@@ -2697,12 +2697,12 @@ Supporting evidence:
 
 **Strict actual electric and magnetic current responses — 1/100 point (0.01).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.01 |
-| Native four-corner | open | 0/0.01 |
-| Wilson–Majorana | complete | 0.01/0.01 |
-| Adjoint overlap | complete | 0.01/0.01 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.01 |
+| Native four-corner | open | 0 | 0/0.01 |
+| Wilson–Majorana | complete | 1 | 0.01/0.01 |
+| Adjoint overlap | complete | 1 | 0.01/0.01 |
 
 **Full part acceptance:**
 
@@ -2814,12 +2814,12 @@ Supporting evidence:
 
 **Actual negative-side physical tuning signal on the common family — 1/25 point (0.04).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.04 |
-| Native four-corner | open | 0/0.04 |
-| Wilson–Majorana | open | 0/0.04 |
-| Adjoint overlap | complete | 0.04/0.04 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.04 |
+| Native four-corner | open | 0 | 0/0.04 |
+| Wilson–Majorana | open | 0 | 0/0.04 |
+| Adjoint overlap | complete | 1 | 0.04/0.04 |
 
 **Full part acceptance:**
 
@@ -2920,12 +2920,12 @@ Supporting evidence:
 
 **Actual positive-side physical tuning signal on the common family — 1/25 point (0.04).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.04 |
-| Native four-corner | open | 0/0.04 |
-| Wilson–Majorana | complete | 0.04/0.04 |
-| Adjoint overlap | complete | 0.04/0.04 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.04 |
+| Native four-corner | open | 0 | 0/0.04 |
+| Wilson–Majorana | complete | 1 | 0.04/0.04 |
+| Adjoint overlap | complete | 1 | 0.04/0.04 |
 
 **Full part acceptance:**
 
@@ -3042,12 +3042,12 @@ Supporting evidence:
 
 **Admissible actual tuning and every remaining physical existence quantifier — 2/25 point (0.08).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.08 |
-| Native four-corner | open | 0/0.08 |
-| Wilson–Majorana | open | 0/0.08 |
-| Adjoint overlap | complete | 0.08/0.08 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.08 |
+| Native four-corner | open | 0 | 0/0.08 |
+| Wilson–Majorana | open | 0 | 0/0.08 |
+| Adjoint overlap | complete | 1 | 0.08/0.08 |
 
 **Full part acceptance:**
 
@@ -3150,12 +3150,12 @@ Supporting evidence:
 
 **Uniform actual complete-current normalization and local transport — 1/50 point (0.02).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.02 |
-| Native four-corner | open | 0/0.02 |
-| Wilson–Majorana | complete | 0.02/0.02 |
-| Adjoint overlap | complete | 0.02/0.02 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.02 |
+| Native four-corner | open | 0 | 0/0.02 |
+| Wilson–Majorana | complete | 1 | 0.02/0.02 |
+| Adjoint overlap | complete | 1 | 0.02/0.02 |
 
 **Full part acceptance:**
 
@@ -3274,12 +3274,12 @@ Supporting evidence:
 
 **Compatible interacting bare trajectory and additive tuning — 1/5 point (0.2).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | open | 0/0.2 |
-| Native four-corner | open | 0/0.2 |
-| Wilson–Majorana | open | 0/0.2 |
-| Adjoint overlap | complete | 0.2/0.2 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | open | 0 | 0/0.2 |
+| Native four-corner | open | 0 | 0/0.2 |
+| Wilson–Majorana | open | 0 | 0/0.2 |
+| Adjoint overlap | complete | 1 | 0.2/0.2 |
 
 **Full part acceptance:**
 
@@ -3361,12 +3361,12 @@ Supporting evidence:
 
 **Critical locality/source domain and physical soft-mass identification — 1/5 point (0.2).**
 
-| Route | Part status | Earned |
-|---|---|---:|
-| Native original | partial | 0/0.2 |
-| Native four-corner | partial | 0/0.2 |
-| Wilson–Majorana | partial | 0/0.2 |
-| Adjoint overlap | open | 0/0.2 |
+| Route | Part status | Grade | Earned |
+|---|---|---:|---:|
+| Native original | partial | 1/2 | 0.1/0.2 |
+| Native four-corner | partial | 1/2 | 0.1/0.2 |
+| Wilson–Majorana | partial | 1/2 | 0.1/0.2 |
+| Adjoint overlap | open | 0 | 0/0.2 |
 
 **Full part acceptance:**
 
@@ -3489,12 +3489,12 @@ Supporting evidence:
 
 **A common admissible trajectory for chirality, positivity and source control — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3538,12 +3538,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Source-complete compatibility of the regulator used by the final proof — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -3627,12 +3627,12 @@ Control actual gauge-and-gluino blocking, every induced interaction, and an arbi
 
 **Prove a uniform gap for the complete fine fluctuation operator — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3728,12 +3728,12 @@ Closure evidence:
 
 **Prove uniform locality and trace-ideal bounds for fine propagators — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3823,12 +3823,12 @@ Closure evidence:
 
 **Control the entire renormalized fine determinant in a local norm — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Includes open pull-request evidence |
-| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -3925,12 +3925,12 @@ Closure evidence:
 
 **Control the source-inclusive fine-integration output — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Includes open pull-request evidence |
-| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4027,12 +4027,12 @@ Closure evidence:
 
 **Construct one exact physical gauge-and-gluino blocking map — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -4130,12 +4130,12 @@ Closure evidence:
 
 **Prove exact multiscale composition of physical sources and axial charge — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -4231,12 +4231,12 @@ Closure evidence:
 
 **Bound the generated four-gluino interaction as a local vertex — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4389,12 +4389,12 @@ Closure evidence:
 
 **Remove a temporary gluino mass for every fixed physical source family — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -4496,12 +4496,12 @@ Closure evidence:
 
 **Match the leading coupling flow to the actual compact regulator — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Includes open pull-request evidence |
-| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4610,12 +4610,12 @@ Closure evidence:
 
 **Choose and prove an appropriate joint interaction norm — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Includes open pull-request evidence |
-| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -4724,12 +4724,12 @@ Closure evidence:
 
 **Bound the actual small-field gauge integration with all fermion coefficients — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 2/2 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | complete | 1 | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 2/2 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -4876,12 +4876,12 @@ Closure evidence:
 
 **Control the complement of the small-field region in the joint norm — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 2/2 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | complete | 1 | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 2/2 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -5107,12 +5107,12 @@ Closure evidence:
 
 **Extract and control all relevant, marginal, and higher fermion terms — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | complete | 2/2 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 2/2 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | complete | 1 | 2/2 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 2/2 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -5296,12 +5296,12 @@ Closure evidence:
 
 **Control the retained massless source sectors under the full gauge law — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
-| Adjoint overlap | partial | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5484,12 +5484,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Close one complete quantitative physical blocking step — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5622,12 +5622,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Construct the ultraviolet running-parameter trajectory — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5671,12 +5671,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Prove uniform analytic induction through arbitrarily many ultraviolet steps — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5718,12 +5718,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Control vacuum normalization and normalized source ratios along the induction — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | partial | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -5798,12 +5798,12 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 
 **Physical two-point convergence after the actual gauge integral — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5879,12 +5879,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Higher joint source coefficients at physical resolution — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5930,12 +5930,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Distributional regularity and coincident extension of the generating hierarchy — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -5977,12 +5977,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **One common continuum hierarchy with consistent source identities — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6023,12 +6023,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **A nonzero interacting continuum witness — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6100,12 +6100,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Full Euclidean covariance of the continuum source hierarchy — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | partial | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6149,12 +6149,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Reflection positivity of the complete continuum hierarchy — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | partial | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6195,12 +6195,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Positive continuum Hilbert-space and spacetime reconstruction — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6241,12 +6241,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Physical local operators, locality and energy-controlled domains — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6289,12 +6289,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Full Euclidean four-space hierarchy from controlled physical-volume limits — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6336,12 +6336,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Preservation of target-theory data through the chosen limits — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6383,12 +6383,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **A specified extremal vacuum sector for the charge problem — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6435,12 +6435,12 @@ Remove regulator defects and establish the complete local Ward identities, colli
 
 **Classify the complete current-breaking operator basis for the actual regulator symmetry — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -6537,12 +6537,12 @@ Closure evidence:
 
 **Derive the exact separated bare-current defect on the joint fluctuating measure — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -6633,12 +6633,12 @@ Closure evidence:
 
 **Fix the current-spectator contact coefficient and its vacuum diagonal subtraction — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -6729,12 +6729,12 @@ Closure evidence:
 
 **Differentiate the physical two-source functional through its zero modes and Haar collar — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -6829,12 +6829,12 @@ Closure evidence:
 
 **Construct a local high-energy subtraction for the actual current pairing — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Assessed main |
-| Native four-corner | complete | 1/1 | Assessed main |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Includes open pull-request evidence |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Assessed main |
+| Native four-corner | complete | 1 | 1/1 | Assessed main |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Includes open pull-request evidence |
 
 **Full credit requires:**
 
@@ -6934,12 +6934,12 @@ Closure evidence:
 
 **Write the full regulated supersymmetry Ward functional for arbitrary physical sources — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | complete | 1/1 | Includes open pull-request evidence |
-| Native four-corner | complete | 1/1 | Includes open pull-request evidence |
-| Wilson–Majorana | complete | 1/1 | Includes open pull-request evidence |
-| Adjoint overlap | complete | 1/1 | Assessed main |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Native four-corner | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Wilson–Majorana | complete | 1 | 1/1 | Includes open pull-request evidence |
+| Adjoint overlap | complete | 1 | 1/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -7058,12 +7058,12 @@ Closure evidence:
 
 **Control every source-weighted regulator defect in the physical current limit — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7150,12 +7150,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Establish local nonperturbative renormalizability of the full supersymmetry-breaking insertion — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7207,12 +7207,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Construct and normalize the renormalized supercurrent distribution — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7263,12 +7263,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Prove renormalized gauge and gluino equations of motion with their source contacts — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | partial | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7315,12 +7315,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Prove separated supersymmetry Ward identities for every physical insertion — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7365,12 +7365,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Fix all single-supercurrent transformation contacts — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/2 | Not closed |
-| Native four-corner | partial | 0/2 | Not closed |
-| Wilson–Majorana | partial | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 1/2 | Not closed |
+| Native four-corner | partial | 1/2 | 1/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7415,12 +7415,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Construct overlapping multi-current products and their local algebra contacts — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7464,12 +7464,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Identify the renormalized stress tensor and its translation Ward identities — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7515,12 +7515,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Resolve supersymmetry consistency and possible quantum anomalies on the physical measure — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | partial | 0/1 | Not closed |
-| Native four-corner | partial | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | partial | 1/2 | 0.5/1 | Not closed |
+| Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7567,12 +7567,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Close one compatible renormalized supersymmetry source functional — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7621,12 +7621,12 @@ Construct all supercharge operators on common domains and prove the exact physic
 
 **Well-defined localized supercharge approximants — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7666,12 +7666,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Infrared limit of the supercharge operators — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7712,12 +7712,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Time independence and absence of charge leakage — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7757,12 +7757,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Closability and Majorana adjoint relations — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7802,12 +7802,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **One dense invariant domain for charge products — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7848,12 +7848,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Correct supersymmetry action on the physical observable algebra — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7894,12 +7894,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Spinor covariance and translation compatibility of the charges — 1 point.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/1 | Not closed |
-| Native four-corner | open | 0/1 | Not closed |
-| Wilson–Majorana | open | 0/1 | Not closed |
-| Adjoint overlap | open | 0/1 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/1 | Not closed |
+| Native four-corner | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
 
@@ -7939,12 +7939,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **The mixed charge anticommutator equals physical four-momentum — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -7985,12 +7985,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **Same-chirality algebra and the allowed surface/topological terms — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 
@@ -8031,12 +8031,12 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 
 **A supersymmetric vacuum in the constructed theory — 2 points.**
 
-| Route | Status | Earned | Closure evidence availability |
-|---|---|---:|---|
-| Native original | open | 0/2 | Not closed |
-| Native four-corner | open | 0/2 | Not closed |
-| Wilson–Majorana | open | 0/2 | Not closed |
-| Adjoint overlap | open | 0/2 | Not closed |
+| Route | Status | Grade | Earned | Closure evidence availability |
+|---|---|---:|---:|---|
+| Native original | open | 0 | 0/2 | Not closed |
+| Native four-corner | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
 

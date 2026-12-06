@@ -1,0 +1,337 @@
+#!/usr/bin/env python3
+"""Map 1.7.0 graded credit (graded_v1).
+
+Each atomic route record earns weight x grade. Legacy maps keep their
+whole-weight rule. Grade fixtures below are in-memory only; they assert no
+mathematics and are never written.
+"""
+from __future__ import annotations
+
+import copy
+from fractions import Fraction
+import importlib.util
+import json
+from pathlib import Path
+import unittest
+
+HERE = Path(__file__).resolve().parent
+FINAL_1_6_0 = HERE / 'history/map_1_6_0'
+SPEC = importlib.util.spec_from_file_location('graded_manager', HERE / 'manage.py')
+manager = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(manager)
+ROUTES = ('native_original', 'native_corners', 'wilson_majorana', 'adjoint_overlap')
+DEFAULT = {'complete': Fraction(1), 'partial': Fraction(1, 2), 'open': Fraction(0), 'blocked': Fraction(0)}
+
+
+def read(path):
+    return json.loads(Path(path).read_text(), parse_float=Fraction)
+
+
+def current():
+    return read(HERE / 'ledger.json')
+
+
+def frozen():
+    return read(FINAL_1_6_0 / 'ledger.json')
+
+
+def sources(ledger):
+    return {source['id']: source for source in ledger['evidence']}
+
+
+def on_main(state, ledger):
+    known = sources(ledger)
+    return all(known[ref['source']]['availability'] == 'assessed_main' for ref in state['closure_evidence'])
+
+
+def find_state(ledger, status, unrefined=True):
+    for milestone in ledger['milestones']:
+        if unrefined and 'credit_parts' in milestone:
+            continue
+        for part, weight in manager.atomic_entries(milestone):
+            if not unrefined and part is milestone:
+                continue
+            for route in ROUTES:
+                if part['routes'][route]['status'] == status:
+                    return part, route, weight
+    raise AssertionError('no ' + status + ' record')
+
+
+def scope_review_ref(ledger):
+    source = next(s for s in ledger['evidence'] if s['kind'] == 'scope_review')
+    return {'source': source['id'], 'sections': 'Synthetic fixture', 'scope': 'Synthetic grade review fixture.'}
+
+
+def proof_note_ref(ledger):
+    source = next(s for s in ledger['evidence'] if s['kind'] == 'proof_note')
+    return {'source': source['id'], 'sections': 'Synthetic fixture', 'scope': 'Synthetic fixture.'}
+
+
+def raise_grade(ledger, state, grade, **changes):
+    state['grade'] = grade
+    state['grade_basis'] = 'Synthetic fixture: clauses 1-2 met; clause 3 remains.'
+    state['grade_review'] = {'reviewer': 'Synthetic reviewer', 'reviewer_family': 'GPT',
+                             'author_family': 'Claude', 'evidence': [scope_review_ref(ledger)]}
+    for key, value in changes.items():
+        if value is None:
+            state['grade_review'].pop(key, None)
+        else:
+            state['grade_review'][key] = value
+
+
+class GradedScoring(unittest.TestCase):
+    def test_01_current_ledger_is_valid_graded_map(self):
+        data = current()
+        self.assertEqual(manager.validate(data), [])
+        self.assertEqual((data['map_version'], data['schema_version'], data['scoring']['rule']),
+                         ('1.7.0', 2, 'graded_v1'))
+        self.assertEqual(manager.assess(data)['explicit_grade_count'], 0)
+
+    def test_02_scores_are_weight_times_default_grade(self):
+        data = current()
+        result = manager.assess(data)
+        scores = {route: Fraction(0) for route in ROUTES}
+        main = dict(scores)
+        completed = dict(scores)
+        coverage = main_coverage = Fraction(0)
+        for milestone in data['milestones']:
+            for part, weight in manager.atomic_entries(milestone):
+                best = best_main = Fraction(0)
+                for route in ROUTES:
+                    state = part['routes'][route]
+                    grade = DEFAULT[state['status']]
+                    scores[route] += weight * grade
+                    completed[route] += weight if state['status'] == 'complete' else 0
+                    best = max(best, grade)
+                    if on_main(state, data):
+                        main[route] += weight * grade
+                        best_main = max(best_main, grade)
+                coverage += weight * best
+                main_coverage += weight * best_main
+        self.assertEqual(result['route_scores'], scores)
+        self.assertEqual(result['main_only_route_scores'], main)
+        self.assertEqual(result['cross_route_coverage'], coverage)
+        self.assertEqual(result['main_only_cross_route_coverage'], main_coverage)
+        self.assertEqual(result['headline_score'], max(scores.values()))
+        self.assertEqual(scores, dict(zip(ROUTES, (Fraction(199, 5), Fraction(189, 5), Fraction(1177, 25), Fraction(194, 5)))))
+        self.assertEqual(main, dict(zip(ROUTES, (Fraction(174, 5), Fraction(164, 5), Fraction(33, 5), Fraction(124, 5)))))
+        self.assertEqual((coverage, result['headline_score']), (Fraction(262, 5), Fraction(1177, 25)))
+        for route in ROUTES:
+            record = result['route_credit_breakdown'][route]
+            self.assertEqual(record['completed_weight'], completed[route])
+            self.assertEqual(record['completed_weight'] + record['graded_incomplete_credit'], scores[route])
+            self.assertEqual(sum(result['grade_counts'][route].values()), 86)
+        self.assertEqual(sum(group['scores'][route] for group in result['categories']
+                             for route in ROUTES), sum(scores.values()))
+
+    def test_03_legacy_map_1_6_0_scores_and_products_unchanged(self):
+        old = frozen()
+        self.assertEqual(manager.validate(old), [])
+        result = manager.assess(old)
+        self.assertEqual(result['route_scores'], dict(zip(ROUTES, (25, 26, Fraction(1012, 25), Fraction(184, 5)))))
+        self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(114, 5)))))
+        for name, content in manager.products(old).items():
+            self.assertEqual(content, (FINAL_1_6_0 / name).read_text(), name)
+        view = manager.legacy_view(current())
+        view['assessment_date'] = old['assessment_date']
+        self.assertEqual(view, old)
+
+    def test_04_every_history_ledger_still_validates(self):
+        for path in sorted((HERE / 'history').glob('map_1_*_0/ledger.json')):
+            with self.subTest(path=path.parent.name):
+                data = read(path)
+                self.assertFalse(manager.is_graded(data))
+                self.assertEqual(manager.validate(data), [])
+        for name in ('map_1_5_0', 'map_1_6_0'):
+            data = read(HERE / 'history' / name / 'ledger.json')
+            self.assertEqual(manager.exact_json(manager.assess(data), indent=2) + '\n',
+                             (HERE / 'history' / name / 'assessment.json').read_text(), name)
+
+    def test_05_allowed_grades_per_status(self):
+        cases = [('complete', Fraction(3, 4)), ('complete', 0), ('partial', 0), ('partial', 1),
+                 ('open', Fraction(1, 2)), ('open', 1), ('blocked', Fraction(1, 2)),
+                 ('partial', Fraction(1, 3)), ('open', 0.25), ('open', True)]
+        for status, grade in cases:
+            with self.subTest(status=status, grade=grade):
+                data = current()
+                part, route, _ = find_state(data, 'open' if status == 'blocked' else status)
+                state = part['routes'][route]
+                state['status'] = status
+                raise_grade(data, state, grade)
+                errors = manager.validate(data)
+                self.assertTrue(any('grade' in error for error in errors), errors)
+
+    def test_06_missing_basis_review_family_or_scope_review_is_rejected(self):
+        mutations = {
+            'basis': lambda state, data: state.pop('grade_basis'),
+            'empty_basis': lambda state, data: state.update(grade_basis='  '),
+            'review': lambda state, data: state.pop('grade_review'),
+            'reviewer': lambda state, data: state['grade_review'].pop('reviewer'),
+            'same_family': lambda state, data: state['grade_review'].update(reviewer_family='claude '),
+            'no_scope_review': lambda state, data: state['grade_review'].update(evidence=[proof_note_ref(data)]),
+            'no_evidence': lambda state, data: state['grade_review'].update(evidence=[]),
+            'unknown_source': lambda state, data: state['grade_review'].update(
+                evidence=[{'source': 'missing:path', 'sections': '', 'scope': ''}]),
+        }
+        for name, mutate in mutations.items():
+            with self.subTest(mode=name):
+                data = current()
+                part, route, _ = find_state(data, 'open')
+                state = part['routes'][route]
+                raise_grade(data, state, Fraction(1, 4))
+                mutate(state, data)
+                self.assertNotEqual(manager.validate(data), [])
+
+    def test_07_stray_grade_fields_are_rejected(self):
+        data = current()
+        b08 = next(m for m in data['milestones'] if m['id'] == 'B08')
+        raise_grade(data, b08['routes']['native_original'], Fraction(1, 2))
+        self.assertTrue(any('refined group' in e for e in manager.validate(data)))
+        data = current()
+        part, route, _ = find_state(data, 'open')
+        part['routes'][route]['grade_basis'] = 'Basis without a grade.'
+        self.assertTrue(any('without an explicit grade' in e for e in manager.validate(data)))
+        old = frozen()
+        part, route, _ = find_state(old, 'partial')
+        raise_grade(old, part['routes'][route], Fraction(3, 4))
+        self.assertTrue(any('require scoring.rule' in e for e in manager.validate(old)))
+
+    def test_08_valid_other_family_raise_adds_exact_points(self):
+        base = manager.assess(current())
+        for status, grade, leaf in (('open', Fraction(1, 4), False), ('partial', Fraction(3, 4), False),
+                                    ('partial', Fraction(1, 4), False), ('partial', Fraction(3, 4), True)):
+            with self.subTest(status=status, grade=grade, leaf=leaf):
+                data = current()
+                part, route, weight = find_state(data, status, unrefined=not leaf)
+                raise_grade(data, part['routes'][route], grade)
+                self.assertEqual(manager.validate(data), [])
+                result = manager.assess(data)
+                delta = weight * (grade - DEFAULT[status])
+                self.assertEqual(result['route_scores'][route], base['route_scores'][route] + delta)
+                self.assertEqual(result['explicit_grade_count'], 1)
+                for other in ROUTES:
+                    if other != route:
+                        self.assertEqual(result['route_scores'][other], base['route_scores'][other])
+                self.assertEqual(result['route_credit_breakdown'][route]['completed_weight'],
+                                 base['route_credit_breakdown'][route]['completed_weight'])
+        data = current()
+        part, route, _ = find_state(data, 'partial')
+        part['routes'][route]['grade'] = Fraction(1, 2)
+        self.assertEqual(manager.validate(data), [])
+        self.assertEqual(manager.assess(data)['route_scores'], base['route_scores'])
+
+    def test_09_revision_arithmetic_and_audit_continuity(self):
+        data = current()
+        revision = data['scoring_revision']
+        old = manager.assess(frozen())
+        now = manager.assess(data)
+        def value(record):
+            return Fraction(record['numerator'], record['denominator'])
+        for kind, key in (('', 'route_scores'), ('main_only_', 'main_only_route_scores')):
+            previous = {r: value(x) for r, x in revision['previous_' + kind + 'route_scores_rational'].items()}
+            increment = {r: value(x) for r, x in revision['graded_' + kind + 'increment_rational'].items()}
+            revised = {r: value(x) for r, x in revision['revised_' + kind + 'route_scores_rational'].items()}
+            self.assertEqual(previous, old[key])
+            self.assertEqual(revised, now[key])
+            self.assertEqual({r: previous[r] + increment[r] for r in ROUTES}, revised)
+        self.assertEqual((revision['review_status'], revision['review_basis'], revision['distinct_code_review']),
+                         ('accepted', 'owner_directive', 'pending'))
+        self.assertEqual(revision['completion_audit'], frozen()['scoring_revision'])
+        self.assertEqual(data['scoring']['legacy_map_1_6_0'], frozen()['scoring'])
+        tampers = {
+            'increment': lambda d: d['scoring_revision']['graded_increment_rational'].update(
+                wilson_majorana={'numerator': 1, 'denominator': 1}),
+            'previous': lambda d: d['scoring_revision']['previous_main_only_route_scores_rational'].update(
+                wilson_majorana={'numerator': 1, 'denominator': 1}),
+            'audit': lambda d: d['scoring_revision']['completion_audit'].update(review_status='pending'),
+            'legacy': lambda d: d['scoring']['legacy_map_1_6_0'].update(headline='Union of routes.'),
+            'basis': lambda d: d['scoring_revision'].pop('review_basis'),
+            'directive': lambda d: d['scoring_revision']['owner_directive'].update(text=' '),
+            'code_review': lambda d: d['scoring_revision'].pop('distinct_code_review'),
+            'not_graded': lambda d: d['scoring'].pop('rule'),
+        }
+        for name, tamper in tampers.items():
+            with self.subTest(mode=name):
+                changed = current()
+                tamper(changed)
+                self.assertNotEqual(manager.validate(changed), [])
+
+    def test_10_completion_history_audit_stays_in_force(self):
+        data = current()
+        part, route, _ = find_state(data, 'partial')
+        state = part['routes'][route]
+        state.update(status='complete', closure_evidence=[proof_note_ref(data), scope_review_ref(data)],
+                     hypothesis_checks=['Synthetic fixture.'], remaining_condition='')
+        errors = manager.validate(data)
+        self.assertTrue(any('post-revision proof updates disagrees' in e for e in errors), errors)
+
+    def test_11_generated_products_are_current_and_use_graded_wording(self):
+        data = current()
+        for name, content in manager.products(data).items():
+            self.assertEqual((HERE / name).read_text(), content, name)
+        texts = [value for key, value in data['scoring'].items() if isinstance(value, str)]
+        texts += [manager.products(data)['README.md'], manager.products(data)['catalog.md'].split('## A')[0],
+                  manager.assess(data)['scope']]
+        for text in texts:
+            for phrase in ('only when complete', 'earn zero', 'receive zero', 'Only complete parts'):
+                self.assertNotIn(phrase, text.split('**Assessment update:**')[0])
+
+    def test_12_only_the_whole_weight_sentence_of_three_conjunctions_changed(self):
+        data, old = current(), frozen()
+        def nodes(ledger):
+            found = {}
+            def walk(record):
+                found[record['id']] = record
+                for part in record.get('credit_parts', []):
+                    walk(part)
+            for milestone in ledger['milestones']:
+                walk(milestone)
+            return found
+        live, before = nodes(data), nodes(old)
+        for (node, field), (legacy, graded) in manager.GRADED_TEXT_REPLACEMENTS.items():
+            self.assertEqual(live[node][field], before[node][field].replace(legacy, graded))
+            self.assertNotEqual(live[node][field], before[node][field])
+        for node, record in live.items():
+            for field in ('credit_conjunction', 'credit_refinement_conjunction'):
+                if field in record and (node, field) not in manager.GRADED_TEXT_REPLACEMENTS:
+                    self.assertEqual(record[field], before[node][field], (node, field))
+        def b08_3(ledger):
+            return nodes(ledger)['B08.3']
+        tampers = {
+            'other_words': lambda d: b08_3(d).update(credit_conjunction=b08_3(d)['credit_conjunction'].replace(
+                'counted once', 'counted twice')),
+            'old_sentence': lambda d: b08_3(d).update(credit_conjunction=before['B08.3']['credit_conjunction']),
+            'unlisted_node': lambda d: nodes(d)['B08.2.2'].update(credit_conjunction=nodes(d)['B08.2.2'][
+                'credit_conjunction'] + ' Extra.'),
+        }
+        for name, tamper in tampers.items():
+            with self.subTest(mode=name):
+                changed = current()
+                tamper(changed)
+                self.assertNotEqual(manager.validate(changed), [])
+
+    def test_13_coordination_copy_accepts_the_graded_assessment(self):
+        root = HERE.parents[1]
+        spec = importlib.util.spec_from_file_location('graded_coordination', root / 'coordination/manage.py')
+        coordination = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(coordination)
+        project, assessment, tasks, raw = coordination.read_inputs(root)
+        self.assertEqual(raw, (HERE / 'assessment.json').read_bytes())
+        coordination.validate(project, assessment, tasks, raw)
+        bad = copy.deepcopy(assessment)
+        bad['scoring_revision']['graded_increment_rational']['wilson_majorana'] = {'numerator': 1, 'denominator': 1}
+        with self.assertRaises(coordination.Invalid):
+            coordination.validate(project, bad, tasks, raw)
+        bad = copy.deepcopy(assessment)
+        bad['route_credit_breakdown']['adjoint_overlap']['completed_weight'] = Fraction(37)
+        with self.assertRaises(coordination.Invalid):
+            coordination.validate(project, bad, tasks, raw)
+        if 'pending_pins' in project['milestone_source']:
+            bad = copy.deepcopy(project)
+            bad['milestone_source']['commit'] = 'f' * 40
+            with self.assertRaises(coordination.Invalid):
+                coordination.validate(bad, assessment, tasks, raw)
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)
