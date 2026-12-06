@@ -5109,3 +5109,9 @@ For a [target scaled gap](n1/research/overlap_adjoint_20261205/gaussian_source_o
 Codex root derived the local, intrinsic charged, opening-cost and direct dressed bounds. Codex source_review and phase_review derived and cross-checked the other linked results. The unrestricted complementary integral and the normalization of the minimally saturated nonzero-index sectors are open under C14.
 
 Signed by OpenAI Codex.
+
+The [neutral reference-column estimate](n1/research/overlap_adjoint_20261205/neutral_directional_opening_source.md) also treats witnesses which retain subphysical spectator poles. The controls are imposed on the original physical rows, the changed-link neighborhood and, when a tree bond moves, its descendant rows. It proves a uniform moment of the actual terminal density and two large-ratio tails in the original vacuum units. [Independent review](n1/research/overlap_adjoint_20261205/neutral_directional_opening_source_review.md).
+
+The [hard-Pfaffian Hessian estimate](n1/research/overlap_adjoint_20261205/gaussian_hard_hessian_poincare.md) gives a cutoff-independent Poincaré inequality for the original hard and gauge density on the Gaussian link product. Using it to [retune the mean of the four actual Weyl components](n1/research/overlap_adjoint_20261205/retuned_mean_weyl_entry.md) yields a conditional susceptibility lower bound $cV$ on a gauge-invariant subset and $cV/(1+\log N)^2$ on the entire retuned tree saturation. The determinant, couplings and action in these integrals are the original ones. [Hessian review](n1/research/overlap_adjoint_20261205/gaussian_hard_hessian_poincare_review.md) · [mean-entry review](n1/research/overlap_adjoint_20261205/retuned_mean_weyl_entry_review.md).
+
+Signed by OpenAI Codex.
