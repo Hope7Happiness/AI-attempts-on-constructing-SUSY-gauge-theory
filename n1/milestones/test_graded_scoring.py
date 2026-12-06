@@ -35,6 +35,23 @@ def frozen():
     return read(FINAL_1_6_0 / 'ledger.json')
 
 
+def migration():
+    """Rebuild the original graded migration and verify its full immutable ledger bytes."""
+    old = frozen()
+    live = current()
+    old.update(map_version='1.7.0', assessment_date='2026-12-06', scoring=live['scoring'],
+               scoring_revision=live['scoring_revision'])
+    for milestone in old['milestones']:
+        for record, _ in [(milestone, None), *manager.part_entries(milestone)]:
+            for (node, field), (legacy, graded) in manager.GRADED_TEXT_REPLACEMENTS.items():
+                if node == record['id']:
+                    record[field] = record[field].replace(legacy, graded)
+    blob = manager.git_blob((manager.exact_json(old) + '\n').encode())
+    if blob != 'f43d0c9bc2c416be4e5b0a1a3fb83184e07c8a1b':
+        raise AssertionError('Original map 1.7.0 migration ledger changed: ' + blob)
+    return old
+
+
 def sources(ledger):
     return {source['id']: source for source in ledger['evidence']}
 
@@ -87,8 +104,8 @@ class GradedScoring(unittest.TestCase):
                          ('1.7.0', 2, 'graded_v1'))
         self.assertEqual(manager.assess(data)['explicit_grade_count'], 0)
 
-    def test_02_scores_are_weight_times_default_grade(self):
-        data = current()
+    def test_02_migration_scores_are_weight_times_default_grade(self):
+        data = migration()
         result = manager.assess(data)
         scores = {route: Fraction(0) for route in ROUTES}
         main = dict(scores)
@@ -132,7 +149,7 @@ class GradedScoring(unittest.TestCase):
         self.assertEqual(result['main_only_route_scores'], dict(zip(ROUTES, (20, 21, 0, Fraction(114, 5)))))
         for name, content in manager.products(old).items():
             self.assertEqual(content, (FINAL_1_6_0 / name).read_text(), name)
-        view = manager.legacy_view(current())
+        view = manager.legacy_view(migration())
         view['assessment_date'] = old['assessment_date']
         self.assertEqual(view, old)
 
@@ -221,7 +238,7 @@ class GradedScoring(unittest.TestCase):
         self.assertEqual(manager.assess(data)['route_scores'], base['route_scores'])
 
     def test_09_revision_arithmetic_and_audit_continuity(self):
-        data = current()
+        data = migration()
         revision = data['scoring_revision']
         old = manager.assess(frozen())
         now = manager.assess(data)
@@ -309,6 +326,42 @@ class GradedScoring(unittest.TestCase):
                 changed = current()
                 tamper(changed)
                 self.assertNotEqual(manager.validate(changed), [])
+
+    def test_14_later_default_partial_reassessment_is_limited_to_signed_scope(self):
+        data, initial = current(), migration()
+        before = manager.assess(initial)
+        result = manager.assess(data)
+        changes = result.get('graded_status_reassessments', [])
+        if not changes:
+            self.assertEqual(data, initial)
+            return
+        expected = {'B03', 'B07', 'D04', 'E10'}
+        refs = sources(data)
+        previous, actual = {}, {}
+        for ledger, records in ((initial, previous), (data, actual)):
+            for milestone in ledger['milestones']:
+                for atom, weight in manager.atomic_entries(milestone):
+                    for route in ROUTES:
+                        records[route, atom['id']] = (weight, atom['routes'][route])
+        self.assertEqual({key for key in actual if actual[key] != previous[key]},
+                         {('adjoint_overlap', atom) for atom in expected})
+        self.assertEqual(len(changes), len(expected))
+        self.assertEqual({entry['atom'] for entry in changes}, expected)
+        for entry in changes:
+            self.assertEqual((entry['route'], entry['weight'], entry['previous_status'], entry['status'],
+                              entry['previous_grade'], entry['grade']),
+                             ('adjoint_overlap', 1, 'open', 'partial', 0, Fraction(1, 2)))
+            self.assertEqual(refs[entry['scope_review']]['blob_sha'], '61224c51789f3ab58ba9a34f380f5759db404b58')
+        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(204, 5)})
+        self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
+        self.assertEqual(result['headline_score'], Fraction(1177, 25))
+        self.assertEqual(result['scoring_revision'], before['scoring_revision'])
+        self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
+        for gate in ('B03', 'E10'):
+            bad = copy.deepcopy(data)
+            state = next(m for m in bad['milestones'] if m['id'] == gate)['routes']['adjoint_overlap']
+            state.pop('partial_status_review')
+            self.assertTrue(manager.validate(bad))
 
     def test_13_coordination_copy_accepts_the_graded_assessment(self):
         root = HERE.parents[1]
