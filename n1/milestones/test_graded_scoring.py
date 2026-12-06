@@ -342,7 +342,10 @@ class GradedScoring(unittest.TestCase):
         ward_valence = {'B09', 'B10', 'D02', 'E15'}
         previous_fifteen = previous_eleven | ward_valence
         retained = {'C15', 'C17'}
-        expected = previous_fifteen | retained
+        previous_seventeen = previous_fifteen | retained
+        new_records = {('wilson_majorana', 'D03'), ('wilson_majorana', 'D04'),
+                       ('wilson_majorana', 'D11'), ('adjoint_overlap', 'B08.5')}
+        expected = {('adjoint_overlap', atom) for atom in previous_seventeen} | new_records
         signed_blobs = dict.fromkeys(earlier, '61224c51789f3ab58ba9a34f380f5759db404b58')
         signed_blobs.update(dict.fromkeys({'D01', 'E07'}, '3ed30c886f804869332b8f37d924e77ac31d99ec'))
         signed_blobs.update(dict.fromkeys(four_space, 'd32c8bdab37f6d9bafd137376ac839241bff7287'))
@@ -353,6 +356,13 @@ class GradedScoring(unittest.TestCase):
         signed_blobs['D02'] = 'a57bc865e3ab6c08adb2485ffce1ad2e32e11975'
         signed_blobs['C15'] = '5706e1b885886d2cec0e993da72ebdb58ad7ede2'
         signed_blobs['C17'] = 'dacb3a470ca127d2ac6ea840f788670d97c55ac9'
+        signed_blobs = {('adjoint_overlap', atom): blob for atom, blob in signed_blobs.items()}
+        signed_blobs.update({
+            ('wilson_majorana', 'D03'): '9bf27b39734f69dcc2abcb99135a6a9fdad6ec28',
+            ('wilson_majorana', 'D04'): '9bf27b39734f69dcc2abcb99135a6a9fdad6ec28',
+            ('wilson_majorana', 'D11'): '80b1bd793529272747bda21640decc883463ffa4',
+            ('adjoint_overlap', 'B08.5'): 'c04384686fe9e014c18b633e503ae85026dba856',
+        })
         refs = sources(data)
         previous, actual = {}, {}
         for ledger, records in ((initial, previous), (data, actual)):
@@ -360,10 +370,9 @@ class GradedScoring(unittest.TestCase):
                 for atom, weight in manager.atomic_entries(milestone):
                     for route in ROUTES:
                         records[route, atom['id']] = (weight, atom['routes'][route])
-        self.assertEqual({key for key in actual if actual[key] != previous[key]},
-                         {('adjoint_overlap', atom) for atom in expected})
+        self.assertEqual({key for key in actual if actual[key] != previous[key]}, expected)
         self.assertEqual(len(changes), len(expected))
-        self.assertEqual({entry['atom'] for entry in changes}, expected)
+        self.assertEqual({(entry['route'], entry['atom']) for entry in changes}, expected)
         earlier_records = {m['id']: m['routes']['adjoint_overlap'] for m in data['milestones'] if m['id'] in earlier}
         self.assertEqual(manager.git_blob((manager.exact_json(earlier_records) + '\n').encode()),
                          '0a821cec66e9d3adcef8e11136f79d48efe632e1')
@@ -384,25 +393,37 @@ class GradedScoring(unittest.TestCase):
                          'fe9e84d20bfcf297e2f8119f5cdbca40cf92bab1')
         self.assertEqual({gate: previous['adjoint_overlap', gate][0] for gate in retained},
                          {'C15': 2, 'C17': 2})
+        self.assertEqual({key: previous[key][0] for key in new_records},
+                         {('wilson_majorana', 'D03'): 2, ('wilson_majorana', 'D04'): 1,
+                          ('wilson_majorana', 'D11'): 2, ('adjoint_overlap', 'B08.5'): Fraction(1, 5)})
         for entry in changes:
-            gate = entry['atom']
-            expected_weight = previous['adjoint_overlap', gate][0]
-            review_blob = signed_blobs[gate]
+            route, gate = entry['route'], entry['atom']
+            expected_weight = previous[route, gate][0]
+            review_blob = signed_blobs[route, gate]
             self.assertEqual((entry['route'], entry['weight'], entry['previous_status'], entry['status'],
                               entry['previous_grade'], entry['grade']),
-                             ('adjoint_overlap', expected_weight, 'open', 'partial', 0, Fraction(1, 2)))
+                             (route, expected_weight, 'open', 'partial', 0, Fraction(1, 2)))
             self.assertEqual(refs[entry['scope_review']]['blob_sha'], review_blob)
-        self.assertEqual(result['route_scores'], before['route_scores'] | {'adjoint_overlap': Fraction(513, 10)})
-        self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] | {'adjoint_overlap': Fraction(373, 10)})
+        self.assertEqual(result['route_scores'], before['route_scores'] |
+                         {'wilson_majorana': Fraction(2479, 50), 'adjoint_overlap': Fraction(257, 5)})
+        self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] |
+                         {'wilson_majorana': Fraction(91, 10), 'adjoint_overlap': Fraction(187, 5)})
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
-        self.assertEqual(result['headline_score'], Fraction(513, 10))
+        self.assertEqual(result['route_credit_breakdown']['wilson_majorana']['completed_weight'],
+                         before['route_credit_breakdown']['wilson_majorana']['completed_weight'])
+        self.assertEqual(result['headline_score'], Fraction(257, 5))
         self.assertEqual(result['scoring_revision'], before['scoring_revision'])
         self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
-        for gate in sorted(expected):
-            bad = copy.deepcopy(data)
-            state = next(m for m in bad['milestones'] if m['id'] == gate)['routes']['adjoint_overlap']
-            state.pop('partial_status_review')
-            self.assertTrue(manager.validate(bad))
+        for route, gate in sorted(expected):
+            with self.subTest(route=route, atom=gate):
+                bad = copy.deepcopy(data)
+                state = next(atom for milestone in bad['milestones']
+                             for atom, _ in manager.atomic_entries(milestone)
+                             if atom['id'] == gate)['routes'][route]
+                state.pop('partial_status_review')
+                errors = manager.validate(bad)
+                self.assertTrue(any(gate + ': changing an incomplete status requires its distinct scope review'
+                                    in error for error in errors), errors)
 
     def test_13_coordination_copy_accepts_the_graded_assessment(self):
         root = HERE.parents[1]

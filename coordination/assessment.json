@@ -1,23 +1,23 @@
 {
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-06",
+  "assessment_date": "2026-12-07",
   "scoring_rule": "graded_v1",
   "milestone_count": 75,
   "total_points": 100,
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 47.08,
-    "adjoint_overlap": 51.3
+    "wilson_majorana": 49.58,
+    "adjoint_overlap": 51.4
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 6.6,
-    "adjoint_overlap": 37.3
+    "wilson_majorana": 9.1,
+    "adjoint_overlap": 37.4
   },
-  "headline_score": 51.3,
-  "main_only_headline_score": 37.3,
+  "headline_score": 51.4,
+  "main_only_headline_score": 37.4,
   "cross_route_coverage": 57.4,
   "main_only_cross_route_coverage": 47.9,
   "categories": [
@@ -43,7 +43,7 @@
         "native_original": 2.8,
         "native_corners": 2.8,
         "wilson_majorana": 8.58,
-        "adjoint_overlap": 7.3
+        "adjoint_overlap": 7.4
       },
       "atomic_gate_count": 21
     },
@@ -68,7 +68,7 @@
       "scores": {
         "native_original": 3.5,
         "native_corners": 1.5,
-        "wilson_majorana": 4,
+        "wilson_majorana": 6.5,
         "adjoint_overlap": 6.5
       },
       "atomic_gate_count": 12
@@ -116,8 +116,8 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 36,
-      "open": 31,
-      "partial": 8
+      "open": 28,
+      "partial": 11
     },
     "adjoint_overlap": {
       "blocked": 0,
@@ -145,14 +145,14 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 44,
-      "open": 33,
-      "partial": 9
+      "open": 30,
+      "partial": 12
     },
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 23,
-      "partial": 20
+      "open": 22,
+      "partial": 21
     }
   },
   "route_scores_rational": {
@@ -165,12 +165,12 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 1177,
-      "denominator": 25
+      "numerator": 2479,
+      "denominator": 50
     },
     "adjoint_overlap": {
-      "numerator": 513,
-      "denominator": 10
+      "numerator": 257,
+      "denominator": 5
     }
   },
   "main_only_route_scores_rational": {
@@ -183,17 +183,17 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 33,
-      "denominator": 5
+      "numerator": 91,
+      "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 373,
-      "denominator": 10
+      "numerator": 187,
+      "denominator": 5
     }
   },
   "headline_score_rational": {
-    "numerator": 513,
-    "denominator": 10
+    "numerator": 257,
+    "denominator": 5
   },
   "route_credit_breakdown": {
     "native_original": {
@@ -206,11 +206,11 @@
     },
     "wilson_majorana": {
       "completed_weight": 40.48,
-      "graded_incomplete_credit": 6.6
+      "graded_incomplete_credit": 9.1
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 14.5
+      "graded_incomplete_credit": 14.6
     }
   },
   "grade_counts": {
@@ -231,16 +231,16 @@
     "wilson_majorana": {
       "1": 44,
       "3/4": 0,
-      "1/2": 9,
+      "1/2": 12,
       "1/4": 0,
-      "0": 33
+      "0": 30
     },
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 20,
+      "1/2": 21,
       "1/4": 0,
-      "0": 23
+      "0": 22
     }
   },
   "explicit_grade_count": 0,
@@ -851,7 +851,7 @@
         "native_original": 0.3,
         "native_corners": 0.3,
         "wilson_majorana": 0.58,
-        "adjoint_overlap": 0.8
+        "adjoint_overlap": 0.9
       },
       "route_credit_rational": {
         "native_original": {
@@ -867,8 +867,8 @@
           "denominator": 50
         },
         "adjoint_overlap": {
-          "numerator": 4,
-          "denominator": 5
+          "numerator": 9,
+          "denominator": 10
         }
       },
       "part_route_statuses": {
@@ -900,7 +900,7 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "partial",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "partial"
         }
       },
       "atomic_part_route_statuses": {
@@ -974,7 +974,7 @@
           "native_original": "partial",
           "native_corners": "partial",
           "wilson_majorana": "partial",
-          "adjoint_overlap": "open"
+          "adjoint_overlap": "partial"
         }
       },
       "nested_refinements": {
@@ -1227,7 +1227,7 @@
           "native_original": "1/2",
           "native_corners": "1/2",
           "wilson_majorana": "1/2",
-          "adjoint_overlap": "0"
+          "adjoint_overlap": "1/2"
         }
       }
     }
@@ -1811,6 +1811,18 @@
     },
     {
       "route": "adjoint_overlap",
+      "atom": "B08.5",
+      "weight": 0.2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26:n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07_scope_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
       "atom": "B09",
       "weight": 1,
       "previous_status": "open",
@@ -1882,6 +1894,18 @@
       "scope_review": "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/physical_valence_rows_scope_review.md"
     },
     {
+      "route": "wilson_majorana",
+      "atom": "D03",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26:n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md"
+    },
+    {
       "route": "adjoint_overlap",
       "atom": "D03",
       "weight": 2,
@@ -1892,6 +1916,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md"
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D04",
+      "weight": 1,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26:n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07_scope_review.md"
     },
     {
       "route": "adjoint_overlap",
@@ -1940,6 +1976,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations_scope_review.md"
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "D11",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26:n1/research/november_majorana_transfer_20261201/wilson_center_limits_dec07_scope_review.md"
     },
     {
       "route": "adjoint_overlap",
