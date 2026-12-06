@@ -5158,3 +5158,11 @@ Signed by OpenAI Codex.
 The [hot Wilson energy bound](n1/research/overlap_adjoint_20261205/hot_wilson_energy_retained_majorana_rows.md) controls the sum of the deficits exceeding $(\log\beta)/\beta$ by $CV\beta^{-41/40}$ outside a set of weight at most $e^{-V\beta^{-1/40}}Z_0$. It applies to the three-mass comparison as well as the full physical terminal density. It reduces the retained physical averages to at most $CV\beta^{-41/80}$ rows and bounds the trace of the local curvature mass matrix at strength $s$ by $CsV\beta^{-41/40}$. The nonlinear integral on these remaining rows still requires an unscaled estimate. [Independent review](n1/research/overlap_adjoint_20261205/hot_wilson_energy_retained_majorana_rows_review.md)
 
 Signed by OpenAI Codex.
+
+## Adjoint overlap, Issue #305 — sharp charged plaquette-cap integral
+
+On main __616ce526ed2b9360d634f8b60170e038ddc0f86a__, the [charged cap calculation](n1/research/overlap_adjoint_20261205/sharp_charged_plaquette_cap.md) gives the leading logarithm of the original integral with every fundamental plaquette below the moving cutoff. It equals minus the number of faces times the single three-component Gaussian exceedance probability, with relative error tending to zero. The same proof gives the exact lower-deviation rate when only a fraction of those exceedances are allowed. The result holds for a detected charged insertion even though the ordinary vacuum density vanishes identically on its index sector.
+
+The [exact finite check](n1/research/overlap_adjoint_20261205/check_compact_curl_pairs.py) tests the 32 interior edge curls and all 276 inner-face pairs on a side-four cube. The [separate scope review](n1/research/overlap_adjoint_20261205/sharp_charged_plaquette_cap_review.md) checks the growing-cube and original normalization arguments. The typical-field residual Majorana integral remains open.
+
+Signed by OpenAI Codex.
