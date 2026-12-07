@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-07",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
-  "assessed_main_tree": "31a769c86adbf68af73c889bd6c4ce69025b837e",
+  "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+  "assessed_main_tree": "7f71ad54910e40e11b49f47224674af2838eb721",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -42,7 +42,8 @@
     "0acc69808af8b13c9debd8e7877c358b0773c0d3",
     "320548f0cac30695c044055822db72e42cfc2136",
     "ab34ad288be3f76198814a383de415471c896e3c",
-    "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26"
+    "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
+    "9372242928191a9cb2a8d0b2c59df24850197ad7"
   ],
   "assessment_updates": [
     {
@@ -11532,6 +11533,126 @@
       "availability": "assessed_main",
       "pull_request": 410,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/overlap_adjoint_20261205/full_source_legendre_analytic_review_dec07.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "655c241ca7959556fbfb745e54698ef8bfd27498",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "ba09df0a1a2e8a67499a8b54a0ad295e0681db73",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_checks.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_checks.json",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "e1ad57e23e06a54c4d5a9178d19da4f69f054f1d",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_checks.json"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_sources.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_sources.json",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "b493ae29d606fc54b63d1ebfb63f450c351fa04c",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_sources.json"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "5ed17af0f5058691f3ecfcf281c97b892f585b23",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "8214b431bcd81cb46083fccc3eff238521aead95",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md",
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "73708757cad3fc2c050edf3ba5194a867465bc37",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py",
+      "path": "n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "6728840864277de20ac5fe8b46d66eef88a9d36c",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json",
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "4d5e1d7b4cbcc6e003dcfbdfd225a4f8cf48ca0b",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json",
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "c12ef70b2393964847a64655a8788cbd8b3838aa",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "5e4324bb00ca51ea0a5111c6b4779aad259fb3b3",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md"
+    },
+    {
+      "id": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md",
+      "commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "blob_sha": "3ad4782dcfde13275961816bdf0b8b97098adc4f",
+      "availability": "assessed_main",
+      "pull_request": 412,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md"
     }
   ],
   "milestones": [
@@ -26580,13 +26701,52 @@
           "next_action": "After obtaining the full Euclidean-space hierarchy, match every hypothesis of the chosen reconstruction theorem to the proved distributional, positivity, covariance and limit-preservation statements, then construct its Minkowski representation."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "All prerequisite continuum limits and positivity/covariance conditions must refer to one route and one hierarchy.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "All prerequisite continuum limits and positivity/covariance conditions must refer to one route and one hierarchy.",
-          "next_action": "After obtaining the full Euclidean-space hierarchy, match every hypothesis of the chosen reconstruction theorem to the proved distributional, positivity, covariance and limit-preservation statements, then construct its Minkowski representation."
+          "status": "partial",
+          "closure_note": "All prerequisite continuum limits and positivity/covariance conditions must refer to one route and one hierarchy. New independently reviewed partial supplier: The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero.",
+          "closure_evidence": [
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+              "sections": "Complete proof and stated acceptance boundary",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py",
+              "sections": "Executed exact finite checks only",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_checks.json",
+              "sections": "Actual executed replay receipt",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_sources.json",
+              "sections": "Immutable source identity manifest",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md",
+              "sections": "Full unchanged criterion and default partial recommendation",
+              "scope": "The actual previously constructed joint vanishing-spacing and expanding-volume Wilson hierarchy of bounded spatial Wilson-cylinder histories has a nonzero reflected Hilbert completion, strongly continuous contraction semigroup, nonnegative selfadjoint time generator, continuous unitary spatial translations and the exact original reflected-history matrix elements. The unit vector has norm one; no nonvacuum vector is proved nonzero. Remaining condition: The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the same original full Wilson gauge–Majorana probability at theta zero and bare mass zero, a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2*n), beta_N=4 log N and kappa=1/8, with the original antiperiodic temporal trace. This is not a proved critically tuned Wilson trajectory.",
+            "Only bounded gauge-invariant spatial slice cylinders and arbitrary finite independently smeared positive-time histories are reconstructed. All original gauge and Majorana integration variables are retained. The common subsequence is the already reviewed equation-distribution limit, not a new independently selected hierarchy.",
+            "The literal half-history thermal Gram form supplies reflection positivity. The original probability supplies uniform translated-history bounds. The dyadic contraction is taken after the common infinite-volume limit, and L1 translation estimates establish strong continuity and injectivity before the logarithmic generator is defined."
+          ],
+          "excluded_claims": [
+            "No full D08 completion, full local observable multiplier representation, nonzero nonvacuum state, Lorentz representation, forward light cone, critical Wilson mass or supersymmetric vacuum is inferred.",
+            "The finite exact transfer and dyadic fixtures support only their executed algebra; they do not evaluate the interacting Haar integral or prove the continuum limit."
+          ],
+          "remaining_condition": "The full renormalized graded physical hierarchy, interacting critical calibration and separated interaction witness, local cyclic field representation, Lorentz covariance and joint forward light-cone spectrum remain unproved. The Hilbert space may have only its vacuum vector. This restricted temporal reconstruction does not complete D08 or any charge/vacuum gate.",
+          "next_action": "Extend the same limiting reflected-space construction to the full renormalized gluino and current hierarchy with its collision domains, establish the interacting calibration and nonvacuum witness, and verify Lorentz covariance and the joint spectrum on that same hierarchy.",
+          "partial_status_review": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -29069,24 +29229,61 @@
           "next_action": "Start with the gluino-curvature and gauge-invariant bilinear generators, then close their composite-product contact rules under the common local renormalization prescription."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra.",
+          "status": "partial",
+          "closure_note": "No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra. New independently reviewed partial supplier: The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1).",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md",
+              "sections": "Complete proof and stated acceptance boundary",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py",
+              "sections": "Executed exact finite checks only",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json",
+              "sections": "Actual executed replay receipt",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json",
+              "sections": "Immutable source identity manifest",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
+            },
+            {
+              "source": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md",
+              "sections": "Full unchanged criterion and default partial recommendation",
+              "scope": "The original full untwisted overlap variation gives explicitly evaluated local transformation contacts for every gauge/gluino generator and ordered composite. Their exact image through every original physical block and the complete nonlinear connected-source Legendre map retains the scalar body, all induced interactions, saturated sectors and the fixed-classical-field gauge response. The original one-leg amputation factor is bounded by 2*b/(b+1). Remaining condition: A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the original zero-center theta-zero massless half-overlap regulator, positive fermion exponent, original charge form and left odd sources, beta>0, all spinor/color fields, smooth bounded real gauge-source insertions and smooth gauge coefficients of every marked observable.",
+            "The complete undivided source polynomials are integrated before the nilpotent logarithm or inverse is taken. The actual source body is positive and the full integrated two-source matrix has the already reviewed inverse bound 2*b/(b+1); no fixed-field logarithm or inverse on a zero-Pfaffian stratum is used.",
+            "Every original block averaging-path derivative and noise contact remains. The exact Ward insertion is div S+B with its full differentiated overlap and collar defect; the proof does not replace it by a conserved renormalized current.",
+            "Marked Legendre differentiation cancels the inverse-map derivative only at fixed classical field. Gauge-source differentiation retains its explicit inverse-Jacobian correction. Smooth gauge-invariant antisymmetric current improvements use the original commuting central differences and thermal continuation."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No E12 completion, new E06 award, conserved continuum supercurrent, vanishing full Ward defect, local higher-vertex bound or charge-operator algebra is inferred.",
+            "The exact exterior-polynomial fixtures verify their finite signs and nonlinear responses; they are not a fluctuating continuum proof."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No complete renormalized single-supercurrent transformation-contact distribution is determined for the physical generating algebra."
+          "next_action": "Bound the complete higher contact vertices and their mixed gauge responses in the original physical source norms, and match them to one local renormalized current prescription on the same continuum hierarchy.",
+          "remaining_condition": "A renormalized single-supercurrent distribution, common continuum limits for all physical generator/composite contacts, controlled local subtraction and mixing for higher amputated vertices, and their physical transformation normalization remain unproved. The input contact-row norm and higher responses have no new cutoff-uniform bound. The exact finite defect remains, so E12 is not complete.",
+          "partial_status_review": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md"
         }
       },
       "evidence": [
@@ -31121,7 +31318,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved.",
   "scoring_revision": {
     "from_map_version": "1.6.0",
     "to_map_version": "1.7.0",
@@ -32559,17 +32756,18 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "wilson_majorana": {
-      "availability_basis": "Earlier assessment and availability labels are preserved, not newly re-audited. Only the newly reviewed D03, D04 and D11 partial suppliers are added from merged PR #410.",
-      "assessed_main": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
-      "latest_scope_review_commit": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
+      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed D08 default partial supplier is added from merged research PR #412.",
+      "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "latest_scope_review_commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
       "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
+      "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
-      "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a"
+      "latest_scope_review_commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
+      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed E12 default partial supplier is added from merged research PR #412."
     }
   }
 }
