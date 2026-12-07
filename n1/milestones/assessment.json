@@ -7,19 +7,19 @@
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 49.58,
-    "adjoint_overlap": 51.4
+    "wilson_majorana": 50.58,
+    "adjoint_overlap": 52.4
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 9.1,
-    "adjoint_overlap": 37.4
+    "wilson_majorana": 10.1,
+    "adjoint_overlap": 38.4
   },
-  "headline_score": 51.4,
-  "main_only_headline_score": 37.4,
-  "cross_route_coverage": 57.4,
-  "main_only_cross_route_coverage": 47.9,
+  "headline_score": 52.4,
+  "main_only_headline_score": 38.4,
+  "cross_route_coverage": 58.4,
+  "main_only_cross_route_coverage": 48.9,
   "categories": [
     {
       "id": "A",
@@ -68,7 +68,7 @@
       "scores": {
         "native_original": 3.5,
         "native_corners": 1.5,
-        "wilson_majorana": 6.5,
+        "wilson_majorana": 7.5,
         "adjoint_overlap": 6.5
       },
       "atomic_gate_count": 12
@@ -82,7 +82,7 @@
         "native_original": 10.5,
         "native_corners": 11,
         "wilson_majorana": 7.5,
-        "adjoint_overlap": 8
+        "adjoint_overlap": 9
       },
       "atomic_gate_count": 16
     },
@@ -116,14 +116,14 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 36,
-      "open": 28,
-      "partial": 11
+      "open": 27,
+      "partial": 12
     },
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 32,
-      "open": 22,
-      "partial": 21
+      "open": 21,
+      "partial": 22
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -145,14 +145,14 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 44,
-      "open": 30,
-      "partial": 12
+      "open": 29,
+      "partial": 13
     },
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 22,
-      "partial": 21
+      "open": 21,
+      "partial": 22
     }
   },
   "route_scores_rational": {
@@ -165,11 +165,11 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 2479,
+      "numerator": 2529,
       "denominator": 50
     },
     "adjoint_overlap": {
-      "numerator": 257,
+      "numerator": 262,
       "denominator": 5
     }
   },
@@ -183,16 +183,16 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 91,
+      "numerator": 101,
       "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 187,
+      "numerator": 192,
       "denominator": 5
     }
   },
   "headline_score_rational": {
-    "numerator": 257,
+    "numerator": 262,
     "denominator": 5
   },
   "route_credit_breakdown": {
@@ -206,11 +206,11 @@
     },
     "wilson_majorana": {
       "completed_weight": 40.48,
-      "graded_incomplete_credit": 9.1
+      "graded_incomplete_credit": 10.1
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 14.6
+      "graded_incomplete_credit": 15.6
     }
   },
   "grade_counts": {
@@ -231,16 +231,16 @@
     "wilson_majorana": {
       "1": 44,
       "3/4": 0,
-      "1/2": 12,
+      "1/2": 13,
       "1/4": 0,
-      "0": 30
+      "0": 29
     },
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 21,
+      "1/2": 22,
       "1/4": 0,
-      "0": 22
+      "0": 21
     }
   },
   "explicit_grade_count": 0,
@@ -1966,6 +1966,18 @@
       "scope_review": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words_scope_review.md"
     },
     {
+      "route": "wilson_majorana",
+      "atom": "D08",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md"
+    },
+    {
       "route": "adjoint_overlap",
       "atom": "D10",
       "weight": 2,
@@ -2024,6 +2036,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "245d5cc73d3298447a1b54c5d444532614e69335:n1/research/overlap_adjoint_20261205/partial_status_scope_review_dec06.md"
+    },
+    {
+      "route": "adjoint_overlap",
+      "atom": "E12",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md"
     },
     {
       "route": "adjoint_overlap",
