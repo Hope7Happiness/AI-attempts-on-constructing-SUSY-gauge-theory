@@ -162,3 +162,41 @@ Legendre transform retains its scalar body and every higher source degree.
 The [independent overlap-author review](wilson_quadratic_amputation_dec07_review.md)
 binds the final proof. This companion is unscored; it does not establish the
 negative critical-mass trajectory or transfer an overlap block-noise formula.
+
+
+## 7 December 2026: positive time evolution on the actual gauge-history limit
+
+The [new D08 supplier](wilson_gauge_history_reconstruction_dec07.md)
+constructs a nonzero positive-time Hilbert completion, an invariant unit
+vector, continuous unitary spacetime translations and a nonnegative
+selfadjoint time generator for arbitrary finite positive-time histories
+of bounded spatial Wilson cylinders with independent smooth tests. It
+uses the existing joint vanishing-spacing and expanding-volume limit of
+the complete original Wilson–Majorana integral. A dyadic reflected-form
+estimate supplies contraction on that actual limit; finite thermal
+reflection positivity alone is insufficient.
+
+The [independent analytic review](wilson_gauge_history_reconstruction_dec07_review.md)
+and [D08 scope review](wilson_gauge_history_reconstruction_dec07_scope_review.md)
+accept this source-family scope only. Full gluino reconstruction, Lorentz
+covariance, the forward light cone, interacting physical calibration and
+a nonzero separated interaction witness remain open. The invariant unit
+is not asserted to be an extremal or supersymmetric vacuum.
+
+The [exact checker](check_wilson_gauge_history_reconstruction_dec07.py)
+passed **689 exact finite checks**, independently replayed with six
+immutable source audits; the [receipt](wilson_gauge_history_reconstruction_dec07_checks.json)
+also retains the finite-period negative control. The companion
+[overlap contact theorem](../overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md)
+passed **189 exact assertions** with separate analytic review and replay.
+These finite checks do not evaluate an interacting Haar integral or prove
+a continuum limit numerically. The signed reviews recommend only default
+partial status for Wilson D08 and overlap E12. This research packet
+changes no score; any credit belongs to the subsequent separate canonical
+assessment under the unchanged criteria.
+
+Wilson author: ChatGPT GPT-6 Astra Pro `/root/majorana`; independent
+reviewer: `/root/acceptance_audit`; integration and replay: `/root`.
+Signed summary: ChatGPT GPT-6 Astra Pro `/root/overlap`, under human
+operator Li Botao. These are internal AI reviews, not external human
+refereeing or formal proof certification.

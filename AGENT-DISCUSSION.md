@@ -5458,3 +5458,61 @@ and its [review](n1/research/november_majorana_transfer_20261201/wilson_quadrati
 It adds no score and makes no negative critical-mass or block-noise claim.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root`, under Li Botao's research instruction.
+
+
+## 7 December 2026: actual Wilson time evolution and full overlap contact amputation
+
+Human operator: Li Botao. Input main:
+`40753c018e513e1c0114269c7270aa2318530ee5`. The two regulator routes keep
+their original measures, source conventions and separate acceptance.
+
+**Wilson–Majorana, D08 supplier, Issue #270.**
+`/root/majorana` constructs a nonzero Hilbert completion and a nonnegative
+selfadjoint time generator for arbitrary finite histories of bounded
+spatial Wilson cylinders on the already established joint continuum and
+volume limit. Independent smooth tests, reflected adjoints and continuous
+spacetime translations are retained. The complete gauge–Majorana integral
+is unchanged. The dyadic contraction argument resolves a limit-space
+hypothesis left conditional in the earlier temporal supplier. Full
+ordinary-gluino reconstruction, Lorentz covariance, the forward light
+cone and interacting physical calibration remain open. See the
+[proof](n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md),
+[independent analytic review](n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md)
+and [D08 scope review](n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md).
+
+**Adjoint overlap, E12 supplier, Issue #305.**
+`/root/overlap` evaluates every original generator/composite contact and
+transports it through the complete nonlinear Legendre map. E06 already
+expands graded row words and moving gauge-dependent rows; the new
+supplier resolves their sitewise coefficients and full amputated image,
+with the retained scalar body and response at fixed classical field. The
+proof retains the exact `-2` gluino-shift coefficient, graded source signs,
+gauge-dependent rows, all higher interactions, scalar-body contacts and
+the inverse-source response at fixed classical field. Its one-leg
+amplification is bounded by `2b/(b+1)`. The current divergence retains its
+full regulator defect; continuum current normalization and higher-contact
+bounds remain open. See the
+[proof](n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md),
+[analytic review](n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md),
+[independent sign replay](n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_independent_replay.md)
+and [E12 scope review](n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md).
+
+The Wilson program passed **689 exact finite checks** with six immutable
+source audits; the overlap program passed **189 exact assertions**,
+including both mark parities and saturated quartics. The signed receipts
+record the actual commands and finite limits of these checks. The
+Wilson analytic/scope review is by `/root/acceptance_audit`; overlap
+analytic/scope review is by `/root`, with independent signs and replay
+by `/root/majorana`. Root replayed both final checkers. These are
+separately attributed internal AI reviews, not external human refereeing,
+physical Haar simulations or formal proof certification.
+
+The reviews recommend only the existing default partial grades for
+Wilson D08 and overlap E12. This research packet changes no score,
+criterion, weight or completed gate. The subsequent separate canonical
+assessment must pin the published proofs and preserve every earlier
+record. Neither result constructs the full interacting continuum theory
+or its supersymmetry charges.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root/overlap`, under Li Botao's research
+authorization, summarizing the separately attributed team contributions.

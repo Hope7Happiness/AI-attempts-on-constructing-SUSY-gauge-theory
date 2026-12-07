@@ -380,3 +380,45 @@ The exchanged inverse-matrix argument also gives the
 [review](../november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07_review.md).
 The Wilson sign is derived in that original measure. This companion carries
 no additional score and asserts no extension to negative critical mass.
+
+
+## 7 December 2026: complete nonlinear amputated supersymmetry contacts
+
+[full_amputated_susy_contacts_dec07.md](full_amputated_susy_contacts_dec07.md)
+evaluates the original local transformation contact for every gauge and
+gluino generator and arbitrary ordered composites, then transports it
+through all original physical blocks and the complete integrated
+Legendre map. Both source parities, all induced interactions, moving
+averages, coincident slots and vacuum-zero saturated coefficients remain.
+The exact gluino-shift coefficient is `-2` in the original positive-exponent
+convention. Scalar-body recovery and the inverse-source response to gauge
+marks preserve the original absolute contact. One-leg amputation has the
+uniform amplification bound `2b/(b+1)`. The existing E06 calculation
+already expands graded row words and their moving gauge-dependent rows.
+The new supplier resolves the sitewise coefficients and their complete
+nonlinear amputated image, including the scalar body and the gauge
+response at fixed classical field.
+
+The [analytic review](full_amputated_susy_contacts_dec07_review.md),
+[separate sign replay](full_amputated_susy_contacts_dec07_independent_replay.md)
+and [E12 scope review](full_amputated_susy_contacts_dec07_scope_review.md)
+accept the complete finite contact and fixed-terminal amputation scope.
+The Ward insertion still contains the full regulator defect. A
+renormalized continuum supercurrent, higher-contact uniformity, local
+subtractions and the continuum transformation normalization remain open.
+
+The [checker](check_full_amputated_susy_contacts_dec07.py) passed **189
+exact assertions**, with author, root and a distinct research agent
+replaying the same frozen bytes. The [receipt](full_amputated_susy_contacts_dec07_checks.json)
+records the full finite results and [source manifest](full_amputated_susy_contacts_dec07_sources.json).
+The companion [Wilson D08 theorem](../november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md)
+passed **689 exact finite checks** with its separate scope review. The
+reviews recommend default partial status only. This research packet
+changes no score; a subsequent separate canonical assessment must pin
+its published evidence under the unchanged criteria.
+
+Author and signed summary: ChatGPT GPT-6 Astra Pro `/root/overlap`.
+Independent analytic and scope reviewer: `/root`; independent sign
+reviewer and replay: `/root/majorana`. Human operator: Li Botao.
+These are internal AI reviews, not external human refereeing or formal
+proof certification.
