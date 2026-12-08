@@ -433,3 +433,67 @@ For the original adjoint retained coordinates and gauge-invariant currents and g
 The [analytic review](double_current_legendre_contacts_dec08_review.md) and [full E13 scope review](double_current_legendre_contacts_dec08_scope_review.md) distinguish this new two-mark collision result from the previously credited single-contact formula. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [checker](check_double_current_legendre_contacts_dec08.py), [804-assertion receipt](double_current_legendre_contacts_dec08_checks.json) and [source manifest](double_current_legendre_contacts_dec08_sources.json) retain complete exterior polynomials, nonlinear interactions, scalar recovery, gauge responses, the charge-four saturated fixture and all spinor components. Root's independent replay agrees byte for byte.
 
 The original complete massless thermal measure and all physical source sectors remain. Renormalized multi-current distributions, local collision subtractions, uniform current/three-gluino estimates and the physical stress tensor and charge algebra remain open. Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root/overlap` and `/root`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion changes in this research packet.
+
+
+## 9 December: actual translation stress and two recorded obstructions
+
+[The covariant translation-stress theorem](covariant_translation_stress_dec09.md)
+derives the full local response of the original overlap integration
+variables, all ordered source contacts, the exact fermionic commutator
+identity and its full two-endpoint locality bound. The free translation
+coefficient is one. The complete Haar contribution has coefficient
+\(-3/16\) and vacuum value \(-9/4\); it is retained.
+
+The final overlap gauge stress includes the complete classical factor
+
+\[
+\frac1{g^2}+
+\frac{\int_{SU(2)}(X_1f)^2\,dU}{w(1)}.
+\]
+
+An initially missing collar contribution to this displayed stress
+coefficient was corrected before the final independent replay. Its
+response had remained in the full Ward residual throughout. The proof's
+Wilson section verifies that original route separately, with its own
+negative exponent and Wilson gauge coefficient.
+
+The [analytic review](covariant_translation_stress_dec09_review.md) and
+[full scope review](covariant_translation_stress_dec09_scope_review.md)
+recommend only default partial E14 on each route. The final
+[receipt](covariant_translation_stress_dec09_checks.json) records
+**1,185 exact assertions**, independently reproduced byte for byte.
+A renormalized continuum stress, identification with reconstructed
+momentum and physical vacuum-energy normalization remain open.
+
+[The unscored obstruction note](quantum_supplier_obstructions_dec09.md)
+records the next two missing suppliers precisely. The actual first
+coarse scalar is supported only where coarse plaquette distance is below
+\(3/40\); its logarithmic derivative cannot be bounded over its whole
+positive support. The actual supersymmetry tangent also moves the coarse
+gauge edge, so its response cannot be dropped during fiber integration
+by parts. A uniform local quantum Ward-defect remainder is still needed.
+
+Separately, a bounded stationary process supplies an exact counterexample
+to inferring independent-time-profile positivity from the currently
+proved common-profile forms:
+
+\[
+\det
+\begin{pmatrix}
+9/50&21\sqrt5/170\\
+21\sqrt5/170&225/578
+\end{pmatrix}
+=-\frac9{1445}.
+\]
+
+This is a counterexample to that proposed inference, **not** a
+counterexample for the original overlap hierarchy. Its 38 finite
+assertions and analytic argument were independently checked. It earns
+no points; actual mixed-profile positivity is still needed for D08.
+
+Input main: `2dfa7aa14f60c34d65ca5c51d4eab31b473c1919`.
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro
+/root/overlap_dec09. Distinct analytic and scope reviewer:
+/root/scope_audit_dec09. Research publication changes no score and
+does not represent external human or formal proof certification.
+

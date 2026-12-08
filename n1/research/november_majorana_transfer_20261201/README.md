@@ -211,3 +211,154 @@ The original full Wilson--Majorana measure, thermal boundary condition and commo
 The [analytic review](wilson_boundary_operators_dec08_review.md) and [full D09 scope review](wilson_boundary_operators_dec08_scope_review.md) are separately attributed internal AI reviews. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [exact checker](check_wilson_boundary_operators_dec08.py), [receipt](wilson_boundary_operators_dec08_checks.json) and [source manifest](wilson_boundary_operators_dec08_sources.json) record 886 finite assertions and five immutable source audits; root's independent replay agrees byte for byte. These finite checks do not prove the analytic limit.
 
 Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/majorana`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion is changed by this research packet.
+
+
+## 9 December: full Wilson sources, pressure and vacuum sectors
+
+This packet continues Issue #270 on input main
+`2dfa7aa14f60c34d65ca5c51d4eab31b473c1919`, coordinated with #134 and
+the separately owned overlap work in #305. It retains the original complete
+Wilson measure, spinors, source polynomial and thermal convention.
+
+- [Double-current contacts](wilson_double_current_contacts_dec09.md)
+  retain the full nonlinear inverse-Hessian exchange, scalar body and
+  gauge responses. The original Wilson stress-shaped coefficient is
+  **−2**. The companion
+  [conditional quadratic domain](wilson_conditional_quadratic_domain_dec09.md)
+  proves actual proper coarse-fiber positivity and the complete source
+  inverse bound \(2b(m+8)/[(m+8)(b-1)+2]\).
+- [The physical valence tower](wilson_conditional_valence_tower_dec09.md)
+  supplies a radius independent of cutoff, volume and blocking depth,
+  with \(K=1/\mu_*+A/2\). The accumulated complex conditional logarithmic
+  drift is bounded by \(54u^2/(1-3u)^2\), with explicit bounds on every
+  bounded gauge-spectator derivative. Full unintegrated local
+  interactions and ordinary current sources remain outside this bound.
+- [The actual spatial pressure](wilson_spatial_pressure_dec09.md)
+  follows from original Haar/Berezin factorization at cut spatial bonds,
+  with remainder
+  \(6[192(m+7)+12\beta]N_tL^2\).
+  It is uniform in temporal period and yields a joint thermodynamic and
+  zero-temperature pressure at fixed bare parameters. The prescribed
+  continuum scalar cancellation is still missing.
+- [Joint vacuum-sector selection](wilson_joint_vacuum_sector_dec09.md)
+  proves reflection positivity for joint translation-ergodic components
+  of the actual existing bounded gauge-history law. It supplies joint
+  spacetime Cesaro clustering, a unique joint invariant vector, and
+  remote-source boundary conditions with complete normalization control.
+  Full gluino and current vacuum sectors are not supplied.
+- [The translation-stress theorem](../overlap_adjoint_20261205/covariant_translation_stress_dec09.md)
+  is separately applied to the original Wilson action and its negative
+  fermionic exponent. Its finite-range stress retains every source
+  contact, the full residual, and the Haar term with vacuum value
+  \(-9/4\). No vacuum subtraction is made.
+
+The distinct signed analytic and full-criterion reviews sit beside each
+proof. They support default partial suppliers in C17, C18, D12, E13 and
+E14 only. Research publication itself changes no score.
+
+| Exact replay | Assertions including stated source audits |
+|---|---:|
+| Original Wilson double-current contacts | 992 |
+| Wilson physical valence tower | 1,398 |
+| Wilson spatial pressure | 148 |
+| Wilson joint vacuum sectors | 647 |
+| Dual-route translation stress, final collar normalization | 1,185 |
+
+Every receipt was independently replayed with identical bytes. These
+programs check their finite matrix, Grassmann, geometry and probability
+fixtures; the uniform and limiting claims are the written analytic
+proofs. The reviews are internal AI reviews, not external human
+refereeing or formal proof certification.
+
+### Preserved unscored calibration attempt
+
+[The bare-loop theorem](wilson_bare_loop_calibration_dec09.md) constructs
+an actual bare \(\beta_n\) with a fixed-geometry fundamental rectangle
+reading \(3/4\). Independent center signs give the explicit lower bound
+
+\[
+\beta_n\ge\frac1{12}\log
+\frac{1+(3/4)^{1/(12\,3^n)}}{1-(3/4)^{1/(12\,3^n)}} .
+\]
+
+The finite theorem, 2,969-assertion replay and
+[independent analytic review](wilson_bare_loop_analytic_review_dec09.md)
+are retained. The separate
+[scope review](wilson_bare_loop_scope_review_dec09.md) rejects the proposed
+renormalized-coupling interpretation: perimeter and corner normalization
+remain uncontrolled. **C16 receives no credit.** The old logarithmic-path
+continuum claims are not transferred to this new bare-loop sequence.
+
+Authors: ChatGPT GPT-6 Astra Pro /root and /root/wilson_dec09.
+Distinct scientific/scope reviewer: /root/scope_audit_dec09;
+bare-loop analytic reviewer: /root/overlap_dec09.
+Human operator: Li Botao.
+
+
+
+### Original Wilson mixed-bracket residual
+
+[The mixed-bracket theorem](wilson_mixed_bracket_equation_limit_dec09.md)
+evaluates the original complete gluino and gauge-link bracket. A new
+plaquette bound on the actual massless Wilson measure gives, for the
+specified odd physical sine equation probes and every bounded gauge
+spectator,
+
+\[
+\|\mathcal P_{a,p}(h)\|\le
+6480\|p\|_\infty
+\sqrt{\frac{2[6+12\log8+8\log(24\pi^3)+12\log\beta]}{\beta}}
++\frac{3a^2}{8}\sum_\rho|p_\rho|
+                   \sum_{\sigma\ne\rho}|p_\sigma|^2 .
+\]
+
+This tends to zero on the existing physical logarithmic sequence.
+The full spinor output and undivided zero-Pfaffian identity remain.
+The even residual, ordinary gluino probes, higher saturated sources
+and complete renormalized counterterm problem remain open.
+The [analytic review](wilson_mixed_bracket_equation_limit_dec09_review.md)
+and [scope review](wilson_mixed_bracket_equation_limit_dec09_scope_review.md)
+accept default partial E15 only. The full 815-assertion replay and
+separate six-source audit were independently byte-identical.
+
+
+
+### A preserved full unintegrated fermionic input class
+
+[The Gaussian-mixture step](wilson_gaussian_mixture_step_dec09.md)
+retains the entire original fermionic density as a positive mixture
+of complete Gaussian components, including every generated interaction
+in its logarithm and every singular saturated source contribution.
+The actual Schur identity gives
+
+\[
+\operatorname{Re}\langle\chi,M\chi\rangle
+=c_b\|M\chi\|^2+\operatorname{Re}\langle\phi,D\phi\rangle,
+\qquad
+\|M\|\le c_b^{-1}=3
+\]
+
+after each ternary step. The original parallel-kernel property makes
+each next lift invertible and is preserved as kernel containment on
+the actual coarse gauge field. Charge and gamma-five identities fix
+the lifted Pfaffian sign. The complete positive scalar stays in
+every block identity.
+
+The full density and logarithm have explicit bounds at every fixed
+directional Grassmann degree, independent of volume and number of
+admitted steps. The scalar-body recurrence is a separate finite
+regulator bound. This does not control a sum over all coordinate
+labels, the inverse effective kinetic coefficient, ordinary
+massless propagators, local gauge interaction norms or running
+critical parameters.
+
+The [analytic review](wilson_gaussian_mixture_step_dec09_review.md)
+and [full-clause scope review](wilson_gaussian_mixture_step_dec09_scope_review.md)
+support default partial C15 only. The complete
+[2,479-assertion receipt](wilson_gaussian_mixture_checks_dec09.json)
+and separate three-source audit were independently reproduced.
+Two ternary steps and the complete width-nine block have identical
+scalar and source polynomials; their common noise coefficient is
+exactly \(4/9\). No overlap zero-mode injectivity or additional
+overlap credit follows from the Wilson parallel-kernel proof.
+

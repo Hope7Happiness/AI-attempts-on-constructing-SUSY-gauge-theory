@@ -1,0 +1,92 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root",
+  "analytic_contribution": "ChatGPT GPT-6 Astra Pro /root/scope_audit_dec09 suggested the independent-center-edge strengthening. Separate analytic review is by /root/overlap_dec09.",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "investigated_gate": "C16",
+  "score_claim": "None. Bare physical geometry does not remove perimeter and corner renormalization; no renormalized interaction scale has been fixed.",
+  "immutable_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "cache_file": "current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "role": "Complete original massless Wilson kernel and gauge parameter convention."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md",
+      "cache_file": "wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "role": "Actual nonnegative oriented full Majorana vacuum and existing physical lattice grid."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md",
+      "cache_file": "wilson_quadratic_amputation_dec07.md",
+      "git_blob": "0fa2e28964fa6c31669f3cb57891e88e66e4af18",
+      "role": "Full nonnormal Wilson accretivity, charge identity and original orientation."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "cache_file": "exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "role": "Exact normalized full source pushforward under actual Haar and Berezin blocking."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Reservoir/Pixels.lean",
+      "cache_file": "Pixels.lean",
+      "git_blob": "a936323955675217d8411c3479c583acbffd609d",
+      "declarations": [
+        "visible_ratio",
+        "active_step"
+      ],
+      "role": "Normalized reading transport mechanism, with actual-run and normalization hypotheses explicitly checked in the Wilson application. No quantitative donor running trajectory imported.",
+      "build_performed": false
+    }
+  ],
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_bare_loop_calibration_dec09.md",
+      "git_blob": "590d419ff83beecbb6ee7f9030243efa5a7a1c5c",
+      "sha256": "def1ae4aa1ff5fd99844b7636c0076aecb44c1fac1b5fd94b61e2d48f722d242",
+      "bytes": 13412
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_bare_loop_dec09.py",
+      "git_blob": "ffcdaf201703f21689e92c0fab8b4d5c81bea102",
+      "sha256": "264ad4a1919676e31f91a9e6d0eece7c1f48d34ac376b91dc3d9502af582417a",
+      "bytes": 5645
+    }
+  ],
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_bare_loop_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_bare_loop_dec09.py --source-root /workspace/scratch/5aff62b73364/dec09_source_cache"
+  ],
+  "receipt": "wilson_bare_loop_checks_dec09.json",
+  "finite_result": "An explicitly selected bare beta_n root exists at each cutoff, satisfies <W_n>=3/4 for a rectangle of fixed physical sides1/3 and1/4, has the displayed finite upper bound and diverges by the independent-center-edge lower bound.",
+  "failed_inference": "A bare Wilson loop condition may constrain cutoff-dependent perimeter/corner normalization or select a faster weak-coupling family. Its relation to a renormalized coupling, the critical mass and an interacting continuum is unproved.",
+  "excluded_claims": [
+    "Any C16 credit",
+    "Renormalized physical coupling condition",
+    "Nonperturbative running recursion or uniform remainder",
+    "Tuned mass",
+    "Nonzero interacting witness",
+    "Continuum conclusions on the previous logarithmic sequence",
+    "Any overlap-route transfer"
+  ]
+}

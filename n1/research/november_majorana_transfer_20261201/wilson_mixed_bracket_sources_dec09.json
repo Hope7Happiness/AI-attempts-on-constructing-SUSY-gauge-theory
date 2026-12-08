@@ -1,0 +1,135 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_dec09",
+  "candidate_gate": "E15",
+  "candidate_grade": "Default partial only after distinct full-criterion analytic review; no score awarded by this manifest.",
+  "first_missing_supplier": "A vanishing actual fluctuating-measure mixed supersymmetry/displacement/equation residual on a full-spinor physical probe family, with exact physical cutoff powers and original source signs.",
+  "inputs": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "cache_name": "current_and_ward.md",
+      "role": "Original negative-exponent Wilson action, full Q variation and thermal seam."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "cache_name": "wilson_mass_normalization.md",
+      "role": "Original full canonical Z_m >= (1+m)^(6V) Z_gauge from complete physical transfer; exact bound (7)."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "cache_name": "wilson_equation_distributions_dec07.md",
+      "role": "Original undivided physical equation contact, positive zero-mass marginal and fixed a_n,L_n,N_n,beta_N trajectory."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/mixed_ghost_gluino_equation_momentum.md",
+      "git_blob": "84a95f8129a1c65992843f77a7feef07014648d9",
+      "cache_name": "mixed_ghost_gluino_equation_momentum.md",
+      "role": "Equation-probe mechanism; overlap variation factor, collar and microscopic loop law are replaced by new Wilson proofs."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/temporal_bracket_chiral_mass_profiles.md",
+      "git_blob": "4b46c97a65c48a73057fabbb276a0561a7f601f8",
+      "cache_name": "temporal_bracket_chiral_mass_profiles.md",
+      "role": "Read exact accepted overlap E15 scope; its chiral contact and centered-profile cancellation are not transferred."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/Reconstruction/Quanta/Lamplight.lean",
+      "git_blob": "0ae62a3467ce55f848a06db09427304a11500ea4",
+      "cache_name": "Lamplight.lean",
+      "role": "Read poly_num lines26-28 and every supplied-step hypothesis; use original undivided Wilson equation law instead; no fresh Lean compilation."
+    }
+  ],
+  "arithmetic_engine": {
+    "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+    "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+    "scope": "Frozen finite exterior arithmetic only; physical hypotheses not transferred."
+  },
+  "same_packet_displacement": {
+    "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+    "git_blob": "c0622959cf28b586e86b71bf18abdea4ca146998",
+    "sha256": "69ea0ce176a5ab12b200f8c435807b3e311aa0b92c7dc67e6bf851abf4fe4ce2",
+    "bytes": 30294
+  },
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09.md",
+      "git_blob": "e05d08ff1cd9cca0bf64479b2b5ebef267d1eb86",
+      "sha256": "79b9e7dee450d71c539aaba9836cc60584804eadb59ca95eefafada6b5516683",
+      "bytes": 20273
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py",
+      "git_blob": "3225b16b5619220c7e3e4ad582c1ca7a6918c465",
+      "sha256": "7d5dd44ad554587207ed9c98dbbd5216de550996e11b471454d24362e846d6bf",
+      "bytes": 19768
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_checks_dec09.json",
+      "git_blob": "00c4c0672fac23ddaf0b0f945e0d7ddb2c6260b7",
+      "sha256": "ecfbb999514f6e573e7d6e85279e6ccf38370c19e40be65dbadf3a6a02929948",
+      "bytes": 44726
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_source_audit_dec09.json",
+      "git_blob": "f59e309b3cb6893f47991a39834964c6cad6e9d3",
+      "sha256": "a16a47a94d8a77a62467d7aae66764307dcd68ca6aeceabefe2f9233096e7231",
+      "bytes": 1363
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_review.md",
+      "git_blob": "25e49d7276a308f68ff0e794c8c0ac699ad68525",
+      "sha256": "1d269113960cebf4d3674bf4dad036c6d4b8cce6a7be6c85c29fd29ed6ed151b",
+      "bytes": 10647
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md",
+      "git_blob": "f639783cb002ea08ed4fbf94c3ea8e81944eaab1",
+      "sha256": "e8c6c3721cf6126eb2f751ff219e3b4e57eb8388b65f09c5066fcb8be7521449",
+      "bytes": 5871
+    }
+  ],
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py --audit-only /workspace/scratch/5aff62b73364/wilson_dec09_input"
+  ],
+  "finite_assertions_passed": 815,
+  "separate_source_audit_assertions_passed": 6,
+  "scope": "Original full Wilson gauge and Majorana measure. Odd sine equation-probe family with every spin/color output and arbitrary bounded gauge spectator. The two-row undivided identity includes null Pfaffians; higher saturated coefficients are retained but no residual estimate is claimed for them.",
+  "excluded_claims": [
+    "E15 completion",
+    "arbitrary renormalized source master identity",
+    "even probe or operator norm of a^(-1)R",
+    "ordinary-gluino residual bound",
+    "higher saturated-current source bound",
+    "counterterm or anomaly classification",
+    "charge-domain algebra",
+    "interacting critical tuning",
+    "continuum Wilson-loop theorem",
+    "automatic chiral-profile transfer"
+  ],
+  "nonzero_finite_control": "Full spin and color trace of physical residual at a=1/6,p=(pi,2pi,0,0) is exactly -9i/2; a bounded gauge spectator makes the original finite interacting integral nonzero.",
+  "distinct_review": "ChatGPT GPT-6 Astra Pro /root/scope_audit_dec09; internal AI analytic and complete-acceptance reviews; independent byte-identical815-assertion finite replay and six-source audit; existing E15 default partial only."
+}
