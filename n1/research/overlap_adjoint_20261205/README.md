@@ -497,3 +497,55 @@ Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro
 /root/scope_audit_dec09. Research publication changes no score and
 does not represent external human or formal proof certification.
 
+
+## Complete conditional quantum defect and extensive vacuum bound — 9 December 2026
+
+Input main: `0ad8d368ecaf69697e6b898e12d7faa3a0198e57`, tree
+`71a13d0090d5477bd7ae04c1fd6daef6ed4453ed`. Human operator: Li Botao.
+Authors and distinct internal AI reviewers are attributed in each packet.
+
+The [full massless quantum-defect estimate](complete_quantum_defect_local_expansion_dec09b.md)
+integrates the entire original fine gauge fiber and every fine Majorana coordinate
+on the inherited strict intrinsic coarse domain. The complete scalar
+response is retained, and its inverse-coupling factor is cancelled by the
+actual coarse-link tangent. The estimate keeps all 81 independent fine
+ghost positions, every spin/color component, all original source degrees,
+the gauge-dependent row contacts and saturated zero-Pfaffian sectors.
+
+One spectator-independent prescription uses the actual finite-link odd
+operator span: 1024 conservative representatives per ghost position,
+with only actual linear dependencies removed from the coefficient labels.
+The full density is unchanged. The exact remainder includes every higher
+field/source degree, equation term, finite Bianchi defect and winding
+support. Its fixed-degree physical-distance tails retain the actual
+coupling, field-dilation, coarse-spacing and declared source-radius
+factors. Unnormalized real derivatives also pay their exact factorials;
+no uncontrolled cutoff dependence of source radii is removed.
+
+The [analytic review](complete_quantum_defect_dec09b_review.md) and
+[full E08 scope review](complete_quantum_defect_dec09b_scope_review.md)
+assess only a new default-partial E08 supplier. The remaining coarse-domain
+complement, physical vacuum-normalized source integrals, irrelevant scaling
+and physical current normalization are uncontrolled. In particular, no
+E09 normalization follows from an invertible coefficient-test minor.
+The four historical C04/C11 inputs keep their original open-PR #268
+availability. This packet does not move them into main.
+
+The [checker](check_complete_quantum_defect_dec09b.py) passed **3,179 exact
+finite assertions** and **17 immutable source audits**; root and distinct
+reviewer replays are recorded. Its [source manifest](complete_quantum_defect_sources_dec09b.json)
+provides exact fetch and replay instructions. The analytic proof supplies
+the uniform conditional estimate; the program does not evaluate the full
+gauge integral or numerically construct the order-30000 response matrix.
+
+Separately, the [extensive vacuum bound](overlap_extensive_vacuum_lower_dec09b.md)
+removes the previous temporal-size loss in the massless partition lower
+bound, while retaining the original scalar and every integration field.
+Its [independent review](overlap_extensive_vacuum_lower_dec09b_review.md)
+checks the complete holomorphic Pfaffian, positive-cube integral, Haar and
+collar factors, and the 571-assertion exact replay. This strengthens
+already-partial C18 and receives **no additional credit**.
+
+Neither publication nor this README assigns points. A separate canonical
+assessment must preserve every criterion, historical evidence label and
+previous route record, and may change only the reviewed E08 status.
