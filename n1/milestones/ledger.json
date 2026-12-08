@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-09",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
-  "assessed_main_tree": "78bc08a225c2abb72ecdf5f0dae48d40f5291e8d",
+  "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
+  "assessed_main_tree": "af861ed51c950791995e7aefcf668c342e28361a",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -45,7 +45,8 @@
     "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
     "9372242928191a9cb2a8d0b2c59df24850197ad7",
     "70371bd99a821602873a860955de379cfad1a691",
-    "20c81a7a584bd7bbb7f075150311114b44cb6b7f"
+    "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+    "c055ba327f8e361718258da2a2eb31556144ff98"
   ],
   "assessment_updates": [
     {
@@ -12225,6 +12226,76 @@
       "pull_request": 416,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "0e3f0a0128872d03f5139a7c52617dd503ae7d17",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/check_complete_quantum_defect_dec09b.py",
+      "path": "n1/research/overlap_adjoint_20261205/check_complete_quantum_defect_dec09b.py",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "c0bfb9ddd921f13fa90c20e191e00190b1622a47",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/check_complete_quantum_defect_dec09b.py"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_checks_dec09b.json",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_checks_dec09b.json",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "02331d4f95900f6dd66065632aa995513a851ccc",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_checks_dec09b.json"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_source_audit_dec09b.json",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_source_audit_dec09b.json",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "718dafc3aeef99847423de8c857ec2391563dedf",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_source_audit_dec09b.json"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_sources_dec09b.json",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_sources_dec09b.json",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "8bdaeb9efb294f937c6617316a508fe95f8d8ff5",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_sources_dec09b.json"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_review.md",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "eaafffcdd88f77424869f835dc6b5fa7b0d42ceb",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_review.md"
+    },
+    {
+      "id": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md",
+      "commit": "c055ba327f8e361718258da2a2eb31556144ff98",
+      "blob_sha": "78f56db47a28496dcfa5e1b92458af036b2cc827",
+      "availability": "assessed_main",
+      "pull_request": 418,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c055ba327f8e361718258da2a2eb31556144ff98/n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md"
     }
   ],
   "milestones": [
@@ -29592,24 +29663,125 @@
           "next_action": "Choose the local insertion norm for the full defect and prove one genuine gauge-plus-fermion blocking estimate for that insertion, including its low-energy source part."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established.",
+          "status": "partial",
+          "closure_note": "No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established. New independently reviewed partial supplier: The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md",
+              "sections": "Complete fine Haar/Berezin defect estimate, common actual-link local coefficients, exact remainder and fixed-degree physical tails",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/check_complete_quantum_defect_dec09b.py",
+              "sections": "Executed exact full spin/color, exterior, frame, rough-precision and actual-support checks",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_checks_dec09b.json",
+              "sections": "3179 exact assertions; no numerical full gauge-integral or order-30000 claim",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_source_audit_dec09b.json",
+              "sections": "17 immutable source audits at the declared original refs",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_sources_dec09b.json",
+              "sections": "Frozen input/output bytes and explicit historical C04/C11 provenance",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_review.md",
+              "sections": "Distinct internal AI analytic review and independent exact replay",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md",
+              "sections": "All three unchanged E08 clauses and default-partial disposition",
+              "scope": "The complete original overlap Ward defect now has a volume-uniform conditional first-block estimate after every fine gauge and fermion integration on the inherited strict intrinsic coarse domain. Its original scalar response cancels the apparent inverse-coupling loss. All 81 independent fine ghost offsets and all field/source degrees remain. One spectator-independent prescription on the actual finite-link odd operator span gives bounded local coefficients and a bounded exact remainder with explicit fixed-degree physical-distance tails. Remaining condition: The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "16b339afb085c1c1a8dfa6ca6f02ec49f55d221f:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "6893ea6b1ddaade4a07e1bf34d35a4c49ae75095:n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "82887f74aa304e60a705b9174eaff14353f9bd0f:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "9e2c304a0486e29dbb836d120b43c9756568f90c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
+            },
+            {
+              "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+              "sections": "Original complete input used by the new E08 estimate",
+              "scope": "Existing input, not new credit. Exact bytes match the new source manifest. Preserve its recorded availability, full fields, scalar, source and real-jet domain."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Fix the original bare mass to zero, as on both cited physical trajectories. Keep the original positive-exponent half-overlap Majorana law, all gauge links and spin/color coordinates, thermal seam, full source polynomial, original scalar and saturated zero-Pfaffian sectors. Display the inherited D_m=m+(1-m)D but specialize this theorem to m=0. Use the original algebraic Q^sharp in the lifted inverse and mean; equality with the Hermitian adjoint is asserted only on real physical tuples. No positive-mass extension is claimed for this E08 result.",
+            "The bounded normalized insertion is conditional on the inherited strict intrinsic coarse domain and C11 source/finite-jet budgets. The full fine Haar fiber, including every rough configuration and orbit variable, is integrated there; the undivided Ward identity also holds outside that domain.",
+            "Use globally bounded smooth guarded chunk atoms on artificial gas tuples, full row/column plus path-site anchored network norms, simultaneous rough precision and all response-index sums. Fix retained radius two before choosing source and real-jet budgets.",
+            "The original g^2 coarse gauge tangent cancels the g^(-2) classical scalar response. Output real-jet order k uses input order k+1 at twice the radius; the actual right-frame multiplier and retained-source derivative costs are retained.",
+            "Use all 1024 conservative odd representatives separately for each of 81 ghost offsets. Only actual finite-link dependencies enter the common minor prescription. The finite Cayley degree bound is 30000 and requires quantum input through order 30001; no continuum Bianchi relation replaces a finite clover operator.",
+            "Local coefficients are extracted at zero external sources once and then used for every spectator. The complete remainder retains all higher field degrees, contacts, equation terms and winding supports. Physical tails include the actual a^(-9/2)/g factor, coarse spacing 3a and each fixed-degree row dilation; the physical source radius is allowed to shrink explicitly. Unweighted original-source coefficients additionally pay every declared inverse source radius, and unnormalized real derivatives pay their exact factorials, as in equation (19a). If these radii vary with cutoff, their dependence must be controlled before claiming a uniform unweighted source-coefficient bound.",
+            "Four directly used historical C04/C11 inputs retain their existing open-pull-request #268 availability at 1d383577891aae0fb515c86c5817da9657528b94. This is reviewed-evidence credit only, with no promotion of main-only credit."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No E08 completion, unrestricted physical vacuum/source normalization, boundary logarithmic bound, irrelevant scaling, continuum supersymmetry restoration, E09 current normalization or supercharge theorem is inferred.",
+            "The 3179 exact finite assertions and 17 source audits check the executed finite algebra and provenance. The analytic proof supplies its stated conditional uniformity; these are not a full numerical Haar integral, a numerical order-30000 matrix or formal verification.",
+            "The extensive partition lower bound strengthens already-partial C18 without any extra score. It does not supply the missing physical-loop recursion or current/contact nondegeneracy."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No complete nonperturbative local expansion/control of the actual supersymmetry-breaking insertion is established."
+          "next_action": "Bound the complete source-weighted contribution outside the strict coarse domain, with the original vacuum scalar, and prove physical remainder scaling on the same trajectory before claiming a renormalized current or extending the local prescription.",
+          "remaining_condition": "The complementary coarse-field contribution and the remaining physical vacuum-normalized retained source integrals are not controlled. Irrelevant scaling, all-scale local renormalization, and common physical current normalization remain unproved. Thus the full physical-measure E08 criterion is incomplete.",
+          "partial_status_review": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md"
         }
       },
       "evidence": [
@@ -33759,12 +33931,12 @@
       "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "assessed_main": "c055ba327f8e361718258da2a2eb31556144ff98",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "latest_scope_review_commit": "c055ba327f8e361718258da2a2eb31556144ff98",
       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-      "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial suppliers E14 are added from merged research PR #416. Bare-loop calibration and the recorded obstruction/counterexample packets receive zero credit."
+      "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial E08 supplier is added from merged research PR #418. Four directly used C04/C11 suppliers retain their existing open-pull-request #268 availability and are explicit closure dependencies. Thus this result increases the reviewed score, but not the main-only score. The extensive partition lower bound is a new unscored strengthening of already-partial C18."
     }
   }
 }
