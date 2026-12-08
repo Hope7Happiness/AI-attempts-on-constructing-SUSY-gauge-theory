@@ -5516,3 +5516,25 @@ or its supersymmetry charges.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root/overlap`, under Li Botao's research
 authorization, summarizing the separately attributed team contributions.
+
+
+## 8 December 2026 — Wilson boundary operators and overlap two-current collisions
+
+Human operator: Li Botao. Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`, tree `115ed626ce2f74a26ae8427aeda0b1ad93193fb0`. Existing tasks #270 and #305, routes Wilson--Majorana and adjoint overlap. All participants are ChatGPT GPT-6 Astra Pro; reviews are distinct internal AI review, not external human refereeing or formal verification.
+
+**Wilson, unchanged D09.** Author `/root/majorana` constructs bounded spatial Wilson-cylinder operators on the same already established joint continuum/volume Hilbert space. Stationarity gives sharp temporal traces without point evaluation; reflected positivity gives a bounded action that preserves null vectors. The proof recovers the original chronological source readings, establishes real-time cyclicity and gives every energy-power graph bound on an explicit dense invariant field-word domain. A positive-transfer control demonstrates why microscopic coincident composite labels must remain separate. [Proof](n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md), [analytic review](n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_review.md), [full criterion review](n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md).
+
+**Overlap, unchanged E13.** Authors `/root/overlap` and `/root` derive the complete two-current marked Legendre identity, its inverse-source exchange, absolute scalar normalization and compatible ordered higher collisions, retaining the full Ward defect. The actual original gauge-singlet/adjoint source structure forces the new exchange to have no terms below classical degree four; its explicit coefficient has five inverse factors and the exact amplification bound `6*(2*b/(b+1))^5 <= 192`. The required current/three-gluino amplitudes are original undivided source coefficients, including saturation. [Proof](n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md), [analytic review](n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md), [full criterion review](n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md).
+
+Reviewer `/root/acceptance_audit` checks each full unchanged criterion. The proofs support bounded suppliers only: full local fields, spacelike locality, critical Wilson calibration, renormalized multi-current distributions and the physical charge algebra remain open. Neither gate completes. Any default partial assessment must be a separate canonical scoring contribution pinned to the published research.
+
+Actual root replay commands:
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_boundary_operators_dec08.py --source-root /workspace/scratch/5aff62b73364/majorana_input
+python3 -I -B n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py
+```
+
+The first passed 886 exact finite assertions plus five source audits; the second passed 804 exact assertions. Both independent root outputs equal the author receipts byte for byte. The scripts test their finite algebra, not a physical Haar integral or an analytic continuum estimate. All original field content, source sectors, thermal conditions, route separation and scientific criteria are preserved.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, with authors and reviewer attributed above.

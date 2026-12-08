@@ -422,3 +422,14 @@ Independent analytic and scope reviewer: `/root`; independent sign
 reviewer and replay: `/root/majorana`. Human operator: Li Botao.
 These are internal AI reviews, not external human refereeing or formal
 proof certification.
+
+
+## 8 December: complete two-current contacts after nonlinear amputation
+
+[The two-current theorem](double_current_legendre_contacts_dec08.md) derives the full second marked Legendre response of the original current pair, including the inverse source Hessian, the absolute scalar body, the fixed-classical-field gauge response and every finite ordered further mark. It applies the complete local Ward identity with its original nonzero defect and evaluates the stress-shaped bosonic contact coefficient as +4 in the equation for the coupling times the current variation.
+
+For the original adjoint retained coordinates and gauge-invariant currents and gauge sources, local gauge invariance removes the one-gluino current coefficient. The new inverse-source exchange consequently has no terms of degree zero or two; its first possible classical source degree is four. Its complete coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors; the fourth derivative has amputation bound `6*(2*b/(b+1))^5 <= 192`. The input amplitudes, including saturated charged components, are retained and still need physical continuum bounds. Gauge-dependent dressing into a singlet does not inherit the degree-four conclusion automatically.
+
+The [analytic review](double_current_legendre_contacts_dec08_review.md) and [full E13 scope review](double_current_legendre_contacts_dec08_scope_review.md) distinguish this new two-mark collision result from the previously credited single-contact formula. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [checker](check_double_current_legendre_contacts_dec08.py), [804-assertion receipt](double_current_legendre_contacts_dec08_checks.json) and [source manifest](double_current_legendre_contacts_dec08_sources.json) retain complete exterior polynomials, nonlinear interactions, scalar recovery, gauge responses, the charge-four saturated fixture and all spinor components. Root's independent replay agrees byte for byte.
+
+The original complete massless thermal measure and all physical source sectors remain. Renormalized multi-current distributions, local collision subtractions, uniform current/three-gluino estimates and the physical stress tensor and charge algebra remain open. Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root/overlap` and `/root`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion changes in this research packet.
