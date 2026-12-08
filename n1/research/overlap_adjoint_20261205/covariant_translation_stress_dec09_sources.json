@@ -1,0 +1,112 @@
+{
+  "title": "Original covariant-displacement stress supplier; E14 separately for both original measures",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_dec09; human operator Li Botao",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "input_repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "issue": 305,
+  "candidate": "E14 substantive finite-regulator supplier only; no grade assigned",
+  "original_source_files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "blob": "b329e53892664337843c780a5750c964309e57af",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/gauge_weight.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/marked_locality.md",
+      "blob": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/marked_locality.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+      "blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/stage30_20261124/wilson/fine/source_module.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/current_basis/actual_overlap_EOM_jet_addendum.md",
+      "blob": "910d98c0e13f3174497f251686ad5bacef533268",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2dfa7aa14f60c34d65ca5c51d4eab31b473c1919/n1/research/overlap_adjoint_20261205/continuation40/current_basis/actual_overlap_EOM_jet_addendum.md"
+    }
+  ],
+  "actual_november_source_read": {
+    "repository": "yang-mills-group/OpenAI-chiral-20261115",
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "path": "YM/CF/Lattice/Overlap.lean",
+    "blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+    "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean",
+    "scope": "Complete 65-line source read; uses the literal full half-overlap definition and its Ginsparg--Wilson identity. No reduced field construction or donor compilation claimed."
+  },
+  "new_result": "Actual even local covariant displacement of every original link and Majorana coordinate. Its explicit kernel commutator decomposition selects the stress mark, retains the calculated Haar stress and all gauge-force, Bianchi, product, collar and ordered source contacts. Literal half-overlap and original negative-exponent Wilson applications are checked separately.",
+  "normalization": {
+    "displacement": "delta_(1,nu) lambda = (T_nu-T_nu^dagger)lambda/2, coefficient exactly one",
+    "overlap_free_vertex": "sin(p_nu) partial_(p_mu) D(p); derivative at zero = i delta_(rho,nu) gamma_mu/2",
+    "wilson_free_vertex": "sin(p_nu) partial_(p_mu) D_W(p); derivative at zero = i delta_(rho,nu) gamma_mu",
+    "Haar_stress_identity_links": "-9/4 on each diagonal; retained without vacuum subtraction",
+    "complete_overlap_gauge_kinetic_coefficient": "1/g^2 + integral_SU(2) (X_1 f)^2 dU / w(1), including the original smooth collar; Wilson coefficient remains 1/g^2."
+  },
+  "analytic_scope": {
+    "overlap": "All original smooth-weight-admitted links; m in [0,1], beta>0; volume-independent exponential locality of the selected stress matrix, including explicit remote gauge dependence, and complete normalized finite Ward identity.",
+    "wilson": "All original compact links without admissibility collar; |m|<=1/2592 for normalized statement; finite-range stress mark and complete normalized finite Ward identity; polynomial unnormalized identity at every mass."
+  },
+  "full_acceptance_still_open": [
+    "Same-theory renormalized continuum stress tensor and its improvement mixing.",
+    "Physical-limit translation insertion Ward identities and equality with gate-D translation generators.",
+    "Physical vacuum-energy normalization required by the supersymmetry algebra."
+  ],
+  "checks": {
+    "receipt": "covariant_translation_stress_dec09_checks.json",
+    "assertions": 1185,
+    "arithmetic": "Exact rational/complex matrix and symbolic free-symbol differentiation; complete declared finite exterior algebra.",
+    "physical_matrix_fixture": "All 192 original coordinates and all 64 links on a thermal 2^4 lattice, with three noncommuting rational link values, three displacement profiles and all four directions.",
+    "scope": "Finite fixture checks do not certify the physical Haar integral, analytic locality proof, continuum convergence or source-uniform physical estimates.",
+    "failed_attempt_retained": "Initial Haar forward-difference sign failed exact full periodic telescoping; corrected to positive Haar divergence and negative 9/4 identity-link stress. Proof section 10 records the rejected sign."
+  },
+  "excluded_awards": [
+    "No repeated general-resolvent E04 award.",
+    "No E08 quantum local-renormalization claim.",
+    "No E16 claim obtained by relabeling all-source compatibility.",
+    "No full E14 closure."
+  ],
+  "artifacts": [
+    {
+      "path": "covariant_translation_stress_dec09.md",
+      "bytes": 30294,
+      "git_blob": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "sha256": "69ea0ce176a5ab12b200f8c435807b3e311aa0b92c7dc67e6bf851abf4fe4ce2"
+    },
+    {
+      "path": "check_covariant_translation_stress_dec09.py",
+      "bytes": 20986,
+      "git_blob": "a1b0e0151513295ff27c69eb4472275a5906d2a1",
+      "sha256": "25ef7c3c4daa3311aaa544c54e975ae975d9c9bd64a50735f11874176803995d"
+    },
+    {
+      "path": "covariant_translation_stress_dec09_checks.json",
+      "bytes": 63477,
+      "git_blob": "91d85d6107a1023fa8732911606700958f6a7ed8",
+      "sha256": "28214f090b5ab256a7ab3d99e959a004a6c63daa87c4c7b0a04dc2224195b5b0"
+    }
+  ]
+}

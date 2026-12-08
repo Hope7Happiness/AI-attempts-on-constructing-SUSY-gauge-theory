@@ -30,7 +30,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
-| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 52 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
+| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 97 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
 | [`n1/research/october_route_20261125/w1_body_soul`](october_route_20261125/w1_body_soul) | 8 | W1 — Proposition P: reality, Gram bound, sub-step composition | #129 |
@@ -39,7 +39,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w5_soul_step`](october_route_20261125/w5_soul_step) | 51 | W5: complete connected expansions and the free Dirac spatial bridge | #133, #159 |
 | [`n1/research/october_route_20261125/w6_two_parameter_shooting`](october_route_20261125/w6_two_parameter_shooting) | 9 | W6. Coupled reset on arbitrary parameter sets and its insertion into two-parameter shooting | #169 |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 1678 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 1688 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |

@@ -1,0 +1,109 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_dec09",
+  "candidate_gate": "C18",
+  "candidate_grade": "Default partial only after distinct full-criterion analytic review; no score awarded by this manifest.",
+  "first_missing_supplier": "Actual original extensive vacuum pressure with a uniform spatial-boundary remainder, tied to the same complete all-depth normalized valence-source law.",
+  "inputs": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "cache_name": "source_transfer_theorem.md",
+      "role": "Exact full local coherent source map; B/A bounds; original thermal trace and physical Schatten bound. Current-main path absent, so the exact preexisting pinned historical source is used."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "cache_name": "all_slab_majorana_transfer.md",
+      "role": "One full Majorana transfer, source spin frame and Pfaffian orientation; actual compact gauge convolution."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "cache_name": "current_and_ward.md",
+      "role": "Original canonical negative-exponent operator and exact dchi=(2kappa)^(6V) dlambda conversion."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md",
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "cache_name": "donor_pressure_source_audit.md",
+      "role": "Existing bare-mass and terminal scalar results are excluded from duplicate credit; missing actual pressure and full source budgets identified."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Pressure/Runs.lean",
+      "git_blob": "b12a6b350499b95c4c2f7d7b79d8650ce16da347",
+      "cache_name": "Runs.lean",
+      "role": "Read Ray.Budget lines87-94 and pressure lines122-135, including the analytic upper/common lower and nonzero scalar assumptions. No donor budget, Ward mass selection or fresh Lean build claimed."
+    }
+  ],
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "git_blob": "9964a91641d72406398bf93a6b2802766252ef46",
+      "sha256": "95498c40643a9645c8bdb04364f72ec186b409e033f84cd2cf6e3df39661b221",
+      "bytes": 17680
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+      "git_blob": "58676dff39e6aecca2ae1d972cd3f5bedf63b71d",
+      "sha256": "f64ddd38ed3b7eae9a26c44b7d9bb993f747430b536f1c50c027345ac21e7ebe",
+      "bytes": 10207
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json",
+      "git_blob": "db49c419fc07595161dbbe14447b1a173534540e",
+      "sha256": "6df96c93fc18cba728076280ac8c407982297202bdbd127bd961670fdf5cc420",
+      "bytes": 12695
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
+      "git_blob": "972d1eb2ec79866cf2e80d4475c6d2ef6821549d",
+      "sha256": "4a826f949e720a600a18b2d248a85ff310d4730270cc037fb147e3df16e242d8",
+      "bytes": 9537
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
+      "git_blob": "e0108158c0a42fa2140c9c76ae129aa597c034e8",
+      "sha256": "043c7d32e43671d94155546e60b7092e20b40c45f2671d5b65fc337615811456",
+      "bytes": 5078
+    }
+  ],
+  "same_packet_dependency": "wilson_conditional_valence_tower_dec09.md by /root; only its declared positive-valence-smear and bounded-gauge-spectator bounds at action mass0 are combined.",
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py --source-root /workspace/scratch/5aff62b73364/wilson_dec09_input"
+  ],
+  "assertions_passed": 148,
+  "source_audit_replay": "Place the five exact source files named in audit_sources in one directory and pass --source-root DIRECTORY. Default finite replay has143 assertions; five exact blob audits give148.",
+  "scope": "Original full compact gauge and one-Majorana thermal measure, nonnegative bare mass and coupling. All spatial cut interpolation terms and canonical factors retained. Positive fixed-parameter thermodynamic pressure and explicit spatial boundary remainder. No physical source discarded from theory.",
+  "excluded_claims": [
+    "C18 completion",
+    "moving-coupling continuum pressure convergence",
+    "prescribed scalar cancellation",
+    "negative critical-mass calibration",
+    "ordinary unfiltered physical source norm",
+    "physical supercurrent bound",
+    "donor complex analytic pressure Budget",
+    "zero-temperature convergence rate",
+    "formal verification"
+  ],
+  "distinct_review": "ChatGPT GPT-6 Astra Pro /root/scope_audit_dec09; internal AI analytic and full-acceptance review, independent byte-identical148-assertion replay; recommends existing default C18 partial only."
+}

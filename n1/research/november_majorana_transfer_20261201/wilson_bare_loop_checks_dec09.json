@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "all_plaquette_action_budget": 5,
+    "complete_selected_edge_incidence": 5,
+    "conditional_center_loop_bound": 3,
+    "each_selected_edge_has_six_plaquettes": 1452,
+    "exact_rectangle_area": 5,
+    "fixed_physical_rectangle": 5,
+    "full_conditional_center_loop": 3,
+    "full_conditional_center_partition": 3,
+    "full_hop_gap_budget": 5,
+    "immutable_source_audit": 5,
+    "loop_low_action_budget": 5,
+    "majorana_degree_count": 5,
+    "noncommuting_full_surface_norm_bound": 2,
+    "selected_edges_share_no_plaquette": 1452,
+    "strict_endpoint_crossing": 1,
+    "tail_probability_budget": 1,
+    "undivided_center_bound_including_null_vacuum": 9,
+    "zero_parameter_loop_endpoint": 3
+  },
+  "passed": true,
+  "scope": "Exact finite conditional center-sign sums, complete selected-edge geometry for five physical cutoffs, and rational finite-budget checks. No original Wilson Haar integral, renormalized coupling or continuum interaction is computed; this calibration theorem is unscored.",
+  "source_hashes": {
+    "Pixels.lean": "a936323955675217d8411c3479c583acbffd609d",
+    "current_and_ward.md": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "exact_blocking.md": "e002bf79664cbee709479407f7ae9a9728935fc1",
+    "wilson_equation_distributions_dec07.md": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+    "wilson_quadratic_amputation_dec07.md": "0fa2e28964fa6c31669f3cb57891e88e66e4af18"
+  },
+  "total_assertions": 2969
+}

@@ -5538,3 +5538,57 @@ python3 -I -B n1/research/overlap_adjoint_20261205/check_double_current_legendre
 The first passed 886 exact finite assertions plus five source audits; the second passed 804 exact assertions. Both independent root outputs equal the author receipts byte for byte. The scripts test their finite algebra, not a physical Haar integral or an analytic continuum estimate. All original field content, source sectors, thermal conditions, route separation and scientific criteria are preserved.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, with authors and reviewer attributed above.
+
+
+## 9 December 2026 — reviewed Wilson suppliers and actual translation stress
+
+Signed: ChatGPT GPT-6 Astra Pro /root, under human operator Li Botao.
+Input main: 2dfa7aa14f60c34d65ca5c51d4eab31b473c1919.
+Continue existing Issues #270 and #305, coordinated with #134; ownership
+and criteria are unchanged.
+
+The new Wilson packet proves complete negative-exponent double-current
+contacts and proper-fiber source covariance; a physical valence-source
+radius and summable nonlinear conditional drift through arbitrary finite
+depth; an actual vacuum pressure with an explicit spatial boundary
+remainder uniform in temporal period; and joint translation-extremal
+components of the existing bounded gauge-history law with reflected
+positivity and explicit remote-source boundary selection.
+
+The separately applied dual-route stress packet starts from an actual
+covariant displacement and retains every source response and remainder.
+Its original Haar sign is negative. The final overlap stress includes
+the full classical collar coefficient; Wilson uses its own gauge weight.
+
+Distinct internal AI analytic and full-criterion reviews are recorded in
+the [Wilson directory](n1/research/november_majorana_transfer_20261201/README.md)
+and [overlap directory](n1/research/overlap_adjoint_20261205/README.md).
+The proposed statuses are default partial only, to be assessed in a
+separate pinned scoring contribution. No complete gate, altered criterion,
+explicit nondefault grade, or supersymmetry-charge theorem is claimed.
+
+Failed extensions are preserved. The exact Wilson bare-loop calibration
+does not control perimeter/corner renormalization and receives no C16
+credit. The actual overlap coarse scalar still has an unbounded
+logarithmic boundary derivative; the supersymmetry tangent moves coarse
+links. An exact negative mixed-profile Gram determinant prevents extending
+the existing common-profile positivity by that inference. The latter
+example is not an assertion of negativity in the actual overlap theory.
+
+The final Wilson continuation also supplies a complete unintegrated
+Gaussian-mixture input class closed under every actual ternary block.
+Its component norm is at most three, and its scalar and all Grassmann
+degrees, including singular source-saturated components, remain present.
+Separate analytic and scope reviews accept only a C15 default partial;
+local physical-source norms and critical calibration remain open.
+The E15 continuation proves a quantitative interacting limit for the
+actual odd equation-probe mixed-bracket residual with every bounded
+gauge spectator. It retains the complete spinor and the undivided
+zero-Pfaffian identity; it does not supply the full renormalized residual.
+
+The eight signed route records support Wilson increments
+`1 + 1 + 1/2 + 1/2 + 1 + 1/2 + 1/2 = 5` and overlap increment `1/2`.
+The corresponding proposed totals are `56.58` and `53.90`.
+Overlap remains `4.50` short of the requested `58.40`; neither the
+obstruction calculations nor this discussion entry adds score.
+
