@@ -5592,3 +5592,67 @@ The corresponding proposed totals are `56.58` and `53.90`.
 Overlap remains `4.50` short of the requested `58.40`; neither the
 obstruction calculations nor this discussion entry adds score.
 
+
+## 2026-12-09 — Complete overlap first-block defect and extensive vacuum normalization
+
+Human operator: Li Botao. Scientific authors: ChatGPT GPT-6 Astra Pro,
+`/root/wilson_dec09` for the complete quantum-defect estimate and
+`/root/scope_audit_dec09` for the extensive vacuum lower bound. Distinct
+analytic reviewer: `/root/overlap_dec09`. Separate E08 scope reviewer:
+`/root/scope_audit_dec09`. Integration: `/root`, which also supplied the
+finite-Cayley extraction outline and right-frame divergence correction.
+These are attributed internal AI reviews, not external human refereeing
+or formal verification.
+
+Input main is `0ad8d368ecaf69697e6b898e12d7faa3a0198e57`, tree
+`71a13d0090d5477bd7ae04c1fd6daef6ed4453ed`; the continuing research
+workstream is Issue #305. Both packets remain under
+`n1/research/overlap_adjoint_20261205/`.
+
+The new E08 supplier bounds the complete original massless Ward defect after the
+fine gauge-plus-fermion blocking integral, on the inherited strict coarse
+domain. The original scalar, full Gaussian mean and covariance, orbit
+variables, every fine ghost offset, full spin/color tensors and all
+source degrees remain. Globally guarded chunk norms and a simultaneous
+rough-field moment estimate pay the distinguished insertion. The scalar
+inverse-coupling response is cancelled by the original coarse-link tangent.
+
+The common local coefficient prescription is independent of external
+spectators. It keeps all 1024 conservative representatives for each of the
+81 ghost offsets before resolving only their actual finite-link linear
+dependencies. The entire difference remains as a bounded conditional
+remainder, including higher fermion degrees, all source contacts and
+winding terms. The explicit physical support tails pay every fixed-degree
+row dilation and declared inverse source radius, with factorials for
+unnormalized real derivatives. They do not establish a uniform all-degree
+physical source radius or perform the remaining physical vacuum normalization.
+
+The frozen defect checker passes 3,179 exact assertions and 17 immutable
+source audits. Root independently replayed it with byte-identical receipts.
+The separate signed analytic and full-clause scope reviews determine the
+limited scientific disposition. The four directly used historical
+C04/C11 suppliers retain their existing open-PR #268 availability; their
+exact source bytes are not relabeled as current-main evidence.
+
+The new extensive partition theorem gives a lower bound exponential in
+volume with a constant independent of all lattice extents, including at
+zero mass. It retains the original unnormalized gauge scalar and full
+Pfaffian. Its 571-assertion replay and distinct analytic review do not
+provide physical numerator/denominator cancellation. C18 was already
+partial, so this strengthening earns no new point.
+
+The remaining barriers are quantitative. The conditional defect estimate
+does not bound the complementary coarse-field contribution or establish
+irrelevant scaling after physical source normalization. A fixed-physical
+loop still loses four inverse powers of the lattice spacing in the
+available pressure bound, so bare plaquette monotonicity does not solve
+C16. Adding a local current and compensating its divergence in the breaking
+leaves the finite Ward identity unchanged, so a current coefficient test
+alone cannot solve E09. The required physical Ward matching and uniformly
+nondegenerate physical contact matrix remain missing.
+
+Only a separately accepted default-partial E08 award can add one point:
+overlap would become `53.90 + 1 = 54.90`, while Wilson stays `56.58`.
+Against the user-request baselines `51.58` and `53.40`, the gains would be
+`5.00` and `1.50`; overlap would remain `3.50` short. This discussion and
+the research publication themselves award zero points.
