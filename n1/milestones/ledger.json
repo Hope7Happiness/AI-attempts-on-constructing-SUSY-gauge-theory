@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-08",
+  "assessment_date": "2026-12-09",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
-  "assessed_main_tree": "0bbf806265271a76e6a5aa5ee1a3ff7e8f462f99",
+  "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+  "assessed_main_tree": "78bc08a225c2abb72ecdf5f0dae48d40f5291e8d",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -44,7 +44,8 @@
     "ab34ad288be3f76198814a383de415471c896e3c",
     "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
     "9372242928191a9cb2a8d0b2c59df24850197ad7",
-    "70371bd99a821602873a860955de379cfad1a691"
+    "70371bd99a821602873a860955de379cfad1a691",
+    "20c81a7a584bd7bbb7f075150311114b44cb6b7f"
   ],
   "assessment_updates": [
     {
@@ -11774,6 +11775,456 @@
       "pull_request": 414,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "2c0bef2e5532383a30184da25e2af7a4600b5128",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "e5783ff2d9a9e3a6f938a704c935a417b79bccfd",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_checks_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_valence_tower_checks_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "051820fd9c7d8ca87625acc9f2c8ad2fc130423c",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_valence_tower_checks_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_valence_tower_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "44463fc67228db31de74a86aa728b85ac2a00990",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_valence_tower_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "e15ff21f20e8a655978927023b9d740ea58c5a15",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "1debe7a9a9be7b15e9ca7d644953a97f602ebcf6",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "e705df85605cb52aa8e0f01e0dc986a9f8345e08",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "58676dff39e6aecca2ae1d972cd3f5bedf63b71d",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "db49c419fc07595161dbbe14447b1a173534540e",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "b5be817627c605c9da91965ab3f601b221bddb57",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "47d522b45fca05e55caead6ee03ed959213a9320",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "9311135cdf78b4abf79a1744c67816c361e17ff3",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "30b741d536c376d5ed335c6ce88652e21b12a73e",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "00c3342e421bd56a944cebdf7c54893d23d96de0",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_checks_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_checks_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "e324f89c9f4f58596ee561846c8fcf81f579f2e7",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_checks_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "5cb52fdff5bb854029ad8e78506aaf3be2a55bd1",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "8df0b38161f413affa0466a7e8767f7d109bb7f7",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "a2b4e9638d733ca884d822774d1ff2a2809fa823",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "7f7edcd43c5c2d080c552a7cbcef380478c20ded",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "3c1d8dd7b15a83cd0d6c0c695563042d54d2480f",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "c2c7a53bd3edabb8197340dc6c3f73a05ad0ea36",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "17980ee699173312c4d9bab99defef52692d6c42",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "684570234ea64bd52baea43f5bf4ee04614e8151",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/check_covariant_translation_stress_dec09.py",
+      "path": "n1/research/overlap_adjoint_20261205/check_covariant_translation_stress_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "a1b0e0151513295ff27c69eb4472275a5906d2a1",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/check_covariant_translation_stress_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_checks.json",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_checks.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "91d85d6107a1023fa8732911606700958f6a7ed8",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_checks.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_sources.json",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_sources.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "9078af68688434c968f97262dda22d258cb655e0",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_sources.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "3826b1c9cfe82c4fadbbaee6db156296b052d354",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "4fc70838573457561870669c6da7ef6e53a575b6",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "e05d08ff1cd9cca0bf64479b2b5ebef267d1eb86",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "3225b16b5619220c7e3e4ad582c1ca7a6918c465",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_checks_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_checks_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "00c4c0672fac23ddaf0b0f945e0d7ddb2c6260b7",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_checks_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_source_audit_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_source_audit_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "f59e309b3cb6893f47991a39834964c6cad6e9d3",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_source_audit_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "973de5a925775aedc4272bfeb2bb5366c4ac27b2",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "25e49d7276a308f68ff0e794c8c0ac699ad68525",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "f639783cb002ea08ed4fbf94c3ea8e81944eaab1",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "2b71a2fc89a1281b6aee9478d196638674e822a6",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "77c31f369c662762aaf81e5a2524b78ab4b8e45e",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_checks_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_checks_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "fb246b41c92e6ae248857c3dc6be1bb02d97edd9",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_checks_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_source_audit_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_source_audit_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "afe41a59f24c42a19d4b7101f4f72d1b9ee971bb",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_source_audit_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_sources_dec09.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_sources_dec09.json",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "8e868fd3d7fc00626577056e8abfe7d6f197187d",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_sources_dec09.json"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "d47271836b1c277a827846b12b1af026faadefae",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_review.md"
+    },
+    {
+      "id": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md",
+      "commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "blob_sha": "171b1a48cb3d4e82fe48c56e48ed4478bcc4f795",
+      "availability": "assessed_main",
+      "pull_request": 416,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20c81a7a584bd7bbb7f075150311114b44cb6b7f/n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md"
     }
   ],
   "milestones": [
@@ -24818,13 +25269,60 @@
           "next_action": "Assemble one complete quantitative blocking inequality and verify every next-step input constant, including the small-field, complementary-field, induced-interaction and source-normalization contributions."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius.",
-          "next_action": "Combine the proved C11/C12/C13 components with C14 critical physical-source normalization in the same actual Wilson step, then verify every output parameter, full interaction envelope, source weight and next-input radius."
+          "status": "partial",
+          "closure_note": "The complete C11 small-field operator, C12 interacting compact complement with exact history/scale accounting, and C13 full-output extraction are available at their explicit scopes. C14 critical physical-source normalization and every actual output-to-next-input condition remain unproved. New independently reviewed partial supplier: The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+              "sections": "Actual invariant full unintegrated Gaussian-mixture class with complete scalar and every-degree directional bounds",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py",
+              "sections": "Complete finite four-spinor, three-color, singular and nonnormal Gaussian integrations and block composition",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_checks_dec09.json",
+              "sections": "2,479 exact assertions including complete density and logarithm degrees and saturated singular components",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_source_audit_dec09.json",
+              "sections": "Separate three-source immutable byte and length audit",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_sources_dec09.json",
+              "sections": "Frozen source and output identities, original block normalization and exact composition data",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_review.md",
+              "sections": "Distinct internal AI analytic review and full independent replay",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md",
+              "sections": "All unchanged C15 clauses and partial-only next-input-class recommendation",
+              "scope": "The full original unintegrated Wilson density is a positive mixture of complete charge-compatible, gamma-five-Hermitian accretive Gaussian components whose kernels are contained in the current covariantly parallel spinors. Every original block has an invertible lift and positive lifted Pfaffian; the complete scalar and every retained Grassmann degree remain. The exact Schur energy identity proves ||M||<=3 after each ternary step and transports the actual kernel into a subset of the next coarse parallel sections. The same full component class and finite compact-fiber scalar conditions are therefore preserved. Body-normalized directional coefficients are bounded by (2k-1)!! 3^k times direction norms; full logarithm coefficients by (2k)! (3/2)^k (2^k-1)/k times those norms. Remaining condition: Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the original massless negative-exponent Wilson density, complete spinors and colors, actual Haar fibers, normalized ternary kernels and even temporal/coarse-period conditions. Initially ||D_W||<=8; the norm-three conclusion applies only after at least one admitted ternary step.",
+            "Retain D^T C=C D, gamma-five Hermiticity, accretivity and kernel containment in actual covariantly parallel sections. The actual block is injective on that kernel; no inverse of singular D is used.",
+            "The actual continuous compact gauge/hidden-parameter weights have finite positive scalar-body suprema at each regulator. The next scalar supremum is bounded by 3^(-6 Vc)9^(6 Vf) times the preceding supremum, with nine replaced by four after the first step. This finite regulator bound is not a cutoff-uniform physical vacuum estimate.",
+            "Normalize directional coefficient estimates only by the retained unintegrated scalar body, keeping that body in the exact density. All coarse exterior degrees, non-Gaussian logarithmic terms and vacuum-zero saturated source coefficients remain.",
+            "All original source and Ward marks transport through the exact full density identity, but their gauge derivatives do not inherit the component norm-three bound."
+          ],
+          "excluded_claims": [
+            "No complete C15 closure, local interaction norm, uniform physical massless propagator or current bound, positive lower effective kinetic coefficient, or volume-independent sum over all coordinate coefficients.",
+            "No overlap transfer: overlap zero modes need not be covariantly parallel, and the required next-block kernel injectivity has not been established there.",
+            "No duplicate C05/C06 exact-block algebra, C17 physical-valence, C18 pressure, or F-category credit. The new supplier is the invariant quantitative full unintegrated fermionic next-input class."
+          ],
+          "remaining_condition": "Local gauge-analytic interaction norms and extraction, the needed small-field/complement estimates, uniform physical ordinary massless sources, gauge derivatives and losses, running couplings and actual critical calibration remain unproved. Component precision does not bound the inverse effective kinetic coefficient or physical source cumulants.",
+          "next_action": "Combine this preserved full unintegrated fermionic class with local gauge/interaction estimates and physical source control on the same calibrated running trajectory, retaining the actual scalar and every source-saturated component.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -25394,13 +25892,57 @@
           "next_action": "Prove an induction with constants independent of the ultraviolet cutoff and summable remainders for the physically normalized source functionals."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "An identity at every scale has been proved; its coefficient estimates are not uniformly closed as the number of scales grows.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "An identity at every scale has been proved; its coefficient estimates are not uniformly closed as the number of scales grows.",
-          "next_action": "Prove an induction with constants independent of the ultraviolet cutoff and summable remainders for the physically normalized source functionals."
+          "status": "partial",
+          "closure_note": "An identity at every scale has been proved; its coefficient estimates are not uniformly closed as the number of scales grows. New independently reviewed partial supplier: For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+              "sections": "Complete analytic physical-valence tower and bounded gauge-spectator derivatives",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+              "sections": "Executed rational matrix and complete exterior/tower fixtures",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_checks_dec09.json",
+              "sections": "1,398 exact assertions including six immutable source audits",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_sources_dec09.json",
+              "sections": "Inspected input and output identities",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md",
+              "sections": "Full unchanged C17 acceptance and partial-only recommendation",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md",
+              "sections": "Positive actual proper coarse gauge-fiber vacuum and full source covariance; not unintegrated kinetic closure",
+              "scope": "For specified positive physical valence insertions in the original massless Wilson theory, nonnormal accretivity and the exact mixed-resolution block noise give K=1/mu_*+A/2 and a cutoff-, volume- and depth-independent source radius. The complete normalized source polynomial after integration of every retained fermion has square-summable increments and absolutely summable conditional logarithmic drift. The real drift is bounded by u^2/[2(1-u)^2]; the complex bounded-gauge-spectator drift by 54u^2/(1-3u)^2, with explicit Cauchy estimates for every spectator derivative. Remaining condition: The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+            }
+          ],
+          "hypothesis_checks": [
+            "Keep the original full negative-exponent massless Wilson law and actual normalized Haar/Berezin blocks. Positive masses occur only in external valence readings, with mu_i>=mu_*>0 and retained physical spacing a*b_i<=A.",
+            "Every selected valence mean annihilates the fine kernel. Its undivided numerator vanishes on a zero-vacuum stratum, while unfiltered saturated coefficients remain present outside this bound.",
+            "The source radius uses u=exp(K*S^2/2)-1, KS^2<=2 log(9/8), and complex gauge-spectator tube sum_i |z_i| ||h_i||_infinity<=log(3/2). Conditional normalization integrates all retained fermions and is not the unintegrated action body."
+          ],
+          "excluded_claims": [
+            "No C17 completion, C15 kinetic closure, full pressure cancellation, physical-current estimate or automatic uniform scale-tail rate.",
+            "Finite exact fixtures and source hashes check only their executed algebra; the uniform statements are the written analytic proof."
+          ],
+          "remaining_condition": "The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved.",
+          "next_action": "Control local unintegrated interactions, coarse-link derivatives and unrestricted physical source factors on the same critically calibrated trajectory, with summable physical scale tails.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -25507,13 +26049,67 @@
           "next_action": "Prove the numerator/partition cancellation or ratio estimates that preserve normalized physical source bounds along the full scale induction."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control.",
-          "next_action": "Prove the numerator/partition cancellation or ratio estimates that preserve normalized physical source bounds along the full scale induction."
+          "status": "partial",
+          "closure_note": "Existing partition and local-sector estimates are valuable inputs but do not by themselves yield normalized continuum source control. New independently reviewed partial supplier: Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+              "sections": "Original interacting pressure, spatial cut factorization and uniform temporal boundary remainder",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+              "sections": "Complete finite cut geometry, canonical factor and Majorana matrix checks",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json",
+              "sections": "148 exact assertions including five immutable source audits",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_sources_dec09.json",
+              "sections": "Immutable inputs and inspected November pressure hypotheses",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
+              "sections": "Every unchanged C18 acceptance clause and partial-only recommendation",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+              "sections": "Explicit same-normalization dependency: Complete analytic physical-valence tower and bounded gauge-spectator derivatives",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+              "sections": "Explicit same-normalization dependency: Distinct internal AI analytic review",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md",
+              "sections": "Explicit same-normalization dependency: Full unchanged C17 acceptance and partial-only recommendation",
+              "scope": "Cutting complete spatial bonds and every affected plaquette gives exact factorization in the original Haar/Berezin integral. The complete coincident Majorana source map yields boundary coefficient 192(m+7)+12 beta and |log Z-N_t L^3 p_Nt|<=6[192(m+7)+12 beta] N_t L^2. The pressure and its joint spatial-volume/zero-temperature limit exist at fixed nonnegative bare mass and coupling. The original normalized valence tower uses the same scalar at every blocking depth, so this scalar cancels exactly in its source ratios. Remaining condition: Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use original Wilson theta-zero antiperiodic thermal normalization, beta>=0, m>=0, even N_t>=2 and spatial cube L>=3; retain onsite m+4 when cutting spatial hoppings.",
+            "Factor the full original Haar/Berezin integral at the cut endpoint; do not assume factorization of constrained physical Hilbert spaces. Retain canonical transfer factor (2*kappa)^(-6 V_s).",
+            "The pressure limit is at fixed bare parameters. On beta_N=4 log N and m=0 the spatial error is exactly bounded by (8064+288 log N)/N; convergence of the varying density is not supplied."
+          ],
+          "excluded_claims": [
+            "No complete C18 scalar cancellation, physical vacuum-energy or supersymmetry normalization, critical tuning, or full physical-current source estimate.",
+            "The previous bare-mass normalization derivative and terminal scalar identity receive no duplicate credit."
+          ],
+          "remaining_condition": "Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved.",
+          "next_action": "Identify and control the prescribed accumulated scalar against this actual vacuum density on the complete critically calibrated induction, including unrestricted physical source ratios.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -27360,13 +27956,53 @@
           "next_action": "Specify the vacuum-sector selection and prove the infrared condition actually needed for the charge-limit estimates."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "The required physical continuum vacuum representation has not been constructed.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The required physical continuum vacuum representation has not been constructed.",
-          "next_action": "Specify the vacuum-sector selection and prove the infrared condition actually needed for the charge-limit estimates."
+          "status": "partial",
+          "closure_note": "The required physical continuum vacuum representation has not been constructed. New independently reviewed partial supplier: The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4).",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+              "sections": "Actual joint translation-ergodic gauge sectors, reflected positivity, averaged clustering and remote-source boundaries",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py",
+              "sections": "Complete rational finite reflected history and boundary-ratio diagnostics",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_checks_dec09.json",
+              "sections": "647 exact assertions including four immutable source audits",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sources_dec09.json",
+              "sections": "Pinned actual gauge-history inputs, November mechanism and checked decomposition hypotheses",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md",
+              "sections": "Full unchanged D12 acceptance and bounded-sector partial recommendation",
+              "scope": "The actual existing bounded Wilson gauge-history law admits joint R4 translation-ergodic components that retain reflection positivity, nonnegative energy and a unit invariant vacuum. Invariant real weights are proved reflection-fixed before disintegration. Joint spacetime Cesaro clustering and uniqueness of the joint time/space invariant vector hold. A selected component is realized by explicit remote positive-time |g_n|^2 insertions in the original finite measure, with complete normalized reading error <=6 M_F epsilon_n/(1-3 epsilon_n), epsilon_n=2^(-n-4). Remaining condition: The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use exactly the existing full Wilson bare-zero joint continuum/expanding-volume subsequence and its bounded spatial Wilson-cylinder probability law; no new bulk regulator or omitted Majorana field.",
+            "Decompose with respect to all four translations. Time-only ergodic components need not be spatially invariant. Standard Borel and locally compact second-countable action hypotheses are checked for the actual law.",
+            "The cluster theorem is the joint Cesaro average over [0,T] times [-R,R]^3 as both sizes tend to infinity. Only the joint invariant vector is proved unique; ker H alone may be larger.",
+            "Finite remote-source weighted measures are not assumed reflection positive. Positivity of the limiting component is established separately with invariant weights."
+          ],
+          "excluded_claims": [
+            "No full D12 completion, full local gluino/current theory, nonvacuum interacting witness, Lorentz/forward-cone theorem, mass gap, confinement, condensate or F-gate charge credit.",
+            "No assertion of spatial-only clustering or uniqueness of a physical phase; no wall/string/twist is inserted by the specified boundary prescription."
+          ],
+          "remaining_condition": "The renormalized gluino/current local algebra, its physical infrared charge setting, critical interacting calibration, nonvacuum witness, spatial-only or pointwise clustering, and physical vacuum-energy normalization remain unproved.",
+          "next_action": "Extend this actual componentwise positive-energy and boundary construction to the full renormalized physical local algebra and the infrared current/charge limits.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -29505,13 +30141,57 @@
           "next_action": "Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity.",
-          "next_action": "Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits."
+          "status": "partial",
+          "closure_note": "A four-fermion source bound or an ordinary classical closure calculation is not a renormalized current-current operator identity. New independently reviewed partial supplier: The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+              "sections": "Complete original Wilson two-current nonlinear Legendre contacts and inverse-Hessian exchange",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md",
+              "sections": "Actual conditional gauge-fiber positivity and full original covariance inverse bounds",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py",
+              "sections": "Complete negative-exponent exterior, contact and geometry fixtures",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json",
+              "sections": "992 exact assertions including five immutable source audits",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_contacts_sources_dec09.json",
+              "sections": "Immutable original source and inspected November marked-reading inputs",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md",
+              "sections": "Full unchanged E13 acceptance and partial-only recommendation",
+              "scope": "The original negative-exponent Wilson source now has complete double-current nonlinear Legendre contacts, including its scalar body, all ordered marks, gauge responses and inverse-Hessian exchange. The stress-shaped bosonic contact coefficient is -2 in the original coupling-times-current-variation convention. The first possible exchange has degree four with its full negative sign. Every proper b>=3 coarse gauge fiber has positive original massless vacuum body, and the source inverse obeys ||G_b^(-1)||<=2b(m+8)/[(m+8)(b-1)+2], giving explicit quartic amplification. Remaining condition: Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure."
+            }
+          ],
+          "hypothesis_checks": [
+            "Keep the original Wilson Q lambda=-gamma(F)xi/g, full negative exponent, scalar body, complete spinors, full compact gauge field and every source-saturated stratum.",
+            "The conditional-fiber positivity proof uses an actual local noncommuting plaquette configuration inside each b>=3 coarse cell, leaving every prescribed coarse link intact.",
+            "All nilpotent source inverses terminate. The quartic exchange bound is 6*[2b(m+8)/((m+8)(b-1)+2)]^5 and does not bound its input current amplitudes."
+          ],
+          "excluded_claims": [
+            "No E13 completion, extra E12/E06 credit, nonzero physical quartic witness, physical stress-tensor identification or charge algebra.",
+            "The explicit positive Gaussian-mixture counterexample prevents inferring an unintegrated kinetic next-input estimate from the source covariance."
+          ],
+          "remaining_condition": "Renormalized multi-current distributions, uniform physical current/three-gluino amplitudes, compatible local collision subtractions, critical tuning and the continuum current algebra remain unproved. Source covariance closure is not Wilsonian kinetic closure.",
+          "next_action": "Bound the original current and three-gluino amplitudes and their gauge responses in physical source norms, then construct compatible multi-current subtractions and limits.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -29624,33 +30304,107 @@
           "next_action": "Define a local stress-tensor insertion through a controlled deformation or translation identity and match its continuum normalization to the physical generators."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Kinematic translation generators and their local stress-tensor identification are distinct theorems.",
-          "next_action": "Define a local stress-tensor insertion through a controlled deformation or translation identity and match its continuum normalization to the physical generators."
+          "status": "partial",
+          "closure_note": "Kinematic translation generators and their local stress-tensor identification are distinct theorems. New independently reviewed partial supplier: An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+              "sections": "Actual covariant displacement, complete local stress and all residual/source contacts for each original route",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/check_covariant_translation_stress_dec09.py",
+              "sections": "Full original overlap and Wilson matrix, Haar derivative and exterior/contact fixtures",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_checks.json",
+              "sections": "1,185 exact assertions including the full collar normalization amendment",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_sources.json",
+              "sections": "Immutable original route inputs and complete output identities",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_review.md",
+              "sections": "Distinct internal AI analytic review of both original measures and amended normalization",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md",
+              "sections": "Every unchanged E14 clause separately assessed on each route",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            }
+          ],
+          "hypothesis_checks": [
+            "Apply the derivation separately to the original full Wilson measure: negative Majorana exponent, original D_W, Wilson gauge weight and actual endpoint-averaged curvature displacement.",
+            "Retain every ordered source mark, all equation/source contacts, finite-range stress remainder and the unshifted Haar term. No overlap collar coefficient is transferred to Wilson."
+          ],
+          "excluded_claims": [
+            "Only default partial E14 is supplied. No continuum stress completion, extra E08/E13/E16 credit, vacuum-energy subtraction or F-gate charge algebra.",
+            "The 1,185 assertions check finite matrices and contacts; uniform analytic locality is established by the written proof."
+          ],
+          "remaining_condition": "A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved.",
+          "next_action": "Control the full displacement residual and common stress renormalization in physical source norms, then identify the limiting translation action and vacuum-energy normalization with the same reconstructed theory.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed.",
+          "status": "partial",
+          "closure_note": "No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed. New independently reviewed partial supplier: An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+              "sections": "Actual covariant displacement, complete local stress and all residual/source contacts for each original route",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/check_covariant_translation_stress_dec09.py",
+              "sections": "Full original overlap and Wilson matrix, Haar derivative and exterior/contact fixtures",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_checks.json",
+              "sections": "1,185 exact assertions including the full collar normalization amendment",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_sources.json",
+              "sections": "Immutable original route inputs and complete output identities",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_review.md",
+              "sections": "Distinct internal AI analytic review of both original measures and amended normalization",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md",
+              "sections": "Every unchanged E14 clause separately assessed on each route",
+              "scope": "An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel. Remaining condition: A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the literal half-normalized original overlap operator, full positive Majorana exponent, smooth supported gauge factor and all admitted source sectors.",
+            "The complete classical gauge coefficient is 1/g^2 + integral(X_1 f)^2/w(1); the author's initial omission in that stress coefficient was corrected before the final independent replay. The entire collar force remains in the Ward remainder.",
+            "The sign-function two-resolvent identity gives the actual full two-endpoint stress-kernel locality bound; no uncontrolled coarse conditional-force estimate is imported."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "Only default partial E14 is supplied. No continuum stress completion, extra E08/E13/E16 credit, vacuum-energy subtraction or F-gate charge algebra.",
+            "The 1,185 assertions check finite matrices and contacts; uniform analytic locality is established by the written proof."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed."
+          "next_action": "Control the full displacement residual and common stress renormalization in physical source norms, then identify the limiting translation action and vacuum-energy normalization with the same reconstructed theory.",
+          "remaining_condition": "A renormalized continuum stress distribution, uniform vanishing of the full displacement residual, identification with reconstructed physical momentum, and the physical vacuum-energy normalization remain unproved.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09_scope_review.md"
         }
       },
       "evidence": [
@@ -29708,13 +30462,58 @@
           "next_action": "Prove the consistency identity for the actual renormalized defect, then test every allowed channel from E01 instead of assuming the hypotheses of its conditional exclusion argument."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point.",
-          "next_action": "Prove the consistency identity for the actual renormalized defect, then test every allowed channel from E01 instead of assuming the hypotheses of its conditional exclusion argument."
+          "status": "partial",
+          "closure_note": "Do not demand an exact beta function in a particular scheme here, and do not award the already counted mixed chiral-center anomaly a second point. New independently reviewed partial supplier: The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata.",
+          "closure_evidence": [
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09.md",
+              "sections": "Full original Wilson mixed bracket and odd physical equation-probe residual theorem",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_mixed_bracket_dec09.py",
+              "sections": "Complete full-spinor clover stencil and direct 24-coordinate graded link replay",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_checks_dec09.json",
+              "sections": "815 exact nonlinear, graded and full-stencil assertions",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_source_audit_dec09.json",
+              "sections": "Separate six-source immutable audit with independent byte-identical replay",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_sources_dec09.json",
+              "sections": "Pinned original Wilson and November mechanisms and complete outputs",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_review.md",
+              "sections": "Distinct internal AI analytic and exact-replay review",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            },
+            {
+              "source": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md",
+              "sections": "Every unchanged E15 clause, odd-probe limitation and partial-only recommendation",
+              "scope": "The actual full Wilson mixed supersymmetry bracket is evaluated on gauge links and every gluino spinor output, with translation coefficient two and the original equation term. A new intensive plaquette estimate under the actual nonnegative massless measure bounds the complete odd sine equation-probe residual by 6480 ||p||_infinity sqrt(2[6+12 log8+8 log(24 pi^3)+12 log beta]/beta) plus (3 a^2/8) sum_rho |p_rho| sum_sigma!=rho |p_sigma|^2, uniformly over every bounded gauge spectator. It vanishes on the existing physical logarithmic sequence. The original two-row Berezin identity is undivided on zero-vacuum strata. Remaining condition: The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved."
+            }
+          ],
+          "hypothesis_checks": [
+            "Keep the original full negative-exponent Wilson law, original Q lambda and link variation, mass0, theta0, thermal seam and a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2n), beta_N=4 log N. No bare-loop calibration sequence is substituted.",
+            "The controlled physical family is the displayed odd sine test of the full residual against a transported D_W lambda equation insertion, keeping the complete spinor matrix and any gauge spectator of supremum at most one. The sine factor is essential to the cutoff-independent roughness bound.",
+            "The gauge component contains its full curvature and two-gluino endpoint terms. Only its temporal-vector contribution on the complete spatial-link gauge-invariant graph has the stated gauge cancellation; arbitrary spacetime observables retain the residual.",
+            "The original mass-normalization inequality and full Pfaffian norm give the volume-independent plaquette expectation bound. Six immutable source checks and 815 finite assertions were independently replayed with identical bytes."
+          ],
+          "excluded_claims": [
+            "No E15 completion, all-source Ward-defect control, counterterm removability, full supersymmetry anomaly theorem, or F-category charge result.",
+            "Finite graded consistency already inherited from E06 receives no duplicate credit. The new credit is the explicitly bounded fluctuating-measure odd equation-probe limit."
+          ],
+          "remaining_condition": "The even-probe and full residual, ordinary gluino probes, arbitrary higher saturated sources, time-dependent current composites, common renormalized counterterms, anomaly matching and physical charge domains remain unproved.",
+          "next_action": "Control the even and ordinary-source residuals and all permitted contact/counterterm channels in one physical renormalized functional, retaining the complete gauge and source responses.",
+          "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_mixed_bracket_equation_limit_dec09_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -32954,18 +33753,18 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "wilson_majorana": {
-      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed D09 default partial supplier is added from merged research PR #414.",
-      "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
-      "latest_scope_review_commit": "70371bd99a821602873a860955de379cfad1a691",
+      "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial suppliers C15, C17, C18, D12, E13, E14, E15 are added from merged research PR #416. Bare-loop calibration and the recorded obstruction/counterexample packets receive zero credit.",
+      "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+      "latest_scope_review_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
       "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
+      "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "70371bd99a821602873a860955de379cfad1a691",
+      "latest_scope_review_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed E13 default partial supplier is added from merged research PR #414."
+      "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial suppliers E14 are added from merged research PR #416. Bare-loop calibration and the recorded obstruction/counterexample packets receive zero credit."
     }
   }
 }

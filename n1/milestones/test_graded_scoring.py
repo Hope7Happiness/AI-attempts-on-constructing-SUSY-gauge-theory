@@ -348,8 +348,12 @@ class GradedScoring(unittest.TestCase):
         previous_twenty_one = {('adjoint_overlap', atom) for atom in previous_seventeen} | equation_center_records
         contacts_reconstruction_records = {('wilson_majorana', 'D08'), ('adjoint_overlap', 'E12')}
         previous_twenty_three = previous_twenty_one | contacts_reconstruction_records
-        new_records = {('wilson_majorana', 'D09'), ('adjoint_overlap', 'E13')}
-        expected = previous_twenty_three | new_records
+        boundary_contacts_records = {('wilson_majorana', 'D09'), ('adjoint_overlap', 'E13')}
+        previous_twenty_five = previous_twenty_three | boundary_contacts_records
+        new_records = {('wilson_majorana', gate) for gate in
+                       {'C15', 'C17', 'C18', 'D12', 'E13', 'E14', 'E15'}}
+        new_records.add(('adjoint_overlap', 'E14'))
+        expected = previous_twenty_five | new_records
         signed_blobs = dict.fromkeys(earlier, '61224c51789f3ab58ba9a34f380f5759db404b58')
         signed_blobs.update(dict.fromkeys({'D01', 'E07'}, '3ed30c886f804869332b8f37d924e77ac31d99ec'))
         signed_blobs.update(dict.fromkeys(four_space, 'd32c8bdab37f6d9bafd137376ac839241bff7287'))
@@ -371,6 +375,16 @@ class GradedScoring(unittest.TestCase):
             ('wilson_majorana', 'D09'): '36783c43faa5aa3299590003dfc61d3633b230d2',
             ('adjoint_overlap', 'E13'): 'd2643352804b27bf531560495552fd7fbfef175e',
         })
+        signed_blobs.update({
+            ('adjoint_overlap', 'E14'): '4fc70838573457561870669c6da7ef6e53a575b6',
+            ('wilson_majorana', 'C15'): '171b1a48cb3d4e82fe48c56e48ed4478bcc4f795',
+            ('wilson_majorana', 'C17'): '1debe7a9a9be7b15e9ca7d644953a97f602ebcf6',
+            ('wilson_majorana', 'C18'): '9311135cdf78b4abf79a1744c67816c361e17ff3',
+            ('wilson_majorana', 'D12'): 'a2b4e9638d733ca884d822774d1ff2a2809fa823',
+            ('wilson_majorana', 'E13'): '684570234ea64bd52baea43f5bf4ee04614e8151',
+            ('wilson_majorana', 'E14'): '4fc70838573457561870669c6da7ef6e53a575b6',
+            ('wilson_majorana', 'E15'): 'f639783cb002ea08ed4fbf94c3ea8e81944eaab1',
+        })
         refs = sources(data)
         previous, actual = {}, {}
         for ledger, records in ((initial, previous), (data, actual)):
@@ -379,8 +393,9 @@ class GradedScoring(unittest.TestCase):
                     for route in ROUTES:
                         records[route, atom['id']] = (weight, atom['routes'][route])
         self.assertEqual({key for key in actual if actual[key] != previous[key]}, expected)
-        self.assertEqual((len(previous_twenty_one), len(previous_twenty_three), len(expected)),
-                         (21, 23, 25))
+        self.assertEqual((len(previous_twenty_one), len(previous_twenty_three),
+                          len(previous_twenty_five), len(expected)),
+                         (21, 23, 25, 33))
         self.assertEqual(len(changes), len(expected))
         self.assertEqual({(entry['route'], entry['atom']) for entry in changes}, expected)
         # Preserve all pre-PR412 state payloads and evidence, not only their grades.
@@ -393,18 +408,27 @@ class GradedScoring(unittest.TestCase):
                                 for route, atom in sorted(previous_twenty_three)}
         self.assertEqual(manager.git_blob((manager.exact_json(twenty_three_records) + '\n').encode()),
                          'ce5264557b19cc2ad4e86334f2e9b16f742d66c5')
-        self.assertEqual(len(data['evidence']), 995)
+        # Preserve the complete previous 25-state / 995-evidence checkpoint.
+        twenty_five_records = {route + ':' + atom: actual[route, atom][1]
+                               for route, atom in sorted(previous_twenty_five)}
+        self.assertEqual(manager.git_blob((manager.exact_json(twenty_five_records) + '\n').encode()),
+                         '92ccdf8150f308b0445059bc1d712c2190cb5a30')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][:995]) + '\n').encode()),
+                         'da760b4c479dad4ddc3789ed1c4661d7c8469e07')
+        self.assertEqual(len(data['evidence']), 1040)
         self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][:983]) + '\n').encode()),
                          '0607e78d8f3aa6d7eb277fdfbdf4fa5570ce8253')
         self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][:971]) + '\n').encode()),
                          '9ba61b0160e89fe6c65d13e34669bb0fd981d8f8')
         self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][971:983]) + '\n').encode()),
                          '04469f2fc73603fa0e0cb606b3750d3823b82b16')
-        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][983:]) + '\n').encode()),
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][983:995]) + '\n').encode()),
                          '2f707a944c39c4f926abcfa9b86294dd63c95ae8')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][995:]) + '\n').encode()),
+                         '3cfc46b6869862982c563e84a7981efbc9bc9bf1')
         self.assertEqual((data['assessed_main'], data['assessed_main_tree']),
-                         ('70371bd99a821602873a860955de379cfad1a691',
-                          '0bbf806265271a76e6a5aa5ee1a3ff7e8f462f99'))
+                         ('20c81a7a584bd7bbb7f075150311114b44cb6b7f',
+                          '78bc08a225c2abb72ecdf5f0dae48d40f5291e8d'))
         earlier_records = {m['id']: m['routes']['adjoint_overlap'] for m in data['milestones'] if m['id'] in earlier}
         self.assertEqual(manager.git_blob((manager.exact_json(earlier_records) + '\n').encode()),
                          '0a821cec66e9d3adcef8e11136f79d48efe632e1')
@@ -430,8 +454,13 @@ class GradedScoring(unittest.TestCase):
                           ('wilson_majorana', 'D11'): 2, ('adjoint_overlap', 'B08.5'): Fraction(1, 5)})
         self.assertEqual({key: previous[key][0] for key in contacts_reconstruction_records},
                          {('wilson_majorana', 'D08'): 2, ('adjoint_overlap', 'E12'): 2})
-        self.assertEqual({key: previous[key][0] for key in new_records},
+        self.assertEqual({key: previous[key][0] for key in boundary_contacts_records},
                          {('wilson_majorana', 'D09'): 2, ('adjoint_overlap', 'E13'): 2})
+        self.assertEqual({key: previous[key][0] for key in new_records},
+                         {('wilson_majorana', 'C15'): 2, ('wilson_majorana', 'C17'): 2,
+                          ('wilson_majorana', 'C18'): 1, ('wilson_majorana', 'D12'): 1,
+                          ('wilson_majorana', 'E13'): 2, ('wilson_majorana', 'E14'): 1,
+                          ('wilson_majorana', 'E15'): 1, ('adjoint_overlap', 'E14'): 1})
         for entry in changes:
             route, gate = entry['route'], entry['atom']
             expected_weight = previous[route, gate][0]
@@ -444,15 +473,15 @@ class GradedScoring(unittest.TestCase):
                 self.assertTrue(entry['main_only'])
                 self.assertEqual(refs[entry['scope_review']]['commit'], data['assessed_main'])
         self.assertEqual(result['route_scores'], before['route_scores'] |
-                         {'wilson_majorana': Fraction(2579, 50), 'adjoint_overlap': Fraction(267, 5)})
+                         {'wilson_majorana': Fraction(2829, 50), 'adjoint_overlap': Fraction(539, 10)})
         self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] |
-                         {'wilson_majorana': Fraction(111, 10), 'adjoint_overlap': Fraction(197, 5)})
+                         {'wilson_majorana': Fraction(161, 10), 'adjoint_overlap': Fraction(399, 10)})
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
         self.assertEqual(result['route_credit_breakdown']['wilson_majorana']['completed_weight'],
                          before['route_credit_breakdown']['wilson_majorana']['completed_weight'])
-        self.assertEqual(result['headline_score'], Fraction(267, 5))
+        self.assertEqual(result['headline_score'], Fraction(2829, 50))
         self.assertEqual((result['cross_route_coverage'], result['main_only_cross_route_coverage']),
-                         (Fraction(302, 5), Fraction(509, 10)))
+                         (Fraction(307, 5), Fraction(519, 10)))
         self.assertEqual(result['scoring_revision'], before['scoring_revision'])
         self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
         for route, gate in sorted(expected):
