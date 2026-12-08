@@ -1,0 +1,63 @@
+{
+  "arithmetic": "exact integers and rationals over Q(i), SymPy 1.14.0",
+  "named_exact_assertions": {
+    "boundary_contraction": 114,
+    "boundary_path_identity": 32,
+    "boundary_product": 75,
+    "cell_variance": 64,
+    "coincident_covariance": 17,
+    "coincident_label": 9,
+    "commutator_sign_control": 1,
+    "derivative_operator_bound": 102,
+    "energy_graph_identity": 60,
+    "fourier_integration_by_parts": 54,
+    "history_gram": 114,
+    "immutable_source_audit": 5,
+    "initial_operator_bound": 34,
+    "nested_commutator": 60,
+    "noncommuting_controls": 2,
+    "null_descent": 24,
+    "signed_cell_bound": 3,
+    "smeared_adjoint": 60,
+    "thermal_path_identity": 36,
+    "transfer_positivity": 25
+  },
+  "positive_transfer_coincidence_counterexample": {
+    "covariance": "2^(-|k-l|)",
+    "limiting_trace_square": "0",
+    "separate_microscopic_square_label": "1",
+    "transfer_eigenvalues": "1, 1/2",
+    "unit_interval_variance_at_a_equal_1_over_n": "(3*n-4+2^(2-n))/n^2",
+    "variance_upper_bound": "3*a*||f||_2^2"
+  },
+  "scope": "Finite algebra and source identity only; no interacting Haar integral or numerical continuum proof.",
+  "source_audit": [
+    {
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "git_blob": "655c241ca7959556fbfb745e54698ef8bfd27498",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md"
+    },
+    {
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md"
+    },
+    {
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md"
+    },
+    {
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md"
+    },
+    {
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "69d8e6889e919100388ba39dbf2999be4b83be92",
+      "path": "YM/SU5/Reconstruction/AllGrades/GChess.lean"
+    }
+  ],
+  "status": "passed",
+  "total_exact_assertions": 891
+}

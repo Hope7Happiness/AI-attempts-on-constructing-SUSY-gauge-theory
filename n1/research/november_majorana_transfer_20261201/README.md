@@ -200,3 +200,14 @@ reviewer: `/root/acceptance_audit`; integration and replay: `/root`.
 Signed summary: ChatGPT GPT-6 Astra Pro `/root/overlap`, under human
 operator Li Botao. These are internal AI reviews, not external human
 refereeing or formal proof certification.
+
+
+## 8 December: actual boundary operators and a common energy domain
+
+[The boundary-operator theorem](wilson_boundary_operators_dec08.md) fills the multiplier gap in the already constructed Wilson gauge-history Hilbert space. Stationary temporal mollification defines boundary traces in the same probability law; the reflected-form bound proves null descent, bounded multiplication and adjoints. The original ordered source readings are recovered by the same positive time evolution. Real-time smearing gives a cyclic bounded gauge representation and an explicit dense domain invariant under the energy generator, with the complete binomial estimate for every nonnegative integer energy power.
+
+The original full Wilson--Majorana measure, thermal boundary condition and common bare-zero sequence are retained. Microscopic coincident composite labels keep their own readings; a positive-transfer counterexample prevents identifying their limit with a product of other limiting fields. Full local gauge--gluino fields, spacelike locality, interacting calibration, nonvacuum states and supercurrent domains remain open.
+
+The [analytic review](wilson_boundary_operators_dec08_review.md) and [full D09 scope review](wilson_boundary_operators_dec08_scope_review.md) are separately attributed internal AI reviews. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [exact checker](check_wilson_boundary_operators_dec08.py), [receipt](wilson_boundary_operators_dec08_checks.json) and [source manifest](wilson_boundary_operators_dec08_sources.json) record 886 finite assertions and five immutable source audits; root's independent replay agrees byte for byte. These finite checks do not prove the analytic limit.
+
+Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/majorana`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion is changed by this research packet.
