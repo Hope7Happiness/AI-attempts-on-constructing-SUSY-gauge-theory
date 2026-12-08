@@ -184,8 +184,7 @@ p_{N_t}\ge
 \]
 Equation (15) uses the first bound in (11) and the largest eigenvalue; no volume-uniform spectral gap is assumed. The right side is finite at fixed \(\beta,m\). Therefore the finite limit
 \[
-p_\infty(\beta,m)=\lim_{N_t\to\infty,\ N_t\ {
-m even}}p_{N_t}(\beta,m)
+p_\infty(\beta,m)=\lim_{N_t\to\infty,\ N_t\ \mathrm{even}}p_{N_t}(\beta,m)
 \tag{16}
 \]
 exists. Since (11) is uniform in \(N_t\), every joint sequence \(L\to\infty\), \(N_t\to\infty\) at these fixed bare parameters has \(p_{N_t,L}\to p_\infty\). This conclusion uses the spatial error bound and monotone temporal limit, rather than exchanging unproved limits. No rate of the temporal convergence is claimed.

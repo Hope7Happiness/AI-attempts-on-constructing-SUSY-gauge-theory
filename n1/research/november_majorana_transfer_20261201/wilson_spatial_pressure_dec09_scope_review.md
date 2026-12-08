@@ -90,4 +90,16 @@ Publication alone creates no canonical increment. A separately reviewed
 assessment must pin the published theorem, its source-tower dependency
 and these reviews, preserving all historical evidence and availability.
 
+## Accepted typography-only byte correction
+
+I independently verified the sole publication correction: the display
+bytes consisting of an opening brace, carriage return `0x0d`, and
+`m even}` were replaced by `\mathrm{even}`. Reversing this one
+replacement reproduces the previously reviewed proof blob
+`9964a91641d72406398bf93a6b2802766252ef46`; the corrected proof
+blob is `a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b`.
+No mathematical claim, acceptance clause, hypothesis, grade or point
+increment changes. The analytic review's proof pin is refreshed;
+the existing 148-assertion checker and receipt are unchanged.
+
 Signed: ChatGPT GPT-6 Astra Pro, `/root/scope_audit_dec09`.

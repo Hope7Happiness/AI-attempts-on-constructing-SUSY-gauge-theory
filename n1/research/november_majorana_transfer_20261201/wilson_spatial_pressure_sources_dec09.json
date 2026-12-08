@@ -57,9 +57,9 @@
   "outputs": [
     {
       "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
-      "git_blob": "9964a91641d72406398bf93a6b2802766252ef46",
-      "sha256": "95498c40643a9645c8bdb04364f72ec186b409e033f84cd2cf6e3df39661b221",
-      "bytes": 17680
+      "git_blob": "a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b",
+      "sha256": "ba6b373597366559ba1b69c71c9d41d6ce3f1525341c2da94221d204e7fa0709",
+      "bytes": 17684
     },
     {
       "path": "n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
@@ -75,15 +75,15 @@
     },
     {
       "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
-      "git_blob": "972d1eb2ec79866cf2e80d4475c6d2ef6821549d",
-      "sha256": "4a826f949e720a600a18b2d248a85ff310d4730270cc037fb147e3df16e242d8",
-      "bytes": 9537
+      "git_blob": "47d522b45fca05e55caead6ee03ed959213a9320",
+      "sha256": "750364cd14ef82563cf42916c9f16908d09b336d7c5040bb9fde26dd7eee2be5",
+      "bytes": 10443
     },
     {
       "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
-      "git_blob": "e0108158c0a42fa2140c9c76ae129aa597c034e8",
-      "sha256": "043c7d32e43671d94155546e60b7092e20b40c45f2671d5b65fc337615811456",
-      "bytes": 5078
+      "git_blob": "9311135cdf78b4abf79a1744c67816c361e17ff3",
+      "sha256": "6b570e0b1bea21ceea17636dcc7f2a0b4fb15ac4732a10fc5eff6ff5cbbb0908",
+      "bytes": 5693
     }
   ],
   "same_packet_dependency": "wilson_conditional_valence_tower_dec09.md by /root; only its declared positive-valence-smear and bounded-gauge-spectator bounds at action mass0 are combined.",

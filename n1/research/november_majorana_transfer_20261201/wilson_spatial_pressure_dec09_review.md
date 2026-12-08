@@ -11,7 +11,7 @@ This is internal AI scientific review in the same model family.
 
 | Object | Git blob |
 |---|---|
-| [Spatial pressure proof](wilson_spatial_pressure_dec09.md) | `9964a91641d72406398bf93a6b2802766252ef46` |
+| [Spatial pressure proof](wilson_spatial_pressure_dec09.md) | `a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b` |
 | [Exact checker](check_wilson_spatial_pressure_dec09.py) | `58676dff39e6aecca2ae1d972cd3f5bedf63b71d` |
 | [Source-audited check receipt](wilson_spatial_pressure_check_dec09.json) | `db49c419fc07595161dbbe14447b1a173534540e` |
 
@@ -181,5 +181,22 @@ boundary theorem at its stated scope**. The separate
 [full C18 scope review](wilson_spatial_pressure_dec09_scope_review.md)
 records the limited default partial recommendation and every
 remaining physical induction requirement.
+
+## Accepted typography-only byte correction
+
+The publication audit identified one literal carriage-return byte
+`0x0d` in the display intended to label the temporal period as even.
+I independently verified that replacing the exact bytes consisting
+of an opening brace, `0x0d`, and `m even}` with `\mathrm{even}` is
+the sole change to the reviewed proof. Reversing that one replacement
+in the corrected 17,684-byte file reproduces the original Git blob
+`9964a91641d72406398bf93a6b2802766252ef46` exactly. The corrected
+proof has Git blob `a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b`
+and SHA-256
+`ba6b373597366559ba1b69c71c9d41d6ce3f1525341c2da94221d204e7fa0709`.
+This is a typography-only correction. No formula, mathematical
+statement, hypothesis, scientific assessment or score changes. The
+unchanged checker and its 148-assertion source-audited receipt remain
+valid; no redundant algebra rerun is claimed.
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root/scope_audit_dec09`.
