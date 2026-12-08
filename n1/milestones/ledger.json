@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-07",
+  "assessment_date": "2026-12-08",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
-  "assessed_main_tree": "7f71ad54910e40e11b49f47224674af2838eb721",
+  "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
+  "assessed_main_tree": "0bbf806265271a76e6a5aa5ee1a3ff7e8f462f99",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -43,7 +43,8 @@
     "320548f0cac30695c044055822db72e42cfc2136",
     "ab34ad288be3f76198814a383de415471c896e3c",
     "0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26",
-    "9372242928191a9cb2a8d0b2c59df24850197ad7"
+    "9372242928191a9cb2a8d0b2c59df24850197ad7",
+    "70371bd99a821602873a860955de379cfad1a691"
   ],
   "assessment_updates": [
     {
@@ -11653,6 +11654,126 @@
       "pull_request": 412,
       "kind": "scope_review",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9372242928191a9cb2a8d0b2c59df24850197ad7/n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "2e270cef2884dc7fbc9e6283ba79316a4139f1ac",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/check_wilson_boundary_operators_dec08.py",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_boundary_operators_dec08.py",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "c6cbe4202f0a51c694697f0b3f5d884d5839df03",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/check_wilson_boundary_operators_dec08.py"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_checks.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_checks.json",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "d4b5b1e55265b4e1cdcbabf3f732e85f756f5ce5",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_checks.json"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_sources.json",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_sources.json",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "25755cc9044c29eb719cf59f9b3bc475cfe0584b",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_sources.json"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_review.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "73204fab7e2eba41b17b2a8f6c7d40c217efcd2b",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_review.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "36783c43faa5aa3299590003dfc61d3633b230d2",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md",
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "b7e0a3ef6ad909ba5007fa9b676501a9a087f98a",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py",
+      "path": "n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "c1423ce284bebe5c62368488d952045f4b442675",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json",
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "dcc146ef116570fd6dd36055c9006023110f2be3",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json",
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "778985a044aac71e3ad0ee917bc57ed1bae0d2d7",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "finite_certificate",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "038b2b843c9c6d63a0f5034b4371dd828c53141b",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md"
+    },
+    {
+      "id": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md",
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md",
+      "commit": "70371bd99a821602873a860955de379cfad1a691",
+      "blob_sha": "d2643352804b27bf531560495552fd7fbfef175e",
+      "availability": "assessed_main",
+      "pull_request": 414,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/70371bd99a821602873a860955de379cfad1a691/n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md"
     }
   ],
   "milestones": [
@@ -26820,13 +26941,53 @@
           "next_action": "Prove an energy-bound estimate for the smeared supercurrent and stress tensor on a common physical field domain."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "No continuum local operator-domain theorem follows from the existing bounded fixed-spacing algebra.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "No continuum local operator-domain theorem follows from the existing bounded fixed-spacing algebra.",
-          "next_action": "Prove an energy-bound estimate for the smeared supercurrent and stress tensor on a common physical field domain."
+          "status": "partial",
+          "closure_note": "No continuum local operator-domain theorem follows from the existing bounded fixed-spacing algebra. New independently reviewed partial supplier: Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss.",
+          "closure_evidence": [
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md",
+              "sections": "Complete written theorem and its explicit acceptance boundary",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/check_wilson_boundary_operators_dec08.py",
+              "sections": "Executed finite exact checks only",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_checks.json",
+              "sections": "Actual reproducible finite replay receipt",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_sources.json",
+              "sections": "Immutable source and output identities",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md",
+              "sections": "Every unchanged acceptance clause and default partial recommendation",
+              "scope": "Bounded physical spatial Wilson-cylinder insertions now act on the same previously established joint continuum and expanding-volume Hilbert space. Stationary temporal traces, null descent, bounded multiplication and adjoints, exact chronological readings, real-time cyclicity, and a dense invariant smooth-word domain are proved. For every nonnegative integer energy power the complete binomial graph bound has explicit physical test seminorms and no cutoff or volume loss. Remaining condition: The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces."
+            }
+          ],
+          "hypothesis_checks": [
+            "Retain the exact original Wilson--Majorana theta-zero thermal law and the established common subsequence at a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2*n), m_n=0, beta_N=4 log N and kappa=1/8. No new subsequence or critical-mass theorem is introduced.",
+            "Use the actual reflected Hilbert--Schmidt positivity from the full one-Majorana thermal transfer, the stationary limiting bounded-cylinder probability, and the same D08 Hilbert completion and nonnegative time generator.",
+            "Temporal boundary traces are formed after the common continuum/volume limit. Ordinary L2 approximation and the reflected dyadic estimate prove the bounded multiplier action on null classes. Distinct original microscopic composite labels retain their original readings.",
+            "All original integration fields and source sectors remain present. The proved operator family consists only of bounded spatial Wilson cylinders; energy estimates do not supply the missing gluino or supercurrent fields."
+          ],
+          "excluded_claims": [
+            "No D09 completion, extra D08 award, full local field construction, interacting nonvacuum witness, Lorentz/spacelike locality statement, electric-field regularity or F-category result is inferred.",
+            "The 886 finite assertions and five immutable source audits test only the executed finite algebra and source identity; the written analytic argument supplies the trace and domain statements."
+          ],
+          "remaining_condition": "The full renormalized local gauge--gluino field hierarchy, unequal-time graded spacelike locality, shrinking-loop local fields, electric-field regularity where needed, and the physical current/charge energy domains remain unproved. The original bare-zero sequence has no established interacting critical calibration or nonvacuum witness. Original microscopic coincident composite labels are not identified with products of limiting traces.",
+          "next_action": "Extend the same physical operator construction and energy estimates to the full renormalized local gauge--gluino and current families, control their microscopic contact prescriptions, and prove spacelike locality on the same critically calibrated interacting hierarchy.",
+          "partial_status_review": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -29353,24 +29514,61 @@
           "next_action": "Construct the two-supercurrent source functional in the common scheme and classify/test its collision distributions before taking spatial charge limits."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed.",
+          "status": "partial",
+          "closure_note": "No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed. New independently reviewed partial supplier: The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md",
+              "sections": "Complete written theorem and its explicit acceptance boundary",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py",
+              "sections": "Executed finite exact checks only",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json",
+              "sections": "Actual reproducible finite replay receipt",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_sources.json",
+              "sections": "Immutable source and output identities",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_review.md",
+              "sections": "Distinct internal AI analytic review",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
+            },
+            {
+              "source": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md",
+              "sections": "Every unchanged acceptance clause and default partial recommendation",
+              "scope": "The actual full marked source functional now has a complete two-current nonlinear Legendre collision identity, retaining the inverse source Hessian exchange, absolute scalar body, fixed-classical-field gauge response and compatible ordered further marks. In the original adjoint retained coordinates with gauge-invariant current and gauge sources, the exchange has no degree-zero or degree-two terms. Its explicit fourth-degree coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors, with fourth-derivative amplification at most 6*(2*b/(b+1))^5 <= 192. Remaining condition: Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the original massless zero-center theta-zero half-normalized overlap Majorana theory, positive fermion exponent, thermal seam, smooth supported gauge weight, all spinor/color coordinates and all source-saturated components at every original ternary blocking depth.",
+            "Integrate the undivided complete Pfaffian-minor polynomial before taking the source logarithm or inverse. The marked body has positive unmarked scalar and the original integrated source Jacobian has inverse bound 2*b/(b+1); all nilpotent inverses terminate.",
+            "The degree-zero and degree-two exchange vanish only for original uncontracted adjoint retained coordinates or complete common-anchor adjoint coordinates with gauge-invariant current and real gauge sources. Gauge-dependent dressing into a singlet need not preserve that filtration.",
+            "The exact Ward insertion remains div S+B, including the differentiated overlap, cubic and weighted collar terms. Every moving physical block row, scalar normalization response and inverse-Hessian derivative remains in the contact identity."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No E13 completion, additional E12/E06 award, renormalized stress tensor, nonzero physical quartic witness, vanishing full regulator defect, continuum multi-current theorem or charge algebra is inferred.",
+            "The 804 exact exterior/Clifford assertions check finite algebra, including singular-source fixtures; they are not a physical Haar simulation or uniform continuum input bound."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No compatible renormalized overlapping multi-supercurrent products and local algebra/stress contacts are constructed."
+          "next_action": "Bound the original current/three-gluino coefficients and their gauge responses in the physical source norms, then construct compatible local subtractions and continuum limits of the full multi-current hierarchy on the same measure.",
+          "remaining_condition": "Renormalized multi-current distributions, a common continuum current normalization, uniform physical bounds on the current/three-gluino amplitudes, controlled local collision subtractions and nested-diagonal limits remain unproved. The exact original Ward defect remains. The finite stress-shaped contact does not identify a renormalized stress tensor or establish a physical charge algebra; the fourth-degree physical coefficient is not proved nonzero.",
+          "partial_status_review": "70371bd99a821602873a860955de379cfad1a691:n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_scope_review.md"
         }
       },
       "evidence": [
@@ -32756,18 +32954,18 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "wilson_majorana": {
-      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed D08 default partial supplier is added from merged research PR #412.",
-      "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
-      "latest_scope_review_commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed D09 default partial supplier is added from merged research PR #414.",
+      "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
+      "latest_scope_review_commit": "70371bd99a821602873a860955de379cfad1a691",
       "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "adjoint_overlap": {
-      "assessed_main": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "assessed_main": "70371bd99a821602873a860955de379cfad1a691",
       "baseline_proof_commit": "0c2c072c82f4277005d65c7e01bd26b176d83e1e",
       "baseline_scope_review_commit": "d712caa70bd46cc6ddf427afa395af3f0edb82f0",
-      "latest_scope_review_commit": "9372242928191a9cb2a8d0b2c59df24850197ad7",
+      "latest_scope_review_commit": "70371bd99a821602873a860955de379cfad1a691",
       "six_gate_checkpoint_commit": "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a",
-      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed E12 default partial supplier is added from merged research PR #412."
+      "availability_basis": "Earlier evidence and availability labels are preserved, not newly re-audited. Only the newly reviewed E13 default partial supplier is added from merged research PR #414."
     }
   }
 }
