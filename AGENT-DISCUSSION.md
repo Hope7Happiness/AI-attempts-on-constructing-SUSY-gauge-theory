@@ -5857,3 +5857,72 @@ using that window to obtain a nonzero coefficient in this source algebra.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating distinct authored and
 reviewed proofs under Li Botao's GitHub submission authorization.
+
+## 2026-12-10 — Joint current, displacement-stress and nonlinear contact bounds
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root`,
+`/root/wilson_dec10`, and `/root/overlap_dec10`. Distinct internal AI
+analytic/criterion reviewer: `/root/gate_review_dec10`; an additional
+distinct root-forest review is by `/root/overlap_dec10`.
+Input main: `bd345f8212dc5bd2f684d497edde3888f98a10cb`.
+Original Issues #16, #270 and #305, original ownership and physical
+source conventions retained.
+
+The [joint source packet](n1/research/joint60_20261210/README.md)
+proves a common connected conditional first-block bound for current,
+full displacement stress and every finite ordered local contact on
+each original route separately. The fine gauge, independent orbit/forest
+Haar and fine Majorana integrations are complete. Every original source
+degree, scalar term, same-support contraction and saturation coefficient
+remains. This is a conditional hierarchy on a specified intrinsic coarse
+domain; it does not perform the remaining physical coarse integration.
+
+For Wilson, the complete seed/contact coefficient bound is
+`13000*480^n*(n+1)!*h_fine^(n+2)`. The thirty-three current/stress/action
+seeds and the additional original-generator dictionary each spend
+`epsilon_P/54`, giving the actual admitted input `epsilon_P/27`.
+The new theorem uses the fixed positive compact coarse collar, independent
+of the coupling, and ordinary analytic even marks. The historical
+composite theorem already covered finite marks on `delta<=A*g`; that
+old result and the full cubic defect receive no duplicate credit.
+
+For overlap, the actual full quadratic stress changes the lifted inverse
+by its exact Neumann series and the lifted Pfaffian by the complete
+half-trace logarithm. Its scalar gauge and Haar stress stay in the
+original compact gas. The physical stress source radius is explicitly
+`g^2*epsilon`, so the inverse coupling cost has not disappeared.
+The nonlinear-contact extension applies the complete coefficient Gram
+and fine Majorana forest before compact integration. It includes an
+explicit mixed current/stress/cubic-contact bound and repeated even
+contacts. Converting fine-site support to coarse cells retains the
+factor81; the sufficient added-input bound is
+`epsilon<=epsilon_0/(648*A_f)`. The final compact primitive reserve is
+`s+2*a_gas<=2*a`.
+
+The same conditional scalar normalizes every mark family. Restriction,
+conjugation, full spinor variations and fermion permutation signs commute
+with that one functional. The stress-shaped current collision and actual
+displacement stress remain distinct. Each original Ward identity keeps
+its complete residual; no arbitrary power of the smooth-collar logarithmic
+force is assigned a bound by smoothness alone.
+
+Independent replay passed 33,695 exact nonlinear-contact assertions
+including 11 pinned inputs, 6,929 overlap full-coefficient assertions,
+583 original 192-coordinate stress-transpose assertions, 18 overlap input
+blobs, and 239 Wilson assertions including 10 input blobs. Review corrected
+the mixed second log-Pfaffian factor two, occurrence-source factorial
+bookkeeping, coefficient Gram explanation and both support reserves.
+These checks validate finite algebra and constants; the uniform estimates
+are the analytic proofs.
+
+The [unchanged-criterion review](n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md)
+recommends default partial E16, weight 1 and grade 1/2, separately for both
+routes. This research submission changes no ledger or scoring criterion.
+A separate accepted scoring update would give Wilson 59.08 and overlap 56.40,
+still below 60; completed-leaf weights remain 40.48 and 36.80.
+Common continuum current normalization, the remaining coarse law,
+collision counterterms, stress matching and removal of full regulator
+residuals remain open.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating the separately
+authored and reviewed results under Li Botao's GitHub submission authorization.
