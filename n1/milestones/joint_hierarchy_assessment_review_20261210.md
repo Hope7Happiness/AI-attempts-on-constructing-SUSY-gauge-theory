@@ -195,3 +195,51 @@ The result remains the original conditional first-block current/stress/contact
 hierarchy. Physical coarse integration, its complement, critical tuning, common
 continuum normalization, collision counterterms, stress matching and uniform
 removal of the Ward residuals remain outside the proved scope.
+
+## 8. Final integration addendum — 10 December 2026
+
+The pending text above records the initial review snapshot and is preserved.
+The required immutable assessment pin now exists:
+
+| Item | Independently verified value |
+|---|---|
+| Assessment commit | 4a10d3433dcd2b13e8fe8412e747e3589eeab117 |
+| Assessment tree | 2e7672465e41d530de78f1b4cd49177b7b9ab3d9 |
+| Assessment pull request | #427 |
+| Canonical assessment Git blob | 7033c05a9ddebca74889851267b1afc4b2bd7837 |
+| Copied coordination assessment Git blob | 7033c05a9ddebca74889851267b1afc4b2bd7837 |
+| Final coordination project Git blob | a817a9324b51d3faa7465bf693a9e2115e55ab95 |
+| Final generated coordination hub Git blob | 4e3395c8476b07311e229c926e2569ba10726a12 |
+
+I independently fetched the canonical assessment at that exact GitHub commit
+and verified its blob against both local copies. The project points to the
+real assessment commit, source branch and PR #427, with assessed main
+91ce5b780960cf12eb938346c4f20e0c25dcf2e2 and research proof commit
+da528642b862ce2608d36c123a77755203a65404. No placeholder pin remains.
+The recorded PR #426 title matches the observed published title:
+"Joint current, stress and contact bounds for both original compact blocks".
+
+After the history fixtures were restored and the final project was rendered,
+I independently replayed all eight required workflow commands:
+
+| Command | Observed result |
+|---|---|
+| python3 -I -B coordination/manage.py check | Passed; 43 tasks, 43 PR snapshots, pinned assessment intact |
+| python3 -I -B coordination/test_manage.py | 18 tests passed |
+| python3 -I -B n1/milestones/manage.py check | Passed; 75 milestones, 86 atomic gates, 100 points, exact reviewed scores |
+| python3 -I -B n1/milestones/test_current_supplier_scoring.py | 14 tests passed |
+| python3 -I -B n1/milestones/test_overlap_route_scoring.py | 32 tests passed |
+| python3 -I -B n1/milestones/test_graded_scoring.py | 14 tests passed |
+| python3 -I -B coordination/test_fractional_assessment.py | 8 tests passed |
+| python3 -I -B coordination/test_priority_fractional_integration.py | 4 tests passed |
+
+Thus all ninety regression tests and both generator/provenance checks pass on
+the final local integration. The reviewed ledger, canonical assessment and
+modified regression-test blobs remain exactly those recorded above.
+
+**Final implementation disposition: accepted for publication.** The canonical
+scores are 59.08 and 56.40, completed weights remain 40.48 and 36.80, and the
+main-only scores remain 17.60 and 40.90 under the documented availability rule.
+This addendum records local independent verification and the real immutable
+pin; it does not claim a remote workflow result or a PR #427 merge that had
+not yet been observed at review time.
