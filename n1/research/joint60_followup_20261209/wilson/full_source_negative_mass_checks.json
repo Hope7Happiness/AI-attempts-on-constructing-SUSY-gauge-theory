@@ -1,0 +1,110 @@
+{
+  "exact_assertions": 31088,
+  "fixtures": [
+    {
+      "all_coefficients_sha256": "c099ead26b04219d884c75a3fca4aff8213692302658e749bf4ccba7e21df79e",
+      "all_source_subsets": 4096,
+      "complete_dimension": 12,
+      "empty_coefficient": "104163330918578908954129/20820969000000000000",
+      "label": "noncommuting_full_wilson_negative_tube",
+      "mass": "-1/12",
+      "nonzero_coefficients": 1132,
+      "row_checks": [
+        {
+          "coefficient": "494612314292448859883/8369686806000000000 - 470439979080799282337*I/35309616212812500000",
+          "degree": 2,
+          "whole_row_budget": "28425/48841"
+        },
+        {
+          "coefficient": "2045375074306710743569/954772022394450000000 - 2202682511158361275393*I/1909544044788900000000",
+          "degree": 4,
+          "whole_row_budget": "4462/3757"
+        }
+      ],
+      "saturated_coefficient": "-1"
+    },
+    {
+      "all_coefficients_sha256": "df0eb2dcb9c074e4a11d76aeef8ed7344bf6b311fda23ff152d984ec6c9340cb",
+      "all_source_subsets": 4096,
+      "complete_dimension": 12,
+      "empty_coefficient": "0",
+      "label": "full_thermal_zero_mode_and_saturation",
+      "mass": "0",
+      "nonzero_coefficients": 4,
+      "row_checks": [
+        {
+          "coefficient": "0",
+          "degree": 2,
+          "whole_row_budget": "28425/48841"
+        },
+        {
+          "coefficient": "0",
+          "degree": 4,
+          "whole_row_budget": "4462/3757"
+        }
+      ],
+      "saturated_coefficient": "-1"
+    }
+  ],
+  "inherited_fixture_assertions": 4196,
+  "passed": true,
+  "scope": "Exact complete cofactors, independent determinants, original left-source signs and row exterior norms; no Haar simulation or continuum extrapolation.",
+  "second_volume_supplier": {
+    "coefficient": "2395348659982444135172099199874005413/1197000532680376320000000000000000 - 1384160124864501226617723011693801*I/319711680737280000000000000000",
+    "complete_dimension": 24,
+    "mass": "-1/24",
+    "volume": 2,
+    "whole_row_budget": "455/361"
+  },
+  "source_checks": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+      "sha256": "958a9d6bbbdf4f00b02f2a5e7c512f63713936a7f392686e3cdaf4d5da4eae81"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/static_charge_partition_bound.md",
+      "sha256": "f1f83c91dfa3b20380375ef77f8536ad63e946888c6edb309f6204bb487527d4"
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+      "sha256": "a2ff3bd20edba3eef833a757e15fff2503cd1b558d0c44e049c74ac52fd68bdb"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md",
+      "sha256": "6ada85d5934b0be3e857c067b3c6bb1eecf1b2a296849f6a1b878e9571dffc1e"
+    },
+    {
+      "path": "n1/research/stage35_20261124/sources/full_block_source_probe.md",
+      "sha256": "854d4dfb10dddf0eeb27b31caf4a5b61ec6ec7f52ae2253e0928a68cbea9cc65"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md",
+      "sha256": "ef9d80931455733696bf8f14cab7db750d43c2519dbeea81c9ca102e26c21452"
+    },
+    {
+      "path": "n1/research/joint60_followup_20261209/wilson/local_mass_history_bound.md",
+      "sha256": "d8669d845bdf53e6647253252d9accd57028876b20cea7de4d1923e0a7a64778"
+    },
+    {
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py",
+      "sha256": "757a63b27d8b7453c9abfa4690e6175c3858b826167e25398be669acc7a9f1e5"
+    }
+  ],
+  "sympy_version": "1.14.0"
+}
