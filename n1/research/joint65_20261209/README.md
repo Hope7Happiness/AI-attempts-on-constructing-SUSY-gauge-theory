@@ -122,3 +122,29 @@ hierarchy and a genuine critical trajectory, and the overlap physical-row
 low-quartet cofactors in original vacuum units, including charged sectors.
 Neither equation contacts nor an averaged spectral estimate constructs
 the four physical supercharges on a common dense domain.
+
+## Tested extensions and retained obstructions
+
+The [Wilson charge obstruction](wilson/equation_contact_charge_obstruction_dec09.md)
+proves that every odd word in the controlled equation-contact family has
+exactly zero reflected norm at fixed positive-time support. Such words
+therefore act as zero on the existing dense gauge-history domain in any
+compatible positive extension. The required ordinary current instead has
+only the displayed insufficient estimate with factor
+`5184/(m_n g_N^2 a_n^3)` at positive bare mass. A divergent upper bound is
+not evidence that the actual correlator diverges. The
+[independent review](reviews/equation_contact_charge_obstruction_independent_review.md)
+checks the reflection signs, contact kernel, null-vector argument and
+physical normalization. This earns no F01 credit.
+
+The [overlap Haar control](overlap/haar_cofactor_nonimplication_dec09.md)
+extends the existing exact algebraic example to a nonconstant positive
+analytic family on SU(2) with its full Haar integration. Its two-pair
+vacuum-normalized cofactor lies between `1+N^4` and `1+9N^4`, while its
+displayed logarithmic, squared spectral and pressure densities tend to
+zero. There is no exact kernel anywhere in the example. The
+[independent review](reviews/haar_cofactor_nonimplication_independent_review.md)
+checks these inequalities and the scope. This is a logical test of the
+proposed inference, not a counterexample for the native lattice regulator.
+The actual low-mode opening and complementary-domain estimates remain
+necessary; no extra overlap credit is inferred.
