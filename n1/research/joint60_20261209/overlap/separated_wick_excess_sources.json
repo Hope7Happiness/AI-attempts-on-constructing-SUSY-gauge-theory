@@ -1,0 +1,68 @@
+{
+  "input_main": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+  "issue": 305,
+  "route": "adjoint_overlap",
+  "milestone": "D05",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_construction",
+  "claim": "Complete exact Gaussian comparator and finite separated original-measure Wick excess; continuum margin remains open",
+  "sources": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "local_git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "local_exact": true,
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+      "local_git_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+      "local_exact": true,
+      "sha256": "bc9fd3154dc2337500290b2988c7ed81bdd05d5cfc8a218d6685a36b4ad43ec1"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/reflected_chiral_powers.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "d2bf399dc4abe6e977c17d17dd8ed9c8ea378ed1",
+      "local_git_blob": "d2bf399dc4abe6e977c17d17dd8ed9c8ea378ed1",
+      "local_exact": true,
+      "sha256": "ef3323fd053089f598916103bf2ce28c0887ca4920bb9b9775830f6e28eac135"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/chiral_bilinear_separation_law.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "8293366e08570ef85a84c8eb35f9a8f85281594c",
+      "local_git_blob": "8293366e08570ef85a84c8eb35f9a8f85281594c",
+      "local_exact": true,
+      "sha256": "5a289b097a903b395737fb589fbdb269b5972b16143f0a41578d582174fb2a19"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/thermal_charge_one.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "0fe92b78b7991192b601a93c7a769c1a06405871",
+      "local_git_blob": "0fe92b78b7991192b601a93c7a769c1a06405871",
+      "local_exact": true,
+      "sha256": "0e0a086be0879b8941e926f683b334ceca4c43017556befdf4cdc6b70bf5cefb"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/smooth_thermal_singular_values.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "154a1450f519a8c53060da8484afc4ce9901749d",
+      "local_exact": true,
+      "local_git_blob": "154a1450f519a8c53060da8484afc4ce9901749d",
+      "sha256": "33dcbb56dd13d8d82e1ff13a009bbb250639936084a9d651b046f3b4ddf9330e"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+      "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "local_git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "local_exact": true,
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    }
+  ],
+  "verification_command": "python -I -B n1/research/joint60_20261209/overlap/check_separated_wick_excess.py"
+}
