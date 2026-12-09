@@ -7444,7 +7444,7 @@ Closure evidence:
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
 | Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
@@ -7470,9 +7470,36 @@ Closure evidence:
 
 Remaining condition: The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
 
-**Wilson–Majorana assessment.** The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
+**Wilson–Majorana assessment.** The complete original Wilson defect B/(g_N a_n^(9/2)) has a full Haar/Berezin bound on fixed contact-prescribed words with k=l+3 equation and ordinary insertions: 864(l+3)! g_N (2R+2)^(4(l+h+1)) ||Phi||_infinity times the gauge-cylinder suprema, where g_N=1/sqrt(log(36*3^(2n))). Every linear term vanishes undivided; the original point-split cubic, all collisions, physical weights and gauge-dependent contact variations remain. Greater equation surplus gives exact zero. The current itself has zero reading in this family. This is a restricted physical defect supplier; unrestricted ordinary sources, critical tuning, operator mixing and nonzero separated current propagation remain open.
 
-Remaining condition: The existing collar factor is small relative to an uncontrolled spectral majorant. Smooth/static background agreement does not control the dynamical integral.
+Hypothesis checks:
+
+- Use the full original SU(2) adjoint Wilson–Majorana field, negative exponent, unitary charge form, thermal seam, unsquared oriented Pfaffian and every saturation sector.
+- Use a_n=1/(36*3^n), L_n=3^n, N_n=36*3^(2n), beta_N=4 log N_n and 0<=m_n<=1/2592. The original nonnegative-mass marginal is a probability with positive partition function; this is not a fixed-physical-coupling or critical-mass construction.
+- The complete equation-contact exponential is the prescription already fixed on Dec7. Its undivided identity includes the combined list of cubic and ordinary slots and coefficientwise D_W+epsilon continuation through singular fields.
+- For k=l+3 the five linear defect terms vanish. Moving all three cubic slots past the k equations gives physical sign (-1)^(3k+k(k-1)/2), with every determinant pairing retained.
+- The raw bound432 g_N^2 per output includes both differentiated hopping orientations and the backward transport. Full output contraction costs864 g_N^2. Arbitrary full fiber and tensor norms remain.
+- The original physical factors combine exactly as a_n^(-1/2)/g_N times a_n^(3k/2) a_n^(5l/2) a_n^(4h) g_N^2 = g_N a_n^(4(l+h+1)); all l+h+1 independent site sums and original neighbor offsets remain.
+- Vary the full contact exponential, equation rows and gauge transports. The term -xi^T(Q D_W)C^(-1)xi/2 remains in the same Ward identity.
+- The three ce301 input blobs and six research evidence blobs are independently verified for new E07 only. The fresh main-current record does not reassess historical availability or prior E08 inputs.
+
+Outside this credit: No E07 completion, unrestricted renormalized current/source hierarchy, nonzero separated current or interaction witness, continuum reconstruction or operator-mixing theorem.; No negative tuned-mass positivity, actual critical trajectory, fixed physical coupling calibration or physical supercharge/domain/algebra theorem.; The complete cubic Gram and finite784-assertion replay earn no separate credit.
+
+Closure evidence:
+
+- [n1/research/joint65_20261209/wilson/equation_surplus_defect_dec09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/wilson/equation_surplus_defect_dec09.md), sections Sections 1–5 and 7; equations (7), (10), (11) (assessed main; proof note) — Full original physical defect vanishing on fixed equation-surplus sources, including every cubic term, collision, physical source weight and contact variation; restricted source scope only.
+- [n1/research/joint65_20261209/wilson/check_equation_surplus_defect_dec09.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/wilson/check_equation_surplus_defect_dec09.py), sections Complete exact finite checker (assessed main; finite certificate) — Finite source-sign, singular, thermal Wilson, complete cubic and scaling checks; no numerical interacting gauge integration.
+- [n1/research/joint65_20261209/wilson/equation_surplus_checks_dec09.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/wilson/equation_surplus_checks_dec09.json), sections Full source-audited 784-assertion receipt (assessed main; finite certificate) — Actual 784 exact assertions, including all three immutable source blobs.
+- [n1/research/joint65_20261209/wilson/equation_surplus_sources_dec09.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/wilson/equation_surplus_sources_dec09.json), sections Three immutable original analytic inputs (assessed main; finite certificate) — Original current, fixed global equation-contact prescription and literal differentiated-cubic coefficient budget.
+- [n1/research/joint65_20261209/reviews/wilson_equation_surplus_independent_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/reviews/wilson_equation_surplus_independent_review.md), sections Independent analytic proof and all four unchanged E07 clauses (assessed main; scope review) — Default partial E07 only; no unrestricted current hierarchy, critical calibration, negative-mass or separated interaction claim.
+- [n1/research/joint65_20261209/reviews/root_analytic_cross_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/60d01d709541d23bd791f2e1c1f8776b1f5ba5e6/n1/research/joint65_20261209/reviews/root_analytic_cross_review.md), sections Separate root review of the full cubic Gram and analytic cross-checks (assessed main; scope review) — Independently reviewed exact pointwise 30 times spinor identity; auxiliary contact earns no separate credit.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Equations (15), (19)–(22), independently verified at actual ce301 input (assessed main; proof note) — Fresh main-input audit for E07 only. The old open-PR8 record and every prior route payload and availability label remain unchanged.
+- [n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0ae1ee7f77a6c5c5fa0fa2c26223755685f58e26/n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md), sections Sections 2–4; equations (2)–(7) (assessed main; proof note) — Existing main input, matching its ce301 blob: positive original marginal, complete contact prescription, singular polynomial continuation and physical row powers.
+- [n1/research/joint60_20261209/wilson/full_defect_compact_block.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5b45584dced465f89efc72c79c40ca7d910d86f2/n1/research/joint60_20261209/wilson/full_defect_compact_block.md), sections Section 2: literal complete cubic coefficient budget only (assessed main; proof note) — Existing main input, matching its ce301 blob. Use 432 g_N^2 per output from the two complete differentiated hopping orientations; no conditional compact-block physical uniformity is imported.
+
+Remaining condition: Control the complete physically normalized defect for unrestricted ordinary-gluino and current sources, including one-surplus-equation sectors with remaining fermion minors, on the calibrated common trajectory with consistent operator mixing and physical current/contact normalization.
+
+Next route action: Estimate the full one-surplus coefficient after the same fixed contact prescription, retaining the remaining ordinary fermion slots, original gauge coefficients, singular saturation and all physical weights, then extend to the unrestricted hierarchy.
 
 **Adjoint overlap assessment.** For 4h+1 ordinary same-Weyl rows and a separated opposite-Weyl supersymmetry ghost, each admissibility-collar force vanishes before Haar integration and the full signed breaking vanishes after integration in every fine index sector. For 4h+3 rows the matching-Weyl ghost component has zero integrated breaking even without separation.
 

@@ -7,16 +7,16 @@
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 57.58,
+    "wilson_majorana": 58.58,
     "adjoint_overlap": 55.9
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 16.1,
+    "wilson_majorana": 17.1,
     "adjoint_overlap": 40.9
   },
-  "headline_score": 57.58,
+  "headline_score": 58.58,
   "main_only_headline_score": 40.9,
   "cross_route_coverage": 61.4,
   "main_only_cross_route_coverage": 51.9,
@@ -81,7 +81,7 @@
       "scores": {
         "native_original": 10.5,
         "native_corners": 11,
-        "wilson_majorana": 10.5,
+        "wilson_majorana": 11.5,
         "adjoint_overlap": 11.5
       },
       "atomic_gate_count": 16
@@ -116,8 +116,8 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 36,
-      "open": 18,
-      "partial": 21
+      "open": 17,
+      "partial": 22
     },
     "adjoint_overlap": {
       "blocked": 0,
@@ -145,8 +145,8 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 44,
-      "open": 20,
-      "partial": 22
+      "open": 19,
+      "partial": 23
     },
     "adjoint_overlap": {
       "blocked": 0,
@@ -165,7 +165,7 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 2879,
+      "numerator": 2929,
       "denominator": 50
     },
     "adjoint_overlap": {
@@ -183,7 +183,7 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 161,
+      "numerator": 171,
       "denominator": 10
     },
     "adjoint_overlap": {
@@ -192,7 +192,7 @@
     }
   },
   "headline_score_rational": {
-    "numerator": 2879,
+    "numerator": 2929,
     "denominator": 50
   },
   "route_credit_breakdown": {
@@ -206,7 +206,7 @@
     },
     "wilson_majorana": {
       "completed_weight": 40.48,
-      "graded_incomplete_credit": 17.1
+      "graded_incomplete_credit": 18.1
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
@@ -231,9 +231,9 @@
     "wilson_majorana": {
       "1": 44,
       "3/4": 0,
-      "1/2": 22,
+      "1/2": 23,
       "1/4": 0,
-      "0": 20
+      "0": 19
     },
     "adjoint_overlap": {
       "1": 43,
@@ -2084,6 +2084,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md"
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E07",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "60d01d709541d23bd791f2e1c1f8776b1f5ba5e6:n1/research/joint65_20261209/reviews/wilson_equation_surplus_independent_review.md"
     },
     {
       "route": "adjoint_overlap",
