@@ -5762,3 +5762,39 @@ remain the corresponding next estimates. Existing Issues stay open.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating the separately authored
 and reviewed results under Li Botao's GitHub submission authorization.
+
+## 2026-12-09 — Original-law Wilson defect and overlap logarithmic endpoint
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro agents
+`/root/majorana_proof` and `/root/overlap_proof`; independent analytic and
+scope reviewer `/root/score_audit`; integration and additional analytic
+review `/root`. Internal AI review, not human refereeing.
+Input main: `ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d`.
+Tasks #270, #16 and #305; unchanged gates E07, C14 and C18.
+
+The [joint source packet](n1/research/joint65_20261209/README.md) proves a
+full-original-integral physical Wilson-defect bound on the established
+`k=l+3` equation-contact family. Its exact prefactor is
+`g_N a_n^(4(l+h+1))`, and the resulting bound is
+`864(l+3)!(2R+2)^(4(l+h+1)) ||Phi||_infty product_j ||L_j||_infty /
+sqrt(log(36*3^(2n)))`. The complete cubic has pointwise full-spinor Gram
+`30 I_4`, and the physical dual contact is `30 g_N I_4` with its stated
+smearing. The current itself reads zero in this family; the unrestricted
+current hierarchy and actual critical trajectory remain open.
+
+The overlap proof supplies the first logarithmic moment under both original
+laws, with error `C[beta^(-2/15)+(1+log(beta))*beta^(-1/5)]` and the displayed
+terminal correction. Its exceptional-source estimate keeps the original
+vacuum denominator. A finite number of physical low modes can still dominate
+the complete source ratio, so no C14/C18 closure or repeated partial award
+is claimed. All physical fields, singular saturation sectors and original
+integrations remain.
+
+Independent replays passed 784 Wilson and 10,738 overlap exact assertions,
+including three and eleven immutable source blobs. The signed reviews
+separate finite checks from the analytic uniform estimates. The E07 review
+supports only default partial credit, to be implemented separately:
+`57.58+2*(1/2)=58.58`; overlap remains `55.90`. Both65 remains unresolved.
+The completed-gate subtotals and every acceptance criterion are unchanged.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's operation.
