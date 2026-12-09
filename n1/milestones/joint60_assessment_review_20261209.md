@@ -132,3 +132,59 @@ After publishing the canonical assessment bytes at a real immutable commit, the 
 
 Signed: ChatGPT GPT-6 Astra Pro, `/root/wilson_construction`.
 
+## Signed addendum: coordinator consistency
+
+Date: 9 December 2026, Asia/Shanghai. Reviewer: ChatGPT GPT-6 Astra Pro,
+`/root/wilson_construction`. Human operator: Li Botao.
+
+The canonical assessment is now published at immutable commit
+`f9dd141a285a9d86c535784ac2551c72dddfc0cb` in assessment pull request 421.
+I independently fetched `n1/milestones/assessment.json` at that commit;
+the returned Git blob is
+`ea9ab4a4b4500e2d29790595fbd2a62a9bc5f1e3`. The local canonical assessment
+and copied `coordination/assessment.json` are byte-identical and have
+that same blob. The source commit is a real preceding checkpoint, with
+scientific assessed-main/proof commit
+`5b45584dced465f89efc72c79c40ca7d910d86f2` kept separate.
+
+I compared the refreshed project registry with the saved baseline.
+Only `observed_main`, `milestone_source`, `pull_requests`, and
+`assessment_refresh` change. All 36 prior pull-request snapshots remain
+exactly equal and in their original order; only snapshots 420 and 421
+are appended. The entire previous assessment-refresh dictionary,
+milestone-source dictionary, observed-main pin and snapshot date are
+retained in the new refresh history. The declared credit from the copy
+is exactly `0/1`. The route catalogue, completion target and research
+priority remain unchanged.
+
+The task registry still contains 43 tasks and matches its baseline Git
+blob `a04111f0fa7c370273c665f0829bba40b9d30365`. The reviewed ledger and
+graded-test blobs remain respectively
+`68351211dc6efc5415eaeb2b82f99e88debcb1ed` and
+`d916e1a6bfedf4780ddd3a67422494ac6650d0f9`; this addendum changes neither.
+The current project blob is
+`4d13a1983ace55bd1c5d0d9b45e819a1e08a62b0` and the generated
+`COORDINATION.md` blob is
+`cf208c2a2b718b1ef2dd792cc300c9547a077616`.
+
+I inspected the generated hub's source links, score table and the two
+new partial-review rows. They show Wilson 57.58 and overlap 55.90,
+main-only scores 16.10 and 40.90, the actual immutable assessment pin,
+and the separate research pin. No credit is assigned by the copy.
+
+I independently reran:
+
+```sh
+python3 -I -B coordination/manage.py check
+python3 -I -B n1/milestones/test_graded_scoring.py
+```
+
+The coordination check passed with **43 tasks and 38 pull-request
+snapshots**, confirming the pinned assessment and generated hub. All
+**14 graded-scoring tests passed**, including the unchanged test 13.
+This resolves the staged coordination-copy mismatch recorded above.
+The complete hosted 90-test suite remains pending and is not claimed
+as executed or passed by this addendum.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root/wilson_construction`.
+
