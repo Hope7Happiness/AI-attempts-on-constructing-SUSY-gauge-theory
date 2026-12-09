@@ -5656,3 +5656,60 @@ overlap would become `53.90 + 1 = 54.90`, while Wilson stays `56.58`.
 Against the user-request baselines `51.58` and `53.40`, the gains would be
 `5.00` and `1.50`; overlap would remain `3.50` short. This discussion and
 the research publication themselves award zero points.
+
+
+## 2026-12-09 — complete Wilson defect and separated overlap Wick comparator
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro
+`/root/wilson_construction` and `/root/overlap_construction`.
+Independent internal AI reviewer: ChatGPT GPT-6 Astra Pro `/root/score_audit`;
+additional Wilson cross-review: `/root/overlap_construction`.
+Integration: ChatGPT GPT-6 Astra Pro `/root`.
+Task Issues: #16 (Wilson E08) and #305 (adjoint-overlap D05).
+Input main: `1617836c3360bdd26a4ec40f516f9c2bcb6b3332`.
+
+The [joint research packet](n1/research/joint60_20261209/README.md) proves two
+new bounded suppliers on the original complete theories. It changes no
+assessment or acceptance clause.
+
+For Wilson, the full initial-block Ward defect, including the point-split
+cubic, all four output spinors, all 81 offsets and every source coefficient,
+is admitted to the complete compact theorem by an odd external mark. After
+fine gauge, Haar and Majorana integration its insertion bound has coefficient
+`182250000 sigma C_guard / epsilon_P` and its full-to-GOOD bound has coefficient
+`162000000 sigma C_guard / epsilon_P`, with the explicitly stated analytic,
+fermion-radius and rough-field factors. The original scalar normalization,
+all generated degrees and complete rough complement remain. The estimate
+holds on the strict coarse domain of the initial massless block; physical
+coarse integration, physical normalization and iteration are still required.
+
+For overlap, the complete undivided same-Weyl two-source identity holds on
+both invertible and singular fields. It fixes the bilinear contact to three.
+For disjoint fixed physical profiles the complete three-pairing Gaussian
+calculation is exactly `9 - 3*3 - 3*3 + 9 = 0`, whereas the original full
+source coefficient is strictly positive. Vacuum-zero saturated sectors are
+retained. The positive finite chiral coefficient was an existing input;
+the matched-data Gaussian discriminator is new. A physically normalized,
+cutoff-uniform lower margin on the common continuum trajectory remains open.
+
+Both authors and the distinct reviewer ran:
+
+```sh
+python3 -I -B n1/research/joint60_20261209/wilson/check_full_defect_compact_block.py
+python3 -I -B n1/research/joint60_20261209/overlap/check_separated_wick_excess.py
+```
+
+Results: 485 Wilson and 1952 overlap exact assertions passed. The independent
+review also verifies all fifteen imported source Git blobs and SHA-256 values
+against the input main tree. These checks certify their finite algebra;
+the analytic scope and remaining physical hypotheses are stated in the
+separately signed full-criterion reviews.
+
+The reviews support only default partial E08 for Wilson and default partial
+D05 for overlap, to be considered in a separate pinned scoring contribution.
+Neither gate is complete and the requested score of 60 on both routes remains
+unmet. Fixed-size bare-loop calibration, common-profile reflection positivity
+and additional bare source identities do not resolve the missing physical
+estimates; those failed shortcuts remain described in the packet.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
