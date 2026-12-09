@@ -7,17 +7,17 @@
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 56.58,
-    "adjoint_overlap": 54.9
+    "wilson_majorana": 57.58,
+    "adjoint_overlap": 55.9
   },
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
     "wilson_majorana": 16.1,
-    "adjoint_overlap": 39.9
+    "adjoint_overlap": 40.9
   },
-  "headline_score": 56.58,
-  "main_only_headline_score": 39.9,
+  "headline_score": 57.58,
+  "main_only_headline_score": 40.9,
   "cross_route_coverage": 61.4,
   "main_only_cross_route_coverage": 51.9,
   "categories": [
@@ -69,7 +69,7 @@
         "native_original": 3.5,
         "native_corners": 1.5,
         "wilson_majorana": 9,
-        "adjoint_overlap": 6.5
+        "adjoint_overlap": 7.5
       },
       "atomic_gate_count": 12
     },
@@ -81,7 +81,7 @@
       "scores": {
         "native_original": 10.5,
         "native_corners": 11,
-        "wilson_majorana": 9.5,
+        "wilson_majorana": 10.5,
         "adjoint_overlap": 11.5
       },
       "atomic_gate_count": 16
@@ -116,14 +116,14 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 36,
-      "open": 19,
-      "partial": 20
+      "open": 18,
+      "partial": 21
     },
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 32,
-      "open": 18,
-      "partial": 25
+      "open": 17,
+      "partial": 26
     }
   },
   "scope": "Graded proof-obligation accounting under this map: each atomic route record earns its weight times its grade. No probability, duration, or fraction of known proof length is inferred.",
@@ -145,14 +145,14 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 44,
-      "open": 21,
-      "partial": 21
+      "open": 20,
+      "partial": 22
     },
     "adjoint_overlap": {
       "blocked": 0,
       "complete": 43,
-      "open": 18,
-      "partial": 25
+      "open": 17,
+      "partial": 26
     }
   },
   "route_scores_rational": {
@@ -165,11 +165,11 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 2829,
+      "numerator": 2879,
       "denominator": 50
     },
     "adjoint_overlap": {
-      "numerator": 549,
+      "numerator": 559,
       "denominator": 10
     }
   },
@@ -187,12 +187,12 @@
       "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 399,
+      "numerator": 409,
       "denominator": 10
     }
   },
   "headline_score_rational": {
-    "numerator": 2829,
+    "numerator": 2879,
     "denominator": 50
   },
   "route_credit_breakdown": {
@@ -206,11 +206,11 @@
     },
     "wilson_majorana": {
       "completed_weight": 40.48,
-      "graded_incomplete_credit": 16.1
+      "graded_incomplete_credit": 17.1
     },
     "adjoint_overlap": {
       "completed_weight": 36.8,
-      "graded_incomplete_credit": 18.1
+      "graded_incomplete_credit": 19.1
     }
   },
   "grade_counts": {
@@ -231,16 +231,16 @@
     "wilson_majorana": {
       "1": 44,
       "3/4": 0,
-      "1/2": 21,
+      "1/2": 22,
       "1/4": 0,
-      "0": 21
+      "0": 20
     },
     "adjoint_overlap": {
       "1": 43,
       "3/4": 0,
-      "1/2": 25,
+      "1/2": 26,
       "1/4": 0,
-      "0": 18
+      "0": 17
     }
   },
   "explicit_grade_count": 0,
@@ -1979,6 +1979,18 @@
     },
     {
       "route": "adjoint_overlap",
+      "atom": "D05",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": true,
+      "scope_review": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/overlap_d05_review.md"
+    },
+    {
+      "route": "adjoint_overlap",
       "atom": "D06",
       "weight": 1,
       "previous_status": "open",
@@ -2084,6 +2096,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "5f17e3dc2178d484df3300248314b1abc383ce5e:n1/research/overlap_adjoint_20261205/chiral_two_point_and_breaking_scope_review.md"
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "E08",
+      "weight": 2,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": false,
+      "scope_review": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/wilson_e08_review.md"
     },
     {
       "route": "adjoint_overlap",
