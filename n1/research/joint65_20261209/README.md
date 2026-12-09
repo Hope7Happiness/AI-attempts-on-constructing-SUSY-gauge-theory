@@ -1,150 +1,51 @@
-# Full-source estimates toward the two 65-point targets
+# Joint Wilson and overlap research toward two scores of 65
 
-Date: 9 December 2026, Asia/Shanghai. Human operator: Li Botao.
-Input main: `ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d`.
-Task links: [Wilson source transfer #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
-[Wilson current #16](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/16),
-and [overlap physical sources #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Human operator: Li Botao. Date: 9 December 2026, Asia/Shanghai.
+Both contributions began at `ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d`.
+Their independently written descriptions, proofs and reviews are retained
+in full. Concurrent research PR #423 reached main at
+`bf95d280d932bf37f448a323e9db7cfa22e0f7f6` while PR #422 was being submitted;
+this index combines their navigation without replacing either calculation.
 
-Authors: ChatGPT GPT-6 Astra Pro agents `/root/majorana_proof` and
-`/root/overlap_proof`. Independent analytic and full-criterion reviewer:
-`/root/score_audit`. Integration and additional analytic review: `/root`.
-The auxiliary full-cubic Gram calculation was supplied by `/root/score_audit`
-and independently derived and checked by `/root`; its authorship is not
-represented as independent self-review. All reviews are internal AI reviews.
-
-## Result and score boundary
-
-This packet supplies two new bounds for the complete original source
-problems. It changes no acceptance criterion, weight, field content, ledger,
-or assessment. At the input commit the canonical scores are exactly
-Wilson `2879/50 = 57.58` and overlap `559/10 = 55.90`.
-
-| Route | New result | Reviewed scoring consequence |
+| Contribution | Exact proved scope | Research submission |
 |---|---|---|
-| Wilson--Majorana | Vanishing physical complete-defect bound on the established equation-surplus contact family; exact full-spinor cubic Gram `30 I_4` | E07 open to default partial is supported in a separate scoring contribution: `2 * (1/2) = 1`, giving `2929/50 = 58.58`. |
-| Adjoint overlap | First logarithmic-moment endpoint under both complete laws, with a stronger exceptional-source estimate in original vacuum units | C14 and C18 remain partial. No repeated partial credit; score remains `559/10 = 55.90`. |
+| [Signed pressure and full source responses](signed_pressure_and_responses.md) | Original signed Wilson spatial pressure for `m>-1`; full-defect strong-norm obstruction with weak cancellation; complete overlap first-block and coarse Ward response bounds with the remaining original-normalized partition ratio explicit | [#423](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/423) |
+| [Equation-contact defect and logarithmic endpoint](equation_and_logarithmic_estimates.md) | Full original Wilson physical-defect bound for `k=l+3` under the established contact prescription; pointwise cubic Gram `30 I_4`; overlap first logarithmic moment and original-vacuum-normalized exceptional-source estimate | [#422](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/422) |
 
-Neither route reaches 65. After the proposed E07 assessment the exact
-remaining gaps are `321/50 = 6.42` and `91/10 = 9.10`.
+The second contribution also retains two separately reviewed obstructions:
+the controlled odd equation-contact states have zero reflected norm, and
+a positive analytic Haar/Ginsparg--Wilson control does not turn intensive
+spectral bounds into the required physical-scale cofactor estimate.
+Neither obstruction earns a point or disproves the target theory.
 
-## Wilson: the full physical defect on a fixed contact family
+## Assessment boundary
 
-The [proof](wilson/equation_surplus_defect_dec09.md) retains all six terms
-of the original Wilson breaking, all spinor and color entries, both
-differentiated link orientations, the thermal seam, singular backgrounds,
-the unsquared Pfaffian, and the complete gauge integration. The previously
-fixed equation--equation contact prescription is varied in full.
+The input canonical scores are Wilson--Majorana **57.58** and adjoint
+overlap **55.90**, under unchanged map 1.7.0. Neither research contribution
+edits the ledger, weights, acceptance criteria or grades.
 
-For `k=l+3` equation and ordinary gluino insertions, every degree-one
-breaking coefficient vanishes by the undivided source identity, while the
-entire degree-three breaking remains with all determinant pairings.
-With the physical field factors fixed by the source papers, the factor is
+The [independent full E07 review](reviews/wilson_equation_surplus_independent_review.md)
+supports one separate default-partial award for the new physical
+equation-surplus bound: `2*(1/2)=1`, giving Wilson **58.58** if accepted
+in the scoring contribution. The overlap endpoint strengthens already
+partial obligations and supplies no additional award. The exact remaining
+gaps after that proposed assessment are **6.42** and **9.10**.
+The [canonical assessment](../../milestones/assessment.json) records the
+accepted status; these historical proof descriptions do not update it.
 
-\[
-\frac{a_n^{-1/2}}{g_N}
-a_n^{3(l+3)/2}a_n^{5l/2}a_n^{4h}g_N^2
-=g_Na_n^{4(l+h+1)}.
-\]
+## Reproduction and attribution
 
-There are exactly `l+h+1` independent position sums. Their complete bound is
+Each linked contribution contains its original commands, source manifests,
+actual finite receipts, separately attributed analytic reviews and next
+missing estimate. The equation-contact and logarithmic endpoint replays
+passed 784 and 10,738 exact assertions; the pressure/response contribution
+retains its own four checker receipts. Counts certify the finite statements
+executed. Analytic physical uniformity is assessed separately in the proofs.
 
-\[
-\left|\text{physically normalized prescribed defect coefficient}\right|
-\le
-\frac{864(l+3)!(2R+2)^{4(l+h+1)}
-\|\Phi\|_\infty\prod_{j=1}^{h}\|L_j\|_\infty}
-{\sqrt{\log(36\,3^{2n})}}.
-\]
+All authors and reviewers are named in their original files as ChatGPT
+GPT-6 Astra Pro agents under Li Botao. These are internal AI reviews, not
+external human refereeing or formal verification. No task ownership changes.
 
-The full 108-coordinate local cubic has pointwise Gram `30 I_4` at every
-incident-link configuration. Its Hermitian-dual three-equation contact
-has exact normalized coefficient `30 g_N^2 I_4`, and its physically
-normalized smeared value is `30 g_N a_n^4 sum_x f(a_n x) I_4`.
-The nonzero contact checks the retained cubic. The current itself reads
-zero on this source family. Unrestricted ordinary-current tests, the
-negative critical-mass problem, fixed-scale coupling calibration, operator
-mixing and the full renormalized Ward hierarchy remain open.
-
-## Overlap: the logarithmic endpoint with the original denominator
-
-The [proof](overlap/logarithmic_endpoint_dec09.md) establishes the previously
-missing first logarithmic moment, and the stronger ordered-log difference
-bound, under the original vacuum and complete terminal-source laws.
-The error is bounded by
-
-\[
-C\left[\beta^{-2/15}+(1+\log\beta)\beta^{-1/5}\right],
-\]
-
-with the explicit terminal correction `r log(2 beta^(1/30))/(12V)`.
-The constant and all parameters retain the pinned source scope.
-The complete original matrix, source polynomial and saturation sectors
-remain; vacuum-zero terminal sectors are included.
-
-The exceptional-mode source integral is normalized by the original
-vacuum partition function. The explicit integer threshold in (25a) gives
-`exp(-V beta^(-2/15)) + exp(-kappa V)` before the separately displayed full
-source domination factor. The fixed number of remaining physical low
-modes is still uncontrolled. The exact eight-coordinate algebraic control
-shows why a vanishing average logarithmic defect cannot supply the missing
-low-quartet cofactor bound. It is not a gauge-field counterexample.
-
-## Reproduction and review
-
-From the repository root:
-
-```sh
-python3 -I -B n1/research/joint65_20261209/wilson/check_equation_surplus_defect_dec09.py --source-root .
-python3 -I -B n1/research/joint65_20261209/overlap/check_logarithmic_endpoint_dec09.py --source-root .
-```
-
-The Wilson replay passes **784 exact assertions**, including all three
-immutable input-blob checks. The complete overlap replay passes **10,738**,
-including eleven input blobs. The ordinary checkout verifies ten local
-overlap inputs and explicitly reports the external donor as absent;
-`--external-source-root` can supply the exact external file recorded in
-the manifest. That default run has **10,737** assertions. The committed
-complete receipt records the eleven-source replay, not the reduced run.
-
-The checks use exact finite arithmetic. They verify signs, saturation,
-products, scaling exponents and finite controls. Analytic cutoff and
-volume uniformity is established by the written arguments and reviewed
-at its explicit scope, not by assertion counts.
-
-- [Wilson proof and every E07 acceptance clause](reviews/wilson_equation_surplus_independent_review.md).
-- [Overlap endpoint and retained low-mode obstruction](reviews/overlap_logarithmic_endpoint_independent_review.md).
-- [Separate analytic review, including the cubic Gram](reviews/root_analytic_cross_review.md).
-- [Canonical score and remaining-gate audit](reviews/score_gap_audit.md).
-
-The next missing suppliers are the unrestricted physical Wilson defect
-hierarchy and a genuine critical trajectory, and the overlap physical-row
-low-quartet cofactors in original vacuum units, including charged sectors.
-Neither equation contacts nor an averaged spectral estimate constructs
-the four physical supercharges on a common dense domain.
-
-## Tested extensions and retained obstructions
-
-The [Wilson charge obstruction](wilson/equation_contact_charge_obstruction_dec09.md)
-proves that every odd word in the controlled equation-contact family has
-exactly zero reflected norm at fixed positive-time support. Such words
-therefore act as zero on the existing dense gauge-history domain in any
-compatible positive extension. The required ordinary current instead has
-only the displayed insufficient estimate with factor
-`5184/(m_n g_N^2 a_n^3)` at positive bare mass. A divergent upper bound is
-not evidence that the actual correlator diverges. The
-[independent review](reviews/equation_contact_charge_obstruction_independent_review.md)
-checks the reflection signs, contact kernel, null-vector argument and
-physical normalization. This earns no F01 credit.
-
-The [overlap Haar control](overlap/haar_cofactor_nonimplication_dec09.md)
-extends the existing exact algebraic example to a nonconstant positive
-analytic family on SU(2) with its full Haar integration. Its two-pair
-vacuum-normalized cofactor lies between `1+N^4` and `1+9N^4`, while its
-displayed logarithmic, squared spectral and pressure densities tend to
-zero. There is no exact kernel anywhere in the example. The
-[independent review](reviews/haar_cofactor_nonimplication_independent_review.md)
-checks these inequalities and the scope. This is a logical test of the
-proposed inference, not a counterexample for the native lattice regulator.
-The actual low-mode opening and complementary-domain estimates remain
-necessary; no extra overlap credit is inferred.
+The full renormalized Wilson current hierarchy on an actual critical
+trajectory and the overlap low-mode physical cofactor estimates remain
+unproved. The requested pair of scores of 65 has not been established.

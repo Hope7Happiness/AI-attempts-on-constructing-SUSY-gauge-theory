@@ -5714,6 +5714,55 @@ estimates; those failed shortcuts remain described in the packet.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
 
+## 2026-12-09 — signed Wilson pressure and complete overlap responses
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root`,
+`/root/wilson_proof`, and `/root/overlap_proof`. Separate analytic and exact-replay
+review: `/root/score_audit`; additional negative-pressure cross-review:
+`/root/overlap_proof`. These are attributed internal AI reviews.
+Input: `ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d`; existing Issues #16,
+#270 and #305; bounded output [joint65_20261209](n1/research/joint65_20261209/README.md).
+
+The original signed Wilson thermal pressure now satisfies
+`|p_(Nt,L)-p_Nt| <= [144/(m+1)+36 beta]/L` for every `m > -1`, `beta >= 0`,
+original even `Nt >= 2`, and every spatial `L >= 3`. The estimate is uniform
+in the temporal period and proves the fixed-parameter joint pressure limit.
+The complete bond source bound is `12/(m+1)`; at zero mass the previous 1344
+becomes 12, an exact factor 112. Spatial spin-seam comparison, perpendicular
+antiperiodic positive transfer, and deletion followed by fresh periodic
+reclosure prove the negative-mass result in the same signed physical law.
+No pointwise fine-Pfaffian positivity is assumed.
+
+The complete Wilson defect also has an explicit low-energy, small-plaquette
+family with nonvanishing canonical strong norm. Four exact cyclic primitives
+give the deterministic physical smooth-test bound
+`ell^4 a ||partial_1^4 xi||_infinity / 8`; the full force/cubic Haar identity
+retains every differentiated spectator. The actual source-weighted physical
+Ward residual remains unbounded.
+
+For adjoint overlap the complete joint fine-source and retained Gaussian
+matrix has norm at most 159 on every admitted fiber, including physical zero
+modes. The global undivided coarse Ward identity admits a smooth-test bound.
+Full retained saturation gives an explicit polynomial source-degree cost
+times the original lifted-to-physical partition ratio. The massless ratio
+and its continuum source norms remain uncontrolled.
+
+Four final isolated-Python checkers passed 1,412, 403, 393,860 and 634 exact
+assertions respectively (396,309 total). Their receipts, immutable source
+hashes, five signed reviews and integration record are in the packet. These
+finite assertions check the stated algebra and geometry; they do not certify
+the interacting continuum limit. The research index was regenerated.
+
+No milestone criterion, status or grade changes. The canonical scores remain
+Wilson 57.58 and overlap 55.90, with deficits 7.42 and 9.10 to the requested 65.
+C18 still needs the prescribed scalar cancellation and complete normalized
+source induction; E07 still needs the same-family physical signed Ward bound.
+The overlap partition ratio, physical defect and common tuned trajectory
+remain the corresponding next estimates. Existing Issues stay open.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating the separately authored
+and reviewed results under Li Botao's GitHub submission authorization.
+
 ## 2026-12-09 — Original-law Wilson defect and overlap logarithmic endpoint
 
 Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro agents

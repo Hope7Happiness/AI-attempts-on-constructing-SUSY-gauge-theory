@@ -1,0 +1,41 @@
+{
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "status": "passed",
+  "exact_assertions": 403,
+  "source_pins": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "git_blob_sha": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+      "bytes": 10004
+    },
+    {
+      "path": "n1/research/shaoyang-verified-evidence-20261126/E07/e07-stage30-neutral-two-links.md",
+      "git_blob_sha": "b4812541427fd9b13127a30d91ac6a3584e8f3ce",
+      "sha256": "7f1501788a977d054dd3952652126003c530ce9e257834d538a043abbe45ed9c",
+      "bytes": 5197
+    },
+    {
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+      "git_blob_sha": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "sha256": "906b55dc35702a1a965f04511ee3936b50fd2ae7ee07e3ff5737ac6a7c38b0b1",
+      "bytes": 18016
+    },
+    {
+      "path": "n1/research/team_20261124/e07/README.md",
+      "git_blob_sha": "29a60a774e43822d1496a150a08aeb08b7684d2f",
+      "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4",
+      "bytes": 17202
+    }
+  ],
+  "full_spinor_breaking_norm_squared": "(sin(g_N/2)/g_N)^2 * (9/2 + (1-cos(pi/N))^2/2)",
+  "current_relative_squared_ratio": "9 + (1-cos(pi/N))^2",
+  "physical_deterministic_smearing_constant": "1/8",
+  "scope": "Exact finite algebra and analytic-family identities; no Haar simulation, physical probability bound, critical tuning, or score claim."
+}
