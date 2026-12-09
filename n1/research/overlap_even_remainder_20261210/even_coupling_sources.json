@@ -1,0 +1,141 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_dec10",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "input_main": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+  "issue": 305,
+  "scope": "Uniform real even-coupling remainder of the original first conditional overlap source block, with fixed m=0 and fixed ordinary rows. No additional scoring claim. Finite checker reuses the pinned complete exterior and literal Berezin engine.",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "1d383577891aae0fb515c86c5817da9657528b94",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "cache_name": "C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "bytes": 14252,
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "1d383577891aae0fb515c86c5817da9657528b94",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "cache_name": "GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "git_blob": "076f60f1139c421823687f582f4d9afa046122e6",
+      "bytes": 8699,
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "1d383577891aae0fb515c86c5817da9657528b94",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "cache_name": "EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "git_blob": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "bytes": 16079,
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "1d383577891aae0fb515c86c5817da9657528b94",
+      "repository_path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "cache_name": "REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "bytes": 12341,
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "cache_name": "real_compact_input_stability.md",
+      "git_blob": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "bytes": 11898,
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "cache_name": "full_real_output_extraction.md",
+      "git_blob": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "bytes": 23375,
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "cache_name": "uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "bytes": 15763,
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "cache_name": "measure_and_chiral.md",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "bytes": 21321,
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "cache_name": "gauge_weight.md",
+      "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "bytes": 10494,
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/gauge_weight.md"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "ref": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository_path": "YM/CF/Lattice/Overlap.lean",
+      "cache_name": "donor_Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "bytes": 3574,
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "cache_name": "intrinsic_hard_fiber_geometry.md",
+      "git_blob": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "bytes": 11739,
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "repository_path": "n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md",
+      "cache_name": "compact_fiber_laplace.md",
+      "git_blob": "66ebc32afb5f6137d4a9de65373760f9fa11bdcd",
+      "bytes": 10341,
+      "sha256": "e6341236f5acf42143a3d0dd074be1fe14d794e40669ab3572ef7f7fbae81a7d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage30_20261124/perturbative/compact_fiber_laplace.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "da528642b862ce2608d36c123a77755203a65404",
+      "repository_path": "n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py",
+      "cache_name": "check_joint_quadratic_stress.py",
+      "git_blob": "e422a9ca7baea65c34d3ce2188d82f6fd6eb867e",
+      "bytes": 17707,
+      "sha256": "5715494005588aee180338e6eb63a5800098e6dfdb44be8d7181eba0765f70ce",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py"
+    }
+  ]
+}

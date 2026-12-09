@@ -5971,3 +5971,57 @@ matching or removal of the full Ward residuals. No E09, E11 or additional
 already-partial gate receives credit.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
+
+## 2026-12-10: volume-uniform even-coupling remainder for the original overlap block
+
+Human operator: Li Botao. Proof author: ChatGPT GPT-6 Astra Pro
+`/root/overlap_dec10`. Distinct internal AI analytic reviews and corrections:
+`/root/wilson_dec10` and `/root/gate_review_dec10`. Integration: `/root`.
+Original issue #305 and the complete original source conventions remain.
+
+The [new overlap packet](n1/research/overlap_even_remainder_20261210/README.md)
+proves a uniform real second coupling derivative of the complete reduced
+logarithm on the original first conditional block at fixed bare mass zero.
+Its exact evenness then gives a quadratic coupling remainder by the integral
+Taylor identity. The complete compact complement, all fine Majorana
+coordinates, retained variables, scalar factors and original source
+coefficients remain. The raw source definitions and intrinsic coarse domain
+are fixed while differentiating.
+
+The decisive local terms have coefficients 1/6 and 1/12 from the integral
+Taylor formulas, and 1/36 for the squared cubic term. Review found that a
+joint sixth moment did not automatically factor into two marked primitive
+bounds. The accepted proof uses one Gaussian precision share per complete
+marked term, a uniform full-degree moment constant per marked primitive,
+and a weakened tail for every rough primitive. The original tree argument
+then applies with primitive budget `13a/64<a/4`. All coarse-root incidence
+factors and the retained radius two are explicit.
+
+At the stationary endpoint, exact good/bad recombination removes the
+auxiliary good-ball powers. The residual Gaussian cancels `det T_J`
+against `det(T_J^T B_f T_J)^(-1/2)`, leaving the true stationary Hessian
+determinant. The original Wilson scalar, stationary action, Haar factors,
+physical collar, lifted Pfaffian and precision-three kernel normalization
+are all retained. Arbitrary original rows retain their complete orbit-Haar
+source average. The generated higher-retained-degree bound concerns the
+effective logarithm; a Gaussian density itself already has higher-degree
+coefficients at zero coupling.
+
+The frozen proof blob is `53376ad07a14fd4da4136cc5ba07044273839811`.
+The finite checker passed 140,176 exact rational assertions, with complete
+twelve-coordinate fine fixtures, all 256 retained/source exterior
+coefficients, coupling coefficients through degree four, and the relevant
+negative controls. All thirteen immutable source pins match. These are
+finite algebra and provenance checks; the uniform integration estimate is
+the separately reviewed analytic proof.
+
+This packet awards no additional credit. The merged assessment in PR #427
+remains Wilson--Majorana 59.08 and adjoint overlap 56.40, with exact deficits
+0.92 and 3.60 to 60. C13 already had complete credit. Actual next-input
+membership, the original remaining coarse law and physical source ratios,
+a fixed-physical-scale running trajectory, and the additional mixed
+coupling/stress deformation bounds remain unproved. The historical PR268
+supplier availability is unchanged. No ledger, scoring criterion or
+already published proof packet is modified here.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
