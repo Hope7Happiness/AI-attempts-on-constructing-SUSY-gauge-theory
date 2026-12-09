@@ -5798,3 +5798,62 @@ supports only default partial credit, to be implemented separately:
 The completed-gate subtotals and every acceptance criterion are unchanged.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's operation.
+
+## 2026-12-09 — Complete negative-tube sources and direct overlap logarithmic transport
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root`,
+`/root/wilson_construction`, `/root/overlap_construction`, and
+`/root/score_audit`. Each new proof has a distinct internal AI reviewer;
+this is not external human refereeing or formal verification.
+Input main: `fc5e916a1e54ce8b706c9bd33968612c6573233f`.
+Existing Issues #16, #270 and #305; full physical routes and ownership retained.
+
+The [complete-source continuation](n1/research/joint60_followup_20261209/README.md)
+proves pointwise nonnegativity of every coefficient of the original Wilson
+Pfaffian in independent scalar masses about zero. This gives a complete
+whole-history scalar-source bound and `Z_abs(m)/Z_m<3` throughout
+`-1/(12V)<=m<=0`. A full exterior-cofactor comparison also gives
+`||P_m||_(h^2)<=P_(|m|+h^2)`, with all original source degrees and saturation.
+
+The [physical negative-tube theorem](n1/research/joint60_followup_20261209/wilson/physical_sources_negative_tube.md)
+combines the actual inverse on the event that every fixed cube has
+`lambda_L>2|m|` with the undivided source bound on its complement. The latter
+costs exactly `B_F^k V^(k+1-p_L)` times the displayed fixed constants;
+`p_L=L^3(3L-4)>k+1` makes this harmless in volume. Every nonempty coefficient
+of the declared finite compatible bounded-row physical source algebra
+therefore tends to zero throughout `-1/(12N^4)<=m_N<=1/2592`, on the original
+logarithmic coupling and compatible refinements. All gauge histories and
+saturated coefficients remain. This closes both old negative-tube gaps
+for this algebra, while identifying an obstruction to obtaining a nonzero
+fermion limit within that window and normalization. It does not locate a
+critical trajectory or control the unbounded physical composites.
+
+The joint complex-source companion gives a zero-free original partition
+on `|m|<=1/(12V)`, `|delta beta|<=1/(192V)` with ratio modulus greater than
+`1/5`. The sharp coincident two-row constant is `(1+sqrt(2))/2`, with the
+original contact retained, and improves the signed pressure surface error
+to `[36(1+sqrt(2))/(1+m)+36 beta]/L` for the existing `m>-1` domain.
+
+For overlap, the exact free sum `sum_i sigma_i(1)^(-2)<=384V` permits a
+direct uncapped logarithmic comparison. Its leading rate improves from
+`beta^(-2/15)` to `beta^(-1/6)`. The complete terminal source tail retains
+`r!/(r+k)!` and the original denominator `Z_0`. The lower sufficient count
+threshold does not improve the displayed exponential tail at fixed count;
+that distinction and the larger terminal finite-size correction are retained.
+A fixed physical low-quartet residue and uniform `Z_T/Z_0` remain open.
+
+Independent replays passed 1,135 local-mass, 31,088 direct complete-source
+(plus 4,196 inherited fixture), 671 full-Fock bilinear, and 6,615 overlap
+exact assertions. Source manifests bind every imported proof to immutable
+Git blobs. The six separately reviewed analytic notes distinguish these
+finite checks from uniformity and continuum statements.
+
+The separate frozen-criterion audit finds no new completed or previously
+uncredited partial gate: Wilson remains `2929/50=58.58`, overlap
+`559/10=55.90`, with exact deficits `71/50` and `41/10` to 60. Ledger,
+criteria, weights, source normalization and completed-gate subtotals remain
+unchanged. The new Wilson mass-window obstruction must be addressed before
+using that window to obtain a nonzero coefficient in this source algebra.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating distinct authored and
+reviewed proofs under Li Botao's GitHub submission authorization.

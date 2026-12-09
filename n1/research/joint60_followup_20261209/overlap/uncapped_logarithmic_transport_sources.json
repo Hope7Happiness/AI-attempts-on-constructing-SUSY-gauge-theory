@@ -1,0 +1,72 @@
+{
+  "input_main": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_construction",
+  "human_operator": "Li Botao",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/free_anchor.md",
+      "git_blob": "a6630ce6ec7a0ac0f3a639699374b2165152c787",
+      "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/running_overlap_spectral_density.md",
+      "git_blob": "1ba6edf96a2c77fac662c568c6366e9a144f21bf",
+      "sha256": "48f03bd9420dce7b7a9fd3453ce647dae36429bd45923b19e77e87a929660a57"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/running_uncapped_logarithmic_spectrum.md",
+      "git_blob": "f3147a19e654c15c5fa1a265df83444fbe686ceb",
+      "sha256": "49e2a6a441fe59b4295679a177400a26ffcbac226d99df626914ae40e58cfd6f"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/mirror_join_pressure.md",
+      "git_blob": "a8cf9fdfee6289f4193824e8faca247d228f5f9f",
+      "sha256": "5282e707a80768c7b87cf18949c1b5bb7dc6733695ee08addff166a7c955722d"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/running_massless_pressure.md",
+      "git_blob": "03ac1f705f4a2923b233b0c86ef255d2188b8617",
+      "sha256": "1b08f807258e6d560f697376ed2b35bf41820f4ad53439b382bd573010c02132"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/running_terminal_rank.md",
+      "git_blob": "2fa68e1e3d602cbf6b5282ec0c2e81c41f92a1d7",
+      "sha256": "829ad8ba607775f5c4f58cd2c3fba292d3d528364776c9cb90f0efe065ee9600"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+      "git_blob": "ef6705e3d242dbf45e254e813260a56b1f1575b1",
+      "sha256": "2c5f16f6f0785e966a2e7cea92aa8c064eb5b0356a16655db034529e13bff10d"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "path": "n1/research/joint65_20261209/overlap/logarithmic_endpoint_dec09.md",
+      "git_blob": "bb7bc37f672b95f4610589f09784bbac207d3393",
+      "sha256": "fc5c7b25c4bc8d37bc4e141ae5c3b3b14a1bb9800e4b11b83bffe525713cc301"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2",
+      "external": true,
+      "read_lines": "1-65; literal overlap and gw at 52-63"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "additional_original_transfer_source_counted_in_replay": false,
+  "canonical_mode_count": 6,
+  "command": "python3 -I -B n1/research/joint60_followup_20261209/wilson/check_optimal_coincident_bilinear.py",
+  "complete_fock_dimension": 64,
+  "exact_assertions": 671,
+  "full_field_position_count": 12,
+  "input_main": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "nonzero_pairing": "A_12=3/2; M=diag(1/2,2,1,1,1,1)",
+  "normalized_sharp_constant": "(1+sqrt(2))/2",
+  "passed": true,
+  "python_version": "3.12.16",
+  "retained_spectator_mode_count": 4,
+  "scope": "Exact complete Fock source identities, sharp finite equality, nonzero pairing and pressure constants; no Haar integration, continuum claim or scoring assertion.",
+  "source_checks": [
+    {
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md"
+    },
+    {
+      "git_blob": "38fdb8c5197cf20a32b0b740fd51f0073e1c375f",
+      "path": "n1/research/joint65_20261209/wilson/spatial_pressure_constant.md"
+    },
+    {
+      "git_blob": "4d8cc0f45b3a4fcb7be24c2d75cd657393626c49",
+      "path": "n1/research/joint65_20261209/wilson/negative_mass_pressure.md"
+    }
+  ],
+  "source_files_verified": 3,
+  "sympy_version": "1.14.0",
+  "unnormalized_squared_singular_polynomial": "(x-1)^32*(x^2-6*x+1)^16"
+}

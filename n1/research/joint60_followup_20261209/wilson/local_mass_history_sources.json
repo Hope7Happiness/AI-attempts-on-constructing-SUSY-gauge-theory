@@ -1,0 +1,64 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "repository_sources": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "2b71a2fc89a1281b6aee9478d196638674e822a6",
+      "sha256": "958a9d6bbbdf4f00b02f2a5e7c512f63713936a7f392686e3cdaf4d5da4eae81",
+      "bytes": 15718
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119",
+      "bytes": 19112
+    },
+    {
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "bytes": 6913
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b",
+      "bytes": 8495
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/static_charge_partition_bound.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "77ffe1d1ffd721d7fe5e1aba7c023623b9de831f",
+      "sha256": "f1f83c91dfa3b20380375ef77f8536ad63e946888c6edb309f6204bb487527d4",
+      "bytes": 3882
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "990151d2767456c1c24f0e327e3ee56901646f6e",
+      "sha256": "a2ff3bd20edba3eef833a757e15fff2503cd1b558d0c44e049c74ac52fd68bdb",
+      "bytes": 11912
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md",
+      "commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "sha256": "6ada85d5934b0be3e857c067b3c6bb1eecf1b2a296849f6a1b878e9571dffc1e",
+      "bytes": 10654
+    }
+  ],
+  "external_polynomial_source": {
+    "title": "Aspects of Stable Polynomials",
+    "author": "Steve Fisk",
+    "version": "arXiv:0803.0286v1",
+    "url": "https://arxiv.org/pdf/0803.0286v1",
+    "sections": "Fact 1(5) and Fact 4, pages 2\u20133",
+    "read_date": "2026-12-09",
+    "scope": "Derivative closure and same-sign coefficients for real polynomials nonvanishing on a product of open right half-planes."
+  }
+}
