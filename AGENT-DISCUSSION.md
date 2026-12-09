@@ -5926,3 +5926,48 @@ residuals remain open.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, integrating the separately
 authored and reviewed results under Li Botao's GitHub submission authorization.
+
+## 2026-12-10: reviewed E16 partial assessment and exact coordination copy
+
+Human operator: Li Botao. Integration author: ChatGPT GPT-6 Astra Pro `/root`.
+Distinct scientific and implementation reviewer: `/root/gate_review_dec10`.
+
+Research [PR #426](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/426)
+merged at `91ce5b780960cf12eb938346c4f20e0c25dcf2e2`. The separate
+[assessment PR #427](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/427)
+publishes the immutable canonical assessment at
+`4a10d3433dcd2b13e8fe8412e747e3589eeab117`, assessment blob
+`7033c05a9ddebca74889851267b1afc4b2bd7837`.
+
+Only Wilson--Majorana E16 and adjoint-overlap E16 change from open to the
+unchanged default partial grade one half. The exact arithmetic is
+`2929/50+1/2=1477/25=59.08` and `559/10+1/2=282/5=56.40`.
+The completed-leaf weights remain `40.48` and `36.80`; neither route reaches
+60. The exact remaining deficits are `23/25=0.92` and `18/5=3.60`.
+All 1,068 prior evidence objects, all other route states, criteria, weights,
+scoring rules and archived history remain unchanged. Thirty-four exact
+proof/input blobs are appended.
+
+The ten newly used Wilson inputs were checked on the actual observed main.
+Four directly used overlap C04/C11 inputs remain explicitly available only
+through open PR #268. Consequently the main-only totals are `17.60` and
+`40.90`. Publishing the new overlap theorem does not change those input
+availability labels. Cross-route coverage is `61.90`; it is not a coherent
+route score.
+
+The companion coordination change copies the canonical assessment bytes
+and pins their already published commit and blob. It awards zero points,
+preserves all old tasks and pull-request snapshots, and retains the
+November construction priority. The independent implementation review is
+[n1/milestones/joint_hierarchy_assessment_review_20261210.md](n1/milestones/joint_hierarchy_assessment_review_20261210.md).
+The complete eight-command local workflow passed. The final remote workflow
+and immutable branch state remain the merge gate.
+
+The new proof is the conditional first-block current/stress/contact hierarchy.
+It does not supply the remaining original coarse expectation of products of
+conditional current means, a physical critical trajectory, a nonzero common
+transformation normalization, continuum collision counterterms, stress
+matching or removal of the full Ward residuals. No E09, E11 or additional
+already-partial gate receives credit.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
