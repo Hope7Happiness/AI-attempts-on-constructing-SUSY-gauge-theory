@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-09",
+  "assessment_date": "2026-12-10",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
-  "assessed_main_tree": "099ac3b3b4439a1433c2c770d4ed91c06c044fd0",
+  "assessed_main": "91ce5b780960cf12eb938346c4f20e0c25dcf2e2",
+  "assessed_main_tree": "e52b77832765114168e94d12a23fbfc22b46a380",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -51,7 +51,10 @@
     "5b45584dced465f89efc72c79c40ca7d910d86f2",
     "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
     "60d01d709541d23bd791f2e1c1f8776b1f5ba5e6",
-    "39ea3ae2f3baa99b82b18808fae847912bd3f8f4"
+    "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
+    "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+    "da528642b862ce2608d36c123a77755203a65404",
+    "91ce5b780960cf12eb938346c4f20e0c25dcf2e2"
   ],
   "assessment_updates": [
     {
@@ -12511,6 +12514,346 @@
       "pull_request": null,
       "kind": "proof_note",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/README.md",
+      "path": "n1/research/joint60_20261210/README.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "421448bb43956856606fea2d26946764aa07e4d0",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/README.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/e16_novelty_audit.md",
+      "path": "n1/research/joint60_20261210/audit/e16_novelty_audit.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "60950a6b477645b870f53fdbeecd16468075ca73",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/audit/e16_novelty_audit.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md",
+      "path": "n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "a8355f50220e6ceed5e6c4847050f322673c0cbe",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/wilson_analytic_review_root.md",
+      "path": "n1/research/joint60_20261210/audit/wilson_analytic_review_root.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "52ad4aa9ad4d21ed98b272f7f2f02bebcbefcc56",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/audit/wilson_analytic_review_root.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/check_finite_contact_forest_extension.py",
+      "path": "n1/research/joint60_20261210/check_finite_contact_forest_extension.py",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "eb8d8764b0bd3a24431df78ce27bab47600f1cc8",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/check_finite_contact_forest_extension.py"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_forest_checks.json",
+      "path": "n1/research/joint60_20261210/finite_contact_forest_checks.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "dae937e34dc3602bd6f609872584d8fccab2a801",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/finite_contact_forest_checks.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_forest_extension.md",
+      "path": "n1/research/joint60_20261210/finite_contact_forest_extension.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "5cdbf18e863cb4166c5ea28a6cfafef179519002",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/finite_contact_forest_extension.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_sources.json",
+      "path": "n1/research/joint60_20261210/finite_contact_sources.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "92b500bebd2ee65f0a4e6e9f200556431d21fd91",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/finite_contact_sources.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/README.md",
+      "path": "n1/research/joint60_20261210/overlap/README.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "9e322965c9eb4118d884ce3302502a7f4e4be97c",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/README.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/actual_stress_transpose_checks.json",
+      "path": "n1/research/joint60_20261210/overlap/actual_stress_transpose_checks.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "7dda9e91375d8a95cde29968aaa020a4b11fc421",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/actual_stress_transpose_checks.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/artifact_hashes.json",
+      "path": "n1/research/joint60_20261210/overlap/artifact_hashes.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "11118e3297000407de25b47222152c74d7e892a4",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/artifact_hashes.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_actual_stress_transpose.py",
+      "path": "n1/research/joint60_20261210/overlap/check_actual_stress_transpose.py",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "6e55272e23fc0a8c1932fd1d2724a5f9e39e03da",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/check_actual_stress_transpose.py"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py",
+      "path": "n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "e422a9ca7baea65c34d3ce2188d82f6fd6eb867e",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_joint_quadratic_stress_sources.py",
+      "path": "n1/research/joint60_20261210/overlap/check_joint_quadratic_stress_sources.py",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "382faada376a0f4db11ddd146f0f6ebdbfd1bb17",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/check_joint_quadratic_stress_sources.py"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/finite_contact_analytic_review.md",
+      "path": "n1/research/joint60_20261210/overlap/finite_contact_analytic_review.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "2e07404f795584bb5000d820672c882d42517d99",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "scope_review",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/finite_contact_analytic_review.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/finite_contact_independent_replay.json",
+      "path": "n1/research/joint60_20261210/overlap/finite_contact_independent_replay.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "9584388df71406fd976033892c43635c5c59df1a",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/finite_contact_independent_replay.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_checks.json",
+      "path": "n1/research/joint60_20261210/overlap/joint_quadratic_stress_checks.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "cf7e2f509359efa86af0eb0df28898c3afe009cb",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/joint_quadratic_stress_checks.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_source_audit.json",
+      "path": "n1/research/joint60_20261210/overlap/joint_quadratic_stress_source_audit.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "605cb389645718ef64699be06274857eea4b68c6",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/joint_quadratic_stress_source_audit.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.json",
+      "path": "n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "f70716bcde4e1bc2924e43a36217266bc1879bca",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.md",
+      "path": "n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "98d1f744e1636c04eefd6c655294f5171a3992d4",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/check_joint_current_stress_compact_block.py",
+      "path": "n1/research/joint60_20261210/wilson/check_joint_current_stress_compact_block.py",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "f4c24b425393ad53d826eccd69d03991e93f5eba",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_script",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/wilson/check_joint_current_stress_compact_block.py"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_checks.json",
+      "path": "n1/research/joint60_20261210/wilson/joint_current_stress_checks.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "5188900639bf41bbe28b6fe3943558270199a9b8",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/wilson/joint_current_stress_checks.json"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_compact_block.md",
+      "path": "n1/research/joint60_20261210/wilson/joint_current_stress_compact_block.md",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "88f778c8b0791cb162675b35bd2f2cbe5cd2628c",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/wilson/joint_current_stress_compact_block.md"
+    },
+    {
+      "id": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_sources.json",
+      "path": "n1/research/joint60_20261210/wilson/joint_current_stress_sources.json",
+      "commit": "da528642b862ce2608d36c123a77755203a65404",
+      "blob_sha": "dfe794548f3f699ac433964d9d5e81d3910795b2",
+      "availability": "assessed_main",
+      "pull_request": 426,
+      "kind": "verification_receipt",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/da528642b862ce2608d36c123a77755203a65404/n1/research/joint60_20261210/wilson/joint_current_stress_sources.json"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "08960e226b35d863f765518642d6941dde22fb3e",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/joint60_20261209/wilson/full_defect_compact_block.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md"
+    },
+    {
+      "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md",
+      "path": "n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob_sha": "5eabe7c683623fd08993813101db19bdd6d21064",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md"
     }
   ],
   "milestones": [
@@ -31255,33 +31598,233 @@
           "next_action": "Check the full family of Ward identities and their consistency on a generating physical observable algebra, producing the exact local input needed for the charge/domain construction in gate F."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Several separately normalized selected correlators do not constitute the complete quantum symmetry structure.",
-          "next_action": "Check the full family of Ward identities and their consistency on a generating physical observable algebra, producing the exact local input needed for the charge/domain construction in gate F."
+          "status": "partial",
+          "closure_note": "New independently reviewed default partial E16 supplier: All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16.",
+          "closure_evidence": [
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_compact_block.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/check_joint_current_stress_compact_block.py",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_checks.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/wilson/joint_current_stress_sources.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/wilson_analytic_review_root.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/e16_novelty_audit.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original Wilson compact input admits the complete contact tower on a fixed positive coarse collar independent of coupling, extending the historical curvature<=constant*coupling composite domain. Explicit principal-seed and original-generator allocations sum to epsilon_P/27. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Original action, current, odd variation, full defect and source Ward identity",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+              "sections": "Original Wilson displacement and stress, sections 2, 3 and 9 only",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+              "sections": "Full declared interacting compact domain and norm theorem",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+              "sections": "Full all-degree Majorana forest before compact integration",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+              "sections": "Local polynomial independent-slot/root composition",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+              "sections": "Guard and absolute-mean source support conversion",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+              "sections": "Original component radius and full stabilized reference",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+              "sections": "Prior single-defect theorem; no duplicate credit",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+              "sections": "Prior exact finite nonlinear contact identities; no duplicate credit",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            },
+            {
+              "source": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md",
+              "sections": "Prior coupling-shrinking coarse domain and square-zero even marks; novelty comparison",
+              "scope": "Original input bytes independently matched on the assessed main tree for the new E16 supplier only; no old source availability or earlier route payload is changed."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the original negative-exponent Wilson measure, mass zero, initial bare interaction zero, and its fixed positive November intrinsic coarse domain.",
+            "All fine gauge, independent Haar and Majorana integrations are complete before taking the connected conditional logarithm. Keep the original source rows, scalar reference and every coincident contraction.",
+            "Physical spacing/coupling costs and source weights remain explicit. The actual stress-shaped current collision is not identified with the displacement stress. Each original Ward identity retains its full residual; no arbitrary powers of the collar logarithmic force are bounded by smoothness alone."
+          ],
+          "excluded_claims": [
+            "Only default partial E16 is awarded. No common continuum normalization, critical trajectory, remaining physical coarse integration, collision-counterterm closure or vanishing regulator residual is claimed.",
+            "No new E08, E09, E11, E12, E13 or E14 award; no completed atomic gate or explicit nondefault grade."
+          ],
+          "remaining_condition": "The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16.",
+          "next_action": "Transport this same complete marked density through the remaining physical coarse law; prove a spectator-independent physical current normalization and compatible collision counterterms, match the stress, and remove the full Ward/translation residuals on one actual trajectory.",
+          "partial_status_review": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed.",
+          "status": "partial",
+          "closure_note": "New independently reviewed default partial E16 supplier: All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_joint_quadratic_stress.py",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_checks.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_actual_stress_transpose.py",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/actual_stress_transpose_checks.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/check_joint_quadratic_stress_sources.py",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_sources.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/joint_quadratic_stress_source_audit.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_forest_extension.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/check_finite_contact_forest_extension.py",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_forest_checks.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/finite_contact_sources.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/finite_contact_analytic_review.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/overlap/finite_contact_independent_replay.json",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/e16_novelty_audit.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md",
+              "sections": "Complete joint conditional hierarchy, exact replay, or distinct analytic/full-criterion review",
+              "scope": "All current spinor components, the full displacement stress, original observable contacts and every specified finite ordered descendant have one complete connected conditional source bound after the actual fine Haar/Berezin integrations. Same-support products, original scalar normalization, restriction, conjugation, fermion permutation signs and saturated kernel coefficients are retained in the same original functional. The original overlap lifted stress deformation retains every repeated even stress and its gauge/Haar scalar; its radius is epsilon*g^2. The complete fine Majorana forest supplies finite nonlinear contacts with the explicit81-root conversion and epsilon_0/(648*A_f) primitive reserve. No E09, E11, completed E16 or duplicate already-partial gate credit. The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+              "sections": "Actual original overlap C04/C11 input used by the joint forest and stress suppliers",
+              "scope": "Immutable directly used historical input retains its original open-PR268 availability; the new partial E16 award therefore does not enter the overlap main-only score."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+              "sections": "Actual original overlap C04/C11 input used by the joint forest and stress suppliers",
+              "scope": "Immutable directly used historical input retains its original open-PR268 availability; the new partial E16 award therefore does not enter the overlap main-only score."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+              "sections": "Actual original overlap C04/C11 input used by the joint forest and stress suppliers",
+              "scope": "Immutable directly used historical input retains its original open-PR268 availability; the new partial E16 award therefore does not enter the overlap main-only score."
+            },
+            {
+              "source": "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+              "sections": "Actual original overlap C04/C11 input used by the joint forest and stress suppliers",
+              "scope": "Immutable directly used historical input retains its original open-PR268 availability; the new partial E16 award therefore does not enter the overlap main-only score."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the original positive-exponent half-overlap, mass zero, precision-3C block kernel and strict original coarse domain; retain every physical kernel and saturated source sector.",
+            "All fine gauge, independent Haar and Majorana integrations are complete before taking the connected conditional logarithm. Keep the original source rows, scalar reference and every coincident contraction.",
+            "Physical spacing/coupling costs and source weights remain explicit. The actual stress-shaped current collision is not identified with the displacement stress. Each original Ward identity retains its full residual; no arbitrary powers of the collar logarithmic force are bounded by smoothness alone."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "Only default partial E16 is awarded. No common continuum normalization, critical trajectory, remaining physical coarse integration, collision-counterterm closure or vanishing regulator residual is claimed.",
+            "No new E08, E09, E11, E12, E13 or E14 award; no completed atomic gate or explicit nondefault grade."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No one compatible full renormalized untwisted supersymmetry source hierarchy with all currents, stress and contacts is closed."
+          "next_action": "Transport this same complete marked density through the remaining physical coarse law; prove a spectator-independent physical current normalization and compatible collision counterterms, match the stress, and remove the full Ward/translation residuals on one actual trajectory.",
+          "remaining_condition": "The remaining original physical coarse integration and complement, critical trajectory, common continuum current normalization, local collision counterterms, stress matching, and uniform removal of the full supersymmetry and translation residuals remain unproved. The new result is a conditional initial-block hierarchy, not complete E16.",
+          "partial_status_review": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md"
         }
       },
       "evidence": [
@@ -32920,7 +33463,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes. The 10 December joint hierarchy review in merged research PR #426 accepts only default partial E16 separately on Wilson and adjoint overlap. The complete original conditional current/stress/contact hierarchy has a new connected bound, including same-support products and all finite original-generator descendants. Separate internal AI analytic and criterion reviews corrected the half-trace second derivative, coefficient Gram explanation, occurrence factorials and both support reserves. Scores gain exactly one half each, to59.08 and56.40; neither reaches60. Completed-leaf weights, all acceptance clauses, weights, old evidence objects, old route payloads and historical availability labels are unchanged. New Wilson E16 input bytes were matched on main; four direct overlap C04/C11 inputs retain open-PR268 availability, so new main-only credit is one half for Wilson and zero for overlap. No E09, E11, full E16, physical coarse integration or continuum normalization is inferred.",
   "scoring_revision": {
     "from_map_version": "1.6.0",
     "to_map_version": "1.7.0",
