@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "input_git_tree": "29268b3a95a1b8de6f4e2430ae278e1ed1650144",
+  "canonical_assessment_commit": "f9dd141a285a9d86c535784ac2551c72dddfc0cb",
+  "existing_issues": [
+    16,
+    270,
+    305
+  ],
+  "working_copy": "Partial immutable-source mirror; not a full git clone.",
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "scope": "Four written analytic contributions, finite exact checks, and five separately attributed internal AI reviews. No external human refereeing or formal proof build.",
+  "scientific_checks": [
+    {
+      "command": "python3 -I -B n1/research/joint65_20261209/wilson/check_spatial_pressure_constant.py",
+      "working_directory": "repository root",
+      "exit_status": 0,
+      "exact_assertions": 1412,
+      "receipt": "wilson/pressure_check.json",
+      "root_replayed_final_checker": true,
+      "independent_ai_replay": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261209/wilson/check_low_energy_full_defect.py",
+      "working_directory": "repository root",
+      "exit_status": 0,
+      "exact_assertions": 403,
+      "receipt": "wilson/low_energy_full_defect_checks.json",
+      "root_replayed_final_checker": true,
+      "independent_ai_replay": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261209/wilson/check_negative_mass_pressure.py",
+      "working_directory": "repository root",
+      "exit_status": 0,
+      "exact_assertions": 393860,
+      "receipt": "wilson/negative_mass_pressure_checks.json",
+      "root_replayed_final_checker": true,
+      "independent_ai_replay": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261209/overlap/check_global_lifted_ward_response.py",
+      "working_directory": "repository root",
+      "exit_status": 0,
+      "exact_assertions": 634,
+      "receipt": "overlap/author_checks.json",
+      "root_replayed_final_checker": true,
+      "independent_ai_replay": true
+    }
+  ],
+  "total_exact_assertions": 396309,
+  "assertion_count_note": "The negative-pressure count mainly consists of exhaustive finite geometry incidences, not independent analytic theorems.",
+  "reviewed_corrections": [
+    "An interim Wilson defect checker had an indentation error during editing; the final frozen version passed all 403 assertions.",
+    "Overlap review found a rank-two mixed fixture with zero four-by-four minors. The final full-rank rational fixture checks two nonzero four-by-four minors and passed all 634 assertions.",
+    "The imported transfer theorem permits odd positive auxiliary periods. The signed-pressure domain was expanded to every spatial L >= 3 and an odd 9-to-3 geometry was checked before both final reviews."
+  ],
+  "preserved_scientific_state": {
+    "wilson_graded_score": "2879/50 = 57.58",
+    "overlap_graded_score": "559/10 = 55.90",
+    "wilson_target_deficit": "371/50 = 7.42",
+    "overlap_target_deficit": "91/10 = 9.10",
+    "score_increment": 0,
+    "acceptance_status_grade_changes": false,
+    "immutable_blobs": {
+      "n1/milestones/ledger.json": "68351211dc6efc5415eaeb2b82f99e88debcb1ed",
+      "n1/milestones/assessment.json": "ea9ab4a4b4500e2d29790595fbd2a62a9bc5f1e3",
+      "coordination/assessment.json": "ea9ab4a4b4500e2d29790595fbd2a62a9bc5f1e3",
+      "n1/milestones/catalog.md": "0bbdcf6a7fb75e497e60e1c6a4f8b2ddd5a3ead4"
+    }
+  },
+  "remaining_estimates": [
+    "Wilson C18: prescribed accumulated scalar cancellation on the same moving physical trajectory and complete normalized source induction.",
+    "Wilson E07: complete physically normalized signed Ward residual on the same tuned family.",
+    "Overlap: massless lifted-to-original partition ratio, physical source norms, all-depth normalized source bounds and local renormalized defect estimates."
+  ],
+  "hosted_ci": {
+    "workflow_blob": "ebb493ad20e52fac6bd7cb3ec1c5a7054a85b78f",
+    "workflow": ".github/workflows/coordination.yml",
+    "expected_trigger": false,
+    "reason": "Research packet, AGENT-DISCUSSION.md and n1/research/INDEX.md are outside its path filters. No coordination, milestone, workflow, or generated coordination file is changed.",
+    "local_full_coordination_suite_run": false
+  },
+  "artifact_manifest_excluding_this_receipt": [
+    {
+      "path": "README.md",
+      "bytes": 8188,
+      "git_blob": "cd321391074e0e664f4600326cfe56503c850142",
+      "sha256": "608bd5159b891fe49c466b8ae043655cede877e833f6d608dbdc22d6038a9691"
+    },
+    {
+      "path": "overlap/author_checks.json",
+      "bytes": 1410,
+      "git_blob": "3f9140d45daa3e6a770764126ec4e9f721f1d6e1",
+      "sha256": "dbe883aa1316b622d18c106dd03119e2fe4506227f7dcb7ad695eb01d98be51b"
+    },
+    {
+      "path": "overlap/check_global_lifted_ward_response.py",
+      "bytes": 9797,
+      "git_blob": "1504a5ad323226f723737602a38923f9abf7724e",
+      "sha256": "6a2ac2883cb4d6a2fd59a3ead02f71b6abbda418a9af9029a68d01d81c18d8dc"
+    },
+    {
+      "path": "overlap/global_lifted_ward_response.md",
+      "bytes": 18234,
+      "git_blob": "3220d74d034547590f3970164fdd290cc188f127",
+      "sha256": "c155598caa909080127be04a52c41828ad120f62c0f12764dbc8df4ecb1f95fc"
+    },
+    {
+      "path": "overlap/source_manifest.json",
+      "bytes": 3794,
+      "git_blob": "48ad8a2446f1da87f72285b6493375b45e6c3144",
+      "sha256": "a8c7ee026720b79f69ad90c055e4ef9d32b060cee865c87c9c896b9cad0305cb"
+    },
+    {
+      "path": "reviews/negative_pressure_cross_review.md",
+      "bytes": 6035,
+      "git_blob": "111774b4e1a8dfe6c68e4b6a87a76172c690c615",
+      "sha256": "1836c2f184cb88189f57bf2524a2215616d06a55e5601454dec62b4f70ecac56"
+    },
+    {
+      "path": "reviews/negative_pressure_review.md",
+      "bytes": 11019,
+      "git_blob": "cbface9f91bcf7d08ff69b51e579729e61c74e3d",
+      "sha256": "6883eb402d28fce94bce1a14a2a13be6c50e755541e766e2f67a774c7f77adff"
+    },
+    {
+      "path": "reviews/overlap_response_review.md",
+      "bytes": 11280,
+      "git_blob": "c554b8db8c798faa4bba62496b6c4caad53d6680",
+      "sha256": "086c815e776b29ca4a782296b959ac63895ff8b14912c6926e094282cb2817a0"
+    },
+    {
+      "path": "reviews/pressure_review.md",
+      "bytes": 7103,
+      "git_blob": "72c681c5c503be5a0cde282e4b5a6c6c902adbcb",
+      "sha256": "3265981899b6a78c14bfa9c1cde113115957098a0cd82bb07d117cd0dbaa2343"
+    },
+    {
+      "path": "reviews/wilson_defect_review.md",
+      "bytes": 7973,
+      "git_blob": "31c89f189aae231ef9935b74e0c30a3ae75d578e",
+      "sha256": "761ab6acbd641d0d900c3f065bac60606046ae1def8d7ae449d527dd19a3ad88"
+    },
+    {
+      "path": "wilson/check_low_energy_full_defect.py",
+      "bytes": 15287,
+      "git_blob": "694125a513214696fe19f662c910553399a8eab0",
+      "sha256": "9ded5e66b12b16162d71b2dd85738e7ddf60c070ae24cc5def053c1ac4d7c626"
+    },
+    {
+      "path": "wilson/check_negative_mass_pressure.py",
+      "bytes": 13760,
+      "git_blob": "adafabef179cd0aba62d6f59784f04dc4f5211d1",
+      "sha256": "96cc6d614ec05288799537b514e7b08854d0cf38f2c1e682fb6e1a225950d57d"
+    },
+    {
+      "path": "wilson/check_spatial_pressure_constant.py",
+      "bytes": 5821,
+      "git_blob": "c9bcc239261fb1ed9e0830172f2e6ea45fc42b23",
+      "sha256": "fcf5d2a0f347a63929759a5f8c6a5f17c7834544c9721ad34101266f831a0a7e"
+    },
+    {
+      "path": "wilson/low_energy_full_defect.md",
+      "bytes": 14353,
+      "git_blob": "6914b1d96066895ec6f6d0a004970942f95e1eaf",
+      "sha256": "6500781fbb6a87e1c94bb410cffb25eb545acc3c79d8e32599acb5d10f6999d4"
+    },
+    {
+      "path": "wilson/low_energy_full_defect_checks.json",
+      "bytes": 1802,
+      "git_blob": "675a1adb20feb246cadddc71f67ed5f07e0910f6",
+      "sha256": "39648cde0f43a272f0f599e2e18806e0398b8cecffb073642add29a85a1b79ab"
+    },
+    {
+      "path": "wilson/negative_mass_pressure.md",
+      "bytes": 16882,
+      "git_blob": "4d8cc0f45b3a4fcb7be24c2d75cd657393626c49",
+      "sha256": "9593ad86894cb18986348539f3032e7b1693255d29218fa6cd5bab41da35ba85"
+    },
+    {
+      "path": "wilson/negative_mass_pressure_checks.json",
+      "bytes": 3923,
+      "git_blob": "0bc3addd90cce8a17799b71aa788b9ed02d52d25",
+      "sha256": "8f97acb8fc3381f7be5abe4eceedf5be3ce1debaf7618e8df9fd6b6e91c420f8"
+    },
+    {
+      "path": "wilson/pressure_check.json",
+      "bytes": 1241,
+      "git_blob": "4539c18efb0acba39ff79259a973725415908c66",
+      "sha256": "873e6d9362d19963d121d37f96723a50d09c490f3b50b5d380f0315cd480792d"
+    },
+    {
+      "path": "wilson/spatial_pressure_constant.md",
+      "bytes": 7582,
+      "git_blob": "38fdb8c5197cf20a32b0b740fd51f0073e1c375f",
+      "sha256": "c8a38b886a170f84bfc4b3da62f192bc43f5ebd3cc0d5523a8149bcea80c4da2"
+    }
+  ],
+  "research_index": {
+    "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+    "directories": 97,
+    "baseline_byte_identical": true,
+    "method": "Exact recursive Git-tree paths/counts, remote first80-line title prefixes, original generator and archive metadata. Mirror is for index generation only; not scientific source validation.",
+    "new_directories": 98,
+    "new_packet_files": 20,
+    "generator_command": "python3 -I -B docs/maintenance/research_index.py",
+    "check_command": "python3 -I -B docs/maintenance/research_index.py --check",
+    "generator_output": "wrote n1/research/INDEX.md 98 directories",
+    "check_output": "research index current: 98 directories",
+    "output_git_blob": "d91306672ce5c666f6c433ceda5abf19b48f4086",
+    "baseline_index_git_blob": "ee3c506642b08cb57241c5329603e78746a052a5"
+  },
+  "source_mirror_integrity": {
+    "original_remote_blobs": 6419,
+    "unchanged_exact_local_baseline_files": 73,
+    "intentional_existing_file_changes": [
+      "AGENT-DISCUSSION.md",
+      "n1/research/INDEX.md"
+    ],
+    "discussion_original_blob": "b4e909d4dcd02bef1fa32455a567c534458d70bf",
+    "discussion_append_only": true,
+    "discussion_new_blob": "a1e6ce0fe39eb622dff4bb2e820638671f00a7b9",
+    "historical_local_read_aids_excluded_from_publication": [
+      "n1/research/stage25_20261124/source_transfer_theorem.md"
+    ]
+  }
+}
