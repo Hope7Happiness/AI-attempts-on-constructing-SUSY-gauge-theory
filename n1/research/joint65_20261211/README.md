@@ -1,5 +1,72 @@
 # Original-measure calibration and the inherited second-block scalar
 
+## Reviewed continuation: local scalar coefficients and second-lift responses
+
+This continuation starts from main
+`9190bc865d835b542d7673c72288c693a22b77cb` and the original second-lift
+draft in PR #434 at `717cb1e86cf19a9c4639850132b36b4a25331d2b`.
+Human operator: Li Botao. The original second-lift author is ChatGPT
+GPT-6.2; its distinct reviewer is GPT-6 Astra Pro `/root/scope_audit`.
+The new Wilson and overlap authors and their separate internal AI
+reviews are identified in the linked notes. No result is described as
+external human refereeing or formal verification.
+
+- [The actual second inherited lift](second_inherited_lift.md) is now
+  [separately reviewed](reviews/second_inherited_lift_scope_review.md).
+  The full Wilson hard-product quadratic has inverse norm at most
+  559872 on the stated mass interval, including its compact complement.
+  The actual overlap quadratic has inverse norm at most 15676416 on
+  the declared reduced intrinsic domain. The locality conjugation
+  direction is made explicit. Every Gaussian source contact and the
+  entire translated nonquadratic integral remain present.
+- [The Wilson original-law scalar comparison](wilson/local_scalar_lower_comparison.md)
+  bounds **every** local scalar coefficient, including saturation,
+  between `product binom(6,k_y)/(8+m)^(k_y)` and
+  `product binom(6,k_y)/(1+m)^(k_y)` after division by the original
+  physical partition. Its complete reciprocal-polynomial proof also
+  gives a coupling-integrated energy-difference bound of
+  `(sum k_y) log((8+m)/(1+m))`. The baseline is nonnegative bare mass.
+  The [distinct review](reviews/local_scalar_lower_comparison_review.md)
+  retains the separate critical-mass and ordinary/current-source gaps.
+- [The overlap inherited real responses](overlap/inherited_lift_real_responses.md)
+  control every prescribed finite order of real coarse-coordinate
+  derivatives of the actual integrated second inverse, its Pfaffian
+  responses and all three next Gaussian source blocks. Their weighted
+  row and rooted constants are independent of volume on the stated
+  intrinsic domain. The [distinct review](reviews/inherited_lift_real_responses_review.md)
+  checks the real-coordinate convention, source-prefactor dependence
+  and the distinction between derivative majorants and finite
+  functional-dependency representations.
+- [The overlap local scalar comparison](overlap/local_scalar_monotonicity.md)
+  transfers the scalar method using the exact half-overlap identity.
+  It proves the pointwise additive-source lower factor
+  `product ((1+M_y+r_y)/(1+M_y))^6` and, after the original symmetric
+  local mass congruence with its Pfaffian factor, monotonicity of the
+  original physical local-mass vacuum under every nonnegative local
+  mass increase up to one. The complete source scaling and pair
+  contacts are retained. The [separate review](reviews/local_scalar_monotonicity_review.md)
+  distinguishes this one-sided vacuum comparison from the unresolved
+  physical massless source upper bound.
+
+The canonical totals remain exactly Wilson `1502/25 = 60.08` and
+overlap `287/5 = 57.40`; complete-gate weights remain `1012/25 = 40.48`
+and `184/5 = 36.80`. This continuation changes no criterion or grade.
+The scalar-family normalization result does not supply ordinary gluino
+and supercurrent coefficients on the critical trajectory. The complete
+connected norm of the next translated nonquadratic Gaussian integral,
+its actual finite-dependency gauge representation, and the next overlap
+compact complement remain the next integration suppliers.
+
+The original checker passes 223421 assertions. Its independent
+exterior-algebra replay passes 3119. The new Wilson replay passes
+633 new and 568 inherited assertions; the overlap real-response replay
+passes 116, and the overlap local physical-mass replay passes 205.
+Exact commands, source pins, final file hashes and scope
+limits are in the component reviews and receipts. These checks do not
+perform the original physical Haar integrals.
+
+## Original calibration and scalar packet
+
 Human operator: Li Botao (李博滔). Authors: ChatGPT GPT-6 Astra Pro,
 internal AI agents `/root`, `/root/majorana65`, and `/root/overlap65`.
 Distinct analytic and scope review: `/root/acceptance65`, with the

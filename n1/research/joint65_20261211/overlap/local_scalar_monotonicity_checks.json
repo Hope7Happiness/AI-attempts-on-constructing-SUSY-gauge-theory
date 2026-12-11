@@ -1,0 +1,68 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_research under Li Botao",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "command": "python -I -B n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+  "arithmetic": "SymPy exact rational and polynomial arithmetic; no floating-point values",
+  "files": [
+    {
+      "path": "n1/research/joint65_20261211/overlap/local_scalar_monotonicity.md",
+      "bytes": 10122,
+      "sha256": "d27375ba51b42d98e5d322b701189c157f4e250ac695fdf58e5c17bf2dfa3ccb",
+      "git_blob": "9b8a7fc50823ed1624c1b735b0ced6041fccc5a6"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+      "bytes": 13816,
+      "sha256": "f9cdfeac5d5ef049ac688e54ea2eb690d02f02da8e298a92d13b8ce18bb04857",
+      "git_blob": "8ddef9fef1c09688d39de558ae9d863965c92424"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md",
+      "bytes": 10234,
+      "sha256": "37afa5c959a3bfae9bd86406d6304887afddd9a0db3510e57c269229e95f7425",
+      "git_blob": "f147a4b3a61fe622be2d04e432dcf75577bb3149"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "bytes": 8206,
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+      "git_blob": "a810a09999f758d7e4cd4db668409fff03e6bf27"
+    }
+  ],
+  "checks": {
+    "full_charge_form": 3,
+    "half_overlap_circle": 6,
+    "complete_fixture": 6,
+    "full_pfaffian_vs_site_determinant": 8,
+    "noncommuting_firm_identity": 6,
+    "noncommuting_control": 6,
+    "inverse_identity": 6,
+    "exact_all_principal_minors": 48,
+    "local_charge_compatibility": 6,
+    "positive_orientation": 6,
+    "additive_product_lower_bound": 30,
+    "log_derivative_lower_bound": 30,
+    "ordered_product_negative_control": 1,
+    "full_symmetric_physical_congruence": 4,
+    "one_sided_mass_negative_control": 2,
+    "full_physical_pfaffian": 2,
+    "physical_berezin_factor": 2,
+    "physical_local_monotonicity": 2,
+    "original_homogeneous_normalization": 8,
+    "physical_vacuum_endpoints": 4,
+    "singular_vacuum": 2,
+    "singular_regularization": 1,
+    "singular_limit_without_vacuum_division": 5,
+    "complete_raw_source_covariance": 1,
+    "complete_raw_source_prefactor": 1,
+    "omitted_source_scaling_control": 1,
+    "complete_doubled_source_law": 3,
+    "omitted_pair_contact_control": 1,
+    "complete_site_saturation": 4
+  },
+  "total_assertions": 205,
+  "status": "passed",
+  "scope": "Finite complete 36-coordinate algebraic controls, and complete 72-coordinate doubled-source law. The analytic inequalities require the proof and separate review; no interacting gauge integral, physical-source upper bound, critical trajectory or score certification."
+}

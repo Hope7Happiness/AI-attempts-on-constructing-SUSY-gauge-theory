@@ -7,7 +7,7 @@ Workstreams: Issues #134 and #305, C15, with C14/C18 normalization
 interfaces. Scope: this new note and its exact checker under the existing
 joint65_20261211 packet. No ownership or criterion changes.
 
-**Draft for distinct analytic review; not yet accepted.** This supplies a
+**Accepted at the stated bounded scope by the [distinct internal AI analytic and scope review](reviews/second_inherited_lift_scope_review.md). No scoring change.** This supplies a
 second lifted inverse for the actual inherited gauge-integrated quadratic
 on the original hard-product Wilson route (all compact coarse fields in a
 specified mass interval) and for the overlap route (a small intrinsic
@@ -322,8 +322,9 @@ preserve a pointwise finite polynomial representation. Let alpha
 be the positive lower bound in (7) or (13). Suppose C_0 exp(-kappa d)
 bounds the site-block norm of the actual second lifted matrix at
 distance d, with C_0,kappa uniform as just obtained. On a finite
-torus conjugate the entire matrix by multiplication by exp(t d(x,y))
-at each site y, for a fixed site x. Both absolute block row and column
+torus let the multiplier at site y be exp(-t d(x,y)), for a fixed
+site x, and conjugate the entire matrix as multiplier times matrix
+times inverse multiplier. Both absolute block row and column
 sums of the difference are at most
 \[
  t C_0\sum_{n\ge0}C_{\rm dim}(1+n)^4 n e^{-\kappa n/2}
@@ -335,7 +336,8 @@ uses |d(x,y)-d(x,z)|<=d(y,z). Choose t no greater than alpha
 divided by twice the displayed constant multiplying t. The
 weighted difference has operator norm at most alpha/2, and the
 inverse of the entire conjugated matrix has norm at most 2/alpha
-by the resolvent identity. Taking the entry from x to y gives
+by the resolvent identity. Its inverse entry from x to y equals
+exp(t d(x,y)) times the original inverse entry. Taking that entry gives
 (2/alpha) exp(-t d(x,y)) for the inverse. This proves spatial
 entry locality at fixed B, not the still missing rooted real
 gauge derivative bounds for the inherited conditional average.
@@ -488,10 +490,12 @@ enumerated load. Reproduce with
 node n1/research/joint65_20261211/check_second_inherited_lift.js
 (the submitted checker prints the same receipt). The physical
 compact gauge integrals and full coordination checkout were not
-run here. No independent reviewer was available during this
-session; the draft requires a distinct analytic review of
-(8)--(13), the actual hard/averaged distinction, and the complete
-source signs in (14). No reviewed merge is requested.
+run here. No independent reviewer was available during the original scheduled
+submission. It was published as a draft requiring distinct analytic review
+of (8)--(13), the actual hard/averaged distinction, and the complete
+source signs in (14). The later [distinct review](reviews/second_inherited_lift_scope_review.md)
+accepts the repaired argument only at the bounded scope stated here; it
+adds no score or full next-input claim.
 
 The physical vacuum-normalized source/cofactor bound on the
 actual critical trajectory remains missing. The scalar factors
@@ -539,3 +543,4 @@ historical PR, the input commit is
   note addresses the distinct fixed second integrated quadratic.
 - Canonical assessment commit c94685fdb1c1a903d68e0e84207d3f901c680401;
   C15 acceptance and all other grades are unmodified.
+
