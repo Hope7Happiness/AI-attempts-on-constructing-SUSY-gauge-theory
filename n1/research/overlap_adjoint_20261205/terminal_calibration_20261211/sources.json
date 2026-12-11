@@ -1,0 +1,59 @@
+{
+  "input_main": "30547abd7e244914dc7db866fa854e93794b83bb",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64911eb18b25fcc04419b0b864dbc9ea8f7acb10",
+      "path": "n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "git_blob": "53376ad07a14fd4da4136cc5ba07044273839811",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64911eb18b25fcc04419b0b864dbc9ea8f7acb10/n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "sha256": "7588385efade62849e237948b98e5de2667da11266619bff191afd3f34fcf8ab",
+      "bytes": 27807
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "git_blob": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "bytes": 11739
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "git_blob": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "bytes": 11898
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "git_blob": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "bytes": 23375
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "bytes": 12341
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1d383577891aae0fb515c86c5817da9657528b94/n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "bytes": 14252
+    }
+  ]
+}
