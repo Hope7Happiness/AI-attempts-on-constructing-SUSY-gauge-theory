@@ -36,7 +36,7 @@ mass and wavefunction conditions, actual next-step admission and an
 arbitrarily deep ultraviolet trajectory remain unproved. The result is
 submitted as a C16 partial supplier, with no claim that C16 is complete.
 
-## Accepted Wilson normalization supplier
+## Accepted complete Wilson result
 
 [The exact SU(2) normalizer calculation](wilson/su2_kernel_coupling_derivatives.md)
 proves two coupling derivatives and their zero-coupling endpoint for the
@@ -48,11 +48,42 @@ remainder. Rough configurations, including a zero path average, use the
 original integral and explicit cumulant derivative bounds.
 
 [Distinct scalar review](reviews/wilson_kernel_derivative_review.md) accepts
-this result. The scalar lemma alone does not control coupling derivatives
-of the complete Wilson gas. The actual Wilson fiber has 244 independent
-links and 732 real coordinates per coarse cell. Its compact boundaries,
-full lifted Majorana source polynomial, stationary geometry and marked
-rough contributions must be controlled in their own integration theorem.
+this normalization supplier. The subsequent
+[complete coupling theorem](wilson/uniform_even_coupling_remainder.md)
+establishes the twice continuously differentiable even remainder for the
+actual Wilson block: 244 independent links, 732 real gauge coordinates
+and 80 forest Haar variables per coarse cell. It retains the complete
+lifted Majorana source polynomial, exact scalar factors, stationary
+geometry, rough contributions and both coupling marks. The
+[guard and rough-kernel repair](wilson/guarded_rough_kernel_coefficients.md)
+uses the original compact kernel at zero path average, a three-times
+continuously differentiable contour guard, and smooth extensions of
+every auxiliary Gaussian factor. No boundary derivative is omitted.
+
+[The terminal inverse](wilson/conditional_terminal_inverse.md) computes
+the classical curvature of the original 81-path soft block between
+`729/3277` and `1`. It includes the full Hessian, Haar, kernel-prefactor
+and Pfaffian endpoint. The final fine-rooted norm pays the factor 81
+when converted to a coarse-link reading. Its remainder and derivative
+prices are `162*sigma*g^2/(rho^2*r_g^2)` and
+`324*sigma*abs(g)/(rho^2*r_g^2)`. The explicit coupling window
+`g_0^4 <= 9*rho^2*r_g^2/(13108*sigma)` then gives a strict negative
+slope and a unique quantitative inverse after fixing the terminal
+physical spacing and prescribed scalar response.
+
+[The separate assembly review](reviews/wilson_complete_coupling_review.md)
+accepts this complete first-block argument. Its author's contributions
+to bounded sublemmas are disclosed and have their own distinct reviews.
+This Wilson result has box-uniform constants, but does not yet establish
+a common infinite-volume limit of the calibrated couplings. It does
+not tune the mass or wavefunction, establish actual output reentry,
+or iterate to arbitrary ultraviolet depth.
+
+Both routes are submitted for the existing default partial C16 grade.
+If accepted in the separate scoring change, each earns exactly one
+point: Wilson `1477/25 + 1 = 1502/25 = 60.08`, overlap
+`282/5 + 1 = 287/5 = 57.40`. The overlap gap to 60 is `13/5 = 2.60`.
+This research packet itself changes no score.
 
 ## A rejected interaction shortcut
 
@@ -68,11 +99,16 @@ source prescription before that average. This obstruction earns no point.
 
 ```sh
 python3 -I -B n1/research/joint60_20261211/wilson/check_su2_kernel_coupling.py
+python3 -I -B n1/research/joint60_20261211/wilson/check_guarded_rough_kernel.py
+python3 -I -B n1/research/joint60_20261211/wilson/check_marked_assembly_arithmetic.py
+python3 -I -B n1/research/joint60_20261211/wilson/check_terminal_calibration.py
 python3 -I -B n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_terminal_calibration.py
 python3 -I -B n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_volume_inverse.py
 ```
 
-The scalar replay has 35 exact assertions. The overlap first-step replay
+The Wilson replays have 35 scalar, 29 guarded-kernel, 18 marked-assembly
+and 1365 terminal assertions, totaling 1447. Its input checker verifies
+21 immutable source files with 63 hash/size checks. The overlap first-step replay
 has 123125 exact assertions, mostly unchanged hard-product constraints;
 the volume replay has 367. The separate overlap input checker verifies
 six immutable source files with 18 hash/size checks. These finite controls

@@ -32,7 +32,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
 | [`n1/research/joint60_20261210`](joint60_20261210) | 24 | Joint current, stress and contact bounds in both original compact blocks |  |
-| [`n1/research/joint60_20261211`](joint60_20261211) | 8 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
+| [`n1/research/joint60_20261211`](joint60_20261211) | 31 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 97 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
