@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+  "parent_commit": "d7953d64058acec31b4937c3bfa89d5de879fc0b",
+  "parent_tree": "76e1a62c3de4447f623bd5eaa60c4698237e4c77",
+  "scope": "Reviewed full-source connected overlap mass response on the admitted first intrinsic fiber. Research only. Original physical coarse integration, vacuum normalization and all-scale admission remain open.",
+  "score_increment": 0,
+  "unchanged_reviewed_scores": {
+    "wilson_majorana": {
+      "numerator": 1502,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 287,
+      "denominator": 5
+    }
+  },
+  "unchanged_ledger_blob": "009c35c1212384ac59a174871a67d6d1afe20243",
+  "unchanged_assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+  "verification": {
+    "exact_finite_assertions": 104856,
+    "complete_even_source_slots": 32768,
+    "independent_exterior_product_comparisons": 57,
+    "immutable_sources": 10,
+    "source_hash_length_checks": 30,
+    "analytic_review": "analytic_review.md",
+    "finite_algebra_scope_review": "finite_algebra_and_scope_review.md",
+    "interacting_haar_integral_evaluated": false,
+    "formal_verification": false
+  },
+  "artifacts": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/README.md",
+      "bytes": 8952,
+      "git_blob": "2a06f5fd5b1f0e0e8b7091581ffc9956d752a656",
+      "sha256": "bdeb209dab205bdc0a937e3ccb1c5ea5715619e44ea9e19b8356d09d03eb99c7"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/analytic_review.md",
+      "bytes": 10984,
+      "git_blob": "41a763943c52d234eadf119b74a4e6aed8365802",
+      "sha256": "4de2db9fad517f329bc30a7170eb8e78e63a2627faa3dcedb0f1816b5242e653"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/check_connected_mass_response.py",
+      "bytes": 17211,
+      "git_blob": "ccd18d00463710090170249ccf52e9c8372983c4",
+      "sha256": "c8a46678c6830c1b5808d659b936d72d03e51811dd8d102818535e79486349ac"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/check_sources.py",
+      "bytes": 1566,
+      "git_blob": "c8104ef30d1ff5dc2cc1bd5d56245209e90139e3",
+      "sha256": "b0dcd79bf54613234f12d20d120fe920ff3b5b2c7db986bcec047772ede1e9a9"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/connected_mass_response_checks.json",
+      "bytes": 1003,
+      "git_blob": "0722cccab82580b6979d09fbc7ef279e9efcd0e4",
+      "sha256": "6a17127ea2db16164a30135df03708e746af0a1a957e78e57d2989496d1876a2"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/finite_algebra_and_scope_review.json",
+      "bytes": 3142,
+      "git_blob": "55de53c95dfdc0c6f81da5acc70e8da1fa3b3606",
+      "sha256": "d561ec6c1ff040c3c864a64ff64380523d6905503aa1693795e4fee119a553d1"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/finite_algebra_and_scope_review.md",
+      "bytes": 7963,
+      "git_blob": "b6bb7a328a5f7b474164edd1385e21f9159f17d1",
+      "sha256": "583b582fe175e0f4fa1cf256322bf45e8068c44315fe1dbdbb1fc8c7986cb7a8"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/source_checks.json",
+      "bytes": 3736,
+      "git_blob": "7d20f39a19480aac05a761aee26c2299a642d1b8",
+      "sha256": "77e247ff4bf0d89b237448fe157c8c7faf3e27e4057edb323bc4a9a76ee79ec1"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/sources.json",
+      "bytes": 4707,
+      "git_blob": "ac9e66ef6001a814033929d9526ec90a41de8eab",
+      "sha256": "c3fd8c1f8429dfb3a2606f9a55b686904ce639e34100c3d11e08e512a5cc0e86"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/connected_mass_response_20261211/uniform_connected_mass_response.md",
+      "bytes": 22822,
+      "git_blob": "66dab4db1c77a14b087400c5d50930ca604109c0",
+      "sha256": "5d635af41177d4e020b609dbec2169c3812d9803e3fed347ccc22edec9e67d3d"
+    }
+  ]
+}
