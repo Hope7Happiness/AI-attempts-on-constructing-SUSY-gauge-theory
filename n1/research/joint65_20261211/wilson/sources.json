@@ -1,0 +1,84 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana65",
+  "input_main": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+  "source_records": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "local_path": "inputs/01_conditional_density_and_full_sources.md",
+      "bytes": 20024,
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "local_path": "inputs/02_wilson_mass_normalization.md",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
+      "git_blob": "6344e448e447f0f84770451e227539759b0bad19",
+      "local_path": "inputs/03_averaged_compact_block.md",
+      "bytes": 12491,
+      "sha256": "963d20c9dfb122736063557a3f6686348d5250abf2ffa54c885865911f0d99ce"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "local_path": "inputs/04_exact_blocking.md",
+      "bytes": 10334,
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md",
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "local_path": "inputs/05_donor_pressure_source_audit.md",
+      "bytes": 10654,
+      "sha256": "6ada85d5934b0be3e857c067b3c6bb1eecf1b2a296849f6a1b878e9571dffc1e"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/joint65_20261209/wilson/negative_mass_pressure.md",
+      "git_blob": "4d8cc0f45b3a4fcb7be24c2d75cd657393626c49",
+      "bytes": 16882,
+      "sha256": "9593ad86894cb18986348539f3032e7b1693255d29218fa6cd5bab41da35ba85"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py",
+      "git_blob": "8ee95c44dd46648969558866bb5d678e4faa96b6",
+      "bytes": 12544,
+      "sha256": "757a63b27d8b7453c9abfa4690e6175c3858b826167e25398be669acc7a9f1e5"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/joint60_20261211/wilson/uniform_even_coupling_remainder.md",
+      "git_blob": "58614ec642ace1f59d6bd6169097aaaec95d3503",
+      "bytes": 27643,
+      "sha256": "73b11ace529f52a2bae749dbb0d8f932d7a9df730a7b276883f83a516ba18fe7"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md",
+      "git_blob": "a144092d0e775d02d3e4663a1fd1b667d13b9374",
+      "bytes": 12235,
+      "sha256": "54d5cf85540df973cfc5cc72ae92e67cc67457dcc4070ef679b6922e488550b2"
+    }
+  ]
+}
