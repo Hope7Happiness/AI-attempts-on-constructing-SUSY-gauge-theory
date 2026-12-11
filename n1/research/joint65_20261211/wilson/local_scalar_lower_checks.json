@@ -1,0 +1,61 @@
+{
+  "fixtures": [
+    {
+      "complete_coefficient_count": 49,
+      "complete_dimension": 24,
+      "finite_ratio_checks": 6,
+      "full_saturation_coefficient": "1",
+      "independent_mass_count": 2,
+      "inverse_form_checks": 3,
+      "label": "noncommuting_two_slice_nonuniform_mass",
+      "polynomial_sha256": "fc1ca5aa5896b5f1d83655ac68f8762295b57885ad06b9258c7a7d55b8e5fb11",
+      "vacuum_zero": false
+    },
+    {
+      "complete_coefficient_count": 49,
+      "complete_dimension": 24,
+      "finite_ratio_checks": 6,
+      "full_saturation_coefficient": "1",
+      "independent_mass_count": 2,
+      "inverse_form_checks": 3,
+      "label": "free_thermal_two_slice_full_spin_color",
+      "polynomial_sha256": "da909f43b2438bdae5377e212b652d2d5bf1a043896b8fd60faa62e71267c421",
+      "vacuum_zero": false
+    },
+    {
+      "complete_coefficient_count": 49,
+      "complete_dimension": 24,
+      "finite_ratio_checks": 4,
+      "full_saturation_coefficient": "1",
+      "independent_mass_count": 2,
+      "inverse_form_checks": 2,
+      "label": "thermal_zero_mode_with_source_saturation",
+      "polynomial_sha256": "ef7311318783f60c36336be2b26e3ebe3382603d1eddb5370ebb287741ccc662",
+      "vacuum_zero": true
+    }
+  ],
+  "inherited_exact_fixture_assertions": 568,
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "new_exact_assertions": 633,
+  "passed": true,
+  "scope": "Exact rational full Wilson matrices, complete local scalar Pfaffians, nonuniform inverse forms and saturation. No Haar simulation, source hierarchy limit or score certification.",
+  "source_checks": [
+    {
+      "git_blob": "8ee95c44dd46648969558866bb5d678e4faa96b6",
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py"
+    },
+    {
+      "git_blob": "30d66b0d14c94e22fc72dc81e2c323fbcdf83b6d",
+      "path": "n1/research/joint60_followup_20261209/wilson/local_mass_history_bound.md"
+    },
+    {
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md"
+    },
+    {
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "path": "n1/research/joint65_20261211/wilson/inputs/02_wilson_mass_normalization.md"
+    }
+  ],
+  "sympy_version": "1.14.0"
+}

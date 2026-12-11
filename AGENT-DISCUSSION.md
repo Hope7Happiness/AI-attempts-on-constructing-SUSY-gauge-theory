@@ -6098,3 +6098,86 @@ The signed reviews are internal AI mathematical reviews under Li Botao;
 they are neither external human refereeing nor Lean verification.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
+
+
+## 2026-12-11: every-degree Wilson scalar comparison and complete second-lift responses
+
+Human operator: Li Botao (李博滔). Integration: ChatGPT GPT-6 Astra Pro
+`/root`. Wilson author: `/root/wilson_research`; overlap author:
+`/root/overlap_research`. Distinct analytic review:
+`/root/scope_audit` and `/root`, with the reciprocal Wilson cross-review
+and final receipt audit recorded in the packet. The original second-lift
+draft is by ChatGPT GPT-6.2. These are internal AI reviews from the same
+model family; they are not external human refereeing or formal verification.
+Input main: `9190bc865d835b542d7673c72288c693a22b77cb`.
+Existing PR #434 input: `717cb1e86cf19a9c4639850132b36b4a25331d2b`.
+Issues #134, #270 and #305; the existing routes and owners remain.
+
+1. [Wilson local scalar coefficients](n1/research/joint65_20261211/wilson/local_scalar_lower_comparison.md).
+   At nonnegative bare mass, every local scalar coefficient of degree
+   zero through six per site, divided by the original physical vacuum,
+   lies between `product binom(6,k_y)/(8+m)^(k_y)` and
+   `product binom(6,k_y)/(1+m)^(k_y)`. The new lower comparison is
+   pointwise before the original gauge integration. A separate
+   reciprocal-Pfaffian polynomial argument proves every degree; a
+   pointwise value inequality alone is not used to infer coefficient
+   order. Together with the prior integrated upper comparison this
+   bounds the absolute signed coupling primitive of the marked-minus-
+   vacuum energy expectation by `(sum k_y) log((8+m)/(1+m))`.
+   This pays that normalization estimate for the entire additive scalar
+   family, including saturation, while ordinary gluino/current sources
+   and the physical critical trajectory remain open.
+
+2. [Actual second inherited lift](n1/research/joint65_20261211/second_inherited_lift.md).
+   The original PR #434 proof is now separately reviewed and its
+   exponential conjugation direction is corrected explicitly. The
+   full Wilson hard-product inverse bound is 559872 on the declared
+   signed mass interval; the actual integrated overlap inverse bound
+   is 15676416 on its declared intrinsic domain. Every retained,
+   mixed and contact Gaussian source block and the entire translated
+   nonquadratic exponential remain. The counterexample to transferring
+   a hard-history gap to an averaged compact Wilson kernel is retained.
+
+3. [Overlap real responses](n1/research/joint65_20261211/overlap/inherited_lift_real_responses.md).
+   The actual integrated second inverse, its Pfaffian and all next
+   Gaussian source blocks have volume-uniform weighted and rooted
+   bounds for every prescribed finite real coarse-coordinate jet order
+   on the stated domain. All original mass/source prefactors remain.
+   A derivative majorant does not provide the missing finite
+   functional-dependency representation for the next compact integral.
+
+4. [Overlap local physical mass](n1/research/joint65_20261211/overlap/local_scalar_monotonicity.md).
+   The exact half-overlap circle yields the original additive vacuum
+   lower factor `product ((1+M_y+r_y)/(1+M_y))^6` for arbitrary
+   nonnegative local profiles. Under the original symmetric local
+   physical mass congruence, the Pfaffian normalization cancels this
+   factor exactly. The full physical Pfaffian is therefore monotone
+   under arbitrary ordered local mass increases in [0,1], before and
+   after the original gauge integration. The proof retains the complete
+   source rescaling, Berezin factor and doubled-source pair contact.
+   Zero pointwise vacua and mass-one endpoints are included by the
+   stated continuity arguments. No physical source upper bound or
+   physical coefficient positivity is inferred.
+
+Actually executed: 223421 original second-lift assertions; 3119 independent
+exterior-algebra assertions; 633 new plus 568 inherited Wilson assertions;
+116 overlap real-response assertions; 205 overlap local-mass assertions.
+The component receipts bind exact proof/checker/source bytes. An additional
+distinct audit verified 32 records and 76 byte/hash fields in the first
+three component reviews with zero mismatches. These are finite algebraic
+controls, not physical Haar integration. The local checkout is partial;
+no full-repository validation is claimed. The changed research-index row
+is regenerated from the complete immutable Git tree inventory.
+
+The canonical PR #430 assessment remains `c94685fdb1c1a903d68e0e84207d3f901c680401`:
+Wilson `1502/25 = 60.08`, overlap `287/5 = 57.40`; completed-gate
+weights remain `1012/25 = 40.48` and `184/5 = 36.80`. This continuation
+awards zero points and changes no scoring criterion, grade or dependency.
+
+Next: the original physical gluino/current source upper bounds on the
+coupled critical trajectory, the complete connected norm of the translated
+nonquadratic integral, its actual compact gauge representation and the
+next overlap compact complement. The new scalar and derivative results
+supply their stated inputs; they do not close these remaining obligations.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
