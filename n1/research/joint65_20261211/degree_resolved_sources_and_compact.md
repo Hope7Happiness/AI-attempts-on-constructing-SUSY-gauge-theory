@@ -11,7 +11,7 @@ No new grade requested. Candidate pending distinct-family analytic review.
 
 Keep the complete original doubled source prescription, including its
 subtractive contact, as in overlap_local_response_cofactors.md (4)--(10).
-For any positive marked profile r on the row support S and zero elsewhere,
+For any marked profile 0<r_y<=1 on the row support S and zero elsewhere,
 write the physical local polynomial along that ray as
 
     P_{t r}(U) = sum_{j=0}^{6|S|} p_j(U;r) t^j.
@@ -197,8 +197,11 @@ The same full moment estimate yields
     exp(||I_bad||_{H,ext,1}) product_{X in A}(f_X-1)
                                product_{X not in A} f_X.         (8)
 
-These exact marked relative polynomials sum to the full unmarked
-compensation when expanded in subsets. They keep the original
+For the exact subset expansion of the unmarked compensation, use the
+exponential minus one at the selected sites and the constant one at the
+unselected sites. Equation (8), in contrast, bounds a specified marked
+insertion in the presence of all other compensators; do not sum (8) as
+an identity of the unmarked polynomial. They keep the original
 quadratic through exact compensation; all inherited mixed, contact,
 and generated interaction terms remain. Equation (8) is an estimate
 for the entire external polynomial, not its connected logarithm.
