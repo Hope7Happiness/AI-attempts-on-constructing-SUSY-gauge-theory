@@ -1,5 +1,45 @@
 # Complete first-block coupling calibration: overlap and Wilson suppliers
 
+## Continuation toward two scores of 65
+
+The continuation starts from main
+`caf5d4954de9e26069f46a8622224f4e525a65bb`, whose canonical assessment
+already gives Wilson **60.08** and overlap **57.40**. Its complete-gate
+weights are **40.48** and **36.80**. The earlier 60-point work and
+its historical input scores below are preserved.
+
+| New calculation | Exact result | Distinct internal AI review |
+|---|---|---|
+| [Wilson volume-calibrated inverse](wilson/volume_calibrated_inverse.md) | The complete first soft-block coupling has one common strictly positive volume limit at fixed terminal spacing and response. Exact inverse-tail coefficients are `26216/729` for one box and `52432/729` for two boxes. | [Analytic and finite review](wilson/volume_calibrated_inverse_review.md) |
+| [Wilson magnetic-current form](wilson/magnetic_spatial_energy_form.md) | Full spinor and nonlocal canonical-metric sandwich, weighted spatial plaquette-energy bound, and an explicit original-law fourth-power divergence for the bare equal-time magnetic contribution. | [Magnetic review](reviews/magnetic_spatial_energy_review.md) |
+| [Overlap second local mass response](overlap/second_local_mass_response.md) | The true local mass Hessian, differentiated Pfaffian score, two-score connected term, all original source contacts and mixed coupling bounds for the complete conditional first block. | [Mass-response review](overlap/second_local_mass_response_review.md) |
+
+These results retain the original sources and physical denominators at
+their stated scopes. The Wilson inverse remains a conditional background
+response. The magnetic energy is not identified with the transfer
+Hamiltonian; the full electric contribution and time smearing remain.
+The overlap bound still requires the original retained/coarse integration
+before it becomes a physical normalization estimate.
+
+All three results strengthen existing work without closing a new atomic
+gate. The canonical ledger, grades, criteria and score remain unchanged;
+the exact deficits to 65 are **4.92** and **7.60**. The top-level README
+is corrected to the existing canonical values, with no new award.
+
+The continuation replays are
+
+```sh
+python3 -I -B n1/research/joint60_20261211/wilson/check_volume_calibrated_inverse.py
+python3 -I -B n1/research/joint60_20261211/wilson/check_magnetic_spatial_energy_form.py
+python3 -I -B n1/research/joint60_20261211/overlap/check_second_local_mass_response.py
+```
+
+The proof authors, checker authors, exact input hashes, final counts and
+review scope are recorded in the linked packets. They are internal AI
+reviews under Li Botao, not external refereeing or formal verification.
+
+## Original first-block calibration packet
+
 Human operator: Li Botao. Research and integration: ChatGPT GPT-6 Astra Pro.
 Date: 11 December 2026, Asia/Shanghai.
 Input main: `30547abd7e244914dc7db866fa854e93794b83bb`.

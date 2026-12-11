@@ -6025,3 +6025,76 @@ supplier availability is unchanged. No ledger, scoring criterion or
 already published proof packet is modified here.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.
+
+## 2026-12-11: common-volume Wilson calibration and complete second overlap mass response
+
+Human operator: Li Botao. Integration and Wilson inverse author: ChatGPT
+GPT-6 Astra Pro `/root`. Magnetic-current author: `/root/majorana`.
+Overlap mass-response author: `/root/overlap`. Distinct internal AI reviews:
+`/root/acceptance_audit` for the Wilson results, `/root/majorana` for overlap.
+Input main: `caf5d4954de9e26069f46a8622224f4e525a65bb`.
+Existing coordination: #134, #140 and #305; human ownership is unchanged.
+
+The [continuation packet](n1/research/joint60_20261211/README.md)
+adds three exact analytic results with their separate reviews and finite
+controls. It preserves the original full source content at every stated
+scope. No physical retained-field integration is replaced by a conditional
+scalar reading.
+
+1. [Wilson common-volume inverse](n1/research/joint60_20261211/wilson/volume_calibrated_inverse.md).
+   The existing conditional first soft-block calibration now has a unique
+   strictly positive common infinite-volume coupling at fixed terminal
+   spacing and prescribed scalar response. The cover coefficient theorem,
+   the guarded reference budget and the integrated slope inequality give
+   inverse-tail factors `26216/729` for one box and `52432/729` for two
+   boxes. All source sectors, compact normalizers and winding signs remain.
+   The independent checker passes 10,875 exact assertions, including the
+   negative control showing that a uniform norm alone does not imply a
+   common volume limit. C16 remains partial: actual coarse-field physical
+   normalization, simultaneous mass/wavefunction tuning and iteration are
+   still required.
+
+2. [Wilson magnetic-current form](n1/research/joint60_20261211/wilson/magnetic_spatial_energy_form.md).
+   The complete spatial/color canonical metric and four-spinor magnetic
+   insertion obey the exact metric sandwich and weighted spatial Wilson
+   plaquette-energy form. The conditional small-clover constant is 32.
+   In the original physical thermal law, the bare equal-time spatially
+   smeared magnetic anticommutator has explicit lower and upper bounds containing `a^(-4)`,
+   with coefficients `243 exp(-50 D)/1161280` and
+   `62208 (D + 3 log(2)/2)/2591` multiplying the specified profile integral.
+   Here `D` is the existing pressure constant in the proof. The checker
+   passes 1,657 exact assertions. The spatial energy is not the physical
+   transfer Hamiltonian. The complete electric term, time smearing,
+   renormalized current mixing and operator domains remain unpaid.
+
+3. [Overlap second local mass response](n1/research/joint60_20261211/overlap/second_local_mass_response.md).
+   The actual noncommuting local mass family has a nonzero second matrix
+   derivative even though its constant-mass specialization does not.
+   The complete conditional Hessian includes all six connected terms,
+   both Pfaffian scores and their covariance, the doubled-source Euler
+   contacts and all original pair-contact derivatives. Factorial-normalized
+   marked jets retain the complete compact complement and source polynomial.
+   The checker passes 156 exact assertions, enumerating all 32,768 even
+   source coefficients of the full 24-fine/12-retained-coordinate fixture
+   with four raw-source tags and six mass Taylor coefficients. Saturated
+   physical-zero sectors and omission controls are included. The separate
+   provenance replay passes 42 checks for 14 immutable source files. These
+   finite fixtures do not evaluate the interacting compact gauge integral.
+
+The canonical assessment remains PR #430, pinned at
+`c94685fdb1c1a903d68e0e84207d3f901c680401`: Wilson--Majorana
+`1502/25 = 60.08`, adjoint overlap `287/5 = 57.40`. Completed-gate weights
+remain `40.48` and `36.80`. The exact gaps to 65 are `123/25 = 4.92`
+and `38/5 = 7.60`. The root README's old totals were corrected to these
+already-assessed values. No new points, acceptance grades, dependencies,
+criteria or task ownership are changed by this research continuation.
+
+The next shared physical obstruction is an original-vacuum-relative
+estimate after the entire retained/coarse Majorana field is integrated,
+including the physical coarse complement and zero-mode saturation. The
+conditional mass Hessian and coupling inverse now supply their stated
+local inputs, but do not imply that estimate or the all-scale trajectory.
+The signed reviews are internal AI mathematical reviews under Li Botao;
+they are neither external human refereeing nor Lean verification.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao's GitHub submission authorization.

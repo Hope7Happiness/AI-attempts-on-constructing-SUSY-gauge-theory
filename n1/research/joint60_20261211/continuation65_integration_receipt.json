@@ -1,0 +1,200 @@
+{
+  "status": "local_validation_passed",
+  "input_main": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+  "input_tree": "2ece8f0eb22bbe529157958c41a3f91d648781f1",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "integration": "ChatGPT GPT-6 Astra Pro /root",
+  "reviews": "Distinct internal AI analytic and scope reviews; same model family, no external refereeing or formal verification.",
+  "new_scientific_files": [
+    {
+      "path": "n1/research/joint60_20261211/overlap/check_second_local_mass_response.py",
+      "bytes": 15610,
+      "git_blob": "c2ec1967436b26b548ae3abf38eed59acee01f86",
+      "sha256": "47ed0aa45d92e4129f7a8d287d109bd41f1b030d6267c7ce28aa6a3106456262"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/check_second_local_mass_sources.py",
+      "bytes": 1829,
+      "git_blob": "e6891bf30b9abe6427895437f5880f9f20276c87",
+      "sha256": "204bfa8d3e8af72011a160de0658a60d2e1b5d860e68df5ef8ed8b7f1008ecf6"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/second_local_mass_checks.json",
+      "bytes": 1360,
+      "git_blob": "47842ee658e97e77d7eef755b2f56b9c6b422724",
+      "sha256": "08371ca9bb397a00028c9e12343a3f39f3c9a8820dcc5cb9e0935f6ec74f2051"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/second_local_mass_response.md",
+      "bytes": 25404,
+      "git_blob": "11fdf83a2ae97ac742dc9dc6351050ee90c61cc3",
+      "sha256": "b849ab34dd50e45d11f803fbc0f5aacadcc125fc1393b8cb7ced7e2e9e6f7a59"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/second_local_mass_response_review.md",
+      "bytes": 12821,
+      "git_blob": "5b44d8645c74d19938c0049273ee002d266db49c",
+      "sha256": "6c45644aaaddc16da3df0862f78c9f7a2c0297556c73d4973613f354db9628ac"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/second_local_mass_source_checks.json",
+      "bytes": 6360,
+      "git_blob": "462c43e645a776c4eb09d88034d85892652a7330",
+      "sha256": "ce48b043e6ef4f055b61d31cd971534a06d40a4012c5cf1c539aee9f41ff59f7"
+    },
+    {
+      "path": "n1/research/joint60_20261211/overlap/second_local_mass_sources.json",
+      "bytes": 12236,
+      "git_blob": "f988441eef8b362e4bd3e728485118add42aa8b1",
+      "sha256": "3ac16885c80380ebb259457cd2c395d3e9fe0e350ffbbefa31c757be7d200303"
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/magnetic_spatial_energy_review.md",
+      "bytes": 7096,
+      "git_blob": "d94b8e101a25837aca3a1f3bf0c38ed65b42a108",
+      "sha256": "93a18ca313f419fc41f280ef4dbb9de5cd15dd4ab684bf519f6576e286195858"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/check_magnetic_spatial_energy_form.py",
+      "bytes": 11612,
+      "git_blob": "6c33a9671e4b23d1b548c7d92a0158f01a4bc86e",
+      "sha256": "60830973c7d116f988a1afadb0ea234cabd266e1553b44bfaae55a7c4c0cf443"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/check_volume_calibrated_inverse.py",
+      "bytes": 8379,
+      "git_blob": "c1ea2c16a6a2d8b6405e0600b0b19b53a8035082",
+      "sha256": "17ce7f634fc3bf5da0ecbe9c5612c34979b1371017a2cbc824cbfe19e1c73b9d"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/magnetic_spatial_energy_checks.json",
+      "bytes": 696,
+      "git_blob": "7d0fd0d0df2deed2f4fde7ae182c31f748d5fcb9",
+      "sha256": "85b4cd9d787d5cb68d695d93181a158405aa32b21554fe45a2a2654ead925259"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/magnetic_spatial_energy_form.md",
+      "bytes": 13957,
+      "git_blob": "a14a77b9bd76250ac622b4dc4aac1880644557d1",
+      "sha256": "1ce128b5c3c371835adf66eb7505de85af4f1076ebe02dbf1d311219e87908e5"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/magnetic_spatial_energy_sources.json",
+      "bytes": 1419,
+      "git_blob": "22b66706d1e583ba24ca8174fac225d0ec90259f",
+      "sha256": "965c6513ec4574c89755c0f15132bd97e1d440518d2410b50e7509ec91655073"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/volume_calibrated_inverse.md",
+      "bytes": 9804,
+      "git_blob": "192d8fe249d6e502258076d3f1d6293bdd84d96b",
+      "sha256": "ed937ec17d299b31d169ac626342f72df16defed296874848ee4fe33bc1e1831"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/volume_calibrated_inverse_checks.json",
+      "bytes": 3093,
+      "git_blob": "5fe697df1ed46da93de69ce521797b5bc1462f95",
+      "sha256": "a77d59f027bf8e2a5022eb53d909b87ddfa70d131ab2d3aefd7de86cdf819588"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/volume_calibrated_inverse_review.md",
+      "bytes": 7460,
+      "git_blob": "84cc9ea979f8a9b2300214045e038504aecd7756",
+      "sha256": "f5d1faae5f4a3265915aa7c23c8964dc47c43404d6ecec789eafa496d8741ae8"
+    }
+  ],
+  "scores": {
+    "wilson_majorana": "1502/25 = 60.08",
+    "adjoint_overlap": "287/5 = 57.40",
+    "score_change": "0 for each route",
+    "deficits_to_65": {
+      "wilson_majorana": "123/25 = 4.92",
+      "adjoint_overlap": "38/5 = 7.60"
+    },
+    "complete_gate_weights": {
+      "wilson_majorana": "40.48",
+      "adjoint_overlap": "36.80"
+    },
+    "assessment_pin": "c94685fdb1c1a903d68e0e84207d3f901c680401"
+  },
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/joint60_20261211/wilson/check_volume_calibrated_inverse.py",
+      "result": "passed",
+      "exact_assertions": 10875
+    },
+    {
+      "command": "python3 -I -B n1/research/joint60_20261211/wilson/check_magnetic_spatial_energy_form.py",
+      "result": "passed",
+      "exact_assertions": 1657
+    },
+    {
+      "command": "python3 -I -B n1/research/joint60_20261211/overlap/check_second_local_mass_response.py",
+      "result": "passed",
+      "exact_assertions": 156
+    },
+    {
+      "command": "python3 -I -B n1/research/joint60_20261211/overlap/check_second_local_mass_sources.py --source-root /workspace/scratch/1aa333b67144/overlap-work/second-mass-inputs",
+      "result": "passed",
+      "source_files": 14,
+      "exact_checks": 42
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "result": "passed: 43 tasks, 45 PR snapshots, pinned assessment intact"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "result": "valid: 75 milestones, 86 atomic gates, total weight 100; Wilson 60.08, overlap 57.40"
+    }
+  ],
+  "protected_parent_files": [
+    {
+      "path": "n1/milestones/ledger.json",
+      "bytes": 2829019,
+      "git_blob": "009c35c1212384ac59a174871a67d6d1afe20243",
+      "sha256": "9f2fc72750840f551c66a77b0a7c644ef2539e79123698f62f05f2f9996935d8"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "bytes": 1974149,
+      "git_blob": "97a6fd13834e453e33fb069e5df5280beb2a75df",
+      "sha256": "434cfa58d7cbcff6309175b9bd201a2e6a3bfb3f5b5b48ddeed4c72451150abe"
+    },
+    {
+      "path": "n1/milestones/assessment.json",
+      "bytes": 63205,
+      "git_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+      "sha256": "8d2babe0219df7ffa2200457a2f3a44ced95d2b2b1f0ace43e3b9a834b9f59b6"
+    },
+    {
+      "path": "coordination/project.json",
+      "bytes": 115453,
+      "git_blob": "464b1cc4a7a7d65a061cffda9153726b25ba0a33",
+      "sha256": "76e6c6ee3cfb446fcf6d37f3630e7494e1fc27f1f220917c3d73cd7e300647f4"
+    },
+    {
+      "path": "coordination/assessment.json",
+      "bytes": 63205,
+      "git_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+      "sha256": "8d2babe0219df7ffa2200457a2f3a44ced95d2b2b1f0ace43e3b9a834b9f59b6"
+    },
+    {
+      "path": "coordination/tasks.json",
+      "bytes": 143402,
+      "git_blob": "a04111f0fa7c370273c665f0829bba40b9d30365",
+      "sha256": "9dc1758185dd6bd86ae7b4ee915fa2b754eff5fa3da658a48c739f8b9a816544"
+    },
+    {
+      "path": "COORDINATION.md",
+      "bytes": 74795,
+      "git_blob": "e85a1257e01b86a316ac04b3ae9646f8ad12b3a2",
+      "sha256": "e4d392fc1745e0eed78555c74a308d747fb943f9aed835b513b83369bc094b63"
+    }
+  ],
+  "discussion_update": "Append-only; the complete 712412-byte parent prefix is preserved with Git blob 4abec925d28a253caf66c82936ef3f050bf5af9f.",
+  "index_method": "Original generator on complete parent Git-tree path metadata with exact title-source bytes, plus every new deliverable. The unmodified parent INDEX was reproduced before the continuation. Publication includes the generated index; remote tree preservation is checked separately before the commit is created.",
+  "scope": "Exact finite algebra and immutable source checks accompany separately reviewed analytic proofs. No original interacting gauge integral evaluation, all-scale physical trajectory, continuum theory or additional milestone credit is certified."
+}
