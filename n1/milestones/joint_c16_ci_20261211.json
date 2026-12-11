@@ -58,6 +58,25 @@
   "check_commands": 2,
   "all_passed": true,
   "coordination_copy_exact": true,
-  "publication_pin_state": "Explicit repository-supported pending commit/PR fields until the canonical assessment is actually published; final pointer resolution is separately checked.",
-  "scope": "Required accounting/provenance/rendering regressions only. Scientific acceptance is the separately signed immutable joint C16 scope review, not these tests."
+  "publication_pin_state": "Resolved to the actual canonical assessment commit c94685fdb1c1a903d68e0e84207d3f901c680401 and actual pull request 430; no pending pins remain.",
+  "scope": "Required accounting/provenance/rendering regressions only. Scientific acceptance is the separately signed immutable joint C16 scope review, not these tests.",
+  "final_pointer_checks": {
+    "source_commit": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+    "pull_request": 430,
+    "assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+    "commands": [
+      {
+        "command": "python3 -I -B coordination/manage.py check",
+        "exit_code": 0,
+        "tasks": 43,
+        "pull_request_snapshots": 45
+      },
+      {
+        "command": "python3 -I -B n1/milestones/test_graded_scoring.py GradedScoring.test_13_coordination_copy_accepts_the_graded_assessment",
+        "exit_code": 0,
+        "tests_run": 1
+      }
+    ],
+    "coordination_copy_exact": true
+  }
 }

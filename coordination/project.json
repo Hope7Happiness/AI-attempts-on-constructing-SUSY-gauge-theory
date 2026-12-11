@@ -5,17 +5,13 @@
   "observed_main": "ebf7797977670bd6c550ebc90cb76f057abc928a",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "0000000000000000000000000000000000000000",
+    "commit": "c94685fdb1c1a903d68e0e84207d3f901c680401",
     "branch": "work/joint60-c16-assessment-20261211",
-    "pull_request": 0,
+    "pull_request": 430,
     "assessment_path": "n1/milestones/assessment.json",
     "assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
     "assessed_main": "ebf7797977670bd6c550ebc90cb76f057abc928a",
-    "proof_commit": "8ecdee4a745432d4ffd613b54054cffe6682b720",
-    "pending_pins": [
-      "commit",
-      "pull_request"
-    ]
+    "proof_commit": "8ecdee4a745432d4ffd613b54054cffe6682b720"
   },
   "routes": [
     {
@@ -391,6 +387,14 @@
       "head_sha": "8ecdee4a745432d4ffd613b54054cffe6682b720",
       "base_ref": "main",
       "role": "Merged research at ebf7797977670bd6c550ebc90cb76f057abc928a. Distinct internal analytic and literal criterion reviews accept only the existing default partial C16 on both routes. The complete Wilson coupling remainder and inverse, and overlap conditional terminal and volume inverses, retain every original variable and source coefficient. Physical coarse integration, coupled tuning and arbitrary ultraviolet recursion remain open. Research publication itself awards zero points."
+    },
+    {
+      "number": 430,
+      "title": "Assess reviewed C16 calibration: 60.08 Wilson and 57.40 overlap",
+      "head_ref": "work/joint60-c16-assessment-20261211",
+      "head_sha": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+      "base_ref": "main",
+      "role": "Immutable canonical assessment checkpoint. Only the two C16 open-to-default-partial changes add one point per route. This row pins the actual scientific assessment commit; a subsequent commit resolves the exact coordination pins and awards no further credit. All original criteria, weights, dependencies, source availability and previous payloads remain."
     }
   ],
   "research_priority": {
