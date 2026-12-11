@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "files": 10,
+  "exact_checks": 30,
+  "manifest_sha256": "c3fd8c1f8429dfb3a2606f9a55b686904ce639e34100c3d11e08e512a5cc0e86",
+  "scope": "Source provenance only; no analytic proof certification.",
+  "records": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/local_mass_full_output_identification.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "6cbffce754935004ea3fce40f493be3dfdd11c57",
+      "sha256": "085c3711727fad4e7544ad3d402fcbaf38c36d41587a4424ae78e406f0e57eea",
+      "byte_length": 16528
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "f147a4b3a61fe622be2d04e432dcf75577bb3149",
+      "sha256": "37afa5c959a3bfae9bd86406d6304887afddd9a0db3510e57c269229e95f7425",
+      "byte_length": 10234
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+      "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484",
+      "byte_length": 7838
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "byte_length": 14252
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob": "076f60f1139c421823687f582f4d9afa046122e6",
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "byte_length": 8699
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "byte_length": 16079
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "byte_length": 12341
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "git_blob": "a67850ec843abc8e7ffcdafa965e80ceb9f71194",
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "byte_length": 11739
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "commit": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "git_blob": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "byte_length": 11898
+    },
+    {
+      "path": "n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "commit": "64911eb18b25fcc04419b0b864dbc9ea8f7acb10",
+      "git_blob": "53376ad07a14fd4da4136cc5ba07044273839811",
+      "sha256": "7588385efade62849e237948b98e5de2667da11266619bff191afd3f34fcf8ab",
+      "byte_length": 27807
+    }
+  ]
+}
