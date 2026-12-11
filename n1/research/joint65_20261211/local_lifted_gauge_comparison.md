@@ -129,9 +129,9 @@ by (1),(3). Equation (4)'s argument now gives
 
     |log(q_9(U')/q_9(U))| <= 25194240 k.                  (6)
 
-This is a bound for the actual full second gauge-integrated density
-at zero final retained fields and zero odd sources, before the
-last Haar integration. The original intermediate Haar and Berezin
+This is a bound for the pointwise fine-history integrand of the
+actual full second gauge-integrated density at zero final retained
+fields and zero odd sources, before the composed Haar integration. The original intermediate Haar and Berezin
 integrations are exactly those of the composed kernel. It is not
 the Pfaffian of the average of the first retained matrix. In
 particular the inherited quadratic and its complete nonquadratic
@@ -222,12 +222,11 @@ products and inverses. Therefore
 Indeed each unitary plaquette word changes by at most the sum
 of its link distances, its normalized trace difference is
 bounded by that word norm, and each fine link occurs six times.
-For a single plaquette the word distance is at most 8 rho:
-each individual solved link changes by at most the sum of
-its free-link changes, which is bounded by (b-1)rho for a
-length-b path. More generally the sum of the four changes
-is at most 4 b rho. We use this latter bound, including
-when multiple free links on a single edge are changed.
+For a single plaquette each individual solved link changes by
+at most the sum of its free-link changes, bounded by (b-1)rho
+for a length-b path. The sum of the four changes is therefore
+at most 4 b rho, including when multiple free links on a
+single edge are changed.
 
 On Wilson (scale three or nine), let U_ref be a minimizer of
 E_loc over the k compact variables with all other variables
