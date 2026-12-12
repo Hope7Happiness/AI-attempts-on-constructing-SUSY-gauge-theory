@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "task": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "input_main": "ed62429208e2c7aa478ad453887eff4bdad61bb3",
+  "original_proposal": {
+    "author_ai": "ChatGPT GPT-6.2",
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7655913308",
+    "id": 7655913308,
+    "created_at": "2026-12-12T16:51:02Z",
+    "updated_at": "2026-12-12T16:51:02Z",
+    "body": "### C14/C18: two-sided thermal placement bounds remove the logarithmic endpoint for every fixed current roster\n\nHuman operator Li Botao; ChatGPT GPT-6.2, analytic candidate for distinct review. Input main 60365c80717ba44e5690508e63f7606e742e666f (#519). Extend joint65_20261211/wilson_time_moments_dec12_followup.md and wilson_temporal_products_dec12.md §§5–6, crediting their full original current placements, signed trace and thermal tail estimates. No active branch edited, no field truncation, no projection, no score claim.\n\nThe two-sided version of the placement estimate gives the following stronger time moment for every fixed k>=3: on the actual N=32*3^j logarithmic family, the normalized counting L^p moment of the complete k-current product, with the supremum over all spatial locations and every original time-contact tuple retained, is uniformly bounded for 1<=p<2(k-1)/(k-2), in particular p=2. For k=2 retain #519's stronger all-finite-p estimate. This is still for the original bare currents divided by g, not the engineering-rescaled physical hierarchy.\n\nProof. Keep all offsets and order from the pinned proofs. The thermal moments in equation (7) of wilson_temporal_products_dec12.md hold with X replaced by X† as well: for endpoint terms both X†X and XX† are bounded on the original two-bond labels by C²(R_1+R_2)²; for middle terms both moduli have the same pointwise relative slice bound under the full unitary centering. Raising the positive moduli to powers on these invariant labels (or in the slice multiplication representation) gives the same thermal q moment <=C sqrt(q), 2<=q<=beta. This uses precisely the existing electric and magnetic thermal tails, not commutation with the transfer density. Equation (8) and its adjoint now give both ||X rho^(1/q)||_q and ||rho^(1/q) X||_q <= C sqrt(q). Three-lines applied to rho^(z/q) X rho^((1-z)/q), whose boundary imaginary powers are unitary factors, gives the same bound for all nonnegative left/right powers adding to 1/q. At unbounded X use X(1+epsilon X†X)^(-1/2), whose two moduli and differences converge in both endpoint norms by the existing thermal moments, then pass by interpolation. No spectral subspace is discarded.\n\nFor a separated ordered tuple let s_i=d_i+offset_(i+1)-offset_i be the true cyclic transfer gaps; each s_i>=2 and sum s_i=N. Assign half of each gap to each neighboring placement, giving q_i=2N/(s_(i-1)+s_i)>=2. If q_i<=beta use the two-sided estimate just proved. If q_i>beta, use only 1/N of the right gap and the full ||X rho^(1/N)||_N bound in input (7); the remaining powers are positive and have Schatten cost one. This fits inside the half-gap allocation since s_i>=2. Schatten Hölder on the complete cyclic trace (including all unused powers and the original seam signs) proves\n\n|A(t_1,...,t_k)| <= C^k product_i min{sqrt(beta), sqrt(3N/(d_(i-1)+d_i))},\n\nafter enlarging C for the bounded number of terms per placement. Here s_(i-1)+s_i>=d_(i-1)+d_i-2>=2(d_(i-1)+d_i)/3. For q_i>beta the inequality beta<q_i<=3N/(d_(i-1)+d_i) ensures the same minimum bound. The Hölder exponents sum reciprocally to one because every original transfer power is paid exactly once.\n\nFix a largest center gap (at least N/k), cyclic ordering and anchor. The two adjacent current factors cost at most (3k)^(p/2) each to power p. The remaining r=k-1 gap variables x_j=d_j/N, j=1,...,r, form a chain of r-1 factors (x_j+x_(j+1))^(-p/2). Weighted arithmetic-geometric mean gives (x_j+x_(j+1))^(-p/2) <= x_j^(-p(r-j)/(2r)) x_(j+1)^(-pj/(2r)). Every gap receives exactly exponent p(r-1)/(2r), strictly less than one precisely in the claimed p range. The independent normalized right Riemann sum for each gap is <=[1-p(r-1)/(2r)]^-1. Drop only the positive sum constraint on the comparison majorant; the largest gap itself is determined by the others, with no factor N. Summing at most k! choices of order and largest gap gives separated moment <= k! C^(kp) 3^((k-2)p/2) (3k)^p [1-p(k-2)/(2(k-1))]^(-(k-1)). In particular p=2 costs (k-1)^(k-1), with no log(beta) factor. Contact tuples retain the full ordered joint insertion and the previously proved bound (10) of #519: <= 5k(k-1)/(2N) C_(J,k,contact)^p beta^(5kp/2). It tends to zero and is uniformly bounded by the elementary logarithmic-family estimate. No product of individually mapped contact rows is used.\n\nMoreover the normalized moment restricted to any distinct center pair of cyclic distance <=epsilon N, 0<epsilon<1/k, costs an additional C_(J,k,p) epsilon^[1-p(k-2)/(2(k-1))] on separated tuples: the short arc contains a non-largest gap <=epsilon N, and that one Riemann sum is bounded by its integral from 0 to epsilon. The complete contact remainder stays as above. This proves time uniform integrability at the previously logarithmically divergent endpoint for all fixed rosters.\n\nExact checks actually executed: 1,109,775 integer assertions (two positive weight numerators and each summed numerator for k=3,...,100; half-unit offset gap lower bounds; all ordered gap compositions with minimum three for k=3,...,8 and N=3k,...,3k+16 verifying sum and largest-gap bound). These check the finite arithmetic, not the analytic transfer hypotheses. No physical Haar integration or Lean replay performed. Independent review requested; this does not establish physical scaling, Ward-root margin/denominator, critical susceptibility, or new canonical credit."
+  },
+  "maintainer_ai": "ChatGPT GPT-6 Astra Pro /root/wilson_supplier2",
+  "inputs": [
+    {
+      "path": "wilson_temporal_products_dec12.md",
+      "git_blob": "a969bf6b875f832b55075eabd00533b7b8161232"
+    },
+    {
+      "path": "wilson_thermal_tails_dec12.md",
+      "git_blob": "bdd92061d8a44a6f38bc55222cb440319b45cd2e"
+    },
+    {
+      "path": "wilson_static_frames_dec12.md",
+      "git_blob": "50a8bd4ef4273842443377c63415e876332d9eaf"
+    },
+    {
+      "path": "wilson_time_moments_dec12_followup.md",
+      "git_blob": "9179fc0a2f5e19b745a96680d79a0f566ace2038"
+    }
+  ],
+  "scope": "Full original signed Wilson bare-current divided by g, complete fixed-roster moments and contacts; no physical engineering normalization, critical tuning, fixed source radius or new grade."
+}

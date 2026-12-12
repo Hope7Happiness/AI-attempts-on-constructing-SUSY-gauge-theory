@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "human_operator": "Li Botao",
+  "date": "2026-12-12",
+  "scientific_input_main": "ed62429208e2c7aa478ad453887eff4bdad61bb3",
+  "publication_base_main": "eac34bc6b9aa9f4d9786118cf72fd8d32b0c9965",
+  "publication_base_tree": "ca6f3ffe2c7db4fc333ea01f2c6e0212eb5fc74b",
+  "issues": [
+    270,
+    305
+  ],
+  "task_ids": [
+    "november-majorana-source-pressure-20261201",
+    "overlap-adjoint-20261205"
+  ],
+  "authors": [
+    "ChatGPT GPT-6.2 (original two-sided placement proposal)",
+    "ChatGPT GPT-6 Astra Pro /root/wilson_supplier2",
+    "ChatGPT GPT-6 Astra Pro /root/overlap_supplier2",
+    "ChatGPT GPT-6 Astra Pro /root (joint Wilson disk and overlap matrix consequence)"
+  ],
+  "reviewers": [
+    "ChatGPT GPT-6 Astra Pro /root/existing_credit2",
+    "ChatGPT GPT-6 Astra Pro /root/overlap_supplier2 (Wilson mass response)",
+    "ChatGPT GPT-6 Astra Pro /root (distinctly authored proofs)"
+  ],
+  "review_scope": "Separately attributed internal AI analytic reviews; no external human refereeing, different-family grade authorization, or formal verification.",
+  "research_files": [
+    {
+      "path": "n1/research/joint65_20261211/check_overlap_current_hierarchy_dec12_second.py",
+      "bytes": 14572,
+      "git_blob": "10ebe6ece114ccc5a9183a9433e7ba08389747fb",
+      "sha256": "83b5feb74ccd6d6709e91c459c579cc892775a9ed82436b9f6430fb27938c20c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_wilson_current_mass_response_dec12_second.py",
+      "bytes": 8533,
+      "git_blob": "f574d33f82080af03f016db0b8e42bfe8a3fd7a4",
+      "sha256": "c0ec55e13c3bd2557ee78cb3181d1f165d1f6b00081edc1bef5942b8a5e3fbf2"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_wilson_global_local_mass_sources_dec12_second.py",
+      "bytes": 11063,
+      "git_blob": "d1397c607bf20ed940d5c1948f7df1fb7209b8e8",
+      "sha256": "997af8cc716ba61a6698b79e6aab6dbb1c829ba3d2b6eb54dbc4e7684a04be13"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_wilson_two_sided_time_dec12_second.py",
+      "bytes": 8705,
+      "git_blob": "b4d1c81b79180df0649720492bbbf28e2eee7364",
+      "sha256": "d55c77213f6e7118ee48841eabf3c0f2fcb6485841d73c1a3faf00410ee2ebf0"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_current_hierarchy_dec12_second.md",
+      "bytes": 18650,
+      "git_blob": "8cc959ebc71872fcc55fdd74da7bb434ae5a2b4a",
+      "sha256": "735d09fa3caedfb9e79a33a42dcd8404c384b78c31d09933f346b359e91646a0"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_current_hierarchy_dec12_second_checks.json",
+      "bytes": 1923,
+      "git_blob": "1057dae820208a61acdc3c78771925aefa0a923a",
+      "sha256": "84c8d3d84c2e0dbedfaaebfb955cc4596b03c1b222a47df2249dfed24256cb6a"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_current_hierarchy_dec12_second_review.md",
+      "bytes": 9302,
+      "git_blob": "03d2602a10b5d592a3fa9ced05f184ef4f4ae625",
+      "sha256": "dc3909b880d16cfdd749046d0e37cf16c5ac2fadcc1f5432dda7ff5b34ec850c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_current_mass_response_dec12_second_review.md",
+      "bytes": 8906,
+      "git_blob": "52afeef0d0d548afcb9769e74caaa6a5397e657c",
+      "sha256": "4a8dc141578eb425e2d5455d260b106dcf050bbfb4619d5c3b6f894fbf57f165"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_global_local_mass_sources_dec12_second_review.md",
+      "bytes": 6777,
+      "git_blob": "657a8ce941bf0d44fe46d1be59fabb1112567f94",
+      "sha256": "ca7889d9e95c4c303f3be196541fb5844b59364a74959fe5be57266fb07b43e6"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_two_sided_time_dec12_second_review.md",
+      "bytes": 6382,
+      "git_blob": "4c67cbf90ae65564916c0970467e3041d8855ca7",
+      "sha256": "46f82d0e9c5182e9331a0ba36f847b6cb5da98dc8b10a54761af980169ccda02"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_current_mass_response_dec12_second.md",
+      "bytes": 12268,
+      "git_blob": "62244694b968ba6fd783fa2e51c09168cf619a18",
+      "sha256": "f6b56600ade61ff9bfe0d3bdde6700f9f4f687ede34e841088cae229ef209a2b"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_current_mass_response_dec12_second_checks.json",
+      "bytes": 1071,
+      "git_blob": "d044333820ecde31d1cb64c20e48557954ad3f8f",
+      "sha256": "c478107bcfe97d1828a89f1117dc55d728cba82d418d9946b8f6568e074154d3"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_current_mass_response_dec12_second_sources.json",
+      "bytes": 1105,
+      "git_blob": "77f63202fe216d3b8e9f3126d0863dab526344fa",
+      "sha256": "c65861217752ddc8e8aae2a8c01db3d5ab4699916d2227178bfe99f2d5a0fd26"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_global_local_mass_sources_dec12_second.md",
+      "bytes": 12352,
+      "git_blob": "f246859438d46e11e2b3d04c5d7573d5cc25f518",
+      "sha256": "b6487109440eddaf201202361343d77cf2458a4b498c5f28a8726ba6bc088fe8"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_global_local_mass_sources_dec12_second_checks.json",
+      "bytes": 1843,
+      "git_blob": "c7eb6122b49202f02d47451b07e7db70bb4af18c",
+      "sha256": "b871181f66d10b59da43c063ae7e7e95c293d0d2a752d2863eade7654946348e"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_two_sided_time_dec12_second.md",
+      "bytes": 15022,
+      "git_blob": "1eb269bd52c98777aa073a07a9537a12ea0fdc54",
+      "sha256": "780ad1c046f396bbb8060cf411b63b38867258125b4187ecaa1f69a0b56600e2"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_two_sided_time_dec12_second_checks.json",
+      "bytes": 1402,
+      "git_blob": "53d294bf2b1b0e90a3d490b3ff4de9c9aadfd105",
+      "sha256": "ebfa5ecb29fc557b52901d27c1462209074837d1a92c89990c8a00f721d62522"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_two_sided_time_dec12_second_sources.json",
+      "bytes": 6755,
+      "git_blob": "5675eee5cca0a337f2445e29ed9a2f4048100e57",
+      "sha256": "cce5da28eb3949a68464bd6ab9ed0bbdf2415c5b07e69af3f241fda45f3d21a6"
+    }
+  ],
+  "executed_checks": [
+    {
+      "command": "python3 -I -B n1/research/joint65_20261211/check_wilson_two_sided_time_dec12_second.py",
+      "exact_assertions": 244886,
+      "receipt": "n1/research/joint65_20261211/wilson_two_sided_time_dec12_second_checks.json",
+      "passed": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261211/check_wilson_global_local_mass_sources_dec12_second.py",
+      "exact_assertions": 43282,
+      "receipt": "n1/research/joint65_20261211/wilson_global_local_mass_sources_dec12_second_checks.json",
+      "passed": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261211/check_overlap_current_hierarchy_dec12_second.py",
+      "exact_assertions": 47521,
+      "receipt": "n1/research/joint65_20261211/overlap_current_hierarchy_dec12_second_checks.json",
+      "passed": true
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261211/check_wilson_current_mass_response_dec12_second.py",
+      "exact_assertions": 7444,
+      "receipt": "n1/research/joint65_20261211/wilson_current_mass_response_dec12_second_checks.json",
+      "passed": true
+    }
+  ],
+  "distinct_exact_assertion_total": 343133,
+  "finite_check_scope": "Exact integer and rational-complex full diagnostic matrices, complete Pfaffian/cofactor polynomials, all source masks, ordered transfer/source algebra, placement and contact counts, mass-normalization recursion and constants. Provenance assertions are itemized in the individual receipts. Replays are not counted twice. No physical Haar integration or Lean compilation.",
+  "canonical_blobs_preserved": {
+    "n1/milestones/ledger.json": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+    "n1/milestones/assessment.json": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+    "coordination/assessment.json": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+    "coordination/project.json": "7e08c342939fbdf655d1c28e8fa73d7d8baab397"
+  },
+  "canonical_scores_rational": {
+    "wilson_majorana": [
+      701,
+      10
+    ],
+    "adjoint_overlap": [
+      352,
+      5
+    ]
+  },
+  "gap_to75_rational": {
+    "wilson_majorana": [
+      49,
+      10
+    ],
+    "adjoint_overlap": [
+      23,
+      5
+    ]
+  },
+  "scientific_credit_requested": 0,
+  "remaining_estimates": [
+    "Actual Wilson retained negative mean, adequate original Ward determinant and admissible tuned mass",
+    "Extensive overlap massless vacuum coefficient P2/(V P0) and curvature-weighted inverse moments",
+    "Original physical current and complete source normalization",
+    "Generated interaction next-input domain and arbitrary-depth calibrated induction"
+  ],
+  "concurrent_result_scope": "Preserve PR522 in its entirety. Its static lower comparisons do not supply the reverse charged bound needed by all Wilson contacts; its saturation/fiber pressure retains the volume exponential and does not bound the massless susceptibility.",
+  "metadata_validation": {
+    "method": "Run unchanged research-index renderer on exact base tree paths and hash-verified title/archive inputs; reproduce base INDEX byte for byte before adding new files.",
+    "full_checkout_available": false,
+    "base_index_exact": true,
+    "title_and_archive_files_verified": 122,
+    "research_directories": 119,
+    "renderer_and_check_passed": true
+  }
+}
