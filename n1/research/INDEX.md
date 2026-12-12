@@ -26,7 +26,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/17`](cliff40_20261126/17) | 6 | Cliff40 17: All-depth calendar induction and summability in physical units |  |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
 | [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 6 | Cliff40 19: Complete Normalized Physical-Source Integrability (`C14` / `C18` Conditional Bridge) |  |
-| [`n1/research/cliff40_20261126/20`](cliff40_20261126/20) | 6 | Cliff40 20: Same-Witness Physical Closure, Seven-Gate Audit Matrix, and `--trust=0` Lean Evidence |  |
+| [`n1/research/cliff40_20261126/20`](cliff40_20261126/20) | 6 | Cliff40 20: Same-Witness Descriptor and Provenance Audit with Historical Lean Evidence |  |
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
