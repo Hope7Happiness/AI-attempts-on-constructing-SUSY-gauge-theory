@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "input_commit": "bd90f3b276f005664e51824c187ce37bf34cb9d9",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+  "review_type": "Separately attributed internal AI analytic and executable review; same model family; not formal verification",
+  "verdict": "accepted bounded supplier; no gate or grade change",
+  "artifacts": {
+    "wilson_even_response_20261212.md": {
+      "sha256": "537d0e859ca1db817c10252d79c7a2842874abea6d7199301259038f3dd4bc35",
+      "git_blob": "96e3f7ff648fa64aa359c17fa783981ee4423575"
+    },
+    "wilson_even_response_20261212_check.py": {
+      "sha256": "f81533d563b4a9f026974ae3aae796b778ab97ba508e3b54eeab5ce5d6bd6493",
+      "git_blob": "7ec6879b56a6d58ca2203eda82c6c71a7528493a"
+    },
+    "wilson_even_response_20261212_receipt.json": {
+      "sha256": "428e35dc9127bda30e600e5d29b93813a0d146f830018e243f22a6906987a0e7",
+      "git_blob": "07c2d9b26fc85768621bb288116d5ebe1b42c6db"
+    },
+    "wilson_even_response_review_20261212.md": {
+      "sha256": "a53f63c9eca9b225141f7d58f5344e7e7bdb6346492fc67ccf61164f8a2e3228",
+      "git_blob": "68a50da3df0ba05182b090cf12e0b56ea8e83709"
+    }
+  },
+  "executed_command": "python3 -I -B n1/research/joint65_20261211/wilson_even_response_20261212_check.py",
+  "executed_result": {
+    "result": "pass",
+    "assertions": 1795
+  },
+  "amendment_reviewed": "Pressure corollary restricted to fixed even temporal period at least four; finite response inequalities retain temporal period two. Checker unchanged."
+}

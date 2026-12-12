@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 3863,
+      "git_blob": "9e322965c9eb4118d884ce3302502a7f4e4be97c",
+      "sha256": "a63c3b0440347d6d6b77862bb62a8004e22bf6be4bc144917b756be0315ba092"
+    },
+    {
+      "path": "actual_stress_transpose_checks.json",
+      "bytes": 40170,
+      "git_blob": "7dda9e91375d8a95cde29968aaa020a4b11fc421",
+      "sha256": "4f43d37f8ea5be27deb6ede2036b31f525f9d79f3b8c6fa498e071c6ebb28ced"
+    },
+    {
+      "path": "check_actual_stress_transpose.py",
+      "bytes": 3667,
+      "git_blob": "6e55272e23fc0a8c1932fd1d2724a5f9e39e03da",
+      "sha256": "3399bdd475429839482b9a1f2abf70f6ae3269444e19aa0a00dfb787f15d62c2"
+    },
+    {
+      "path": "check_joint_quadratic_stress.py",
+      "bytes": 17707,
+      "git_blob": "e422a9ca7baea65c34d3ce2188d82f6fd6eb867e",
+      "sha256": "5715494005588aee180338e6eb63a5800098e6dfdb44be8d7181eba0765f70ce"
+    },
+    {
+      "path": "check_joint_quadratic_stress_sources.py",
+      "bytes": 1664,
+      "git_blob": "382faada376a0f4db11ddd146f0f6ebdbfd1bb17",
+      "sha256": "7a4d1d1caa00b3445b015701cb4c405accf0013ff98dcd7c8d03dc64c536cbaa"
+    },
+    {
+      "path": "finite_contact_analytic_review.md",
+      "bytes": 8222,
+      "git_blob": "2e07404f795584bb5000d820672c882d42517d99",
+      "sha256": "33a936189b77d3aa5724bfabfb271e8ddcf9ca0c4fd36f34e2f7b34fa31f361f"
+    },
+    {
+      "path": "finite_contact_independent_replay.json",
+      "bytes": 1154,
+      "git_blob": "9584388df71406fd976033892c43635c5c59df1a",
+      "sha256": "03eeec891401f82491488dac562ef53c6870deb2d041eda9d6dc55df2bf2bf3b"
+    },
+    {
+      "path": "joint_quadratic_stress_checks.json",
+      "bytes": 1422,
+      "git_blob": "cf7e2f509359efa86af0eb0df28898c3afe009cb",
+      "sha256": "06c6425f1dca7ca4299d70e27ef05eca6b9df9802ae8442b34914789e0a6c4ee"
+    },
+    {
+      "path": "joint_quadratic_stress_source_audit.json",
+      "bytes": 4953,
+      "git_blob": "605cb389645718ef64699be06274857eea4b68c6",
+      "sha256": "5593c13cbc56dd6beba11a02b9c0778cf1a168eaff80153e7ef3f0043e77e0b6"
+    },
+    {
+      "path": "joint_quadratic_stress_sources.json",
+      "bytes": 13450,
+      "git_blob": "f70716bcde4e1bc2924e43a36217266bc1879bca",
+      "sha256": "993887442899f06483722880d8e99d78bb58d585e882ef4ddcb78bca87611288"
+    },
+    {
+      "path": "joint_quadratic_stress_sources.md",
+      "bytes": 25488,
+      "git_blob": "98d1f744e1636c04eefd6c655294f5171a3992d4",
+      "sha256": "ddd1b0ac905b8a901596889889a50e7765587411693ebc3a1a57f95692fb7cd5"
+    }
+  ]
+}

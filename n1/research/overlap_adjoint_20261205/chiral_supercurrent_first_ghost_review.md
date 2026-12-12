@@ -1,0 +1,21 @@
+# Independent review of the one-ghost chiral-current Ward insertion
+
+I accept equations (1)–(6) and the final row norm of [the one-ghost calculation](chiral_supercurrent_first_ghost.md), blob __1982ec9e425f945a31a7a378aee22cd60a42d2df__, on main __f0b961524cd394b0227ac1d853ec60fed0bc9790__. The contact input is [the current calculation](chiral_supercurrent_contact.md), blob __390a645bc9854d92fbb273236efeeeacede9a281__.
+
+**Variation and order.** On invertible fields $D^{-1}-1$ exchanges chiralities. On singular fields quaternionic multiplicity and index in $4\mathbb Z$ exclude a two-dimensional kernel. Thus an equal-chirality two-row integral is precisely the raw product with $-p_0 C^{-1}$ between the appropriate projections. With $\xi=P_s\xi$, variation of the explicit gluino in the probe vanishes because $P_s A^i\gamma_\nu A^iP_s=0$. In the gauge variation the scalar endpoint gluino precedes the remaining probe gluino. Evaluating into the output probe column transposes the raw two-point matrix; $-(C^{-1})^TC=1$ then gives the positive endpoint coefficient in (2). The two seam signs in an endpoint bilinear cancel. On an incoming link $X_jR^j{}_i$ vanishes after summing the generator index because that contraction of the adjoint generator is zero. Integration of the globally smooth weighted derivative against product Haar gives (3) without dividing by the Pfaffian. Since (3) and the integrated Ward pairing define finite signed or complex measures, equality on smooth tests extends to bounded Borel spectators in the stated weak sense.
+
+**The vanishing one-point variation.** If $\partial P=\epsilon T_iP$ for an oriented leaf holonomy, then $\partial(P-P^{-1})=\epsilon(T_iP+P^{-1}T_i)$. The right-insertion case gives the same contracted trace by cyclicity. The original coefficient $-2\operatorname{Tr}(T_i\cdot)$, $\sum_iT_i^2=-3/4$ and $\operatorname{Tr}P^{-1}=\operatorname{Tr}P$ give $3\epsilon\operatorname{Tr}P$. At the four offsets $0,-\hat\alpha,-\hat\alpha-\hat\delta,-\hat\delta$, the signs are $(+,+,-,-)$ for the first plane axis and $(-,+,+,-)$ for the second. The sums of the corresponding translated elementary trace expectations vanish by massless vacuum translation invariance. This checks (4) with the clover's factor $1/8$ intact. The source Ward identity orders the action variation before the odd probe; moving the central difference onto the ghost therefore gives the plus sign on the second line of (5). Its support conclusion is for this chiral projection against the stated probe.
+
+**Nonzero contact and momentum norm.** In the one-link-direction trigonometric background all four base-point plaquettes in plane $12$ have the same abelian angle $t\sin(2\pi/N)$. Their antisymmetrized mean has coefficient $2\sin[t\sin(2\pi/N)/2]$ in the $T_3$ direction, nonzero for sufficiently small nonzero $t$. The flat thermal Pfaffian and collars are positive on an open neighborhood, and $K_{\nu\nu}C$ stays positive on the selected chirality near this background. All other fields contribute a positive-semidefinite matrix. Thus the contact average is positive definite on that chirality. The spinor constant on the fundamental time interval has the two stated seam derivatives. For each allowed plane wave, the exact central difference is $i\sin(p_\mu/N)\xi_y$, with the bilinear transpose preserving its phase. Substitution of the current contact into (5) at $h=1$ gives (6).
+
+For $A=p_\nu 1-\gamma(p)\gamma_\nu/4$ the Clifford anticommutator gives
+$$
+ AA^\dagger=p_\nu^2 1-\tfrac14p_\nu(2p_\nu)1
+                +\tfrac1{16}|p|^2 1
+            =\tfrac1{16}(|p|^2+8p_\nu^2)1 .
+$$
+The matrix preserves each chirality, $P_s^T C=CP_s$, and $C$ is unitary. Thus the norm squared of (6) is exactly $(24I)^2(|p|^2+8p_\nu^2)\|\zeta\|^2$. I also verified these four matrix polynomials for symbolic real $p$ in the donor spin representation. Every allowed thermal momentum is nonzero.
+
+This is a claim about the full regulated breaking tested in one specified chiral, linear-ghost channel. The thermal spin structure admits no nonzero parallel global spinor. Neither supercharge closure nor the quantum master equation with the global supersymmetry ghosts follows here.
+
+Signed independently by OpenAI Codex, __phase_review__.

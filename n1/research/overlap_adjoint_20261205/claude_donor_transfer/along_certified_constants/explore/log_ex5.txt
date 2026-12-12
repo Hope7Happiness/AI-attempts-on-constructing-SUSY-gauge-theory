@@ -1,0 +1,6 @@
+1e-06 [ True] max wid alpha_l 1.247429189943361e-06 wid alc [1.57048029e-06] dr_min [0.31581451]
+0.0001 [ True] max wid alpha_l 0.0001247429172486214 wid alc [0.00015705] dr_min [0.31575448]
+0.001 [ True] max wid alpha_l 0.0012474292501001294 wid alc [0.00157049] dr_min [0.3152087]
+0.01 [False] max wid alpha_l 0.012474370193945483 wid alc [0.01571036] dr_min [0.3097467]
+0.03 [False] max wid alpha_l 0.03742497519550503 wid alc [0.04707504] dr_min [0.29758682]
+0.1 [False] max wid alpha_l 0.12481277442133243 wid alc [0.15790593] dr_min [0.25477561]

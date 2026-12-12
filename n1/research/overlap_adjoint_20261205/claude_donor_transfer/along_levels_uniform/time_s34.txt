@@ -1,0 +1,54 @@
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:115: RuntimeWarning: divide by zero encountered in matmul
+  eW = Qn @ cc @ Q + chi @ (np.eye(324) - Qn @ Q)
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:115: RuntimeWarning: overflow encountered in matmul
+  eW = Qn @ cc @ Q + chi @ (np.eye(324) - Qn @ Q)
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:115: RuntimeWarning: invalid value encountered in matmul
+  eW = Qn @ cc @ Q + chi @ (np.eye(324) - Qn @ Q)
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:119: RuntimeWarning: divide by zero encountered in matmul
+  return 0.5 * (np.eye(324) + eW @ C)
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:119: RuntimeWarning: overflow encountered in matmul
+  return 0.5 * (np.eye(324) + eW @ C)
+/private/tmp/claude-501/s/778581959142/scratchpad/w31/w31_sanity.py:119: RuntimeWarning: invalid value encountered in matmul
+  return 0.5 * (np.eye(324) + eW @ C)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:189: RuntimeWarning: divide by zero encountered in matmul
+  P = Q.conj().T @ Q
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:189: RuntimeWarning: overflow encountered in matmul
+  P = Q.conj().T @ Q
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:189: RuntimeWarning: invalid value encountered in matmul
+  P = Q.conj().T @ Q
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:190: RuntimeWarning: divide by zero encountered in matmul
+  eW = Q.conj().T @ ec @ Q + chi @ (np.eye(n) - P)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:190: RuntimeWarning: overflow encountered in matmul
+  eW = Q.conj().T @ ec @ Q + chi @ (np.eye(n) - P)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:190: RuntimeWarning: invalid value encountered in matmul
+  eW = Q.conj().T @ ec @ Q + chi @ (np.eye(n) - P)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:191: RuntimeWarning: divide by zero encountered in matmul
+  XK = 0.5 * (np.eye(n) + eW @ E)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:191: RuntimeWarning: overflow encountered in matmul
+  XK = 0.5 * (np.eye(n) + eW @ E)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:191: RuntimeWarning: invalid value encountered in matmul
+  XK = 0.5 * (np.eye(n) + eW @ E)
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:198: RuntimeWarning: divide by zero encountered in matmul
+  H += A['kap'][i] * Z @ vcs @ Z.conj().T
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:198: RuntimeWarning: overflow encountered in matmul
+  H += A['kap'][i] * Z @ vcs @ Z.conj().T
+/Users/libotao/Documents/Codex/2026-11-22/nathaniel-craig-gpt-6-astra-2610/outputs/wt-ovl-b02/n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_all_levels/w30_sym.py:198: RuntimeWarning: invalid value encountered in matmul
+  H += A['kap'][i] * Z @ vcs @ Z.conj().T
+       12.50 real        12.38 user         0.11 sys
+           406732800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               51095  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+                 629  involuntary context switches
+        277344051422  instructions retired
+         47632544138  cycles elapsed
+           391414528  peak memory footprint

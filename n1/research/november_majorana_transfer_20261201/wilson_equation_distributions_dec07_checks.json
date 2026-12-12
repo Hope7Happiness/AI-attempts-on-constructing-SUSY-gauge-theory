@@ -1,0 +1,203 @@
+{
+  "complete_wilson_fixtures": [
+    {
+      "balanced_six_tag_identity": true,
+      "case": "noncommuting_zero_mass",
+      "complete_majorana_dimension": 24,
+      "excess_equation_coefficients_zero": 22,
+      "source_coefficients_evaluated": 32,
+      "vacuum_sign": "positive"
+    },
+    {
+      "balanced_six_tag_identity": true,
+      "case": "noncommuting_positive_mass",
+      "complete_majorana_dimension": 24,
+      "excess_equation_coefficients_zero": 22,
+      "source_coefficients_evaluated": 32,
+      "vacuum_sign": "positive"
+    },
+    {
+      "balanced_six_tag_identity": true,
+      "case": "singular",
+      "complete_majorana_dimension": 24,
+      "excess_equation_coefficients_zero": 22,
+      "source_coefficients_evaluated": 32,
+      "vacuum_sign": "zero"
+    }
+  ],
+  "direct_exterior_fixtures": [
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 2,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 2,
+      "field_dimension": 4,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 7,
+      "ordinary_rows": 2
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 25,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 4,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 8,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "rank_two",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 2,
+      "field_dimension": 4,
+      "matrix_kind": "rank_two",
+      "nonzero_coefficients_after_subtraction": 1,
+      "ordinary_rows": 2
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "rank_two",
+      "nonzero_coefficients_after_subtraction": 6,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "rank_two",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "rank_two",
+      "nonzero_coefficients_after_subtraction": 4,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "zero",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 2,
+      "field_dimension": 4,
+      "matrix_kind": "zero",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 2
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "zero",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 4,
+      "matrix_kind": "zero",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 4,
+      "matrix_kind": "zero",
+      "nonzero_coefficients_after_subtraction": 0,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 6,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 2,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 2,
+      "field_dimension": 6,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 7,
+      "ordinary_rows": 2
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 6,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 25,
+      "ordinary_rows": 3
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 3,
+      "field_dimension": 6,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 4,
+      "ordinary_rows": 1
+    },
+    {
+      "all_tag_coefficients": true,
+      "equation_rows": 1,
+      "field_dimension": 6,
+      "matrix_kind": "invertible",
+      "nonzero_coefficients_after_subtraction": 8,
+      "ordinary_rows": 3
+    }
+  ],
+  "omitted_contact_controls_rejected": 2,
+  "passed": true,
+  "physical_pair_scaling": "a^(3/2) a^(5/2) = a^4",
+  "physical_word_balanced_sign": "(-1)^(k(k-1)/2)",
+  "scope": "Exact finite identities only; no gauge integral or continuum theorem computed.",
+  "singular_saturated_source": {
+    "one_equation_three_ordinary_coefficient": "3",
+    "rank": 2,
+    "vacuum": "0",
+    "wrong_mixed_sign_rejected": true
+  },
+  "source_balanced_sign": "(-1)^(k(k+1)/2)",
+  "sympy_version": "1.14.0"
+}

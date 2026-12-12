@@ -1,0 +1,39 @@
+{
+ "G0": 11.821532375345457,
+ "Gnu": [
+  19.979895419653953,
+  19.979895419653946,
+  19.979895419653904,
+  19.97989541965371
+ ],
+ "Pgp_R": 137.48455040706125,
+ "PBg_C": 11.50334302712853,
+ "Nc": 15,
+ "N": 45,
+ "col": "1,1,1,1",
+ "fallbacks": 0,
+ "L": [
+  -23,
+  -23,
+  -23,
+  -23
+ ]
+}
+       12.70 real        12.27 user         0.41 sys
+           345751552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22234  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  50  voluntary context switches
+                 171  involuntary context switches
+        196027012163  instructions retired
+         51802220008  cycles elapsed
+           331973280  peak memory footprint

@@ -1,0 +1,97 @@
+{
+  "reviewed_pr": 435,
+  "reviewed_head": "9b2faaf4835d8e80af18b9ccff9b619441ff99c7",
+  "operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-12 Asia/Shanghai",
+  "node_version": "v24.24.0",
+  "physical_Haar_integrations": 0,
+  "checks": [
+    {
+      "path": "n1/research/joint65_20261211/check_conditional_compact_tail.js",
+      "git_blob": "3032f3d0212ff2434ba475d6d56f264dddd1c851",
+      "sha256": "2789b447b33b095fc69b64bfe8895785dfd786a97c5d91334c5f4e8d431303e6",
+      "command": "node n1/research/joint65_20261211/check_conditional_compact_tail.js",
+      "exit_code": 0,
+      "stdout": "81745 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_degree_resolved_source_and_compact.js",
+      "git_blob": "69ab1f27ca1ed212c7a23bc37ddc19738b97f17d",
+      "sha256": "66bc5918a398f8a7c4fd532670ef8509d03d81cb08abd79fe507ee7aa1f3e37a",
+      "command": "node n1/research/joint65_20261211/check_degree_resolved_source_and_compact.js",
+      "exit_code": 0,
+      "stdout": "45561 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_gevrey_dependency_and_pair_source.js",
+      "git_blob": "4db563fab1d54999848d1c78e744a59baaaa3265",
+      "sha256": "b8cfc083466c510c184b2aa702f75be41869fc373e25944bdb5bab9af5bc7739",
+      "command": "node n1/research/joint65_20261211/check_gevrey_dependency_and_pair_source.js",
+      "exit_code": 0,
+      "stdout": "183226 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_local_lifted_gauge_comparison.js",
+      "git_blob": "bc5b45d03f1f8dee54ca222fe64c2f4345ed5413",
+      "sha256": "c093d38df004ab82b047e184a9859bf4424fbb166ff3acb882228766282cf31e",
+      "command": "node n1/research/joint65_20261211/check_local_lifted_gauge_comparison.js",
+      "exit_code": 0,
+      "stdout": "931474 exact assertions\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_local_saturation_and_defect.js",
+      "git_blob": "420b1d162223bb259321caf7597e5c8a9310677b",
+      "sha256": "db643b7c2735b4970c29348b8e99b8abeae516f541729bba56360d2d05cffec0",
+      "command": "node n1/research/joint65_20261211/check_local_saturation_and_defect.js",
+      "exit_code": 0,
+      "stdout": "54284 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_overlap_local_response_cofactors.js",
+      "git_blob": "a9150a6b681649241dc4f0886bb85738c8d8cde5",
+      "sha256": "91cfae619585dd720e5f58a3acc9de0cbd4e1b182417165140367f3bba468e40",
+      "command": "node n1/research/joint65_20261211/check_overlap_local_response_cofactors.js",
+      "exit_code": 0,
+      "stdout": "81094 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_pair_cofactor_and_compact_reweighting.js",
+      "git_blob": "f6464104af2f0929b2e687fa65c67a51294f24e8",
+      "sha256": "ba48a217db82ec64ec30d6d2f590a16afc9dc386fa902218bafdac2a1cea43b6",
+      "command": "node n1/research/joint65_20261211/check_pair_cofactor_and_compact_reweighting.js",
+      "exit_code": 0,
+      "stdout": "43791 exact assertions passed\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_second_connected_and_local_dependencies.js",
+      "git_blob": "6324873ae46fbb02eb94e9754bf2262ad716b805",
+      "sha256": "1cd59373df2b4aa0162f19c94bd8c434935cf57677009cc13372b280e164225d",
+      "command": "node n1/research/joint65_20261211/check_second_connected_and_local_dependencies.js",
+      "exit_code": 0,
+      "stdout": "{\"treeWeights\":646,\"incidence\":12,\"slotBudget\":2209,\"majoranaMass\":240,\"chunkIdentity\":750}\n",
+      "stderr": ""
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_second_marked_reweighting.js",
+      "git_blob": "24aa7061e18ecfe7d48f5c334677e999f8fef4ae",
+      "sha256": "17c85120e2f6e050464ccf4ead6d1db0f8efa05e72ce1bd8d806bf50de9652fd",
+      "command": "node n1/research/joint65_20261211/check_second_marked_reweighting.js",
+      "exit_code": 0,
+      "stdout": "exact assertions: 114109\n",
+      "stderr": ""
+    }
+  ],
+  "analytic_reviews": [
+    "connected_dependency_review.md",
+    "source_compact_review.md"
+  ],
+  "scope": "Nine finite checkers replayed against exact original PR435 bytes. Analytic claims accepted only at the stated bounded or conditional scopes; no score change."
+}

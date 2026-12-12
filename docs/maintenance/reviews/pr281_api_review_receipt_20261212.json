@@ -1,0 +1,721 @@
+{
+  "status": "PASS",
+  "pr": 281,
+  "original_head": "2bc57b5463c73de062896a27f60ef98e4bfe50db",
+  "source_access": "Explicit cache files named <registry-id>.txt, independently checked against every recorded Git blob, SHA256 digest and byte count; this harness performs no network or Git operation",
+  "source_cache": "/workspace/scratch/d72e07c96892/review_rotation/pr281_source_cache",
+  "api_verified_sources": [
+    {
+      "id": "MAIN-NOVEMBER-PRIORITY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+      "bytes": 6805
+    },
+    {
+      "id": "MAIN-AGENTS-POLICY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "sha256": "53f610b0a7bb72a425e32f600f630fd167dceeede9222bc4c14bf40f6a9ecc68",
+      "bytes": 5704
+    },
+    {
+      "id": "MAIN-TASKS-REGISTRY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "f1e6f76afe069b4ea84b67c7a26477c0a729aefc",
+      "sha256": "02606f159eb6948432588d7fa9925381b0d77701810e21431380ea60ac2ce425",
+      "bytes": 129004
+    },
+    {
+      "id": "MAIN-MILESTONE-CATALOG",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "bytes": 683463
+    },
+    {
+      "id": "MAIN-MILESTONE-LEDGER",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74",
+      "sha256": "79a312a4e18ad644d04fbc11f65fcf5c9cbecb44c9f1b7d031d22304ad8a51a7",
+      "bytes": 1179719
+    },
+    {
+      "id": "MAIN-JOINT-ONE-LOOP",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "76caa4168c231c2e5cb621ed4755a1bce1f64db3",
+      "sha256": "4a982fa9094a3860fa907592df8d25c7ee15adbfa128b4e5c6f3eaaa534ca7ce",
+      "bytes": 18536
+    },
+    {
+      "id": "MAIN-OCTOBER-ROUTE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321",
+      "bytes": 13191
+    },
+    {
+      "id": "MAIN-COUPLED-SHOOTING",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "e8eda6f729a8b0ac8f3c9a746864160d9a82f76c",
+      "sha256": "336927ee2d7a8c983510731574a174fa380b52ad3cc8d76211cb9e42fc17fcd3",
+      "bytes": 44089
+    },
+    {
+      "id": "MAIN-N15-MAJORANA-BLOCK",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "bytes": 53183
+    },
+    {
+      "id": "MAIN-N16-DETERMINANT-REP",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "sha256": "cd94b5af669f04063b79cd0f26901c44d56224d0369d51c6ad71a409101338dc",
+      "bytes": 53714
+    },
+    {
+      "id": "MAIN-SOURCE-CONTRACTS",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "4f8707ac27b0697cbf1cb5969e7f136eff14654f",
+      "sha256": "2c6dd367688ec00d0e66fc8ce92bfecf1ea39bc5f11a4ac0d4c6450e6023f66b",
+      "bytes": 15616
+    },
+    {
+      "id": "MAIN-TARGETED-KERNEL-LEAN",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "bc86760b7f7d675c0643e92f66d54cfed2aa5cd2",
+      "sha256": "25e4b9935002b874d8c5c11a39fb2fb9d3f598a85428bb2271f4f72cd50d33b9",
+      "bytes": 842
+    },
+    {
+      "id": "MAIN-W5-CONDITIONAL-CONTINUE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "5996aef6f8db5d3dee90c6dba05634ec252060b6",
+      "sha256": "910c171470f73525e9b1bf7fca00e5d7cbe05e71655c2d580780a6b441539209",
+      "bytes": 5754
+    },
+    {
+      "id": "MAIN-W8-SCOPE-DECISION",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "f76cc847a3242a6a1a835c12e94fb758035b093b",
+      "sha256": "e14838186ae11e2bf13d9a8464567c5e656e68616f8501fb94ffec9677210a28",
+      "bytes": 24057
+    },
+    {
+      "id": "MAIN-WILSON-MASS-NORMALIZATION",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "bytes": 9511
+    },
+    {
+      "id": "MAIN-WARD-REFLECTION-SPECTRUM",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "559730c22753e2559903b381b06d4f3cdb5af2f7",
+      "sha256": "aa2a8bceea2a7e4cd742820abcd86bb15d84f74126b8be89b7c3e31b9524c53a",
+      "bytes": 16773
+    },
+    {
+      "id": "MAIN-CLIFF40-INTEGRATION-REVIEW",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "e84d0df4c748a18c4b71f991a9b792ed23d63707",
+      "sha256": "8b1f919420a21c3281c485cea8c5f7b8036b6e621b0188c20034d1c55b7e5ff0",
+      "bytes": 11265
+    },
+    {
+      "id": "MAIN-CLIFF40-01-COMPOSED-KERNEL",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "bytes": 18165
+    },
+    {
+      "id": "MAIN-CLIFF40-01-CALENDAR",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "d25e95e0a2a92bc0f46ed44bc695d90dfffd57c2",
+      "sha256": "ba709e018060734c60ae3571bcdb572d97b8528c6868cc33bf7abc1109dd54e2",
+      "bytes": 15962
+    },
+    {
+      "id": "MAIN-CLIFF40-02-README",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "8b4201fc92cb94008b90da05e4a1bd8a6b49236e",
+      "sha256": "acff51f34e041f6ca4bdbb01a15163e65a5a5cea5e0a1ddacde681437dc2e21a",
+      "bytes": 3113
+    },
+    {
+      "id": "MAIN-CLIFF40-02-CENTERED-OBSTRUCTION",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "8e25c11607239d47f12fae88baeee78140e75dcf",
+      "sha256": "ca360cee6287ed07117e602f634d9b40de7e7e3bf301150e90aa1bda4201a74b",
+      "bytes": 27516
+    },
+    {
+      "id": "MAIN-CLIFF40-02-THERMAL-WINDING",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "842678e3f6da30f21a335d3c0f1314e9aa8c2386",
+      "sha256": "b6bb2695e4130d058c5bbc6bb1bdd84b9d15b0f3c3b0fb3767eb0a095a13d830",
+      "bytes": 11272
+    },
+    {
+      "id": "MAIN-CLIFF40-03-CURVED-HISTORY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "bytes": 22314
+    },
+    {
+      "id": "MAIN-CLIFF40-05-COVARIANT-REFERENCE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "c045b3de441d0ef35dae4a8c07339cdd7f517cb5",
+      "sha256": "e58fb573d50c0d195cbe10f2a1e4bfdd9b50d352814ac9fbd8ea8ca797596440",
+      "bytes": 52302
+    },
+    {
+      "id": "MAIN-CLIFF40-06-CURVATURE-COMPARISON",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "620d39113f21afe3ea3ae3af83d9203605344446",
+      "sha256": "a83f457f562bdfccb2b6e8bfd5ab3b925eee496f239d6294826d574d9727e779",
+      "bytes": 23631
+    },
+    {
+      "id": "MAIN-CLIFF40-08-FORCED-INVOICES",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "41e53f050ebd49a5559ef6700b36e7c8818f73fb",
+      "sha256": "7191fed342b4ff9ccbcef87716b6050c73150719b0da5e6b2500fa7f49d7d965",
+      "bytes": 35470
+    },
+    {
+      "id": "MAIN-CLIFF40-10-MARKED-RESPONSES",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "102683a9313ebaea1dc631dc61637164103da032",
+      "sha256": "70db1a61f3d37c1254db5cbcddbc8b3c5d21a7e1b14ae65234e033c9751ce39d",
+      "bytes": 25957
+    },
+    {
+      "id": "MAIN-CLIFF40-10-COLLAR-LOCALITY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "ff1998caabff9e4a444c976be72bba64fec4ca2f",
+      "sha256": "9e354dd5d099c8381bf27b7af30a48c2fbf267cff0411d996dcd4dbedf9e3d5f",
+      "bytes": 13252
+    },
+    {
+      "id": "MAIN-CLIFF40-12-WARD-COERCIVITY",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "c5becadfb32b4119e1158c45cb244470913acc68",
+      "sha256": "b7886bb52232c7c5fdad8db794c163e31f5ff8a39f9fa57ec62fd448d2f37853",
+      "bytes": 29728
+    },
+    {
+      "id": "MAIN-CLIFF40-12-WARD-REMAINDER",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "f11ad5cdfbdfbd51ac6608750f39a60e15b34ca4",
+      "sha256": "60e19e282ff5a25fcc295ae04670febb201cfc13b1dedc50f00fbc8fe3898423",
+      "bytes": 26219
+    },
+    {
+      "id": "MAIN-CLIFF40-13-COUPLED-WARD-RESPONSE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "bytes": 20760
+    },
+    {
+      "id": "MAIN-CLIFF40-14-COARSE-ALIGNMENT",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "be9721c5c36e09b591f08b652e76715d6674fee1",
+      "sha256": "dc81290cbd4c3c6b7d320a153dbfd0271ade39e64850cc94069d967c4a3bfffa",
+      "bytes": 27651
+    },
+    {
+      "id": "MAIN-CLIFF40-14-WARD-PERIOD-48",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "66b037def6b842bd9be252cda2fd65161324dc80",
+      "sha256": "4bd79e9daf0cf210f93b95e10a1e71c21120c58400b60e380354bcc67f31eacf",
+      "bytes": 29551
+    },
+    {
+      "id": "MAIN-CLIFF40-15-SUSY-COUPLING-RESPONSE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "adb2c16f3e275aca2a90a20f276f9b73e170c1a4",
+      "sha256": "c42b50ad9eb4987883323eddf53e58b69887b8ac58782d222ee17b49eceeea40",
+      "bytes": 21257
+    },
+    {
+      "id": "MAIN-CLIFF40-15-WARD-TRANSPORT",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "67983d3f990df4b91a9234e6fdbd87fb66c54e48",
+      "sha256": "5319020d8c3ea1f2138646e1d16496c03fe3bda7050e3c881d82fc2729dfb89a",
+      "bytes": 28728
+    },
+    {
+      "id": "MAIN-CLIFF40-16-README",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "f4d8b561307bafe62367464e6242cee98fd8f63d",
+      "sha256": "4dcd1ffc10773060fd22c394696e21861add10afec584db8cd626a8cfb4490c1",
+      "bytes": 6535
+    },
+    {
+      "id": "MAIN-CLIFF40-16-MASS-COARSE-DOMAIN",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359",
+      "bytes": 21151
+    },
+    {
+      "id": "MAIN-CLIFF40-16-NATIVE-BODY-FACE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "d42c12a2a43e0742bb74f7b75b735a17bd27109f",
+      "sha256": "d865ad79af2fd359d8fe4621b4fe99e89262aafb7c83153647bf13de27acc8f8",
+      "bytes": 21344
+    },
+    {
+      "id": "MAIN-CLIFF40-16-WARD-MASS-TAIL",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b",
+      "bytes": 23804
+    },
+    {
+      "id": "MAIN-CLIFF40-18-TERMINAL-NORMALIZATION",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "9161d3b8ebb97ffdafbab9d0b87d79714b812202",
+      "sha256": "85f85b49cf692c1b3ffc51764965c8616eb4077dd72208ab6480814ec7da7ce0",
+      "bytes": 27859
+    },
+    {
+      "id": "MAIN-NOV-TRANSFER-README",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "68134acb99a6d3d39580a7902caab370690130fa",
+      "sha256": "d7fb405e262a91df81af177ebdd0b1e0cd9ba579a9196e015f26fbbf779ec79f",
+      "bytes": 13226
+    },
+    {
+      "id": "MAIN-NOV-GRADED-PAIR",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "5cbe45f5ff525637b58e04eddb7384cef6aec638",
+      "sha256": "8c1b0cb507d48621eb795b964847be4502f81f30fed3d079aea70a86264df46a",
+      "bytes": 15964
+    },
+    {
+      "id": "MAIN-NOV-CRITICAL-PRESSURE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "afa1be1cb9620f93ec62a43ec8e09cd1054be2eb",
+      "sha256": "faed54caec84891366846b0853094e8e008a86f562a07f64fa40f9ef2b46baf0",
+      "bytes": 15066
+    },
+    {
+      "id": "MAIN-NOV-DONOR-AUDIT",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "sha256": "6ada85d5934b0be3e857c067b3c6bb1eecf1b2a296849f6a1b878e9571dffc1e",
+      "bytes": 10654
+    },
+    {
+      "id": "MAIN-NOV-SPATIAL-TILT",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "3bf5c2fbd484382f8429b21eb852b336803b5820",
+      "sha256": "4d1f6e253bde3b337bb043e64e761fefca64937bb17e30691dc0a3b98c4cc390",
+      "bytes": 14481
+    },
+    {
+      "id": "MAIN-LEAN-PFAFFIAN-BLOCKING",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "bbf805601676021e3198777a491f1e4627318cb3",
+      "sha256": "525de7e56a97cc745cc92d9bda747ac4a02e8acaf0d0ee79beb726ea8c7f4f60",
+      "bytes": 9429
+    },
+    {
+      "id": "MAIN-LEAN-WARD-TRUNCATION",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "git_blob": "07ee2e96f900426c42f58ee0049b080e7547d644",
+      "sha256": "1b0bbdc0359c0e589540726c3bcd0c35edf461aacb2e827adf0f0bb1d05c6ca0",
+      "bytes": 3966
+    },
+    {
+      "id": "UPSTREAM-YM-EXISTENCE",
+      "repository": "yang-mills-group/OpenAI-YM-20261104",
+      "commit_sha": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "git_blob": "021fb2cd40c8f045fd6eff053f0f7b3a738e22ba",
+      "sha256": "19ac8b8e3f682dcd423b1b6215a4b30adfa25ab0d010ca66e4b94ad7fe635480",
+      "bytes": 2228
+    },
+    {
+      "id": "UPSTREAM-QCD-STATEMENT",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit_sha": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "c7da052cb1376f1663037cd45764e5c1cb16738d",
+      "sha256": "d9689e5d59402c2721f2c231b175d1581955768b5a8ef2608d429b25ab775488",
+      "bytes": 2391
+    },
+    {
+      "id": "UPSTREAM-QCD-CALIBRATION",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit_sha": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "bytes": 10039
+    },
+    {
+      "id": "UPSTREAM-QCD-MIRRORW",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit_sha": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "1070b2a64061e184027470c0b9921c79dcc28c9d",
+      "sha256": "9e7d1c807eb71de9467fda9958a008b2b56e088905cec6d713f8487d1e57166b",
+      "bytes": 5504
+    },
+    {
+      "id": "UPSTREAM-QCD-FULLRUN",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit_sha": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "e55614d764a9fa648e11ca1ae53c5f487d9b19f1",
+      "sha256": "c4e8dcec347d5a31e1762fa94368a953f27961ebae921b60999cd2c2761ddcd0",
+      "bytes": 10988
+    },
+    {
+      "id": "UPSTREAM-QCD-STUDIO",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit_sha": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "git_blob": "e0ed9e79f979cb2bf90eccbc5f9307318680858b",
+      "sha256": "6ebb892137b86931eb83b59a42bd2338bdee68886735c3825057ce2089700091",
+      "bytes": 10361
+    },
+    {
+      "id": "UPSTREAM-QCD-NORM-AUDIT",
+      "repository": "yang-mills-group/QCD",
+      "commit_sha": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613",
+      "bytes": 9225
+    },
+    {
+      "id": "UPSTREAM-CHIRAL-SOLUTION",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit_sha": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "b1a7bae07d5f612cca46fe5131db59f47d495900",
+      "sha256": "5590da8017c245b8d21df18b7d6bf8d1318511b49818cd3a116c52581b47b8f9",
+      "bytes": 1699
+    },
+    {
+      "id": "UPSTREAM-CHIRAL-INGREDIENTS",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit_sha": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "945292c07d2f59a1e20000480b39327016a38b59",
+      "sha256": "ef4558dec00f8edf6cecd5222bb387af382e7056950eeb03e94036e78f1e4fa1",
+      "bytes": 9353
+    },
+    {
+      "id": "UPSTREAM-CHIRAL-ROLL",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit_sha": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "3bcde97e8e8b547f63bd181e5b976043f372de2b",
+      "sha256": "b972e2e32bd28dab4076f5bd2f09de575967e03e809c77ab486f86b618106f9f",
+      "bytes": 10277
+    },
+    {
+      "id": "UPSTREAM-CHIRAL-LEGION",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit_sha": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "git_blob": "3fb06e9964912d7013746fd286cd88cd894fbdf6",
+      "sha256": "bd2999c0a6426ab7228cb225d5cf6ee59e1752cc05c756ffcb5c6ddb674191eb",
+      "bytes": 6713
+    },
+    {
+      "id": "OPENPR-268-PINNED-HANDOFF",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "91029a50c1e261704ebd449d13e6248931695687",
+      "git_blob": "5db10fcf94caec1d0472d02c6d772e58ec65ed02",
+      "sha256": "2c4c051f62b8da9b515abbd1ed3f5e9c9dd9aab6480ba3112fb938ee76c0694a",
+      "bytes": 6171
+    },
+    {
+      "id": "OPENPR-273-04-JETS",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "3bb55e9d8bcac47b470df4d5cfb77947ad13a632",
+      "git_blob": "5bbc23ab1601c731de3875313bfbbd932be3f220",
+      "sha256": "73fe7b8a43bc92824c386cdfcad9c4147bf66de6b1d5e96b92631a671a44f820",
+      "bytes": 10538
+    },
+    {
+      "id": "OPENPR-274-04-RENKO",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "6d3d0952ae2c8afebc63260242583354beab8a75",
+      "git_blob": "44fb737dc937df8027bf2e7fc6d08615f1b00b9b",
+      "sha256": "ab9e58a41d861e370e26f41d8356ab8bb3bdf59111e16d85acbc3073413cacac",
+      "bytes": 5276
+    },
+    {
+      "id": "OPENPR-275-07-BODY-LOG",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "e1e26e637a68967da5d358c9b44a571ab8e81c67",
+      "git_blob": "ed983fa54e6eec8dff82dd7914c3ed19b11ce519",
+      "sha256": "8c09f7b8d7a8e00ffc12119d04e6a207ebebab9e69c0e06cff63d592d25a7ba2",
+      "bytes": 9136
+    },
+    {
+      "id": "OPENPR-208-09-STAGE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "620bcfe78edabde9d11c0150d1319199d77db064",
+      "git_blob": "9c8741375cadc280f4caa66e65002b814d5fcbc1",
+      "sha256": "e623b47d5c2b90994fae1f747386e6a10965c8dbfe2781da15e6ff646297f964",
+      "bytes": 32049
+    },
+    {
+      "id": "OPENPR-278-19-SOURCE",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit_sha": "a0447cc4ee5981305d48a469c3b4713eed237f01",
+      "git_blob": "551f182842c0424d88eb875caa7c8d330264a2fb",
+      "sha256": "668226959941b6fc03bb1e51fa70f0b861c81ec40143f00f37bd91a1c4870a46",
+      "bytes": 8865
+    }
+  ],
+  "authored_suites_run_unchanged": [
+    "audit_ascii_and_zero_float",
+    "audit_dag_and_tasks_json",
+    "audit_calendar_and_subcontrols",
+    "audit_witness_reconciliations_and_catalog",
+    "audit_lean_module_alignment",
+    "audit_four_negative_controls"
+  ],
+  "authored_assertions": 433,
+  "authored_assertions_by_section": {
+    "packet_ascii_and_ast_zero_float": 14,
+    "cliff40_dag_and_tasks_json": 103,
+    "ratio3_calendar_and_subcontrols": 203,
+    "witness_reconciliations_and_catalog": 63,
+    "lean_module_alignment": 5,
+    "negative_controls_NC1_to_NC4": 45
+  },
+  "api_and_correction_assertions": 280,
+  "api_and_correction_assertions_by_section": {
+    "api_source_byte_count": 64,
+    "api_source_git_blob": 64,
+    "api_source_sha256": 64,
+    "registry_shape": 7,
+    "registry_citation_sync": 3,
+    "ward_calibration_negative_controls": 5,
+    "actual_seam_holonomy": 37,
+    "variable_mass_negative_control": 4,
+    "depth_side_relation": 32
+  },
+  "authored_full_cli_run": false,
+  "authored_git_source_function_run": false,
+  "fresh_lean_compilation": false,
+  "score_change_requested": false,
+  "scope": "Finite descriptor/provenance and algebra checks only. No analytic physical closure, live status theorem or gate credit.",
+  "packet_manifest": {
+    "README.md": {
+      "git_blob": "694a23917f85303cc3370dde46da835336e854ac",
+      "sha256": "23f07bfc210ef63d552f866e6d3c295555f31a4eac43b568684c54430d4f844b",
+      "bytes": 5006
+    },
+    "SameWitnessClosureAudit.lean": {
+      "git_blob": "bca18493c1a129de81f15e7f1e3ea18d73898dda",
+      "sha256": "d4a26134add3a43d15022c1c615a2868c3937b93226b19ca6f0b7e464776d892",
+      "bytes": 50743
+    },
+    "same_witness_closure_and_gate_matrix.md": {
+      "git_blob": "d4c6612b75501c7f483f42332308f806fa13a876",
+      "sha256": "0e852326c95fc048e71e5c1790592ddb5be076bafdbb2f27026ac6d6b5a301dc",
+      "bytes": 74741
+    },
+    "scope_review.md": {
+      "git_blob": "c94d745aebdf31c014129cf46fcb34371ef03824",
+      "sha256": "2d9c9bfbfdf5e02141d467bb7cbd538459cca8675336cfb95f65ddd1c3a5c8bf",
+      "bytes": 3282
+    },
+    "source_registry.json": {
+      "git_blob": "9d568c02271c6a7d458620249a0578b0c4c94fe0",
+      "sha256": "5b60f921f315fe6f6304390af980504d47a700957337fb7f456dc0a3277f3e5e",
+      "bytes": 41084
+    },
+    "verify_same_witness_closure.py": {
+      "git_blob": "64627e9cca4b0e961cd2cb6ac8d7d5662da73e4a",
+      "sha256": "23ebb9d418af707ad94e1d32f7a0ed22735f3db4b6706dd79c7bc222d38defa5",
+      "bytes": 45934
+    }
+  },
+  "authored_suite_results": {
+    "audit_ascii_and_zero_float": {
+      "packet_files": [
+        "README.md",
+        "SameWitnessClosureAudit.lean",
+        "same_witness_closure_and_gate_matrix.md",
+        "scope_review.md",
+        "source_registry.json",
+        "verify_same_witness_closure.py"
+      ],
+      "file_bytes": {
+        "SameWitnessClosureAudit.lean": 50743,
+        "source_registry.json": 41084,
+        "same_witness_closure_and_gate_matrix.md": 74741,
+        "verify_same_witness_closure.py": 45934,
+        "README.md": 5006,
+        "scope_review.md": 3282
+      },
+      "all_files_7bit_ascii": true,
+      "floating_point_used": false,
+      "ast_float_literal_count": 0
+    },
+    "audit_dag_and_tasks_json": {
+      "node_count": 20,
+      "directed_edge_count": 47,
+      "kahn_topological_order": [
+        "cliff40-01",
+        "cliff40-02",
+        "cliff40-03",
+        "cliff40-06",
+        "cliff40-08",
+        "cliff40-10",
+        "cliff40-13",
+        "cliff40-18",
+        "cliff40-04",
+        "cliff40-05",
+        "cliff40-14",
+        "cliff40-07",
+        "cliff40-11",
+        "cliff40-09",
+        "cliff40-12",
+        "cliff40-19",
+        "cliff40-15",
+        "cliff40-16",
+        "cliff40-17",
+        "cliff40-20"
+      ],
+      "max_topological_rank": 7,
+      "open_pr_nodes": [
+        "cliff40-04",
+        "cliff40-07",
+        "cliff40-09",
+        "cliff40-19"
+      ],
+      "unproved_open_nodes": [
+        "cliff40-11",
+        "cliff40-17"
+      ],
+      "same_witness_closure_on_main_2bc49aaf": false
+    },
+    "audit_calendar_and_subcontrols": {
+      "ap_seam_sign_preserved_depths_0_to_12": true,
+      "cs1_dyadic_destroys_seam": true,
+      "cs2_period_42_fails_mod_4_all_scales": true,
+      "cs3_composed_vs_direct_contact_diffs": {
+        "j=2": "4/9 != 1/9",
+        "j=3": "13/27 != 1/27",
+        "j=4": "40/81 != 1/81"
+      }
+    },
+    "audit_witness_reconciliations_and_catalog": {
+      "audited_gates": [
+        "B08",
+        "B09",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "audited_catalog_clauses": 21,
+      "w8_nc2_2site_ap_gw_defect_at_1_5": "-8/111",
+      "w8_nc2_2site_ap_gw_defect_at_mu_1_5": "1864/3837",
+      "cliff40_02_centered_deficit_at_t1": "544/243",
+      "thermal_hypercubic_order": 96
+    },
+    "audit_lean_module_alignment": {
+      "lean_file": "SameWitnessClosureAudit.lean",
+      "public_theorem_count": 23,
+      "print_axioms_count": 23,
+      "sorry_count": 0,
+      "custom_axiom_count": 0
+    },
+    "audit_four_negative_controls": {
+      "NC1_four_log_n_vs_sym_slope_rejected": {
+        "s_sym_rational_bracket": [
+          "75/256",
+          "300/961"
+        ],
+        "four_log_n_scale_exponent_upper_bound": "-886/75",
+        "rejected_variant_count": 6
+      },
+      "NC2_pos_mass_1_2592_vs_neg_mc_rejected": {
+        "pos_factor": "2593/2592",
+        "neg_factor": "2591/2592",
+        "l4_volume_suppression_less_than_one_third": true
+      },
+      "NC3_per_observable_retuning_rejected": {
+        "ward_linearity_discrepancy": "3/10",
+        "mixed_reflection_gram_det": -15
+      },
+      "NC4_circular_dag_and_open_pr_rejected": {
+        "backedge_17_to_15_trapped_nodes": [
+          15,
+          16,
+          17,
+          20
+        ],
+        "backedge_20_to_19_trapped_nodes": [
+          15,
+          16,
+          17,
+          19,
+          20
+        ],
+        "quarantined_open_pr_nodes": [
+          4,
+          7,
+          9,
+          19
+        ]
+      }
+    }
+  }
+}

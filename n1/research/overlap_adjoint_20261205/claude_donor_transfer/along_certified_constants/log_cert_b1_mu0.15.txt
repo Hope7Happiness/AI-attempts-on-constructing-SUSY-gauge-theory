@@ -1,0 +1,9 @@
+depth 0: tested 330, failed 330, 5.1s
+depth 1: tested 1320, failed 1317, 26.1s
+depth 2: tested 5226, failed 5108, 110.5s
+depth 3: tested 18148, failed 12967, 421.6s
+depth 4: tested 46868, failed 20802, 1214.5s
+depth 5: tested 75907, failed 13383, 2464.4s
+depth 6: tested 46050, failed 2670, 3177.6s
+depth 7: tested 9490, failed 0, 3319.3s
+{"b": 1, "mu": 0.15, "certified": true, "stats": {"boxes_tested": 203339, "certified_direct": 0, "certified_meanvalue_only": 146762, "certified_by_depth": {"0": 0, "1": 3, "2": 118, "3": 5181, "4": 26066, "5": 62524, "6": 43380, "7": 9490}, "failed_at_maxdepth": 0}, "time_s": 3319.30370593071, "implies": {"min_k lambda_min(Re X_K) >": 0.15, "sup_k ||b_hat|| <": 2.581988897471612, "sup_k ||H_b|| <": 2.3804761428476175, "delta_free <": 0.9219544457292889, "min_k sigma_min(X_K) >": 0.38729833462074165}}

@@ -1,0 +1,36 @@
+{
+  "checker_sha256": "47ed0aa45d92e4129f7a8d287d109bd41f1b030d6267c7ce28aa6a3106456262",
+  "complete_even_source_coefficients_enumerated": 32768,
+  "exact_assertions": 156,
+  "fine_majorana_coordinates": 24,
+  "full_logarithmic_hessian_digest": "a6cb5e584c2d34f0f2dd857bdabb0142ea6dbc1406f647adc33aecbeea75a47f",
+  "independent_exterior_product_targets": 23,
+  "independent_original_source_tags": 4,
+  "mass_taylor_coefficients_per_source": 6,
+  "negative_controls": [
+    "second local matrix contact",
+    "second local matrix contact",
+    "second local matrix contact",
+    "second Pfaffian score",
+    "second local matrix contact",
+    "second local matrix contact",
+    "second local matrix contact",
+    "second Pfaffian score",
+    "second original source pair contact"
+  ],
+  "nonzero_mixed_mass_hessian_by_degree": {
+    "2": 24,
+    "4": 182,
+    "6": 600,
+    "8": 906,
+    "10": 600,
+    "12": 182,
+    "14": 24,
+    "16": 1
+  },
+  "physical_zero_saturated_fixture": true,
+  "proof_sha256": "b849ab34dd50e45d11f803fbc0f5aacadcc125fc1393b8cb7ced7e2e9e6f7a59",
+  "retained_majorana_coordinates": 12,
+  "scope": "Exact rational complete-coordinate algebra. The two-fiber fixture is not an original interacting compact SU(2) integral. No volume, cutoff, original-vacuum, coarse-complement or continuum estimate is inferred.",
+  "status": "passed"
+}

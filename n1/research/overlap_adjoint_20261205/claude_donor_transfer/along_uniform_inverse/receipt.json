@@ -1,0 +1,189 @@
+{
+ "runs": [
+  {
+   "tag": "assemble",
+   "cmd": "/usr/bin/time -l python3 w28_assemble.py",
+   "time_file": "time_assemble.txt",
+   "log": "log_assemble.txt",
+   "peak_rss_bytes": 31162368,
+   "peak_rss_MB": 29.7,
+   "real_s": 0.15
+  },
+  {
+   "tag": "check_kernels",
+   "cmd": "/usr/bin/time -l python3 w28_check_kernels.py",
+   "time_file": "time_check_kernels.txt",
+   "log": "log_check_kernels.txt",
+   "peak_rss_bytes": 176029696,
+   "peak_rss_MB": 167.9,
+   "real_s": 1.76
+  },
+  {
+   "tag": "check_sym",
+   "cmd": "/usr/bin/time -l python3 w28_check_sym.py",
+   "time_file": "time_check_sym.txt",
+   "log": "log_check_sym.txt",
+   "peak_rss_bytes": 167804928,
+   "peak_rss_MB": 160.0,
+   "real_s": 3.37
+  },
+  {
+   "tag": "epi_N32",
+   "cmd": "/usr/bin/time -l python3 w28_epi.py 32",
+   "time_file": "time_epi_N32.txt",
+   "log": "log_epi_N32.txt",
+   "peak_rss_bytes": 465829888,
+   "peak_rss_MB": 444.2,
+   "real_s": 25.28
+  },
+  {
+   "tag": "kernels2_Nc10",
+   "cmd": "/usr/bin/time -l python3 w28_kernels2.py 10",
+   "time_file": "time_kernels2_Nc10.txt",
+   "log": "log_kernels2_Nc10.txt",
+   "peak_rss_bytes": 808976384,
+   "peak_rss_MB": 771.5,
+   "real_s": 461.95
+  },
+  {
+   "tag": "kernels2_Nc12",
+   "cmd": "/usr/bin/time -l python3 w28_kernels2.py 12",
+   "time_file": "time_kernels2_Nc12.txt",
+   "log": "log_kernels2_Nc12.txt",
+   "peak_rss_bytes": 1099333632,
+   "peak_rss_MB": 1048.4,
+   "real_s": 1003.68
+  },
+  {
+   "tag": "kernels2_Nc4",
+   "cmd": "/usr/bin/time -l python3 w28_kernels2.py 4",
+   "time_file": "time_kernels2_Nc4.txt",
+   "log": "log_kernels2_Nc4.txt",
+   "peak_rss_bytes": 187318272,
+   "peak_rss_MB": 178.6,
+   "real_s": 13.88
+  },
+  {
+   "tag": "kernels2_Nc6",
+   "cmd": "/usr/bin/time -l python3 w28_kernels2.py 6",
+   "time_file": "time_kernels2_Nc6.txt",
+   "log": "log_kernels2_Nc6.txt",
+   "peak_rss_bytes": 634486784,
+   "peak_rss_MB": 605.1,
+   "real_s": 72.15
+  },
+  {
+   "tag": "kernels2_Nc8",
+   "cmd": "/usr/bin/time -l python3 w28_kernels2.py 8",
+   "time_file": "time_kernels2_Nc8.txt",
+   "log": "log_kernels2_Nc8.txt",
+   "peak_rss_bytes": 683278336,
+   "peak_rss_MB": 651.6,
+   "real_s": 199.55
+  },
+  {
+   "tag": "kernels_Nc2",
+   "cmd": "/usr/bin/time -l python3 w28_kernels.py 2",
+   "time_file": "time_kernels_Nc2.txt",
+   "log": "log_kernels_Nc2.txt",
+   "peak_rss_bytes": 38322176,
+   "peak_rss_MB": 36.5,
+   "real_s": 2.14
+  },
+  {
+   "tag": "kernels_Nc4",
+   "cmd": "/usr/bin/time -l python3 w28_kernels.py 4",
+   "time_file": "time_kernels_Nc4.txt",
+   "log": "log_kernels_Nc4.txt",
+   "peak_rss_bytes": 94289920,
+   "peak_rss_MB": 89.9,
+   "real_s": 30.48
+  },
+  {
+   "tag": "kernels_Nc6",
+   "cmd": "/usr/bin/time -l python3 w28_kernels.py 6",
+   "time_file": "time_kernels_Nc6.txt",
+   "log": "log_kernels_Nc6.txt",
+   "peak_rss_bytes": 317374464,
+   "peak_rss_MB": 302.7,
+   "real_s": 158.72
+  },
+  {
+   "tag": "lattice_R6_Nc8",
+   "cmd": "/usr/bin/time -l python3 w28_lattice.py 6 8",
+   "time_file": "time_lattice_R6_Nc8.txt",
+   "log": "log_lattice_R6_Nc8.txt",
+   "peak_rss_bytes": 1392541696,
+   "peak_rss_MB": 1328.0,
+   "real_s": 354.39
+  },
+  {
+   "tag": "lattice_probe",
+   "cmd": "/usr/bin/time -l python3 w28_lattice.py 2 4",
+   "time_file": "time_lattice_probe.txt",
+   "log": "log_lattice_probe.txt",
+   "peak_rss_bytes": 1114456064,
+   "peak_rss_MB": 1062.8,
+   "real_s": 189.15
+  }
+ ],
+ "max_peak_rss_MB": 1328.0,
+ "untimed": [
+  "w28_receipt.py (this script, < 50 MB)"
+ ],
+ "sha256": {
+  "along_uniform_inverse.md": "b9cec18cc7534544c78f0b015182bcf971dbdf43b1501791b0c697293d228687",
+  "assemble_out.json": "63bdfbac176875098d0686c46f6e81fd12a79c653490380125c36dfb1bac6cc8",
+  "check_kernels_out.json": "0cef35b6f86e6c2042164c13a153203af2692675470fcd3355e7854f0a38dc8b",
+  "check_sym_out.json": "4dc780031e621de9a44f879519896b13264528d386aa073ef22ea10541739480",
+  "epi_N32.json": "bf293ac48908f1fcf51fb0babd85f73898823739b99014dec1ca55b974410012",
+  "kernels2_Nc10.json": "e3bacaab08848cc9ae113f64c44ec06a985e5b8006a9edfa6f4fb7e8a0fe9d50",
+  "kernels2_Nc12.json": "15536bd69cf988b676294f4894a55fc4f4dcdf810ec59626565d1e33f2e3997f",
+  "kernels2_Nc4.json": "b2659d957d38993ffff0c4212155664b7ca3754cd603ff09ad9fc7753262d8cc",
+  "kernels2_Nc6.json": "edba7e9fc3ab446e2eb679303ee852c3fadb07da84e97f1e9a3f4a3ca2bc4948",
+  "kernels2_Nc8.json": "0c97b6f70d2a0492989a37c6bab4c7b813dfc7101ca2091a169971f717f75282",
+  "kernels_Nc2_2_2_2.json": "608a134af32bf5e4255c80760500c596319249c34e7c6ca8c9ff635d4f488e4f",
+  "kernels_Nc4_4_4_4.json": "8dfd491df7ee1d4d6eead76797763064e58a3efb21527ec78dc7585eaf78d8de",
+  "kernels_Nc6_6_6_6.json": "58f99ed58bb8c1b38affd433105f2b17b7184b099d3e54ac106f7d99ddd24e64",
+  "lattice_R2_Nc4.json": "2c6c544c46ac834c8d0b10735ee0f09ebc35b8f29b05ba79ebc8c9ab0760002a",
+  "lattice_R6_Nc8.json": "777e5fcd36d5a3629567a1ab1c48549546ff62ad34c53336da03699e7d01b4f8",
+  "log_assemble.txt": "174e9f50d2e11c0f05cec6df3617e365f501a61a006a8358ca77fc8e9500c540",
+  "log_check_kernels.txt": "c342a03faf0be70493fc13ed4251f624044c35425d5effda870d935756c231e9",
+  "log_check_sym.txt": "23459be0c9e460f75ccd86f317a69d9245ce73b5284f6c3fde57501234012aba",
+  "log_epi_N32.txt": "6368481e9beb05d48a684273e6b601a5e552d71d3f95aec94886bdf5f8784104",
+  "log_kernels2_Nc10.txt": "891f4544c6ef8f167b9af72972bf5aa76e4f36e8e21b0a369d218d6d0386e6d9",
+  "log_kernels2_Nc12.txt": "6a66785c3484b6ac727ddd0cb840bccacf5a5db0704bb482083fbbdf4c6383bf",
+  "log_kernels2_Nc4.txt": "a0988b200e177ecad492dae3e0a7bf4caa7de5e3f72ace2c42178e8c6b5bf99b",
+  "log_kernels2_Nc6.txt": "8771f863816f628b7fcecbf455e54bbaae25db593321b2baee9b915ffa3ab9ab",
+  "log_kernels2_Nc8.txt": "42ad4dc0811ce164ef97a7e7400594f73ced6388efb1f2c7b6b09b7f510d9a28",
+  "log_kernels_Nc2.txt": "ce64f7cb6702a0901c29d4cdb9051b96cad710be6d4ddcc2681d622218c07383",
+  "log_kernels_Nc4.txt": "e1fc1d7444ae4a0183237c6a10e81bf6c1ed566ead154f656f93d0091f70702b",
+  "log_kernels_Nc6.txt": "0d37cdd91d9f4c446e1478b1ddf7a0b8ef457304fb4cbd34ce4fef6a9d29fc3c",
+  "log_lattice_R6_Nc8.txt": "1f429ab807bb9910647460021b0e6e3e94907d6f5d4b6ea791c0aba4364c4158",
+  "log_lattice_probe.txt": "5466307f15bf6cc773fee6d1cba7a7d7b06915b85fded55f36e28bdc2acfb3f1",
+  "run_guard.sh": "0c60bfc4574ee9ca32ac888e81b3e4334ac712deabf8e837cb3af3a203d4c6d7",
+  "time_assemble.txt": "b7ba522491258be3520b5181bfa01d31ea145355447a7b9b4b1d4a88b9aae241",
+  "time_check_kernels.txt": "19dff417c1001e28108110fdaa1d25be8da9b21206420c64ce8b35a66325afd7",
+  "time_check_sym.txt": "c39c8751995fdb9fdb2c174bece5ea959dee14df556d06d5c11cb909e7351fb7",
+  "time_epi_N32.txt": "fb3d6a85546616af29eec0a3327918063edbf40a87a7b51bc11d875edbd8ab8b",
+  "time_kernels2_Nc10.txt": "0a47578f8ea7c3ded0bad4286c505c7ea511d9f7e958a50bd036ce86d95c73b6",
+  "time_kernels2_Nc12.txt": "a97caea742bd5f17c0b19c77fa926d15f10ce95ed6e1a058940b502d94ce2e9f",
+  "time_kernels2_Nc4.txt": "5f4d7e80d1f9c91794cf2e504fa5abfdd41169b9a33476e72cf486d313dd9ecc",
+  "time_kernels2_Nc6.txt": "53a8f4403fdade47a180c0e786170cef403d93f0980252ac734203a243e0c78d",
+  "time_kernels2_Nc8.txt": "60fe113b749defe8dfe0a81d1098fb35ee5b1b7c474d4f26c5f0dd77f640c126",
+  "time_kernels_Nc2.txt": "25f04c27d829ad0cfa17e57f052fa59dd4480c53e2fc2f286aca3aa60c45dbf3",
+  "time_kernels_Nc4.txt": "3a29e37b5ff614ea72f28e0bd74a284d976ef2f612b49d25231757bb8c3e1452",
+  "time_kernels_Nc6.txt": "72df4630f7548b5029fd5cd97f6b7e31f0b437aac70d5a02ada7cbbb2ea9d45f",
+  "time_lattice_R6_Nc8.txt": "a9b5f2c8f4c4e45b15a121eab382acadc9df32f576c2f73c2ff8498aebe41d43",
+  "time_lattice_probe.txt": "556d378736e65f99f0a9b5cfa9b581484ff6d0c47222a0c308dcd1d9a16563ad",
+  "w28_assemble.py": "1efaec263a7aa7fd2c652cd38080fa71d61675f06b1270ccf06f9f1fad583693",
+  "w28_check_kernels.py": "a9e64a37dca62097a0699ffbe79e1f09396f81608e3a7cd215b417ca1ef6eb10",
+  "w28_check_sym.py": "2d7199ceaffab0235cfdb495435e171cfdb61c6df7d9fbe5df73cf284669feb1",
+  "w28_epi.py": "6abfd264b39006bd801c145a95658b4ff1282ea3fa9c5262b60d1ffb4a19dd45",
+  "w28_kernels.py": "f5b6ac77b8fe89150d77c186d14b9d0e6632123caa61825f61ac446cb6e63a1f",
+  "w28_kernels2.py": "c7774135410da83da6cb252b8a74abdb21a9af5f2cccc16c559b5f63a53d5930",
+  "w28_lattice.py": "f1c9b74c1ceaee31a8ce19190bd95b619be2a471255022565ee974d8c72e22ae",
+  "w28_receipt.py": "11bf738f76a41d38d4a624993f247458947aea673064c3389ab01b494faa004d",
+  "w28_sym.py": "04ee85ac409da05509af08f862be9a7a238f19429ffcbd3957b1c0f655c229b0"
+ }
+}

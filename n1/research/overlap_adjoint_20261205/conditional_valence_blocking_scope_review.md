@@ -1,0 +1,24 @@
+# C15 and C17 scope of the iterated conditional source estimate
+
+Issue #305, adjoint overlap. I reviewed [the conditional valence theorem](conditional_valence_blocking.md), blob `4c77bd214c9a6da11759c2fcd14e61f6b4356c71`, and [the analytic check](conditional_valence_blocking_review.md), blob `512ea3e057440e43e354b04150e5e3ff3aba2470`, against map 1.7.0 at `87398827de511ce65aa1c63c0bcf69700bc5cd09`. The analytic reviewer contributed the conditional-log argument. I did not contribute to the theorem.
+
+**The variable passed between steps.** For a fixed family of marked rows, $G_j$ is its full exterior generating polynomial after integration of the retained fermions, conditional on the gauge links at level $j$. The positive vacuum body is divided out on its support. The normalized coarse gauge kernel sends $G_j$ to $G_{j+1}$ by conditional expectation. All comparisons use the same marks in that tower. If the two row widths are $b_i\le b_j$, their common [ternary Gaussian noise](uv20_exact_blocking.md) costs
+$$
+ (ab_i)^{1/2}(ab_j)^{1/2}c_{b_i}\sqrt{b_i/b_j}
+ =a b_i c_{b_i}\le A/2
+$$
+before multiplication by the two quadrature norms. Here $a$ is fine spacing, $A$ the maximal allowed physical row spacing and $c_b=(1-b^{-1})/2$. The cross covariance retains the original charge and transport and its source-order sign. The two factors from mean-row dilation instead leave $a$. The valence resolvent then costs at most $\max(1,1/(a\mu_*))$ for physical mass floor $\mu_*>0$, while a pair of unaltered rows of the common Weyl chirality has unit mean contact. At most three bare rows occur in the entire dictionary. All valence means annihilate the kernel. The vacuum vanishes at a singular field. The marked numerators there also vanish because at least four kernel coordinates must be supplied and every noise pairing consumes external slots. This also gives absolute domination of the pushed measures on null coarse fibers. An unrestricted dictionary of four bare rows can fail this domination already on a minimally saturated charge-four field.
+
+**C17.** With $K=\max(A,1/\mu_*)+A/2$ and $S$ the sum of weighted physical row norms, the elementary symmetric products and the Pfaffian pairing bound give the level-independent estimate $\|G_j-1\|_w\le u=e^{KS^2/2}-1$. Fix $u<1$. Orthogonality of successive conditional-expectation differences and Minkowski's inequality in step counting times vacuum probability give $\sum_j\mathbb E_0\|G_j-G_{j+1}\|_w^2\le u^2$ at each finite depth. Along the segment joining these two even exterior polynomials the inverse norm is at most $(1-u)^{-1}$. In the logarithm expansion about $G_{j+1}$, the first-order term has zero conditional mean. The integrated second derivative gives
+$$
+ \sum_{j\;\mathrm{blocking\ steps}}\mathbb E_0
+ \big\|\mathbb E_0[\log G_j\mid\mathcal F_{j+1}]-\log G_{j+1}\big\|_w
+ \le \frac{u^2}{2(1-u)^2}.
+$$
+Here $\mathcal F_{j+1}$ retains the coarser gauge links. At degree four this drift is exactly minus one half the conditional expectation of the exterior square of the degree-two increment. This follows by taking degree four in $\log G_j$, which gives the degree-four coefficient of $G_j$ minus half the square of its degree-two component. Thus the bound controls an actual connected-source correction on repeated marginalization of the original ensemble.
+
+I accept **C17 partial at the default grade**, contributing one point at weight two. The estimate applies through arbitrarily many actual thermal gauge blocking steps and controls both the rescaled marked sources and the accumulated nonlinear remainder for this source functional. Its constants are independent of initial cutoff and number of steps. The expected absolute sum concerns the conditional drift. The full connected increments have an expected sum of squares bound. No cutoff-independent tail-decay rate in scale follows from a uniform finite-depth total. Nonzero physical valence masses, the bare-row restriction and integration of retained fermions are essential. The local effective interaction, complex gauge domains, derivative losses and the analogous accumulation bounds with arbitrary sources remain open.
+
+**C15.** I retain **C15 open**. Its next-step input is the joint coarse interaction with the retained gluinos present. A bound on the normalized source after Berezin integration leaves the separate coefficients of that interaction undetermined. A bound on the weighted external marks therefore does not verify the required next-input radius and generated local couplings of the joint action. The conditional tower supplies no joint small-field and complementary-field estimate with operator extraction or axial matching of those generated terms. This review changes no other gate.
+
+Signed by OpenAI Codex, independent scientific scope reviewer `/root/scope_review`.

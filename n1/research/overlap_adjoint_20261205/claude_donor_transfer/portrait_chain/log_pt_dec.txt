@@ -1,0 +1,49 @@
+C0 6567 danger 20 frontier edges 1
+carrier-name unresolved tokens 5224
+decls 86969 reached 21317 hits 151 unambiguous-path hits 14
+0 YM.CF.Py.Rate.recordPrize YM/CF/Vp929/Contour/Jars.lean:68 ['.pay'] 7
+0 YM.CF.Py.Rate.Pitching.Focus.Lunar.turn_L YM/CF/Vp929/Pre/Extras.lean:136 ['.pay'] 7
+0 YM.CF.Py.lunar_t YM/CF/Pso/Sentry.lean:121 ['.pay'] 9
+0 YM.CF.Py.grow_P YM/CF/Hype/Rome.lean:120 ['.pay', 'prop_L'] 10
+0 YM.CF.Py.trek_v YM/CF/Hype/Rona.lean:107 ['.pay'] 11
+0 YM.CF.Py.prop_L YM/CF/Hype/Rona.lean:92 ['.cap', '.chart', 're_k'] 11
+0 YM.CF.Ione.medal_Q YM/CF/Ione/Tape.lean:46 ['.pay'] 11
+0 YM.CF.Oath.thematic YM/CF/Oath/Chili.lean:100 ['.pay'] 11
+0 YM.CF.Vow.reach_p YM/CF/Vow/Jig.lean:49 ['.pay'] 11
+0 YM.CF.Salt.pearl_k YM/CF/Salt/Wave.lean:100 ['.cap'] 12
+0 YM.CF.Salt.koi_g YM/CF/Salt/Wave.lean:97 ['.cap'] 12
+0 YM.CF.Vow.nearby YM/CF/Vow/Jig.lean:42 ['.pay'] 12
+0 YM.CF.Feu.socks YM/CF/Feu/Rill.lean:65 ['.pay'] 13
+0 YM.Push.AbsoluteSums.Ursell.test_none YM/Push/ABSOLUTE_SUMS/Clusters.lean:79 ['.pay'] 15
+1 YM.AnalyticBridge.SectorAffine.Offset.Point.scale YM/AnalyticBridge/SECTOR_AFFINE_JETS/Point.lean:112 ['.pay'] 4
+1 YM.AnalyticBridge.SectorAffine.Offset.Through.scale YM/AnalyticBridge/SECTOR_AFFINE_JETS/Point.lean:41 ['.pay'] 4
+1 YM.CF.Vol.KnotP.scale YM/CF/Vol/Celt.lean:24 ['.cap'] 4
+1 YM.AnalyticBridge.SectorAffine.Offset.Through.mono YM/AnalyticBridge/SECTOR_AFFINE_JETS/Point.lean:37 ['.pay'] 5
+1 YM.CF.Vol.KnotP.mono YM/CF/Vol/Celt.lean:23 ['.cap'] 5
+1 YM.Push.BetaTransport.Controlled.weight YM/Push/BETA_TRANSPORT/Controlled.lean:38 ['.cap'] 5
+1 YM.FreeResolvent.Bundle.rated YM/Push/FREE_RESOLVENT/BlockRate.lean:44 ['.pay'] 5
+1 YM.AnalyticBridge.SectorAffine.Offset.Through.nonneg YM/AnalyticBridge/SECTOR_AFFINE_JETS/Point.lean:36 ['.pay'] 6
+1 YM.AnalyticBridge.SectorAffine.Offset.Through.comp YM/AnalyticBridge/SECTOR_AFFINE_JETS/Point.lean:70 ['.pay'] 6
+1 YM.SelectedOrderedKernels.due YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Weights.lean:26 ['.pay'] 6
+1 YM.CF.Ember.Move.add YM/CF/Ember/Mount.lean:11 ['.cap'] 6
+1 YM.Further.PhysicalPeriodLimitF933.Equations.Account.pays YM/Further/PHYSICAL_PERIOD_LIMIT_F933/SignedCoins.lean:64 ['.cap'] 6
+1 YM.Maxwell.Free.Silt.add YM/Next/MAXWELL/Silt.lean:56 ['.pay'] 6
+1 YM.PhysicalNext.JointLoad.Day.pays YM/PhysicalNext/V9_JOINT_ENDPOINT_LOAD/Collector.lean:92 ['.cap'] 6
+1 YM.ProofPorts.CommonComplexProduction.Pin.Clean.part YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Exchange.lean:36 ['.chart'] 6
+1 YM.ProofPorts.CommonComplexProduction.Pool.meter YM/ProofPorts/COMMON_COMPLEX_PRODUCTION/Pool.lean:40 ['.pay'] 6
+TARGET YM.CF.Peaks.Along YM/CF/Peaks/Elysian.lean:33 reached, ambiguous edges on path: 1, length 12
+TARGET YM.CF.Peaks.massive YM/CF/Peaks/Elysian.lean:44 not reached
+TARGET YM.CF.Peaks.joined YM/CF/Peaks/Elysian.lean:63 not reached
+TARGET YM.CF.Peaks.court YM/CF/Peaks/Mantle.lean:46 not reached
+TARGET YM.CF.Fock.Clad YM/CF/Sedge/Path.lean:11 not reached
+TARGET YM.CF.Paige.Tender YM/CF/Paige/Bound.lean:16 not reached
+TARGET YM.CF.Paige.Pricing YM/CF/Paige/Bound.lean:26 not reached
+TARGET YM.CF.Kennel.Spack YM/CF/Kennel/Dove.lean:24 not reached
+TARGET YM.CF.Kennel.peach YM/CF/Kennel/Dove.lean:34 not reached
+TARGET YM.CF.Py.prop_L YM/CF/Hype/Rona.lean:92 reached, ambiguous edges on path: 0, length 11
+TARGET YM.CF.Py.grow_P YM/CF/Hype/Rome.lean:120 reached, ambiguous edges on path: 0, length 10
+TARGET YM.CF.Oath.WindV YM/CF/Oath/Chili.lean:80 not reached
+TARGET YM.CF.Oath.thematic YM/CF/Oath/Chili.lean:100 reached, ambiguous edges on path: 0, length 11
+TARGET YM.CF.Haro.thin YM/CF/Haro/Chord.lean:39 not reached
+TARGET YM.CF.Proa.mab YM/CF/Proa/Lily.lean:38 not reached
+TARGET YM.CF.Urn.glass YM/CF/Urn/Glass.lean:26 not reached

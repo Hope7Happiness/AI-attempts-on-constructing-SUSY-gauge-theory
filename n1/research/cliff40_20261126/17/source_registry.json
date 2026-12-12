@@ -1,0 +1,304 @@
+{
+  "task": "cliff40-17",
+  "issue": 151,
+  "parent_issue": 120,
+  "umbrella_issue": 134,
+  "branch": "work/151-november-all-depth-calendar",
+  "base_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "declared_task_baseline": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "route": "wilson_majorana",
+  "milestone": "C17",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini, Blitz Pod A-1)",
+  "upstream_november_sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Tower.lean",
+      "git_blob": "f1e695d38a781a62e206cf3c7a955e8f3c406832",
+      "lines": "75-208",
+      "declarations": [
+        "Scheme.spacing",
+        "Scheme.sides_next",
+        "Run",
+        "Run.Carried",
+        "Run.Actual",
+        "Sequence",
+        "Stiffness.Window",
+        "Sequence.Slope",
+        "Sequence.Path"
+      ],
+      "use": "Donor multiscale physical spacing scheme, unnormalized density transfer, spinor rescaling tolerance, and Sequence.Slope / Sequence.Path quantifier contract."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/MirrorW.lean",
+      "git_blob": "1070b2a64061e184027470c0b9921c79dcc28c9d",
+      "lines": "55-88",
+      "declarations": [
+        "Lodge",
+        "Tavern",
+        "Affair.mirror",
+        "SummitBox",
+        "Affair.box"
+      ],
+      "use": "Donor backward-induction (Nat.decreasingInduction) simultaneous gauge/mass/wave shooting producing a single shared history."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/Settlement.lean",
+      "git_blob": "91f5f989583f99f6f18f91e4eed6d81f371c703f",
+      "lines": "15-110",
+      "declarations": [
+        "Earlier",
+        "Track.Staked",
+        "Track.lane",
+        "Track.Hub",
+        "Track.ArcTime",
+        "Track.checks",
+        "Track.perimeter",
+        "Track.slope_all"
+      ],
+      "use": "Donor all-depth ArcTime coupling band containment and uniform asymptotic UV slope theorem."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/FullRun.lean",
+      "git_blob": "e55614d764a9fa648e11ca1ae53c5f487d9b19f1",
+      "lines": "96-168",
+      "declarations": [
+        "Melt.braved",
+        "SeriesR",
+        "Melt.series",
+        "Ship",
+        "Melt.chamber"
+      ],
+      "use": "Donor compactness subsequence extraction (isCompact_univ_pi) across shrinking tolerances on one trajectory."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Plata/Massive.lean",
+      "git_blob": "ca38a89f1d03b49f4d1f2cefb40433d8c511921d",
+      "lines": "29-45",
+      "declarations": [
+        "YM.Massive.interacting_six"
+      ],
+      "use": "Donor single-path pre-volume calibration and OS/Wightman assembly."
+    },
+    {
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "path": "docs/mass-current-normalization.md",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "lines": "9-55",
+      "declarations": [
+        "Calibration.SectionLaws.mesons",
+        "Calibration.mix",
+        "backs",
+        "destiny"
+      ],
+      "use": "Audit of reference-scale-0 source calibration and unrescaled Ward divergence identities before final density normalization."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "GaugeFieldConstruction/SeasonReport.lean",
+      "git_blob": "68d8080181b339c37a8bd94d018509c0b6701e83",
+      "lines": "119-161",
+      "declarations": [
+        "SeasonFindingsSt",
+        "priceSectorFrame_st",
+        "common_witness_season_st"
+      ],
+      "use": "Donor common pre-volume calibration witness theorem above coupling threshold b."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "SU5ExactJointSolution.lean",
+      "git_blob": "b1a7bae07d5f612cca46fe5131db59f47d495900",
+      "lines": "15-34",
+      "declarations": [
+        "ChiralSU5.exists_interacting_three_generation_theory_with_exact_running"
+      ],
+      "use": "Donor joint quantifier assembly deriving running, Ward, and correlation clauses on one common history."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261104",
+      "commit": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "path": "lean/YangMills/Existence.lean",
+      "git_blob": "021fb2cd40c8f045fd6eff053f0f7b3a738e22ba",
+      "lines": "1-49",
+      "declarations": [
+        "YangMills.Wilson.ContinuumLimit",
+        "YangMills.Wilson.Construction.Realizes"
+      ],
+      "use": "Donor pre-schedule insertion (lattice : WilsonData B run.family) and fixed-period return table (values : PeriodPointTable run.family) quantifier order."
+    }
+  ],
+  "repository_sources": [
+    {
+      "label": "Priority",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+      "use": "1 December 2026 program directive and Workstream 2/4/5/6 coordination rules."
+    },
+    {
+      "label": "Catalog",
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "use": "Frozen C17 acceptance clauses (and C14, C15, C16, C18, B08 dependencies) and unchanged route scores 25/26/40."
+    },
+    {
+      "label": "ROUTE",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321",
+      "use": "Pinned Issue #151 Wilson-Majorana route architecture."
+    },
+    {
+      "label": "03_norms",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/03_norms_induction.md",
+      "git_blob": "416d2d81ea105d5c5f67bdc2ee2aeddf33bc1e35",
+      "sha256": "03b047cf2578826c53387b780a34af7ae929464a22a0884fa811b09f0dcf9aeb",
+      "use": "Pinned Issue #151 October BudgetPoint, EBound, Ac.Hit, and Calendar.Fits induction contracts."
+    },
+    {
+      "label": "05_running",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/05_running_coupling.md",
+      "git_blob": "a536bc9a9fbcfa2b250d2bb9d2f2d927d42d6840",
+      "sha256": "813e7d7d8d0a7dd75a313f3af2805e514d84ac0691f6a0c83dbe90cc71ce1c3e",
+      "use": "Pinned Issue #151 marginal coupling recursion, Casimir normalization beta = 4/g^2, and backward shooting."
+    },
+    {
+      "label": "W5Cont",
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md",
+      "git_blob": "5996aef6f8db5d3dee90c6dba05634ec252060b6",
+      "sha256": "910c171470f73525e9b1bf7fca00e5d7cbe05e71655c2d580780a6b441539209",
+      "use": "Pinned Issue #151 conditional-measure continuation requirements for changing L, B, source radii, and effective operators."
+    },
+    {
+      "label": "Joint1L",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/joint_one_loop.md",
+      "git_blob": "76caa4168c231c2e5cb621ed4755a1bce1f64db3",
+      "sha256": "4a982fa9094a3860fa907592df8d25c7ee15adbfa128b4e5c6f3eaaa534ca7ce",
+      "use": "Assessed-main SU(2) N=1 SYM one- and two-loop beta coefficients (3/pi^2 and 3/pi^4 in beta = 4/g^2) and fixed-K scale collapse formula."
+    },
+    {
+      "label": "PhysBlock",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/physical_gluino_block.md",
+      "git_blob": "ac383f9eb543604a720af3d26d9771002d42f04f",
+      "sha256": "42951235de2887bb4ab301be7f9ccc3a6faa938ac1d08ddefe2b4c622c15205e",
+      "use": "Supporting C17 multiscale ratio-3 gluino source pullback b^{-1/2}(Q_j...Q_1)^T eta' and geometric contact sum (1 - b^{-1})/2."
+    },
+    {
+      "label": "C01",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/01/calendar_admission.md",
+      "git_blob": "d25e95e0a2a92bc0f46ed44bc695d90dfffd57c2",
+      "sha256": "ba709e018060734c60ae3571bcdb572d97b8528c6868cc33bf7abc1109dd54e2",
+      "use": "Delayed odd calendar, AP parity preservation, and beta^{-11/10} far-source Combes-Thomas scaling."
+    },
+    {
+      "label": "C03",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "use": "Curved-history fluctuation gap Re M_s >= gamma_s I, gamma_0 = 1/54, and gamma_ref = 1/2916."
+    },
+    {
+      "label": "C05",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
+      "git_blob": "c045b3de441d0ef35dae4a8c07339cdd7f517cb5",
+      "sha256": "e58fb573d50c0d195cbe10f2a1e4bfdd9b50d352814ac9fbd8ea8ca797596440",
+      "use": "Covariant reference D_{mu,z}(V) and O(3^{-j/2}) weighted irrelevant bilinear contraction."
+    },
+    {
+      "label": "C06",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/06/README.md",
+      "git_blob": "5261fbc85ad8c0d9f62c7ad2de745c6e90ac28fa",
+      "sha256": "27e9a11b3a8b38584562343c91a9dcb7566ff9a3bb23a67eefc2327ba549d4cc",
+      "use": "Determinant curvature comparison and -(9/11) s_G log L = -3 log L / pi^2 shell slope check."
+    },
+    {
+      "label": "C12",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/12/ward_coercivity/README.md",
+      "git_blob": "dddc8d40f51409be90ac7cd44e2e259cd72ead21",
+      "sha256": "1b72007b33f0a892ecfc9435ed5ef21735ff5fbf2fa588638d0b663c86e56209",
+      "use": "Full 68-channel local Ward conditioning interface."
+    },
+    {
+      "label": "C14",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/14/ward_period/README.md",
+      "git_blob": "93f423c7c5e16ee3e0af95ddef716c47c433f6ec",
+      "sha256": "93f45604e77e092aec4133210a06b99035c8622db96200817b3001f298cf1cd3",
+      "use": "Period-48 (4|48, 3|48) Ward conditioning reference."
+    },
+    {
+      "label": "C15_SUSY",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/15/supersymmetry/README.md",
+      "git_blob": "a1fdd9e2715a4c919c7de8fface2e06f9e4294df",
+      "sha256": "20ec335616e72089d870c8039adfef6d64060d582961aff5df537363d40c8356",
+      "use": "Upstream cliff40-15 paired heat, Ward coupling response, and source pullback nonexpansion."
+    },
+    {
+      "label": "C16_B08",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/16/README.md",
+      "git_blob": "f4d8b561307bafe62367464e6242cee98fd8f63d",
+      "sha256": "4dcd1ffc10773060fd22c394696e21861add10afec584db8cd626a8cfb4490c1",
+      "use": "Upstream cliff40-16 body face, joint mass/coarse/source domain, and Ward mass tail."
+    },
+    {
+      "label": "C18",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/18/README.md",
+      "git_blob": "d82c95058f652d7a61364b7c9a313c3184f31e38",
+      "sha256": "5c02b700f94f1432c3e4ad5b8d9d94f44a2444a8785500cc69b8e2aa3fa07ccf",
+      "use": "Terminal signed normalization lower bound at fixed physical period (4 | R_m)."
+    }
+  ],
+  "new_lean_module": "n1/research/cliff40_20261126/17/AllDepthCalendarInduction.lean",
+  "lean_toolchain": "Lean 4.19.0 (commit 6caaee842e94)",
+  "new_lean_declarations": [
+    "WilsonMajorana.Cliff40Task17.multiplicative_sourceRadius_step_loss",
+    "WilsonMajorana.Cliff40Task17.allDepth_stateBox_invariance",
+    "WilsonMajorana.Cliff40Task17.inverseSquare_telescope_bound",
+    "WilsonMajorana.Cliff40Task17.uniform_allDepth_qPos_summability",
+    "WilsonMajorana.Cliff40Task17.contractingRecurrence_sum_and_max",
+    "WilsonMajorana.Cliff40Task17.irrelevant_and_sourceContact_majorants",
+    "WilsonMajorana.Cliff40Task17.backwardMass_contraction_bound",
+    "WilsonMajorana.Cliff40Task17.threeKnob_contraction_fixedPoint_margin",
+    "WilsonMajorana.Cliff40Task17.quantifierOrder_wardLinearity_preserved",
+    "WilsonMajorana.Cliff40Task17.swappedQuantifier_breaks_wardLinearity",
+    "WilsonMajorana.Cliff40Task17.archimedes_sym_slope_enclosure",
+    "WilsonMajorana.Cliff40Task17.calendar_slope_4logN_obstruction"
+  ],
+  "lean_axioms_used": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_build_run": true,
+  "score_change_requested": false
+}

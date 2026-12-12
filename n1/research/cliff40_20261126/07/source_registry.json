@@ -1,0 +1,170 @@
+{
+  "task": "cliff40-07",
+  "issue": 141,
+  "branch": "work/141-november-regular-majorana-log",
+  "input_main": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/QCD/Estimate/DetLog.lean",
+      "git_blob": "c9fb53bd455867cf1b248dd1549fa91edb920f9b",
+      "role": "Volume-free ODE path-integral determinant logarithm identity (plank, planked, logdet)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Lime/Leaves.lean",
+      "git_blob": "e85145e4ad4f0ddd89f73a50d2b450a0a16bcd66",
+      "role": "Rooted tree / Mayer logarithm accounting (off, cost, ledger, trees, tenure, logSpend, mayer, expand)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "git_blob": "27f30ba000f0f37f95c7f236195ef21decef3ea7",
+      "role": "Regular connected-activity jet consumer contract (incomingE = g^(11/5), incomingK, loopBill, Intake, intake_at)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/MirrorW.lean",
+      "git_blob": "1070b2a64061e184027470c0b9921c79dcc28c9d",
+      "role": "November V-stage Grassmann mirror witness and even body-source staging"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/FullRun.lean",
+      "git_blob": "e55614d764a9fa648e11ca1ae53c5f487d9b19f1",
+      "role": "November full V-stage RG step wiring regular body activities into the induction"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/Settlement.lean",
+      "git_blob": "91f5f989583f99f6f18f91e4eed6d81f371c703f",
+      "role": "November marginal coupling settlement (delta_0, Earlier, Track.lane, Track.slope_all)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "role": "Target coupling calibration interface for marginal curvature subtraction"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "role": "November-first architectural priority and supplier boundaries"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "AGENTS.md",
+      "git_blob": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "role": "Repository score discipline (25/26/40), 7-bit ASCII rule, and honest scope rules"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "role": "Milestone C15 definition (fermionic logarithm entering the connected polymer induction)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "role": "October Wilson-Majorana route map and consumer interfaces"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_recovery_20261125/03_norms_induction.md",
+      "git_blob": "416d2d81ea105d5c5f67bdc2ee2aeddf33bc1e35",
+      "role": "Rep / EBound / KBound jet norm definitions and cover-multiplicity weights"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "role": "N15 bare Majorana block covariance, skew-C_k, Gamma_5-Hermiticity, and positive Pfaffian orientation"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "git_blob": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "role": "R1-R4 Rep obligations, single-box near activities tau_{x,k} with axial-gauge Hessian subtraction (R2.2-R2.7), October beta=4/g^2 Majorana step +2/(3 pi^2) log L (R3.4), and O(g^2) four-gluino generation (R4.2)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w1_body_soul/README.md",
+      "git_blob": "e8aff9d1c45e01d043204311b113a3693a4e0356",
+      "role": "W1 real Pfaffian body-soul class and exterior source basis conventions"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/README.md",
+      "git_blob": "0bc0a81ab45038645f95770e81be53c757315991",
+      "role": "W2 fermion block overview, bare gap, and symmetry/locality contracts"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "git_blob": "46b114f10f44bcd16871c29b5e9f96cf2acb7509",
+      "role": "W2 quaternionic/Gamma_5 reality and complete external source retention"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/determinant_rep/connected_far_determinant.md",
+      "git_blob": "2237933040d4873dd00d1b587eb9ef4227d3ed0a",
+      "role": "Far-determinant collar-box contraction series (Sections 2-3), reversed-word reality pairing, and nonwrapping root-plaquette affine Hessian subtraction (Sections 4-5)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w5_soul_step/fermion/connected_majorana_log.md",
+      "git_blob": "af77280d8d0ade43317527efff910db81137d688",
+      "role": "Connected Majorana interaction cumulant logarithm, forest Pfaffian interpolation, Catalan tree bound, and external source norm"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/02/README.md",
+      "git_blob": "8b4201fc92cb94008b90da05e4a1bd8a6b49236e",
+      "role": "cliff40-02 centered-origin unit-fine-shift obstruction (restricting Moves to coarse-cell translations + 96-element thermal hypercubic group) and AP/P thermal winding bound"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+      "git_blob": "620d39113f21afe3ea3ae3af83d9203605344446",
+      "role": "cliff40-06 ordered-Hessian comparison invoice and October beta=4/g_a^2 Majorana step coefficient +2/(3 pi^2) log L = +(2/11) s_G log L (eqs. 23-26)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/08/README.md",
+      "git_blob": "ba05d49e67ae1ea0831e3a8fdfb52e7171516839",
+      "role": "cliff40-08 boundary: large-field / forced moving-Gaussian invoices (explicitly out of cliff40-07 scope)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/november_majorana_transfer_20261201/README.md",
+      "git_blob": "68134acb99a6d3d39580a7902caab370690130fa",
+      "role": "November-to-SU(2) Majorana transfer ledger at 2bc49aaff6fcbe8e9540c05a3938772989327073"
+    }
+  ],
+  "formal_status": "Standalone pure-core Lean 4.19.0 module RegularMajoranaLogRep.lean compiled and verified with `lean -t 0` (30 public theorems, 0 sorry, 0 custom axioms; standard Lean kernel axioms only); conditional analytical lattice norm bounds under H-02, H-04, H-06 documented in regular_majorana_body_activities.md and checked on finite rational models in verify_regular_majorana_body_activities.py (--json)."
+}

@@ -1,0 +1,53 @@
+{
+  "input_main": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+  "task": "november-majorana-source-pressure-20261201",
+  "route": "wilson_majorana",
+  "milestone": "D09",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+      "cache_name": "wilson_gauge_history_reconstruction_dec07.md",
+      "git_blob": "655c241ca7959556fbfb745e54698ef8bfd27498",
+      "sections": "2-6",
+      "role": "The unchanged actual limiting Hilbert space, reflected positivity, contractions and continuous nonnegative energy."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md",
+      "cache_name": "wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "sections": "2, 4-5",
+      "role": "Positive original marginal, stationary bounded cylinder field law and common physical continuum/volume subsequence."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "cache_name": "all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "sections": "2-4",
+      "role": "Complete one-Majorana transfer construction without any Dirac determinant sign inference."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "cache_name": "source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "sections": "1-2 and 5; equations 4, 9, 19-24",
+      "role": "Original gauge multiplier source map and exact physical antiperiodic thermal trace."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/Reconstruction/AllGrades/GChess.lean",
+      "cache_name": "GChess.lean",
+      "git_blob": "69d8e6889e919100388ba39dbf2999be4b83be92",
+      "sections": "coreSchwarz, lines 24-33",
+      "role": "Positive sesquilinear-kernel Cauchy-Schwarz mechanism; source odd-mark premise is not imported."
+    }
+  ]
+}

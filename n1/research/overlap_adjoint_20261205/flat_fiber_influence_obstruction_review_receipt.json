@@ -1,0 +1,400 @@
+{
+  "receipt_kind": "distinct_internal_AI_analytic_review",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_progress",
+  "scientific_input_main": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+  "route": "adjoint_overlap",
+  "issue": 305,
+  "decision": "ACCEPT the specified fixed-cutoff absolute one-link influence obstruction; no milestone credit",
+  "accepted_scope": {
+    "Wasserstein_spectral_radius_lower_limit": "71/30",
+    "total_variation_spectral_radius_lower_limit": "71/5",
+    "total_variation_normalization": "sup over measurable sets; range [0,1]",
+    "order_of_limits": "At fixed admissible finite cutoff and fixed mass in [0,1], then beta tends to infinity. No assertion interchanging cutoff and coupling limits.",
+    "matrix_domain": "Any finite nonnegative comparison matrix dominating the original one-link influences. An infinite influence already prevents a finite contraction matrix.",
+    "retained_measure": "Original six smooth collar factors and complete positive lifted Pfaffian on the actual first hard fiber, with original frames, thermal seam and scalar retained."
+  },
+  "artifacts": {
+    "proof": {
+      "file": "flat_fiber_influence_obstruction.md",
+      "git_blob": "0fa8579833701dcbbdb8ba13a247ac3c8dc225ba",
+      "sha256": "e40ca9596f533428f81dd6ef9414c7e8bf3fb8a6cbe90d2c4fd92015f7884536",
+      "bytes": 13828
+    },
+    "checker": {
+      "file": "check_flat_fiber_influence_obstruction.py",
+      "git_blob": "e98af86b47bc22ed8ce945d9796130474455132b",
+      "sha256": "0d9b0260c68ca3b29b5319d64182bd96a608e7ff3b63e3d6a27df0fbef24984e",
+      "bytes": 7318
+    },
+    "manifest": {
+      "file": "flat_fiber_influence_obstruction_inputs.json",
+      "git_blob": "dd2617ffe9e537f7e71e9da0dbb8a31787aca5ce",
+      "sha256": "299fbc04c3cbeab2fa0472e8658b1163ef299811685e391748554e6d79b09459",
+      "bytes": 2536
+    },
+    "author_checks": {
+      "file": "flat_fiber_influence_obstruction_checks.json",
+      "git_blob": "1f1d751345caff3a9f92326ed5cc09060c75e030",
+      "sha256": "f82490761af32907777a2e332eecd3e5cf735a5dc2e60cec570b615f0ea3210b",
+      "bytes": 1264
+    },
+    "review": {
+      "file": "flat_fiber_influence_obstruction_review.md",
+      "git_blob": "ad5b7d6b4e92904072ed505dcdfbdf4ebc2464b6",
+      "sha256": "936238c49cc6d32e7cb94dc512b4b011404e65f305bd22f3a5133742cd4a2de2",
+      "bytes": 9461
+    },
+    "reviewer_replay": {
+      "file": "flat_fiber_influence_replay.json",
+      "git_blob": "1f1d751345caff3a9f92326ed5cc09060c75e030",
+      "sha256": "f82490761af32907777a2e332eecd3e5cf735a5dc2e60cec570b615f0ea3210b",
+      "bytes": 1264
+    }
+  },
+  "independent_input_verification": {
+    "status": "PASS",
+    "count": 6,
+    "algorithm": "Git blob SHA-1 over literal blob header and bytes; SHA-256 and byte length independently recorded.",
+    "sources": [
+      {
+        "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+        "bytes": 10494,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+        "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+        "bytes": 15763,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+        "sha256": "b1d745ce25709eff3fe3ea06a1afe1e021d124f23666c1928d71bcd06a5a7592",
+        "bytes": 26141,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1",
+        "sha256": "b042e958cc69b58789102b37128ae1443f5dfbe9c92f16d13faa063bc592f881",
+        "bytes": 3524,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/joint65_20261211/physical_1212/pressure.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "5e8734c2d4b701d47a7c107e038b2e21494d1308",
+        "sha256": "0e09c8869434dc4cfa6d2ceee2b3bb16d479ee5f92826ab27c072a2798b95e79",
+        "bytes": 13699,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/irregular_charged_masks.md",
+        "commit": "52a9291dbb3077dcd2d2dfcbed268db7a7305864",
+        "git_blob": "6ee1d0c5d324fd6d55243e442de9a1efb15491db",
+        "sha256": "72f7c79fab51c60c73596d07e4c2e0ac065b35f159cca698326ab119888df560",
+        "bytes": 23424,
+        "status": "PASS"
+      }
+    ]
+  },
+  "independent_replay": {
+    "command": "python3 -I -B /workspace/scratch/807300edf870/overlap-next-step/check_flat_fiber_influence_obstruction.py --input-root /workspace/scratch/807300edf870/overlap-next-step/inputs > /workspace/scratch/807300edf870/audit-next/flat_fiber_influence_replay.json",
+    "working_directory": "/workspace/scratch/807300edf870",
+    "exit_code": 0,
+    "equal_to_author_receipt": true,
+    "result": {
+      "arithmetic": "exact integers and Fraction; no floating point",
+      "coarse_cells": 16,
+      "complete_face_hessian_entries": 144,
+      "complete_three_color_tangent_fixtures": 64,
+      "face_histogram_per_cell": {
+        "1": 42,
+        "2": 174,
+        "3": 30,
+        "4": 240
+      },
+      "face_incidence_per_free_link": 6,
+      "free_links": 3840,
+      "geometry_period": 6,
+      "incidence_only_lower_bound": "53/27",
+      "input_blobs_verified": 6,
+      "maximum_plaquettes_per_distinct_free_link_pair": 1,
+      "negative_controls_detected": 2,
+      "ordered_adjacency_per_cell": 3408,
+      "orientation_histogram_per_cell": {
+        "1,2": [
+          3,
+          5,
+          1,
+          72
+        ],
+        "1,3": [
+          3,
+          17,
+          1,
+          60
+        ],
+        "1,4": [
+          3,
+          53,
+          1,
+          24
+        ],
+        "2,3": [
+          7,
+          13,
+          5,
+          56
+        ],
+        "2,4": [
+          7,
+          49,
+          5,
+          20
+        ],
+        "3,4": [
+          19,
+          37,
+          17,
+          8
+        ]
+      },
+      "plaquettes": 7776,
+      "scope": "exact finite cell geometry and full tangent identities; fixed-cutoff full-amplitude Laplace limits are proved analytically in the note",
+      "solved_links": 64,
+      "status": "PASS",
+      "total_variation_rayleigh_lower_bound": "71/5",
+      "tree_links": 1280,
+      "wasserstein_rayleigh_lower_bound": "71/30"
+    }
+  },
+  "independent_geometry": {
+    "output": {
+      "file": "flat_fiber_independent_geometry.json",
+      "git_blob": "962fd649bfa69f9b74b1840c0e79ffc5b86b41b3",
+      "sha256": "ec15d70b842acb77da2bc82918b552fcbc8930735ac55ae30ff33acd461bb549",
+      "bytes": 3466
+    },
+    "result": {
+      "status": "PASS",
+      "method": "Independent enumeration from original tree parent rule, without importing author checker",
+      "results": [
+        {
+          "fine_period": 3,
+          "coarse_cells": 1,
+          "free_links": 240,
+          "plaquettes": 486,
+          "free_edge_face_histogram": {
+            "1": 42,
+            "2": 174,
+            "3": 30,
+            "4": 240
+          },
+          "incidence_per_free_link": 6,
+          "largest_pair_face_multiplicity": 1,
+          "ordered_pairs": 3408,
+          "Wasserstein_Rayleigh_lower_bound": "71/30",
+          "TV_Rayleigh_lower_bound": "71/5",
+          "orientation_histogram_per_cell": {
+            "(1, 2)": {
+              "1": 3,
+              "2": 5,
+              "3": 1,
+              "4": 72
+            },
+            "(1, 3)": {
+              "1": 3,
+              "2": 17,
+              "3": 1,
+              "4": 60
+            },
+            "(1, 4)": {
+              "1": 3,
+              "2": 53,
+              "3": 1,
+              "4": 24
+            },
+            "(2, 3)": {
+              "1": 7,
+              "2": 13,
+              "3": 5,
+              "4": 56
+            },
+            "(2, 4)": {
+              "1": 7,
+              "2": 49,
+              "3": 5,
+              "4": 20
+            },
+            "(3, 4)": {
+              "1": 19,
+              "2": 37,
+              "3": 17,
+              "4": 8
+            }
+          }
+        },
+        {
+          "fine_period": 6,
+          "coarse_cells": 16,
+          "free_links": 3840,
+          "plaquettes": 7776,
+          "free_edge_face_histogram": {
+            "1": 672,
+            "2": 2784,
+            "3": 480,
+            "4": 3840
+          },
+          "incidence_per_free_link": 6,
+          "largest_pair_face_multiplicity": 1,
+          "ordered_pairs": 54528,
+          "Wasserstein_Rayleigh_lower_bound": "71/30",
+          "TV_Rayleigh_lower_bound": "71/5",
+          "orientation_histogram_per_cell": {
+            "(1, 2)": {
+              "1": 3,
+              "2": 5,
+              "3": 1,
+              "4": 72
+            },
+            "(1, 3)": {
+              "1": 3,
+              "2": 17,
+              "3": 1,
+              "4": 60
+            },
+            "(1, 4)": {
+              "1": 3,
+              "2": 53,
+              "3": 1,
+              "4": 24
+            },
+            "(2, 3)": {
+              "1": 7,
+              "2": 13,
+              "3": 5,
+              "4": 56
+            },
+            "(2, 4)": {
+              "1": 7,
+              "2": 49,
+              "3": 5,
+              "4": 20
+            },
+            "(3, 4)": {
+              "1": 19,
+              "2": 37,
+              "3": 17,
+              "4": 8
+            }
+          }
+        },
+        {
+          "fine_period": 9,
+          "coarse_cells": 81,
+          "free_links": 19440,
+          "plaquettes": 39366,
+          "free_edge_face_histogram": {
+            "1": 3402,
+            "2": 14094,
+            "3": 2430,
+            "4": 19440
+          },
+          "incidence_per_free_link": 6,
+          "largest_pair_face_multiplicity": 1,
+          "ordered_pairs": 276048,
+          "Wasserstein_Rayleigh_lower_bound": "71/30",
+          "TV_Rayleigh_lower_bound": "71/5",
+          "orientation_histogram_per_cell": {
+            "(1, 2)": {
+              "1": 3,
+              "2": 5,
+              "3": 1,
+              "4": 72
+            },
+            "(1, 3)": {
+              "1": 3,
+              "2": 17,
+              "3": 1,
+              "4": 60
+            },
+            "(1, 4)": {
+              "1": 3,
+              "2": 53,
+              "3": 1,
+              "4": 24
+            },
+            "(2, 3)": {
+              "1": 7,
+              "2": 13,
+              "3": 5,
+              "4": 56
+            },
+            "(2, 4)": {
+              "1": 7,
+              "2": 49,
+              "3": 5,
+              "4": 20
+            },
+            "(3, 4)": {
+              "1": 19,
+              "2": 37,
+              "3": 17,
+              "4": 8
+            }
+          }
+        }
+      ]
+    },
+    "free_link_predicate": "At local start a in {0,1,2}^4 and direction mu, exclude tree edges with a[mu]<2 and all higher coordinates zero; exclude solved edges with a[mu]=2 and all other coordinates zero. Enumerate all four-edge periodic plaquettes and count the remaining edges.",
+    "interpretation": "Period three is an extra geometry test, not a claim that it is an admitted physical thermal cutoff."
+  },
+  "additional_internal_checks": [
+    {
+      "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+      "reported_check": "Independent direct tree enumeration at fine period six agreed on 3840 free links, 16 cells, the complete orientation histogram, one face per distinct neighboring pair and exact 71/30.",
+      "added_to_author_assertion_count": false
+    },
+    {
+      "reviewer": "ChatGPT GPT-6 Astra Pro /root/wilson_progress",
+      "reported_check": "Independent analytic check of the exact Wilson action derivative, full-amplitude differentiation with smooth zero extension, covariance limit and vanishing amplitude-derivative term.",
+      "added_to_author_assertion_count": false
+    }
+  ],
+  "reviewer_clarifications_incorporated": [
+    "Local mean derivative yields a lower bound on the global Wasserstein influence, not equality.",
+    "Total variation is explicitly normalized to range [0,1].",
+    "Potentially infinite influences already exclude finite contraction matrices.",
+    "Mathematical rendering corrections in equations (2) and (5)."
+  ],
+  "scientific_limits": {
+    "absence_of_joint_mixing_claimed": false,
+    "joint_spectral_gap_ruled_out": false,
+    "different_block_updates_ruled_out": false,
+    "final_physical_vacuum_ratio_controlled": false,
+    "finite_checks_prove_analytic_limit": false,
+    "external_human_review": false,
+    "cross_model_family_review": false,
+    "formal_proof_verification": false
+  },
+  "acceptance_effect": {
+    "milestone_status_changes": [],
+    "milestone_grade_changes": [],
+    "Wilson_score_increment": "0",
+    "overlap_score_increment": "0",
+    "ledger_files_changed": false
+  }
+}

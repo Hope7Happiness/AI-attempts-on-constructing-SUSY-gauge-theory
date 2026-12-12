@@ -1,0 +1,36 @@
+{
+  "scope": "Finite exact full-path geometric identities and rational inverse inequalities only; no physical compact integration.",
+  "passed": true,
+  "exact_assertions": 1365,
+  "geometry_cases": 12,
+  "classical_interval": [
+    "729/3277",
+    "1"
+  ],
+  "coarse_derivative_price": "324/rho^2",
+  "groups": {
+    "all root connectors cancel": 12,
+    "full face count": 12,
+    "averaged full surface": 12,
+    "exact squared curl row": 12,
+    "closed original fine row": 12,
+    "surface multiplicity formula": 1,
+    "combined curl and mismatch norm": 1,
+    "soft classical reciprocal": 1,
+    "full source one-link generator norm": 1,
+    "fine-to-coarse two-mark price": 1,
+    "stationary scalar rooted budget": 1,
+    "coupling window": 1,
+    "inverse first error": 1,
+    "inverse second error": 1,
+    "admitted rational control": 48,
+    "strict complete slope": 48,
+    "positive target difference": 240,
+    "actual curvature interval": 240,
+    "universal inverse interval": 240,
+    "inverse stiffness error": 240,
+    "bare coupling error": 240
+  },
+  "proof_sha256": "54d5cf85540df973cfc5cc72ae92e67cc67457dcc4070ef679b6922e488550b2",
+  "checker_sha256": "50bfbc2899f22cdd36fc4ccb8a864ed530186b503e200efc07ce1821c1cbef81"
+}

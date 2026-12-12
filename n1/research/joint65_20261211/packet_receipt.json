@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root",
+    "ChatGPT GPT-6 Astra Pro /root/majorana65",
+    "ChatGPT GPT-6 Astra Pro /root/overlap65"
+  ],
+  "independent_reviewers": [
+    "ChatGPT GPT-6 Astra Pro /root/acceptance65",
+    "ChatGPT GPT-6 Astra Pro /root (Wilson analytic review)",
+    "ChatGPT GPT-6 Astra Pro /root/majorana65 (overlap crosscheck)"
+  ],
+  "review_kind": "Distinct internal AI analytic and scope reviews; not human refereeing or formal verification.",
+  "input_main": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+  "input_tree": "2ece8f0eb22bbe529157958c41a3f91d648781f1",
+  "scope": "Original-measure finite-spacing coupling inverses and fixed-factor-nine inherited local scalar reference.",
+  "scientific_score": {
+    "wilson_majorana": "1502/25",
+    "adjoint_overlap": "287/5",
+    "target_each": "65",
+    "remaining_wilson": "123/25",
+    "remaining_overlap": "38/5",
+    "requested_increment_each": "0",
+    "ledger_or_criterion_change": false
+  },
+  "verification": {
+    "wilson_packet_assertions": 371,
+    "wilson_executed_inherited_fixture_assertions": 70,
+    "overlap_inverse_assertions": 78,
+    "overlap_scalar_assertions": 121257,
+    "overlap_scalar_source_byte_hash_checks": 15,
+    "total_without_double_counting_replays": 121791,
+    "immutable_source_records_across_three_manifests": 18,
+    "final_analytic_review_bindings": 4,
+    "physical_gauge_integration_performed": false,
+    "analytic_uniformity_established_by_finite_checks": false
+  },
+  "protected_base_blobs": {
+    "n1/milestones/ledger.json": "009c35c1212384ac59a174871a67d6d1afe20243",
+    "n1/milestones/assessment.json": "f19d56c939d8131cc8848cfce4979644182944dc",
+    "coordination/assessment.json": "f19d56c939d8131cc8848cfce4979644182944dc"
+  },
+  "remaining_obligations": [
+    "Full physically normalized source and composite family on the critical trajectory.",
+    "Every inherited interaction, Majorana quadratic and mixed/contact source block satisfies the next input hypotheses.",
+    "Compatible compact-complement estimates and arbitrary blocking depth.",
+    "Simultaneous remaining physical renormalization conditions."
+  ],
+  "output_hash_scope": "All files in this packet except this self-referential receipt; the generated repository research index is verified separately.",
+  "output_files": [
+    {
+      "path": "n1/research/joint65_20261211/README.md",
+      "bytes": 6108,
+      "git_blob": "64c5a98146d3ccbd1ebf769e7d56dbec8726ef73",
+      "sha256": "14dae84fd5ecd0d60fd2bac150598b107e115c63c1048d009551067b163caf46"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/README.md",
+      "bytes": 3488,
+      "git_blob": "92764966f668d89eb450b7f538ca542978e37961",
+      "sha256": "ac78958939605035401b07a68fa4467640800819f2b587f303e0261d2ef1ad66"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_inherited_reference.py",
+      "bytes": 13827,
+      "git_blob": "98246ae227a18f2001e5a91efb52ab91ff3b36fe",
+      "sha256": "8768a522775c779b4b98fd98a1dc0b5fdac4ee77bac70995f69b5a9028246412"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_sources.py",
+      "bytes": 1333,
+      "git_blob": "f55e22ff9802c738bc8920525645dd99ee79b968",
+      "sha256": "15121cf7f616b494359171b058dd7746442b63e637e218c4c65a0f966b0e9861"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_classical_reference.md",
+      "bytes": 33233,
+      "git_blob": "43a8625d120264ad506361a157e997961e90465d",
+      "sha256": "e1da4738c52b61ad69ee0f2537dc2cf47e6e19af0d92ae3c41a02d98a494b477"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_reference_checks.json",
+      "bytes": 2730,
+      "git_blob": "4f0bf11190682af85691c085ac51937a5264f3d9",
+      "sha256": "841c7fa22474a1cdc969a05af5c940ee7b03fd8e82710d4c58dbdb27fdad25a4"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/source_checks.json",
+      "bytes": 1926,
+      "git_blob": "f5ce59aed767ec7302f2b4f0ff1c4a888039c7fb",
+      "sha256": "fad759c0eb1bd64859b988cc5070d85f8b8774cca3b1c3f53f9807d22b02bb79"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/sources.json",
+      "bytes": 3348,
+      "git_blob": "9d873bebd2e7d02df86e5a70a74cd8f66d37e2c4",
+      "sha256": "3eb0c8ba3d3adfb24d0f2da067375f46efafe4d6843ad2f6dd36ec085b2ea8c9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/physical_calibration/check_overlap_inverse.py",
+      "bytes": 5103,
+      "git_blob": "e3f01db0f873223b7c0f356db21691cef9344c8f",
+      "sha256": "37e3150f4daa4d735625bf7ad6bd9ebc4b06966804492b524390e70c8ee4de9b"
+    },
+    {
+      "path": "n1/research/joint65_20261211/physical_calibration/exact_checks.json",
+      "bytes": 4265,
+      "git_blob": "fdf695af1486b754a7cb14287957ede08c46873e",
+      "sha256": "a8217804801f633ef7b2401feb70d69e0f5d7013660d7a884c14631f5cb58871"
+    },
+    {
+      "path": "n1/research/joint65_20261211/physical_calibration/overlap_original_vacuum_inverse.md",
+      "bytes": 14401,
+      "git_blob": "7fcd147b8e9afb523dd425b990c83206dd0373c1",
+      "sha256": "97cf9ec26a81e3ca454b2bf9eea59772638593315e8ba93558aa59a612daa446"
+    },
+    {
+      "path": "n1/research/joint65_20261211/physical_calibration/source_manifest.json",
+      "bytes": 1806,
+      "git_blob": "6f6bfeb37082aa992e5994f7c60919daf29567ae",
+      "sha256": "82342f3ee06e31733abc9f5fd5f7428490d56cd0a5e572e6ff623fe0e43496dd"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_inherited_scalar_review.md",
+      "bytes": 10848,
+      "git_blob": "8a4e137a6c794fb99a81ee32f070a7da6ab764be",
+      "sha256": "dfbea1a4c52ce794f60aef6062b7fe88a88fc56ca2efe39804bf637badce1fc3"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_inverse_replay.json",
+      "bytes": 4265,
+      "git_blob": "fdf695af1486b754a7cb14287957ede08c46873e",
+      "sha256": "a8217804801f633ef7b2401feb70d69e0f5d7013660d7a884c14631f5cb58871"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_physical_inverse_review.md",
+      "bytes": 7410,
+      "git_blob": "0fe0ba79caee93dc6c23abdfd300bc4889370642",
+      "sha256": "f0101089479abb2c583786bf82b700b9748048321e242e10e28f388f441af8ff"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_scalar_replay.json",
+      "bytes": 2730,
+      "git_blob": "4f0bf11190682af85691c085ac51937a5264f3d9",
+      "sha256": "841c7fa22474a1cdc969a05af5c940ee7b03fd8e82710d4c58dbdb27fdad25a4"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/overlap_scalar_source_replay.json",
+      "bytes": 1926,
+      "git_blob": "f5ce59aed767ec7302f2b4f0ff1c4a888039c7fb",
+      "sha256": "fad759c0eb1bd64859b988cc5070d85f8b8774cca3b1c3f53f9807d22b02bb79"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/upstream_scope_audit.md",
+      "bytes": 13474,
+      "git_blob": "31e451620e712bf36548eb603a541688ffa9977d",
+      "sha256": "9ecc70dcddd6e152460ffdf31e62eb6b32377e4c15840a98b41f09ea6c906270"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_agent_factor_nine_crosscheck.md",
+      "bytes": 8594,
+      "git_blob": "6e6094ce991812885cca966c7a9bf8c05475d307",
+      "sha256": "5d21f7b56cdecbb79e88c5f0c3e7c3dbaf72e7498e5b5e23c3a8ff9f9d7c64ff"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_original_vacuum_inverse_review.md",
+      "bytes": 8030,
+      "git_blob": "c36fd20c25083748501708682d29129cde524049",
+      "sha256": "1830b059c12e7667df09fa04ce132a65935ade09f3290c7c4be9e0e5e0b69ea9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/wilson_root_review_receipt.json",
+      "bytes": 1171,
+      "git_blob": "c0173bce6447f2f964e2c343807bdb74c473a314",
+      "sha256": "40d62777ed2a09a7ff6e6f583ce0c1f6af14200a0e93269f38c234ee3b3f3c64"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/README.md",
+      "bytes": 2905,
+      "git_blob": "5e3740cc9166b6f45d69620debabd50a390cf642",
+      "sha256": "1db6c35fcff5f5158dc98694ee1ca6cc3d14e7042660ea0aaa4ec97a1fe11d88"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/check_physical_plaquette_calibration.py",
+      "bytes": 11110,
+      "git_blob": "65eb44fa807614831d2677258a905f361b5475f7",
+      "sha256": "19d6b6969ee3ab1d830706c317ae58f5bacbfee31400bcb12d436b4b50d4e213"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/01_conditional_density_and_full_sources.md",
+      "bytes": 20024,
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "sha256": "19c47cd330c32ec8ac94aec2d494fd48c3585c1e0c57f03f3726c17575c2bebb"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/02_wilson_mass_normalization.md",
+      "bytes": 9511,
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/03_averaged_compact_block.md",
+      "bytes": 12491,
+      "git_blob": "6344e448e447f0f84770451e227539759b0bad19",
+      "sha256": "963d20c9dfb122736063557a3f6686348d5250abf2ffa54c885865911f0d99ce"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/04_exact_blocking.md",
+      "bytes": 10334,
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "sha256": "c59fe23cdfb0d054e952ed1a1dc447b1242fb057580f432ad06dd1033822d3b2"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/05_donor_pressure_source_audit.md",
+      "bytes": 10654,
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "sha256": "6ada85d5934b0be3e857c067b3c6bb1eecf1b2a296849f6a1b878e9571dffc1e"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/physical_plaquette_calibration.md",
+      "bytes": 22487,
+      "git_blob": "66d12c6a77dca2abe3f9ce6256147b993aeea0fc",
+      "sha256": "60cae887b83eb3fa9106ba429eacb16dc6a4e86ef7c1dde6ec1e47e37ffba7fb"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/physical_plaquette_calibration_checks.json",
+      "bytes": 2609,
+      "git_blob": "23e9e09b352dd81049901d7db3866ff97c6a29c8",
+      "sha256": "f1e5ee2625192cbf967756fa5ff68e8ce7b298be913c6f269be4c67ef70d6378"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/sources.json",
+      "bytes": 4196,
+      "git_blob": "ece86c11fb34bfd535480aa5fefe12b7e71d680b",
+      "sha256": "8d706a84a2d6d9d8de4d17ac1fb13cf7fe2f84c46b4ee8daecc1886ea0634c5d"
+    }
+  ],
+  "publication_parent": "ee9b329d6640c62c1fb9803502add2120da9f3ee",
+  "publication_parent_tree": "313b06e0c7ac60b85fe70ff30bbe37213cbc6f94",
+  "concurrent_work_preserved": "Reviewed PR #432; conditional Wilson volume inverse, magnetic-current energy form and overlap second local mass response."
+}
