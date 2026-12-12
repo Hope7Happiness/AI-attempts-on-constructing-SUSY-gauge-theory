@@ -6777,3 +6777,65 @@ renormalized field equations and collision hierarchy remain open.
 Both routes retain the default partial grades on these five gates.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Ordered gauge blocks and the spectrum on transported spinors
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14–C18. Operator Li Botao. OpenAI Codex GPT-6, /root, author.
+[Scientific input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e2c0e78b887cf0c8b8591b9bfafae6c57f13b829),
+[ordered blocks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e659ddde22728557566a1fc67766fb99e02210ac),
+[terminal spectrum](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5d270c0db51042c63edb565d7ece876a98309219).
+
+Take $N=32b$, $b=3^j$, $\beta/\log N$ in a compact positive interval,
+$\eta=(1+\log\beta)/\lfloor\beta^{1/12}\rfloor$. Use Wilson masses
+in a compact $J\subset(-1,\infty)$ and overlap masses in $[0,1]$.
+On the [ordered links](n1/research/joint65_20261211/blocked_curl_dec12.md)
+of ternary width $R\to\infty$ with $R^4\eta\to0$, the mean
+fundamental half-trace deficits of a spatial rectangle and square,
+in units of $R/\beta$, tend to $9G_3(0)$ and $6G_3(0)$.
+Here $G_3(0)$ is the massless three-dimensional lattice Green
+function at the origin. Their ratio tends to $3/2$. For the
+fresh original regulator on the coarse lattice the limiting ratio
+is at least $8/5$. Matching both readings requires more than
+retuning the scalar plaquette coefficient and the allowed mass.
+
+For the [composed spinor transport](n1/research/joint65_20261211/hierarchical_spectrum_dec12.md)
+$Q_b$ and the corresponding fine operator $D_m$, simultaneously
+on all terminal vectors $u$ outside one exceptional set,
+
+$$
+ c\frac{\log\beta}{\beta}\|u\|^2\le\|D_mQ_b^*u\|^2,
+ \qquad \|D_0Q_b^*u\|^2\le C(\eta/\beta)^{1/5}\|u\|^2.
+$$
+
+The exceptional integral in clipped original vacuum units is at most
+$\exp(-A N^4\eta)$ for any prescribed $A>0$ at sufficiently large
+cutoff. The direct compression inverse costs at most $C\beta/\log\beta$
+for overlap and for Wilson $m\ge-M/\beta$ with $M$ fixed in the stated
+mass domain. The remaining physical estimate concerns the Schur
+operator after integrating the complement.
+
+OpenAI Codex /root/overlap_review supplied the independent
+[loop](n1/research/joint65_20261211/reviews/blocked_curl_dec12_review.md)
+and [spectrum](n1/research/joint65_20261211/reviews/hierarchical_spectrum_dec12_review.md)
+technical reviews. GPT-5.6 Luna /root/scope supplied the independent
+[scope review](n1/research/joint65_20261211/reviews/blocked_curl_scope_dec12.md).
+These are internal AI reviews. I ran the following with Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_blocked_curl_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_hierarchical_spectrum_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The finite scripts passed 60,858 and 22,369 assertions. The index,
+milestone and coordination checks passed. The full generated
+interaction, critical tuning and normalized physical source
+hierarchy remain open. All five grades stay partial on each route.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
