@@ -419,3 +419,26 @@ scalar and source polynomials; their common noise coefficient is
 exactly \(4/9\). No overlap zero-mode injectivity or additional
 overlap credit follows from the Wilson parallel-kernel proof.
 
+## 12 December: complete clover words on the simultaneous observation scale
+
+The [new proof](wilson_uncapped_current_products_dec12.md) compares the
+same rare-tile mass profile across real spin seams by a full determinant
+interpolation with two separated cuts. On the stated logarithmic coupling
+window, the original chessboard estimate then gives uniform exponential
+moments for every unmodified clover. The simultaneous source comparison
+and weak Ward statement now allow every fixed number of separated
+elementary clover spectators, including collisions with the current and
+all original gluino source rows.
+
+The [independent analytic review](wilson_uncapped_current_products_review_dec12.md),
+[exact checker](check_wilson_uncapped_current_products_dec12.py), and
+[receipt](wilson_uncapped_current_products_checks_dec12.json) retain the
+complete four-spinor, three-color matrices. Both exact 48-by-48 phase
+fixtures passed. The analytic gauge estimates come from the pinned proofs.
+
+The [mass and spectator audit](ward_spectator_scope_dec12.md), with its
+[distinct review](ward_spectator_scope_review_dec12.md), records the exact
+physical mass scaling and the missing geometric/insertion step in open
+PR #276. It does not accept that pull request's physical hypotheses.
+These results do not locate the interacting Ward mass or give a uniform
+physical-scale source hierarchy. No score or milestone status changes.

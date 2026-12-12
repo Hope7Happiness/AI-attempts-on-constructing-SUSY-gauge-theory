@@ -577,3 +577,33 @@ previous route record, and may change only the reviewed E08 status.
 - [Neutral-resonance fractional moment](neutral_resonance_fractional_source_moment.md): a 6/5 moment on the declared tube, including the complete physical terminal source and original vacuum normalization for events inside that tube.
 - [Magnetic four-holonomy obstruction](magnetic_holonomy_fractional_obstruction.md): a three-flux obstruction to uniform conditional 6/5 estimates; not a statement of full gauge-integrated divergence.
 - [Current-main integration review](pr359_current_main_integration_review_20261212.md): exact provenance, dependence of merged #361 on the two packets, and unchanged C14 scope.
+
+## 12 December: complete first-lift sources on the full original collar
+
+The [complete source envelope](all_source_first_lift_envelope.md) retains
+every original fine source and coarse field, including all mixed/contact
+terms and the literal kernel scalar. At zero as well as positive mass,
+each degree-2k directional coefficient is bounded by 159^k times its
+exterior row volume. The denominator is the positive scalar of the
+unintegrated lifted density.
+
+On a common independent-matrix tube of radius 2^-48 around the entire
+original fundamental plaquette collar, the actual first-lift inverse and
+half-logarithm have Definition E norms at most 2^1175 at rate 2^-1152.
+Two explicit regrouping budgets retain every support tail. The local
+scalar includes the exact kernel normalization, and the joint source
+matrix includes both fine-source contacts and retained-field mixing.
+
+The [source review](all_source_first_lift_envelope_review_20261212.md)
+discloses its contribution to the stronger full-collar construction.
+The [separate integration review](all_source_first_lift_envelope_integration_review_20261212.md)
+independently accepts that extension and the original source identity.
+The [exact checker](all_source_first_lift_envelope_check.py) covers three
+complete exterior fixtures, nine negative controls, the full 81-site
+root tree, and both integer budgets.
+
+This first-lift full-collar result complements the separately attributed
+all-reference-level result in PR #444. Control of the physical terminal
+normalization, the actual gauge-integrated interactions, and next-input
+admission at arbitrary depth remains open. No C14/C15 completion or
+score change is claimed.
