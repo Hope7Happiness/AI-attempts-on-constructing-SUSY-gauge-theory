@@ -30,3 +30,5 @@ The unrestricted physical D10 hierarchy, a common nonzero interacting limit, ren
 - `scalar_excess.md`, `reference_contact.md`, and `verify_scalar.py`: #304’s distinct Hessian/equal-slice contact packet, with the state-dependent diagonal subtraction and a reference prescription. The raw Hessian floor uses the signed-window pressure input above. This does not fix a common physical-state renormalization or close D10.
 
 - `reference_temporal.md`: #304’s reviewed comparison at changed temporal period on a fixed spatial transfer. It spells out the required marked occupation bound; the two transfer countermodels separate it from unmarked pressure and a uniform gap. They are not Wilson counterexamples.
+
+- `reference_locality.md`, `ReferenceParametrix.lean`, and `reference_positive_pair.md`: #304’s reviewed positive-mass high-stiffness reference proof. The two-residual estimate works on the original compact law in its stated power-law stiffness families. The full connected pair has a cutoff-first free comparison after a common subtraction. Neither family is the logarithmic signed Ward trajectory.
