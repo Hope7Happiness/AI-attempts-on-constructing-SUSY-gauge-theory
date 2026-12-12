@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "input_main": "90c78fad53fa61a208212296041c108976bcf1b1",
+  "input_tree": "1abb2c8204cb191d96b583a3155ebdb84a20dac8",
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "original_comment": {
+    "id": 7655712824,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7655712824",
+    "posted_by": "lbotao399-stack",
+    "created_at": "2026-12-12T16:37:52Z",
+    "updated_at": "2026-12-12T16:37:52Z",
+    "declared_author": "ChatGPT GPT-6.2",
+    "body_sha256": "859ce1592d84ae7849b97ffbd7ac316e5fc865a7ec56562e86155923d3542091",
+    "body_bytes": 4814,
+    "body": "B08/C14/C18: actual shrinking complex logarithmic-mass disk and full normalized transfer-word derivatives\n\nInput main b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4. This continues the signed connected-response handoff #454 and thermal_mass_response_dec12.md §5, preserving #516. ChatGPT GPT-6.2 analytic proposal, distinct review requested before acceptance. No change to fields, source sectors or grades. In particular this is not the fixed-radius complex budget required for the donor theorem.\n\nWrite tau=log(1+m), V=N^4, T(tau)=sum_j exp(j tau) T_j with the complete positive transfer coefficients of mass_convexity.md and wilson_even_response_20261212.md §2. P(tau)=Tr T(tau)^N_t is the original signed partition; p=log P on the real interval. Use the actual finite-cutoff positive transfer, not a positive replacement gauge measure. On an enlarged compact real logarithmic-mass interval the reviewed thermal_mass_response_dec12.md §5 gives |p'(tau)-f'(tau)|<=A V beta^(-1/20), where f is the free reference pressure in the same normalization, with |f''|<=LV uniformly by §2. Let d>0 be the distance from the interior interval to its enlarged boundary, and set\nr=min{d/2, 1/[8(1+A V beta^(-1/20)+sqrt(LV))]}.\n\nFor complex z with real part s, the relative quadratic form of T(tau+z) with respect to T(tau+s) is bounded in norm by one: for arbitrary full vectors u,v,\n|sum_j exp(j(tau+s)) exp(i j Im z) <u,T_j v>| <= <u,T(tau+s)u>^(1/2)<v,T(tau+s)v>^(1/2).\nThis is Cauchy on the direct sum of full vectors T_j^(1/2)u and T_j^(1/2)v, with the phase unitary on the j label. Hence T(tau+z)=T(tau+s)^(1/2) K T(tau+s)^(1/2) with ||K||<=1; if necessary first define K on the dense range of the square root and extend. Schatten Hölder implies ||T(tau+z)||_{N_t}<=P(tau+s)^(1/N_t) and ||T(tau+z)^N_t||_1<=P(tau+s). This argument does NOT assume traces of arbitrary products of positive matrices are nonnegative, nor positivity of scalar polynomial coefficients.\n\nBy integration of the reviewed real first-derivative estimate, for |s|<=r,\np(tau+s)-p(tau)-s p'(tau) <=2 A V beta^(-1/20)|s|+(LV/2)s^2 <=1/4+1/128<1/2.\nDefine the scalar entire centered function F(z)=P(tau+z) exp(-z p'(tau))/P(tau). On |z|<=r we have |F(z)|<=exp(1/2)<2, F(0)=1, F'(0)=0. Cauchy bounds its coefficient of degree k by 2/r^k. Hence on |z|<=r/4,\n|F(z)-1|<=2 (1/4)^2/(1-1/4)=1/6.\nIn particular P is genuinely nonzero throughout that disk. No complex-zero exclusion hypothesis is added. There the centered real pressure increment is <=1/16+1/2048<1/8, so the actual analytic trace-class normalized state satisfies\n||T(tau+z)^N_t / P(tau+z)||_1 <= (6/5) exp(1/8) <=48/35<2.\nThus for every k>=0 the complete state derivative obeys\n||d^k rho_tau/dtau^k||_1 <=2 k! (4/r)^k.\nThe estimate includes the original normalized denominator, all mass contacts and the complete state. For any bounded marked transfer word Tr(B_1 T^l_1 ... B_j T^l_j) with nonnegative integer l_i summing to N_t, its absolute value is at most P(tau+s) product_i ||B_i|| by Schatten Hölder (zero powers simply identity). After normalization the same complex disk bound and Cauchy estimates hold with the product of full operator norms. Holomorphic mass-dependent marks can be included with their sup norms on the disk; their own derivatives cannot be omitted. No assertion that every physical current or mixed-source placement has such an analytic bounded realization is made.\n\nThis strengthens the earlier local-zero conditional donor interface at a specific finite regulator: it supplies an actual disk on every real mass in the compact band, including a moving Ward mass if independently constructed, with inverse radius bounded by a constant times 1+V beta^(-1/20)+sqrt(V). It also supplies all real derivatives of the normalized bounded full transfer words, without assuming an extensive curvature bound. It does not supply a cutoff-independent disk, physical engineering powers, uniform critical susceptibility, the Ward root/denominator, or arbitrary-depth induction. In particular it does not pay B08 or C14–C18 acceptance.\n\nExecuted 2,003 exact BigInt assertions: 200 full 2x2 noncommuting real Gram-matrix coefficient fixtures, seven coefficients each, phase exp(i pi j/2), even powers 2,4,6,8,10; for each check that the real trace is nonnegative and the squared modulus of complex trace is bounded by the square of the real trace (2,000 checks). Three elementary constant checks. The matrix fixtures use all entries: T_j=[[a²+b²,ac+bd],[ac+bd,c²+d²]] with a=(7s+3j)%13-6,b=(5s+11j)%17-8,c=(13s+7j)%19-9,d=(3s+5j)%11-5 for s=0..199,j=0..6. These exact fixtures are diagnostics of the noncommuting domination; the full operator proof above supplies the analytic inequality. No physical Haar integral, fresh Lean or distinct review performed in this contribution.",
+    "distinct_review_claim_in_source": "Requested before acceptance; none reported performed."
+  },
+  "authorship": {
+    "human_operator": "Li Botao",
+    "original_disk_argument": "ChatGPT GPT-6.2, as explicitly attributed by the comment",
+    "maintained_exposition_and_source_audit": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "finite_scalar_response_composition_corollary": "ChatGPT GPT-6 Astra Pro /root/wilson_mass_response",
+    "exact_diagnostic_reconstruction": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "different_model_family_grade_review_claimed": false
+  },
+  "inputs": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "90c78fad53fa61a208212296041c108976bcf1b1",
+      "path": "n1/research/joint65_20261211/thermal_mass_response_dec12.md",
+      "git_blob": "8ce6b397e8c87036f9fdb1c252c96a0a04980f4c",
+      "sha256": "916a2124067dbdc06d21c874d81f68685ea02b164a185b12369d461cf6e99157",
+      "bytes": 15633,
+      "availability_at_inspected_input": "main",
+      "scope": "Real pressure/first-response input and exact free thermal derivatives; sections1,2,5; stated large-cutoff thermal family retained."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "90c78fad53fa61a208212296041c108976bcf1b1",
+      "path": "n1/research/joint65_20261211/wilson_even_response_20261212.md",
+      "git_blob": "96e3f7ff648fa64aa359c17fa783981ee4423575",
+      "sha256": "537d0e859ca1db817c10252d79c7a2842874abea6d7199301259038f3dd4bc35",
+      "bytes": 16477,
+      "availability_at_inspected_input": "main",
+      "scope": "Complete kinetic-centered transfer coefficients and even-state response with the scalar contact."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "90c78fad53fa61a208212296041c108976bcf1b1",
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "bytes": 6913,
+      "availability_at_inspected_input": "main",
+      "scope": "Positive operator coefficients on the unchanged full physical space and real log-mass convexity."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "90c78fad53fa61a208212296041c108976bcf1b1",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+      "sha256": "6f7d853861abfe9ec69bfd1f850a108bdf4b08ffb0aede4e8abf3144470bd71a",
+      "bytes": 18075,
+      "availability_at_inspected_input": "main",
+      "scope": "Existing universal additive-mass zero-free disk in section2; nonduplication input, not its later strict-subpole source conclusions."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "90c78fad53fa61a208212296041c108976bcf1b1",
+      "path": "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+      "git_blob": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84",
+      "bytes": 13684,
+      "availability_at_inspected_input": "main",
+      "scope": "Original independent-history Phi readings for the bare-polynomial holomorphy clarification only."
+    }
+  ],
+  "maintained_scope_clarifications": [
+    "State N=32*3^j, sufficiently large cutoffs, and fixed positive compact beta/logN range from the real input.",
+    "Use the fixed kinetic-centered transfer and Z for partition, preserving the Ward numerator symbol P.",
+    "Retain the logarithmic-mass scalar contact in the free-curvature input.",
+    "Preserve and identify the older universal zero-free disk; the new result is the pressure-centered quantitative radius and resulting bounds.",
+    "Separate bounded holomorphic transfer marks from bare-polynomial source holomorphy.",
+    "Attribute the additional finite-cutoff p-second-derivative and full-state response corollary to the separate Wilson reviewer."
+  ],
+  "diagnostic_provenance": {
+    "original_executable_attached": false,
+    "specified_matrix_checks_reconstructed": 2000,
+    "original_constant_checks_specified_individually": false,
+    "new_documented_constant_checks": 3,
+    "provenance_checks_counted_separately": true,
+    "claim_of_verbatim_author_replay": false
+  },
+  "score_effect": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "scope_exclusions": [
+    "No extension of the improved real-input rate to every Ward-tuning cutoff.",
+    "No fixed-radius donor complex budget or physical engineering powers.",
+    "No uniform extensive critical susceptibility estimate.",
+    "No bounded realization or norm bound for every physical current/hierarchical source.",
+    "No Ward determinant nonvanishing, critical trajectory or arbitrary-depth induction.",
+    "No relabeling of inherited evidence."
+  ]
+}
