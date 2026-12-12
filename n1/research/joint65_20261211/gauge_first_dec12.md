@@ -34,8 +34,9 @@ Here $D_m=D_W(m)$ or $m+(1-m)D$ with the original half-overlap.
 $Q_b$ is the actual ordered product of ternary coisometries in the
 chosen coordinates. Keep the left source $\eta^TF_\omega(U)\lambda$,
 where $\omega$ denotes all root-fixed frames. Include full local
-rows, with fixed finite number, range and uniformly bounded word
-coefficients per root in lattice units, independent of $g$.
+rows, with fixed finite number and range per root, uniformly bounded
+word lengths, numbers of terms and coefficients in lattice units,
+independent of $g$.
 Finite products, finite linear combinations and fixed stencils of
 links and inverse links are allowed. More generally the same estimates
 apply to bounded finite local functions with the derivative bounds
@@ -341,8 +342,8 @@ standard Gaussian $\phi$, probability Haar frames and these factors:
   symmetric off-diagonal terms,
 * all exponentials of the centered scalar remainders of §3.1,
 * all local Haar ratios, collar ratios and support factors,
-* the exponential of the difference of (1) and the entire original
-  source exponent, split by the words of §3.2.
+* the exponential of $\mathcal A(U)-\mathcal A(U_*)+\eta^T F_\omega(U)\lambda$,
+  split by the words of §3.2.
 
 This is the literal change of variables in (6)–(7) of the fiber
 proof. In particular the first two factors recombine with the
