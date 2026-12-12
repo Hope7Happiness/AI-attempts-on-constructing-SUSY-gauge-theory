@@ -7644,3 +7644,76 @@ source hierarchy, full volume-uniform normalization and scale
 induction remain open.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Static Wilson sectors and mass derivatives of the Ward determinants
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana, C14 with C18 and B08 interfaces.
+Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
+Input main **f05edd12652ce05f09b14cd6e60ed7b399e4714e**.
+Keep the negative exponent and original gauge and spin boundaries,
+with antiperiodic temporal spin, $m$ in a compact subinterval
+of $(-1,\infty)$, $V=N^4$, $4\le\beta=4/g^2\le B_0\log N$,
+$\beta\to\infty$. For fixed charges the ratio of the static
+and ordinary transfer norms and its reciprocal grow more slowly
+than any positive power of $\beta$. For every fixed number of
+original current sheets with squared spatial profile norms at
+most one, the time mean square tends to zero in the specified
+sheet units, retaining every coincidence. For two sheets the
+absolute comparison with the free thermal and curl contraction
+is uniform in time, including equal times.
+
+On the full $3\mid N$, $t=N/3$, $\beta=4\log N$ Ward family
+in the prescribed cap, let $R$ be the mass radius of the mixed
+derivative proof. Its uniform choice satisfies
+$R\ge c\beta^{1/20}/[V(1+\log\beta)]$ eventually. At each fixed
+order $\ell\ge0$, for either original or logarithmic mass,
+
+$$
+ \frac{R^\ell}{g^4}\left(
+ N^2\left|\partial^\ell\frac{P}{Z_N^2}\right|
+ +N\left|\partial^\ell\frac{\widehat\delta}{Z_N^2}\right|
+ \right)\longrightarrow0 .
+$$
+
+The normalization derivatives are included. Neither this
+absolute estimate nor the larger mass disks outside exceptional
+sets control the quotient at a candidate root.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Casimir interpolation](n1/research/joint65_20261211/wilson_casimir_interpolation_dec12.md) | [ec93e18](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ec93e181de11ab354b4a03ef786b7d8817e5c375) | [Review](n1/research/joint65_20261211/reviews/wilson_casimir_interpolation_dec12_review.md) |
+| [Static sectors](n1/research/joint65_20261211/wilson_static_iteration_dec12.md) | [8195a4f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8195a4f55ea6d3fab9a95a95048a2cb3b71e135d) | [Review](n1/research/joint65_20261211/reviews/wilson_static_iteration_dec12_review.md) |
+| [All contacts](n1/research/joint65_20261211/wilson_sheet_contacts_dec12.md) | [5ec54f2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5ec54f28f853fb993318368092c85a306177ab19) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_contacts_dec12_review.md) |
+| [Time moments](n1/research/joint65_20261211/wilson_sheet_rosters_dec12.md) | [6e39524](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e3952499c9c7de555dab31db2e1e9c9b807f720) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_rosters_dec12_review.md) |
+| [Equal-time comparison](n1/research/joint65_20261211/wilson_sheet_pair_dec12.md) | [a7da9e8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a7da9e8990881faf99d4100a041da7cc3f6e57a2) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_pair_dec12_review.md) |
+| [Mass disks](n1/research/joint65_20261211/wilson_sheet_mass_disk_dec12.md) | [a46a7b4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a46a7b483c31400c0ec1bf78fa1d860ad42baa18) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_mass_disk_dec12_review.md) |
+| [Mixed derivatives](n1/research/joint65_20261211/wilson_sheet_derivatives_dec12.md) | [814d639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/814d639f6b88088108fb2c51d4a6d837fa7dad24) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_derivatives_dec12_review.md) |
+
+Technical reviewer OpenAI Codex GPT-6, /root/overlap_review.
+[Independent scope decision](n1/research/joint65_20261211/reviews/wilson_static_scope_dec12.md).
+Both are internal AI reviews. The correction to the growth
+statement in the static estimate is included at the reviewed pin.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_casimir_interpolation_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_static_iteration_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_contacts_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_rosters_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_pair_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_mass_disk_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_derivatives_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The seven checkers passed 153,511 finite assertions. The technical
+reviews record 160,617 additional assertions. Index, ledger,
+coordination and whitespace checks passed. No grade change.
+The physical-resolution normalization remains open. Next bound the
+mixing determinant from below in the mass search and determine
+whether a regular witness has a sufficiently small residual.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
