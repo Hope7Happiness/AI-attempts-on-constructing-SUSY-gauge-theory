@@ -329,6 +329,88 @@ class GradedScoring(unittest.TestCase):
 
     def test_14_later_default_partial_reassessment_is_limited_to_signed_scope(self):
         data, initial = current(), migration()
+        self.assertEqual(manager.git_blob((manager.exact_json(data) + '\n').encode()),
+                         'fd0c8040deacdd6d2a3aec4ee09ef941919d9c8e')
+        # Reconstruct #439 byte-for-byte before exercising every historical check below.
+        overlap = read(HERE / 'history/graded_439/overlap_interface.json')
+        self.assertEqual(set(overlap), {'B02', 'B03', 'B07', 'B10'})
+        wilson = {'B09': 1, 'E09': 1, 'E11': 1, 'F06': 1, 'F08': 2, 'F09': 2}
+        prior = copy.deepcopy(data)
+        head = 'b5a81e62427dd0edde91f1bba29b0bd4bbbea476'
+        self.assertEqual(prior['main_evidence_commits'][57:], [
+            '96521ccab2fe4edeb7b144998da93f2a101f5bf7', '852495db1c48c258e2b2655b8fc6a4210b8e264e', head])
+        self.assertEqual((data['assessed_main'], data['assessed_main_tree']),
+                         ('852495db1c48c258e2b2655b8fc6a4210b8e264e', 'fea712aea018e34bea85a88935e6ceb23b320c87'))
+        prior.update(assessed_main='cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5',
+                     assessed_main_tree='7cdde751944d747219fb5b9f78bb1e6ff3a6658a')
+        prior['review_scope'] = prior['review_scope'][:17743]
+        self.assertEqual(len(data['evidence']), 1286)
+        del prior['main_evidence_commits'][57:]
+        del prior['evidence'][1236:]
+        update = prior['assessment_updates'].pop()
+        self.assertEqual(update['commit'], head)
+        self.assertEqual(update['previous_assessment'], '9217804464d110892509c3cbac420bd09fb4d1ec')
+        self.assertEqual(update['completed_route_atoms'], ['adjoint_overlap:' + g for g in sorted(overlap)])
+        self.assertEqual(update['route_point_deltas_rational']['adjoint_overlap'],
+                         {'numerator': 4, 'denominator': 1})
+        refs = sources(data)
+        base = {a['id']: a for a in initial['milestones']}
+        for atom in prior['milestones']:
+            gate = atom['id']
+            if gate not in wilson and gate not in overlap:
+                continue
+            full = gate in overlap
+            route = 'adjoint_overlap' if full else 'wilson_majorana'
+            self.assertEqual(atom['weight'], 1 if full else wilson[gate])
+            state = atom['routes'][route]
+            previous_state = overlap[gate] if full else base[gate]['routes'][route]
+            self.assertEqual((previous_state['status'], state['status']),
+                             ('partial', 'complete') if full else ('open', 'partial'))
+            self.assertFalse({'grade', 'grade_basis', 'grade_review'} & set(state))
+            field = 'completion_status_review' if full else 'partial_status_review'
+            self.assertEqual(refs[state[field]]['commit'], head)
+            self.assertEqual(refs[state[field]]['kind'], 'scope_review')
+            for key in ('closure_evidence', 'hypothesis_checks', 'excluded_claims'):
+                self.assertEqual(state[key][:len(previous_state[key])], previous_state[key])
+            self.assertTrue(on_main(state, data))
+            self.assertTrue(any(refs[r['source']]['kind'] == 'proof_note' and
+                                refs[r['source']]['commit'] == head for r in state['closure_evidence']))
+            atom['routes'][route] = previous_state
+        self.assertEqual(manager.git_blob((manager.exact_json(prior) + '\n').encode()),
+                         'c4322dd643ac7dc00527e2b5ee1e2583ac46e916')
+        self.assertEqual(manager.validate(prior), [])
+        old, new = manager.assess(prior), manager.assess(data)
+        self.assertEqual(new['explicit_grade_count'], 0)
+        self.assertEqual(len(new['graded_status_reassessments']), 64 + 6 + 1)
+        for group in ('route_scores', 'main_only_route_scores'):
+            for route, delta in zip(ROUTES, (0, 0, 4, 2)):
+                self.assertEqual(new[group][route], old[group][route] + delta)
+        self.assertEqual(new['route_scores']['wilson_majorana'], Fraction(1752, 25))
+        self.assertEqual(new['route_scores']['adjoint_overlap'], Fraction(352, 5))
+        self.assertEqual(new['headline_score'], Fraction(352, 5))
+        self.assertEqual(new['route_credit_breakdown']['adjoint_overlap'],
+                         {'completed_weight': Fraction(204, 5), 'graded_incomplete_credit': Fraction(148, 5)})
+        self.assertEqual(new['route_credit_breakdown']['wilson_majorana'],
+                         {'completed_weight': Fraction(1012, 25), 'graded_incomplete_credit': Fraction(148, 5)})
+        self.assertEqual((new['cross_route_coverage'], new['main_only_cross_route_coverage']),
+                         (Fraction(352, 5), Fraction(629, 10)))
+        for entry in new['graded_status_reassessments']:
+            if entry['status'] == 'complete':
+                self.assertIn(entry['atom'], overlap)
+                self.assertEqual(entry['route'], 'adjoint_overlap')
+                self.assertEqual(entry['grade'], 1)
+                self.assertEqual(entry['previous_grade'], Fraction(1, 2) if entry['atom'] == 'B02' else 0)
+        for gate in list(overlap) + list(wilson):
+            bad = copy.deepcopy(data)
+            full = gate in overlap
+            state = next(a for a in bad['milestones'] if a['id'] == gate)['routes'][
+                'adjoint_overlap' if full else 'wilson_majorana']
+            del state['completion_status_review' if full else 'partial_status_review']
+            self.assertTrue(manager.validate(bad), gate)
+        bad = copy.deepcopy(data)
+        bad['assessment_updates'][-1]['completed_route_atoms'].pop()
+        self.assertTrue(manager.validate(bad))
+        data = prior
         before = manager.assess(initial)
         result = manager.assess(data)
         changes = result.get('graded_status_reassessments', [])
@@ -363,7 +445,38 @@ class GradedScoring(unittest.TestCase):
         joint_hierarchy_records = {('wilson_majorana', 'E16'), ('adjoint_overlap', 'E16')}
         previous_thirty_nine = previous_thirty_seven | joint_hierarchy_records
         terminal_calibration_records = {('wilson_majorana', 'C16'), ('adjoint_overlap', 'C16')}
-        expected = previous_thirty_nine | terminal_calibration_records
+        previous_forty_one = previous_thirty_nine | terminal_calibration_records
+        joint65_weights = {
+            ('wilson_majorana', 'D05'): 2,
+            ('adjoint_overlap', 'D08'): 2,
+            ('adjoint_overlap', 'D09'): 2,
+            ('adjoint_overlap', 'D12'): 1,
+            ('wilson_majorana', 'F01'): 1,
+            ('wilson_majorana', 'F02'): 2,
+            ('wilson_majorana', 'F03'): 1,
+            ('wilson_majorana', 'F04'): 1,
+            ('wilson_majorana', 'F05'): 2,
+            ('wilson_majorana', 'F07'): 1,
+            ('wilson_majorana', 'F10'): 2,
+        }
+        joint65_kinds = {
+            ('wilson_majorana', 'D05'): ['proof_note', 'verification_script', 'scope_review'],
+            ('adjoint_overlap', 'D08'): ['proof_note', 'scope_review'],
+            ('adjoint_overlap', 'D09'): ['proof_note', 'scope_review'],
+            ('adjoint_overlap', 'D12'): ['proof_note', 'verification_script', 'scope_review'],
+            ('wilson_majorana', 'F01'): ['proof_note', 'verification_script', 'scope_review'],
+            ('wilson_majorana', 'F02'): ['proof_note', 'scope_review', 'proof_note', 'verification_script', 'scope_review', 'proof_note', 'proof_note', 'scope_review'],
+            ('wilson_majorana', 'F03'): ['proof_note', 'scope_review', 'proof_note', 'verification_script', 'scope_review', 'proof_note', 'proof_note', 'scope_review'],
+            ('wilson_majorana', 'F04'): ['proof_note', 'verification_script', 'scope_review'],
+            ('wilson_majorana', 'F05'): ['proof_note', 'scope_review', 'proof_note', 'verification_script', 'scope_review'],
+            ('wilson_majorana', 'F07'): ['proof_note', 'verification_script', 'scope_review', 'proof_note', 'verification_script', 'scope_review'],
+            ('wilson_majorana', 'F10'): ['proof_note', 'verification_script', 'scope_review', 'proof_note', 'verification_script', 'scope_review', 'proof_note', 'verification_script', 'scope_review'],
+        }
+        uv_weights = {('adjoint_overlap', gate): weight for gate, weight in {
+            'E09': 1, 'E11': 1, 'F01': 1, 'F02': 2, 'F03': 1, 'F04': 1, 'F05': 2,
+            'F06': 1, 'F07': 1, 'F08': 2, 'F09': 2, 'F10': 2,
+        }.items()}
+        expected = previous_forty_one | set(joint65_weights) | set(uv_weights)
         signed_blobs = dict.fromkeys(earlier, '61224c51789f3ab58ba9a34f380f5759db404b58')
         signed_blobs.update(dict.fromkeys({'D01', 'E07'}, '3ed30c886f804869332b8f37d924e77ac31d99ec'))
         signed_blobs.update(dict.fromkeys(four_space, 'd32c8bdab37f6d9bafd137376ac839241bff7287'))
@@ -405,6 +518,26 @@ class GradedScoring(unittest.TestCase):
                                          'a8355f50220e6ceed5e6c4847050f322673c0cbe'))
         signed_blobs.update(dict.fromkeys(terminal_calibration_records,
                                          '8d1fc47e888bab24406b140dae1098cc28f79f4f'))
+        signed_blobs.update({
+            ('wilson_majorana', 'D05'): 'ff220c6d670c1bed5e93aa2e02f936a89aecd5a3',
+            ('adjoint_overlap', 'D08'): '56478a2a8e43eb05407997b289de14c3e441d83f',
+            ('adjoint_overlap', 'D09'): '56478a2a8e43eb05407997b289de14c3e441d83f',
+            ('adjoint_overlap', 'D12'): '441cbae0a7bac78f9b4842980229d0dc03d6f035',
+            ('wilson_majorana', 'F01'): '2d91a88a9146c668537357ec46f07e3596adaeb5',
+            ('wilson_majorana', 'F02'): 'cc17273b427fccfcf5144cda2476c999451cbc27',
+            ('wilson_majorana', 'F03'): 'cc17273b427fccfcf5144cda2476c999451cbc27',
+            ('wilson_majorana', 'F04'): '2d91a88a9146c668537357ec46f07e3596adaeb5',
+            ('wilson_majorana', 'F05'): '771df697fd479f40f7e2b4f10cf01b705e5157d7',
+            ('wilson_majorana', 'F07'): 'b9a20d7c3bad45430cec3e4a3af1936ab47306f3',
+            ('wilson_majorana', 'F10'): 'b5d69bed7186b15ca02892bd40a38e47032cc010',
+        })
+        for key in uv_weights:
+            if key[1] in {'E09', 'E11'}:
+                signed_blobs[key] = '0187e535c97470b45c67f1078b3ef546c03504bd'
+            elif key[1] in {'F06', 'F08', 'F09'}:
+                signed_blobs[key] = '64e13e04993082be43e16ad968d4a1ae68e87246'
+            else:
+                signed_blobs[key] = '6f125adae2d8a5dfcf59acce7e509b56f5c217c8'
         self.assertEqual(set(signed_blobs), expected)
         refs = sources(data)
         previous, actual = {}, {}
@@ -419,8 +552,8 @@ class GradedScoring(unittest.TestCase):
         self.assertEqual((len(previous_twenty_one), len(previous_twenty_three),
                           len(previous_twenty_five), len(previous_thirty_three),
                           len(previous_thirty_four), len(previous_thirty_seven),
-                          len(previous_thirty_nine), len(expected)),
-                         (21, 23, 25, 33, 34, 37, 39, 41))
+                          len(previous_thirty_nine), len(previous_forty_one), len(expected)),
+                         (21, 23, 25, 33, 34, 37, 39, 41, 64))
         self.assertEqual(len(changes), len(expected))
         self.assertEqual({(entry['route'], entry['atom']) for entry in changes}, expected)
         # Preserve all pre-PR412 state payloads and evidence, not only their grades.
@@ -475,8 +608,60 @@ class GradedScoring(unittest.TestCase):
                          '8f44db3a74235d31377a1bf53f7a0f0968dbe51b')
         self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][:1102]) + '\n').encode()),
                          '90724b9c58a162e487aeb235206f4df99520a065')
-        self.assertEqual(len(data['evidence']), 1162)
-        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][1102:]) + '\n').encode()),
+        # Bind every preexisting payload and source plus the reviewed additions.
+        forty_one_records = {route + ':' + atom: actual[route, atom][1]
+                             for route, atom in sorted(previous_forty_one)}
+        joint65_records = {route + ':' + atom: actual[route, atom][1]
+                           for route, atom in sorted(joint65_weights)}
+        self.assertEqual(manager.git_blob((manager.exact_json(forty_one_records) + '\n').encode()),
+                         '2dfe614ee22e5ff0d933d9270f0350a37e004f3f')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][:1162]) + '\n').encode()),
+                         '7d5e338cfdb867c89fc3675d44cbd3a50d4e23a0')
+        self.assertEqual(len(data['evidence']), 1236)
+        self.assertEqual(manager.git_blob((manager.exact_json(joint65_records) + '\n').encode()),
+                         '84ad99ee0f6d2a93a4ecd32e88056f509aeb2d92')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][1162:1203]) + '\n').encode()),
+                         'c4d7cf690b6df5f9e08f881e851710a5579a0b2a')
+        self.assertEqual({k: previous[k][0] for k in joint65_weights}, joint65_weights)
+        self.assertEqual(data['main_evidence_commits'][52:55],
+                         ['273f9dd0e56da557f47bb04152d118b982e38027', '52fb2def1d17510e9f0b1fc0d65383e05e67b423', 'e0db2ff6877dbcad0645d7fe72ad54e410580f7c'])
+        # Bind every new record to its actual review and pin the complete new suffix.
+        uv_records = {gate: actual[route, gate][1] for route, gate in sorted(uv_weights)}
+        self.assertEqual({k: previous[k][0] for k in uv_weights}, uv_weights)
+        self.assertEqual(sum(uv_weights.values()), 17)
+        self.assertEqual(manager.git_blob((manager.exact_json(uv_records) + '\n').encode()),
+                         '47fafe7889e6d9d098aeeb7b3c13bb77d254e948')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][1203:]) + '\n').encode()),
+                         'b9beb9061b5074d5f2b9c3f8b6e63c02dd20f3e6')
+        self.assertEqual(manager.git_blob(data['review_scope'][17064:].encode()), 'ecbdf4b3c4c3dd76fe7db91078e176186d87ba51')
+        self.assertEqual(data['main_evidence_commits'][55:], [
+            'cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5', '3e07755a6fc6960f7637fc49509691963920c5d2'])
+        # Rebuild #437 byte for byte, then run the existing #430 restoration.
+        prior_publication = copy.deepcopy(data)
+        prior_publication.update(assessed_main='273f9dd0e56da557f47bb04152d118b982e38027',
+                                 assessed_main_tree='b46d1a66b962a6b2398f13f8c397277af6214b79')
+        del prior_publication['evidence'][1203:]
+        del prior_publication['main_evidence_commits'][55:]
+        prior_publication['review_scope'] = data['review_scope'][:17064]
+        for route, gate in uv_weights:
+            old = next(m for m in prior_publication['milestones'] if m['id'] == gate)
+            old['routes'][route] = previous[route, gate][1]
+        self.assertEqual(manager.git_blob((manager.exact_json(prior_publication) + '\n').encode()),
+                         '35a012448bcc4e86c0613660a29635a9e971ec76')
+        prior_publication['assessment_date'] = '2026-12-11'
+        prior_publication['assessed_main'] = 'ebf7797977670bd6c550ebc90cb76f057abc928a'
+        prior_publication['assessed_main_tree'] = '75533a336c1a8a09f069b2f7c3382b6fa1d0601b'
+        del prior_publication['evidence'][1162:]
+        del prior_publication['main_evidence_commits'][52:]
+        self.assertEqual(manager.git_blob(data['review_scope'][16196:17064].encode()),
+                         '5979973b15b6fc3a9682e0cbcad3bf4297bd0db4')
+        prior_publication['review_scope'] = data['review_scope'][:16196]
+        for route, gate in joint65_weights:
+            old = next(m for m in prior_publication['milestones'] if m['id'] == gate)
+            old['routes'][route] = previous[route, gate][1]
+        self.assertEqual(manager.git_blob((manager.exact_json(prior_publication) + '\n').encode()),
+                         '009c35c1212384ac59a174871a67d6d1afe20243')
+        self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][1102:1162]) + '\n').encode()),
                          '579548121048f273eded3a9d9b7166142a5c8f1c')
         calibration_records = {route + ':' + atom: actual[route, atom][1]
                                for route, atom in sorted(terminal_calibration_records)}
@@ -499,7 +684,7 @@ class GradedScoring(unittest.TestCase):
         self.assertEqual(manager.git_blob((manager.exact_json(data['evidence'][1040:1047]) + '\n').encode()),
                          '94f25b73da693df5269754c9a071b5fb6d1e3cd8')
         self.assertEqual((data['assessed_main'], data['assessed_main_tree']),
-                         ('ebf7797977670bd6c550ebc90cb76f057abc928a', '75533a336c1a8a09f069b2f7c3382b6fa1d0601b'))
+                         ('cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5', '7cdde751944d747219fb5b9f78bb1e6ff3a6658a'))
         earlier_records = {m['id']: m['routes']['adjoint_overlap'] for m in data['milestones'] if m['id'] in earlier}
         self.assertEqual(manager.git_blob((manager.exact_json(earlier_records) + '\n').encode()),
                          '0a821cec66e9d3adcef8e11136f79d48efe632e1')
@@ -550,6 +735,28 @@ class GradedScoring(unittest.TestCase):
                               entry['previous_grade'], entry['grade']),
                              (route, expected_weight, 'open', 'partial', 0, Fraction(1, 2)))
             self.assertEqual(refs[entry['scope_review']]['blob_sha'], review_blob)
+            if (route, gate) in uv_weights:
+                state = actual[route, gate][1]
+                self.assertTrue(entry['main_only'])
+                self.assertFalse({'grade', 'grade_basis', 'grade_review'} & set(state))
+                self.assertEqual(state['partial_status_review'], entry['scope_review'])
+                self.assertEqual(refs[entry['scope_review']]['commit'], '3e07755a6fc6960f7637fc49509691963920c5d2')
+                self.assertEqual(refs[entry['scope_review']]['pull_request'], 438)
+                self.assertEqual(refs[entry['scope_review']]['kind'], 'scope_review')
+                self.assertTrue(on_main(state, data))
+                self.assertTrue(any(refs[r['source']]['kind'] == 'proof_note' and
+                                    refs[r['source']]['pull_request'] == 438 for r in state['closure_evidence']))
+            if (route, gate) in joint65_weights:
+                self.assertTrue(entry['main_only'])
+                self.assertEqual(refs[entry['scope_review']]['commit'], '52fb2def1d17510e9f0b1fc0d65383e05e67b423')
+                self.assertEqual(refs[entry['scope_review']]['pull_request'], 436)
+                state = actual[route, gate][1]
+                self.assertFalse({'grade', 'grade_basis', 'grade_review'} & set(state))
+                self.assertTrue(on_main(state, data))
+                self.assertEqual(state['partial_status_review'], entry['scope_review'])
+                added = [refs[item['source']] for item in state['closure_evidence']
+                         if refs[item['source']]['commit'] == '52fb2def1d17510e9f0b1fc0d65383e05e67b423']
+                self.assertEqual([ref['kind'] for ref in added], joint65_kinds[route, gate])
             if (route, gate) in terminal_calibration_records:
                 self.assertEqual(refs[entry['scope_review']]['commit'], '8ecdee4a745432d4ffd613b54054cffe6682b720')
                 self.assertEqual(refs[entry['scope_review']]['availability'], 'assessed_main')
@@ -731,20 +938,20 @@ class GradedScoring(unittest.TestCase):
                     self.assertEqual(refs[source]['blob_sha'], blob)
                     self.assertEqual(refs[source]['availability'], 'assessed_main')
         self.assertEqual(result['route_scores'], before['route_scores'] |
-                         {'wilson_majorana': Fraction(1502, 25), 'adjoint_overlap': Fraction(287, 5)})
+                         {'wilson_majorana': Fraction(1502, 25) + Fraction(6, 1), 'adjoint_overlap': Fraction(599, 10) + Fraction(17, 2)})
         self.assertEqual(result['main_only_route_scores'], before['main_only_route_scores'] |
-                         {'wilson_majorana': Fraction(93, 5), 'adjoint_overlap': Fraction(409, 10)})
+                         {'wilson_majorana': Fraction(93, 5) + Fraction(6, 1), 'adjoint_overlap': Fraction(434, 10) + Fraction(17, 2)})
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['completed_weight'], Fraction(184, 5))
         self.assertEqual(result['route_credit_breakdown']['wilson_majorana']['completed_weight'],
                          before['route_credit_breakdown']['wilson_majorana']['completed_weight'])
         self.assertEqual(result['route_credit_breakdown']['wilson_majorana']['completed_weight'], Fraction(1012, 25))
         self.assertEqual(result['route_credit_breakdown']['wilson_majorana']['graded_incomplete_credit'],
-                         Fraction(98, 5))
+                         Fraction(98, 5) + Fraction(6, 1))
         self.assertEqual(result['route_credit_breakdown']['adjoint_overlap']['graded_incomplete_credit'],
-                         Fraction(103, 5))
-        self.assertEqual(result['headline_score'], Fraction(1502, 25))
+                         Fraction(231, 10) + Fraction(17, 2))
+        self.assertEqual(result['headline_score'], Fraction(342, 5))
         self.assertEqual((result['cross_route_coverage'], result['main_only_cross_route_coverage']),
-                         (Fraction(629, 10), Fraction(267, 5)))
+                         (Fraction(352, 5), Fraction(609, 10)))
         self.assertEqual(result['scoring_revision'], before['scoring_revision'])
         self.assertEqual(data['assessment_updates'], initial['assessment_updates'])
         for route, gate in sorted(expected):
@@ -775,6 +982,13 @@ class GradedScoring(unittest.TestCase):
         with self.assertRaises(coordination.Invalid):
             coordination.validate(project, bad, tasks, raw)
         if assessment.get('graded_status_reassessments'):
+            for field, value in [('grade', 0), ('scope_review', 'e' * 40 + ':other.md'),
+                                 ('previous_status', 'complete')]:
+                bad = copy.deepcopy(assessment)
+                entry = next(x for x in bad['graded_status_reassessments'] if x['status'] == 'complete')
+                entry[field] = value
+                with self.assertRaises(coordination.Invalid):
+                    coordination.validate_graded_assessment(bad, set(ROUTES))
             for mutate in (lambda entries: entries.pop(),
                            lambda entries: entries.append(copy.deepcopy(entries[0])),
                            lambda entries: entries[0].update(main_only=not entries[0]['main_only'])):

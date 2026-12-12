@@ -1,0 +1,80 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_closure",
+  "human_operator": "Li Botao",
+  "review_type": "separately tasked internal AI analytic and scope review",
+  "reviewed_head": "9b2faaf4835d8e80af18b9ccff9b619441ff99c7",
+  "research_main": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+  "source_files": [
+    {
+      "path": "n1/research/joint65_20261211/second_connected_and_local_dependencies.md",
+      "bytes": 31992,
+      "git_blob": "77e023eeb1f5292c28d37514e65b7a998f8475f4",
+      "sha256": "7298b768e30783d46c297037d4df5ab6609291b334928b6ddb00f9a07b345ea9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/second_marked_reweighting_and_dependency_algebra.md",
+      "bytes": 22600,
+      "git_blob": "bad732d6a9f4b04e3e14935d3ba75dbc389d39aa",
+      "sha256": "391aea833ae2eb6a8f0dfb9692213d494660ab7a3ca516eb3f937dac4d269295"
+    },
+    {
+      "path": "n1/research/joint65_20261211/gevrey_collar_and_pair_source.md",
+      "bytes": 18871,
+      "git_blob": "8f12de5097acfbc962615203d52d9a272d237e57",
+      "sha256": "bdbcf7a850ce4104c783f3478ee7bbe6ee764ff8f785ee596b4b10f41ed3e135"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_second_connected_and_local_dependencies.js",
+      "bytes": 5316,
+      "git_blob": "6324873ae46fbb02eb94e9754bf2262ad716b805",
+      "sha256": "1cd59373df2b4aa0162f19c94bd8c434935cf57677009cc13372b280e164225d"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_second_marked_reweighting.js",
+      "bytes": 5479,
+      "git_blob": "24aa7061e18ecfe7d48f5c334677e999f8fef4ae",
+      "sha256": "17c85120e2f6e050464ccf4ead6d1db0f8efa05e72ce1bd8d806bf50de9652fd"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_gevrey_dependency_and_pair_source.js",
+      "bytes": 4760,
+      "git_blob": "4db563fab1d54999848d1c78e744a59baaaa3265",
+      "sha256": "b8cfc083466c510c184b2aa702f75be41869fc373e25944bdb5bab9af5bc7739"
+    }
+  ],
+  "commands": [
+    {
+      "command": "node check_second_connected_and_local_dependencies.js",
+      "result": {
+        "treeWeights": 646,
+        "incidence": 12,
+        "slotBudget": 2209,
+        "majoranaMass": 240,
+        "chunkIdentity": 750
+      }
+    },
+    {
+      "command": "node check_second_marked_reweighting.js",
+      "exact_assertions": 114109
+    },
+    {
+      "command": "node check_gevrey_dependency_and_pair_source.js",
+      "exact_assertions": 183226
+    }
+  ],
+  "scope_review": "connected_dependency_review.md",
+  "new_unreviewed_result": "sharper_connected_bounds.md",
+  "new_result_check": {
+    "command": "python -I -B n1/research/joint65_20261211/overlap70_1212/check_connected_constants.py",
+    "prufer_trees": 280392,
+    "formal_coefficients": 72,
+    "incidence_sums": 14,
+    "rational_bounds": 6,
+    "negative_controls": 8
+  },
+  "score_change": 0,
+  "criteria_modified": false,
+  "physical_integrals_performed": false,
+  "full_repository_checks_performed": false,
+  "lean_build_performed": false
+}
