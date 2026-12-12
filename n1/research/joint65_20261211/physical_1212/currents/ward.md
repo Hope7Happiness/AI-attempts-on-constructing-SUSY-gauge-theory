@@ -215,18 +215,24 @@ is visible in the [current pair example](pair.md).
 
 Put $v_\rho=\xi^TC\gamma_\rho\eta$ and $X=(\xi\eta^T+\eta\xi^T)C$
 as in the [Wilson action proof §3](../../seventy_1212/action/README.md).
-With locally constant parameters the single Wick vertex in the symmetric
-current variation is
+Earlier Euclidean insertions stand on the left. Thus outward flux
+(later minus earlier) gives the negative graded commutator with the
+positive temporal integral. Equation (1) denotes the outward Ward
+variation throughout. The following contact is displayed with the
+**operator** orientation, including the minus sign on its left.
+With locally constant parameters its single Wick vertex is
 \[
  \begin{aligned}
- &\tfrac12\left(Q_\xi(\eta^T C S_\mu)+Q_\eta(\xi^T C S_\mu)\right)\\
+ &-\tfrac12\left(Q_\xi(\eta^T C S_\mu)+Q_\eta(\xi^T C S_\mu)\right)\\
  &=2\sigma v_\nu T_{\mu\nu}
     +\tfrac12\sum_a:
       (\gamma\cdot\partial\lambda^a)^T C
            [X-\gamma(v)]\gamma_\mu\lambda^a: .                 \tag{6}
  \end{aligned}
 \]
-There is no on-shell reduction in (6). The identity
+There is no on-shell reduction in (6). In fact (1) gives the Ward term
+$-\sigma\eta^TC\gamma(F)\gamma_\mu\gamma(F)\xi$,
+so the operator term has the positive sign. The identity
 $\gamma(F)\gamma_\mu\gamma(F)=
 2\sum_\nu\gamma_\nu(F_{\mu\rho}F_{\nu\rho}
 -\delta_{\mu\nu}F_{\alpha\beta}^2/4)$ follows by rotating to two

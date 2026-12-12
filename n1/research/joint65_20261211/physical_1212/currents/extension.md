@@ -121,7 +121,7 @@ continuity in that seminorm.
   interleavings. In detail, with $q$ cross edges and $k_j$ internal
   edges in cluster $j$, the number of full orders inducing a specified
   internal order in every cluster is
-  $(q+sum_j k_j)!/prod_j k_j!$. Indeed choose positions for each
+  $(q+\sum_j k_j)!/\prod_j k_j!$. Indeed choose positions for each
   internal list and the cross list by a multinomial, then order the
   cross list in $q!$ ways. The probability is $\prod_j(1/k_j!)$.
   Thus the extension there is exactly the product of
