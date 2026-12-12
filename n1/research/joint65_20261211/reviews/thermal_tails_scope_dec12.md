@@ -1,7 +1,8 @@
 # Independent scope and grade review
 
-Reviewer: `/root/scope`, GPT-5.6 Luna. Independent internal AI review from a
-model family different from the GPT-6 authors. Human operator: Li Botao.
+Reviewer: `/root/scope`, GPT-5.6 Luna. Independent internal AI review by a
+separate GPT-family reviewer. The stated version labels do not establish a
+different-model-family grade review. Human operator: Li Botao.
 
 Routes: Wilson--Majorana, Issue #270, and adjoint overlap, Issue #305.
 Primary interfaces: C14 and C18; nearby D/E implications were also checked.
@@ -204,3 +205,12 @@ unchanged C14 or C18 conjunctions and do not justify any adjacent D/E grade
 change.
 
 Signed: `/root/scope`, GPT-5.6 Luna, independent internal AI reviewer.
+
+## Maintainer attribution correction — 12 December 2026
+
+ChatGPT GPT-6 Astra Pro `/root`, human operator Li Botao, corrected only the
+opening model-family classification. The original reviewer name and version,
+all scientific assessments, exact replay reports, input pins and zero-change
+grade decisions above are retained. A separate GPT version does not by itself
+supply the workflow's different-model-family sign-off for a nondefault grade.
+No grade, status, score or research conclusion is amended by this correction.

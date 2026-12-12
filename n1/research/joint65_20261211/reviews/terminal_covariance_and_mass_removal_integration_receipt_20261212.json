@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "publication_base": "60365c80717ba44e5690508e63f7606e742e666f",
+  "publication_base_tree": "9d1305ee4dff2d970ea1ad5579dd7e481a0de7e5",
+  "scientific_input": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+  "bound_author_artifacts": {
+    "terminal_covariance_and_mass_removal_20261212.md": "3629bd179ace0a678c883a0c2e643ac445e8e529",
+    "check_terminal_covariance_and_mass_removal_20261212.py": "914c5cd42be2fd175526428da3954b97de0b907c",
+    "terminal_covariance_and_mass_removal_20261212_checks.json": "13220f4a368650f33fac7f981499ac1652e2c730",
+    "terminal_covariance_and_mass_removal_20261212_sources.json": "8350cb054f3d60e10841092b56209ef965128391"
+  },
+  "bound_distinct_reviews": {
+    "terminal_covariance_and_mass_removal_review_20261212.md": "d5357229a93fa793cbc288b28a8dd15c39c3df2f",
+    "terminal_covariance_and_mass_removal_review_receipt_20261212.json": "c084b9f3ef1845c4498b971b955fc414ea17ae32"
+  },
+  "root_analytic_review": "Read the complete final proof, current whole-coarse inverse/copy law, UV20 source-contact convention, original full source mass-removal argument, zero-mass pressure and both separate review records. Checked same hierarchical Q_b, deterministic site profile, b^-2, covariance1024, connected logarithm12288/85, complex circle and72Vbeta factor with both sea/source terms, mass-window nonoverlap and full dictionary product.",
+  "root_final_replay": {
+    "command": "python3 -I -B check_terminal_covariance_and_mass_removal_20261212.py",
+    "exit_code": 0,
+    "exact_assertions": 23377,
+    "full_fine_coordinates_in_each_Gaussian_fixture": 16,
+    "full_terminal_coordinates_in_each_Gaussian_fixture": 8,
+    "source_pins_matching_main_inventory": 14
+  },
+  "additional_path_diagnostic": {
+    "original_quaternion_replacement_path_mismatches": 5082,
+    "adjoint_visible": 4365,
+    "center_only_lift_differences": 717,
+    "scope": "Read-only root diagnostic of the existing fixture; not added to the focused assertion count."
+  },
+  "attribution_correction": {
+    "path": "n1/research/joint65_20261211/reviews/thermal_tails_scope_dec12.md",
+    "previous_blob": "dc84b2af21a9a763cfa09bfe78cc9268bb2958d4",
+    "corrected_blob": "2d8d40d59bafe79118c350ab9b7b21fe3de1de2f",
+    "independent_reviewer": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "decision": "Accepted exact opening-only model-family correction plus separately signed maintainer addendum; original identity, signature, scientific text, input pins, replay reports and zero-change grade decisions preserved.",
+    "scientific_or_grade_change": false
+  },
+  "canonical_scores": {
+    "wilson_majorana": "701/10",
+    "adjoint_overlap": "352/5"
+  },
+  "ledger_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+  "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+  "score_change": 0,
+  "limitations": "Positive-mass first-hard conditional covariance and absolute source mass approximation only. No massless amplitude bound, coarse/frame mean control, physical-current row variations, complete next-input or all-depth induction.",
+  "formal_replay_or_physical_quadrature": false,
+  "hosted_workflow_result": "No hosted result asserted by this pre-publication receipt.",
+  "concurrent_research_preserved": {
+    "pull_request": 519,
+    "commit": "60365c80717ba44e5690508e63f7606e742e666f",
+    "additional_paths": 15,
+    "scope": "All concurrent proof, review, checker, receipt and README changes preserved without taking authorship or replay credit."
+  }
+}

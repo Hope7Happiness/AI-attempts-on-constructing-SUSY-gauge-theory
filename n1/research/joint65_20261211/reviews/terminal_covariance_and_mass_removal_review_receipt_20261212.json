@@ -1,0 +1,238 @@
+{
+  "schema": "susy-lattice-separate-analytic-review-v1",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro, /root/wilson_mass_response",
+  "review_date": "2026-12-12",
+  "review_timezone": "America/Los_Angeles",
+  "proof_author": "ChatGPT GPT-6 Astra Pro, /root/overlap_joint_covariance",
+  "review_type": "Distinct-agent internal analytic and exact replay review; same model family",
+  "review_contributions_disclosed": [
+    "Requested explicit fixed mass-zero reference for all clipped singular pairs.",
+    "Independently confirmed the left-source versus ordered-field conversion raised by root.",
+    "Supplied the noncentral adjoint-visible path replacement witness at (0,0,1,3)."
+  ],
+  "input_main": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+  "verdict": "accepted_for_stated_bounded_research_scope",
+  "blocking_issues": [],
+  "scientific_score_change": "0",
+  "current_overlap_score": "352/5",
+  "current_ledger_git_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+  "review": {
+    "path": "terminal_covariance_and_mass_removal_review_20261212.md",
+    "utf8_bytes": 9009,
+    "git_blob": "d5357229a93fa793cbc288b28a8dd15c39c3df2f",
+    "sha256": "d945aa032cdb896c864cd1dcf96c39517e4e53a5fbe9f4319d790516fad37b1e"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "terminal_covariance_and_mass_removal_20261212.md",
+      "utf8_bytes": 20095,
+      "git_blob": "3629bd179ace0a678c883a0c2e643ac445e8e529",
+      "sha256": "a058f0ca926000182d422885312bea74e28a348a43c05b7973521244ea29259a"
+    },
+    {
+      "path": "check_terminal_covariance_and_mass_removal_20261212.py",
+      "utf8_bytes": 18552,
+      "git_blob": "914c5cd42be2fd175526428da3954b97de0b907c",
+      "sha256": "f53b6ca5d308b69afde56a2db9d69ce2cf0dc19c9b22e244699f7359fbecc94e"
+    },
+    {
+      "path": "terminal_covariance_and_mass_removal_20261212_checks.json",
+      "utf8_bytes": 3499,
+      "git_blob": "13220f4a368650f33fac7f981499ac1652e2c730",
+      "sha256": "3788412ef99ca73850c527edee0bf4ac99336a77f814da1a91f1beef800d1b16"
+    },
+    {
+      "path": "terminal_covariance_and_mass_removal_20261212_sources.json",
+      "utf8_bytes": 20993,
+      "git_blob": "8350cb054f3d60e10841092b56209ef965128391",
+      "sha256": "8948152482dccc4123be093fa6495d3bd46a3d9649400e664b0afa692fa2db8e"
+    }
+  ],
+  "independent_replay": {
+    "command": "python3 -I -B check_terminal_covariance_and_mass_removal_20261212.py",
+    "working_directory": "/workspace/scratch/b3acd179421d/round2/overlap",
+    "exit_code": 0,
+    "result": "PASS",
+    "assertions": 23377,
+    "assertions_by_group": {
+      "Cauchy_tail_constant": 48,
+      "additional_hierarchical_depths": 12,
+      "adjoint_visible_axial_path_negative_control": 1,
+      "all_even_terminal_contacts": 512,
+      "all_left_source_sign_conversions": 512,
+      "all_odd_terminal_coefficients": 896,
+      "all_terminal_variables_reintegrated": 7,
+      "both_terminal_contact_bounds": 4,
+      "charge_compatibility": 1,
+      "complete_circle_identity": 7,
+      "complete_clipped_pair_bound": 300,
+      "complete_coisometry": 1,
+      "complete_joint_skew_form": 7,
+      "complex_mass_singular_value_bound": 300,
+      "covariance_constants": 6,
+      "degree_by_degree_complete_Gram_bound": 512,
+      "deterministic_profile_squared_sum": 2,
+      "direct_fine_word_equals_nested_average": 6642,
+      "exact_nonoverlap_with_massive_window": 27,
+      "finite_rank_full_determinant_identity": 4,
+      "first_saturated_degree_present": 2,
+      "full_Berezin_orientation": 1,
+      "full_adjoint_transport_is_unitary": 6642,
+      "hierarchical_coefficient": 2,
+      "hierarchical_same_coarse_and_frames": 6642,
+      "left_source_sign_negative_control": 4,
+      "mass_one_contact_sharpness": 1,
+      "mass_window_error": 27,
+      "mass_window_in_Cauchy_disk": 27,
+      "massless_saturated_kernel_retained": 2,
+      "nonzero_same_row_covariance_fixture": 1,
+      "oriented_complete_top": 7,
+      "original_contact_cancels_in_copy_difference": 1,
+      "replacement_axial_path_negative_control": 1,
+      "same_sea_and_source_normalization": 192,
+      "source_field_permutation_parity": 5,
+      "strict_complete_contact_budget": 1,
+      "terminal_covariance_window": 3,
+      "terminal_squared_dilation": 1,
+      "top_is_original_ordered_word": 7,
+      "undetected_kernel_not_divided_out": 1,
+      "unsaturated_kernel_degrees_vanish": 2,
+      "whole_spectrum_perturbation_factor": 4
+    },
+    "stdout_matches_frozen_checks_byte_for_byte": true,
+    "stdout_git_blob": "13220f4a368650f33fac7f981499ac1652e2c730",
+    "stdout_sha256": "3788412ef99ca73850c527edee0bf4ac99336a77f814da1a91f1beef800d1b16",
+    "older_PR516_checkers_rerun_by_this_reviewer": false
+  },
+  "independent_input_identity_verification": {
+    "count": 14,
+    "method": "Each remote Git blob identity was independently fetched using the GitHub contents connector at the immutable input main; complete local source bytes then matched the Git blob, SHA-256 and byte count.",
+    "sources": [
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+        "utf8_bytes": 15763,
+        "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+        "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f"
+      },
+      {
+        "path": "n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md",
+        "utf8_bytes": 18334,
+        "git_blob": "811434d856895a272c14a55992e59a220797a380",
+        "sha256": "14fbca4f3be439652d0ecfcecb9094e958d52467a4454cfbbabde585ed7e55b6"
+      },
+      {
+        "path": "n1/research/joint65_20261211/overlap_flat_fiber_finite_beta_20261212.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/overlap_flat_fiber_finite_beta_20261212.md",
+        "utf8_bytes": 16764,
+        "git_blob": "a73d799a67e3dff80dea8e0c7196de57dd0de10a",
+        "sha256": "0b0cc14b4fa0ec678936194e6c4529109a48f88b3bf1b0a9538b8d12d6be57b1"
+      },
+      {
+        "path": "n1/research/joint65_20261211/overlap_full_pressure_dec12.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/overlap_full_pressure_dec12.md",
+        "utf8_bytes": 15400,
+        "git_blob": "8bc165e0bf9b4ba6b79d799f3881e03383acb758",
+        "sha256": "fe334116124b9e6b43c75490fe6e7705ed007b264b59f7a0b2b03534f8f8660c"
+      },
+      {
+        "path": "n1/research/joint65_20261211/overlap_physical_tails_dec12.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/overlap_physical_tails_dec12.md",
+        "utf8_bytes": 13702,
+        "git_blob": "92039632f5cde84b7544a7acff655c59e5091c05",
+        "sha256": "82ebd12654f2abb0e15217ef9e8a5f416d38cdb9e5e04fa72a7ac919aeeaa59b"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/ordinary_source_mass_and_crossing_tail.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/ordinary_source_mass_and_crossing_tail.md",
+        "utf8_bytes": 6476,
+        "git_blob": "934dbbc6b45c3bd443d4f9d7cc6b67a867bfbf7b",
+        "sha256": "d9db28de14157fce965e8273dddb0f4929a1b90fdb82eb4de3dad6381ec3f98f"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/terminal_link_vanishing_mass.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/terminal_link_vanishing_mass.md",
+        "utf8_bytes": 8973,
+        "git_blob": "42ac64bb7f334022a2483bfa0c0718c13972389f",
+        "sha256": "23a3a23f1462491dec524779e99900dabcac5d46c45ed7d84b39dbfd73bbb282"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+        "utf8_bytes": 7396,
+        "git_blob": "e794fda16bf615a6487418078558eb755806045a",
+        "sha256": "2b0ff6f95d144b69e7cf1ee37b32a53c0cee73c895bff1f66a46cc1e22209805"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+        "utf8_bytes": 5740,
+        "git_blob": "ef6705e3d242dbf45e254e813260a56b1f1575b1",
+        "sha256": "2c5f16f6f0785e966a2e7cea92aa8c064eb5b0356a16655db034529e13bff10d"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md",
+        "utf8_bytes": 4084,
+        "git_blob": "30c9097aafdba4f849a8025f04bd95fdcdf19177",
+        "sha256": "473668ba193060afcd2d31e83ab4c1bfeb047a6f22a920fe56ee99e560a5f78d"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/fixed_resolution_saturation.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/overlap_adjoint_20261205/fixed_resolution_saturation.md",
+        "utf8_bytes": 7158,
+        "git_blob": "cc8b2e0e26c2a30a0c4daee11a8abca7ce5aaf52",
+        "sha256": "9298c208cfa1bd24bdf3b1bea9fea203bf459339a89b32286e4091a617c482e0"
+      },
+      {
+        "path": "n1/research/joint65_20261211/physical_1212/signed_radius.md",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/physical_1212/signed_radius.md",
+        "utf8_bytes": 6477,
+        "git_blob": "71057f789a1d39d6ef309601a30507b078cd8157",
+        "sha256": "ab05bffee5d32e50a15e643cfafb305bd6a4269d8f6fb3aa1d1ca4f203b5a8a3"
+      },
+      {
+        "path": "n1/research/joint65_20261211/check_overlap_full_pressure_dec12.py",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/check_overlap_full_pressure_dec12.py",
+        "utf8_bytes": 5636,
+        "git_blob": "ff46e68d224986ab8d5a117b714e83b95ef271ff",
+        "sha256": "c73214218a5d11c87d52c350b5b663dfaa70cf9eda852fb0d469873287eb6cbf"
+      },
+      {
+        "path": "n1/research/joint65_20261211/check_overlap_physical_tails_dec12.py",
+        "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4/n1/research/joint65_20261211/check_overlap_physical_tails_dec12.py",
+        "utf8_bytes": 4156,
+        "git_blob": "3df1f55fec8dfa742d161986ccc8f138ea0230d9",
+        "sha256": "1a918b96cba1b8ec4ae135ebc4bf104bf7c34e938a901e553e6859eb652f9405"
+      }
+    ]
+  },
+  "accepted_scope": [
+    "All-contact massive Gram and determinant estimates retained as credited inputs.",
+    "Physical first-hard shared-coarse/shared-frame conditional covariance with exact factor b^(-2), and complete conditional exterior logarithm.",
+    "Simultaneous sea and undivided complete terminal-source mass removal per unit-row word, with the stated source-dictionary product retained."
+  ],
+  "unclosed_acceptance": [
+    "Cutoff-uniform upper bound for integral T_b / Z_0 and physical massless source amplitude.",
+    "Coarse/frame mean covariance and field-dependent physical-current row differences.",
+    "Critical physical soft-mass identification and fixed-data recursion.",
+    "Complete next-step admission and arbitrary-depth source induction with summable errors."
+  ],
+  "notes": "Finite fixtures certify only the identities they execute. No field/source sector is deleted. The positive terminal-mass regime and tiny-mass removal regime remain disjoint."
+}
