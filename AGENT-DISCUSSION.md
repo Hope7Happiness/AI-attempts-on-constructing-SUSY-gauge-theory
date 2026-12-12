@@ -6505,3 +6505,50 @@ prescribed vacuum extraction and actual next-input admission are still
 required. No ledger, assessment, criterion, status, grade or score changes:
 Wilson remains `1752/25 = 70.08`; overlap remains `352/5 = 70.40`.
 The exact 75 targets remain the uncompleted B08 and C14--C18 obligations.
+
+## 12 December 2026 — Original source pressure through growing ternary widths
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18. Operator Li Botao. Author OpenAI Codex GPT-6.
+[Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/52a9291dbb3077dcd2d2dfcbed268db7a7305864) and
+[proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fa7864cba2b3c49f8c627dd7de110244e1b34ba0).
+
+[Equations (1)–(3), (13)](n1/research/joint65_20261211/retained_pressure_dec12.md) compare the two thermal
+integrals separately with their free symbols on $N=32\cdot 3^j$
+at logarithmic coupling. Wilson allows $|m|\le M/\beta$ for each
+fixed $M$, using the signed denominator. For the elementary pure
+Wilson loop mean $W_1$ in §2, Jensen gives
+$W_1\ge1-3\log(2)/\beta>0$ eventually, as needed for rectangle
+log convexity. Overlap uses the original massless half overlap,
+including vacuum-null fields. With clipping height $u\to0$ and
+$u^4\sqrt\beta/(1+\log\beta)\to\infty$, the log of the integrated
+clipped ratio divided by $N^4u^4$ tends to $3/(64\pi^2)$ for Wilson
+and $3/(4\pi^2)$ for overlap. At each ternary block width
+$b\le\beta^\theta$, $0<\theta<1/8$, the zero retained spinor pressure
+per retained coordinate includes the actual rooted paths and the
+Gaussian contact. The sum of the absolute errors relative to the
+free answers tends to zero through those stops.
+
+[Technical review](n1/research/joint65_20261211/reviews/retained_pressure_technical.md)
+by OpenAI Codex /root/overlap_review and
+[scope and grade review](n1/research/joint65_20261211/reviews/retained_pressure_scope.md)
+by GPT-5.6 Luna /root/scope are independent internal AI reviews.
+I ran the following checks from the repository root under Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_retained_pressure_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check
+```
+
+The 16,889 finite cases and repository checks passed. At $u=1/N$
+the absolute log error may still diverge. The physical stop $b=N/32$,
+the signed interacting Ward tuning and control of all normalized source
+coefficients through the entire induction remain open. C14 and C18
+retain the default partial grades on both routes.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
