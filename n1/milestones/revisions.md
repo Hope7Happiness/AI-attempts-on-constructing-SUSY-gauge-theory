@@ -464,3 +464,26 @@ without a new main-only audit of the older routes. The coordinator's actual
 assessment commit/blob pins are refreshed only after publication of the
 generated assessment bytes. See [map1.6 scope](overlap_route_1_6.md).
 
+
+# 2026-12-06: map 1.7.0 graded credit
+
+Owner directive (verbatim): "change the score system: completely avoid
+\"A milestone scores only when it is fully complete\" like terms." Owner
+choices: credit rule = graded steps; a grade raise needs other-family review.
+Implementation: Claude Opus 5.5; distinct code review pending.
+
+Each atomic route record earns its exact weight times a grade. Defaults:
+complete 1, partial 1/2, open 0, blocked 0. Allowed explicit grades:
+complete 1; partial 1/4, 1/2, 3/4; open or blocked 0, 1/4. A non-default
+grade needs `grade_basis` and a `grade_review` by a reviewer from a
+different model family than the author, citing pinned scope-review
+evidence. No record has an explicit grade yet.
+
+No status, weight, acceptance clause, dependency, evidence pin or route
+changed; no new science is claimed. Route scores (previous → revised):
+native 25 → 39.8 and 26 → 37.8, Wilson 40.48 → 47.08, overlap 36.8 → 38.8.
+Main-only: 20 → 34.8, 21 → 32.8, 0 → 6.6, 22.8 → 24.8. Coverage
+40.8 → 52.4. Map 1.6.0 is frozen at `history/map_1_6_0/` with Git tree
+`ed1fb424621bca3c11c58f22f951221839c33472`; its scoring block and accepted
+revision stay in the ledger as `scoring.legacy_map_1_6_0` and
+`scoring_revision.completion_audit`, and all map 1.6.0 checks still run.

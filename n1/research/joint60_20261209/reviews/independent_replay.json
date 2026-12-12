@@ -1,0 +1,258 @@
+{
+  "canonical_ledger_mutated": false,
+  "date": "2026-12-09",
+  "default_partial_recommendations": [
+    {
+      "complete": false,
+      "default_grade": "1/2",
+      "increment": 1,
+      "milestone": "E08",
+      "route": "wilson_majorana",
+      "weight": 2
+    },
+    {
+      "complete": false,
+      "default_grade": "1/2",
+      "increment": 1,
+      "milestone": "D05",
+      "route": "adjoint_overlap",
+      "weight": 2
+    }
+  ],
+  "human_operator": "Li Botao",
+  "independent_commands_executed": [
+    {
+      "command": "python -I -B n1/research/joint60_20261209/wilson/check_full_defect_compact_block.py",
+      "exact_assertions": 485,
+      "exit_code": 0,
+      "immutable_source_checks": 8
+    },
+    {
+      "command": "python -I -B n1/research/joint60_20261209/overlap/check_separated_wick_excess.py",
+      "exact_assertions": 1952,
+      "exit_code": 0
+    }
+  ],
+  "independent_source_audit": {
+    "all_passed": true,
+    "method": "Recompute Git blob SHA-1 and SHA-256 from local bytes, compare with both author pins and exact input-main recursive tree",
+    "source_count": 15,
+    "sources": [
+      {
+        "bytes": 17273,
+        "declared_source_commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+        "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "input_main_tree_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+        "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+      },
+      {
+        "bytes": 11249,
+        "declared_source_commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd",
+        "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+        "input_main_tree_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+        "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+      },
+      {
+        "bytes": 25779,
+        "declared_source_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb",
+        "git_blob": "1e9a2b7d9826ec8757304489d361d0bf1aab961c",
+        "input_main_tree_blob": "1e9a2b7d9826ec8757304489d361d0bf1aab961c",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
+        "sha256": "7c4fca39606fad9ce7ff837f0d3e33ca44c16535706f78e8d77f877c7920642a"
+      },
+      {
+        "bytes": 35111,
+        "declared_source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+        "git_blob": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+        "input_main_tree_blob": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+        "sha256": "9dde21f23bc8508b2b5c32032e89c40aae6f8a92a18b90414948ca0e18b9d22b"
+      },
+      {
+        "bytes": 6764,
+        "declared_source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+        "git_blob": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+        "input_main_tree_blob": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+        "sha256": "d9a0f5c39b3be3db57ad4157eb2159ceedfd273ef935ce633ebfb2e6f5d4aa9c"
+      },
+      {
+        "bytes": 13896,
+        "declared_source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+        "git_blob": "08960e226b35d863f765518642d6941dde22fb3e",
+        "input_main_tree_blob": "08960e226b35d863f765518642d6941dde22fb3e",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+        "sha256": "1117512cb92554eb161fcba12608b45a5ee4dea5e295127c6ef7c8b6a75e5f17"
+      },
+      {
+        "bytes": 10374,
+        "declared_source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+        "git_blob": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+        "input_main_tree_blob": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+        "sha256": "0fa5ffb8d3eb2c7bd7691d54b121396a0ba65d86589c59353325bce0dab44888"
+      },
+      {
+        "bytes": 12539,
+        "declared_source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+        "git_blob": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+        "input_main_tree_blob": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+        "sha256": "134c5ca80d181d57e22d250bd3dfc1ae485e1d4b37dc9a0d7bd4073be8c4dcf0"
+      },
+      {
+        "bytes": 21321,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+        "input_main_tree_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+        "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+      },
+      {
+        "bytes": 17877,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+        "input_main_tree_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07.md",
+        "sha256": "bc9fd3154dc2337500290b2988c7ed81bdd05d5cfc8a218d6685a36b4ad43ec1"
+      },
+      {
+        "bytes": 6361,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "d2bf399dc4abe6e977c17d17dd8ed9c8ea378ed1",
+        "input_main_tree_blob": "d2bf399dc4abe6e977c17d17dd8ed9c8ea378ed1",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/reflected_chiral_powers.md",
+        "sha256": "ef3323fd053089f598916103bf2ce28c0887ca4920bb9b9775830f6e28eac135"
+      },
+      {
+        "bytes": 8045,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "8293366e08570ef85a84c8eb35f9a8f85281594c",
+        "input_main_tree_blob": "8293366e08570ef85a84c8eb35f9a8f85281594c",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/chiral_bilinear_separation_law.md",
+        "sha256": "5a289b097a903b395737fb589fbdb269b5972b16143f0a41578d582174fb2a19"
+      },
+      {
+        "bytes": 4157,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "0fe92b78b7991192b601a93c7a769c1a06405871",
+        "input_main_tree_blob": "0fe92b78b7991192b601a93c7a769c1a06405871",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/thermal_charge_one.md",
+        "sha256": "0e0a086be0879b8941e926f683b334ceca4c43017556befdf4cdc6b70bf5cefb"
+      },
+      {
+        "bytes": 5255,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "154a1450f519a8c53060da8484afc4ce9901749d",
+        "input_main_tree_blob": "154a1450f519a8c53060da8484afc4ce9901749d",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/smooth_thermal_singular_values.md",
+        "sha256": "33dcbb56dd13d8d82e1ff13a009bbb250639936084a9d651b046f3b4ddf9330e"
+      },
+      {
+        "bytes": 10494,
+        "declared_source_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+        "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "input_main_tree_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "matches_declared_blob": true,
+        "matches_declared_sha256": true,
+        "matches_input_main_tree": true,
+        "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+        "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+      }
+    ]
+  },
+  "input_main_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+  "input_main_tree": "9d6aff1a300065379668b57328d21e61bd000e7b",
+  "review_kind": "Separate internal AI analytic and acceptance review; same model family; default partial grades only",
+  "reviewed_artifacts": [
+    {
+      "bytes": 18016,
+      "git_blob": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+      "sha256": "906b55dc35702a1a965f04511ee3936b50fd2ae7ee07e3ff5737ac6a7c38b0b1"
+    },
+    {
+      "bytes": 14766,
+      "git_blob": "8d9ac14ac525e72f74c8f8d0f78ece7c300a42ec",
+      "path": "n1/research/joint60_20261209/wilson/check_full_defect_compact_block.py",
+      "sha256": "bc6fd0fbb3de7abb78cf714fc8ec21f7208b3a7f5f874fb97eeb1cf5c1f740f6"
+    },
+    {
+      "bytes": 3910,
+      "git_blob": "f7eb2c846b034ada91a6627088208f8342b0ad6e",
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block_checks.json",
+      "sha256": "d9bd1e07a4f2ac5f0ea7afdbe30ca83150c740039f184c2f9a0b171938552c01"
+    },
+    {
+      "bytes": 15023,
+      "git_blob": "a6e8de2be169b2941992bf090265f0b90e859857",
+      "path": "n1/research/joint60_20261209/overlap/separated_wick_excess.md",
+      "sha256": "c2fe156a30bc0f5ad36c89235860e328efde279b6b30fb168108c4ce88493f93"
+    },
+    {
+      "bytes": 10633,
+      "git_blob": "fb14f6aad2532997b859b54c139b569c25df61ae",
+      "path": "n1/research/joint60_20261209/overlap/check_separated_wick_excess.py",
+      "sha256": "f230ca6e07bbd85a7d3ec0ff9c6adb8807a338b4154ea49f423cf5f29d4b9b9f"
+    },
+    {
+      "bytes": 1698,
+      "git_blob": "246f12ed2438b5e8e26e10685b3ba07dacb9315c",
+      "path": "n1/research/joint60_20261209/overlap/separated_wick_excess_checks.json",
+      "sha256": "f9db789e589d818fb489b5df7f358a909ceede085b64696c4e0a8e77f2f2f851"
+    },
+    {
+      "bytes": 3248,
+      "git_blob": "645fd8d611172bf30ebe15daccac1d2e9072b251",
+      "path": "n1/research/joint60_20261209/overlap/separated_wick_excess_sources.json",
+      "sha256": "668b82ff0048af3c2e909d2951963890af5bd2c1ab6ea242af960c63f66c4970"
+    }
+  ],
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/score_audit",
+  "scope": "The executables verify exact finite algebra and source identity. Analytic conditional uniformity and full original overlap gauge-integral positivity are reviewed separately in the signed proof reviews. No physical continuum margin or full milestone closure is certified.",
+  "timezone": "Asia/Shanghai"
+}

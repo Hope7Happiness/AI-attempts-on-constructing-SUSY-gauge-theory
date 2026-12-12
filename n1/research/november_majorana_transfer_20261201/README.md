@@ -1,5 +1,38 @@
 # November sources: Majorana pairs and pressure at the physical Ward mass
 
+## 12 December 2026 continuation
+
+The [complete signed source-moment estimate](wilson_signed_source_moments_dec12.md)
+extends the original comparison inverse to full `ell^(4/3)` source rows,
+improves the exceptional-configuration cofactor constant, and proves every
+fixed finite moment under the comparison law. The good-event Pfaffian Gram
+bound retains every source row and removes the Wick-pairing factorial.
+The original signed vacuum denominator is restored explicitly.
+
+The [analytic review](wilson_signed_source_moments_dec12_review.md) independently
+replayed 3,195 new and 796 inherited exact assertions. The reviewer contributed
+the Gram strengthening; its separate [cross-review](wilson_signed_source_moments_dec12_gram_review.md)
+records the complete determinant argument. These are internal AI reviews.
+
+The same calculation proves that the unrenormalized physical smeared gluino
+coefficients vanish on this mass band when `beta/N` tends to zero. Locating
+the interacting critical trajectory and paying its physical field and
+composite normalizations remain necessary. No score change is claimed.
+
+The earlier [local complex-zero pressure theorem](local_zero_pressure.md)
+from PR #287 is retained with a new [independent integration review](local_zero_pressure_dec12_review.md).
+It supplies the conditional lower bound `|f(x)| >= L^10`; the actual
+fixed-radius zero exclusion at the physical Ward mass remains unproved.
+
+The [mass-comparison budget](wilson_critical_comparison_budget_dec12.md)
+calculates the complete determinant and source-cofactor cost beyond the
+current mass-lowering interval. It also proves an exact `1/15` lower
+margin between the previously derived Gaussian-order critical-mass
+coefficient and the periodic scalar variational coefficient. Its
+[independent review](wilson_critical_comparison_budget_dec12_review.md)
+replayed 180 exact assertions. The interacting Ward-root identification
+and its nonperturbative remainder remain open.
+
 Task: [Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), `november-majorana-source-pressure-20261201`.
 Human operator: Li Botao. Date: 1 December 2026.
 Active route: Wilson–Majorana. Primary criterion: C14; interfaces C18, D02 and D07.
@@ -104,3 +137,261 @@ The written proof establishes the regulator-uniform estimate; these finite check
 On the actual Ward-tuned Wilson–Majorana history, estimate the complete mass response after subtracting the derivative of the specified accumulated vacuum scalar. Prove its coarse-volume bound together with the full integrated Grassmann density norm, all transported physical source radii and the required reflection property. Section 5 of [critical_pressure_transfer.md](critical_pressure_transfer.md) gives the exact sufficient inequalities and resulting local-source cost. A bare fine-volume bound or an independently selected mass does not establish this estimate.
 
 Then carry the complete paired-source comparison on that same history into the common limit. The subsequent reconstruction, current contacts and four real supercharges must refer to that one witness. Issue270 remains the handoff for the missing physical supplier; accepting this bounded packet awards no construction credit.
+
+
+## 7 December 2026: physical equation contacts and global center data
+
+Under Li Botao's instruction to advance both regulator routes through exchanged
+methods, the complete overlap equation-source mechanism has been re-derived
+for the original negative-exponent Wilson–Majorana measure. The proof
+[wilson_equation_distributions_dec07.md](wilson_equation_distributions_dec07.md)
+gives explicit cutoff- and volume-independent physical test bounds for the
+balanced equation/ordinary-gluino subfamily, its local collision prescription,
+and one common vanishing-spacing, expanding-volume limiting hierarchy with
+bounded physical Wilson cylinders. The raw physical mixed delta coefficient
+is exactly `+C^{-1}`; its left odd-source coefficient has the opposite sign.
+The uncontrolled ordinary surplus remains in the full source polynomial.
+
+[wilson_center_limits_dec07.md](wilson_center_limits_dec07.md) preserves
+fundamental SU(2) transport, exact compact center-surface linking identities,
+and the original normalization through the same sequence. It also constructs
+positive finite-volume Wilson measures for all 64 center-flux labels and a
+common subsequence for their separately normalized laws. Their relative
+continuum weights and nontriviality are not inferred. Arbitrary gauge-dependent
+source coefficients transform by their actual pullback; only rows built from
+adjoint links are asserted to be center blind. Theta is fixed to zero.
+
+The separately attributed internal AI
+[equation analytic review](wilson_equation_distributions_dec07_review.md),
+[equation scope review](wilson_equation_distributions_dec07_scope_review.md),
+[center analytic review](wilson_center_limits_dec07_review.md), and
+[center scope review](wilson_center_limits_dec07_scope_review.md)
+pin the final proof blobs. They recommend default partial status for D03,
+D04 and D11 under unchanged map 1.7.0; none is completed. Scores are recorded
+only by the later, separate canonical assessment.
+
+Commands actually replayed by the authors, root and independent AI reviewer:
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_equation_distributions_dec07.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_center_limits_dec07.py
+```
+
+The receipts retain 20 direct exterior-algebra fixtures, three complete
+24-coordinate Wilson fixtures including a singular saturated case, and
+4,096 center-cochain cases with a complete 192-coordinate thermal Wilson
+matrix. These checks evaluate finite exact algebra. The physical distribution
+bounds and joint limit are written analytic proofs, not numerical Haar
+integrals or formal proof-kernel certification. Full critical tuning, the
+unrestricted physical source hierarchy and an interacting renormalized
+continuum theory remain open.
+
+The reverse exchange produces
+[wilson_quadratic_amputation_dec07.md](wilson_quadratic_amputation_dec07.md):
+the original full Wilson two-source matrix has
+`Re G >= 1/(m+8)` and `||G^{-1}|| <= m+8` for every nonnegative bare mass.
+The zero-mass inverse bound is exactly eight. The complete negative-exponent
+Legendre transform retains its scalar body and every higher source degree.
+The [independent overlap-author review](wilson_quadratic_amputation_dec07_review.md)
+binds the final proof. This companion is unscored; it does not establish the
+negative critical-mass trajectory or transfer an overlap block-noise formula.
+
+
+## 7 December 2026: positive time evolution on the actual gauge-history limit
+
+The [new D08 supplier](wilson_gauge_history_reconstruction_dec07.md)
+constructs a nonzero positive-time Hilbert completion, an invariant unit
+vector, continuous unitary spacetime translations and a nonnegative
+selfadjoint time generator for arbitrary finite positive-time histories
+of bounded spatial Wilson cylinders with independent smooth tests. It
+uses the existing joint vanishing-spacing and expanding-volume limit of
+the complete original Wilson–Majorana integral. A dyadic reflected-form
+estimate supplies contraction on that actual limit; finite thermal
+reflection positivity alone is insufficient.
+
+The [independent analytic review](wilson_gauge_history_reconstruction_dec07_review.md)
+and [D08 scope review](wilson_gauge_history_reconstruction_dec07_scope_review.md)
+accept this source-family scope only. Full gluino reconstruction, Lorentz
+covariance, the forward light cone, interacting physical calibration and
+a nonzero separated interaction witness remain open. The invariant unit
+is not asserted to be an extremal or supersymmetric vacuum.
+
+The [exact checker](check_wilson_gauge_history_reconstruction_dec07.py)
+passed **689 exact finite checks**, independently replayed with six
+immutable source audits; the [receipt](wilson_gauge_history_reconstruction_dec07_checks.json)
+also retains the finite-period negative control. The companion
+[overlap contact theorem](../overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md)
+passed **189 exact assertions** with separate analytic review and replay.
+These finite checks do not evaluate an interacting Haar integral or prove
+a continuum limit numerically. The signed reviews recommend only default
+partial status for Wilson D08 and overlap E12. This research packet
+changes no score; any credit belongs to the subsequent separate canonical
+assessment under the unchanged criteria.
+
+Wilson author: ChatGPT GPT-6 Astra Pro `/root/majorana`; independent
+reviewer: `/root/acceptance_audit`; integration and replay: `/root`.
+Signed summary: ChatGPT GPT-6 Astra Pro `/root/overlap`, under human
+operator Li Botao. These are internal AI reviews, not external human
+refereeing or formal proof certification.
+
+
+## 8 December: actual boundary operators and a common energy domain
+
+[The boundary-operator theorem](wilson_boundary_operators_dec08.md) fills the multiplier gap in the already constructed Wilson gauge-history Hilbert space. Stationary temporal mollification defines boundary traces in the same probability law; the reflected-form bound proves null descent, bounded multiplication and adjoints. The original ordered source readings are recovered by the same positive time evolution. Real-time smearing gives a cyclic bounded gauge representation and an explicit dense domain invariant under the energy generator, with the complete binomial estimate for every nonnegative integer energy power.
+
+The original full Wilson--Majorana measure, thermal boundary condition and common bare-zero sequence are retained. Microscopic coincident composite labels keep their own readings; a positive-transfer counterexample prevents identifying their limit with a product of other limiting fields. Full local gauge--gluino fields, spacelike locality, interacting calibration, nonvacuum states and supercurrent domains remain open.
+
+The [analytic review](wilson_boundary_operators_dec08_review.md) and [full D09 scope review](wilson_boundary_operators_dec08_scope_review.md) are separately attributed internal AI reviews. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [exact checker](check_wilson_boundary_operators_dec08.py), [receipt](wilson_boundary_operators_dec08_checks.json) and [source manifest](wilson_boundary_operators_dec08_sources.json) record 886 finite assertions and five immutable source audits; root's independent replay agrees byte for byte. These finite checks do not prove the analytic limit.
+
+Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/majorana`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion is changed by this research packet.
+
+
+## 9 December: full Wilson sources, pressure and vacuum sectors
+
+This packet continues Issue #270 on input main
+`2dfa7aa14f60c34d65ca5c51d4eab31b473c1919`, coordinated with #134 and
+the separately owned overlap work in #305. It retains the original complete
+Wilson measure, spinors, source polynomial and thermal convention.
+
+- [Double-current contacts](wilson_double_current_contacts_dec09.md)
+  retain the full nonlinear inverse-Hessian exchange, scalar body and
+  gauge responses. The original Wilson stress-shaped coefficient is
+  **−2**. The companion
+  [conditional quadratic domain](wilson_conditional_quadratic_domain_dec09.md)
+  proves actual proper coarse-fiber positivity and the complete source
+  inverse bound \(2b(m+8)/[(m+8)(b-1)+2]\).
+- [The physical valence tower](wilson_conditional_valence_tower_dec09.md)
+  supplies a radius independent of cutoff, volume and blocking depth,
+  with \(K=1/\mu_*+A/2\). The accumulated complex conditional logarithmic
+  drift is bounded by \(54u^2/(1-3u)^2\), with explicit bounds on every
+  bounded gauge-spectator derivative. Full unintegrated local
+  interactions and ordinary current sources remain outside this bound.
+- [The actual spatial pressure](wilson_spatial_pressure_dec09.md)
+  follows from original Haar/Berezin factorization at cut spatial bonds,
+  with remainder
+  \(6[192(m+7)+12\beta]N_tL^2\).
+  It is uniform in temporal period and yields a joint thermodynamic and
+  zero-temperature pressure at fixed bare parameters. The prescribed
+  continuum scalar cancellation is still missing.
+- [Joint vacuum-sector selection](wilson_joint_vacuum_sector_dec09.md)
+  proves reflection positivity for joint translation-ergodic components
+  of the actual existing bounded gauge-history law. It supplies joint
+  spacetime Cesaro clustering, a unique joint invariant vector, and
+  remote-source boundary conditions with complete normalization control.
+  Full gluino and current vacuum sectors are not supplied.
+- [The translation-stress theorem](../overlap_adjoint_20261205/covariant_translation_stress_dec09.md)
+  is separately applied to the original Wilson action and its negative
+  fermionic exponent. Its finite-range stress retains every source
+  contact, the full residual, and the Haar term with vacuum value
+  \(-9/4\). No vacuum subtraction is made.
+
+The distinct signed analytic and full-criterion reviews sit beside each
+proof. They support default partial suppliers in C17, C18, D12, E13 and
+E14 only. Research publication itself changes no score.
+
+| Exact replay | Assertions including stated source audits |
+|---|---:|
+| Original Wilson double-current contacts | 992 |
+| Wilson physical valence tower | 1,398 |
+| Wilson spatial pressure | 148 |
+| Wilson joint vacuum sectors | 647 |
+| Dual-route translation stress, final collar normalization | 1,185 |
+
+Every receipt was independently replayed with identical bytes. These
+programs check their finite matrix, Grassmann, geometry and probability
+fixtures; the uniform and limiting claims are the written analytic
+proofs. The reviews are internal AI reviews, not external human
+refereeing or formal proof certification.
+
+### Preserved unscored calibration attempt
+
+[The bare-loop theorem](wilson_bare_loop_calibration_dec09.md) constructs
+an actual bare \(\beta_n\) with a fixed-geometry fundamental rectangle
+reading \(3/4\). Independent center signs give the explicit lower bound
+
+\[
+\beta_n\ge\frac1{12}\log
+\frac{1+(3/4)^{1/(12\,3^n)}}{1-(3/4)^{1/(12\,3^n)}} .
+\]
+
+The finite theorem, 2,969-assertion replay and
+[independent analytic review](wilson_bare_loop_analytic_review_dec09.md)
+are retained. The separate
+[scope review](wilson_bare_loop_scope_review_dec09.md) rejects the proposed
+renormalized-coupling interpretation: perimeter and corner normalization
+remain uncontrolled. **C16 receives no credit.** The old logarithmic-path
+continuum claims are not transferred to this new bare-loop sequence.
+
+Authors: ChatGPT GPT-6 Astra Pro /root and /root/wilson_dec09.
+Distinct scientific/scope reviewer: /root/scope_audit_dec09;
+bare-loop analytic reviewer: /root/overlap_dec09.
+Human operator: Li Botao.
+
+
+
+### Original Wilson mixed-bracket residual
+
+[The mixed-bracket theorem](wilson_mixed_bracket_equation_limit_dec09.md)
+evaluates the original complete gluino and gauge-link bracket. A new
+plaquette bound on the actual massless Wilson measure gives, for the
+specified odd physical sine equation probes and every bounded gauge
+spectator,
+
+\[
+\|\mathcal P_{a,p}(h)\|\le
+6480\|p\|_\infty
+\sqrt{\frac{2[6+12\log8+8\log(24\pi^3)+12\log\beta]}{\beta}}
++\frac{3a^2}{8}\sum_\rho|p_\rho|
+                   \sum_{\sigma\ne\rho}|p_\sigma|^2 .
+\]
+
+This tends to zero on the existing physical logarithmic sequence.
+The full spinor output and undivided zero-Pfaffian identity remain.
+The even residual, ordinary gluino probes, higher saturated sources
+and complete renormalized counterterm problem remain open.
+The [analytic review](wilson_mixed_bracket_equation_limit_dec09_review.md)
+and [scope review](wilson_mixed_bracket_equation_limit_dec09_scope_review.md)
+accept default partial E15 only. The full 815-assertion replay and
+separate six-source audit were independently byte-identical.
+
+
+
+### A preserved full unintegrated fermionic input class
+
+[The Gaussian-mixture step](wilson_gaussian_mixture_step_dec09.md)
+retains the entire original fermionic density as a positive mixture
+of complete Gaussian components, including every generated interaction
+in its logarithm and every singular saturated source contribution.
+The actual Schur identity gives
+
+\[
+\operatorname{Re}\langle\chi,M\chi\rangle
+=c_b\|M\chi\|^2+\operatorname{Re}\langle\phi,D\phi\rangle,
+\qquad
+\|M\|\le c_b^{-1}=3
+\]
+
+after each ternary step. The original parallel-kernel property makes
+each next lift invertible and is preserved as kernel containment on
+the actual coarse gauge field. Charge and gamma-five identities fix
+the lifted Pfaffian sign. The complete positive scalar stays in
+every block identity.
+
+The full density and logarithm have explicit bounds at every fixed
+directional Grassmann degree, independent of volume and number of
+admitted steps. The scalar-body recurrence is a separate finite
+regulator bound. This does not control a sum over all coordinate
+labels, the inverse effective kinetic coefficient, ordinary
+massless propagators, local gauge interaction norms or running
+critical parameters.
+
+The [analytic review](wilson_gaussian_mixture_step_dec09_review.md)
+and [full-clause scope review](wilson_gaussian_mixture_step_dec09_scope_review.md)
+support default partial C15 only. The complete
+[2,479-assertion receipt](wilson_gaussian_mixture_checks_dec09.json)
+and separate three-source audit were independently reproduced.
+Two ternary steps and the complete width-nine block have identical
+scalar and source polynomials; their common noise coefficient is
+exactly \(4/9\). No overlap zero-mode injectivity or additional
+overlap credit follows from the Wilson parallel-kernel proof.
+

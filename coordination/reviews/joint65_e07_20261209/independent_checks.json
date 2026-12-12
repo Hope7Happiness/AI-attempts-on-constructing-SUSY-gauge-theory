@@ -1,0 +1,21 @@
+{
+  "reviewer": "/root/score_audit",
+  "actual_canonical_commit": "902d4e299a832636962e1e10a9ede159c31b155c",
+  "exact_remote_canonical_coordination_bytes_equal": true,
+  "assessment_blob": "5b7d53321170a755c6a45d0e4005b75e8c7e10d5",
+  "prior_38_pull_request_objects_preserved": true,
+  "new_snapshots": [
+    422,
+    423,
+    424
+  ],
+  "previous_refresh_and_source_fully_nested": true,
+  "all_other_project_fields_unchanged": true,
+  "task_document_unchanged_from_ce301": true,
+  "tasks_blob": "a04111f0fa7c370273c665f0829bba40b9d30365",
+  "task_count": 43,
+  "copy_credit": 0,
+  "generated_coordination_hub_matches": true,
+  "project_blob": "64c6ef663f8494f4b75a9a28aded93de8afd1eb0",
+  "hub_blob": "b114aa469e3e9d1d2812ead87ff1a6bb3c6e6d2a"
+}

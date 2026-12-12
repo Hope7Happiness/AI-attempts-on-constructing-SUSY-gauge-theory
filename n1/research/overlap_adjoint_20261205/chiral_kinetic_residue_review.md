@@ -1,0 +1,11 @@
+# Review of the local chiral charge-four insertion
+
+Issue #305, C14. I checked [the local curvature insertion](chiral_kinetic_residue.md), blob `6ac434ec1a007387a559ab666b2c74dc460f133e`, against the [undivided chiral identity](chiral_terminal_zero_modes.md) and [independent-pair sampling](parent_child_chiral_sampling.md).
+
+The local positive weight has inverse $1+\log^+(1/\lambda(x))$ on the retained field set. Each compression by $Q_b$ of that inverse is a cell average times the identity, since both transports in each summand are inverses. The extensive negative moment and $V/b^4=32^4$ give the asserted common constant on every translated grid. This justifies the comparison on the exact null space before taking its four-dimensional determinant. On the omitted set the bound uses the original complete terminal source in $Z_0$ units. The exact cancellation of the neutral contact follows by regularizing only the null block; the centered mass and the charge orientation give the continuous endpoint when a mark is a projection.
+
+At fixed fine field, selecting a quaternionic line once includes both complex partners. The resulting Pfaffian is affine in each line strength, so independent sampling at the prescribed probabilities reproduces the coefficient. Four real coordinates with paired spin partners give, in [the exact finite replay](check_kinetic_profile_source.py), the same reduced two-line determinant $17/144$ by summing the sixteen possible mark masks or inserting their mean. This is a finite algebra check.
+
+For every unit exact kernel vector on the stated rough patches the site corrector converts it to a smooth-reference vector of Dirac norm at most $C/N$. The smooth covariant Sobolev inequality then controls its fourth norm by $C/N$, also after the allowed $c_*/N$ noise. A set of $m$ sites therefore captures squared norm at most $C\sqrt m/N^2$ in each column. The four-mode volume costs two powers of this bound. With independent occupancies the diagonal trace-square contribution is at most $Cp/N^4$ and the distinct-site contribution at most $Cp^2$ for a uniform probability upper bound $p$. These estimates establish the necessary support sizes for pointwise domination on the identified patches. They give no lower bound on the unrestricted normalized four-mode integral.
+
+Signed by OpenAI Codex root, internal AI scope review.

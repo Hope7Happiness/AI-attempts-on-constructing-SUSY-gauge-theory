@@ -1,6 +1,82 @@
 from fractions import Fraction as F
 
 
+def normalized_physical_kernel_check():
+    """Integrate the normalized plus kernel in the full four-variable algebra.
+
+    The order is lambda_1, lambda_2, chi_1, chi_2. Coefficients (a, b)
+    mean a + b sqrt(3), represented exactly over the rationals. At m=1
+    the fine exponent is lambda_1 lambda_2, and the physical block kernel is
+    (1/3) exp(3(chi_1-lambda_1/sqrt(3))(chi_2-lambda_2/sqrt(3))).
+    """
+    zero = (F(0), F(0))
+
+    def add(a, b):
+        return (a[0] + b[0], a[1] + b[1])
+
+    def mul(a, b):
+        return (a[0] * b[0] + 3 * a[1] * b[1],
+                a[0] * b[1] + a[1] * b[0])
+
+    def scale(a, scalar):
+        return (scalar * a[0], scalar * a[1])
+
+    def exterior_mul(left, right):
+        result = {}
+        for left_mask, left_coefficient in left.items():
+            for right_mask, right_coefficient in right.items():
+                if left_mask & right_mask:
+                    continue
+                inversions = sum(
+                    (right_mask & ((1 << i) - 1)).bit_count()
+                    for i in range(4) if left_mask & (1 << i)
+                )
+                coefficient = scale(mul(left_coefficient, right_coefficient),
+                                    F((-1) ** inversions))
+                mask = left_mask | right_mask
+                result[mask] = add(result.get(mask, zero), coefficient)
+        return {mask: coefficient for mask, coefficient in result.items()
+                if coefficient != zero}
+
+    # This is the expansion of the original fine exponent plus the kernel,
+    # before a Schur formula or a scalar cancellation is used.
+    exponent = {
+        0b0011: (F(2), F(0)),
+        0b1100: (F(3), F(0)),
+        0b0110: (F(0), F(1)),
+        0b1001: (F(0), F(-1)),
+    }
+    exponential = {0: (F(1), F(0)), **exponent}
+    for mask, coefficient in exterior_mul(exponent, exponent).items():
+        exponential[mask] = add(exponential.get(mask, zero),
+                                scale(coefficient, F(1, 2)))
+    assert exterior_mul(exterior_mul(exponent, exponent), exponent) == {}
+
+    # Fine integration extracts both original lambda coordinates; all
+    # retained chi coefficients are kept, including the scalar body.
+    density = {mask ^ 0b0011: scale(coefficient, F(1, 3))
+               for mask, coefficient in exponential.items()
+               if mask & 0b0011 == 0b0011}
+    assert density == {0: (F(2, 3), F(0)),
+                       0b1100: (F(1), F(0))}
+    assert density[0b1100] == (F(1), F(0))
+
+    # Omitting the kernel scalar produces exactly the erroneous integral 3.
+    assert exponential[0b1111] == (F(3), F(0))
+    assert exponential[0b1111] != density[0b1100]
+
+    # The literal 81-site average has squared row norm one. At m=1 the
+    # complete charge-compatible block therefore has 6*V_c Pfaffian pairs
+    # contributing 2 and a retained kernel contributing 3/2 in each pair.
+    assert 81 * F(1, 9) ** 2 == 1
+    for coarse_volume in (16, 32, 54):
+        pairs = 6 * coarse_volume
+        normalized = F(1, 3) ** pairs * 2 ** pairs * F(3, 2) ** pairs
+        assert normalized == 1
+        assert 2 ** pairs * F(3, 2) ** pairs == 3 ** pairs
+    return "density = 2/3 + chi_1*chi_2; integral = 1; missing-factor control = 3"
+
+
 def regular_block_check():
     """Exact four-coordinate Schur/Pfaffian derivative identities."""
     d1, d2 = F(1, 4), F(2, 3)
@@ -97,10 +173,12 @@ def connected_four_fermion_coefficient():
 
 
 def main():
+    normalization = normalized_physical_kernel_check()
     regular = regular_block_check()
     singular = singular_undivided_extension()
     connected = connected_four_fermion_coefficient()
 
+    print(f"normalized physical kernel: {normalization}")
     print(f"regular block parameter values: {regular}/4 passed")
     print(f"singular undivided derivative coefficients: {singular}")
     print(f"connected four-fermion coefficient: {connected}")

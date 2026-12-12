@@ -1,0 +1,36 @@
+{
+  "assertions_passed": 3,
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "cache_name": "current_and_ward.md",
+      "bytes": 17273,
+      "role": "Full original canonical Wilson operator, charge and negative exponent.",
+      "immutable_bytes_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "cache_name": "exact_blocking.md",
+      "bytes": 10334,
+      "role": "Actual entire normalized block kernel, physical field dilation, complete Q and original coarse gauge products.",
+      "immutable_bytes_verified": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Reservoir/Pixels.lean",
+      "git_blob": "a936323955675217d8411c3479c583acbffd609d",
+      "cache_name": "Pixels.lean",
+      "bytes": 5871,
+      "role": "Read visible_ratio and active_step with actual-run, positive normalization and complete density hypotheses. No donor physical source bound or renormalization trajectory is inferred.",
+      "immutable_bytes_verified": true
+    }
+  ],
+  "scope": "Exact immutable source identity only; no theorem or Lean-build certification."
+}

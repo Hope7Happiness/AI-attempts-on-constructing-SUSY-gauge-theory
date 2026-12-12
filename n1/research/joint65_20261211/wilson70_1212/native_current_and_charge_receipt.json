@@ -1,0 +1,56 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_ward",
+  "main_input": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+  "source_proof": "c55f809ff334d95e7ad0b5f737bd15b1fa1ddc76",
+  "source_review": "092be37df94c2c3f7bfec78738516e8c7c595ac2",
+  "route": "wilson_majorana",
+  "gates": [
+    "E09",
+    "E11",
+    "F06",
+    "F08",
+    "F09"
+  ],
+  "scope": "Native full-source separated free scaling sector; candidate default partial only. No interacting closure.",
+  "command": "python3 -I -B n1/research/joint65_20261211/wilson70_1212/check_native_current_and_charge.py",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "exit_code": 0,
+  "exact_assertions": 2707,
+  "physical_Haar_integrations": 0,
+  "distinct_review": {
+    "status": "accepted_internal_default_partial_only",
+    "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_closure",
+    "same_model_family": true,
+    "review_path": "n1/research/joint65_20261211/overlap70_1212/wilson_current_charge_review.md",
+    "review_sha256": "4f5eb1deef37da8da4a7393a1e2a26ad9598b5da3251c8d701c061ab2b38e3f4",
+    "review_receipt_path": "n1/research/joint65_20261211/overlap70_1212/wilson_current_charge_review_receipt.json",
+    "scope": "Default partial E09/E11/F06/F08/F09 only; no full gates and no custom grade."
+  },
+  "sha256": {
+    "native_current_and_charge.md": "b84dbe0db0fad11277acbf6896aadf146f09b3db18703ea20db7a49b0639c32b",
+    "check_native_current_and_charge.py": "842e7f9c9daea0454313805a82f28053b852629788fefc324ef35b37c0f6bca4"
+  },
+  "remote_source_pins": [
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/local_jet_sources.md",
+      "commit": "c55f809ff334d95e7ad0b5f737bd15b1fa1ddc76",
+      "git_blob": "c457c330426ce88e8751adc4e23469e6dd322cac",
+      "sha256": "c3b66f6ed576d94827266a48dfb508f4ac9c8e6825034b5a1bc581e6d171a457"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/continuation_review.md",
+      "commit": "092be37df94c2c3f7bfec78738516e8c7c595ac2",
+      "git_blob": "cafd0fbd7e308e913f2fd8bc757345c73f2a53d9",
+      "sha256": "3e9dd6ed1a74fd879798a00b9e9222bdf4747c0032ee9e6e30257ae79cc6989e"
+    }
+  ],
+  "source_cache_note": "inputs/ is an unpublished cache; its source copies may include one extra trailing LF. Remote git blobs and remote-content SHA256 values above bind the supplier, not cache serialization."
+}

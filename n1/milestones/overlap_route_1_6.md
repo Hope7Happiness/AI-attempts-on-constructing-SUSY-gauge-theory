@@ -15,9 +15,10 @@ supercharges on one common dense domain and the stated supersymmetric vacuum.
 
 All 75 milestone identifiers, all 86 atomic gates, their full acceptance
 clauses, dependencies and weights are retained from map 1.5.0. The new route
-has a separate status and pinned evidence for each gate. A complete gate earns
-its exact weight; a partial, open or blocked gate earns zero. Refined parents
-receive no award beyond their completed descendants.
+has a separate status and pinned evidence for each gate. Since map 1.7.0 a
+gate earns its exact weight times its grade (see [workflow](workflow.md),
+section 2). Refined parents receive no award beyond their descendants. The
+tables below record the map 1.6.0 whole-weight assessment.
 
 | Area | Unchanged budget | Initial overlap baseline | New C08 proof | Current overlap |
 |---|---:|---:|---:|---:|
@@ -37,11 +38,11 @@ under the unchanged criterion. Wilson remains `1012/25=40.48`; native route
 totals remain 25 and 26. The headline is the maximum coherent-route score,
 not their sum. No old route points are inherited automatically.
 
-An overlap score of 51 requires actual completed obligations of total weight
-at least 51 on this one route. Even completing every A/B/C gate gives only
-`10+10+25=45`; at least six points must therefore come from complete D/E/F
-obligations. Finite kernel identities, numerical tests, route registration
-and a partition lower bound alone cannot meet that threshold.
+Under the map 1.6.0 whole-weight rule an overlap score of 51 required
+completed obligations of total weight at least 51 on this one route; every
+A/B/C gate gives only `10+10+25=45`. Under map 1.7.0 graded credit also
+counts. Finite kernel identities, numerical tests, route registration and a
+partition lower bound alone do not change a status or a grade.
 
 ## Regulator and assessed mass domain
 

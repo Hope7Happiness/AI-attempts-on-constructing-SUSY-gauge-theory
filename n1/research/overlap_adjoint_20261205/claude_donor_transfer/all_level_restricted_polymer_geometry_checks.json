@@ -1,0 +1,232 @@
+{
+  "status": "passed",
+  "exact_assertions": 23861,
+  "scope": "Finite exact geometry only. Analytic uniformity is assessed in the signed review.",
+  "proof": {
+    "path": "all_level_restricted_polymer_exact.md",
+    "bytes": 16161,
+    "git_blob": "d864c50b17513bffbb069c867f52168bb0f0a515",
+    "sha256": "8ad24571da53feab5767a678cf0c3fa115a1d07c65a2f681018a277956dc23a3"
+  },
+  "cases": [
+    {
+      "coarse_shape": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "fine_shape": [
+        6,
+        3,
+        3,
+        3
+      ],
+      "coarse_sites": 2,
+      "fine_sites": 162,
+      "cell_cardinality": 81,
+      "coordinates_per_site": 12,
+      "complete_triples_checked": 16,
+      "coincident_endpoint_triples_checked": 12,
+      "ordered_infinity_neighbor_pairs_checked": 2,
+      "periodic_balls": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "bound": 1
+        },
+        {
+          "radius": 1,
+          "sites": 81,
+          "bound": 81
+        },
+        {
+          "radius": 2,
+          "sites": 135,
+          "bound": 625
+        },
+        {
+          "radius": 3,
+          "sites": 162,
+          "bound": 2401
+        },
+        {
+          "radius": 3,
+          "sites": 162,
+          "bound": 2401
+        },
+        {
+          "radius": 4,
+          "sites": 162,
+          "bound": 6561
+        }
+      ]
+    },
+    {
+      "coarse_shape": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "fine_shape": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "coarse_sites": 16,
+      "fine_sites": 1296,
+      "cell_cardinality": 81,
+      "coordinates_per_site": 12,
+      "complete_triples_checked": 128,
+      "coincident_endpoint_triples_checked": 0,
+      "ordered_infinity_neighbor_pairs_checked": 240,
+      "periodic_balls": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "bound": 1
+        },
+        {
+          "radius": 1,
+          "sites": 81,
+          "bound": 81
+        },
+        {
+          "radius": 2,
+          "sites": 625,
+          "bound": 625
+        },
+        {
+          "radius": 3,
+          "sites": 1296,
+          "bound": 2401
+        },
+        {
+          "radius": 3,
+          "sites": 1296,
+          "bound": 2401
+        },
+        {
+          "radius": 4,
+          "sites": 1296,
+          "bound": 6561
+        }
+      ]
+    },
+    {
+      "coarse_shape": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "fine_shape": [
+        6,
+        6,
+        9,
+        3
+      ],
+      "coarse_sites": 12,
+      "fine_sites": 972,
+      "cell_cardinality": 81,
+      "coordinates_per_site": 12,
+      "complete_triples_checked": 96,
+      "coincident_endpoint_triples_checked": 24,
+      "ordered_infinity_neighbor_pairs_checked": 132,
+      "periodic_balls": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "bound": 1
+        },
+        {
+          "radius": 1,
+          "sites": 81,
+          "bound": 81
+        },
+        {
+          "radius": 2,
+          "sites": 375,
+          "bound": 625
+        },
+        {
+          "radius": 3,
+          "sites": 756,
+          "bound": 2401
+        },
+        {
+          "radius": 4,
+          "sites": 972,
+          "bound": 6561
+        },
+        {
+          "radius": 5,
+          "sites": 972,
+          "bound": 14641
+        }
+      ]
+    },
+    {
+      "coarse_shape": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "fine_shape": [
+        6,
+        9,
+        9,
+        9
+      ],
+      "coarse_sites": 54,
+      "fine_sites": 4374,
+      "cell_cardinality": 81,
+      "coordinates_per_site": 12,
+      "complete_triples_checked": 432,
+      "coincident_endpoint_triples_checked": 0,
+      "ordered_infinity_neighbor_pairs_checked": 2862,
+      "periodic_balls": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "bound": 1
+        },
+        {
+          "radius": 1,
+          "sites": 81,
+          "bound": 81
+        },
+        {
+          "radius": 2,
+          "sites": 625,
+          "bound": 625
+        },
+        {
+          "radius": 3,
+          "sites": 2058,
+          "bound": 2401
+        },
+        {
+          "radius": 4,
+          "sites": 4374,
+          "bound": 6561
+        },
+        {
+          "radius": 5,
+          "sites": 4374,
+          "bound": 14641
+        }
+      ]
+    }
+  ],
+  "checker": {
+    "path": "check_all_level_restricted_polymer_geometry.py",
+    "bytes": 7137,
+    "git_blob": "1593385bc1205ad87a60dca82b75c3202b07a1ea",
+    "sha256": "5b4efbb5048c57ebfd6abce32a353107794bd298bee1d1674e3a399495c11e5b"
+  },
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit; AI review, not formal verification"
+}

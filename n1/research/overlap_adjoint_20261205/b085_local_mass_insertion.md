@@ -170,13 +170,33 @@ Completing the finite Grassmann square gives the exact fixed-U density
 
 \[
 \rho_c^U(\chi;m)
-=\operatorname{Pf}(CL_m)
+=3^{-6V_c}\operatorname{Pf}(CL_m)
  \exp\left(\frac12\chi^TC'D'_m\chi\right).
 \tag{10}
 \]
 
 This is the Schur form of the actual physical kernel (6): its factor 3
 is fixed by the original Gaussian kernel and is not a new normalization.
+The scalar factor \(3^{-6V_c}\) is the normalization of that same kernel
+and must remain in the unnormalized density. It is independent of m,
+so it does not add a term to the logarithmic mass derivative below.
+
+There is an exact normalization check at m=1 for the complete original
+block, at every admitted gauge field. Here \(D_1=1\),
+\((1+Q^\dagger Q)^{-1}=1-Q^\dagger Q/2\), and
+\(D'_1=1/2\), using \(QQ^\dagger=1\). Charge compatibility and the
+positive-mass orientation give
+
+\[
+\operatorname{Pf}\!\left(C(1+Q^\dagger Q)\right)=2^{6V_c},
+\qquad
+\int d\chi\,\rho_c^U(\chi;1)
+=3^{-6V_c}2^{6V_c}(3/2)^{6V_c}=1.
+\tag{10a}
+\]
+
+The last value is the original fine \(\operatorname{Pf}(C)=1\).
+Omitting the scalar in (10) would instead give \(3^{6V_c}\).
 
 The inverse derivative is
 
@@ -263,13 +283,40 @@ polynomial:
 
 Equation (15), and especially its undivided derivative, is defined without
 dividing by any fixed-U Pfaffian. It is an exact finite Grassmann polynomial
-and contains all source degrees. Integrating over chi with the normalized
-kernel recovers the original source polynomial and the original massless
-partition function. The scalar body of rho_c at chi=0 is instead the
-separate fiber integral of Pf(C L_0); it is **not** the original partition
+in the complete retained field. Integrating over chi with the normalized
+kernel recovers the original partition function.
+
+For every original ordered observable O, including its original source tags,
+use the full source density of uv20_exact_blocking.md before integrating:
+
+\[
+\begin{aligned}
+\rho_c[O](\chi;m)
+&=\int dU\,\prod_pW_\beta(U_p)\int d\lambda\,
+ K(\chi,\lambda;U)e^{\lambda^TCD_m\lambda/2}O,\\
+\partial_m\rho_c[O](\chi;m)
+&=\int dU\,\prod_pW_\beta(U_p)\int d\lambda\,
+ K(\chi,\lambda;U)e^{\lambda^TCD_m\lambda/2}
+ \left(\partial_mO+\frac12O\lambda^TC(1-D)\lambda\right),\\
+\int d\chi\,\rho_c[O](\chi;m)&=J_m(O),\\
+\int d\chi\,\partial_m\rho_c[O](\chi;m)
+&=J_m\left(\partial_mO+\frac12O\lambda^TC(1-D)\lambda\right).
+\end{aligned}
+\tag{15a}
+\]
+
+These identities hold coefficientwise in every original tag, including odd
+words and zero-mode saturation. At fixed coarse gauge links the same formulas
+use the actual Haar fiber of uv20_exact_blocking.md in place of the full dU
+integral; integration of the retained coarse links then gives (15a).
+Every source is inserted before the fine integration. The source-free density
+(15) alone is not used to reconstruct arbitrary fine source coefficients.
+
+The scalar body of rho_c at chi=0 is the separate gauge integral of
+\(3^{-6V_c}\operatorname{Pf}(CL_0)\); at fixed coarse links it is the
+corresponding Haar fiber integral. It is **not** the original partition
 function. A logarithmic coarse effective action is defined only when this
-fiber-integrated scalar body is nonzero. A uniform lower bound for that
-body is not proved here.
+scalar body is nonzero. A uniform lower bound for that body is not proved here.
 
 Whenever this scalar body is nonzero, rho_c is invertible in the finite
 Grassmann algebra, and the complete effective insertion in the
@@ -475,7 +522,7 @@ e^{-\frac12(R^T\eta)^TC^{-1}(R^T\eta)}
 =e^{i\alpha\nu(U)}
  e^{-\frac12\eta^TC^{-1}\eta}Z_0(\eta;U),
 \qquad R=e^{i\alpha\,\mathrm{chir}}.
-\tag{23}
+\tag{26}
 \]
 
 A coefficient with k_+ positive- and k_- negative-chirality source
@@ -486,7 +533,7 @@ microscopic selection rule, including sectors with zero vacuum
 coefficient. The contact multiplier is even and does not change the
 half-turn source parity.
 
-Do not silently promote (23) to a site-diagonal order-four symmetry of
+Do not silently promote (26) to a site-diagonal order-four symmetry of
 the blocked density. Section 4 of uv20_exact_blocking.md transports the
 complete axial Ward identity, its determinant Jacobian, and every
 source contact through the physical kernel. It explicitly does not infer
@@ -551,7 +598,8 @@ source degrees.
    \(\left.\partial_m\mathfrak m\right|_{\beta_0}\) on the same
    interacting trajectory has not been established here.
 4. **Coarse density body.** The scalar body of the coarse density is the
-   fiber integral of Pf(C L_0), not the original partition function.
+   normalized fiber integral of \(3^{-6V_c}\operatorname{Pf}(CL_0)\),
+   not the original partition function.
    A uniform nonzero lower bound for this body is required wherever the
    logarithmic effective action is used. The #335/#336 pressure results
    concern the original vacuum and the specified terminal source; they do
@@ -580,8 +628,9 @@ Run with:
 
     python3 -I -B n1/research/overlap_adjoint_20261205/check_b085_local_mass_insertion.py
 
-This replay checks exact two-pair Schur/Pfaffian identities and a small
-Grassmann polynomial example. It does not prove the analytic locality,
+This replay checks exact two-pair Schur/Pfaffian identities, the normalized
+plus-Gaussian kernel by direct exterior multiplication, the full m=1
+normalization (10a), and a small Grassmann polynomial example. It does not prove the analytic locality,
 transversality, coarse-body lower bound, or trajectory statements above.
 
 Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro.

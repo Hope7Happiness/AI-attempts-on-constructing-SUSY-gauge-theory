@@ -1,0 +1,69 @@
+{
+  "assertions": 1952,
+  "coordinate_content": "two complete four-spin, three-color site blocks",
+  "gaussian_connected_composite_false_positive": "-2/15",
+  "kernel_strata": [
+    "invertible",
+    "positive_quartet",
+    "negative_quartet",
+    "paired_zero_index",
+    "positive_eight"
+  ],
+  "matrix_dimension": 24,
+  "mixtures": [
+    {
+      "body": "32/25",
+      "complete_wick_predictions": [
+        "0",
+        "0"
+      ],
+      "negative_chirality_excess": "848/845",
+      "positive_chirality_excess": "2544/4225",
+      "positive_weights": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "body": "208/25",
+      "complete_wick_predictions": [
+        "0",
+        "0"
+      ],
+      "negative_chirality_excess": "32224/54925",
+      "positive_chirality_excess": "3392/54925",
+      "positive_weights": [
+        13,
+        2,
+        19,
+        3,
+        5
+      ]
+    },
+    {
+      "body": "16/25",
+      "complete_wick_predictions": [
+        "0",
+        "0"
+      ],
+      "negative_chirality_excess": "3392/4225",
+      "positive_chirality_excess": "28832/4225",
+      "positive_weights": [
+        1,
+        17,
+        2,
+        29,
+        7
+      ]
+    }
+  ],
+  "scope": "Exact finite source algebra only; no lattice gauge integration or continuum estimate.",
+  "verifier_sha256": "f230ca6e07bbd85a7d3ec0ff9c6adb8807a338b4154ea49f423cf5f29d4b9b9f",
+  "proof_sha256": "c2fe156a30bc0f5ad36c89235860e328efde279b6b30fb168108c4ce88493f93",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_construction",
+  "human_operator": "Li Botao",
+  "source_manifest_sha256": "668b82ff0048af3c2e909d2951963890af5bd2c1ab6ea242af960c63f66c4970"
+}

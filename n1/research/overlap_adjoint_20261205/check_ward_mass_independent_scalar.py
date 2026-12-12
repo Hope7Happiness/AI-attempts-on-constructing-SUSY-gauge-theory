@@ -1,10 +1,9 @@
 from itertools import combinations, product
 from flint import arb, ctx
 from functools import lru_cache
-import sys
 ctx.prec=156
-def check(N):
-    s=N//3
+def check(N, separation=None):
+    s = N // 3 if separation is None else separation
     clocks=(s,s-1,s+1)
     @lru_cache(None)
     def trig(j): return (arb(j)/N).sin_cos_pi()
@@ -33,5 +32,15 @@ def check(N):
                 e=contact-arb(6)/N; b=arb(3)/N; U=1; x=0
             channels[i]+=4*((e-b)*U-2*x if i==0 else e*U-x)
     return N*channels[0], N*N*(channels[2]-channels[1])/2
-for N in map(int,sys.argv[1:]):
-    print(N,check(N),flush=True)
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("period", nargs="+", type=int)
+    parser.add_argument("--separation", type=int)
+    args = parser.parse_args()
+    for N in args.period:
+        separation = args.separation if args.separation is not None else N // 3
+        if not 2 <= separation < N // 2:
+            parser.error("separation must lie between 2 and the open half period")
+        print(N, check(N, separation), flush=True)

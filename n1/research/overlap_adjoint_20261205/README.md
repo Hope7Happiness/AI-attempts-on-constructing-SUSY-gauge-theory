@@ -1,5 +1,55 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
+## Current continuation — original massless source moments
+
+The [three-flux angular theorem](magnetic_two_angle_source_moment.md) gives the sharp conditional weak $7/6$ tail for the physical source. It extends to a [rough magnetic field at the limiting mean Wilson energy](magnetic_rough_source_moment.md). The [orbit-mass calculation](magnetic_orbit_source_weight.md) quantifies the small vacuum weight of the covered region, and the [four-flux example](magnetic_four_flux_weak_obstruction.md) excludes that conditional exponent uniformly over all fields. For the unrestricted problem the [physical time-slice comparison](coherent_time_slice_sources.md) retains the terminal rank on every field; its gauge-averaged one-slice moments still need a cutoff-uniform upper bound. Conditional [pressure at prescribed gauge links](conditional_charged_pressure.md) controls all allowed charge sectors with an extensive log error.
+
+## Earlier continuation: two- and three-loop error control
+
+The [perturbative-control checkpoint](perturbative_control_checkpoint.md)
+gives the exact scale-three running polynomial, conditional bounds on its
+physical remainder and accumulated trajectory error, actual complete
+first-lift vertices with uniform Taylor remainders, and a massless
+full-source perturbation theorem. The original nonanalytic collar has
+separate explicit real derivative bounds. Every source coordinate,
+contact and zero-sector contribution remains in the comparison.
+
+The [gate scope audit](perturbative_gate_scope_audit.md) keeps the missing
+lattice matching, actual nonperturbative remainder, complete next-input
+conditions and original normalization explicit. The reviewed results
+make no score change: overlap remains 36.8 and Wilson--Majorana 40.48;
+the first attainable qualifying overlap score is 40.8.
+
+## Prior continuation: complete-row normalization and a smaller comparison
+
+The [new continuation](normalization_continuation.md) proves the exact
+overlap-circle normalization on all adaptive rows, a strictly decreasing
+compensation hierarchy with the original source constant, and the critical
+mass-response identity at fixed gauge calibration. The limiting comparison
+also has an explicit magnetic obstruction to an action-only pointwise bound.
+Every proof has a separately tasked internal AI review; the exact checkers
+retain full spin-color spaces and original source orientations.
+The unrestricted gauge-integrated source estimate and actual next-input
+closure remain open. These bounded results alone make no score change.
+
+## Prior continuation: complete mass sources and compensation
+
+At input main `5a620493a0e5f4989ec6ce00855f7a285c111afc`, the canonical
+overlap score is **36.8**, and Wilson Majorana is **40.48**. Under the
+unchanged atomic weights, the first attainable overlap score meeting the
+comparison is **40.8**. The [acceptance map](score_40_8_acceptance_map.md)
+records the exact remaining criteria and links six new proof notes, five
+exact checkers, and five separately attributed internal AI scope reviews.
+
+The new results control complete local mass sources, all first-block mass
+derivatives, conditional source-column box comparisons, sharp three-mass
+compensation, its least free thermal order, and the first-block scalar
+compensation error `583717365024768/N^2` for `N>=468`. The remaining original
+gauge-integrated normalization and complete next-step output estimates are
+explicitly open. This research continuation makes no score change.
+
+The earlier checkpoint descriptions below are preserved as historical records.
+
 **Independent regulator route requested by the owner, 5 December 2026.**
 This packet starts an actual adjoint overlap construction while the existing
 Wilson–Majorana work continues independently. It retains one full adjoint
@@ -252,3 +302,256 @@ The reviews pin the proof files they actually read. Finite algebra checks,
 source-identity hashes, analytic proofs and open uniform estimates remain
 separate in every receipt. Subsequent results are committed to this same
 workstream rather than opening a new PR for each lemma.
+
+## Complete charge fibers and normalized analytic remainders
+
+The [analytic checkpoint](analytic_control_checkpoint.md) records the full
+charge-fiber Poincare inequality with constant two, exact activation odds,
+every terminal source coefficient, and a normalized comparison for an
+actual local-action remainder. The certified length choice gives the
+factor `N^(-11/10) beta^(-4)` in the displayed first-lift source units.
+The original residual vacuum mean remains open. See the distinct reviews
+and [receipt](analytic_control_receipt.json). Both route scores are unchanged.
+
+## Massless pressure from reflected open boxes
+
+The [reflected-box proof](mirror_join_pressure.md) gives
+$2^{-r/2}\le Z_T/Z_0\le\exp[C_r V(1+\log\beta)\beta^{-1/5}]$
+on the original thermal family, with all terminal kernel sectors.
+It uses the [quadratic Pfaffian comparison](quadratic_pfaffian_comparison.md).
+The [geometry review](mirror_join_review.md) and [determinant review](quadratic_pfaffian_review.md)
+test the two estimates independently. An earlier [Gaussian comparison](projected_curl_pressure.md)
+gives a weaker rate with a different integration argument.
+
+The [cell-local source identity](local_curvature_source.md), [chiral residual](curvature_chiral_pressure.md)
+and [curvature-supported mass](local_curvature_mass.md) express the remaining source
+integral on a retained Majorana space. The [kinetic determinant cap](kinetic_capped_pressure.md)
+and [one-sided source reduction](kinetic_one_sided_source.md) give complementary estimates.
+A uniform bound on the original physical source ratio is still required.
+
+The [physical chiral mass theorem](physical_chiral_mass.md) replaces the complete top word by a positive fine mass of at most the physical terminal rank, with two-sided relative error. It gives the exact original terminal pairing on every fine zero mode. Restricting that mass to the low singular band of the cell residual costs a factor independent of the cutoff. [Chiral mass review](physical_chiral_mass_review.md) · [positive mass and threshold review](physical_row_mass_review.md).
+
+The [smooth filter](smooth_physical_mass_locality.md) controls the endpoints and exterior-field dependence of the physical rows. The [equations-of-motion representation](physical_eom_row.md) gives smooth finite-range coefficients for the original fine Dirac operators on a shrinking physical collar. Its relative mass comparison is uniform through exact kernels. [Weighted locality review](smooth_physical_mass_locality_review.md) · [equations-of-motion review](physical_eom_row_review.md).
+
+
+## 7 December 2026: complete source amputation on the actual Ward family
+
+[full_source_legendre_axial_dec07.md](full_source_legendre_axial_dec07.md)
+constructs the complete fermionic Legendre transform after the original full
+gauge integral, retaining the scalar body and all higher source coefficients.
+The actual terminal two-source matrix has Hermitian part
+`(1+b^{-1})/2` times the identity. Its inverse therefore obeys
+`||G_b^{-1}|| <= 2b/(b+1) <= 2` at every ternary depth, with all field
+coordinates retained. The full nonlinear order-four axial identity controls
+the transformation of every induced Legendre interaction. The complete
+amputated mass derivative retains the original insertion and vacuum
+subtraction.
+
+The theorem applies to the already constructed Ward-critical massless family
+and has quadratic physical amputation bound `2/ell` at terminal spacing at
+least `ell>0`. It supplies a missing inversion step explicitly left open by
+[axial_block_contacts.md](axial_block_contacts.md). It is distinct from the
+microscopic mass-insertion and density-logarithm calculation in open PR #340,
+which remains independently attributed. Locality, a physical low-momentum
+expansion, all higher-interaction bounds and identification of the local
+soft-mass coefficient remain open. The pure-contact counterexample in the
+proof prevents mistaking the axial circle for a massless pole theorem.
+
+The [independent analytic review](full_source_legendre_analytic_review_dec07.md)
+and the separately signed [B08.5 scope review](full_source_legendre_axial_dec07_scope_review.md) record the exact acceptance
+boundary. Only default partial credit is proposed; the research contribution
+does not change the ledger. The original body and complete source hierarchy
+can be recovered from the body together with the Legendre functional.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py
+```
+
+The [actual receipt](full_source_legendre_axial_dec07_checks.json) contains four
+complete rational-complex exterior fixtures at block widths 1 and 9, including
+a vacuum-zero charge-four summand and nonzero induced quartics. It checks both
+inverse compositions and all nonlinear axial identities. Matrix-uniform
+bounds and the actual-family application are proved analytically. Review is
+internal AI review, without external human or formal proof certification.
+
+The exchanged inverse-matrix argument also gives the
+[original Wilson full-field inverse bound](../november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md)
+`||G^{-1}|| <= m+8` at nonnegative bare mass, with its separately signed
+[review](../november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07_review.md).
+The Wilson sign is derived in that original measure. This companion carries
+no additional score and asserts no extension to negative critical mass.
+
+
+## 7 December 2026: complete nonlinear amputated supersymmetry contacts
+
+[full_amputated_susy_contacts_dec07.md](full_amputated_susy_contacts_dec07.md)
+evaluates the original local transformation contact for every gauge and
+gluino generator and arbitrary ordered composites, then transports it
+through all original physical blocks and the complete integrated
+Legendre map. Both source parities, all induced interactions, moving
+averages, coincident slots and vacuum-zero saturated coefficients remain.
+The exact gluino-shift coefficient is `-2` in the original positive-exponent
+convention. Scalar-body recovery and the inverse-source response to gauge
+marks preserve the original absolute contact. One-leg amputation has the
+uniform amplification bound `2b/(b+1)`. The existing E06 calculation
+already expands graded row words and their moving gauge-dependent rows.
+The new supplier resolves the sitewise coefficients and their complete
+nonlinear amputated image, including the scalar body and the gauge
+response at fixed classical field.
+
+The [analytic review](full_amputated_susy_contacts_dec07_review.md),
+[separate sign replay](full_amputated_susy_contacts_dec07_independent_replay.md)
+and [E12 scope review](full_amputated_susy_contacts_dec07_scope_review.md)
+accept the complete finite contact and fixed-terminal amputation scope.
+The Ward insertion still contains the full regulator defect. A
+renormalized continuum supercurrent, higher-contact uniformity, local
+subtractions and the continuum transformation normalization remain open.
+
+The [checker](check_full_amputated_susy_contacts_dec07.py) passed **189
+exact assertions**, with author, root and a distinct research agent
+replaying the same frozen bytes. The [receipt](full_amputated_susy_contacts_dec07_checks.json)
+records the full finite results and [source manifest](full_amputated_susy_contacts_dec07_sources.json).
+The companion [Wilson D08 theorem](../november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md)
+passed **689 exact finite checks** with its separate scope review. The
+reviews recommend default partial status only. This research packet
+changes no score; a subsequent separate canonical assessment must pin
+its published evidence under the unchanged criteria.
+
+Author and signed summary: ChatGPT GPT-6 Astra Pro `/root/overlap`.
+Independent analytic and scope reviewer: `/root`; independent sign
+reviewer and replay: `/root/majorana`. Human operator: Li Botao.
+These are internal AI reviews, not external human refereeing or formal
+proof certification.
+
+
+## 8 December: complete two-current contacts after nonlinear amputation
+
+[The two-current theorem](double_current_legendre_contacts_dec08.md) derives the full second marked Legendre response of the original current pair, including the inverse source Hessian, the absolute scalar body, the fixed-classical-field gauge response and every finite ordered further mark. It applies the complete local Ward identity with its original nonzero defect and evaluates the stress-shaped bosonic contact coefficient as +4 in the equation for the coupling times the current variation.
+
+For the original adjoint retained coordinates and gauge-invariant currents and gauge sources, local gauge invariance removes the one-gluino current coefficient. The new inverse-source exchange consequently has no terms of degree zero or two; its first possible classical source degree is four. Its complete coefficient uses the original current/three-gluino amplitudes and five inverse quadratic factors; the fourth derivative has amputation bound `6*(2*b/(b+1))^5 <= 192`. The input amplitudes, including saturated charged components, are retained and still need physical continuum bounds. Gauge-dependent dressing into a singlet does not inherit the degree-four conclusion automatically.
+
+The [analytic review](double_current_legendre_contacts_dec08_review.md) and [full E13 scope review](double_current_legendre_contacts_dec08_scope_review.md) distinguish this new two-mark collision result from the previously credited single-contact formula. They recommend only the existing default partial grade, subject to a separate pinned assessment. The [checker](check_double_current_legendre_contacts_dec08.py), [804-assertion receipt](double_current_legendre_contacts_dec08_checks.json) and [source manifest](double_current_legendre_contacts_dec08_sources.json) retain complete exterior polynomials, nonlinear interactions, scalar recovery, gauge responses, the charge-four saturated fixture and all spinor components. Root's independent replay agrees byte for byte.
+
+The original complete massless thermal measure and all physical source sectors remain. Renormalized multi-current distributions, local collision subtractions, uniform current/three-gluino estimates and the physical stress tensor and charge algebra remain open. Input main: `51cb9d33f07992c315dd99a49c2f6187e4b455eb`. Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root/overlap` and `/root`; distinct reviewer: `/root/acceptance_audit`. No ledger or criterion changes in this research packet.
+
+
+## 9 December: actual translation stress and two recorded obstructions
+
+[The covariant translation-stress theorem](covariant_translation_stress_dec09.md)
+derives the full local response of the original overlap integration
+variables, all ordered source contacts, the exact fermionic commutator
+identity and its full two-endpoint locality bound. The free translation
+coefficient is one. The complete Haar contribution has coefficient
+\(-3/16\) and vacuum value \(-9/4\); it is retained.
+
+The final overlap gauge stress includes the complete classical factor
+
+\[
+\frac1{g^2}+
+\frac{\int_{SU(2)}(X_1f)^2\,dU}{w(1)}.
+\]
+
+An initially missing collar contribution to this displayed stress
+coefficient was corrected before the final independent replay. Its
+response had remained in the full Ward residual throughout. The proof's
+Wilson section verifies that original route separately, with its own
+negative exponent and Wilson gauge coefficient.
+
+The [analytic review](covariant_translation_stress_dec09_review.md) and
+[full scope review](covariant_translation_stress_dec09_scope_review.md)
+recommend only default partial E14 on each route. The final
+[receipt](covariant_translation_stress_dec09_checks.json) records
+**1,185 exact assertions**, independently reproduced byte for byte.
+A renormalized continuum stress, identification with reconstructed
+momentum and physical vacuum-energy normalization remain open.
+
+[The unscored obstruction note](quantum_supplier_obstructions_dec09.md)
+records the next two missing suppliers precisely. The actual first
+coarse scalar is supported only where coarse plaquette distance is below
+\(3/40\); its logarithmic derivative cannot be bounded over its whole
+positive support. The actual supersymmetry tangent also moves the coarse
+gauge edge, so its response cannot be dropped during fiber integration
+by parts. A uniform local quantum Ward-defect remainder is still needed.
+
+Separately, a bounded stationary process supplies an exact counterexample
+to inferring independent-time-profile positivity from the currently
+proved common-profile forms:
+
+\[
+\det
+\begin{pmatrix}
+9/50&21\sqrt5/170\\
+21\sqrt5/170&225/578
+\end{pmatrix}
+=-\frac9{1445}.
+\]
+
+This is a counterexample to that proposed inference, **not** a
+counterexample for the original overlap hierarchy. Its 38 finite
+assertions and analytic argument were independently checked. It earns
+no points; actual mixed-profile positivity is still needed for D08.
+
+Input main: `2dfa7aa14f60c34d65ca5c51d4eab31b473c1919`.
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro
+/root/overlap_dec09. Distinct analytic and scope reviewer:
+/root/scope_audit_dec09. Research publication changes no score and
+does not represent external human or formal proof certification.
+
+
+## Complete conditional quantum defect and extensive vacuum bound — 9 December 2026
+
+Input main: `0ad8d368ecaf69697e6b898e12d7faa3a0198e57`, tree
+`71a13d0090d5477bd7ae04c1fd6daef6ed4453ed`. Human operator: Li Botao.
+Authors and distinct internal AI reviewers are attributed in each packet.
+
+The [full massless quantum-defect estimate](complete_quantum_defect_local_expansion_dec09b.md)
+integrates the entire original fine gauge fiber and every fine Majorana coordinate
+on the inherited strict intrinsic coarse domain. The complete scalar
+response is retained, and its inverse-coupling factor is cancelled by the
+actual coarse-link tangent. The estimate keeps all 81 independent fine
+ghost positions, every spin/color component, all original source degrees,
+the gauge-dependent row contacts and saturated zero-Pfaffian sectors.
+
+One spectator-independent prescription uses the actual finite-link odd
+operator span: 1024 conservative representatives per ghost position,
+with only actual linear dependencies removed from the coefficient labels.
+The full density is unchanged. The exact remainder includes every higher
+field/source degree, equation term, finite Bianchi defect and winding
+support. Its fixed-degree physical-distance tails retain the actual
+coupling, field-dilation, coarse-spacing and declared source-radius
+factors. Unnormalized real derivatives also pay their exact factorials;
+no uncontrolled cutoff dependence of source radii is removed.
+
+The [analytic review](complete_quantum_defect_dec09b_review.md) and
+[full E08 scope review](complete_quantum_defect_dec09b_scope_review.md)
+assess only a new default-partial E08 supplier. The remaining coarse-domain
+complement, physical vacuum-normalized source integrals, irrelevant scaling
+and physical current normalization are uncontrolled. In particular, no
+E09 normalization follows from an invertible coefficient-test minor.
+The four historical C04/C11 inputs keep their original open-PR #268
+availability. This packet does not move them into main.
+
+The [checker](check_complete_quantum_defect_dec09b.py) passed **3,179 exact
+finite assertions** and **17 immutable source audits**; root and distinct
+reviewer replays are recorded. Its [source manifest](complete_quantum_defect_sources_dec09b.json)
+provides exact fetch and replay instructions. The analytic proof supplies
+the uniform conditional estimate; the program does not evaluate the full
+gauge integral or numerically construct the order-30000 response matrix.
+
+Separately, the [extensive vacuum bound](overlap_extensive_vacuum_lower_dec09b.md)
+removes the previous temporal-size loss in the massless partition lower
+bound, while retaining the original scalar and every integration field.
+Its [independent review](overlap_extensive_vacuum_lower_dec09b_review.md)
+checks the complete holomorphic Pfaffian, positive-cube integral, Haar and
+collar factors, and the 571-assertion exact replay. This strengthens
+already-partial C18 and receives **no additional credit**.
+
+Neither publication nor this README assigns points. A separate canonical
+assessment must preserve every criterion, historical evidence label and
+previous route record, and may change only the reviewed E08 status.
+
+## C14: reviewed original fractional-source packet (#359)
+
+- [Neutral-resonance fractional moment](neutral_resonance_fractional_source_moment.md): a 6/5 moment on the declared tube, including the complete physical terminal source and original vacuum normalization for events inside that tube.
+- [Magnetic four-holonomy obstruction](magnetic_holonomy_fractional_obstruction.md): a three-flux obstruction to uniform conditional 6/5 estimates; not a statement of full gauge-integrated divergence.
+- [Current-main integration review](pr359_current_main_integration_review_20261212.md): exact provenance, dependence of merged #361 on the two packets, and unchanged C14 scope.
