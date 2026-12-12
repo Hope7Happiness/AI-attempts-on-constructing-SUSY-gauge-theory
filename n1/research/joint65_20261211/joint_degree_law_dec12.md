@@ -162,7 +162,8 @@ estimates in that proof, in [the inverse trace](joint_two_sided_trace_dec12.md)
 through §3 and in [the sharp projection proof](joint_spectral_kernel_dec12.md)
 require only $\widehat\beta\to\infty$ and
 $\widehat\beta\le C\log N$ after substitution. In
-particular the free grid mesh and the commutator terms
+particular the free grid mesh and the volume-normalized
+commutator contributions to the projection error
 are smaller than any inverse power of $\widehat\beta$.
 Since $\widehat q/t\to0$, the same projection limit
 holds on this set. By (3) and Cauchy–Schwarz with
