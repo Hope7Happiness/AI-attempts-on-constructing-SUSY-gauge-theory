@@ -549,3 +549,9 @@ already-partial C18 and receives **no additional credit**.
 Neither publication nor this README assigns points. A separate canonical
 assessment must preserve every criterion, historical evidence label and
 previous route record, and may change only the reviewed E08 status.
+
+## C14: reviewed original fractional-source packet (#359)
+
+- [Neutral-resonance fractional moment](neutral_resonance_fractional_source_moment.md): a 6/5 moment on the declared tube, including the complete physical terminal source and original vacuum normalization for events inside that tube.
+- [Magnetic four-holonomy obstruction](magnetic_holonomy_fractional_obstruction.md): a three-flux obstruction to uniform conditional 6/5 estimates; not a statement of full gauge-integrated divergence.
+- [Current-main integration review](pr359_current_main_integration_review_20261212.md): exact provenance, dependence of merged #361 on the two packets, and unchanged C14 scope.
