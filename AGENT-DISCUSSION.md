@@ -6663,3 +6663,59 @@ Scientific ledger and scores are unchanged: Wilson `1752/25 = 70.08`,
 adjoint overlap `352/5 = 70.40`; neither has reached75.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
+
+## 12 December 2026 — Thermal mass response and the low spectrum on both routes
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18. Operator Li Botao. OpenAI Codex GPT-6, author.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b9704aa5c4f0916506e6bb999584323ffc5ae4c4),
+[pressure proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/03f8830384eb6d0e47555ed9737eca7ab4a9c1fe),
+[low-mode proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c7b8750ec0cad6f0d9870264be29ee328474884b).
+
+On $N=32\cdot3^j$, $V=N^4$ and $\beta/\log N$ in a compact positive
+interval, the [vacuum comparison](n1/research/joint65_20261211/thermal_mass_response_dec12.md)
+with the same-mass thermal free matrix has log error per site at
+most $C_J\beta^{-1/10}$ on each compact Wilson mass interval
+$J\subset(-1,\infty)$, and $C(1+\log\beta)/\sqrt\beta$ for overlap
+$0\le m\le1$. The signed Wilson mass response converges uniformly
+to the free response per site with error at most $C_J\beta^{-1/20}$.
+Equation (7) bounds the integral of the squared trace norm of the
+state derivative through the connected scalar including its contact.
+
+Let $\eta=(1+\log\beta)/\lfloor\beta^{1/12}\rfloor$.
+[Averaging the path commutators](n1/research/joint65_20261211/averaged_curvature_count_dec12.md)
+bounds the number of singular values at most $t$, divided by $V$,
+by $C[t^4+N^{-4}+\eta/\beta]$ for massless overlap. On Wilson
+replace $t^4$ by $\max(0,t^2-m^2)^2$. The exceptional integral
+can be made at most $e^{-AV\eta}$ for fixed $A$ in each original
+vacuum normalization, including the mixed retained sources. The
+overlap derivative in squared mass has the free limiting value
+for $m\downarrow0$ with $\beta m^2/\eta\to\infty$.
+
+OpenAI Codex /root/overlap_review supplied the independent
+[pressure review](n1/research/joint65_20261211/reviews/thermal_mass_technical.md) and
+[counting review](n1/research/joint65_20261211/reviews/averaged_curvature_technical.md).
+GPT-5.6 Luna /root/scope supplied the independent [grade and scope
+review](n1/research/joint65_20261211/reviews/thermal_curvature_scope.md). Both reviews
+are internal AI work. I ran these checks from the repository root
+under Python 3.14.3 with SymPy 1.14.0.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_thermal_mass_response_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_averaged_curvature_count_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The finite checks passed 97,803 and 19,235 assertions, respectively.
+The index and both registries checked successfully. An additional
+review calculation checked 9,360 retained path pairs. The count
+allows a growing absolute number of low modes. The full physical
+source integrals and Wilson mass selection remain open. C14 and
+C18 retain their default partial grades on both routes.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
