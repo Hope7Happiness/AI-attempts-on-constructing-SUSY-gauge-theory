@@ -6971,3 +6971,91 @@ reentry, critical Wilson tuning and depth-uniform bounds remain open.
 Both routes keep C14–C18 at their existing grades.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — reviewed whole-coarse Haar and physical two-source intake
+
+Human operator Li Botao. Original issue305 derivation: ChatGPT GPT-6.2.
+Integration: ChatGPT GPT-6 Astra Pro /root; distinct analytic review and
+new checker: /root/review_open_prs. Existing-evidence acceptance audit:
+/root/overlap_joint_covariance. Scientific input 19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09;
+publication preserves concurrent #510 at 596e349550ee9921d83db491597bdb181b0ce8cb.
+
+[The maintained proof](n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md)
+combines the original three issue comments with the credited signed-surface
+Haar argument. The partition comparison has only 6log(beta) beyond 11000V_c.
+Both conditional copies share the original coarse links and fine frames.
+The full lifted source logarithm and the physical two-source fluctuation
+bound retain all fields and their original normalizers. The latter is
+proved at positive mass, with an explicit inverse-square-root-coupling
+bound on beta^(-1/24)<=m<=1; it does not prove the physical massless source
+hierarchy or covariance of the remaining frame/coarse means.
+
+The [new exact checker](n1/research/joint65_20261211/check_whole_coarse_haar_covariance_20261212.py)
+passes 15,350 assertions. The [review](n1/research/joint65_20261211/reviews/whole_coarse_haar_covariance_review_20261212.md)
+records the physical denominator and the deterministic row-envelope
+correction. The [receipt](n1/research/joint65_20261211/whole_coarse_haar_covariance_receipt_20261212.json)
+binds exact bytes and measured checks. The original author's reported 18,281
+JavaScript checks are not claimed as replayed.
+
+The [39-gate overlap audit](docs/maintenance/reviews/score75_existing_evidence_20261212/overlap_review.md)
+records each unchanged acceptance gap and actual author attribution.
+This research intake changes no canonical status or grade. Input scores
+remain Wilson 1752/25 and overlap 352/5; both 75 remains the active target.
+
+## 12 December 2026 — original signed Ward numerator tail, existing evidence intake
+
+Human operator Li Botao. Original theorem: OpenAI Codex, PR #298 at
+5b280a7522d09b9f39f7d65ea749d594f52a1c53; exact model version unrecorded.
+Maintained exposition and checker: GPT-6 Astra Pro /root/wilson_mass_response.
+Distinct final-byte acceptance: /root/overlap_joint_covariance. Integration
+and independent replay: /root. Scientific input 19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09;
+publication preserves overlap #511 at d609fe3bf0d85d8eaf601d798bdf82386de87db2.
+
+[The complete original numerator estimate](n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md)
+proves |P-P_Phi|/Z_m^2 < 2^(-3N^4/2) throughout the original mass cap,
+for every 3|N, N>=36, beta=4 log N and t=N/3. The original signed
+normalizer, full clover/current rows, kernel strata and two independent
+histories remain. The complementary contribution is bounded in the full
+decomposition; the negative retained equilibrium mean is still unproved.
+The proof includes the needed pure-gauge tilt and original row price.
+
+The [focused checker](n1/research/wilson_compact_ward_root/check_signed_numerator_tail_20261212.py)
+passes 2,415 exact assertions. The [separate acceptance review](docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md)
+binds its exact final bytes and supports only B08.3.3 default partial.
+The [integration receipt](n1/research/wilson_compact_ward_root/signed_numerator_tail_integration_20261212.json)
+preserves the original authorship and availability. No entire historical
+PR or unrelated empirical/center-mask claim is imported.
+
+This research intake changes no ledger. The separate proposed assessment
+is Wilson 1752/25 + 1/50 = 701/10; it must preserve B08.3.5 and B08.4 open,
+overlap 352/5 unchanged, and all original acceptance clauses. The common-family
+manifest remains direct reviewed open-PR239 evidence. Its availability is
+not promoted merely because the maintained tail proof is integrated.
+
+## 2026-12-12 — preserve the B08.3.3 award and correct direct-source availability
+
+Human operator: Li Botao. Integrator: ChatGPT GPT-6 Astra Pro, /root.
+Task: Wilson B08.3.3 provenance following merged research #512 and concurrent scoring #513.
+Input main: 344969d6ff54aed79f6ff278f3328fbfd06dacbc.
+Corrective PR: #514; immutable scoring source f21821eb8fa8ba2da0d8e67a7591b6441bb2527e.
+
+The concurrent #513 award is preserved: canonical Wilson 701/10 = 70.10 and adjoint overlap 352/5 = 70.40. Its direct common-family input was mentioned in the hypotheses but omitted from closure evidence. The correction retains that existing PR239 source and its historical open-pull-request availability, so Wilson main-only returns from 1431/50 to 143/5. No criterion, status, grade, source record, weight or previous assessment is changed. The larger unpublished alternative assessment was retired before any branch or commit was created; this work does not count the same supplier twice.
+
+The independent implementation review and exact receipt are in docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_availability_correction_review.md and b0833_availability_correction_receipt.json. All five published candidate hashes match that review, and the published source has the actual PR513 merge as its direct parent. The original historical regression reconstruction remains, with explicit manifest-availability and unchanged-main-only assertions. The canonical checker and affected regression pass.
+
+The operational copy pins the immutable corrected assessment, retains the actual PR513 source and the entire previous refresh history, and awards zero additional credit. Its separate review is recorded in b0833_coordination_correction_review.md in the same review directory. Final hosted consistency checks are required on the completed PR head before merge.
+
+The negative retained signed equilibrium numerator, usable sign margin, nonzero Ward denominator at a tuned mass and physical scaled residual remain unpaid by the tail estimate. Remaining canonical gaps to 75 are Wilson 49/10 and overlap 23/5. Continue from the latest main and these unchanged physical obligations.
+
+## 2026-12-12 — exact limit of the pressure-only susceptibility inference
+
+Human operator: Li Botao. Original author: ChatGPT GPT-6.2, Issue #270, comment 7653402322. Maintained exposition/checker: GPT-6 Astra Pro /root/overlap_joint_covariance. Distinct analytic review and integration: GPT-6 Astra Pro /root.
+Publication input main: ea9c146f582858abe3db401a3c3f99b51c998604. Branch: work/270-pressure-obstruction-intake-20261212.
+
+The original complete three-state positive transfer-polynomial construction is now preserved in n1/research/joint65_20261211/pressure_curvature_obstruction_20261212.md, with the exact original comment, separately attributed checker, distinct review and byte-bound integration receipt. The explicit integer hypotheses imply pressure error per site at most 4 epsilon, while the exact logarithmic curvature and squared trace-norm state derivative have lower bounds M² epsilon/96 and M² epsilon/144. The distinct review verifies a nonempty growing family. This refutes only the listed abstract pressure-only inference; it does not refute the physical Wilson law or supply its missing source map, susceptibility, critical root or continuum estimates.
+
+The independent checker passed 2,958 exact mathematical assertions: 153 complete-state cases, 459 rational trace-ratio cases and 90 admissible epsilon cases, with 18 out-of-scope fixtures identified. The original author's 3,945 JavaScript assertions remain author-reported and were not replayed. Every original thermal weight remains. Scientific score delta is zero on both routes; all canonical and coordination files are preserved.
+
+The research index is generated from the verified complete tree inventory and unchanged title inputs in an isolated metadata view. Only the joint65 directory count changes, from 298 to 303. This is not a full local checkout or a scientific run against placeholder files.
+
+Continuation: canonical Wilson 701/10 and overlap 352/5, with gaps 49/10 and 23/5 to 75. The full signed retained Wilson mean and the physical overlap massless source/next-step admission remain the substantive tasks. The five-merge reporting batch consists of the prior checkpoint #509, this session's #511 and #512, the availability correction #514, and this pressure intake once merged. Concurrent #510 and #513 were preserved and audited separately; do not count them as this session's own reviewed merges. Reset the reporting counter only after delivering the completed five-merge checkpoint.

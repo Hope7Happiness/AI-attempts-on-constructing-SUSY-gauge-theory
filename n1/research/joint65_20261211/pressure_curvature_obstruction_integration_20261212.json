@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "human_operator": "Li Botao",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+  "original_author": "ChatGPT GPT-6.2",
+  "maintained_exposition_and_checker": "ChatGPT GPT-6 Astra Pro /root/overlap_joint_covariance",
+  "distinct_analytic_reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "review_input_main": "344969d6ff54aed79f6ff278f3328fbfd06dacbc",
+  "publication_base_commit": "ea9c146f582858abe3db401a3c3f99b51c998604",
+  "source_comment": {
+    "issue": 270,
+    "comment_id": 7653402322,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7653402322",
+    "body_bytes": 4176,
+    "body_git_blob": "79537389b454e6af89f007c006a608d52c5f7c0d",
+    "body_sha256": "d81f5260199c61b90a2edb2e1a2fe25d18d6c83176965926106797410136934c",
+    "author_reported_JS_assertions": 3945,
+    "author_JS_checks_replayed": false
+  },
+  "artifacts": [
+    {
+      "path": "n1/research/joint65_20261211/pressure_curvature_obstruction_20261212.md",
+      "bytes": 9889,
+      "git_blob": "8ef4566b5225c6d3364a61935029b08fae45b13b",
+      "sha256": "bfc47743cca3d5211f9eaafe2e01c90dc5f7e0c76a4adce7edf3562aa4f0015e"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_pressure_curvature_obstruction_20261212.py",
+      "bytes": 10676,
+      "git_blob": "65e01e0e191f4f67929bee99ad445de1f8aa40dc",
+      "sha256": "661cd3f4f2acbc8119c7d3abaf6b9b24e235d97218bbb014ccf89228dbc9d7a0"
+    },
+    {
+      "path": "n1/research/joint65_20261211/pressure_curvature_obstruction_20261212_provenance.json",
+      "bytes": 10204,
+      "git_blob": "d44fdca2404317f05260b3b59aa88af9b4596f50",
+      "sha256": "0b28fd000929ecd592456e92c08cce5eba579c8f849266d493e0949ab7afcad5"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/pressure_curvature_obstruction_review_20261212.md",
+      "bytes": 5268,
+      "git_blob": "00a8e3b92e06cf13e318443565066d7d62b87ab2",
+      "sha256": "743656c0fbc719cb86178cc7b6a151924499b6412aaebf8a56741d90b5c0ed12"
+    },
+    {
+      "path": "n1/research/joint65_20261211/README.md",
+      "bytes": 14939,
+      "git_blob": "32a72259fa6f11bf37eae92e79d8365584ad45d1",
+      "sha256": "32a4181ceb0429eff075ec168be30a71e37d5ffc050519a6e96c525f2772ec2c"
+    }
+  ],
+  "independent_replay": {
+    "command": "python -I -B n1/research/joint65_20261211/check_pressure_curvature_obstruction_20261212.py",
+    "exit_code": 0,
+    "mathematical_assertions": 2958,
+    "complete_state_cases": 153,
+    "rational_trace_ratio_cases": 459,
+    "admissible_epsilon_cases": 90,
+    "excluded_epsilon_cases": 18,
+    "source_integrity": "PASS",
+    "recorded_result_comparison": "exact_match"
+  },
+  "canonical_score_delta_rational": {
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "adjoint_overlap": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "scope": "Complete auxiliary three-state obstruction to the stated abstract pressure-only inference. No original Wilson-law counterexample, physical source-map or susceptibility theorem, continuum estimate, status change or grade increment. All existing source sectors and physical laws are unchanged.",
+  "verification_boundary": "Exact finite identity checks plus a separately reviewed analytic interval and growth proof. The original reported JavaScript checks were not replayed; no full local checkout or formal proof compilation is claimed."
+}

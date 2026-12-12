@@ -7,7 +7,7 @@
   "route_scores": {
     "native_original": 39.8,
     "native_corners": 37.8,
-    "wilson_majorana": 70.08,
+    "wilson_majorana": 70.1,
     "adjoint_overlap": 70.4
   },
   "main_only_route_scores": {
@@ -42,7 +42,7 @@
       "scores": {
         "native_original": 2.8,
         "native_corners": 2.8,
-        "wilson_majorana": 9.08,
+        "wilson_majorana": 9.1,
         "adjoint_overlap": 9.4
       },
       "atomic_gate_count": 21
@@ -145,8 +145,8 @@
     "wilson_majorana": {
       "blocked": 0,
       "complete": 44,
-      "open": 3,
-      "partial": 39
+      "open": 2,
+      "partial": 40
     },
     "adjoint_overlap": {
       "blocked": 0,
@@ -165,8 +165,8 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 1752,
-      "denominator": 25
+      "numerator": 701,
+      "denominator": 10
     },
     "adjoint_overlap": {
       "numerator": 352,
@@ -206,7 +206,7 @@
     },
     "wilson_majorana": {
       "completed_weight": 40.48,
-      "graded_incomplete_credit": 29.6
+      "graded_incomplete_credit": 29.62
     },
     "adjoint_overlap": {
       "completed_weight": 40.8,
@@ -231,9 +231,9 @@
     "wilson_majorana": {
       "1": 44,
       "3/4": 0,
-      "1/2": 39,
+      "1/2": 40,
       "1/4": 0,
-      "0": 3
+      "0": 2
     },
     "adjoint_overlap": {
       "1": 47,
@@ -850,7 +850,7 @@
       "route_credit": {
         "native_original": 0.3,
         "native_corners": 0.3,
-        "wilson_majorana": 0.58,
+        "wilson_majorana": 0.6,
         "adjoint_overlap": 0.9
       },
       "route_credit_rational": {
@@ -863,8 +863,8 @@
           "denominator": 10
         },
         "wilson_majorana": {
-          "numerator": 29,
-          "denominator": 50
+          "numerator": 3,
+          "denominator": 5
         },
         "adjoint_overlap": {
           "numerator": 9,
@@ -943,7 +943,7 @@
         "B08.3.3": {
           "native_original": "open",
           "native_corners": "open",
-          "wilson_majorana": "open",
+          "wilson_majorana": "partial",
           "adjoint_overlap": "complete"
         },
         "B08.3.4": {
@@ -1095,7 +1095,7 @@
           "route_credit": {
             "native_original": 0,
             "native_corners": 0,
-            "wilson_majorana": 0.08,
+            "wilson_majorana": 0.1,
             "adjoint_overlap": 0.2
           },
           "route_credit_rational": {
@@ -1108,8 +1108,8 @@
               "denominator": 1
             },
             "wilson_majorana": {
-              "numerator": 2,
-              "denominator": 25
+              "numerator": 1,
+              "denominator": 10
             },
             "adjoint_overlap": {
               "numerator": 1,
@@ -1132,7 +1132,7 @@
             "B08.3.3": {
               "native_original": "open",
               "native_corners": "open",
-              "wilson_majorana": "open",
+              "wilson_majorana": "partial",
               "adjoint_overlap": "complete"
             },
             "B08.3.4": {
@@ -1196,7 +1196,7 @@
         "B08.3.3": {
           "native_original": "0",
           "native_corners": "0",
-          "wilson_majorana": "0",
+          "wilson_majorana": "1/2",
           "adjoint_overlap": "1"
         },
         "B08.3.4": {
@@ -1867,6 +1867,18 @@
       "previous_main_only": true,
       "main_only": true,
       "scope_review": "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/review_scope.md"
+    },
+    {
+      "route": "wilson_majorana",
+      "atom": "B08.3.3",
+      "weight": 0.04,
+      "previous_status": "open",
+      "status": "partial",
+      "previous_grade": 0,
+      "grade": 0.5,
+      "previous_main_only": true,
+      "main_only": false,
+      "scope_review": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md"
     },
     {
       "route": "adjoint_overlap",

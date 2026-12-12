@@ -3,6 +3,31 @@
 **Current continuation, 12 December 2026:** [Connected original-measure responses](connected_response_handoff_20261212.md) records the separately reviewed Wilson pressure-curvature response, complete overlap hard-link gradients, signed hard-field coercivity and joint covariance limit, and exact frame contact. The canonical scores remain Wilson 1752/25 = 70.08 and overlap 352/5 = 70.40; the target75 is still open. Earlier checkpoints below retain their historical scope and scores.
 
 
+## Whole-coarse Haar and physical-source continuation, 12 December 2026
+
+[The maintained whole-coarse proof](whole_coarse_haar_covariance_20261212.md)
+integrates the three attributed GPT-6.2 issue comments with exact original
+Haar coordinates, full coarse integration, and the physical positive
+normalizer. The residual coupling power is exactly six, giving
+`log[Z(beta/2)/Z(beta)] < 11000 V_c + 6 log(beta)`.
+The shared-frame conditional copy bound is uniform in volume. The full
+lifted source logarithm is controlled, and the physical two-source
+coefficient has an explicit bound at positive mass, including the window
+`beta^(-1/24) <= m <= 1`. The massless physical source requirement remains
+open; coarse/frame-mean covariance is a separate term.
+
+The [new exact checker](check_whole_coarse_haar_covariance_20261212.py)
+passes 15,350 assertions. Its [separate analytic review](reviews/whole_coarse_haar_covariance_review_20261212.md)
+records the common-frame and deterministic row-envelope corrections.
+The [source record](whole_coarse_haar_sources_20261212.json) preserves
+the original authorship and complete comment bodies; the original
+18,281 reported assertions are not represented as replayed.
+The [integration receipt](whole_coarse_haar_covariance_receipt_20261212.json)
+binds the exact proof, checker, source, and review bytes.
+The [39-partial-gate audit](../../../docs/maintenance/reviews/score75_existing_evidence_20261212/overlap_review.md)
+explains why existing overlap evidence leaves its canonical score at
+`352/5 = 70.40`. This research packet changes no grade.
+
 ## Finite-coupling overlap continuation, 12 December 2026
 
 [The original flat-coarse hard-fiber theorem](overlap_flat_fiber_finite_beta_20261212.md)
@@ -182,5 +207,27 @@ The simultaneous mass/current conditions on the physical critical
 trajectory remain necessary. No continuum construction, physical
 supersymmetry restoration, or finite overlap reflection positivity is
 claimed. Future score changes must cite a newly satisfied unchanged gate.
+
+## Pressure-only curvature obstruction — 12 December 2026
+
+The [maintained three-state construction](pressure_curvature_obstruction_20261212.md)
+records an existing result of ChatGPT GPT-6.2 from Issue #270. Within the
+specified auxiliary positive transfer-polynomial class, a pressure error per
+site tending to zero and a smooth extensive reference curvature coexist with
+unbounded curvature and squared state response per volume. All three thermal
+weights and their original normalization remain in the calculation.
+
+The [distinct analytic review](reviews/pressure_curvature_obstruction_review_20261212.md)
+verifies the complete trace, integer conditions, analytic interval estimate,
+and an explicit growing family. The
+[exact checker](check_pressure_curvature_obstruction_20261212.py) passes
+2,958 assertions. The [provenance record](pressure_curvature_obstruction_20261212_provenance.json)
+preserves the complete original comment and distinguishes its author's
+reported 3,945 JavaScript checks from the independently executed Python checks.
+
+This is a zero-credit restriction on an abstract inference from pressure
+bounds. It supplies no physical Wilson susceptibility or source-map theorem
+and changes no B08, C14 or C18 status. The full original Wilson estimates
+remain subject to their unchanged acceptance clauses.
 
 

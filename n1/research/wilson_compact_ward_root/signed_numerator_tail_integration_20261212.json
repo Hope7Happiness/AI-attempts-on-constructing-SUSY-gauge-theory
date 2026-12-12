@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "operator": "Li Botao",
+  "original_author": "OpenAI Codex under Li Botao; exact model version unrecorded",
+  "maintained_exposition_and_checker": "GPT-6 Astra Pro /root/wilson_mass_response",
+  "independent_final_byte_reviewer": "GPT-6 Astra Pro /root/overlap_joint_covariance",
+  "integrator_and_replay": "GPT-6 Astra Pro /root",
+  "scientific_input_main": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+  "publication_base": "d609fe3bf0d85d8eaf601d798bdf82386de87db2",
+  "original_unmerged_proof_head": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+  "original_pull_request": 298,
+  "new_theorem_claim": false,
+  "artifacts": [
+    {
+      "path": "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+      "git_blob_sha": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84"
+    },
+    {
+      "path": "n1/research/wilson_compact_ward_root/check_signed_numerator_tail_20261212.py",
+      "git_blob_sha": "524e89d4bf917d97555f7fc04f874dc4066dcf84",
+      "sha256": "bbfd992ca4ea79326a2196a00a82243ce169f142f4dc48f5a27de9c26742698b"
+    },
+    {
+      "path": "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212_checks.json",
+      "git_blob_sha": "330ef98d624836f655cfb3be50723de5b7a87fe3",
+      "sha256": "fb63d89a54b07520bffe784c2d004f86838dec7d9c8e18ec2753df10219ecde4"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_review.md",
+      "git_blob_sha": "58657210adc66389fd33120408b3b9b8bfd20076",
+      "sha256": "98a490b83f9ed112705374f2a7487dff1cb8c310a64e4c4a47a1e40897c33cd1"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_review_inputs.json",
+      "git_blob_sha": "a92ef216a2287a5269e81516a37b57065a51e075",
+      "sha256": "b5d5c6b585d90aefe113d69d552b0461437486da3051432a22f899c8e9d9f6d7"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
+      "git_blob_sha": "289bc16716822f7ad63cf533c58157d1691c5eb9",
+      "sha256": "2ab013e9edd2a9a3785f7385fc15f3e9a7c5b062adc15dc55a65a071f63d2295"
+    }
+  ],
+  "focused_checker_result": {
+    "schema_version": 1,
+    "result": "PASS",
+    "kind": "finite_exact_arithmetic",
+    "scientific_input": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+    "original_proof_commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+    "original_proof_blob": "27e3cebade3350c1ed2adcc3332fa256d20f313c",
+    "original_checker_blob": "beac55ab1edfcb8fa7a19c8fb43ac682c427a3cf",
+    "original_author": "OpenAI Codex; precise model version unrecorded",
+    "operator": "Li Botao",
+    "focused_replay_author": "GPT-6 Astra Pro /root/wilson_mass_response",
+    "groups": {
+      "all_cutoff_prefactor": 4,
+      "complete_determinant_telescoping": 2401,
+      "complete_row_constant": 1,
+      "first_required_cutoff": 1,
+      "flat_spatial_moments": 6,
+      "rational_tail_margin": 2
+    },
+    "assertions": 2415,
+    "closed_walk_counts_lengths_zero_through_four": [
+      1,
+      0,
+      6,
+      0,
+      90
+    ],
+    "all_cutoff_prefactor_polynomial_coefficients": [
+      1676976,
+      186564,
+      7776,
+      144,
+      1
+    ],
+    "proof": {
+      "name": "signed_numerator_tail_20261212.md",
+      "bytes": 13684,
+      "git_blob": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84"
+    },
+    "checker": {
+      "name": "check_signed_numerator_tail_20261212.py",
+      "bytes": 4987,
+      "git_blob": "524e89d4bf917d97555f7fc04f874dc4066dcf84",
+      "sha256": "bbfd992ca4ea79326a2196a00a82243ce169f142f4dc48f5a27de9c26742698b"
+    },
+    "scope": "Constants and finite identities only; no interacting integral, numerator sign, mass root or physical residual limit."
+  },
+  "scope": "Exact original signed numerator and denominator tail estimate only. The full P=P_Phi+complement and original Z_m remain. No negative mean, admissible mass, nonzero quotient denominator or physical residual limit is proved.",
+  "canonical_change_in_this_research_packet": "None. A separate assessment may accept B08.3.3 open to default partial, +1/50 only.",
+  "availability_for_later_assessment": "Original #298 remains open. The common-family manifest at9942eea8a4cdf52620a997b54ae41ccb4e47ddd1 remains reviewed open-PR239 evidence and should keep its existing availability label.",
+  "index_method": "Original generator on the full base-tree path inventory, exact title/archive inputs and selected new-file overlay. Missing non-title content placeholders are used only for file counts and never for science. Baseline index was byte-identical before overlay."
+}

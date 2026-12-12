@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "type": "candidate_existing_evidence_acceptance_review",
+  "input_main": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+  "ledger_blob": "fd0c8040deacdd6d2a3aec4ee09ef941919d9c8e",
+  "operator": "Li Botao",
+  "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/wilson_mass_response",
+  "review_independence": "Independent review of original PR298 theorem; subsequently maintained exposition/checker authored by this reviewer and accepted separately by overlap_joint_covariance.",
+  "original_author": "OpenAI Codex; precise model version unrecorded",
+  "original_head_availability": "open_pull_request_298",
+  "candidate_increment": "1/50",
+  "canonical_current_score": "1752/25",
+  "proposed_score_if_accepted": "701/10",
+  "ledger_changed": false,
+  "inputs": [
+    {
+      "name": "ward_center_thermal_floor.md",
+      "path": "n1/research/wilson_compact_ward_root/ward_center_thermal_floor.md",
+      "git_blob": "27e3cebade3350c1ed2adcc3332fa256d20f313c",
+      "commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+      "bytes": 11316,
+      "sha256": "5e859e434b4e811c0199d5169707eb1dba719ae045f0d00bf677a0b169f520d7",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "verify_ward_center_clocks.py",
+      "path": "n1/research/wilson_compact_ward_root/verify_ward_center_clocks.py",
+      "git_blob": "beac55ab1edfcb8fa7a19c8fb43ac682c427a3cf",
+      "commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+      "bytes": 4508,
+      "sha256": "80eca5e1f46c1ffb62a11241c1a5f6c152c8e10414c6b9f2c5e177fa1a4e0f38",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "ward_sampling_moment_review.md",
+      "path": "n1/research/wilson_compact_ward_root/ward_sampling_moment_review.md",
+      "git_blob": "db8499895b0c452d43aa79296f265e60fbaae9c3",
+      "commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+      "bytes": 39456,
+      "sha256": "8481649acf3b83c448d1b6b8d90dc894a3573429c4e74c7c0e1c4673cc16dda7",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "negative_mass_bulk.md",
+      "path": "n1/research/wilson_compact_ward_root/negative_mass_bulk.md",
+      "git_blob": "99877cb1da6d2eada706aa15e4cf558986bc93eb",
+      "commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+      "bytes": 10751,
+      "sha256": "1e25a71dc67e68542d2aaf635a35a56312f22355d9f2b49370d5d85b9ac6bf97",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "wilson_mass_normalization.md",
+      "path": "n1/research/cliff40_20261126/15/b08_tuning_existence_20261128/inputs/wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "bytes": 9511,
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c",
+      "current_main_identical_blob_paths": [
+        "n1/research/joint65_20261211/wilson/inputs/02_wilson_mass_normalization.md",
+        "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/complete_ward_residual/inputs/wilson_mass_normalization.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/wilson_mass_normalization.md"
+      ]
+    },
+    {
+      "name": "temporal_plaquette_transfer.md",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/temporal_plaquette_transfer.md",
+      "git_blob": "546c14a22e50a603767f9c394d32606853f2811e",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "bytes": 9460,
+      "sha256": "7b5b67d6c7fae46cae2aca1871920d9d7376a8bf1f9b42783a92671319db2e71",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "construction_manifest.json",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+      "git_blob": "a220d46f9b2b9331fda57c727d194036b121e7f4",
+      "commit": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1",
+      "bytes": 2611,
+      "sha256": "87b64ac8f1352f02a901363639c394ccfba41f2e86998e54a0a4894c6d1a41ab",
+      "current_main_identical_blob_paths": []
+    },
+    {
+      "name": "original_mass_condition.md",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "commit": "437bce05fdfb2d49052d14d78b1ffa0555028145",
+      "bytes": 15030,
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+      "current_main_identical_blob_paths": [
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_tree.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/refining_original_ward/inputs/original_b08.md",
+        "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/input/pr75_README.md"
+      ]
+    }
+  ],
+  "validation": {
+    "original_checker_exit": 0,
+    "original_checker_periods": [
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60
+    ],
+    "independent_determinant_identities": 2401,
+    "focused_intake_assertions": 2415,
+    "interacting_integral_evaluated": false,
+    "numerator_sign_proved": false
+  },
+  "gates": [
+    {
+      "id": "B08.3.3",
+      "weight": "1/25",
+      "acceptance": [
+        "On one declared actual construction family with the common coupling data fixed, prove a strictly negative complete original physical numerator at the declared lower side of each required mass-search interval, for every required cutoff. Supply strict margins with sufficient cutoff dependence for their stated use.",
+        "The lower and upper search sides must belong to the same nonempty verified parameter interval and the same original physical coupling constraint. A constant K0, if used in g_N^2=K0/log N, is fixed once for the entire family and all children; it may not shrink with N or be chosen independently for this side. A finite prefix may be treated separately only if the whole declared required regulator set is covered.",
+        "Retain the complete signed gauge/Majorana law, all original current terms and every independent integration in P. Ordered reference signs, fixed-period weak-coupling neighborhoods, an unproved relative-current hypothesis or an auxiliary scalar sign do not complete this child.",
+        "If a fixed physical output coupling is prescribed, establish this negative signal on an actual mass search that already satisfies that same coupling constraint; a different held-fixed bare parameter does not qualify.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "route_acceptance": [
+        "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "A one-sided actual physical existence supplier. This does not force a usable numerator zero or complete the physical mass limit by itself.",
+      "current_status": "open",
+      "proposed_status": "partial",
+      "proposed_grade": "1/2",
+      "nondefault_grade": false
+    },
+    {
+      "id": "B08.3.5",
+      "weight": "2/25",
+      "acceptance": [
+        "Supply every remaining unchanged original B08.3 clause on the same complete physical family. Construct actual masses at every required regulator and the specified physical coupling, inside verified parameter domains, with either exact original physical mass zero or quantified residuals whose product with N tends to zero on the required Wilson sequence.",
+        "If using B08.3.3-B08.3.4, use the actual complete real continuous numerator to obtain its zeros and prove that a chosen zero is admissible for the original quotient, or produce nearby regular residual witnesses with the required physical limiting rate. A common numerator/denominator zero is not an admissible root. A theorem about an empty or only hypothetical critical zero set does not complete this child.",
+        "Provide all existence and response estimates actually used by the chosen construction, at the same actual coupling. If a fixed physical output coupling is prescribed, establish simultaneous mass/coupling solvability. Preserve all original source, defect, normalization and physical-unit terms. A named auxiliary coordinate root is insufficient without its proved exact physical relation.",
+        "For a residual construction, retain the full limiting quantifiers: for every positive physical precision, all sufficiently large required cutoffs admit a regular mass with smaller N-scaled mass, together with the actual choices or effective selection data the chosen construction needs. No prescribed stronger rate, uniqueness, nonzero tuning slope, uniformly bounded mixing, physical gap or exact root at every cutoff is added.",
+        "Uniform compatibility of the chosen masses as an interacting trajectory, and their full critical locality/source identification, remain B08.4 and B08.5. They are neither silently required here nor discharged by this child.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "route_acceptance": [
+        "Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.",
+        "A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription."
+      ],
+      "scope_boundary": "The entire actual tuning remainder. This child does not earn points from a conditional witness search, from existence assumptions, or from administrative closure.",
+      "current_status": "open",
+      "proposed_status": "open",
+      "proposed_grade": "0",
+      "nondefault_grade": false
+    },
+    {
+      "id": "B08.4",
+      "weight": "1/5",
+      "acceptance": [
+        "Select the mass and coupling choices, including any controlled tuning residuals from part 3, as one compatible interacting bare trajectory over the cutoffs and physical scales of the stated construction, with the quantitative additive tuning and uniformity needed by original B08.",
+        "Keep the selected parameters inside the admissible parameter domains used in the mass argument. Establish compatibility and the original physical soft-mass limit for this same family; unrelated solutions at separate regulators do not suffice.",
+        "A direct trajectory construction is allowed. This part does not add full C14/C15 ultraviolet closure, a mandatory renormalization-map implementation, an infinite-volume theorem or a mass-gap theorem."
+      ],
+      "route_acceptance": [
+        "Prove a single compatible Wilson bare trajectory with the required additive mass counterterm control and N times the original physical Ward mass tending to zero on the stated running-coupling/cutoff sequence. The controlled residual option in part 3 remains admissible; exact roots are a sufficient method.",
+        "Any backward or joint blocking argument must retain its complete physical action and source dependence. A direct proof meeting the same trajectory statement is equally admissible."
+      ],
+      "scope_boundary": "The interacting trajectory and its additive tuning at original B08 scope, not a separate proof of the complete ultraviolet construction or every other milestone.",
+      "current_status": "open",
+      "proposed_status": "open",
+      "proposed_grade": "0",
+      "nondefault_grade": false
+    }
+  ],
+  "review": {
+    "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_review.md",
+    "git_blob": "58657210adc66389fd33120408b3b9b8bfd20076",
+    "sha256": "98a490b83f9ed112705374f2a7487dff1cb8c310a64e4c4a47a1e40897c33cd1",
+    "bytes": 31464
+  }
+}
