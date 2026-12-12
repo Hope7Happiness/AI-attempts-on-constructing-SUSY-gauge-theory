@@ -1,0 +1,62 @@
+{
+  "assertions": 1505,
+  "checker_sha256": "36d83084aaccb456ca52fffa9b021048a3a2db62122ad51702e508342905bc76",
+  "fixtures": [
+    {
+      "arithmetic": "Gaussian integers",
+      "changed_edges": 4444,
+      "name": "small noncommuting full field",
+      "positive_edges": 5184,
+      "sites": 1296,
+      "spinor_color_coordinates": 15552
+    },
+    {
+      "arithmetic": "Gaussian integers",
+      "changed_edges": 1,
+      "name": "small temporal wrapping mark",
+      "positive_edges": 5184,
+      "sites": 1296,
+      "spinor_color_coordinates": 15552
+    },
+    {
+      "arithmetic": "Gaussian integers",
+      "changed_edges": 4444,
+      "name": "unrestricted noncommuting algebra",
+      "positive_edges": 5184,
+      "sites": 1296,
+      "spinor_color_coordinates": 15552
+    },
+    {
+      "arithmetic": "Gaussian integers",
+      "changed_edges": 5184,
+      "name": "fundamental center control",
+      "positive_edges": 5184,
+      "sites": 1296,
+      "spinor_color_coordinates": 15552
+    }
+  ],
+  "groups": {
+    "conditional_probability": 4,
+    "exact_constants": 21,
+    "full_color_algebra": 110,
+    "full_spin_algebra": 14,
+    "full_wilson_fixtures": 21,
+    "source_pins": 9,
+    "squared_weight_envelope": 27,
+    "terminal_row_profile": 1299
+  },
+  "scientific_input": "b9c82d1090e4070ee938f74c128929838f6ef85e",
+  "scope": "Exact full-coordinate algebra and bookkeeping diagnostics; no Haar integration, overlap spectral computation, or terminal normalization claim.",
+  "source_pins": {
+    "n1/research/joint65_20261211/overlap_saturation_dec12.md": "18644d0a58b77a88735fb0717ff143724e6e7bf5",
+    "n1/research/joint65_20261211/physical_weighted_inverse_20261212.md": "164de15800c31f1c065bb4628f9b44852ac9d063",
+    "n1/research/joint65_20261211/terminal_covariance_and_mass_removal_20261212.md": "3629bd179ace0a678c883a0c2e643ac445e8e529",
+    "n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md": "811434d856895a272c14a55992e59a220797a380",
+    "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+    "n1/research/overlap_adjoint_20261205/original_collar_one_link_connected.md": "8b2132f418a0b53295e7be366fee384d103eea1a",
+    "n1/research/overlap_adjoint_20261205/terminal_chiral_strength_and_index.md": "fd1a1bf6106bc8a4d4a3db9e99b877132464ee90",
+    "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md": "ef6705e3d242dbf45e254e813260a56b1f1575b1",
+    "n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md": "30c9097aafdba4f849a8025f04bd95fdcdf19177"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,130 @@
+{
+  "accepted_equations": [
+    "3",
+    "5",
+    "18",
+    "19",
+    "20",
+    "21"
+  ],
+  "author": {
+    "agent": "/root/overlap_massless_bound",
+    "model": "GPT-6 Astra Pro"
+  },
+  "checker": {
+    "bytes": 18834,
+    "git_blob": "31cc70dc0132ccebed0d0b65834b4cd3d9d10211",
+    "path": "n1/research/joint65_20261211/check_massless_top_law_fluctuations_20261212.py",
+    "sha256": "36d83084aaccb456ca52fffa9b021048a3a2db62122ad51702e508342905bc76"
+  },
+  "clarifications_in_frozen_proof": [
+    "finite sector sum with continuous terminal-product disintegration",
+    "zero conditional normalizing integrals contribute zero under product Haar",
+    "first-lift coefficient is not a top-inserted generating-polynomial coefficient",
+    "positive probe mass does not change the mass-zero probability",
+    "new beta suppression is compared with the existing deterministic first-lift bound"
+  ],
+  "decision": "accept bounded analytic research estimates; no grade or completion claim",
+  "fields_or_source_sectors_removed": false,
+  "grade_change_requested": false,
+  "human_operator": "Li Botao",
+  "independently_fetched_exact_main_source_count": 9,
+  "input_main": "b9c82d1090e4070ee938f74c128929838f6ef85e",
+  "proof": {
+    "bytes": 17968,
+    "git_blob": "1bcc5c2781bef940b84dc2e334cb4394e24fcae1",
+    "path": "n1/research/joint65_20261211/massless_top_law_fluctuations_20261212.md",
+    "sha256": "dc572ec777ad36dc806c1c9498e5441898e4bed82b91d01924c05c1bc10e6660"
+  },
+  "replay": {
+    "arithmetic_and_algebra_assertions": 1496,
+    "assertions": 1505,
+    "byte_identical_to_author_receipt": true,
+    "bytes": 2634,
+    "git_blob": "7e4e1a0dbb12e206dc82b6e5bb680ddaab67e01c",
+    "sha256": "1b9a2fac468ef910e2fab55ee3ea508fddaf10582cbee60e55ef05ea074a607f",
+    "source_binding_assertions": 9
+  },
+  "review": {
+    "bytes": 9651,
+    "git_blob": "c57cf32628737d681be46d9d5b24383460aeac58",
+    "path": "n1/research/joint65_20261211/reviews/massless_top_law_fluctuations_review_20261212.md",
+    "sha256": "bb1d7ad1ea45e1f36f6c5b58d32cdb938110d142730ceacb867e4f5c6636ba7c"
+  },
+  "review_type": "distinct internal AI analytic and source review; same model family; not external certification",
+  "reviewer": {
+    "agent": "/root/wilson_retained_estimate",
+    "model": "GPT-6 Astra Pro"
+  },
+  "sources": [
+    {
+      "byte_count": 23939,
+      "git_blob": "18644d0a58b77a88735fb0717ff143724e6e7bf5",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/joint65_20261211/overlap_saturation_dec12.md",
+      "sha256": "5f077ad346c4b85b0b46c8e1dfbaa1b525054e20914c1ec0e3e7a79f25ee5576"
+    },
+    {
+      "byte_count": 15070,
+      "git_blob": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+      "sha256": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde"
+    },
+    {
+      "byte_count": 6280,
+      "git_blob": "fd1a1bf6106bc8a4d4a3db9e99b877132464ee90",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/overlap_adjoint_20261205/terminal_chiral_strength_and_index.md",
+      "sha256": "2b03b074f30ab6dbb5e67309f37de3e8b864b85877a9a94c5e5daee66e39e1cd"
+    },
+    {
+      "byte_count": 5740,
+      "git_blob": "ef6705e3d242dbf45e254e813260a56b1f1575b1",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+      "sha256": "2c5f16f6f0785e966a2e7cea92aa8c064eb5b0356a16655db034529e13bff10d"
+    },
+    {
+      "byte_count": 4084,
+      "git_blob": "30c9097aafdba4f849a8025f04bd95fdcdf19177",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/overlap_adjoint_20261205/terminal_spectral_probability.md",
+      "sha256": "473668ba193060afcd2d31e83ab4c1bfeb047a6f22a920fe56ee99e560a5f78d"
+    },
+    {
+      "byte_count": 18334,
+      "git_blob": "811434d856895a272c14a55992e59a220797a380",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md",
+      "sha256": "14fbca4f3be439652d0ecfcecb9094e958d52467a4454cfbbabde585ed7e55b6"
+    },
+    {
+      "byte_count": 20095,
+      "git_blob": "3629bd179ace0a678c883a0c2e643ac445e8e529",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/joint65_20261211/terminal_covariance_and_mass_removal_20261212.md",
+      "sha256": "a058f0ca926000182d422885312bea74e28a348a43c05b7973521244ea29259a"
+    },
+    {
+      "byte_count": 13011,
+      "git_blob": "164de15800c31f1c065bb4628f9b44852ac9d063",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/joint65_20261211/physical_weighted_inverse_20261212.md",
+      "sha256": "c89a3a9de375ccba7f7e7b3fb0fa0e3aac8f936ce6297fee949ed8afc9a8cd55"
+    },
+    {
+      "byte_count": 16260,
+      "git_blob": "8b2132f418a0b53295e7be366fee384d103eea1a",
+      "independent_remote_metadata_match": true,
+      "path": "n1/research/overlap_adjoint_20261205/original_collar_one_link_connected.md",
+      "sha256": "28395af7179690ffaf391aeb18770416694d9b3d35a7f591e4a2688d9a86a604"
+    }
+  ],
+  "unresolved": [
+    "uniform terminal top/vacuum normalization",
+    "massless terminal least-singular-value good-event probability",
+    "full integrated massless terminal source covariance",
+    "subsequent analytic admission"
+  ]
+}
