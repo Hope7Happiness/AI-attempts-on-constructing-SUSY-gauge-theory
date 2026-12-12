@@ -1,5 +1,29 @@
 # A simple zero of the compact Wilson supercurrent Ward mass
 
+## Reviewed signed numerator tail, 12 December 2026
+
+[The maintained complete-numerator estimate](signed_numerator_tail_20261212.md)
+integrates the existing PR #298 theorem at its original scope. On every
+`3|N`, `N>=36`, `t=N/3`, `beta=4 log N` and `|m|<=1/2592`, it proves
+`|P-P_Phi|/Z_m^2 < 2^(-3N^4/2)`, and the same for the original Ward
+denominator. Both independent histories and the complementary contribution
+remain in the full quantity. The sign of the retained equilibrium mean
+remains open.
+
+The [focused exact checker](check_signed_numerator_tail_20261212.py)
+passes 2,415 assertions; its [receipt](signed_numerator_tail_20261212_checks.json)
+binds the proof and executable bytes. The
+[independent final-byte review](../../../docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md)
+accepts the estimate and supports only B08.3.3 at the default partial grade.
+The [existing-evidence audit](../../../docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_review.md)
+and [source pins](../../../docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_review_inputs.json)
+preserve authorship and compare all unchanged clauses.
+The [integration receipt](signed_numerator_tail_integration_20261212.json)
+records publication and verification scope. This research packet changes
+no canonical score; any assessment follows separately.
+
+## Original ordered-limit result
+
 On the unfluxed $N^4$ Wilson torus with one adjoint Majorana gluino, take $3\mid N$, periodic gauge links, periodic spatial spin and antiperiodic temporal spin. Let $g$ and $m$ denote the bare coupling and dimensionless canonical Wilson mass. Take a timeslice at $t$ with $t/N\to\rho\in(0,1/2)$; the project prescription has $t=N/3$. Use the clover $F$, four-component gluino $\lambda$ and bare supercurrent $S_0$ of the finite Ward identity. In the Euclidean Clifford frame set
 $$
  \chi=\gamma(F)\lambda=\chi^E+\chi^B,\quad

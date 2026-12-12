@@ -7001,3 +7001,33 @@ The [39-gate overlap audit](docs/maintenance/reviews/score75_existing_evidence_2
 records each unchanged acceptance gap and actual author attribution.
 This research intake changes no canonical status or grade. Input scores
 remain Wilson 1752/25 and overlap 352/5; both 75 remains the active target.
+
+## 12 December 2026 — original signed Ward numerator tail, existing evidence intake
+
+Human operator Li Botao. Original theorem: OpenAI Codex, PR #298 at
+5b280a7522d09b9f39f7d65ea749d594f52a1c53; exact model version unrecorded.
+Maintained exposition and checker: GPT-6 Astra Pro /root/wilson_mass_response.
+Distinct final-byte acceptance: /root/overlap_joint_covariance. Integration
+and independent replay: /root. Scientific input 19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09;
+publication preserves overlap #511 at d609fe3bf0d85d8eaf601d798bdf82386de87db2.
+
+[The complete original numerator estimate](n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md)
+proves |P-P_Phi|/Z_m^2 < 2^(-3N^4/2) throughout the original mass cap,
+for every 3|N, N>=36, beta=4 log N and t=N/3. The original signed
+normalizer, full clover/current rows, kernel strata and two independent
+histories remain. The complementary contribution is bounded in the full
+decomposition; the negative retained equilibrium mean is still unproved.
+The proof includes the needed pure-gauge tilt and original row price.
+
+The [focused checker](n1/research/wilson_compact_ward_root/check_signed_numerator_tail_20261212.py)
+passes 2,415 exact assertions. The [separate acceptance review](docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md)
+binds its exact final bytes and supports only B08.3.3 default partial.
+The [integration receipt](n1/research/wilson_compact_ward_root/signed_numerator_tail_integration_20261212.json)
+preserves the original authorship and availability. No entire historical
+PR or unrelated empirical/center-mask claim is imported.
+
+This research intake changes no ledger. The separate proposed assessment
+is Wilson 1752/25 + 1/50 = 701/10; it must preserve B08.3.5 and B08.4 open,
+overlap 352/5 unchanged, and all original acceptance clauses. The common-family
+manifest remains direct reviewed open-PR239 evidence. Its availability is
+not promoted merely because the maintained tail proof is integrated.
