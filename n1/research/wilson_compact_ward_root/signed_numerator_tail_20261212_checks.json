@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "result": "PASS",
+  "kind": "finite_exact_arithmetic",
+  "scientific_input": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+  "original_proof_commit": "5b280a7522d09b9f39f7d65ea749d594f52a1c53",
+  "original_proof_blob": "27e3cebade3350c1ed2adcc3332fa256d20f313c",
+  "original_checker_blob": "beac55ab1edfcb8fa7a19c8fb43ac682c427a3cf",
+  "original_author": "OpenAI Codex; precise model version unrecorded",
+  "operator": "Li Botao",
+  "focused_replay_author": "GPT-6 Astra Pro /root/wilson_mass_response",
+  "groups": {
+    "all_cutoff_prefactor": 4,
+    "complete_determinant_telescoping": 2401,
+    "complete_row_constant": 1,
+    "first_required_cutoff": 1,
+    "flat_spatial_moments": 6,
+    "rational_tail_margin": 2
+  },
+  "assertions": 2415,
+  "closed_walk_counts_lengths_zero_through_four": [
+    1,
+    0,
+    6,
+    0,
+    90
+  ],
+  "all_cutoff_prefactor_polynomial_coefficients": [
+    1676976,
+    186564,
+    7776,
+    144,
+    1
+  ],
+  "proof": {
+    "name": "signed_numerator_tail_20261212.md",
+    "bytes": 13684,
+    "git_blob": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+    "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84"
+  },
+  "checker": {
+    "name": "check_signed_numerator_tail_20261212.py",
+    "bytes": 4987,
+    "git_blob": "524e89d4bf917d97555f7fc04f874dc4066dcf84",
+    "sha256": "bbfd992ca4ea79326a2196a00a82243ce169f142f4dc48f5a27de9c26742698b"
+  },
+  "scope": "Constants and finite identities only; no interacting integral, numerator sign, mass root or physical residual limit."
+}
