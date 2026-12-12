@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "review_type": "distinct_agent_operational_copy_and_provenance_review",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/wilson_mass_response",
+    "human_operator": "Li Botao",
+    "internal_ai_review": true,
+    "authored_scoring_or_coordination_candidate": false,
+    "prior_role": "Authored the maintained signed-tail exposition and checker; this review is only of the subsequent operational copy."
+  },
+  "decision": "accept_exact_operational_candidate_hosted_ci_pending",
+  "baseline": {
+    "pull_request": 513,
+    "merge_commit": "344969d6ff54aed79f6ff278f3328fbfd06dacbc",
+    "head_commit": "bf1dcf6d7eef45f10130384a62b90a2bad0f71cf",
+    "tree": "2398fb96ab15b4c0a1b56ff1ad723bd5a9d7b808",
+    "files": {
+      "coordination/project.json": {
+        "git_blob": "aee78706f44d943a5c90216b8f0d3291b2aecb09",
+        "sha256": "7a7c95e67436b75d8f3ecd86c50bfec5b543464d63dc6f2b68e2721921c0143a",
+        "bytes": 127901
+      },
+      "coordination/assessment.json": {
+        "git_blob": "f8363771ec81c10ce8399a35287dd6eebcc9aa0e",
+        "sha256": "be8fced8fb0375c1b0ecc8aeec29f3e6bdc0f943e0eb58628c2ee55627dcaef3",
+        "bytes": 76285
+      },
+      "COORDINATION.md": {
+        "git_blob": "5d1f244fe7ace195a029d5a229da7ce9cc3adf24",
+        "sha256": "94cfb8da64970a8dc3abc22b289a366d4e29b96fc3323de70ec88500a3170d7d",
+        "bytes": 86032
+      }
+    }
+  },
+  "published_source": {
+    "commit": "f21821eb8fa8ba2da0d8e67a7591b6441bb2527e",
+    "branch": "work/15-b0833-source-availability-20261212",
+    "pull_request": 514,
+    "assessment_path": "n1/milestones/assessment.json",
+    "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+    "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+    "proof_commit": "55730963e6a2ea757c40539c7bab107a992be62b",
+    "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+    "tree": "a6fe69ede25e8895de196d4752881a6cf9818024",
+    "parent": "344969d6ff54aed79f6ff278f3328fbfd06dacbc",
+    "remote_fetch_verified": true,
+    "pull_request_state_at_lookup": "open"
+  },
+  "operational_publication": {
+    "status_at_review": "local_followup_candidate",
+    "already_present_at_source_commit": false,
+    "review_binds_listed_file_bytes": true
+  },
+  "review_file": {
+    "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_coordination_correction_review.md",
+    "git_blob": "c9ccab8d70717f0c41ff77d9fabd04cfba2d9ef4",
+    "sha256": "33dd66ea81dd00ca53b0562f780ade32069c278cf1c36a257ac75e20e66d443f",
+    "bytes": 5417
+  },
+  "candidate_files": {
+    "coordination/project.json": {
+      "git_blob": "7e08c342939fbdf655d1c28e8fa73d7d8baab397",
+      "sha256": "05056b8dfb6a67bc9186bcdc174e9e625c44de8b9854c96a94249364b4d74f7c",
+      "bytes": 131633
+    },
+    "coordination/assessment.json": {
+      "git_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+      "sha256": "32444189775a50336afa91065e67ef6bc309426f744919a631c1f460edc4e2c8",
+      "bytes": 76283
+    },
+    "COORDINATION.md": {
+      "git_blob": "a823ddba9529e2b75386a8ad947d48e4e7fca98a",
+      "sha256": "3ff77aaf297e6e8934b7aca3c037725810aca87621df21b16f482116256d2e10",
+      "bytes": 86040
+    }
+  },
+  "unchanged_operational_files": {
+    "coordination/tasks.json": {
+      "git_blob": "a04111f0fa7c370273c665f0829bba40b9d30365",
+      "sha256": "9dc1758185dd6bd86ae7b4ee915fa2b754eff5fa3da658a48c739f8b9a816544",
+      "bytes": 143402
+    },
+    "coordination/manage.py": {
+      "git_blob": "7d225a6ef7f98cc0af72296bbf0bdb3064f4621d",
+      "sha256": "0c64c8f4a959e8ce483c005b8733331b98d3b093d17c3178912f8bac87ecdc4e",
+      "bytes": 58030
+    },
+    "AGENT_BRIEFING.md": {
+      "git_blob": "ad760aeb0ae9932f5e45fe19b22929af8a7fdce6",
+      "sha256": "39451f704894cb7e12298814c53b0bf66368f5221270c1a2ec3f8c18f189d6a0",
+      "bytes": 54657
+    }
+  },
+  "canonical_files_matching_separate_implementation_review": {
+    "n1/milestones/ledger.json": {
+      "git_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+      "sha256": "b7080be49d92ac57e4dc6b635e40771390a0d62955a06ef73897b277237b371b",
+      "bytes": 3160476
+    },
+    "n1/milestones/README.md": {
+      "git_blob": "35b159fdbb1996c13d74d34365202e6df88dabca",
+      "sha256": "65c2b7f576ea7474882db5fe9865d29a1737aa34a13bbc60b65af3b829c479c8",
+      "bytes": 67638
+    },
+    "n1/milestones/catalog.md": {
+      "git_blob": "57c580e479e62a9235b868647ffd717fdeb971fd",
+      "sha256": "7469498682157761befc8cc27016dfe63d251f88072a624ee2da4f09adc7c977",
+      "bytes": 2279996
+    },
+    "n1/milestones/assessment.json": {
+      "git_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+      "sha256": "32444189775a50336afa91065e67ef6bc309426f744919a631c1f460edc4e2c8",
+      "bytes": 76283
+    },
+    "n1/milestones/test_graded_scoring.py": {
+      "git_blob": "3b69b591fd0d5590e4716b600367ba34aa63c71d",
+      "sha256": "fdfd777498c18faf28f765a7a2719243faba87f2a7f0d9e3c368a8d9a2e54f6a",
+      "bytes": 71271
+    }
+  },
+  "counts": {
+    "tasks": 43,
+    "pull_request_snapshots": 51,
+    "previous_refresh_records": 17,
+    "current_refresh_records": 18,
+    "assessment_updates": 13,
+    "graded_status_reassessments": 72
+  },
+  "canonical_scores": {
+    "native_original": {
+      "numerator": 199,
+      "denominator": 5
+    },
+    "native_corners": {
+      "numerator": 189,
+      "denominator": 5
+    },
+    "wilson_majorana": {
+      "numerator": 701,
+      "denominator": 10
+    },
+    "adjoint_overlap": {
+      "numerator": 352,
+      "denominator": 5
+    }
+  },
+  "main_only_scores": {
+    "native_original": {
+      "numerator": 174,
+      "denominator": 5
+    },
+    "native_corners": {
+      "numerator": 164,
+      "denominator": 5
+    },
+    "wilson_majorana": {
+      "numerator": 143,
+      "denominator": 5
+    },
+    "adjoint_overlap": {
+      "numerator": 539,
+      "denominator": 10
+    }
+  },
+  "canonical_score_change_from_pr513": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "wilson_main_only_change_from_pr513": {
+    "numerator": -1,
+    "denominator": 50
+  },
+  "new_credit_from_operational_copy": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "current_refresh_timezone": {
+    "value": "America/Los_Angeles",
+    "basis": "Integrator explicitly confirmed a newer current client context. Every historical date and timezone is unchanged."
+  },
+  "validation": {
+    "coordination_check": {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 43 tasks, 51 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    "independent_preservation_audit": {
+      "assertions_passed": 50,
+      "checks": [
+        {
+          "check": "remote_source_pin",
+          "passed": true
+        },
+        {
+          "check": "remote_source_decoding",
+          "passed": true
+        },
+        {
+          "check": "exact_coordination_copy",
+          "passed": true
+        },
+        {
+          "check": "exact_local_canonical_source",
+          "passed": true
+        },
+        {
+          "check": "complete_source_object",
+          "passed": true
+        },
+        {
+          "check": "observed_main",
+          "passed": true
+        },
+        {
+          "check": "project_keys_preserved",
+          "passed": true
+        },
+        {
+          "check": "only_operational_project_fields_changed",
+          "passed": true
+        },
+        {
+          "check": "actual_pr513_source_preserved",
+          "passed": true
+        },
+        {
+          "check": "previous_observation_preserved",
+          "passed": true
+        },
+        {
+          "check": "previous_snapshot_date_preserved",
+          "passed": true
+        },
+        {
+          "check": "complete_previous_refresh_preserved",
+          "passed": true
+        },
+        {
+          "check": "refresh_counts",
+          "passed": true
+        },
+        {
+          "check": "entire_refresh_chain_preserved",
+          "passed": true
+        },
+        {
+          "check": "current_refresh_assessment_pin",
+          "passed": true
+        },
+        {
+          "check": "zero_copy_credit",
+          "passed": true
+        },
+        {
+          "check": "current_refresh_kind",
+          "passed": true
+        },
+        {
+          "check": "integration_attribution",
+          "passed": true
+        },
+        {
+          "check": "review_attribution",
+          "passed": true
+        },
+        {
+          "check": "declared_current_client_context",
+          "passed": true
+        },
+        {
+          "check": "all_pr_snapshots_preserved",
+          "passed": true
+        },
+        {
+          "check": "unchanged_coordination/tasks.json",
+          "passed": true
+        },
+        {
+          "check": "unchanged_coordination/manage.py",
+          "passed": true
+        },
+        {
+          "check": "unchanged_AGENT_BRIEFING.md",
+          "passed": true
+        },
+        {
+          "check": "task_count",
+          "passed": true
+        },
+        {
+          "check": "preserved_assessment_updates",
+          "passed": true
+        },
+        {
+          "check": "preserved_scoring_revision",
+          "passed": true
+        },
+        {
+          "check": "preserved_route_scores",
+          "passed": true
+        },
+        {
+          "check": "preserved_route_scores_rational",
+          "passed": true
+        },
+        {
+          "check": "preserved_status_counts",
+          "passed": true
+        },
+        {
+          "check": "preserved_atomic_status_counts",
+          "passed": true
+        },
+        {
+          "check": "preserved_grade_counts",
+          "passed": true
+        },
+        {
+          "check": "preserved_explicit_grade_count",
+          "passed": true
+        },
+        {
+          "check": "preserved_route_credit_breakdown",
+          "passed": true
+        },
+        {
+          "check": "canonical_wilson",
+          "passed": true
+        },
+        {
+          "check": "canonical_overlap",
+          "passed": true
+        },
+        {
+          "check": "main_only_wilson",
+          "passed": true
+        },
+        {
+          "check": "main_only_overlap",
+          "passed": true
+        },
+        {
+          "check": "unchanged_main_only_native_original",
+          "passed": true
+        },
+        {
+          "check": "unchanged_main_only_native_corners",
+          "passed": true
+        },
+        {
+          "check": "unchanged_main_only_adjoint_overlap",
+          "passed": true
+        },
+        {
+          "check": "b0833_availability_correction",
+          "passed": true
+        },
+        {
+          "check": "b0833_award_payload_preserved",
+          "passed": true
+        },
+        {
+          "check": "other_reassessments_preserved",
+          "passed": true
+        },
+        {
+          "check": "no_duplicate_reassessment",
+          "passed": true
+        },
+        {
+          "check": "canonical_bytes_match_prior_review_n1/milestones/ledger.json",
+          "passed": true
+        },
+        {
+          "check": "canonical_bytes_match_prior_review_n1/milestones/README.md",
+          "passed": true
+        },
+        {
+          "check": "canonical_bytes_match_prior_review_n1/milestones/catalog.md",
+          "passed": true
+        },
+        {
+          "check": "canonical_bytes_match_prior_review_n1/milestones/assessment.json",
+          "passed": true
+        },
+        {
+          "check": "canonical_bytes_match_prior_review_n1/milestones/test_graded_scoring.py",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "separate_canonical_implementation_review": {
+    "commit": "f21821eb8fa8ba2da0d8e67a7591b6441bb2527e",
+    "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_availability_correction_review.md",
+    "git_blob": "863fff884a77c5d0bb027de59aed3597b43d1772",
+    "reviewer": "GPT-6 Astra Pro /root/review_open_prs"
+  },
+  "hosted_ci": {
+    "status_at_review": "pending",
+    "required_before_merge": true,
+    "claimed_passed": false
+  },
+  "scope_exclusions": [
+    "No second mathematical award, nondefault grade or full-gate completion.",
+    "No independent re-proof of the signed-tail theorem or new claim of a retained numerator sign, tuned mass or scaled residual.",
+    "This review does not replace the separate canonical ledger implementation review or required hosted CI."
+  ]
+}

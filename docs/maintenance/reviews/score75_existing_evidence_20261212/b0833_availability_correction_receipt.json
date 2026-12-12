@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "review_type": "separate_agent_implementation_review_of_minimal_availability_correction",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/review_open_prs",
+    "same_model_family_internal_review": true,
+    "different_model_family_grade_review": false
+  },
+  "decision": "accept_exact_candidate_availability_correction_hosted_ci_pending",
+  "reviewed_base": {
+    "merge_commit": "344969d6ff54aed79f6ff278f3328fbfd06dacbc",
+    "head_commit": "bf1dcf6d7eef45f10130384a62b90a2bad0f71cf",
+    "tree": "2398fb96ab15b4c0a1b56ff1ad723bd5a9d7b808",
+    "pull_request": 513
+  },
+  "review_file": {
+    "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_availability_correction_review.md",
+    "git_blob": "863fff884a77c5d0bb027de59aed3597b43d1772",
+    "sha256": "3e98ad66d2427be9c3fc281b92c0b484b1cb6b3df7fd8b384146b8da62fb1b67",
+    "bytes": 7959
+  },
+  "candidate_files": {
+    "n1/milestones/ledger.json": {
+      "git_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+      "sha256": "b7080be49d92ac57e4dc6b635e40771390a0d62955a06ef73897b277237b371b",
+      "bytes": 3160476
+    },
+    "n1/milestones/README.md": {
+      "git_blob": "35b159fdbb1996c13d74d34365202e6df88dabca",
+      "sha256": "65c2b7f576ea7474882db5fe9865d29a1737aa34a13bbc60b65af3b829c479c8",
+      "bytes": 67638
+    },
+    "n1/milestones/catalog.md": {
+      "git_blob": "57c580e479e62a9235b868647ffd717fdeb971fd",
+      "sha256": "7469498682157761befc8cc27016dfe63d251f88072a624ee2da4f09adc7c977",
+      "bytes": 2279996
+    },
+    "n1/milestones/assessment.json": {
+      "git_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+      "sha256": "32444189775a50336afa91065e67ef6bc309426f744919a631c1f460edc4e2c8",
+      "bytes": 76283
+    },
+    "n1/milestones/test_graded_scoring.py": {
+      "git_blob": "3b69b591fd0d5590e4716b600367ba34aa63c71d",
+      "sha256": "fdfd777498c18faf28f765a7a2719243faba87f2a7f0d9e3c368a8d9a2e54f6a",
+      "bytes": 71271
+    }
+  },
+  "baseline_files": {
+    "n1/milestones/ledger.json": {
+      "git_blob": "421346296fd60d452b77f22ebc9496f0bfa91270",
+      "sha256": "564feacf7733fceeb45aad11c3a7b98fe2be62556ebaac5fa048e127232f78e5",
+      "bytes": 3159530
+    },
+    "n1/milestones/README.md": {
+      "git_blob": "2f2fcd92b2a58a73dc62495ba5b0bf48344fe9b8",
+      "sha256": "93da7b8ec2d9ea1cb5ed77928fc866108e3f2f6b001b3b90dc3ce3dc92ee67a8",
+      "bytes": 67640
+    },
+    "n1/milestones/catalog.md": {
+      "git_blob": "cb8e9c046cd2bba2205607437c8569a2fb710494",
+      "sha256": "b846e33f4689e552bdce11b6d8ba527ba1d5363022ced9e512ea704aaedd5736",
+      "bytes": 2279151
+    },
+    "n1/milestones/assessment.json": {
+      "git_blob": "f8363771ec81c10ce8399a35287dd6eebcc9aa0e",
+      "sha256": "be8fced8fb0375c1b0ecc8aeec29f3e6bdc0f943e0eb58628c2ee55627dcaef3",
+      "bytes": 76285
+    },
+    "n1/milestones/test_graded_scoring.py": {
+      "git_blob": "47c5e9e45d8b22496388db69706946ef6a757276",
+      "sha256": "71f384e9d9fa214748b2bb2e36beeef6b316eb5f066dea3dee33251073c14029",
+      "bytes": 70172
+    }
+  },
+  "protected_files": {
+    "n1/milestones/manage.py": {
+      "git_blob": "6a712c7f9fff93ef92ff57ec758faed7e97716ec",
+      "sha256": "bb0b63bc9ffd89a73f9adf3385e3e389a9c263d78a5abfacfcda18b70f6957af",
+      "bytes": 109492
+    },
+    "n1/milestones/workflow.md": {
+      "git_blob": "5a1f912fd96800db1d5d61526882c886de4fd1f0",
+      "sha256": "e9316d22a9a3dd1dc585079301219d1ca07b42d57abdc953c35152610e9acd60",
+      "bytes": 20498
+    },
+    "n1/milestones/obstructions.md": {
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "bytes": 43674
+    },
+    "n1/milestones/history/map_1_5_0/ledger.json": {
+      "git_blob": "054ebaff99a26dfeb422657887209afeaa043915",
+      "sha256": "3f0e718b6c4952872e644d3fedf5c32d33482ec7ce6a31dec45548d2ddaecad4",
+      "bytes": 1794937
+    },
+    "n1/milestones/history/map_1_6_0/ledger.json": {
+      "git_blob": "218e7780453dd525c106a1fb6db2398674290517",
+      "sha256": "25df95461ca12b990defdffb729ed20bb2b0d3f5439be3cf27ca6b18581eea21",
+      "bytes": 2211670
+    }
+  },
+  "source_files": {
+    "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md": {
+      "git_blob": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84",
+      "bytes": 13684
+    },
+    "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md": {
+      "git_blob": "289bc16716822f7ad63cf533c58157d1691c5eb9",
+      "sha256": "2ab013e9edd2a9a3785f7385fc15f3e9a7c5b062adc15dc55a65a071f63d2295",
+      "bytes": 17834
+    }
+  },
+  "counts": {
+    "milestones": 75,
+    "node_definitions": 90,
+    "route_records": 360,
+    "atomic_gates": 86,
+    "evidence_records": 1288,
+    "assessment_updates": 55,
+    "graded_status_reassessments": 72,
+    "regression_test_cases": 14,
+    "added_test_assertions": 8,
+    "added_test_bindings": 3
+  },
+  "canonical_scores": {
+    "wilson_majorana": {
+      "numerator": 701,
+      "denominator": 10
+    },
+    "adjoint_overlap": {
+      "numerator": 352,
+      "denominator": 5
+    }
+  },
+  "canonical_score_delta_from_pr513": {
+    "wilson_majorana": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "adjoint_overlap": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "main_only_scores": {
+    "wilson_majorana": {
+      "numerator": 143,
+      "denominator": 5
+    },
+    "adjoint_overlap": {
+      "numerator": 539,
+      "denominator": 10
+    }
+  },
+  "main_only_wilson_delta_from_pr513": {
+    "numerator": -1,
+    "denominator": 50
+  },
+  "existing_pr513_award_preserved": {
+    "route": "wilson_majorana",
+    "atom": "B08.3.3",
+    "status": "partial",
+    "grade": {
+      "numerator": 1,
+      "denominator": 2
+    },
+    "award": {
+      "numerator": 1,
+      "denominator": 50
+    }
+  },
+  "direct_family_dependency": {
+    "id": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+    "blob_sha": "a220d46f9b2b9331fda57c727d194036b121e7f4",
+    "availability": "open_pull_request",
+    "pull_request": 239,
+    "source_record_unchanged": true
+  },
+  "local_validation": {
+    "canonical_check": {
+      "command": "python -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "passed": true,
+      "result": {
+        "valid": true,
+        "milestones": 75,
+        "total_points": 100,
+        "route_scores": {
+          "native_original": 39.8,
+          "native_corners": 37.8,
+          "wilson_majorana": 70.1,
+          "adjoint_overlap": 70.4
+        },
+        "main_only_route_scores": {
+          "native_original": 34.8,
+          "native_corners": 32.8,
+          "wilson_majorana": 28.6,
+          "adjoint_overlap": 53.9
+        },
+        "headline": 70.4,
+        "cross_route_coverage": 70.4,
+        "atomic_gates": 86,
+        "assessment_state": "reviewed"
+      }
+    },
+    "affected_regression": {
+      "command": "python -I -B n1/milestones/test_graded_scoring.py GradedScoring.test_14_later_default_partial_reassessment_is_limited_to_signed_scope",
+      "exit_code": 0,
+      "tests_run": 1,
+      "elapsed_seconds_reported": "6.121",
+      "passed": true
+    },
+    "independent_preservation_audit": {
+      "assertions_passed": 44,
+      "checks": [
+        {
+          "check": "baseline_ledger_pin",
+          "passed": true,
+          "detail": "Exact merged PR513 ledger."
+        },
+        {
+          "check": "candidate_ledger_pin",
+          "passed": true,
+          "detail": "Exact proposed availability correction ledger."
+        },
+        {
+          "check": "one_direct_dependency_appended",
+          "passed": true,
+          "detail": "Both PR512 proof/review closure entries retained in their original order; the existing manifest is the sole appended dependency."
+        },
+        {
+          "check": "closure_note_append_only",
+          "passed": true,
+          "detail": "Original claim and missing retained sign are retained verbatim."
+        },
+        {
+          "check": "availability_basis_append_only",
+          "passed": true,
+          "detail": "Original route scope is retained verbatim before the new availability explanation."
+        },
+        {
+          "check": "no_other_ledger_changes",
+          "passed": true,
+          "detail": "Undoing only the three allowed changes restores the entire PR513 ledger object."
+        },
+        {
+          "check": "all_1288_source_records_preserved",
+          "passed": true,
+          "detail": "No source added, relabeled, removed, reordered, or otherwise changed."
+        },
+        {
+          "check": "common_manifest_exact_pin_and_availability",
+          "passed": true,
+          "detail": "The direct source remains the historical PR239 input."
+        },
+        {
+          "check": "all_node_definitions_preserved",
+          "passed": true,
+          "detail": "All 90 node definitions, criteria, weights and credit conjunctions remain unchanged."
+        },
+        {
+          "check": "all_other_route_records_preserved",
+          "passed": true,
+          "detail": "All 359 other route records are identical."
+        },
+        {
+          "check": "target_nonavailability_fields_preserved",
+          "passed": true,
+          "detail": "Status, default grade, review pin, hypotheses, remaining condition and next action are unchanged."
+        },
+        {
+          "check": "status_and_explicit_grade_fields_preserved",
+          "passed": true,
+          "detail": "All 360 status/grade records are identical."
+        },
+        {
+          "check": "zero_explicit_grades",
+          "passed": true,
+          "detail": "No explicit or nondefault grade is introduced."
+        },
+        {
+          "check": "preserved_assessment_updates",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_scoring",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_scoring_revision",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_scoring_revision_history",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_main_evidence_commits",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_evidence_branches",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_unscored_guardrails",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_assessed_main",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_assessed_main_tree",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_assessment_date",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_assessment_timezone",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "preserved_review_scope",
+          "passed": true,
+          "detail": "Field unchanged from the exact PR513 baseline."
+        },
+        {
+          "check": "canonical_scores_unchanged",
+          "passed": true,
+          "detail": "All four canonical route totals are identical to PR513."
+        },
+        {
+          "check": "exact_canonical_scores",
+          "passed": true,
+          "detail": "Canonical Wilson 701/10 and overlap 352/5."
+        },
+        {
+          "check": "exact_main_only_correction",
+          "passed": true,
+          "detail": "Wilson main-only 1431/50 becomes 143/5; difference -1/50."
+        },
+        {
+          "check": "all_other_main_only_scores_unchanged",
+          "passed": true,
+          "detail": "Native original 174/5, native corners 164/5, overlap 539/10 unchanged."
+        },
+        {
+          "check": "grade_counts_and_completed_weights_unchanged",
+          "passed": true,
+          "detail": "No graded or completion credit is added or removed."
+        },
+        {
+          "check": "reassessment_history_retained",
+          "passed": true,
+          "detail": "All 71 other reassessment entries remain identical; no new reassessment is added."
+        },
+        {
+          "check": "target_reassessment_only_availability_changed",
+          "passed": true,
+          "detail": "Existing open-to-partial record, weight1/25 and grade1/2 remain; only main_only true becomes false."
+        },
+        {
+          "check": "no_other_generated_assessment_changes",
+          "passed": true,
+          "detail": "Only Wilson main-only scalar/rational totals and the existing target reassessment availability change."
+        },
+        {
+          "check": "all_prior_test14_statements_retained",
+          "passed": true,
+          "detail": "Every preexisting top-level test14 statement survives in order, including the complete immutable historical ledger reconstruction and its assertions."
+        },
+        {
+          "check": "regression_additions_are_eight_assertions_and_three_assignments",
+          "passed": true,
+          "detail": "The amendment adds eight explicit assertions and three local bindings only."
+        },
+        {
+          "check": "all_other_test_source_preserved",
+          "passed": true,
+          "detail": "All other test functions, helpers, imports and module structure are identical."
+        },
+        {
+          "check": "all_14_test_cases_retained",
+          "passed": true,
+          "detail": "No test has been removed or skipped."
+        },
+        {
+          "check": "unchanged_file:n1/milestones/manage.py",
+          "passed": true,
+          "detail": "Byte-identical to the independently saved immutable preaward input; PR513 did not change this file."
+        },
+        {
+          "check": "unchanged_file:n1/milestones/workflow.md",
+          "passed": true,
+          "detail": "Byte-identical to the independently saved immutable preaward input; PR513 did not change this file."
+        },
+        {
+          "check": "unchanged_file:n1/milestones/obstructions.md",
+          "passed": true,
+          "detail": "Byte-identical to the independently saved immutable preaward input; PR513 did not change this file."
+        },
+        {
+          "check": "unchanged_file:n1/milestones/history/map_1_5_0/ledger.json",
+          "passed": true,
+          "detail": "Byte-identical to the independently saved immutable preaward input; PR513 did not change this file."
+        },
+        {
+          "check": "unchanged_file:n1/milestones/history/map_1_6_0/ledger.json",
+          "passed": true,
+          "detail": "Byte-identical to the independently saved immutable preaward input; PR513 did not change this file."
+        },
+        {
+          "check": "source_pin:n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+          "passed": true,
+          "detail": "Published PR512 proof/review byte identity and ledger reference are retained."
+        },
+        {
+          "check": "source_pin:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
+          "passed": true,
+          "detail": "Published PR512 proof/review byte identity and ledger reference are retained."
+        }
+      ]
+    }
+  },
+  "hosted_full_ci": {
+    "status": "pending",
+    "required_before_merge": true,
+    "claimed_completed": false
+  },
+  "scope_exclusions": [
+    "Subsequent coordination refresh and publication bytes are not covered by this receipt.",
+    "No new mathematical theorem, nondefault grade, full-gate completion or duplicate canonical award is claimed.",
+    "The unpublished superseded local scoring candidate is not the reviewed baseline or candidate."
+  ]
+}

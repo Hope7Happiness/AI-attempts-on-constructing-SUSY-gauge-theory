@@ -12,7 +12,7 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 |---|---:|---:|---:|---:|
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
-| Wilson–Majorana | 40.48 | 29.62 | 70.1 | 28.62 |
+| Wilson–Majorana | 40.48 | 29.62 | 70.1 | 28.6 |
 | Adjoint overlap | 40.8 | 29.6 | 70.4 | 53.9 |
 
 | Route | grade 1 | grade 3/4 | grade 1/2 | grade 1/4 | grade 0 |
@@ -61,7 +61,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 28.62 | 53.9 |
+| Assessed main only | 34.8 | 32.8 | 28.6 | 53.9 |
 | Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 70.1 | 70.4 |
 
 The cross-route inventory covers **70.4/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.

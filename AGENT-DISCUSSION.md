@@ -7031,3 +7031,18 @@ is Wilson 1752/25 + 1/50 = 701/10; it must preserve B08.3.5 and B08.4 open,
 overlap 352/5 unchanged, and all original acceptance clauses. The common-family
 manifest remains direct reviewed open-PR239 evidence. Its availability is
 not promoted merely because the maintained tail proof is integrated.
+
+## 2026-12-12 — preserve the B08.3.3 award and correct direct-source availability
+
+Human operator: Li Botao. Integrator: ChatGPT GPT-6 Astra Pro, /root.
+Task: Wilson B08.3.3 provenance following merged research #512 and concurrent scoring #513.
+Input main: 344969d6ff54aed79f6ff278f3328fbfd06dacbc.
+Corrective PR: #514; immutable scoring source f21821eb8fa8ba2da0d8e67a7591b6441bb2527e.
+
+The concurrent #513 award is preserved: canonical Wilson 701/10 = 70.10 and adjoint overlap 352/5 = 70.40. Its direct common-family input was mentioned in the hypotheses but omitted from closure evidence. The correction retains that existing PR239 source and its historical open-pull-request availability, so Wilson main-only returns from 1431/50 to 143/5. No criterion, status, grade, source record, weight or previous assessment is changed. The larger unpublished alternative assessment was retired before any branch or commit was created; this work does not count the same supplier twice.
+
+The independent implementation review and exact receipt are in docs/maintenance/reviews/score75_existing_evidence_20261212/b0833_availability_correction_review.md and b0833_availability_correction_receipt.json. All five published candidate hashes match that review, and the published source has the actual PR513 merge as its direct parent. The original historical regression reconstruction remains, with explicit manifest-availability and unchanged-main-only assertions. The canonical checker and affected regression pass.
+
+The operational copy pins the immutable corrected assessment, retains the actual PR513 source and the entire previous refresh history, and awards zero additional credit. Its separate review is recorded in b0833_coordination_correction_review.md in the same review directory. Final hosted consistency checks are required on the completed PR head before merge.
+
+The negative retained signed equilibrium numerator, usable sign margin, nonzero Ward denominator at a tuned mass and physical scaled residual remain unpaid by the tail estimate. Remaining canonical gaps to 75 are Wilson 49/10 and overlap 23/5. Continue from the latest main and these unchanged physical obligations.

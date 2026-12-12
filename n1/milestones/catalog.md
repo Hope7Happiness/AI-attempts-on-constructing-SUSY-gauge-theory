@@ -2966,7 +2966,7 @@ Next action: Prove this full actual physical supplier on the common declared fam
 - Apply every displayed child clause to the original full Wilson Ward condition and complete normalized source functional; retain the spatially periodic and temporally antiperiodic Majorana law, all clover leaves and both independent histories for products of integrated amplitudes.
 - A separately reviewed proof of every unchanged original B08.3 acceptance, scope and route-specific clause discharges this child directly. This includes a complete controlled-residual construction without endpoint signs, exact roots, uniqueness, an electric/magnetic comparison or the particular source arguments described here. No new restriction is placed on a proved equivalent physical mass prescription.
 
-**Assessment:** The complementary large-action contribution to the complete original signed Ward numerator (and separately its Ward denominator), in units of the original signed partition squared, is bounded by 2^(-3N^4/2) uniformly on the declared physical family. The retained equilibrium sign is not established.
+**Assessment:** The complementary large-action contribution to the complete original signed Ward numerator (and separately its Ward denominator), in units of the original signed partition squared, is bounded by 2^(-3N^4/2) uniformly on the declared physical family. The retained equilibrium sign is not established. The direct common-family manifest remains open-PR239 evidence, so this partial supplier earns no main-only credit.
 
 Hypothesis checks:
 
@@ -2984,6 +2984,7 @@ Closure evidence:
 
 - [docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/55730963e6a2ea757c40539c7bab107a992be62b/docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md), sections Entire file (assessed main; scope review) — Distinct internal AI acceptance against the unchanged negative-side criterion
 - [n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/55730963e6a2ea757c40539c7bab107a992be62b/n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md), sections Entire file (assessed main; proof note) — Uniform signed absolute tail bound at every accepted cutoff, not the retained sign
+- [n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1/n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json), sections The common construction family and the shared lower/upper mass-search interval (open pull request #239; proof note) — Direct existing common-family input used by the maintained theorem and its scope review: fixed K0=1, all 3-divisible N>=36, t=N/3, beta=4 log N, and lower mass -1/2592. Its historical open-PR239 availability is preserved; the default partial supplier therefore earns no main-only credit.
 
 **Adjoint overlap part acceptance:**
 
