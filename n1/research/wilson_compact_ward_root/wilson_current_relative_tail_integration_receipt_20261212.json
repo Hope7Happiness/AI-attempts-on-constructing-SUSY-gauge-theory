@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "publication_base": "d4db7eb9c758fc6c814b2522f24332a9de3128c5",
+  "publication_base_tree": "adf4cd764c3398328b87beea53121baf72a716fd",
+  "scientific_input": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+  "bound_files": {
+    "wilson_current_relative_tail_20261212.md": "cd4a28c268556d22e5960c87575541139b518eab",
+    "check_wilson_current_relative_tail_20261212.py": "86405a647a9ed1381a04bd45d0834e55dbe68e14",
+    "wilson_current_relative_tail_20261212_sources.json": "79ab1430fc0e64eaa2aaf5098006361325a88956",
+    "wilson_current_relative_tail_20261212_checks.json": "d4e353c123564da7c6bc9765c94e97343a154fbe",
+    "wilson_current_relative_tail_review_20261212.md": "429ac74bd366e4cb0c62ebb0d8a8c28b2254ab48",
+    "wilson_current_relative_tail_review_receipt_20261212.json": "7ce3f3d95a3a762aacf5dbdf2e7c5462522c811d"
+  },
+  "root_analytic_read": "Complete new proof, original normalization equations 11,15,16,17 and its distinct review; checked full current, original signed partition, two independent histories, Haar lower bound, prefactor N^12 and threshold derivative. Separate reviewer report read in full.",
+  "root_replay": {
+    "command": "python3 -I -B check_wilson_current_relative_tail_20261212.py --input-root inputs",
+    "exit_code": 0,
+    "exact_arithmetic_checks": 22,
+    "exact_source_identity_checks": 6,
+    "total": 28
+  },
+  "source_availability": "Open-PR166 current theorem and review and open-PR239 common-family manifest remain direct dependencies with unchanged availability. No duplicate B08.3.6 credit.",
+  "scope": "Original complete Ward complements in squared actual c2 units. Every original cutoff has the displayed explicit bound; N^(-N^4/2) applies at logN>=2^52. No retained sign, determinant nonvanishing, root or physical residual proof.",
+  "canonical_scores": {
+    "wilson_majorana": "701/10",
+    "adjoint_overlap": "352/5"
+  },
+  "ledger_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+  "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+  "score_change": 0,
+  "formal_replay_or_physical_quadrature": false,
+  "hosted_workflow_result": "No hosted result asserted by this pre-publication receipt."
+}
