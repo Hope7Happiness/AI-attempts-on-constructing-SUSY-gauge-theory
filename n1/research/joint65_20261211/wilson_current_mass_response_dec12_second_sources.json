@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "task": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "route": "wilson_majorana",
+  "human_operator": "Li Botao",
+  "author_ai": "ChatGPT GPT-6 Astra Pro /root/wilson_supplier2",
+  "input_main": "b9c82d1090e4070ee938f74c128929838f6ef85e",
+  "inputs": [
+    {
+      "path": "wilson_two_sided_time_dec12_second.md",
+      "sha256": "780ad1c046f396bbb8060cf411b63b38867258125b4187ecaa1f69a0b56600e2"
+    },
+    {
+      "path": "../team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9"
+    },
+    {
+      "path": "../stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+    },
+    {
+      "path": "wilson_static_frames_dec12.md",
+      "git_blob": "50a8bd4ef4273842443377c63415e876332d9eaf"
+    }
+  ],
+  "scope": "Every fixed full bare-current additive-mass derivative, with exact connected normalization and all scalar/contact insertions; counting time L2 bound after V^(-r), not extensive susceptibility or physical current normalization."
+}

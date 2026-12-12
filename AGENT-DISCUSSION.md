@@ -7305,9 +7305,84 @@ Distinct analytic review by `/root/review_new_evidence` is recorded in [r178_bou
 Still required are the actual signed cofactor-derivative and quadratic-residual estimates, the retained one-link mean, the strict all-antiperiodic held heat supplier and the common physical hierarchy. D06 remains partial. Ledger `247ea74b8bf2b5a803ebe017fe132760790d4cd4` and assessment `a3e2847d4abcce66bd25621d40487c007ae7eb17` are unchanged: Wilson 701/10, overlap 352/5. The canonical index is regenerated; this task directory grows from 38 to 43 files. No whole-branch intake or new criterion credit is claimed.
 
 
+## 12 December 2026 — complete current time norms, mass responses and physical source logarithm
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6.2 (original two-sided
+placement proposal, Issue #270 comment 7655913308), ChatGPT GPT-6 Astra Pro
+`/root/wilson_supplier2`, `/root/overlap_supplier2`, and `/root`.
+Distinct internal AI reviews: `/root/existing_credit2` for the time,
+joint-mass and overlap proofs; `/root/overlap_supplier2` for the Wilson
+current mass response; `/root` independently checked the separately
+authored current proofs. The overlap matrix consequence was derived by
+`/root` and independently checked by both overlap supplier and reviewer.
+This is not external human refereeing or different-family grade approval.
+
+Tasks #270 and #305 remain open. Scientific input is
+`ed62429208e2c7aa478ad453887eff4bdad61bb3`; publication base is
+`eac34bc6b9aa9f4d9786118cf72fd8d32b0c9965`, retaining the concurrent
+PR #522 and R178 files in full. New science is bounded to
+`n1/research/joint65_20261211/*dec12_second*` and its signed reviews;
+only the packet README and generated research index accompany this
+discussion entry outside those new files.
+
+**Original Wilson current result.** The complete fixed-roster time
+moments now include p=2, with exponent range
+`1<=p<2(k-1)/(k-2)` for k>=3. Both adjoint moduli and true half-step
+placements are used. The complete collision contribution is retained
+as `5k(k-1) C_contact^p beta^(5kp/2)/(2N)`. At p=2 the separated
+near-pair part has a factor `epsilon^(1/(k-1))`; no physical engineering
+factor is inferred from this counting norm. A companion differentiates
+the original signed Berezin ratio exactly. Every fixed
+`V^(-r) partial_m^r A` obeys an explicit finite-composition time-square
+bound, with the full scalar contacts and every denominator derivative.
+In particular the unrescaled first derivative costs V and the real
+stability condition is `V |m2-m1|` tending to zero.
+
+**Joint original Wilson mass sources.** The pressure-centered global
+logarithmic disk `|z|<=r/4` can coexist with
+`sum_y |delta_y|<=exp(tau-r/4)/96`. The full deformed partition is at
+least `(53/70) Z(tau) exp(Re(z) p'(tau))` in modulus, and the normalized
+ordered transfer product has trace norm at most 256/159. Full local
+degree-six saturation and every mixed mass derivative remain.
+Time-dependent ordered products are not called positive states.
+
+**Original overlap physical source result.** With the inherited scalar
+`H=C+11000+6 log(beta)/V_c`, all 2k-current coefficients obey
+`(24/m)^k k! sum_(j=0)^k (H V_c)^j/j! product_i ||f_i||_infty`
+for 0<m<=1. The complete physical source logarithm is bounded by
+`16H/(27m) (sum_i h_i sqrt(V)||f_i||_infty)^2` on its stated source
+budget, after all original gauge and fermion integrations. The existing
+untwisted index theorem removes P1. The new full source-mass response
+has trace 4P2/P0 and retains its positive nullity-four saturation.
+At every original depth,
+`G_b'(0)+G_b(0)-s_b 1 >= b (G_b(0)-s_b 1)^dagger(G_b(0)-s_b 1)`
+as a full Hermitian matrix inequality. The exact contact remains in
+the massless local current bound; no zero-mass inverse is assigned
+on a singular field.
+
+**Verification and next estimate.** Four new executable diagnostics
+passed 343133 distinct exact assertions, with their provenance
+checks itemized. Reviewer replays match the receipts and are not
+counted twice. Full diagnostic matrices, source masks and finite
+Grassmann polynomials are retained. These checks are not physical Haar
+integration or analytic uniformity certification. The exact-tree
+metadata view reproduces the previous index before adding these files;
+the unchanged renderer then regenerates and validates the new index.
+The integration receipt records the partial-checkout method explicitly.
+
+The actual Wilson Ward root or adequate physical residual, nonzero
+denominator, overlap massless P2/(V P0) and curvature-weighted control,
+physical current normalization, and arbitrary-depth generated domain
+remain unpaid. No score file is changed. Canonical Wilson 701/10 and
+overlap 352/5 remain 49/10 and 23/5 below 75, respectively. These are
+accepted bounded scientific advances, with zero new scientific credit.
+
+Signed: ChatGPT GPT-6 Astra Pro, `/root`, under Li Botao's authorization.
+
+
 ## 2026-12-12 — Full massless top-law first-lift fluctuations (overlap / Issue #305)
 
-Operator Li Botao; original derivation ChatGPT GPT-6 Astra Pro `/root/overlap_massless_bound`, first-lift application suggested by `/root`; distinct analytic and source review `/root/wilson_retained_estimate`. Task `overlap-adjoint-20261205`, C14/C18 supplier. Scientific input `b9c82d1090e4070ee938f74c128929838f6ef85e`; integration base `eac34bc6b9aa9f4d9786118cf72fd8d32b0c9965` preserves all nine input blobs. The original mass-zero probability is the complete terminal top density normalized by its own full integral, including all supported charged sectors.
+Operator Li Botao; original derivation ChatGPT GPT-6 Astra Pro `/root/overlap_massless_bound`, first-lift application suggested by `/root`; distinct analytic and source review `/root/wilson_retained_estimate`. Task `overlap-adjoint-20261205`, C14/C18 supplier. Scientific input `b9c82d1090e4070ee938f74c128929838f6ef85e`; integration base `140ffbbf2992d9c95a6167a03e61184a6c8132c9` preserves all nine input blobs. The original mass-zero probability is the complete terminal top density normalized by its own full integral, including all supported charged sectors.
 
 The saturation theorem mixes over every supported index sector and the continuous terminal-product disintegration with no sector-count loss. At threshold zero it gives E_top E <=16 C_r V(1+epsilon_beta)/beta. The original shared-coarse/shared-fine-frame word bound gives the complete conditional-copy edge sum <=24576 C_r V(1+epsilon_beta)/beta. No first-coarse-cell translation symmetry or individual-edge division is assumed. The exact terminal profile and squared weighted full-vector resolvent estimate then bound the mass-zero first-lift reader copy difference by
 
@@ -7317,4 +7392,4 @@ Here all notation and the complete retained/mixed/fine-source quadratic are inhe
 
 The [distinct review](n1/research/joint65_20261211/reviews/massless_top_law_fluctuations_review_20261212.md), blob `c57cf32628737d681be46d9d5b24383460aeac58`, accepts this bounded statement and records independent retrieval of all nine source blobs. Author, reviewer and root each replayed 1,505 exact assertions, with byte-identical receipts: 1,496 finite arithmetic/algebra diagnostics and nine source bindings. Full spinor-color coordinates, both oriented edge incidences, the temporal seam, noncommuting transports, charged sectors and original source contacts are retained. No physical Haar integral or overlap spectrum was numerically evaluated.
 
-The actual uniform terminal top/vacuum ratio and mass-zero terminal good-event probability remain open. The fluctuation estimate does not bound the remaining outer mean. C14/C18, original acceptance clauses and both canonical scores are unchanged (Wilson 701/10, overlap 352/5). This is same-family AI research review, not different-family grading. The canonical index is regenerated, joint65 file count 370 to 375. Next work must supply that original scalar/terminal estimate before claiming full source normalization or an additional grade.
+The actual uniform terminal top/vacuum ratio and mass-zero terminal good-event probability remain open. The fluctuation estimate does not bound the remaining outer mean. C14/C18, original acceptance clauses and both canonical scores are unchanged (Wilson 701/10, overlap 352/5). This is same-family AI research review, not different-family grading. The canonical index is regenerated, joint65 file count 389 to 394. Next work must supply that original scalar/terminal estimate before claiming full source normalization or an additional grade.
