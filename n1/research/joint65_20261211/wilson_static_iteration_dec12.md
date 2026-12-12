@@ -53,7 +53,7 @@ $$
 Indeed take the integer part of
 $\log\log\beta/(2\log C)$ for large $\beta$, so $C^{k+1}$
 is bounded by $C\sqrt{\log\beta}$. On the remaining bounded
-interval use $k=0$. Equivalently, for each $\epsilon>0$ both
+interval use $k=0$. Consequently, for each $\epsilon>0$ both
 ratios are at most $C_\epsilon\beta^\epsilon$ there. The
 [Clifford comparison (5)](wilson_clifford_static_dec12.md)
 is stronger in the lower direction without spectators on
