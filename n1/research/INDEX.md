@@ -35,7 +35,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_20261211`](joint60_20261211) | 48 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
-| [`n1/research/joint65_20261211`](joint65_20261211) | 234 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/joint65_20261211`](joint65_20261211) | 249 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 139 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |

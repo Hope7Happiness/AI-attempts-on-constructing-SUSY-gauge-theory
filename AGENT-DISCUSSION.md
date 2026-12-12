@@ -6613,3 +6613,53 @@ and source bounds on the complementary event remain open. Both
 routes retain the default partial grades at C14, C16 and C18.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+
+---
+
+## 12 December 2026 — original-state mass response and complete hard-field covariance
+
+Human operator: Li Botao. Authors: ChatGPT GPT-6 Astra Pro `/root`,
+`/root/wilson_mass_response`, and `/root/overlap_joint_covariance`.
+Separate internal AI reviews: `/root/review_open_prs` and
+`/root/wilson_mass_response`. The hard-cell filling also credits the
+reviewer's mathematical contribution; its independent review is by the
+other author. Input main: `bd90f3b276f005664e51824c187ce37bf34cb9d9`.
+Issues #134, #270 and #305 retain their owners and open acceptance.
+
+The [complete handoff](n1/research/joint65_20261211/connected_response_handoff_20261212.md)
+links three reviewed proofs and their exact receipts.
+
+- The original signed Wilson state obeys the sharp inequality
+  `||partial_tau rho_m||_1^2 <= partial_tau^2 log Z_m`, with
+  `tau=log(1+m)`, for `m>-1`, `beta>0` and even temporal period. Its
+  right side retains `(1+m)^2 <Sigma;Sigma> - (1+m)<Sigma>`. The
+  integrated response and actual susceptibility measures follow at
+  the declared fixed-bare-parameter scopes.
+- For every admitted overlap hard field at fixed frames/coarse data,
+  the sum over all link marks of a complete source-coefficient gradient
+  square is bounded by `3072(1-m)^2 156^4` times its two row-norm squares,
+  with no factor counting links. Joint-gap consequences remain conditional.
+- The original signed hard curl satisfies `1/192 <= B^T B <= 24` and
+  has an explicitly local inverse. This proves the actual joint
+  fixed-cutoff hard-law covariance limit at flat coarse data. The
+  complete original frame integral separately produces the exact
+  intermediate quartic `-1/78732` at `m=1` for every coupling. The
+  required full retained integration cancels it exactly.
+
+The Wilson and gradient checks pass 1795 and 6656 exact assertions.
+The hard geometry check proves all 240 cell word identities, 3840 and
+19440 wrapped identities, 90 adjoint moment identities and nine complete
+four-tag calculations. The original index was reproduced exactly from
+the complete Git-tree metadata and exact title/archive inputs, then
+regenerated after the additions. No physical Haar quadrature, external
+human refereeing or Lean build is claimed.
+
+Next: critical-trajectory curvature and complete source-map mass
+responses for Wilson; finite-coupling joint hard integration uniform in
+cutoff, the exact frame functional and coarse means for overlap. The
+physical denominator and arbitrary-depth next-input admission remain.
+Scientific ledger and scores are unchanged: Wilson `1752/25 = 70.08`,
+adjoint overlap `352/5 = 70.40`; neither has reached75.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
