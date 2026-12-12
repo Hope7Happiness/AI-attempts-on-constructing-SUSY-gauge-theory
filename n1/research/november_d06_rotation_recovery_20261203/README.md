@@ -22,3 +22,5 @@ A fresh independent replay of the exact Python/SymPy verifier passed the nonsing
 - `fixed_clock_ward.md` and its checker: #303's original signed two-projection Ward zero at fixed physical time a·t=1, on the stipulated ultraweak family. The scaled simple root and mixing constants are independently verified within the stated rescaled interval. Frozen antecedents remain linked; this free-limit benchmark is not B08's interacting t=N/3 tuning family.
 
 - `two_slot_extension.md`, `multi_slot_extension.md`, their two checkers and `ContactRestoration.lean`: one coherent fixed-roster collision extension on #303's calibrated free sequence. Frozen separated-kernel inputs retained. The pair and full-diagonal subtractions do not settle compatibility across rosters, cluster factorization or interacting Ward contact identities.
+
+- `spectator_contact.md` and its separate review/checkers: #303's strict-subpole four-normal intrinsic contact extended to one bounded pair-weighted gauge spectator, with an explicit nonconstant example and nonzero limit. Fixed period/original signed law; no claim about a general third derivative, full spectator rotations, or the complete Hessian.
