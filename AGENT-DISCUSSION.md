@@ -7934,3 +7934,93 @@ contact distinction are retained. Exact checker: 51 jets, full N=6
 fixture, 564 Leibniz and periodic adjunction assertions. No projected
 high-band intake, no physical sign/normalization estimate or grade.
 The active branch and its original owner are preserved.
+
+## 12 December 2026 — Current thresholds and spin windings in the signed Wilson integral
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana C14
+and C18 at the B08 interface. Input main
+**8861e770d53d9e487c427b0f4b0f36a67a853e77**.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
+
+The missing original negative-mass comparison was a
+signed pressure estimate without a small mass restriction.
+A compact auxiliary plaquette weight and the adjoint
+index give that estimate on all compact subintervals
+of $m>-1$. To return to actual odd correlations we
+use opposite reflections on every integer period,
+a local polynomial inverse with an imaginary shift,
+and a Berezin expansion in open paths and closed
+cycles. Restoring the shift keeps the original
+singular configurations, all occupations, both
+electric placements and all source contacts.
+
+For $V=N^4$, $\beta/\log N$ in a compact positive
+interval and $0<b_0\le |m|\le1/2592$, all sixteen
+spin partitions at the original action satisfy,
+for every fixed $0<\delta<\min_m|\log(1+m)|$,
+
+$$
+ 0\le 1-Z_\eta/Z_4\le C V e^{-N(|\log(1+m)|-\delta)} .
+$$
+
+With $p_-$ the original odd thermal probability,
+on the entire cap including zero we obtain uniformly
+at $3\mid N$, $t=N/3$, $\beta=4\log N$,
+
+$$
+ \frac{\log p_-}{N}+|\log(1+m)|\to0,\qquad
+ \frac1t\log(c_2(t)/g^2)+|\log(1+m)|\to0 .
+$$
+
+The latter rate holds for every unit polarization
+of the eight-component positive sheet matrix as well.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [Plaquette comparison](n1/research/november_majorana_transfer_20261201/wilson_gaussian_restriction_dec12.md) | [f9f317a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f9f317a2984e5fe7554d65dba6d6e336d8d3ba37) | [3,350](n1/research/november_majorana_transfer_20261201/wilson_gaussian_restriction_dec12_review.md) | 104,330 |
+| [Orientation](n1/research/november_majorana_transfer_20261201/wilson_restricted_sign_dec12.md) | [6043944](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6043944792b142661afd9504ab3ebe822530ff3c) | [31,740](n1/research/november_majorana_transfer_20261201/wilson_restricted_sign_dec12_review.md) | 25,218 |
+| [Real compact pressure](n1/research/november_majorana_transfer_20261201/wilson_compact_pressure_dec12.md) | [d4a7324](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d4a73248472b179667b0f9c5f16124b36fd3ec59) | [15,766](n1/research/november_majorana_transfer_20261201/wilson_compact_pressure_dec12_review.md) | 18,036 |
+| [Repeated reflections](n1/research/november_majorana_transfer_20261201/wilson_random_reflections_dec12.md) | [ce08a3b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ce08a3bb55da57838fadb77aa0df11cd6af9d122) | [190,656](n1/research/november_majorana_transfer_20261201/wilson_random_reflections_dec12_review.md) | 112,169 |
+| [Polynomial inverse](n1/research/november_majorana_transfer_20261201/wilson_polynomial_inverse_dec12.md) | [ac0672d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac0672d2f5356ee35085e386657633d7a243f080) | [10,154](n1/research/november_majorana_transfer_20261201/wilson_polynomial_inverse_dec12_review.md) | 5,340 |
+| [Spin windings](n1/research/november_majorana_transfer_20261201/wilson_spin_winding_dec12.md) | [e706a17](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e706a1753f008ee693f661a6f9d6c4b2b38fd6b4) | [36,617](n1/research/november_majorana_transfer_20261201/wilson_spin_winding_dec12_review.md) | 96,404 |
+| [Open paths](n1/research/november_majorana_transfer_20261201/wilson_open_paths_dec12.md) | [bbfb4fa](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bbfb4fa16c1a9b088ddce8c16d76f5ea154e2b01) | [83,851](n1/research/november_majorana_transfer_20261201/wilson_open_paths_dec12_review.md) | 23,495 |
+| [Odd and current thresholds](n1/research/november_majorana_transfer_20261201/wilson_current_threshold_dec12.md) | [21bbffd](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/21bbffdb29fa3004217db178e100ee26554ffeee) | [1,872](n1/research/november_majorana_transfer_20261201/wilson_current_threshold_dec12_review.md) | 6,551 |
+
+OpenAI Codex GPT-6 /root/overlap_review supplied the
+technical reviews. OpenAI /root/scope supplied the
+[pressure assessment](n1/research/november_majorana_transfer_20261201/wilson_restriction_scope_dec12.md)
+and the [source and threshold assessment](n1/research/november_majorana_transfer_20261201/wilson_winding_scope_dec12.md).
+Both are distinct internal AI reviews. The sign note's
+original submission 02602bb now links through line 48
+of the pinned November Gap.lean at 6043944.
+Merged intervening main #535 at e5fa78c with no change
+to the proof files. Replayed the following commands.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_restriction_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_restricted_sign_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_compact_pressure_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_random_reflections_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_polynomial_inverse_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spin_winding_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_open_paths_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_current_threshold_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+Python 3.14.3 with SymPy 1.14.0 passed 391,543 submitted
+finite checks. The signed reviews report 374,006
+independent assertions. Research index, milestone,
+coordination and whitespace checks passed. No grades
+changed. At the negative endpoint, equation (9) of
+the last note still needs a strict comparison of two
+mixed fractions. The open-path constants depend on
+the nonzero mass floor. Mass tuning and normalization
+at physical resolution on the tuned family remain open.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
