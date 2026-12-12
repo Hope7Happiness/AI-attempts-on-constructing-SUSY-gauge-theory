@@ -1,0 +1,81 @@
+{
+  "checker_sha256": "83b5feb74ccd6d6709e91c459c579cc892775a9ed82436b9f6430fb27938c20c",
+  "complete_matrix_assertions": 44299,
+  "energy_and_source_constant_assertions": 2798,
+  "exact_assertions": 47521,
+  "fixtures": [
+    {
+      "nonreal_parameters": [
+        1,
+        2,
+        3
+      ],
+      "p0": "1/100",
+      "p2": "7/50",
+      "response_trace": "14/25",
+      "source_masks": 2048,
+      "unit_skew_pairs": 0,
+      "zero_modes": 0
+    },
+    {
+      "nonreal_parameters": [
+        1,
+        2
+      ],
+      "p0": "1/10",
+      "p2": "1/2",
+      "response_trace": "2",
+      "source_masks": 2048,
+      "unit_skew_pairs": 2,
+      "zero_modes": 0
+    },
+    {
+      "nonreal_parameters": [
+        1,
+        2
+      ],
+      "p0": "0",
+      "p2": "1/10",
+      "response_trace": "2/5",
+      "source_masks": 2048,
+      "unit_skew_pairs": 0,
+      "zero_modes": 4
+    },
+    {
+      "nonreal_parameters": [
+        3
+      ],
+      "p0": "0",
+      "p2": "1/10",
+      "response_trace": "2/5",
+      "source_masks": 2048,
+      "unit_skew_pairs": 2,
+      "zero_modes": 4
+    },
+    {
+      "nonreal_parameters": [
+        3
+      ],
+      "p0": "0",
+      "p2": "0",
+      "response_trace": "0",
+      "source_masks": 2048,
+      "unit_skew_pairs": 0,
+      "zero_modes": 8
+    },
+    {
+      "nonreal_parameters": [],
+      "p0": "0",
+      "p2": "0",
+      "response_trace": "0",
+      "source_masks": 2048,
+      "unit_skew_pairs": 0,
+      "zero_modes": 12
+    }
+  ],
+  "gauge_dependent_coisometry_jensen_assertions": 424,
+  "input_main": "ed62429208e2c7aa478ad453887eff4bdad61bb3",
+  "proof_sha256": "735d09fa3caedfb9e79a33a42dcd8404c384b78c31d09933f346b359e91646a0",
+  "scope": "Exact rational-complex full complementary Pfaffians and all source masks; finite scalar diagnostics. No physical Haar quadrature, uniform analytic certification, or formal theorem prover.",
+  "status": "PASS"
+}

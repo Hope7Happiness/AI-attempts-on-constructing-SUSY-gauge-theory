@@ -266,3 +266,50 @@ The new packet changes no grade. Canonical Wilson–Majorana remains
 `701/10 = 70.10`; adjoint overlap remains `352/5 = 70.40`. Physical critical
 source normalization, the remaining coarse/frame mean fluctuations, and
 complete next-step admission still require proofs under the unchanged criteria.
+
+
+## Complete current hierarchy and local mass sources: second 12 December continuation
+
+The independently reviewed continuation uses scientific main
+`ed62429208e2c7aa478ad453887eff4bdad61bb3` and preserves the later
+PR #522 and R178 intake at publication main
+`eac34bc6b9aa9f4d9786118cf72fd8d32b0c9965`.
+
+- [Wilson complete time-square bounds](wilson_two_sided_time_dec12_second.md)
+  use both sides of every true transfer gap. Every fixed current roster
+  has a full normalized square time moment, including its original
+  contact remainder; the proved exponent range is
+  `1 <= p < 2(k-1)/(k-2)` for `k>=3`. Correlated time smearing and the
+  explicit close-pair bound are included.
+- [Wilson current mass derivatives](wilson_current_mass_response_dec12_second.md)
+  retain every scalar contact and normalization term. Each fixed
+  `V^(-r) partial_m^r A` has a uniform full time-square bound. The
+  real-mass stability condition is `V |m2-m1|` tending to zero, with
+  the bare coupling and full current fixed during differentiation.
+- [Joint Wilson mass domain](wilson_global_local_mass_sources_dec12_second.md)
+  combines the pressure-centered homogeneous disk with the complete
+  local additive-mass budget. Its exact partition and normalized
+  ordered-operator constants are `53/70` and `256/159`; all mixed mass
+  derivatives and saturated local coefficients remain.
+- [Overlap current hierarchy](overlap_current_hierarchy_dec12_second.md)
+  bounds the complete physical connected current-source polynomial
+  at positive mass after all gauge and fermion integration. Its
+  energy moments remove the deterministic coupling powers for
+  distributed source weights. The existing untwisted index theorem
+  gives `P1=0`; the new massless source response is positive with
+  trace `4 P2/P0`, including the nullity-four saturated derivative.
+  At every original depth it also controls
+  `b (G_b-s_b 1)^dagger (G_b-s_b 1)`.
+
+The four signed internal AI reviews and the
+[integration receipt](current_hierarchy_integration_receipt_20261212_second.json)
+bind the proof and checker bytes. The new distinct exact assertion total
+is **343133**, including the provenance checks itemized in the
+individual receipts. Replays and the original proposal's unattached
+reported program are not counted again. No physical Haar quadrature or
+Lean compilation was performed.
+
+The Wilson admissible Ward mass and determinant, overlap extensive
+massless susceptibility and curvature-weighted inverse moments, original
+physical current scaling, and complete next-input induction remain open.
+All canonical records are unchanged: Wilson **701/10**, overlap **352/5**.

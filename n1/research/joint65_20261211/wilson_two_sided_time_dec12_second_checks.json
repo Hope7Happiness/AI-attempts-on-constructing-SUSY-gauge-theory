@@ -1,0 +1,32 @@
+{
+  "assertions": {
+    "all_half_step_gap_conservation": 19278,
+    "complete_chain_majorant": 760,
+    "complete_chain_vertex_exponents": 98,
+    "complete_joint_profile_cauchy": 80,
+    "exact_edge_majorant": 16192,
+    "full_contact_curvature_and_spin_cost": 99,
+    "full_holder_budget": 19278,
+    "full_noncommuting_q4": 240,
+    "immutable_input_blob": 4,
+    "input_main_identity": 1,
+    "largest_gap": 294,
+    "mixed_low_high_exponent_budget": 77112,
+    "near_pair_has_nonlargest_short_gap": 1084,
+    "positive_chain_edge_weights": 4851,
+    "proposal_identity": 1,
+    "short_gap_right_budget": 30474,
+    "square_endpoint_integrability_margin": 98,
+    "strict_exponent_range": 98,
+    "two_sided_holder_exponent_domain": 74844
+  },
+  "author_reported_unreplayed_assertions": 1109775,
+  "checker": "check_wilson_two_sided_time_dec12_second.py",
+  "checker_sha256": "d55c77213f6e7118ee48841eabf3c0f2fcb6485841d73c1a3faf00410ee2ebf0",
+  "proof_sha256": "780ad1c046f396bbb8060cf411b63b38867258125b4187ecaa1f69a0b56600e2",
+  "proposal_body_sha256": "8d25d233196adabb86ecec35fe5dee85f83aca937ec1046d726f2ca256ab97dd",
+  "scope": "Exact finite algebra and input provenance. No physical Haar integration, analytic input proof or Lean replay.",
+  "source_manifest_sha256": "cce5da28eb3949a68464bd6ab9ed0bbdf2415c5b07e69af3f241fda45f3d21a6",
+  "status": "passed",
+  "total_assertions": 244886
+}
