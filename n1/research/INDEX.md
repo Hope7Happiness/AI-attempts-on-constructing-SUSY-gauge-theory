@@ -104,7 +104,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/stage45_wilson_mass_transversality_20261128`](stage45_wilson_mass_transversality_20261128) | 2 | The unconditioned projected mass has a nonzero gauge-kernel-parameter response | #191 |
 | [`n1/research/stage45_wilson_probe_noise_20261128`](stage45_wilson_probe_noise_20261128) | 4 | Order-\(g^2\) calibration of the unconditioned scalar mass projection | #190 |
 | [`n1/research/stage45_wilson_signed_magnetic_20261128`](stage45_wilson_signed_magnetic_20261128) | 10 | Local capping of high electric representations in the signed physical state | #202 |
-| [`n1/research/stage45_wilson_weak_pin_radius_20261128`](stage45_wilson_weak_pin_radius_20261128) | 8 | Wilson–Majorana: invariant one-step unit-pin source radius | #205 |
+| [`n1/research/stage45_wilson_weak_pin_radius_20261128`](stage45_wilson_weak_pin_radius_20261128) | 9 | Wilson–Majorana: invariant one-step unit-pin source radius | #205 |
 | [`n1/research/team_20261124/b08`](team_20261124/b08) | 6 | B08, Wilson–Majorana: a Ward-functional condition for zero soft gluino mass | #75 |
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
 | [`n1/research/team_20261124/e07`](team_20261124/e07) | 9 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
