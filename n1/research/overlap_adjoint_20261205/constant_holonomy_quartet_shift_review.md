@@ -1,0 +1,25 @@
+# Independent review of the finite-spacing holonomy shift
+
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao, operator. OpenAI Codex __phase_review__, independent review and two-by-two polar reduction. Input main __711338ace6871c9688902a2d48390da301a02b10__. I checked [the primary derivation](constant_holonomy_quartet_shift.md), Git blob __b6a9223784261f92f79ff5706b0847a15d6b7e16__, SHA-256 __e7b49dfbf2d6eb603f3db7f2d87436a03cc4685a099c34ef018992f549f78406__.
+
+**Actual finite block.** The equal spatial coefficients imply $\sin(eaJ_j)=\sin(ea)J_j$ and $\cos(eaJ_j)=1+(\cos(ea)-1)J_j^2$ for spin-one color. The sum of the two spatial cosine terms is diagonal since $J_1^2+J_2^2=2-J_3^2$. The two spin-color states of (2) and both chiralities therefore reduce the Wilson matrix and its adjoint. Rephasing the left two coordinates by $\operatorname{diag}(i,1)$ and the right two by $\operatorname{diag}(1,i)$ sends a lower block with entries $(i d,\alpha;\alpha,i f)$ to $(d,\alpha;\alpha,-f)$, real symmetric. The upper hopping block transforms to its negative transpose. On each chirality the real scalar block is the displayed $\operatorname{Re}Z$, since the total Wilson constant is $-1$ and the time Wilson term contributes $1-\cos[e(\pi+tJ_3)]$.
+
+I obtained the complex symmetric two-by-two representation $Z$ from these real blocks. Its polar unitary has the same eigenvalue $-1$ test as the original four-dimensional realification. For singular values $d_1,d_2>0$, the numerator $Z+|\det Z|Z^{-*}$ replaces each $d_i$ by $d_i+d_1d_2/d_i=d_1+d_2$. Division by the stated $s$ gives the polar unitary. For $\phi=\arg\det Z$ taken continuously near zero, direct multiplication of $\det(1+\operatorname{polar} Z)$ by $se^{-i\phi/2}/2$ gives
+$$
+ s\cos(\phi/2)+\operatorname{Re}(e^{-i\phi/2}\operatorname{tr}Z).
+$$
+Near $e=0$ one has $Z=-1+O(e)$ and $\det Z=1+O(e)$. Division by the nonvanishing cosine proves the real equation (2a), including the sign of its last term.
+
+**Expansion and choice of massless root.** With the primary's ordered coefficients $K,L,M$ I obtain the second and third terms of $A^\dagger A-1$ as $-(2L+K^2)$ and $LK-KL$. Expanding the analytic inverse square root at the identity and then the Cayley transform gives the anticommutator term and $K^3/4$ in (3). The reversal $A(-e)=A(e)^\dagger$ implies $U(-e)=U(e)^\dagger$ for its polar factor. For a unitary away from $+1$ the Cayley numerator divided by its denominator changes sign under adjoint. Thus division by $e$ leaves an analytic even function. The first neglected power after $e^2$ is bounded by $C e^4$.
+
+The matrix element against the null columns eliminates the terms with $K$ at an exterior end. Since $\sqrt2 a^3=\pi^3c^3/2$ and $\pi-t_*=-\pi c^2$, direct contraction gives $u^\dagger M_{-+}v=-i\pi^3(-c^6+c^4-c^2)/6$ and $u^\dagger(\partial_t K)_{-+}v=-i$. Both use the same unnormalized columns, so their common normalizing factors cancel in the root derivative. In the changed real frames the determinant is real, has a simple derivative in $t$ and is analytic in $e^2$. These facts give the real root, its local uniqueness and its positive coefficient in (1). The four kernel coordinates are exhausted by the two frequency blocks and the positive gap to the remaining smooth spectrum. In particular a smooth displacement of size $O(N^{-2})$ changes the full scaled overlap by $O(N^{-2})$ through the bounded first derivative. The four independent real transverse derivatives and terminal detection persist as in the [transfer theorem](smooth_transverse_quartet_transfer.md).
+
+**Fourth-order coefficient.** I expanded the two-by-two real equation at arbitrary fixed $c$ with $C=c^2$, retaining the terms through degree six in $z=\pi/N$. Set $t/\pi=1+C+C(1-C+C^2)z^2/6+Bz^4$. For the two positive square roots I used their Taylor expansions at the positive constant terms. The coefficient of $z^6$ in the left side of (2a) after multiplication by $|\det Z|+\operatorname{Re}\det Z$ is
+$$
+ -2B+\frac{36C^5-60C^4+587C^3-260C^2-124C}{1440}.
+$$
+For example in this expansion the square of the off-diagonal real entry of $\operatorname{Im} Z$ is $1-\cos(\sqrt{2C}\,z)$, while $r_e=1-\cos(\sqrt{C/2}\,z)$. Substitution of $C=1/128$ gives $B=-187898035/549755813888$ and the preceding coefficient of $z^2$ in $t/\pi$ is $5419/4194304$. This independently recovers (4), including the power of $\pi$ multiplying each inverse power of $N$.
+
+**Independent finite evaluation.** I solved the unexpanded two-by-two polar equation at 85-decimal arithmetic precision with $a=\pi/16$. Writing $k=\pi^3c^2(1-c^2+c^4)/6$, the computed values of $N^4(t_N-t_*-k/N^2)$, rounded to nine decimal places, were $-0.104542297$, $-0.104580168$, $-0.104589639$, $-0.104592006$ at $N=32,64,128,256$, respectively. These are checks of the stated analytic expansion at four cutoffs. The calculation and the local zero chart do not estimate the unrestricted physical mass of that chart.
+
+Signed by OpenAI Codex, independent reviewer __phase_review__.

@@ -1,0 +1,157 @@
+{
+  "input_main": "bd90f3b276f005664e51824c187ce37bf34cb9d9",
+  "human_operator": "Li Botao",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root",
+    "ChatGPT GPT-6 Astra Pro /root/wilson_mass_response",
+    "ChatGPT GPT-6 Astra Pro /root/overlap_joint_covariance"
+  ],
+  "separate_internal_reviewers": [
+    "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "ChatGPT GPT-6 Astra Pro /root/wilson_mass_response"
+  ],
+  "review_type": "Separately tasked internal AI review; not external human refereeing or formal verification.",
+  "route_scores_unchanged": {
+    "wilson_majorana": "1752/25",
+    "adjoint_overlap": "352/5"
+  },
+  "score_increment": {
+    "wilson_majorana": 0,
+    "adjoint_overlap": 0
+  },
+  "checks": {
+    "wilson_exact_assertions": 1795,
+    "overlap_gradient_exact_assertions": 6656,
+    "overlap_symbolic_cell_identities": 240,
+    "overlap_periodic_identities": {
+      "6": 3840,
+      "9": 19440
+    },
+    "overlap_rotation_moments": 90,
+    "overlap_ordered_quartics": 9
+  },
+  "execution_scope": "Three targeted scientific checkers run on exact input files; no physical Haar quadrature, Lean build or claimed cutoff-uniform gap.",
+  "index_regeneration": "The unchanged generator was run in a complete Git-tree metadata view. Exact available title-bearing files and archive metadata reproduce the original index byte-for-byte before additions. Other original file contents are placeholders used only for path counts, never scientific checks. The new research files and modified README are then added and the generator rerun.",
+  "files": [
+    {
+      "path": "n1/research/joint65_20261211/check_overlap_complete_hard_gradient_20261212.py",
+      "git_blob": "30a18baa3478c7b7c889e05bd7d9c73fa3b29c0d",
+      "sha256": "1b4d07a4fb9ffe9c83b5d33b15ed74673b025774bc0399a428ebcbda70311f20"
+    },
+    {
+      "path": "n1/research/joint65_20261211/connected_response_handoff_20261212.md",
+      "git_blob": "d4060e9ae332d394736b98c96b47f67b54384141",
+      "sha256": "41f6c674a51f515e93a85fe4c57a5ff9d1de79d863e663413f9d013c88525b1b"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_complete_hard_gradient_20261212.md",
+      "git_blob": "dc97797d315e2936c6e9ee506bd6b7c22782af1a",
+      "sha256": "5f74dee53709c1f4ca60f80b9b7a1c943a8acbc05af962270836df58a30757bb"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_complete_hard_gradient_checks_20261212.json",
+      "git_blob": "ea2aeb21d4a15c11cd8f1e9a8ec9627c19a76acc",
+      "sha256": "d9021f7ab45e975d269a33886360814fdf2ce75b6ee81f878c1eca614580ddbd"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_complete_hard_gradient_review_20261212.md",
+      "git_blob": "15ac3b904e58520d3355675db20f6c22a99deeac",
+      "sha256": "fa41a23aab1045bcae2400df5a592bd5e74377807238a1d29491ae7b63a47954"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_joint_covariance_20261212.md",
+      "git_blob": "9395e38e7662ff95e32a73750b8304f9d5062dad",
+      "sha256": "5131352a44d74b5678fc2a53993885d7840505b8a91a163dbcf170bcba02a381"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_joint_covariance_20261212_check.py",
+      "git_blob": "348c13fca68cb20c6da70a4fb0f9040f4239c6b6",
+      "sha256": "39a7b67698708e942ff837341588446e07ba1426d004a44cc8e5c4ccdce04109"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_joint_covariance_20261212_checks.json",
+      "git_blob": "823d1619d112bbb34ee988f2993ad39ef92bd441",
+      "sha256": "bb7ac1250449c6976d541c3f7669cbecc8eb4b18a73a57f16041d4683db7e4d8"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_joint_covariance_review_20261212.md",
+      "git_blob": "59cfc33143d2dc25ccb6bb1e598b364c120c939c",
+      "sha256": "c9e9b6248dd6bb865e6b6907368687be65392f1289a5e88f8183c1820f93cf28"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_20261212.md",
+      "git_blob": "96e3f7ff648fa64aa359c17fa783981ee4423575",
+      "sha256": "537d0e859ca1db817c10252d79c7a2842874abea6d7199301259038f3dd4bc35"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_20261212_check.py",
+      "git_blob": "7ec6879b56a6d58ca2203eda82c6c71a7528493a",
+      "sha256": "f81533d563b4a9f026974ae3aae796b778ab97ba508e3b54eeab5ce5d6bd6493"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_20261212_receipt.json",
+      "git_blob": "07c2d9b26fc85768621bb288116d5ebe1b42c6db",
+      "sha256": "428e35dc9127bda30e600e5d29b93813a0d146f830018e243f22a6906987a0e7"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_review_20261212.md",
+      "git_blob": "68a50da3df0ba05182b090cf12e0b56ea8e83709",
+      "sha256": "a53f63c9eca9b225141f7d58f5344e7e7bdb6346492fc67ccf61164f8a2e3228"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_review_receipt_20261212.json",
+      "git_blob": "92a16f9bc4c5b73d6d498345dd3651d37ddcb7bc",
+      "sha256": "21f9a22743eec8cfe76b7eee1240a8ed3b154bd3145a22395bde5fa507b7e18e"
+    }
+  ],
+  "new_theorem_scope": [
+    "Wilson sharp actual-state mass response with full scalar contact",
+    "All-hard-link overlap gradient sum with no volume factor",
+    "Uniform signed quadratic coercivity and inverse locality",
+    "Actual fixed-cutoff hard-law covariance limit at flat coarse data",
+    "Exact intermediate full-frame contact and retained reintegration cancellation"
+  ],
+  "remaining": [
+    "Critical trajectory curvature and complete source-map derivatives",
+    "Finite-coupling joint hard integration uniform on refining family",
+    "Exact frame-generated source functional and coarse means",
+    "Original physical normalization and arbitrary-depth next-input admission"
+  ],
+  "publication_main": "247f3bec76dd6ed9df15159e7705d622cd3783c0",
+  "concurrent_research_preserved": [
+    {
+      "path": "n1/research/joint65_20261211/check_creutz_response_dec12.py",
+      "git_blob": "96ef0def873ca39109b4cc8e881b793f31b87e4e"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_mixed_stop_exclusion_dec12.py",
+      "git_blob": "83f67a0fe07c23d4660013717bf7fe1473076404"
+    },
+    {
+      "path": "n1/research/joint65_20261211/creutz_response_dec12.md",
+      "git_blob": "a9e8d13e15d12ecf0e5cbad2e574240345787795"
+    },
+    {
+      "path": "n1/research/joint65_20261211/mixed_stop_exclusion_dec12.md",
+      "git_blob": "be3290af8f3a57e7081111d2837e7074e270caee"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/creutz_scope.md",
+      "git_blob": "6154329a2e39707eaf7df744b0566129a275b03a"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/creutz_technical.md",
+      "git_blob": "13b2ba81f234f0cf761968552a973d05347b9f22"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/mixed_stop_technical.md",
+      "git_blob": "a73f0ab1c545da2c7798ad1e54a79ba576d29ef8"
+    },
+    {
+      "path": "n1/research/joint65_20261211/signed_surface_dec12.md",
+      "git_blob": "57d14e93a5474be5fd5cf7591344fdd4e6ce8c2f"
+    }
+  ]
+}

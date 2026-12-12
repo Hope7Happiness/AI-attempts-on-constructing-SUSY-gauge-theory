@@ -1,0 +1,73 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana65",
+  "exact_assertions": 371,
+  "fixtures": [
+    {
+      "dimension": 24,
+      "energy": "0",
+      "label": "flat_antiperiodic_full_field",
+      "pfaffian": "64",
+      "top_saturated_source_modulus": "1"
+    },
+    {
+      "dimension": 24,
+      "energy": "429256/105625",
+      "label": "noncommuting_full_thermal_field",
+      "pfaffian": "836519278696713858112/4358062744140625",
+      "top_saturated_source_modulus": "1"
+    },
+    {
+      "dimension": 24,
+      "energy": "0",
+      "label": "retained_vacuum_zero_holonomy",
+      "pfaffian": "0",
+      "top_saturated_source_modulus": "1"
+    }
+  ],
+  "haar_translation_monomials": 210,
+  "inherited_fixture_assertions_executed": 70,
+  "input_main": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+  "passed": true,
+  "scope": "Exact constants, full finite Wilson Pfaffians, retained saturation, covariance identity and Haar polynomial moments. No interacting Haar simulation, continuum proof, critical-mass theorem or score change.",
+  "source_checks": [
+    {
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md"
+    },
+    {
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "path": "n1/research/stage45_curved_20261124/mass/wilson_mass_normalization.md"
+    },
+    {
+      "git_blob": "6344e448e447f0f84770451e227539759b0bad19",
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md"
+    },
+    {
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md"
+    },
+    {
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md"
+    },
+    {
+      "git_blob": "4d8cc0f45b3a4fcb7be24c2d75cd657393626c49",
+      "path": "n1/research/joint65_20261209/wilson/negative_mass_pressure.md"
+    },
+    {
+      "git_blob": "8ee95c44dd46648969558866bb5d678e4faa96b6",
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py"
+    },
+    {
+      "git_blob": "58614ec642ace1f59d6bd6169097aaaec95d3503",
+      "path": "n1/research/joint60_20261211/wilson/uniform_even_coupling_remainder.md"
+    },
+    {
+      "git_blob": "a144092d0e775d02d3e4663a1fd1b667d13b9374",
+      "path": "n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md"
+    }
+  ],
+  "source_count": 9,
+  "sympy_version": "1.14.0",
+  "terminal_loop_geometries": 25
+}

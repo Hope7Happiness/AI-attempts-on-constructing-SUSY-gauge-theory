@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "counts": {
+    "immutable_source_blobs": 11,
+    "full_rank_product": 1344,
+    "retained_zero_implies_zero_density": 126,
+    "capped_source_count_bound": 8064,
+    "saturated_zero_blocks_retained": 1053,
+    "exact_entropy_jensen": 126,
+    "exponent_arithmetic": 4,
+    "fixed_rank_nonimplication_identity": 5,
+    "fixed_rank_nonimplication_lower_bound": 5
+  },
+  "total_assertions": 10738,
+  "scope": "Exact finite product, zero-slot, entropy, exponent and fixed-rank controls. No physical gauge integration or continuum proof is executed; those bounds are analytic and source-pinned.",
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "source_validation": {
+    "repository_sources_verified": 10,
+    "external_sources_verified": 1,
+    "external_sources_skipped": [],
+    "all_sources_verified": true
+  }
+}

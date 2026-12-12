@@ -1,0 +1,44 @@
+{
+  "source_audits": [
+    {
+      "file": "current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "bytes": 17273
+    },
+    {
+      "file": "wilson_mass_normalization.md",
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "bytes": 9511
+    },
+    {
+      "file": "wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "bytes": 20551
+    },
+    {
+      "file": "mixed_ghost_gluino_equation_momentum.md",
+      "git_blob": "84a95f8129a1c65992843f77a7feef07014648d9",
+      "bytes": 10499
+    },
+    {
+      "file": "temporal_bracket_chiral_mass_profiles.md",
+      "git_blob": "4b46c97a65c48a73057fabbb276a0561a7f601f8",
+      "bytes": 6331
+    },
+    {
+      "file": "Lamplight.lean",
+      "git_blob": "0ae62a3467ce55f848a06db09427304a11500ea4",
+      "bytes": 6990
+    }
+  ],
+  "assertions_passed": 6,
+  "assertion_labels": [
+    "immutable-source:current_and_ward.md",
+    "immutable-source:wilson_mass_normalization.md",
+    "immutable-source:wilson_equation_distributions_dec07.md",
+    "immutable-source:mixed_ghost_gluino_equation_momentum.md",
+    "immutable-source:temporal_bracket_chiral_mass_profiles.md",
+    "immutable-source:Lamplight.lean"
+  ],
+  "scope": "Immutable input identity only; finite stencil suite is a separate recorded run."
+}

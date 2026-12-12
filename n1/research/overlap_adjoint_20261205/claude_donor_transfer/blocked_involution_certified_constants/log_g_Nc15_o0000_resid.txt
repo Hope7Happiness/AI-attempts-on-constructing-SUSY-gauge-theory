@@ -1,0 +1,53 @@
+{
+ "Nc": 15,
+ "N": 45,
+ "NB": 51,
+ "b": 3,
+ "col": "0,0,0,0",
+ "eps": 0.00032534027830786647,
+ "eps_nu": [
+  0.0059344323554335705,
+  0.005934432355442967,
+  0.005934432355428433,
+  0.0059344323554375664
+ ],
+ "parts": {
+  "sum_BB_||E||_F": 0.00012339314757004816,
+  "float_err_sum": 0.0001203404474183839,
+  "alias+beyond": 8.16066833194344e-05,
+  "weighted_BB": [
+   0.001188113166409224,
+   0.0011881131664186284,
+   0.001188113166404238,
+   0.001188113166415975
+  ],
+  "weighted_alias+beyond": [
+   0.0017378080035647496,
+   0.0017378080035647407,
+   0.0017378080035645982,
+   0.0017378080035619946
+  ]
+ },
+ "radA": 1.665334536937735e-15,
+ "radr": 4.996003610813205e-16,
+ "rads": 1.1102230246251568e-16,
+ "time_s": 6.200009822845459
+}
+        6.28 real         7.65 user         0.28 sys
+          1167065088  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               72363  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  20  voluntary context switches
+                2469  involuntary context switches
+         75373600193  instructions retired
+         31309958915  cycles elapsed
+          1153664320  peak memory footprint

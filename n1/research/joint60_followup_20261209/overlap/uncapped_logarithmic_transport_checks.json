@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "arithmetic": "integer and rational; rigorous rational logarithm intervals",
+  "assertions": 6615,
+  "groups": {
+    "free_kernel_identity": 625,
+    "free_kernel_range": 625,
+    "free_symbol_lower_bound": 625,
+    "inverse_square_layer_integral": 1,
+    "rate_arithmetic": 3,
+    "factorial_exponent_arithmetic": 1,
+    "complete_thermal_momentum_grid": 5,
+    "exact_thermal_gap_in_index_units": 5,
+    "thermal_ball_count": 120,
+    "all_spin_color_multiplicities": 5,
+    "logarithm_one_sided_transport": 16,
+    "probability_rate_direction": 1,
+    "free_inverse_square_fixture": 1,
+    "positive_original_density_normalizer": 4,
+    "complete_scalar_spectrum_fixture": 20,
+    "retained_logarithm_positive_support": 3148,
+    "complete_cauchy_schwarz_transport": 17,
+    "vanishing_density_support": 3,
+    "density_entropy_inequality": 4,
+    "uncapped_absolute_log_transport": 4,
+    "vacuum_zero_strata_accounting": 1,
+    "terminal_saturated_strata_retained": 3,
+    "ordered_free_factorial_bound": 192,
+    "complete_undivided_factorial_product": 244,
+    "thermal_prefix_factor": 244,
+    "exact_factorial_ratio": 244,
+    "factorial_lower_bound": 244,
+    "unsaturated_zero_density": 104,
+    "saturated_source_survives": 88,
+    "immutable_source_blob": 9,
+    "immutable_source_sha256": 9
+  },
+  "sources": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/free_anchor.md",
+      "status": "verified",
+      "git_blob": "a6630ce6ec7a0ac0f3a639699374b2165152c787"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_overlap_spectral_density.md",
+      "status": "verified",
+      "git_blob": "1ba6edf96a2c77fac662c568c6366e9a144f21bf"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_uncapped_logarithmic_spectrum.md",
+      "status": "verified",
+      "git_blob": "f3147a19e654c15c5fa1a265df83444fbe686ceb"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/mirror_join_pressure.md",
+      "status": "verified",
+      "git_blob": "a8cf9fdfee6289f4193824e8faca247d228f5f9f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_massless_pressure.md",
+      "status": "verified",
+      "git_blob": "03ac1f705f4a2923b233b0c86ef255d2188b8617"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_terminal_rank.md",
+      "status": "verified",
+      "git_blob": "2fa68e1e3d602cbf6b5282ec0c2e81c41f92a1d7"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+      "status": "verified",
+      "git_blob": "ef6705e3d242dbf45e254e813260a56b1f1575b1"
+    },
+    {
+      "path": "n1/research/joint65_20261209/overlap/logarithmic_endpoint_dec09.md",
+      "status": "verified",
+      "git_blob": "bb7bc37f672b95f4610589f09784bbac207d3393"
+    },
+    {
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "status": "verified",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86"
+    }
+  ],
+  "all_sources_verified": true,
+  "scope": "Finite algebra and scalar-source inequalities only; analytic uniformity is in the proof and separate review.",
+  "new_grade_requested": false,
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "n1/research/joint60_followup_20261209/overlap/check_uncapped_logarithmic_transport.py",
+    "--external-source-root",
+    "/workspace/scratch/1fb31b502fa0/overlap-donor-source"
+  ],
+  "python_version": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "review_type": "author finite replay; separate analytic review required"
+}

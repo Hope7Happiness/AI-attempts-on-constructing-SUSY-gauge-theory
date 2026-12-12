@@ -1,0 +1,102 @@
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:21: RuntimeWarning: divide by zero encountered in matmul
+  w, V = np.linalg.eigh(Hm); U = V @ np.diag(np.exp(1j * t * w)) @ H(V)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:21: RuntimeWarning: overflow encountered in matmul
+  w, V = np.linalg.eigh(Hm); U = V @ np.diag(np.exp(1j * t * w)) @ H(V)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:21: RuntimeWarning: invalid value encountered in matmul
+  w, V = np.linalg.eigh(Hm); U = V @ np.diag(np.exp(1j * t * w)) @ H(V)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:22: RuntimeWarning: divide by zero encountered in matmul
+  P = proj(r); Q = U @ P @ H(U)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:22: RuntimeWarning: overflow encountered in matmul
+  P = proj(r); Q = U @ P @ H(U)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:22: RuntimeWarning: invalid value encountered in matmul
+  P = proj(r); Q = U @ P @ H(U)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:23: RuntimeWarning: divide by zero encountered in matmul
+  X = Q @ P + (I - Q) @ (I - P); Xi = np.linalg.inv(X)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:23: RuntimeWarning: overflow encountered in matmul
+  X = Q @ P + (I - Q) @ (I - P); Xi = np.linalg.inv(X)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:23: RuntimeWarning: invalid value encountered in matmul
+  X = Q @ P + (I - Q) @ (I - P); Xi = np.linalg.inv(X)
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:24: RuntimeWarning: divide by zero encountered in matmul
+  K = P @ Xi; L = (I - Q) @ K
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:24: RuntimeWarning: overflow encountered in matmul
+  K = P @ Xi; L = (I - Q) @ K
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:24: RuntimeWarning: invalid value encountered in matmul
+  K = P @ Xi; L = (I - Q) @ K
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:26: RuntimeWarning: divide by zero encountered in matmul
+  "K=X^-1 Q": nrm(K - Xi @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:26: RuntimeWarning: overflow encountered in matmul
+  "K=X^-1 Q": nrm(K - Xi @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:26: RuntimeWarning: invalid value encountered in matmul
+  "K=X^-1 Q": nrm(K - Xi @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:27: RuntimeWarning: divide by zero encountered in matmul
+  "Clad.left K Q P=P": nrm(K @ Q @ P - P), "Clad.right Q P K=Q": nrm(Q @ P @ K - Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:27: RuntimeWarning: overflow encountered in matmul
+  "Clad.left K Q P=P": nrm(K @ Q @ P - P), "Clad.right Q P K=Q": nrm(Q @ P @ K - Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:27: RuntimeWarning: invalid value encountered in matmul
+  "Clad.left K Q P=P": nrm(K @ Q @ P - P), "Clad.right Q P K=Q": nrm(Q @ P @ K - Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:28: RuntimeWarning: divide by zero encountered in matmul
+  "Clad.tray P K=K": nrm(P @ K - K), "Clad.stem K Q=K": nrm(K @ Q - K),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:28: RuntimeWarning: overflow encountered in matmul
+  "Clad.tray P K=K": nrm(P @ K - K), "Clad.stem K Q=K": nrm(K @ Q - K),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:28: RuntimeWarning: invalid value encountered in matmul
+  "Clad.tray P K=K": nrm(P @ K - K), "Clad.stem K Q=K": nrm(K @ Q - K),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:29: RuntimeWarning: divide by zero encountered in matmul
+  "G0 Q K=Q": nrm(Q @ K - Q), "G0 X^-1 Q P=P": nrm(Xi @ Q @ P - P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:29: RuntimeWarning: overflow encountered in matmul
+  "G0 Q K=Q": nrm(Q @ K - Q), "G0 X^-1 Q P=P": nrm(Xi @ Q @ P - P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:29: RuntimeWarning: invalid value encountered in matmul
+  "G0 Q K=Q": nrm(Q @ K - Q), "G0 X^-1 Q P=P": nrm(Xi @ Q @ P - P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:30: RuntimeWarning: divide by zero encountered in matmul
+  "G1' (1+L)Q=K": nrm((I + L) @ Q - K), "G1 Q(1+L)^*(1-P)=0": nrm(Q @ H(I + L) @ (I - P)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:30: RuntimeWarning: overflow encountered in matmul
+  "G1' (1+L)Q=K": nrm((I + L) @ Q - K), "G1 Q(1+L)^*(1-P)=0": nrm(Q @ H(I + L) @ (I - P)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:30: RuntimeWarning: invalid value encountered in matmul
+  "G1' (1+L)Q=K": nrm((I + L) @ Q - K), "G1 Q(1+L)^*(1-P)=0": nrm(Q @ H(I + L) @ (I - P)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:31: RuntimeWarning: divide by zero encountered in matmul
+  "G2' (1-L)P=QP": nrm((I - L) @ P - Q @ P), "G2 (1-Q)(1-L)P=0": nrm((I - Q) @ (I - L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:31: RuntimeWarning: overflow encountered in matmul
+  "G2' (1-L)P=QP": nrm((I - L) @ P - Q @ P), "G2 (1-Q)(1-L)P=0": nrm((I - Q) @ (I - L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:31: RuntimeWarning: invalid value encountered in matmul
+  "G2' (1-L)P=QP": nrm((I - L) @ P - Q @ P), "G2 (1-Q)(1-L)P=0": nrm((I - Q) @ (I - L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:32: RuntimeWarning: divide by zero encountered in matmul
+  "cave Q(1+L)^*P=K^*": nrm(Q @ H(I + L) @ P - H(K)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:32: RuntimeWarning: overflow encountered in matmul
+  "cave Q(1+L)^*P=K^*": nrm(Q @ H(I + L) @ P - H(K)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:32: RuntimeWarning: invalid value encountered in matmul
+  "cave Q(1+L)^*P=K^*": nrm(Q @ H(I + L) @ P - H(K)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:33: RuntimeWarning: divide by zero encountered in matmul
+  "clear_s true: Q(1+L)^* = Q(1+L)^* P": nrm(Q @ H(I + L) - Q @ H(I + L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:33: RuntimeWarning: overflow encountered in matmul
+  "clear_s true: Q(1+L)^* = Q(1+L)^* P": nrm(Q @ H(I + L) - Q @ H(I + L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:33: RuntimeWarning: invalid value encountered in matmul
+  "clear_s true: Q(1+L)^* = Q(1+L)^* P": nrm(Q @ H(I + L) - Q @ H(I + L) @ P),
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:34: RuntimeWarning: divide by zero encountered in matmul
+  "clear_s false: (1-Q)(1-L) = (1-Q)(1-L)(1-P)": nrm((I - Q) @ (I - L) - (I - Q) @ (I - L) @ (I - P))}
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:34: RuntimeWarning: overflow encountered in matmul
+  "clear_s false: (1-Q)(1-L) = (1-Q)(1-L)(1-P)": nrm((I - Q) @ (I - L) - (I - Q) @ (I - L) @ (I - P))}
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:34: RuntimeWarning: invalid value encountered in matmul
+  "clear_s false: (1-Q)(1-L) = (1-Q)(1-L)(1-P)": nrm((I - Q) @ (I - L) - (I - Q) @ (I - L) @ (I - P))}
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:19: RuntimeWarning: divide by zero encountered in matmul
+  Qm, _ = np.linalg.qr(rng.normal(size=(n, n)) + 1j * rng.normal(size=(n, n))); return Qm[:, :k] @ H(Qm[:, :k])
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:19: RuntimeWarning: overflow encountered in matmul
+  Qm, _ = np.linalg.qr(rng.normal(size=(n, n)) + 1j * rng.normal(size=(n, n))); return Qm[:, :k] @ H(Qm[:, :k])
+/private/tmp/claude-501/s/778581959142/scratchpad/w37/w37_check.py:19: RuntimeWarning: invalid value encountered in matmul
+  Qm, _ = np.linalg.qr(rng.normal(size=(n, n)) + 1j * rng.normal(size=(n, n))); return Qm[:, :k] @ H(Qm[:, :k])
+        0.12 real         0.06 user         0.02 sys
+            35340288  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3265  page reclaims
+                 294  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 222  voluntary context switches
+                 230  involuntary context switches
+           668829722  instructions retired
+           325770411  cycles elapsed
+            20005320  peak memory footprint

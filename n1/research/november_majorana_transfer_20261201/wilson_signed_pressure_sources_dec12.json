@@ -1,0 +1,110 @@
+{
+  "title": "Exact source inputs for signed Wilson pressure",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_progress",
+  "input_main": "46e4833947d6dbacaab3a176084274671ddeb27a",
+  "route": "Wilson\u2013Majorana",
+  "issue": 270,
+  "criterion": "C18",
+  "sources": [
+    {
+      "local_input": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "git_blob": "a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b",
+      "bytes": 17684,
+      "sha256": "ba6b373597366559ba1b69c71c9d41d6ce3f1525341c2da94221d204e7fa0709",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/joint65_20261209/wilson/spatial_pressure_constant.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/joint65_20261209/wilson/spatial_pressure_constant.md",
+      "git_blob": "38fdb8c5197cf20a32b0b740fd51f0073e1c375f",
+      "bytes": 7582,
+      "sha256": "c8a38b886a170f84bfc4b3da62f192bc43f5ebd3cc0d5523a8149bcea80c4da2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/joint65_20261209/wilson/spatial_pressure_constant.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "bytes": 8495,
+      "sha256": "4c9edde331c89a889dc235e0963b2a290614afae04bac08ee0ce5c687c359a0b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_convexity.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_convexity.md",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "bytes": 6913,
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/physical_ward_compiler/inputs/pr75_convexity.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/wilson_temporal_clover_sources/chessboard_review.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/wilson_temporal_clover_sources/chessboard_review.md",
+      "git_blob": "ef236c2a48934eee5ab0c626a53b3e62c9bc5ff0",
+      "bytes": 15007,
+      "sha256": "4901f76c35b61b282c8f1f2a18221f93578485a2def934e47e1a95fa6f57d138",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/wilson_temporal_clover_sources/chessboard_review.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/wilson_signed_magnetic_contact/README.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/wilson_signed_magnetic_contact/README.md",
+      "git_blob": "0abbd3a91a4703fc628123cb4ee857b5f7d7bd21",
+      "bytes": 27348,
+      "sha256": "3326699801e55b5a071c395c2341b4c350bfce41f459b683e7dd230a69d32a8b",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/wilson_signed_magnetic_contact/README.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "bytes": 15251,
+      "sha256": "8d48a3edec183429c497e453ea0265a51586eef38d75eb5a9dcf188a343c2879",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "location": "repository"
+    },
+    {
+      "local_input": "signed_pressure_dec12_inputs/source_transfer_theorem.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "bytes": 23939,
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dca73e7869c364b5a1a712f1da1ce65a6974ef6a/n1/research/stage25_20261124/source_transfer_theorem.md",
+      "location": "companion"
+    },
+    {
+      "local_input": "signed_pressure_dec12_inputs/Runs.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Pressure/Runs.lean",
+      "git_blob": "b12a6b350499b95c4c2f7d7b79d8650ce16da347",
+      "bytes": 7891,
+      "sha256": "51f2e7a05eacd745997e7f80a9c1c17e237dc7e0592b9ba81044c13d31ec1c1b",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Pressure/Runs.lean",
+      "location": "companion"
+    }
+  ],
+  "scope": "Input-byte audit and exact finite algebra only; pressure existence is the separate analytic proof. No score change."
+}

@@ -1,0 +1,8 @@
+# W37 decided edges (donor local copy, file:line). SRC<TAB>TOKEN<TAB>TARGETS ('-' = no donor edge)<TAB>reason
+YM/CF/Oise/Flow.lean:40	piano	YM/CF/Hake/Pane.lean:33	piano k, k:Finset Z×Finset Z; abbrev piano (i:Finset n×Finset n) [Hake/Pane.lean:33]; Levier.piano [Levier/Palais.lean:23] takes Along-type hypotheses, wrong arity
+YM/CF/Oise/Gloss.lean:94	Along	YM/CF/Cay/Chic.lean:31	(i:Along S), S:StepData: abbrev Along(S:StepData c f) [Cay/Chic.lean:31]
+YM/CF/Oise/Pen.lean:117	Along	YM/CF/Cay/Chic.lean:31	(i:Along S), (K:Along S)
+YM/CF/Oise/Trell.lean:112	Along	YM/CF/Cay/Chic.lean:31	(j':Along S)
+YM/CF/Tye/Shine.lean:50	Along	YM/CF/Cay/Chic.lean:31	(.inr (.inl i) : Along S)
+YM/CF/Vp929/Stage/Banker.lean:104	turns	YM/CF/Vp929/Loan/Herm.lean:123	open Engine.Basin [Banker.lean:64]; Engine.Basin.turns
+YM/CF/Vp929/Contour/Signs.lean:53	worth	-	{v with worth:=..}, k.worth: field of structure PressB [Scree/Brief.lean:54,59], not Spire.worth [Spire/Elys.lean:43]

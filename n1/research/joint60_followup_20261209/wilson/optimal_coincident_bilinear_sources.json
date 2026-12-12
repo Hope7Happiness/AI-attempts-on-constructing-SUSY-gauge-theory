@@ -1,0 +1,32 @@
+{
+  "input_main": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "repository_sources": [
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "ref": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "sha256": "8d48a3edec183429c497e453ea0265a51586eef38d75eb5a9dcf188a343c2879",
+      "bytes": 15251
+    },
+    {
+      "path": "n1/research/joint65_20261209/wilson/spatial_pressure_constant.md",
+      "ref": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "38fdb8c5197cf20a32b0b740fd51f0073e1c375f",
+      "sha256": "c8a38b886a170f84bfc4b3da62f192bc43f5ebd3cc0d5523a8149bcea80c4da2",
+      "bytes": 7582
+    },
+    {
+      "path": "n1/research/joint65_20261209/wilson/negative_mass_pressure.md",
+      "ref": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+      "git_blob": "4d8cc0f45b3a4fcb7be24c2d75cd657393626c49",
+      "sha256": "9593ad86894cb18986348539f3032e7b1693255d29218fa6cd5bab41da35ba85",
+      "bytes": 16882
+    }
+  ],
+  "additional_analytic_source": {
+    "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+    "ref": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+    "git_blob": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+    "scope": "Read via GitHub at its source pin; not present in input main and not counted in the local source replay."
+  }
+}

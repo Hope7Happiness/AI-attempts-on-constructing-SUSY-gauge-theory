@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_progress",
+  "route": "wilson_majorana",
+  "task": "november-majorana-source-pressure-20261201",
+  "issues": [
+    270,
+    16
+  ],
+  "input_main": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "scope": "Original full current, normalization, charge and Grassmann signs; equations (1)-(5), (13), (15), (21)",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/README.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "5543ea40d2d18b003196af2e14a6cbd082c1d408",
+      "sha256": "b74ccf7571fa2c19c471c710c17262df35e79fe868fb0398678e309c132336d0",
+      "scope": "Signed-law comparison, full massless Wilson covariance, complete singular-source treatment; sections 1-3, 5-7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/joint65_20261211/seventy_1212/wilson/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/rates.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "139c01e38f93dca62d59ad2ba81ee5352c512994",
+      "sha256": "cb400ca57ea924d939cb438af21f5701bc6f6f9404feac148454b4b39dce4724",
+      "scope": "Uniform short-distance comparison at coincident lattice positions and the common exp(sqrt(log T)) scale",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/joint65_20261211/seventy_1212/wilson/rates.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/seventy_1212/wilson/ward.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "e453ddc9e68793fc7f59314b1dff53ea5dc3b52a",
+      "sha256": "1c41297e38a4dc29064b670a8c8ae2298c69da8042f031294875be37b2d7957e",
+      "scope": "Original continuum signs, separated kernels and derivative bounds; sections 3-5",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/joint65_20261211/seventy_1212/wilson/ward.md"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_uncapped_current_products_dec12.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "10ce165a1c59adb9038ec00e7135174485b76652",
+      "sha256": "93e60eed5013e434e993a6786f8f523fb056ae095b32575ac78b44e5237cfa7f",
+      "scope": "Complete original source moment and uniform comparison; sections 1, 4, 5 and equations (3), (16)-(20)",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/november_majorana_transfer_20261201/wilson_uncapped_current_products_dec12.md"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_uncapped_current_products_review_dec12.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "09a1ceeaa5e2f5ec5caf490d940f7bc89953ec0c",
+      "sha256": "dc95f3d0cb6dcadb177250922beab04cafd8249086397843f4bbf94e6baf0e4e",
+      "scope": "Distinct existing review of inherited source and seam bounds; explicit missing composite collision scope",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/november_majorana_transfer_20261201/wilson_uncapped_current_products_review_dec12.md"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_signed_source_moments_dec12.md",
+      "commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+      "git_blob_sha": "8d9548fa23f6de8ca8d357df3369b245bf0e764b",
+      "sha256": "74209545c0fecf2a04bdc04c53996a6c79455091acadd01bff985faec48c9157",
+      "scope": "Singular background complementary minors retained by the inherited comparison",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b269cb361075db617fe1ebf15dbb9d66de2fc45b/n1/research/november_majorana_transfer_20261201/wilson_signed_source_moments_dec12.md"
+    }
+  ],
+  "scope": "Complete two-current contact subtraction and conserved free ultraviolet limit on the original signed simultaneous logarithmic sequence; no interacting critical trajectory or score change."
+}

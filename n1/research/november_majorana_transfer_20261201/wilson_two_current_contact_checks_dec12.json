@@ -1,0 +1,41 @@
+{
+  "arithmetic": "exact SymPy integers, rationals, and Gaussian rationals",
+  "assertions": 202,
+  "claim": "Full current-pair Clifford contraction, conserved differential extension, and exact local contact coefficients",
+  "color_multiplicity": 3,
+  "curvature_planes": 6,
+  "excluded": "No physical gauge integration, interacting continuum claim, or milestone completion",
+  "groups": {
+    "Clifford": 16,
+    "Majorana exchange": 16,
+    "all degree-three test monomials": 35,
+    "charge": 6,
+    "cubic contact matrix": 16,
+    "cubic radial integral": 3,
+    "differential kernel": 16,
+    "four clover leaf phases": 12,
+    "full bivector sum": 7,
+    "full ordered Wick contraction": 16,
+    "left divergence": 4,
+    "left gamma trace": 4,
+    "linear contact matrix": 16,
+    "linear radial integral": 3,
+    "ordered current transpose": 24,
+    "right divergence": 4,
+    "right gamma trace": 4
+  },
+  "independent_radial_coefficients": {
+    "cubic": [
+      "4663/35",
+      "3",
+      "4033/35"
+    ],
+    "linear": [
+      "432",
+      "72",
+      "0"
+    ]
+  },
+  "spinor_outputs": 4,
+  "status": "passed"
+}

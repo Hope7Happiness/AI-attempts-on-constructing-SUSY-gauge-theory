@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "executor": "ChatGPT GPT-6 Astra Pro /root",
+  "canonical_assessment_commit": "902d4e299a832636962e1e10a9ede159c31b155c",
+  "canonical_assessment_blob": "5b7d53321170a755c6a45d0e4005b75e8c7e10d5",
+  "source_and_copy_bytes_equal": true,
+  "manager_checks": {
+    "n1/milestones/manage.py check": "passed",
+    "coordination/manage.py check": "passed"
+  },
+  "local_regression_tests": {
+    "n1/milestones/test_graded_scoring.py": 14,
+    "coordination/test_manage.py": 18,
+    "coordination/test_fractional_assessment.py": 8,
+    "coordination/test_priority_fractional_integration.py": 4
+  },
+  "local_regression_total": 44,
+  "local_regression_status": "passed",
+  "scientific_finite_replays": {
+    "wilson_equation_surplus": 784,
+    "overlap_logarithmic_endpoint": 10738
+  },
+  "scope": "This receipt records executed local checks only. Written analytic proofs and separately attributed reviews establish their stated mathematical scope. Remote CI results are recorded by the pull-request checks."
+}

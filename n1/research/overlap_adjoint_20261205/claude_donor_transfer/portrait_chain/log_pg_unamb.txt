@@ -1,0 +1,23 @@
+decls 86969 reached 5647 hits 6 unambiguous-path hits 6
+0 YM.CF.Vow.reach_p YM/CF/Vow/Jig.lean:49 ['.pay'] 9
+0 YM.CF.Stake.ArchL YM/CF/Stake/Exhibit.lean:59 ['.cap'] 10
+0 YM.CF.Vow.nearby YM/CF/Vow/Jig.lean:42 ['.pay'] 10
+0 YM.CF.Salt.pearl_k YM/CF/Salt/Wave.lean:100 ['.cap'] 12
+0 YM.CF.Salt.koi_g YM/CF/Salt/Wave.lean:97 ['.cap'] 12
+0 YM.Push.AbsoluteSums.Ursell.test_none YM/Push/ABSOLUTE_SUMS/Clusters.lean:79 ['.pay'] 13
+TARGET YM.CF.Peaks.Along YM/CF/Peaks/Elysian.lean:33 not reached
+TARGET YM.CF.Peaks.massive YM/CF/Peaks/Elysian.lean:44 not reached
+TARGET YM.CF.Peaks.joined YM/CF/Peaks/Elysian.lean:63 not reached
+TARGET YM.CF.Peaks.court YM/CF/Peaks/Mantle.lean:46 not reached
+TARGET YM.CF.Fock.Clad YM/CF/Sedge/Path.lean:11 not reached
+TARGET YM.CF.Paige.Tender YM/CF/Paige/Bound.lean:16 not reached
+TARGET YM.CF.Paige.Pricing YM/CF/Paige/Bound.lean:26 not reached
+TARGET YM.CF.Kennel.Spack YM/CF/Kennel/Dove.lean:24 not reached
+TARGET YM.CF.Kennel.peach YM/CF/Kennel/Dove.lean:34 not reached
+TARGET YM.CF.Py.prop_L YM/CF/Hype/Rona.lean:92 not reached
+TARGET YM.CF.Py.grow_P YM/CF/Hype/Rome.lean:120 not reached
+TARGET YM.CF.Oath.WindV YM/CF/Oath/Chili.lean:80 not reached
+TARGET YM.CF.Oath.thematic YM/CF/Oath/Chili.lean:100 not reached
+TARGET YM.CF.Haro.thin YM/CF/Haro/Chord.lean:39 not reached
+TARGET YM.CF.Proa.mab YM/CF/Proa/Lily.lean:38 not reached
+TARGET YM.CF.Urn.glass YM/CF/Urn/Glass.lean:26 not reached

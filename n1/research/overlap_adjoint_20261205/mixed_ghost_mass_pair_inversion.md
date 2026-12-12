@@ -1,0 +1,42 @@
+# Two local chiral mass bilinears under the mixed supersymmetry bracket
+
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14/E13, input main `d86af79ccf2c2dc91589c51358b018b35ef3fd9c`. Li Botao, operator. OpenAI Codex, agent `/root/spatial_review`, calculation. Use the [original odd variations (11)](ward20_current_and_defect.md), the actual [plaquette weight](gauge_weight.md), and the commuting opposite-Weyl ghosts of the [mixed bracket](mixed_ghost_gluino_equation_momentum.md).
+
+### Exact signed identity at the fine sites
+
+Fix either chirality projection $P_\pm=(1\pm{\rm chir})/2$. With the original charge matrix $C$ and adjoint trace metric, write $M(x)=\lambda(x)^T C P_\pm\lambda(x)/2$ for the ordinary fine gluino bilinear at the site $x$. Take $x,y$ in the interior slab of [the charged bracket test](saturated_mixed_ghost_bracket.md), including $x=y$. On each gluino factor let $A\lambda=\{Q_\xi,Q_\eta\}\lambda+4v\cdot\nabla^c\lambda$ with the original $v_\mu=\xi^TC\gamma_\mu\eta$. In $A M(x)$ apply this row to each of its two arguments by the even product rule. The centered translation is compared on each fundamental field. These fine bilinears have field-independent rows.
+
+Brackets below integrate the undivided Berezin coefficient with the original gauge weight and divide by the single vacuum integral $Z_0$. A subscript $\mathcal S$ restricts the gauge integral to any fixed overlap index and nullity, or to the whole measure. Let $h$ be any bounded gauge-invariant scalar spectator even under the inversion $I:z\mapsto x+y-z$. Then at every cutoff
+$$
+ \langle h\,(A M(x)) M(y)\rangle_{\mathcal S}
+       =-\langle h\,M(x)(A M(y))\rangle_{\mathcal S}.                \tag{1}
+$$
+Thus the complete signed four-leg comparison for this physical word vanishes at each pair, including on the minimally saturated charge-four stratum. At coincidence either one of the two bilinear replacements already has zero expectation. Smooth test-function sums over the interior sites preserve the full four-leg zero.
+
+For the proof work on the covering lattice with the given temporal antiperiodicity. Pull a positive gauge link at $z$ back to $U_{Iz-\hat\mu,\mu}^{-1}$ and a spinor at $z$ to $S\lambda(Iz)$ with $S={\rm chir}$. Then $S^2=1$, $S^TCS=C$, $S\gamma_\mu S=-\gamma_\mu$, and $S$ commutes with $P_\pm$. Antiperiodicity is preserved under $z_4\mapsto x_4+y_4-z_4$. All clover neighborhoods at $x,y$ are exchanged on the lift with the original ghosts constant there. The four positively oriented leaves of each plane are permuted by reversing all steps. Under $Q_\xi$ the tangent on an inverse edge is $-U^{-1}(Q_\xi U)U^{-1}$. The two spinors on each endpoint give $S^TC\gamma_\mu S=-C\gamma_\mu$, precisely the sign for the inverse edge in (11). The curvature variation on a gluino transforms with $S$ because $S$ commutes with $\gamma^{\rho\sigma}$. This proves covariance with the transformed ghosts. Since their two $S$ eigenvalues multiply to $-1$, the mixed bracket with *fixed* ghosts transforms with a minus sign in addition to $S$. The centered shift also reverses. Consequently $M(x)\mapsto M(y)$ and $(A M)(x)\mapsto-(A M)(y)$.
+
+Product Haar measure is invariant under the oriented link permutation. Every plaquette factor is central and inversion invariant. The positive and negative Wilson hops exchange and the gamma sign reverses, so the Wilson matrix is unitarily intertwined, as are its Hermitian sign and the overlap. The spin lift commutes with chirality, preserving the index and nullity. Its determinant on the four spin components is $1$. Each site permutation permutes blocks of dimension twelve and each possible seam sign multiplies a twelve-dimensional block. The Berezin Jacobian is therefore $1$, also in the presence of a kernel. Changing variables in the undivided integral and commuting the two even bilinears proves (1). This exact cancellation uses no estimate on the absolute charged weight.
+
+The same signed zero holds for the [contact-subtracted two-bilinear coefficient](reflected_chiral_powers.md). Indeed each of the three chiral color-line bilinears $m_i$ squares to zero and their sum is $M$. At distinct $x,y$ the coefficient is $(M(x)-3)(M(y)-3)$. At a common site the coefficient of $tu$ in $\prod_i[1+(t+u)(m_i-1)]$ is $M(x)^2-4M(x)+6$. They are even under the same inversion; differentiating with the above even derivation gives an odd integrand in both cases. In particular covariance includes the coincident contact on all index strata.
+
+### The sum over the four terminal gluino legs
+
+For the original physical mean rows take $J=Q_bE$, $K=NQ_b\chi A E$, $G=J^*J$ and $V=\sqrt{\det G}$ as in [the distinguished-slot norm](mixed_ghost_charged_source_norm.md). Here $E$ is the actual isometric frame of a four-dimensional kernel of the chosen chirality. Write $T$ for the undivided alternating tensor obtained by summing the four gluino-leg replacements with the coefficients of $Q_b$ held fixed. On this sector its Euclidean norm is $b^{-2}p_{\rm red}$ times the norm of the derivative of the exterior product of the four columns of $J+tK$ at $t=0$. The differentiated column terms have plus signs because the bracket is even. Noise contractions and a gluino-equation replacement leave insufficient kernel degree.
+
+If $J$ has rank four, $U=JG^{-1/2}$ is isometric. Right multiplication by $G^{-1/2}$ factors $V$ out of the derivative at this fixed field. With $L=KG^{-1/2}$ the squared norm is
+$$
+ \|T\|^2=b^{-4}p_{\rm red}^2V^2
+  \left(\left|\operatorname{Tr}(U^*L)\right|^2
+                 +\|(1-UU^*)L\|_{\rm HS}^2\right).                 \tag{2}
+$$
+Indeed, in the four orthonormal columns of $U$, each internal replacement is its diagonal coefficient times their common exterior product. Off-diagonal internal replacements repeat a column. External replacements are orthogonal to that product and to each other since each omits a different original column. At rank two or zero every differentiated four-fold product vanishes. Equation (2) removes all traceless internal changes of the four columns exactly.
+
+There is a further reduction for fixed terminal rows and a bounded gauge-invariant scalar $h$. Let $\omega_X$ be the terminal two-form of the same bilinear $M$ at terminal site $X$, in its original orthonormal adjoint frame and chosen Weyl chirality. Independent site gauge transformations at the fine roots induce independent terminal $SU(2)$ adjoint rotations. Hence $\int hT\,d\mu_\beta/Z_0$ equals its orthogonal projection onto the singlets of that product group. The one-site space is the sum of two copies of the complex adjoint. The exterior square of each adjoint is adjoint, and the mixed product of the two copies has precisely one scalar, its trace. Thus the invariant exterior square is spanned by $\omega_X$. The invariant exterior fourth power is also one-dimensional by exterior duality on the six-dimensional space with determinant-one action. Its generator $\omega_X^2$ is nonzero. A singly occupied site has no invariant vector. Distributing four slots across the sites now leaves exactly
+$$
+       \{\omega_X^2\}_X,\qquad \{\omega_X\omega_Y\}_{X<Y},           \tag{3}
+$$
+with any fixed ordering of the terminal sites. In a color-major orthonormal basis $\omega_X$ is the sum of the three elementary spin pairs with a common Weyl sign. The squared norms of the two types of four-forms in (3) are respectively $12$ and $9$, since each same-site pair of distinct colors occurs twice. Distinct elements of (3) are orthogonal. Thus all signed, scalar-spectator integrated coordinates of this alternating tensor are determined by the corresponding two-bilinear contractions. For tests depending tensorially on the gauge field additional covariant coordinates can contribute.
+
+The original hierarchical terminal paths are rooted and ordered. Inverting a fine site source as in (1) needs no comparison of paths. A terminal source and its reflected path system need a separate identification to apply (1) to a single prescribed blocking. Also (2) differentiates the four gluino arguments alone. The mixed variation of the blocking paths and the link dependence of a general spectator contribute additional terms to the full blocked Ward identity. The absolute moment of the distinguished row, the continuum Ward identity and C14 remain open.
+
+[Exact finite spin, thermal shift, oriented clover and local singlet calculation](check_mixed_ghost_mass_pair_inversion.py).

@@ -1,0 +1,23 @@
+# Independent review of the single positive-mass reconstruction
+
+I accept (1)–(3) and the integrated Bonferroni bounds of [the physical mass-insertion reconstruction](physical_mass_insertion_reconstruction.md), blob __089dfd4bbef5c87201eaccc124a3e62dc98927c6__, on input __375cd9b871d9420c86109e169a6b32a24b8e8e0d__.
+
+**Original source and analytic remainder.** The positive fine action is linear in $m$. Differentiating the undivided finite Berezin integral $j$ times at $s=\mu/N$ inserts $(\lambda^TC(1-D)\lambda/2)^j$ with no extra sign or factorial. The terminal rows and the blocking noise are mass-independent. Only after taking these derivatives may one divide every reading by the common $Z_s$; a derivative of an already normalized expectation would contain additional vacuum terms.
+
+For $\rho=\beta^{-1/12}$ and $\eta=\beta^{-1/30}$, eventually $s\le\rho/2$. On the circle about $s$, $\|D_m-D\|\le2\rho$ gives the slotwise bound $\sigma_i(CD_m)\le(1+2\rho/\eta)\max(\sigma_i(D),\eta)$. At most $12V$ slots contribute with exponent $1/2$, giving $\exp(12V\rho/\eta)$. Removing $2i$ slots for tested fine rows costs at most $\eta^{-i}$ and the physical rows supply $b^{-i}$. The complementary noise terms preserve the original charge matrix and contact. The bound after the sum over subsets is precisely the factor $(\sqrt{c_b}+(b\eta)^{-1/2})^k$ of [the full minor estimate](ordinary_source_mass_and_crossing_tail.md), at most one for $b\eta\ge12$. It holds for every single unit-row word, including on the exact zero-mode strata; it does not sum absolute errors over growing lists of words.
+
+Here $\rho/\eta=\beta^{-1/20}$. Integration of the Cauchy coefficient tail costs at most
+$$
+ (1-s/\rho)^{-1}\exp\left[
+ C V\beta^{-1/40}+12V\beta^{-1/20}
+ -(h+1)\big((\pi^2/3)\beta-(\log\beta)/12-\log\mu\big)\right].
+$$
+For fixed $\mu>0$ the logarithm divided by $V\beta^{-1/80}$ tends to $-\pi^2/3$; a unit change in $h$ contributes only $O(\beta)$ in the numerator. This proves (1) for both neighboring orders as well. The original vacuum is strictly positive after integration. Using (1) for its Taylor estimator gives a relative denominator error at most $\exp(-2V\beta^{-1/80})$. The bound $\int|F_0|\,d\mu_\beta/Z_0\le\exp(CV\beta^{-1/40})$ absorbs this perturbation with the exponent in (2). Bounded gauge spectators cost at most one throughout.
+
+**Pointwise occupation law.** The left factorization of $D_m+tP$ gives $1+tP$ followed by $u+(1-u)D$, where the two eigenvalues of $u$ are $m$ and $(m+t)/(1+t)$ as specified. Left multiplication here gives a determinant identity. For $0<m<1$ its second factor is similar to $u+(1-u)^{1/2}D(1-u)^{1/2}$, the matrix whose oriented positive Pfaffian is represented by [the quaternionic occupation formula](chiral_occupation_source_integral.md). The first determinant contributes $(1+t)^{r/2}$ after taking the square root. Including the physical contact $c_b^{r/2}$ gives exactly (3). An exterior mismatch contributes $m$, an interior mismatch $(m+t)/(1+t)$. The probability law at a fixed gauge field is independent of $m$. Thus all mass coefficients of the undivided top are nonnegative. The vacuum has the same conclusion with all line masses $m$. Polynomial continuity includes $m=0$ without dividing by a vanishing vacuum.
+
+**Alternating bounds.** For each monomial $m^d$ of degree $d>0$ the sum through $h'<d$ is $(-1)^{h'}s^d\binom{d-1}{h'}$, by the alternating partial binomial sum. For $h'\ge d$ it equals zero, and constants are unchanged for every order. Positive linear combination gives the claimed pointwise lower and upper estimates; the exact integrated gap is the one added even derivative term. The orders $2j-1$ and $2j$ belong to $\{h-1,h,h+1\}$. Both integrated denominators are positive for sufficiently large $N$ by the relative vacuum error. The fieldwise top bound $T_b(0)\ge c_b^{r/2}p_0$ suffices for positivity of the integrated lower top. Indeed $c_b\ge1/3$ and $r=12V/b^4\le C V\beta^{-2/15}$ on the allowed widths; hence even the resulting floor at growing rank dominates the error in (1). Dividing the lower numerator by the upper denominator and the upper numerator by the lower denominator gives the stated enclosing ratios. Applying the ratio perturbation from (2) to each of these neighboring numerator and denominator orders gives the asserted absolute width.
+
+This is a reconstruction with a growing number of signed integrated scalar insertions at one positive physical mass. The error bound does not control the size of the reconstructed massless top relative to the original vacuum, or the sampling accuracy required for its cancellations.
+
+Signed independently by OpenAI Codex, __phase_review__.

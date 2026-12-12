@@ -1,0 +1,83 @@
+{
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_closure",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_ward",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "main_input": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+  "review_kind": "Separately tasked internal AI analytic review, same OpenAI umbrella family; not external or different-family review",
+  "verdict": "Accept native signed free-sector supplier for default partial consideration only",
+  "route": "wilson_majorana",
+  "gates": [
+    "E09",
+    "E11",
+    "F06",
+    "F08",
+    "F09"
+  ],
+  "full_gates_completed": [],
+  "ledger_changes": false,
+  "nondefault_grades_requested": false,
+  "review": {
+    "path": "n1/research/joint65_20261211/overlap70_1212/wilson_current_charge_review.md",
+    "bytes": 12753,
+    "sha256": "4f5eb1deef37da8da4a7393a1e2a26ad9598b5da3251c8d701c061ab2b38e3f4",
+    "git_blob_sha1": "357f28de1b102bc1167c1cf5260a085803268156"
+  },
+  "proof": {
+    "path": "n1/research/joint65_20261211/wilson70_1212/native_current_and_charge.md",
+    "bytes": 32634,
+    "sha256": "b84dbe0db0fad11277acbf6896aadf146f09b3db18703ea20db7a49b0639c32b",
+    "git_blob_sha1": "2a94cb0475d70b4816acdec972ac43eebbf00c23"
+  },
+  "checker": {
+    "path": "n1/research/joint65_20261211/wilson70_1212/check_native_current_and_charge.py",
+    "bytes": 11035,
+    "sha256": "842e7f9c9daea0454313805a82f28053b852629788fefc324ef35b37c0f6bca4",
+    "git_blob_sha1": "de3b5977f2d8c39d80aa8e8634744593d52f9e83"
+  },
+  "independently_retrieved_source_inputs": [
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/local_jet_sources.md",
+      "ref": "c55f809ff334d95e7ad0b5f737bd15b1fa1ddc76",
+      "git_blob_sha1": "c457c330426ce88e8751adc4e23469e6dd322cac",
+      "sha256": "c3b66f6ed576d94827266a48dfb508f4ac9c8e6825034b5a1bc581e6d171a457"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+      "git_blob_sha1": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/continuation_review.md",
+      "ref": "092be37df94c2c3f7bfec78738516e8c7c595ac2",
+      "git_blob_sha1": "cafd0fbd7e308e913f2fd8bc757345c73f2a53d9",
+      "sha256": "3e9dd6ed1a74fd879798a00b9e9222bdf4747c0032ee9e6e30257ae79cc6989e"
+    }
+  ],
+  "executed": {
+    "command": "python -I -B n1/research/joint65_20261211/wilson70_1212/check_native_current_and_charge.py",
+    "exit_code": 0,
+    "exact_assertions": 2707,
+    "physical_Haar_integrations": 0
+  },
+  "analytic_scope": [
+    "Source-contract composition on unchanged signed ultraweak sequence",
+    "Native kinetic sign, reflection, elementary contacts and coefficient two",
+    "All finite separated local singlet jet rosters and both parameter chiralities",
+    "Common free domain, local-singlet graph density, strong charge and finite-product limits",
+    "Same-chirality vacuum algebra and stated boundary sector"
+  ],
+  "excluded": [
+    "New proof of entire PR303 signed compact comparison",
+    "Raw lattice collision compatibility",
+    "Common interacting trajectory and renormalized current",
+    "Interacting charge algebra",
+    "Additional wall, string or flux sectors",
+    "Full milestone completion",
+    "Lean verification",
+    "Whole-repository verification"
+  ],
+  "last_revision_reviewed": "Replaced compact color-average phrasing by the complete finite invariant color tensors and their independently dense momentum coefficients; accepted with unchanged mathematics."
+}
