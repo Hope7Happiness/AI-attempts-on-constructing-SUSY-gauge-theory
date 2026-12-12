@@ -21590,7 +21590,7 @@
                 },
                 "wilson_majorana": {
                   "status": "partial",
-                  "closure_note": "The complementary large-action contribution to the complete original signed Ward numerator (and separately its Ward denominator), in units of the original signed partition squared, is bounded by 2^(-3N^4/2) uniformly on the declared physical family. The retained equilibrium sign is not established.",
+                  "closure_note": "The complementary large-action contribution to the complete original signed Ward numerator (and separately its Ward denominator), in units of the original signed partition squared, is bounded by 2^(-3N^4/2) uniformly on the declared physical family. The retained equilibrium sign is not established. The direct common-family manifest remains open-PR239 evidence, so this partial supplier earns no main-only credit.",
                   "closure_evidence": [
                     {
                       "source": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
@@ -21601,6 +21601,11 @@
                       "source": "55730963e6a2ea757c40539c7bab107a992be62b:n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
                       "sections": "Entire file",
                       "scope": "Uniform signed absolute tail bound at every accepted cutoff, not the retained sign"
+                    },
+                    {
+                      "source": "9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json",
+                      "sections": "The common construction family and the shared lower/upper mass-search interval",
+                      "scope": "Direct existing common-family input used by the maintained theorem and its scope review: fixed K0=1, all 3-divisible N>=36, t=N/3, beta=4 log N, and lower mass -1/2592. Its historical open-PR239 availability is preserved; the default partial supplier therefore earns no main-only credit."
                     }
                   ],
                   "hypothesis_checks": [
@@ -41127,7 +41132,7 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "wilson_majorana": {
-      "availability_basis": "Only B08.3.3 is reassessed to default partial from merged PR #512. Existing evidence and other route statuses are preserved.",
+      "availability_basis": "Only B08.3.3 is reassessed to default partial from merged PR #512. Existing evidence and other route statuses are preserved. The common-family manifest is a direct closure dependency with its unchanged open-PR239 availability. Canonical Wilson remains 701/10; main-only Wilson remains 143/5 as before PR513.",
       "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
       "latest_scope_review_commit": "55730963e6a2ea757c40539c7bab107a992be62b",
       "preserved_prior_assessment_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",

@@ -335,6 +335,13 @@ class GradedScoring(unittest.TestCase):
         review = source + ':docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md'
         self.assertEqual((atom['status'], atom['partial_status_review']), ('partial', review))
         self.assertEqual(manager.grade_of(atom), Fraction(1, 2))
+        manifest = ('9942eea8a4cdf52620a997b54ae41ccb4e47ddd1:'
+                    'n1/research/cliff40_20261126/15/b08_bv_current_defect_20261201/construction_manifest.json')
+        self.assertIn(manifest, {entry['source'] for entry in atom['closure_evidence']})
+        family = sources(live)[manifest]
+        self.assertEqual((family['availability'], family['pull_request'], family['blob_sha']),
+                         ('open_pull_request', 239, 'a220d46f9b2b9331fda57c727d194036b121e7f4'))
+        self.assertFalse(on_main(atom, live))
         gap = 'No inspected evidence proves the negative signal on the prescribed interacting running family at every required cutoff.'
         atom.update(status='open', closure_note=gap, closure_evidence=[], hypothesis_checks=[],
                     remaining_condition=gap, next_action='Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof.')
@@ -351,6 +358,13 @@ class GradedScoring(unittest.TestCase):
                          previous['route_credit_breakdown']['wilson_majorana']['completed_weight'])
         self.assertEqual(updated['route_scores']['wilson_majorana'] - previous['route_scores']['wilson_majorana'],
                          Fraction(1, 50))
+        self.assertEqual(updated['route_scores']['wilson_majorana'], Fraction(701, 10))
+        self.assertEqual(updated['main_only_route_scores'], previous['main_only_route_scores'])
+        self.assertEqual(updated['main_only_route_scores']['wilson_majorana'], Fraction(143, 5))
+        self.assertEqual(updated['explicit_grade_count'], 0)
+        tail = next(entry for entry in updated['graded_status_reassessments']
+                    if (entry['route'], entry['atom']) == ('wilson_majorana', 'B08.3.3'))
+        self.assertFalse(tail['main_only'])
         for route in ('native_original', 'native_corners', 'adjoint_overlap'):
             self.assertEqual(updated['route_scores'][route], previous['route_scores'][route])
         self.assertEqual(manager.git_blob((manager.exact_json(data) + '\n').encode()),
