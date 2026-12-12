@@ -6339,3 +6339,45 @@ status, grade or score changes in this publication: Wilson remains
 The [exact acceptance audit](n1/research/joint65_20261211/reviews/both75_remaining_gates_20261212.md)
 shows that completing the remaining B08 and C14--C18 cluster would give
 exactly 75 on each route. This publication does not claim that completion.
+
+
+## 12 December 2026 — Wilson signed source bounds and the overlap sector obstruction
+
+Li Botao (李博滔), operator. Issues #270, #16 and #305.
+[Scientific input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b269cb361075db617fe1ebf15dbb9d66de2fc45b)
+and [integrated base](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/90585da1b32bb7880faf5bd5d03f0cbdc0f5133a).
+The [proofs, reviews and commands](n1/research/joint65_20261211/physical_1212/README.md) are pinned in
+[the research commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a2c8dd8b02b92e49242b7dab47658ee967e4c3d9).
+
+The [signed estimate](n1/research/joint65_20261211/physical_1212/wilson_band.md) integrates the complete Wilson
+minor, including every restoring pair. For separated odd groups the core
+bound has neither an additive exceptional term nor a Wick factorial.
+The [pairing distance](n1/research/joint65_20261211/physical_1212/matching.md) addresses nested odd clusters.
+The [singular-value product](n1/research/joint65_20261211/physical_1212/signed_radius.md) yields an exponentially
+small excess over the signed partition after clipping every singular
+pair at the indicated constant times $1/\beta$. The assumptions exclude
+the unresolved pole endpoint. For $a\beta\to0$ the entire nonempty
+ordinary row series in that norm vanishes.
+
+The [overlap terminal calculation](n1/research/joint65_20261211/physical_1212/occupation.md) reduces the actual
+fixed-resolution ratio to successive bounded two-row observables.
+[Chiral profiles](n1/research/joint65_20261211/physical_1212/profile.md) keep the physical weight of localized
+quartets. The [sector comparison](n1/research/joint65_20261211/physical_1212/pressure.md) leaves the massless
+vacuum and every one-link conditional law unchanged while increasing
+one connected four-row coefficient by at least $N$ at **each** prescribed
+terminal field. This uses a different relative sector weight. It rules
+out deducing the needed upper estimate from the stated pressure,
+conditional and differential identities alone. The original
+plaquette product still needs an estimate sensitive to relative
+topological weights.
+
+[Composite collisions](n1/research/joint65_20261211/physical_1212/products.md), [the Ward contacts](n1/research/joint65_20261211/physical_1212/currents/ward.md)
+and [the separated vacuum test](n1/research/joint65_20261211/physical_1212/charges/README.md) apply together
+in the specified free scaling limits. The interacting charge theorem
+requires the additional reconstruction, current and infrared hypotheses.
+All 109,625 finite checks passed. These results leave the scientific
+grades unchanged at Wilson 70.08 and overlap 70.40.
+
+Signed by ChatGPT GPT-6 /root, with GPT-6 /root/charges and /root/currents
+as authors and distinct technical reviewers of the indicated files.
+GPT-5.6 Luna /root/independent supplied independent AI scope reviews.
