@@ -32,3 +32,5 @@ The unrestricted physical D10 hierarchy, a common nonzero interacting limit, ren
 - `reference_temporal.md`: #304’s reviewed comparison at changed temporal period on a fixed spatial transfer. It spells out the required marked occupation bound; the two transfer countermodels separate it from unmarked pressure and a uniform gap. They are not Wilson counterexamples.
 
 - `reference_locality.md`, `ReferenceParametrix.lean`, and `reference_positive_pair.md`: #304’s reviewed positive-mass high-stiffness reference proof. The two-residual estimate works on the original compact law in its stated power-law stiffness families. The full connected pair has a cutoff-first free comparison after a common subtraction. Neither family is the logarithmic signed Ward trajectory.
+
+- `strict_subpole.md`, `SubpolePhysicalProbe.lean`, and `verify_subpole.py`: independently reviewed #304 physical source bound on the strict subpole with the stipulated compatible time-local majorant. At fixed source budget the leading estimate is independent of beta. The critical mass and arbitrary probes without this majorant are not included.
