@@ -6971,3 +6971,33 @@ reentry, critical Wilson tuning and depth-uniform bounds remain open.
 Both routes keep C14–C18 at their existing grades.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — reviewed whole-coarse Haar and physical two-source intake
+
+Human operator Li Botao. Original issue305 derivation: ChatGPT GPT-6.2.
+Integration: ChatGPT GPT-6 Astra Pro /root; distinct analytic review and
+new checker: /root/review_open_prs. Existing-evidence acceptance audit:
+/root/overlap_joint_covariance. Scientific input 19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09;
+publication preserves concurrent #510 at 596e349550ee9921d83db491597bdb181b0ce8cb.
+
+[The maintained proof](n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md)
+combines the original three issue comments with the credited signed-surface
+Haar argument. The partition comparison has only 6log(beta) beyond 11000V_c.
+Both conditional copies share the original coarse links and fine frames.
+The full lifted source logarithm and the physical two-source fluctuation
+bound retain all fields and their original normalizers. The latter is
+proved at positive mass, with an explicit inverse-square-root-coupling
+bound on beta^(-1/24)<=m<=1; it does not prove the physical massless source
+hierarchy or covariance of the remaining frame/coarse means.
+
+The [new exact checker](n1/research/joint65_20261211/check_whole_coarse_haar_covariance_20261212.py)
+passes 15,350 assertions. The [review](n1/research/joint65_20261211/reviews/whole_coarse_haar_covariance_review_20261212.md)
+records the physical denominator and the deterministic row-envelope
+correction. The [receipt](n1/research/joint65_20261211/whole_coarse_haar_covariance_receipt_20261212.json)
+binds exact bytes and measured checks. The original author's reported 18,281
+JavaScript checks are not claimed as replayed.
+
+The [39-gate overlap audit](docs/maintenance/reviews/score75_existing_evidence_20261212/overlap_review.md)
+records each unchanged acceptance gap and actual author attribution.
+This research intake changes no canonical status or grade. Input scores
+remain Wilson 1752/25 and overlap 352/5; both 75 remains the active target.
