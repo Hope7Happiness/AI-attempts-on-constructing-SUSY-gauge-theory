@@ -8024,3 +8024,84 @@ the nonzero mass floor. Mass tuning and normalization
 at physical resolution on the tuned family remain open.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Product Haar at zero mass and the coarse Wilson sign test
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14, C15, C17 and C18.
+Input main **86ea1af8b6b3bb87bd4ff701d84d06848e14303d**.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
+
+The massive logarithm left the original vacuum at $m=0$
+uncontrolled. On $N=32\cdot 3^j$, $\beta/\log N$ in
+a compact positive interval, let $W_x$ be all terminal
+straight positive products based at fine origin $x$, and
+$dW$ independent Haar. In the original thermal overlap
+vacuum with the full collar and positive exponent,
+
+$$
+ \sup_{0\le m\le1}\sup_x
+ d_{\rm TV}(\mathcal L_m(W_x),dW)\le C\beta^{-1/440}.
+$$
+
+Vertex rotations leave straight winding classes. A second
+argument aligns circle rotations along disjoint words,
+deforms only the auxiliary integration variables, and
+compares the Pfaffian pointwise with a real mass using
+opposite imaginary shifts. Even moments of the translated
+average then give the full result, including windings.
+The complete massless terminal top normalized by its own
+integral satisfies the estimate averaged over test origins.
+
+For actual intermediate spacings $b=3^i$, $b/\beta\to\infty$
+and $n=N/b\to\infty$, evaluating the mass-one Wilson kernel
+afresh on the straight gauge products gives an atomless
+limiting spectral measure of support $[-7,7]$. A change
+of $o(n^4)$ links cannot restore any fixed gap with high
+probability. The test concerns imposing the original guard
+on the unrestricted raw products. The fine gap and
+conditional small-field estimates are unaffected.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [One-direction rotations](n1/research/overlap_adjoint_20261205/directional_haar_concentration_dec12.md) | [ae0339f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ae0339fd33e568e5265b5793afbb495a1001e06b) | [174,594](n1/research/overlap_adjoint_20261205/directional_haar_concentration_dec12_review.md) | 84,358 |
+| [Remaining classes](n1/research/overlap_adjoint_20261205/massless_terminal_transport_dec12.md) | [bfdc074](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bfdc074abab528b60e4b8c2054aff93025262e40) | [11,626](n1/research/overlap_adjoint_20261205/massless_terminal_transport_dec12_review.md) | 8,100 |
+| [Complex comparison](n1/research/overlap_adjoint_20261205/imaginary_link_shifts_dec12.md) | [a821f23](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a821f23a1d702de4a7e9fd03715a6c04b8192f41) | [10,231](n1/research/overlap_adjoint_20261205/imaginary_link_shifts_dec12_review.md) | 15,594 |
+| [Many lines](n1/research/overlap_adjoint_20261205/many_line_cancellation_dec12.md) | [f8d7cad](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f8d7cad1a1cfa1ddaaa8a312294217384e2eb933) | [40,459](n1/research/overlap_adjoint_20261205/many_line_cancellation_dec12_review.md) | 37,455 |
+| [Full Haar law](n1/research/overlap_adjoint_20261205/full_terminal_haar_dec12.md) | [6e613ac](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e613ac6c16baa59f1fc7128524c65043cb9a33b) | [74,263](n1/research/overlap_adjoint_20261205/full_terminal_haar_dec12_review.md) | 77,492 |
+| [Interval count](n1/research/overlap_adjoint_20261205/wilson_kernel_log_count_dec12.md) | [b4f3d04](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b4f3d045de080374504783edb0a2281c581cfd49) | [18,797](n1/research/overlap_adjoint_20261205/wilson_kernel_log_count_dec12_review.md) | 32,641 |
+| [Spectrum](n1/research/overlap_adjoint_20261205/coarse_wilson_spectrum_dec12.md) | [ca834a1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ca834a1ff6a974ac9d183f27766b87e4d17e4367) | [7,548](n1/research/overlap_adjoint_20261205/coarse_wilson_spectrum_dec12_review.md) | 19,223 |
+
+Distinct internal AI technical reviews by OpenAI Codex GPT-6
+/root/overlap_review and internal AI scope assessments by
+/root/scope on [directional transport](n1/research/overlap_adjoint_20261205/terminal_transport_scope_dec12.md),
+[complete terminal law](n1/research/overlap_adjoint_20261205/full_terminal_haar_scope_dec12.md) and
+[the spectral obstruction](n1/research/overlap_adjoint_20261205/coarse_wilson_scope_dec12.md).
+The spectrum proof at 63c0180 is unchanged. Its finite checker
+used Clifford matrices with reversed grading product.
+At ca834a1 it uses the literal November spin matrices and
+checks the grading product and all four spinJ identities.
+Replayed on Darwin, Python 3.14.3, SymPy 1.14.0.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_directional_haar_concentration_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_massless_terminal_transport_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_imaginary_link_shifts_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_many_line_cancellation_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_full_terminal_haar_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_wilson_kernel_log_count_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_coarse_wilson_spectrum_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+All 274,863 submitted finite assertions and 337,518
+independent assertions passed. Index, milestone, coordination
+and whitespace checks passed. The physical terminal insertion
+at its own grid, the top ratio in original vacuum units and
+reentry of the full interaction remain open. No score changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
