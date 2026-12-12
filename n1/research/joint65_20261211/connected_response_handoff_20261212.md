@@ -9,6 +9,7 @@ verification. Date: 12 December 2026, Asia/Shanghai.
 
 Input main: `bd90f3b276f005664e51824c187ce37bf34cb9d9`.
 Existing workstreams: Issues #134, #270 and #305.
+Publication also preserves the subsequently merged [PR #453](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/453) at `247f3bec76dd6ed9df15159e7705d622cd3783c0`, including all eight Creutz-response and mixed-source research/review files. Those independent results retain their stated scopes and default partial grades.
 Target: each original formulation reaches 75 under the current unchanged
 canonical acceptance statements.
 

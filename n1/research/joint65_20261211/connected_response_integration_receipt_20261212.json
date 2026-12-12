@@ -42,8 +42,8 @@
     },
     {
       "path": "n1/research/joint65_20261211/connected_response_handoff_20261212.md",
-      "git_blob": "38c6d3a5681d4b671ef08147b95b5ea16893afb4",
-      "sha256": "a86208b7f8b321ac0fe388f85c09fa132712e402771184fc2dc47a6c1d0a30f8"
+      "git_blob": "d4060e9ae332d394736b98c96b47f67b54384141",
+      "sha256": "41f6c674a51f515e93a85fe4c57a5ff9d1de79d863e663413f9d013c88525b1b"
     },
     {
       "path": "n1/research/joint65_20261211/overlap_complete_hard_gradient_20261212.md",
@@ -118,5 +118,40 @@
     "Finite-coupling joint hard integration uniform on refining family",
     "Exact frame-generated source functional and coarse means",
     "Original physical normalization and arbitrary-depth next-input admission"
+  ],
+  "publication_main": "247f3bec76dd6ed9df15159e7705d622cd3783c0",
+  "concurrent_research_preserved": [
+    {
+      "path": "n1/research/joint65_20261211/check_creutz_response_dec12.py",
+      "git_blob": "96ef0def873ca39109b4cc8e881b793f31b87e4e"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_mixed_stop_exclusion_dec12.py",
+      "git_blob": "83f67a0fe07c23d4660013717bf7fe1473076404"
+    },
+    {
+      "path": "n1/research/joint65_20261211/creutz_response_dec12.md",
+      "git_blob": "a9e8d13e15d12ecf0e5cbad2e574240345787795"
+    },
+    {
+      "path": "n1/research/joint65_20261211/mixed_stop_exclusion_dec12.md",
+      "git_blob": "be3290af8f3a57e7081111d2837e7074e270caee"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/creutz_scope.md",
+      "git_blob": "6154329a2e39707eaf7df744b0566129a275b03a"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/creutz_technical.md",
+      "git_blob": "13b2ba81f234f0cf761968552a973d05347b9f22"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/mixed_stop_technical.md",
+      "git_blob": "a73f0ab1c545da2c7798ad1e54a79ba576d29ef8"
+    },
+    {
+      "path": "n1/research/joint65_20261211/signed_surface_dec12.md",
+      "git_blob": "57d14e93a5474be5fd5cf7591344fdd4e6ce8c2f"
+    }
   ]
 }

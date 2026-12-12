@@ -6553,6 +6553,67 @@ retain the default partial grades on both routes.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
 
+## 12 December 2026 — A common Creutz measurement and mixed retained sources
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14, C16, C18. Operator Li Botao. Author OpenAI Codex GPT-6.
+[Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bd90f3b276f005664e51824c187ce37bf34cb9d9),
+[Creutz and pressure proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/940d35d6940f4b633e14038a24a0a79726f1aec8),
+[mixed sources](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/075794e03b78257236a7b296254582252ad772bb).
+
+For $N=32\cdot3^j$, $V=N^4$, $u=\beta/\log N$ in a positive compact
+interval and $R=\lfloor(\log N)^{1/144}\rfloor$, the [four rectangle
+calculation](n1/research/joint65_20261211/creutz_response_dec12.md) gives
+
+$$
+ \left|-R^2\log N\log
+ \frac{\langle W_{R+1,R+1}\rangle\langle W_{R,R}\rangle}
+      {\langle W_{R+1,R}\rangle\langle W_{R,R+1}\rangle}
+ -\frac{3(2+\pi)}{4\pi^2u}\right|\le C_M/R .
+$$
+
+Use a spatial plane in the original signed Wilson theory at
+$|m|\le M/\beta$, and the full massless overlap law. A common
+measured target has separate locally invertible couplings and a
+regular overlap Ward fit. The [signed surface estimate](n1/research/joint65_20261211/signed_surface_dec12.md)
+bounds the error in the Wilson pressure per site at the same
+bare parameters by $C/N$ uniformly on compact mass intervals in
+$(-1,\infty)$.
+
+With $\eta=(1+\log\beta)/\lfloor\beta^{1/12}\rfloor$, the
+[mixed-stop bound](n1/research/joint65_20261211/mixed_stop_exclusion_dec12.md) suppresses
+the exceptional integral by $e^{-AV\eta}$ in original vacuum units
+for arbitrarily large fixed $A$ after choosing the event threshold.
+It includes all later coordinate subsets together and up to
+$\lfloor V\eta/\log N\rfloor$ earlier coordinates with fixed
+polynomial weights, preserving cross contacts and saturated fields.
+
+OpenAI Codex /root/overlap_review supplied the [technical review](n1/research/joint65_20261211/reviews/creutz_technical.md)
+and [mixed-source addendum](n1/research/joint65_20261211/reviews/mixed_stop_technical.md).
+GPT-5.6 Luna /root/scope supplied the independent [scope and grade
+review](n1/research/joint65_20261211/reviews/creutz_scope.md). Both reviews are internal AI work.
+
+I ran the following from the root under Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_creutz_response_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_mixed_stop_exclusion_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The two scripts passed 194,046 and 40,395 finite checks. Repository
+checks passed. The physical length of the measurement tends to zero.
+The Wilson critical mass, fixed positive physical coupling condition
+and source bounds on the complementary event remain open. Both
+routes retain the default partial grades at C14, C16 and C18.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
 
 ---
 
