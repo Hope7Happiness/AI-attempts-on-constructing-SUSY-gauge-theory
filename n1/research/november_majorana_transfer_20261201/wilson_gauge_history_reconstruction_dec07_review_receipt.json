@@ -1,0 +1,56 @@
+{
+  "artifacts": [
+    {
+      "bytes": 20729,
+      "git_blob_sha1": "655c241ca7959556fbfb745e54698ef8bfd27498",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+      "sha256": "08e94e6de1fc5465cda67c31c2f4fcee8050fc486904fa9698907198c7bb318c"
+    },
+    {
+      "bytes": 12717,
+      "git_blob_sha1": "ba09df0a1a2e8a67499a8b54a0ad295e0681db73",
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py",
+      "sha256": "7b578f09a86cfe3ed4a5cea3e98befedd3f9c3f7f8e402ff3089f92705457821"
+    },
+    {
+      "bytes": 1740,
+      "git_blob_sha1": "e1ad57e23e06a54c4d5a9178d19da4f69f054f1d",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_checks.json",
+      "sha256": "40fb44b84609dd193c2a894a75dc85ab8cbdd1bdf177d8d09d493f2fe67390b6"
+    },
+    {
+      "bytes": 4839,
+      "git_blob_sha1": "b493ae29d606fc54b63d1ebfb63f450c351fa04c",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_sources.json",
+      "sha256": "f7df6758bef09384a93789468fc7a5ab8d3976c0959fe93c878548f0ca40c02b"
+    },
+    {
+      "bytes": 7980,
+      "git_blob_sha1": "5ed17af0f5058691f3ecfcf281c97b892f585b23",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_review.md",
+      "sha256": "cfb110ec0653ac45597a46ab4d443a26aa5dc1de64718a0b502d9e790566e4a1"
+    },
+    {
+      "bytes": 4358,
+      "git_blob_sha1": "8214b431bcd81cb46083fccc3eff238521aead95",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md",
+      "sha256": "a1b4c8c53b5a37ff0b6be041cc2306f15c5b92cbecf34efe12ebbb70a0e4dec4"
+    }
+  ],
+  "author_family": "OpenAI",
+  "author_reviewed": "ChatGPT GPT-6 Astra Pro /root/majorana",
+  "command_actually_run": "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauge_history_reconstruction_dec07.py --source-root .mirror/majorana_inputs",
+  "exact_finite_check_total": 689,
+  "human_operator": "Li Botao",
+  "immutable_input_hash_audits": 6,
+  "input_ledger_git_blob": "3a2e8ba5099defa4eda009ba133d136f72dc01a1",
+  "input_main": "40753c018e513e1c0114269c7270aa2318530ee5",
+  "milestone": "D08",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "reviewer_family": "OpenAI",
+  "route": "wilson_majorana",
+  "scope": "Distinct internal AI mathematical and scope review, plus independent exact finite replay. No external human refereeing, full interacting Haar integral, numerical continuum evaluation or Lean build.",
+  "separate_finite_period_counterexample": "passed: 32/257 < 68/257",
+  "title": "Independent analytic and D08 scope review receipt",
+  "verdict": "partial, default grade 1/2; full acceptance remains incomplete"
+}

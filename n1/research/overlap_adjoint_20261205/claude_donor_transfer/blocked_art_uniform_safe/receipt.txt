@@ -1,0 +1,49 @@
+# W26 receipt (2026-12-05T17:49:46Z); python3 3.13.2 numpy 2.2.6 mpmath 1.3.0
+## sha256
+bc0eb8ced3c4f0ce4da777e3e034a9b3c6557bc3a330b9e204ebe1bb3655c7d0  w26_cert.py
+bda12e50728203fea25d10708c5f7e97f76a2b77b3bdc0e111854b9924607a4b  w26_ivl_w11.py
+9bb98b26fdd1662fbebbf7cfbd7ca6dc90cb91ebaab86bb708128e3430b12942  w26_estar.py
+c8259fa6fc363335706808355ce4e03c5148e9cc12e06e871feda66b225fe53b  w26_check.py
+0c85b2a4e1a00812dcfa31d0656e5d4d8a75f2e6b8bf1dec12879e627ebfeb06  w26_symbol.py
+13498a6366e9be501f95b17d8cb7fe44cdc1ab5c0bf746ac027eeddd7181348d  w26_moments.py
+f8f09496c479c405f513b48677fcae4481ccb438134a1e3ad736a9475dbd3ea5  probe_sup.py
+e24b00dfaca1685dcd59cefcd8df28a2ddefd73aa42579d4bdb89fdaa7064d71  fill_doc.py
+ebce5e2ccea24fd1eadad8b1c4469a2c701074856466eaa28a55a4f3c49db646  make_receipt.sh
+4cecb9b2b4e5fc6d86da00ee38473e5f152b83c616977c4fa042e1b03ea850c6  doc_template.md
+fbc0eeffd2beabe3efeaa9799db5d99183effc366215bf3884cafeaea22fedd6  cert_b9_03.out
+fd505fb021f22f281c09d562f7cedaf2620b39ed1823959d70ad5e6eb1e34659  cert_b27_03.out
+6823ce3050c72e07165aeb04b3ea1505b57dfd0f2218896320423a2b487ed77c  estar.out
+adf96affd298d8ee64de7d041c1f555bacf8dba183d14ddaf1be42864605a9b2  check.out
+30d8dc87f41c08a3b720661d816ffd46fa99b23bd72f53c8cb84c6dde663b49f  probe_sup.out
+adf8e3ca418944b62a99dd28ddbc1dab1f296e198575c2021c56b0ec785b792d  mom_b27_N24.json
+2401a8889fe2225a13f079af778d0e6350864696341f8e877b7fe2b043d47587  mom_b27_N32.json
+2844ba851704d12be0381b66cc1e8196811d6e865500c370b373bcdbecaa2f47  mom_b3_N32.json
+ed36c1dccf3fb4ceda94d91331f3a566f357ddbf952c568af197210457b16461  mom_b9_N24.json
+eee35ad7908adae3c2a8998b77eb4fb1a7ecb8d641d9c5f19ee46c2f2f678736  mom_b9_N32.json
+5817ecb67dd316343ae05c5c6a79b63d9076504c2b9dfa26a515f46b9ba07a14  mom_inf_K12_N24.json
+010320fe94844817ab8504b4a63bf1efa762ac951e06eb66689169eb242a9602  mom_inf_K16_N24.json
+ba408bd2ce2b90fa92e66bcbb683489fd4f3f0dfef4a5ca5aa10ccba329d1303  mom_inf_K8_N24.json
+21e6eca71f9733e338aee3944e0ee71b0a8a3fc952d04c28705503dbc4c4f022  mom_inf_K8_N32.json
+7886c7a611c05b3d292509834f4f312f8fb5e3e0fb34614ec4efa25b95a53ef6  blocked_art_uniform_safe.md
+## ../w11/ivl.py (source of w26_ivl_w11.py)
+bda12e50728203fea25d10708c5f7e97f76a2b77b3bdc0e111854b9924607a4b  ../w11/ivl.py
+## peak RSS [bytes], wall [s]
+cert_b9_03.time 276463616 698.55
+cert_b27_03.time 318701568 1453.40
+estar.time 22740992 0.06
+check.time 407339008 58.31
+check_probe.time 354959360 3.08
+probe_sup.time 184221696 72.86
+mom_b27_N24.time 274759680 63.09
+mom_b27_N32.time 595722240 166.59
+mom_b3_N32.time 516669440 4.55
+mom_b9_N24.time 251658240 4.76
+mom_b9_N32.time 562380800 6.33
+mom_inf_K12_N24.time 231014400 21.19
+mom_inf_K16_N24.time 304381952 55.76
+mom_inf_K8_N24.time 210763776 7.60
+mom_inf_K8_N32.time 534233088 14.55
+## run order (local time, 2026-12-05)
+w26_cert.py last modified 09:21:29; cert_b9_03 and cert_b27_03 started 09:24:40 (finished 09:36:18, 09:48:53); w26_check.py modified 09:30:58, check.out 09:37:49; estar.out 09:38:07 (M=2.4 >= M9=2.3999897606368736, M27=2.3999994083829725).
+Commands: python3 -I -W ignore w26_cert.py {b9,b27} 0.3 32 6 24 2.4; python3 -I w26_estar.py 0.3 2.4; python3 -I -W ignore w26_check.py 0.3 40; python3 -I w26_moments.py b N [K]; python3 -I fill_doc.py.
+All processes started by W26 terminated; max peak RSS 595722240 bytes (mom_b27_N32); at most 2 compute processes at a time.

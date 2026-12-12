@@ -1,0 +1,78 @@
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:427: RuntimeWarning: divide by zero encountered in matmul
+  P = Q.conj().T @ Q
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:427: RuntimeWarning: overflow encountered in matmul
+  P = Q.conj().T @ Q
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:427: RuntimeWarning: invalid value encountered in matmul
+  P = Q.conj().T @ Q
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:431: RuntimeWarning: divide by zero encountered in matmul
+  "||Q chi - chi' Q||_F": float(np.linalg.norm(Q @ chi_f - chi_c @ Q)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:431: RuntimeWarning: overflow encountered in matmul
+  "||Q chi - chi' Q||_F": float(np.linalg.norm(Q @ chi_f - chi_c @ Q)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:431: RuntimeWarning: invalid value encountered in matmul
+  "||Q chi - chi' Q||_F": float(np.linalg.norm(Q @ chi_f - chi_c @ Q)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:432: RuntimeWarning: divide by zero encountered in matmul
+  "||tau(Q^*YQ) - Q^* tau'(Y) Q||_F": nrm(tau_mat(Q.conj().T @ Yr @ Q, nf, 3) - Q.conj().T @ tau_mat(Yr, nc, 3) @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:432: RuntimeWarning: overflow encountered in matmul
+  "||tau(Q^*YQ) - Q^* tau'(Y) Q||_F": nrm(tau_mat(Q.conj().T @ Yr @ Q, nf, 3) - Q.conj().T @ tau_mat(Yr, nc, 3) @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:432: RuntimeWarning: invalid value encountered in matmul
+  "||tau(Q^*YQ) - Q^* tau'(Y) Q||_F": nrm(tau_mat(Q.conj().T @ Yr @ Q, nf, 3) - Q.conj().T @ tau_mat(Yr, nc, 3) @ Q),
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:433: RuntimeWarning: divide by zero encountered in matmul
+  "||tau(P)-P||_F": nrm(tau_mat(P, nf, 3) - P), "||[chi,P]||_F": nrm(chi_f @ P - P @ chi_f)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:433: RuntimeWarning: overflow encountered in matmul
+  "||tau(P)-P||_F": nrm(tau_mat(P, nf, 3) - P), "||[chi,P]||_F": nrm(chi_f @ P - P @ chi_f)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:433: RuntimeWarning: invalid value encountered in matmul
+  "||tau(P)-P||_F": nrm(tau_mat(P, nf, 3) - P), "||[chi,P]||_F": nrm(chi_f @ P - P @ chi_f)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:447: RuntimeWarning: divide by zero encountered in matmul
+  Af = chi_f @ Af
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:447: RuntimeWarning: overflow encountered in matmul
+  Af = chi_f @ Af
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:447: RuntimeWarning: invalid value encountered in matmul
+  Af = chi_f @ Af
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:401: RuntimeWarning: divide by zero encountered in matmul
+  return (U * np.sign(lam)) @ U.conj().T, lam
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:401: RuntimeWarning: overflow encountered in matmul
+  return (U * np.sign(lam)) @ U.conj().T, lam
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:401: RuntimeWarning: invalid value encountered in matmul
+  return (U * np.sign(lam)) @ U.conj().T, lam
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:321: RuntimeWarning: divide by zero encountered in matmul
+  "||P^2-P||,||P-P^*||": [nrm(P @ P - P), nrm(P - P.conj().T)]}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:321: RuntimeWarning: overflow encountered in matmul
+  "||P^2-P||,||P-P^*||": [nrm(P @ P - P), nrm(P - P.conj().T)]}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:321: RuntimeWarning: invalid value encountered in matmul
+  "||P^2-P||,||P-P^*||": [nrm(P @ P - P), nrm(P - P.conj().T)]}
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:475: RuntimeWarning: divide by zero encountered in matmul
+  epsW = Q.conj().T @ eps_c @ Q + chi_f @ (one - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:475: RuntimeWarning: overflow encountered in matmul
+  epsW = Q.conj().T @ eps_c @ Q + chi_f @ (one - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:475: RuntimeWarning: invalid value encountered in matmul
+  epsW = Q.conj().T @ eps_c @ Q + chi_f @ (one - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:476: RuntimeWarning: divide by zero encountered in matmul
+  r["||eps_W^2-1||_F"] = nrm(epsW @ epsW - one)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:476: RuntimeWarning: overflow encountered in matmul
+  r["||eps_W^2-1||_F"] = nrm(epsW @ epsW - one)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:476: RuntimeWarning: invalid value encountered in matmul
+  r["||eps_W^2-1||_F"] = nrm(epsW @ epsW - one)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:481: RuntimeWarning: divide by zero encountered in matmul
+  Wu = Q.conj().T @ (0.5 * (np.eye(nc * 12) + sg * eps_c)) @ Q + 0.5 * (one + sg * chi_f) @ (one - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:481: RuntimeWarning: overflow encountered in matmul
+  Wu = Q.conj().T @ (0.5 * (np.eye(nc * 12) + sg * eps_c)) @ Q + 0.5 * (one + sg * chi_f) @ (one - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w33/w33_check.py:481: RuntimeWarning: invalid value encountered in matmul
+  Wu = Q.conj().T @ (0.5 * (np.eye(nc * 12) + sg * eps_c)) @ Q + 0.5 * (one + sg * chi_f) @ (one - P)
+      256.70 real       255.23 user         1.01 sys
+           790577152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              369579  page reclaims
+                 392  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 272  voluntary context switches
+               25993  involuntary context switches
+       4580395010613  instructions retired
+        918597023318  cycles elapsed
+           794166328  peak memory footprint

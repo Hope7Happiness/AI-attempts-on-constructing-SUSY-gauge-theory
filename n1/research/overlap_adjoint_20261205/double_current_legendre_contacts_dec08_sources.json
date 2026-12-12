@@ -1,0 +1,81 @@
+{
+  "task": "overlap-adjoint-20261205",
+  "issue": 305,
+  "route": "adjoint_overlap",
+  "milestone": "E13",
+  "input_commit": "51cb9d33f07992c315dd99a49c2f6187e4b455eb",
+  "input_tree": "115ed626ce2f74a26ae8427aeda0b1ad93193fb0",
+  "human_operator": "Li Botao",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root/overlap",
+    "ChatGPT GPT-6 Astra Pro /root (second-mark sign, stress Clifford contraction, singlet filtration)"
+  ],
+  "source_files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "bytes": 17934
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07.md",
+      "git_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+      "sha256": "bc9fd3154dc2337500290b2988c7ed81bdd05d5cfc8a218d6685a36b4ad43ec1",
+      "bytes": 17877
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md",
+      "git_blob": "73708757cad3fc2c050edf3ba5194a867465bc37",
+      "sha256": "1447b6c13945da3ce6c0b3807da0c83af007575b9677f39a1a60b0d5bcaaf984",
+      "bytes": 19146
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/chiral_supercurrent_contact.md",
+      "git_blob": "390a645bc9854d92fbb273236efeeeacede9a281",
+      "sha256": "35b014e77a59aea6ff007743f80705ec722df13c168604b88fdeceace4c34b7a",
+      "bytes": 9346
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+      "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "sha256": "7454e7911cc235dcf697b40f58f889749c56b99ca959f2c15602c1bb9c517645",
+      "bytes": 11096
+    }
+  ],
+  "upstream_read": {
+    "repository": "yang-mills-group/OpenAI-chiral-20261115",
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "path": "YM/CF/Lattice/Overlap.lean",
+    "declarations": [
+      "WilsonFrame.overlap",
+      "WilsonFrame.gw"
+    ],
+    "lines_read": "1-65 (complete file; overlap at line 52, gw at lines 57-63)",
+    "role": "Original half-overlap normalization and Ginsparg-Wilson algebra, inherited through the independently established full-Majorana Legendre input. No restricted-column or donor continuum theorem is transferred."
+  },
+  "output_files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md",
+      "git_blob": "b7e0a3ef6ad909ba5007fa9b676501a9a087f98a",
+      "sha256": "065c11a4e66e7498bcd199f1358b5f7bf72284ea93053d2dff0160145ef764f3",
+      "bytes": 27950
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py",
+      "git_blob": "c1423ce284bebe5c62368488d952045f4b442675",
+      "sha256": "5576008bb89986a8f96e83c788847da9a2e055bf03151168fb54c72c1ed94444",
+      "bytes": 21180
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08_checks.json",
+      "git_blob": "dcc146ef116570fd6dd36055c9006023110f2be3",
+      "sha256": "a688d4b9ea3050c8d39d18ca198844e257ce55788ab6e87952d22ba63cfad228",
+      "bytes": 46658
+    }
+  ],
+  "commands_run": [
+    "python3 -I -B n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py"
+  ],
+  "assertions_passed": 804,
+  "scope": "Complete finite marked-source and Clifford identities; exact original current-singlet filtration and inverse amplification. No physical Haar numerical integral, new continuum estimate, or score award."
+}

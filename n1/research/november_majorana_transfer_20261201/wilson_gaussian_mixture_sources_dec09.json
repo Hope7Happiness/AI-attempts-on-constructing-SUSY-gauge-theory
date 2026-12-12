@@ -1,0 +1,116 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "authors": [
+    "ChatGPT GPT-6 Astra Pro /root",
+    "ChatGPT GPT-6 Astra Pro /root/wilson_dec09"
+  ],
+  "candidate_gate": "C15",
+  "candidate_grade": "Default partial only after distinct full-criterion analytic review; no score is awarded by this manifest.",
+  "first_missing_supplier": "An actual unintegrated complete fermionic output class preserved under the next original block, including lifted scalar, singular components and all generated interactions.",
+  "inputs": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "cache_name": "current_and_ward.md",
+      "bytes": 17273,
+      "role": "Full original canonical Wilson operator, charge and negative exponent.",
+      "immutable_bytes_verified": true
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "cache_name": "exact_blocking.md",
+      "bytes": 10334,
+      "role": "Actual entire normalized block kernel, physical field dilation, complete Q and original coarse gauge products.",
+      "immutable_bytes_verified": true
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Reservoir/Pixels.lean",
+      "git_blob": "a936323955675217d8411c3479c583acbffd609d",
+      "cache_name": "Pixels.lean",
+      "bytes": 5871,
+      "role": "Read visible_ratio and active_step with actual-run, positive normalization and complete density hypotheses. No donor physical source bound or renormalization trajectory is inferred.",
+      "immutable_bytes_verified": true
+    }
+  ],
+  "arithmetic_engine": {
+    "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+    "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+    "scope": "Frozen finite exact exterior arithmetic only."
+  },
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md",
+      "git_blob": "2b71a2fc89a1281b6aee9478d196638674e822a6",
+      "sha256": "958a9d6bbbdf4f00b02f2a5e7c512f63713936a7f392686e3cdaf4d5da4eae81",
+      "bytes": 15718
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py",
+      "git_blob": "77c31f369c662762aaf81e5a2524b78ab4b8e45e",
+      "sha256": "5594ef26a1089954d83357c0840a72a43cbd47302338fb216d48e7aa7b659001",
+      "bytes": 18080
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_checks_dec09.json",
+      "git_blob": "fb246b41c92e6ae248857c3dc6be1bb02d97edd9",
+      "sha256": "1b127ba9deadee4043d623240e9d4d76da9b80455235eb6d982643e878579dbd",
+      "bytes": 123142
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_source_audit_dec09.json",
+      "git_blob": "afe41a59f24c42a19d4b7101f4f72d1b9ee971bb",
+      "sha256": "b97d2ad9cc53efe4afac6ba00cd676bb4bff821242be39bdf17c21ce22b44634",
+      "bytes": 1696
+    }
+  ],
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gaussian_mixture_dec09.py"
+  ],
+  "source_audit_executed": "Separate Python git-blob verification of the three exact cached files listed in inputs; all actual hashes equal the immutable expected values.",
+  "finite_assertions_passed": 2479,
+  "separate_source_identity_assertions_passed": 3,
+  "finite_scope": "Three-site and nine-site charge-compatible four-spinor algebra fixtures, explicitly not full four-dimensional3^4 cells. Separate three-color lift retains all12 internal output coordinates, full scalar, all density and logarithm degrees, directional coefficients and original vacuum-zero saturated source. Every finite Gaussian integration and source transform uses the negative exponent.",
+  "exact_composition_controls": [
+    {
+      "fixture": "singular",
+      "first_scalar": "43264/729",
+      "second_scalar": "729/43264",
+      "composite_scalar": "1",
+      "composite_contact": "4/9"
+    },
+    {
+      "fixture": "nonnormal",
+      "first_scalar": "343",
+      "second_scalar": "4941/343",
+      "composite_scalar": "4941",
+      "composite_contact": "4/9"
+    }
+  ],
+  "excluded_claims": [
+    "C15 completion",
+    "Gaussian blocked action",
+    "replacement of Wilsonian kinetic coefficient by integrated source inverse",
+    "cutoff-uniform physical vacuum scalar",
+    "ordinary massless propagator bound",
+    "volume-independent all-coordinate coefficient sum",
+    "local gauge-analytic interaction norm",
+    "next critical running parameters",
+    "automatic overlap transfer",
+    "continuum certificate"
+  ]
+}

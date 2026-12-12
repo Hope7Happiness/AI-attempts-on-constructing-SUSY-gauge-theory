@@ -1,0 +1,54 @@
+{
+  "arithmetic": "exact Gaussian rationals, Python standard library",
+  "finite_check_counts": {
+    "complex_reflection_hermiticity": 90,
+    "dyadic_iterated_squared_norm_checks": 48,
+    "dyadic_one_step_squared_norm_checks": 12,
+    "exact_L1_shift_controls": 13,
+    "full_circle_half_history_equalities": 225,
+    "reflected_gram_principal_minors": 279,
+    "transfer_positive_principal_minors": 13,
+    "unit_vector_normalizations": 9
+  },
+  "finite_check_total": 689,
+  "finite_period_negative_control": {
+    "conclusion": "finite thermal reflection positivity does not imply forward-shift contraction",
+    "period_in_lattice_steps": 8,
+    "positive_slice_times": [
+      2,
+      3
+    ],
+    "reflected_squared_norms": [
+      "32/257",
+      "68/257"
+    ]
+  },
+  "scope": "Finite trace, positivity, dyadic and L1 controls only; no interacting Haar integral, continuum numerical evaluation or Lean build.",
+  "source_audit": [
+    {
+      "cache_file": "all_slab_majorana_transfer.md",
+      "git_blob_sha1": "e43f6139774cd87ca54f764fa8f9705667c8726c"
+    },
+    {
+      "cache_file": "source_transfer_theorem.md",
+      "git_blob_sha1": "75324f1cb1179284b54652d2eb2dc8f16e2087a5"
+    },
+    {
+      "cache_file": "wilson_equation_distributions_dec07.md",
+      "git_blob_sha1": "3e30c28545f76b2563ca8681e35fe39fafca7275"
+    },
+    {
+      "cache_file": "graded_pair_transfer.md",
+      "git_blob_sha1": "5cbe45f5ff525637b58e04eddb7384cef6aec638"
+    },
+    {
+      "cache_file": "GChess.lean",
+      "git_blob_sha1": "69d8e6889e919100388ba39dbf2999be4b83be92"
+    },
+    {
+      "cache_file": "temporal_balance_README.md",
+      "git_blob_sha1": "7cda0aadf6a9b7b81f4d7a584e3a513a6ea68699"
+    }
+  ],
+  "status": "passed"
+}

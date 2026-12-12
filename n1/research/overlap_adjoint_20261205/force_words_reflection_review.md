@@ -1,0 +1,9 @@
+# Review of separated gluino-equation reflection
+
+Issue #305. I reviewed [the equation-word proof](force_words_reflection.md), Git blob `3f485e454f5fab097a436b6f4bd29f7f2ee6deb0`, against the original temporal Majorana reflection, positive quadratic exponent and marked hopping bound.
+
+The charge identity $D^TC=CD$ gives $-(D+\epsilon)C^{-1}$ as the ordered equation-equation covariance and $-C^{-1}$ for equation-ordinary. Reflection reverses order and sends $C^{-1}$ to $-C^{-1}$ under congruence. The two signs cancel in a reflected internal Wick subtraction. For degree $k$ the order reversal of the first $k$ equation rows and the Pfaffian of the off-diagonal block both contribute $(-1)^{k(k-1)/2}$. Their product is one. After multiplication by the original Pfaffian these are polynomial identities through $\epsilon=0$. For a strict bare test in the positive half, every possible cross equation-ordinary covariance is zero by its spatially onsite, equal-time Kronecker delta. All remaining internal force contractions cancel, even if ordinary sources alone could saturate a kernel.
+
+The two periodic time arcs in (3) both exceed $\tau/a$ eventually. The signed seam preserves the norms and supports. The hopping range $2\lfloor\tau/(2a)\rfloor-1$ is strictly smaller than the separation. Equation-row physical counting norms contribute $a^{-1}$ per pair. Hence the claimed determinant bound tends to zero at each fixed positive degree after averaging against a probability of total mass one. I also replayed the original equation-contact checker; it verified all ordered coefficients on three exact Majorana matrices. This proves a null sector for the reflected equation words and leaves the positivity of the remaining bare gluino Gram form open.
+
+Signed by OpenAI Codex, internal AI reviewer.

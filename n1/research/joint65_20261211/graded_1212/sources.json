@@ -1,0 +1,21 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "273f9dd0e56da557f47bb04152d118b982e38027",
+  "base_after_scoring": "e3d63499642b382ca33ba630c119b0fc898f7c06",
+  "input_git_blobs": {
+    "n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md": "8b753814d1a1fdb5ff5cd1b89fb8df02dd714b85",
+    "n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md": "a0ca962a332b4d341d1352ea2f06fbb30d8a1c9a",
+    "n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md": "2360875ccd895312c3a81387a997aa24de145a33",
+    "n1/research/overlap_adjoint_20261205/gauge_weight.md": "b48862a87ad76d1e70707bb647f582671a73238f",
+    "n1/research/overlap_adjoint_20261205/marked_locality.md": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+    "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": "1fd51842e3580d4434ec28a75565c891257b1d13",
+    "n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md": "542e08dfa2ad678a10a28bcca20a6f0867cda540",
+    "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+    "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md": "e794fda16bf615a6487418078558eb755806045a",
+    "n1/research/overlap_adjoint_20261205/running_energy_law.md": "20fe06fb65aa402b32c2b054694b8c9aaf9596ec",
+    "n1/research/overlap_adjoint_20261205/running_local_wilson_law.md": "7f433d049d39cf1f46d652bf4a3da28cbb80682c",
+    "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md": "b556461134bc79ebd40b319440b0d72159e09b34",
+    "n1/research/overlap_adjoint_20261205/spectral_mass.md": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+    "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md": "b329e53892664337843c780a5750c964309e57af"
+  }
+}

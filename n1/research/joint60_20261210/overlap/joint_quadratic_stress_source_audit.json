@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "source_count": 18,
+  "input_main": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+  "sources": [
+    {
+      "cache_name": "C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "bytes": 14252,
+      "status": "passed"
+    },
+    {
+      "cache_name": "GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "git_blob": "076f60f1139c421823687f582f4d9afa046122e6",
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "bytes": 8699,
+      "status": "passed"
+    },
+    {
+      "cache_name": "EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "git_blob": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59",
+      "bytes": 16079,
+      "status": "passed"
+    },
+    {
+      "cache_name": "REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "bytes": 12341,
+      "status": "passed"
+    },
+    {
+      "cache_name": "real_compact_input_stability.md",
+      "git_blob": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "bytes": 11898,
+      "status": "passed"
+    },
+    {
+      "cache_name": "full_real_output_extraction.md",
+      "git_blob": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "bytes": 23375,
+      "status": "passed"
+    },
+    {
+      "cache_name": "uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "bytes": 15763,
+      "status": "passed"
+    },
+    {
+      "cache_name": "ward20_current_and_defect.md",
+      "git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "bytes": 17934,
+      "status": "passed"
+    },
+    {
+      "cache_name": "covariant_translation_stress_dec09.md",
+      "git_blob": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "sha256": "69ea0ce176a5ab12b200f8c435807b3e311aa0b92c7dc67e6bf851abf4fe4ce2",
+      "bytes": 30294,
+      "status": "passed"
+    },
+    {
+      "cache_name": "complete_quantum_defect_local_expansion_dec09b.md",
+      "git_blob": "0e3f0a0128872d03f5139a7c52617dd503ae7d17",
+      "sha256": "45946cec36e13873b795065c44432128d3889a8d14c2270455534131a4374872",
+      "bytes": 34547,
+      "status": "passed"
+    },
+    {
+      "cache_name": "measure_and_chiral.md",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "bytes": 21321,
+      "status": "passed"
+    },
+    {
+      "cache_name": "gauge_weight.md",
+      "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+      "bytes": 10494,
+      "status": "passed"
+    },
+    {
+      "cache_name": "actual_overlap_EOM_jet_addendum.md",
+      "git_blob": "910d98c0e13f3174497f251686ad5bacef533268",
+      "sha256": "323bc3ababdb8e02b406b68399be27686ba7595a440a2953544fa7c2ccd5d9f2",
+      "bytes": 9704,
+      "status": "passed"
+    },
+    {
+      "cache_name": "double_current_legendre_contacts_dec08.md",
+      "git_blob": "b7e0a3ef6ad909ba5007fa9b676501a9a087f98a",
+      "sha256": "065c11a4e66e7498bcd199f1358b5f7bf72284ea93053d2dff0160145ef764f3",
+      "bytes": 27950,
+      "status": "passed"
+    },
+    {
+      "cache_name": "full_amputated_susy_contacts_dec07.md",
+      "git_blob": "73708757cad3fc2c050edf3ba5194a867465bc37",
+      "sha256": "1447b6c13945da3ce6c0b3807da0c83af007575b9677f39a1a60b0d5bcaaf984",
+      "bytes": 19146,
+      "status": "passed"
+    },
+    {
+      "cache_name": "check_covariant_translation_stress_dec09.py",
+      "git_blob": "a1b0e0151513295ff27c69eb4472275a5906d2a1",
+      "sha256": "25ef7c3c4daa3311aaa544c54e975ae975d9c9bd64a50735f11874176803995d",
+      "bytes": 20986,
+      "status": "passed"
+    },
+    {
+      "cache_name": "check_full_source_legendre_axial_dec07.py",
+      "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "sha256": "7454e7911cc235dcf697b40f58f889749c56b99ca959f2c15602c1bb9c517645",
+      "bytes": 11096,
+      "status": "passed"
+    },
+    {
+      "cache_name": "donor_Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2",
+      "bytes": 3574,
+      "status": "passed"
+    }
+  ],
+  "scope": "Exact immutable byte identity only; not an analytic proof review."
+}

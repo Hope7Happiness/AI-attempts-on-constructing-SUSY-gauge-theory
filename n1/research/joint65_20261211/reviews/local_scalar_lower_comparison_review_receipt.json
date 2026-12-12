@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_research",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "review_type": "Distinct internal AI analytic review; same model family; not external refereeing or formal verification",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "decision": "Accept complete local scalar coefficient lower comparison and coupling-integrated energy differences at nonnegative mass; no gate or grade change",
+  "bound_files": {
+    "wilson/local_scalar_lower_comparison.md": {
+      "bytes": 18812,
+      "sha256": "7493482a8a4632a2de19f49c73e59749a9b501ea7e580cd2287d6dcaf561e789",
+      "git_blob": "615111fde33601b1345f931678dd544db1ce76ae"
+    },
+    "wilson/check_local_scalar_lower_comparison.py": {
+      "bytes": 10862,
+      "sha256": "0797d1590a3a84774c0663c7e0d10b767f16269db8ce42bd8ba3ac81f2d17cd3",
+      "git_blob": "5aaa8af882338062b466190bff0e7eab74cfac1c"
+    },
+    "wilson/local_scalar_lower_sources.json": {
+      "bytes": 1451,
+      "sha256": "5e81f96f130b32dbe76d4228f4b635a5f261f2bc937fbd7e2d7d4e2ee7581e29",
+      "git_blob": "0dcd43e502b168ec3b921561fa707b71639e8920"
+    },
+    "wilson/local_scalar_lower_checks.json": {
+      "bytes": 2349,
+      "sha256": "a0d838163123f8cc9f8f7b9fabf888f75cd57e7639d13d1fa5b0eadcd7df942c",
+      "git_blob": "81d3e9cb3dfcf00169178148964ae0613e8f3619"
+    },
+    "reviews/local_scalar_lower_comparison_review.md": {
+      "bytes": 9109,
+      "sha256": "b185516c5dd02b2600340f406aa29d9a8fe6a8b754331194cf153abaafea20f4",
+      "git_blob": "61e407f0645db07b7e67fe5bf0878e8ea0efc9c4"
+    }
+  },
+  "sources": [
+    {
+      "bytes": 12544,
+      "git_blob": "8ee95c44dd46648969558866bb5d678e4faa96b6",
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py",
+      "sha256": "757a63b27d8b7453c9abfa4690e6175c3858b826167e25398be669acc7a9f1e5"
+    },
+    {
+      "bytes": 17402,
+      "git_blob": "30d66b0d14c94e22fc72dc81e2c323fbcdf83b6d",
+      "path": "n1/research/joint60_followup_20261209/wilson/local_mass_history_bound.md",
+      "sha256": "d8669d845bdf53e6647253252d9accd57028876b20cea7de4d1923e0a7a64778"
+    },
+    {
+      "bytes": 19112,
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "bytes": 9511,
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "path": "n1/research/joint65_20261211/wilson/inputs/02_wilson_mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    }
+  ],
+  "command": "python -I -B n1/research/joint65_20261211/wilson/check_local_scalar_lower_comparison.py",
+  "exit_code": 0,
+  "new_exact_assertions": 633,
+  "inherited_exact_fixture_assertions": 568,
+  "canonical_scores_unchanged": {
+    "wilson_majorana": "1502/25",
+    "adjoint_overlap": "287/5"
+  },
+  "remaining": [
+    "ordinary gluino and supercurrent cofactor estimates",
+    "critical negative mass trajectory",
+    "physical composite subtraction and complete scale induction"
+  ]
+}

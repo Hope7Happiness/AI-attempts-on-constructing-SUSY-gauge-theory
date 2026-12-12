@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "review_type": "Distinct internal AI clause-by-clause C16 acceptance; existing default partial only",
+  "input_main": "30547abd7e244914dc7db866fa854e93794b83bb",
+  "input_ledger_blob": "ef80d269bb6a09a6fafcb4898940b4f1e5d1bab5",
+  "review_sha256": "3598e583f233a92ea515aae57ca478e57be3a93d4fe7bbfcb9f282533b85f83e",
+  "criterion": {
+    "id": "C16",
+    "title": "Construct the ultraviolet running-parameter trajectory",
+    "weight": 2,
+    "acceptance": [
+      "Solve the relevant/marginal recursion with an explicit renormalization condition at a fixed physical scale.",
+      "Prove bounds for its nonperturbative remainder and show the coupling remains in the domain required by the one-step theorem.",
+      "Relate each tuned bare parameter to the fixed physical data; an arbitrarily chosen logarithmic coupling path alone is insufficient."
+    ],
+    "dependencies": [
+      "C09",
+      "C13",
+      "C15"
+    ]
+  },
+  "accepted_default_partial_route_atoms": [
+    "wilson_majorana:C16",
+    "adjoint_overlap:C16"
+  ],
+  "default_grade": {
+    "numerator": 1,
+    "denominator": 2
+  },
+  "route_point_increments": {
+    "wilson_majorana": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "adjoint_overlap": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "native_original": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "native_corners": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "proposed_route_scores": {
+    "wilson_majorana": {
+      "numerator": 1502,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 287,
+      "denominator": 5
+    },
+    "native_original": {
+      "numerator": 199,
+      "denominator": 5
+    },
+    "native_corners": {
+      "numerator": 189,
+      "denominator": 5
+    }
+  },
+  "unchanged_atomic_gate_count": 86,
+  "newly_completed_atoms": [],
+  "nondefault_grades": [],
+  "other_gate_awards": [],
+  "criteria_dependencies_weights_old_evidence_and_other_route_records_must_remain_unchanged": true,
+  "remaining": {
+    "wilson_majorana": [
+      "Common volume limit of calibrated Wilson coupling",
+      "Physical retained coarse integration",
+      "Simultaneous mass and wavefunction conditions",
+      "Actual output-to-input admission",
+      "Arbitrarily deep ultraviolet recursion",
+      "Continuum supersymmetry"
+    ],
+    "adjoint_overlap": [
+      "Physical retained coarse integration",
+      "Simultaneous remaining relevant and marginal conditions",
+      "Actual output-to-input admission",
+      "Arbitrarily deep ultraviolet recursion",
+      "Continuum supersymmetry"
+    ]
+  },
+  "availability": {
+    "new_research_files": "Must be bound to their actually observed publication or merge; no prospective commit is supplied here.",
+    "overlap_direct_open_pull_request": 268,
+    "overlap_historical_input_commit": "1d383577891aae0fb515c86c5817da9657528b94",
+    "overlap_main_only_increment": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "review_attribution": "This reviewer did not author Wilson assembly or inverse. The overlap classical contribution by this reviewer has a separate review by /root/majorana. Wilson rough/classical contributions by /root/overlap have separate component reviews by /root/majorana and /root; the full assembly and endpoint/inverse review is separately attributed to /root/overlap.",
+  "verification": {
+    "wilson_analytic_reviewer_finite_assertions": 1447,
+    "wilson_input_sources_independently_checked_here": 21,
+    "wilson_input_digest_length_checks_here": 63,
+    "wilson_input_tree_comparisons_here": 21,
+    "wilson_signed_subject_hashes_checked_here": 4,
+    "baseline_required_unit_tests": 90,
+    "baseline_required_check_commands": 2,
+    "physical_integral_numerically_evaluated": false,
+    "formal_verification_claimed": false
+  },
+  "both_60_target_met": false,
+  "remaining_overlap_points": {
+    "numerator": 13,
+    "denominator": 5
+  },
+  "ledger_changed_by_this_review": false,
+  "subjects": [
+    {
+      "path": "n1/research/joint60_20261211/wilson/uniform_even_coupling_remainder.md",
+      "git_blob": "58614ec642ace1f59d6bd6169097aaaec95d3503",
+      "sha256": "73b11ace529f52a2bae749dbb0d8f932d7a9df730a7b276883f83a516ba18fe7",
+      "bytes": 27643
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md",
+      "git_blob": "a144092d0e775d02d3e4663a1fd1b667d13b9374",
+      "sha256": "54d5cf85540df973cfc5cc72ae92e67cc67457dcc4070ef679b6922e488550b2",
+      "bytes": 12235
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/su2_kernel_coupling_derivatives.md",
+      "git_blob": "190fd6afe24eee3ea8edae4f8bf5e8e8d546b802",
+      "sha256": "c467cbd16bc5c6aaec126dc7f35fc0cdd015f5df84210985b0aceefd3fabc178",
+      "bytes": 9499
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/guarded_rough_kernel_coefficients.md",
+      "git_blob": "93e362fe2ecfba16972677d7a11601461a5cae94",
+      "sha256": "40768f4f59bb560873f615c147f2cd70c979c15bf059684b662570f448cf1ee3",
+      "bytes": 7732
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_complete_coupling_review.md",
+      "git_blob": "19ee90ee0d77445ce8e7cac08b0573577ae80c72",
+      "sha256": "f02603c53f66ec9e4ec0c690b03fe8f438c58a1ca75692a001c92450da7672dd",
+      "bytes": 16222
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_complete_coupling_review.json",
+      "git_blob": "ad5f2d4d63f31d9ed8f770c5a7748a1fec118bca",
+      "sha256": "2d92256f244521a77cd9a92740c46b7e655f566c2070487491952998df01eba6",
+      "bytes": 2211
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_classical_response_review.md",
+      "git_blob": "05f334f88ae71148b8e38894bcb48d77279ac3fc",
+      "sha256": "5ce0b61eed092cf8e522e8068a8208c14c4765b59d6328a7f4cfa0fdbd4c0767",
+      "bytes": 2842
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_kernel_derivative_review.md",
+      "git_blob": "4969c9e17148e37abd9bb1004cdb105463401f65",
+      "sha256": "980a3db55059772dc8e519bb189dd0455763d4c659e0a2cda7dea9ddeb6bc7ca",
+      "bytes": 3422
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_rough_coefficient_review.md",
+      "git_blob": "e4852b8137cde1b14d916f9323329a99376dd66b",
+      "sha256": "8b061e43ddc3c37dd0df8efc761c648652b03417d7b8041a5930f989b4353498",
+      "bytes": 2822
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/sources.json",
+      "git_blob": "e7ecf4233f3e828521912157db774b7286d6ccff",
+      "sha256": "f84d8234f0e876c8b077b644612f6d200584ffedbbdab2c9422c7da84a2944f3",
+      "bytes": 8955
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/source_checks.json",
+      "git_blob": "8fb2f64830d96f3623a418cd0bf69781de679986",
+      "sha256": "10f91ac27ea97d841adaa839a7199a3f711d5e1cf81fcd6996479412747fa462",
+      "bytes": 7298
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/conditional_terminal_inverse.md",
+      "git_blob": "e1dbe60d78feb8f695915efa479eea3f0e9e28d8",
+      "sha256": "6e0c394f908fb2aaea646719823fdaa4fd990aec7ed81129341f2cb20837a6f0",
+      "bytes": 19670
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_calibrated_inverse.md",
+      "git_blob": "9faa6fe0589bd2ad716414e0bdfaf7eee9367564",
+      "sha256": "0bdc5f6163c2c70f24b63433bad44ea4b40ab48b2280d3ea3c446574672c0d65",
+      "bytes": 8169
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/acceptance_and_algebra_review.md",
+      "git_blob": "692971f3939b09d739761211de29ee3c3b514028",
+      "sha256": "62e455d58e8df331f73ab3f3057d740cb52789a5f53f85a147f13fee92c1b94f",
+      "bytes": 8011
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/independent_classical_review.md",
+      "git_blob": "4944604117cb42d4344072e3d15277faac5454db",
+      "sha256": "381c0983cd58d53a4ea7594aa0c852a89cb6bf23aad1dd5950f4379001d88863",
+      "bytes": 2521
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_review.md",
+      "git_blob": "bb6fe1ba3180049de5d2edf32ebd8ccc7064e539",
+      "sha256": "9f69584b78444972ad47448ada1d3655f1e55e0a86859ff4f457fd67cb8664c1",
+      "bytes": 7669
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/sources.json",
+      "git_blob": "79529979fdfd29908eac87f4702829965684e1a6",
+      "sha256": "7eaff1258709202c556a74ef1d47a1f8edbe4a33c496335e634ef45ad3d7c446",
+      "bytes": 4128
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/source_checks.json",
+      "git_blob": "5a78ffe217f6fdc5aa70dd39119efb39dfe3188d",
+      "sha256": "00f80bd65eff54bce0cf8c1794e0b832582ee7298c40b06d8c8b7a49cd989232",
+      "bytes": 2295
+    }
+  ]
+}
