@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integers and rational numbers",
+  "input_main": "bd90f3b276f005664e51824c187ce37bf34cb9d9",
+  "inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/flat_fiber_influence_obstruction.md",
+      "git_blob": "0fa8579833701dcbbdb8ba13a247ac3c8dc225ba"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/original_collar_one_link_connected.md",
+      "git_blob": "8b2132f418a0b53295e7be366fee384d103eea1a"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/charge_fiber_connected_sources.md",
+      "git_blob": "f5a4cf0392eca196e9766f798e3dcbb265ecbb0c"
+    }
+  ],
+  "symbolic_cell_identities": 240,
+  "periodic_boundary_identities": {
+    "6": 3840,
+    "9": 19440
+  },
+  "filling_incidences": 972,
+  "maximum_row_length": 18,
+  "maximum_column_incidence": 36,
+  "maximum_weighted_column": 192,
+  "orientation_table": [
+    {
+      "directions": [
+        1,
+        2
+      ],
+      "incidences": 162,
+      "maximum_column": 36,
+      "maximum_weighted_column": 180,
+      "weighted_sum": 864
+    },
+    {
+      "directions": [
+        1,
+        3
+      ],
+      "incidences": 162,
+      "maximum_column": 24,
+      "maximum_weighted_column": 168,
+      "weighted_sum": 1026
+    },
+    {
+      "directions": [
+        1,
+        4
+      ],
+      "incidences": 162,
+      "maximum_column": 20,
+      "maximum_weighted_column": 192,
+      "weighted_sum": 1188
+    },
+    {
+      "directions": [
+        2,
+        3
+      ],
+      "incidences": 162,
+      "maximum_column": 12,
+      "maximum_weighted_column": 84,
+      "weighted_sum": 1026
+    },
+    {
+      "directions": [
+        2,
+        4
+      ],
+      "incidences": 162,
+      "maximum_column": 8,
+      "maximum_weighted_column": 84,
+      "weighted_sum": 1188
+    },
+    {
+      "directions": [
+        3,
+        4
+      ],
+      "incidences": 162,
+      "maximum_column": 4,
+      "maximum_weighted_column": 36,
+      "weighted_sum": 1188
+    }
+  ],
+  "haar_first_second_moment_checks": 90,
+  "full_ordered_quartic_checks": 9,
+  "connected_frame_quartic": "-1/78732",
+  "excluded_claims": [
+    "finite-beta joint spectral gap",
+    "cutoff-uniform Laplace error",
+    "interacting physical trajectory",
+    "physical massless vacuum normalization",
+    "C14-C18 completion or score increase"
+  ]
+}

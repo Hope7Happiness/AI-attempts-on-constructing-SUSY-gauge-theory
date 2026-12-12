@@ -1,0 +1,155 @@
+{
+  "scope": "Immutable-source byte verification only.",
+  "source_count": 21,
+  "exact_checks": 63,
+  "manifest_sha256": "f84d8234f0e876c8b077b644612f6d200584ffedbbdab2c9422c7da84a2944f3",
+  "sources": [
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "f60db8b4414337a3043aaf3f4ee9b10dd9dce3ec",
+      "sha256": "0cc5144ae53839356fc5f5f6f5e74764164e6fadcc6e33c62d39fa489e9f4685",
+      "bytes": 9404
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "6344e448e447f0f84770451e227539759b0bad19",
+      "sha256": "963d20c9dfb122736063557a3f6686348d5250abf2ffa54c885865911f0d99ce",
+      "bytes": 12491
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/kernel_normalization/curved_stationary_mean.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "ca0630be564dfc587bec61e7a8f518a1cd9f53ad",
+      "sha256": "f0c0f08c82c00cd0249bf51cfccede22768f190e3bcc89769e2ce8860f4c26f8",
+      "bytes": 16640
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/composed_reference_atoms.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "a724bbae5329bbc66501b1d6f76fac047841ad4f",
+      "sha256": "aa1faafbeac2b0cc8b7998e419521cdbd10603bb1590c71e86cbbd2fba54efec",
+      "bytes": 11962
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "sha256": "0d0dbab28640198e25a0c88f170f1231afd731d625da465b04310dae36ee9756",
+      "bytes": 10004
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "240dbd6d61fdbe3d84da75565791b6ac650df6e1",
+      "sha256": "d55c4ac04abe29360bd6d4b68163ac551312755169555e901bdb06eb450e12c3",
+      "bytes": 10745
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "2a30e6661cc2cf4fd015b340323c1e6dc43bcd1a",
+      "sha256": "2d72ffa5115452185d55bddc58d651ffed883659c31911128124906e9b609a62",
+      "bytes": 16396
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "ddf9d078ed2fd85d347b866565f87a2bb0586d5c",
+      "sha256": "ae7014a1c481c67d9edd2b68f53f8668363e73e27036395a6b4d56eb08c7c3ff",
+      "bytes": 7681
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "sha256": "9dde21f23bc8508b2b5c32032e89c40aae6f8a92a18b90414948ca0e18b9d22b",
+      "bytes": 35111
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "df080d3215284ae1e0144d6dcb069a76c1ad977f",
+      "sha256": "6983b096a9eddd2fa345a4931e0ba2bf1e7ca17d9cc5db01a831fd88c6d9f9d2",
+      "bytes": 19398
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "3b701c067fb09af299a58fd8208c081eb902c5f2",
+      "sha256": "3ef84c463be370d739b21aef26412a9b0c14f8bbe191482236544132ecc2b219",
+      "bytes": 19066
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/guarded_compact_majorana_atoms.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "0b98b6bfe50643c6ac9a0da5e8afc0cccf0c379d",
+      "sha256": "b7ae527086574abbe19e3ff082d5f4e4b1962a7e466e0c08bf3b27a7b784fe55",
+      "bytes": 8034
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "429570b79834236de30297935413da8b197e912a",
+      "sha256": "63b0675633510b4dcf180df637481da9e81aa2fcf792b44f0fbe6d6ae232f2fd",
+      "bytes": 14872
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "8f32c9255fc776bf007c4073af1d63a7a9aa94d2",
+      "sha256": "ad6de6f8602e74868f2ac6671ac55201eb3fa015ae1839e58881a581599ec450",
+      "bytes": 13998
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/local_staircase_analytic_reference.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "8b432408a52c460d57f733db4fa836ff6bb4521e",
+      "sha256": "37ec8ae57fdd04223cc88263897df375de6ab017038d225d74a92eb11c645e69",
+      "bytes": 16489
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/coefficient_energy_exponential.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "301edb866a1b32a7e130f05f96e557c6d2740cc6",
+      "sha256": "52c9f2048f39217b0ead42f6a65e408ca3d472318e8b6ed6de3a423f93069f09",
+      "bytes": 7597
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "1f0e625693f842cdef3f0a2b27ca57b67e67e798",
+      "sha256": "25ab366193bb2c85245a9d5148848317a30eff34add95af3dcfba84fd08bc44f",
+      "bytes": 20373
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/coarse_composition_and_guard_support.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "91c38626dbba505a3e0db6879f51060a846e53a9",
+      "sha256": "184675961e4f395d63ceaaae243eea245b28022e214f4c96bd1ab424275cf533",
+      "bytes": 24698
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "a61cdece1bd80c217f6f532f1fdc7458f3509e22",
+      "sha256": "1097fb69f0a96e016a71f6c3836e32bb25373f85755ed88ca296a48078c1df04",
+      "bytes": 14101
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "08960e226b35d863f765518642d6941dde22fb3e",
+      "sha256": "1117512cb92554eb161fcba12608b45a5ee4dea5e295127c6ef7c8b6a75e5f17",
+      "bytes": 13896
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+      "commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+      "git_blob": "4ff53e0572c4bc5f39ad5c64ae804ef281bba1ca",
+      "sha256": "7c0f7c215915c01be5b952e25f2abcf0795e19272d01aa2fdb744763c0c03028",
+      "bytes": 18098
+    }
+  ]
+}

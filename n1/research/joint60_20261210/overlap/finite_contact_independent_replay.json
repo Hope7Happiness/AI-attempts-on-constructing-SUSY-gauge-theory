@@ -1,0 +1,32 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/overlap_dec10",
+  "author_reviewed": "ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-10 Asia/Shanghai",
+  "status": "passed",
+  "exact_assertions": 33695,
+  "source_count": 11,
+  "fixtures": [
+    {
+      "exponent_sign": 1,
+      "fine_coordinates": 12,
+      "original_odd_source_rows": 4,
+      "occurrence_marks": 5,
+      "normalized_polynomial_terms": 256,
+      "connected_polynomial_terms": 231,
+      "full_auxiliary_pfaffian": "86151409/117649"
+    },
+    {
+      "exponent_sign": -1,
+      "fine_coordinates": 12,
+      "original_odd_source_rows": 4,
+      "occurrence_marks": 5,
+      "normalized_polynomial_terms": 256,
+      "connected_polynomial_terms": 231,
+      "full_auxiliary_pfaffian": "86151409/117649"
+    }
+  ],
+  "proof_git_blob": "5cdbf18e863cb4166c5ea28a6cfafef179519002",
+  "checker_git_blob": "eb8d8764b0bd3a24431df78ce27bab47600f1cc8",
+  "source_manifest_git_blob": "92b500bebd2ee65f0a4e6e9f200556431d21fd91",
+  "scope": "Distinct internal AI replay and analytic review; not external human review. Exact finite fixtures do not certify uniform physical continuum bounds."
+}

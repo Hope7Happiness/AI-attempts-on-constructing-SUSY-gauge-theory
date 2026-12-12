@@ -1,0 +1,67 @@
+{
+  "task": "overlap-adjoint-20261205",
+  "issue": 305,
+  "milestone": "E12",
+  "route": "adjoint_overlap",
+  "input_commit": "40753c018e513e1c0114269c7270aa2318530ee5",
+  "input_tree": "7e347f92cc8b309cdbb94c3102611d99fe5cc704",
+  "source_files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e",
+      "bytes": 17934
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_source_derivative.md",
+      "git_blob": "679b85d82b69381807e91050193f18bd5e9d04bb",
+      "sha256": "b02f63285117a581b6028fd7d3957ca5a93ae01e0f06a3f10e12b083267a4e2e",
+      "bytes": 14794
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_source_legendre_axial_dec07.md",
+      "git_blob": "6bf054b919411cb4bde43e428df8ca2a752c26c7",
+      "sha256": "bc9fd3154dc2337500290b2988c7ed81bdd05d5cfc8a218d6685a36b4ad43ec1",
+      "bytes": 17877
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_source_legendre_analytic_review_dec07.md",
+      "git_blob": "b75529fe50e1c82b4f42d2562323fc9d08abd05d",
+      "sha256": "e8122d78d698f78fc3f47920515a87e40a011499858e3b117db816fe2cbf37d3",
+      "bytes": 8321
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+      "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "sha256": "7454e7911cc235dcf697b40f58f889749c56b99ca959f2c15602c1bb9c517645",
+      "bytes": 11096
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/axial_block_contacts.md",
+      "git_blob": "d97abd3a43fae742822a99c16b7a22fc9635b568",
+      "sha256": "d0be75dcafb8e5ad74d280921b2956b749561c789d89ec788b5d321b37b24cac",
+      "bytes": 3708
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "bytes": 15763
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/chiral_supercurrent_contact.md",
+      "git_blob": "390a645bc9854d92fbb273236efeeeacede9a281",
+      "sha256": "35b014e77a59aea6ff007743f80705ec722df13c168604b88fdeceace4c34b7a",
+      "bytes": 9346
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/chiral_supercurrent_first_ghost.md",
+      "git_blob": "1982ec9e425f945a31a7a378aee22cd60a42d2df",
+      "sha256": "4f531381e9168793d5937066f25bc606e4a8ee0c8a480275fbfbeb9dfb553e30",
+      "bytes": 10169
+    }
+  ],
+  "source_policy": "Exact input-main Git blobs were fetched, read and verified locally. The pre-existing Legendre arithmetic engine is the only imported repository module in the new checker.",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap",
+  "human_operator": "Li Botao"
+}

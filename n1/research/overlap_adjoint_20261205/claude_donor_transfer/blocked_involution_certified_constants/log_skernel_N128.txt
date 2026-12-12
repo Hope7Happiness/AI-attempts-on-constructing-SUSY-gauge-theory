@@ -1,0 +1,64 @@
+{
+ "N": 128,
+ "R": 63,
+ "eta": [
+  11,
+  32
+ ],
+ "avg_s": 1.6912110012826627,
+ "eA": 3.202668745234102e-14,
+ "ec": 1.308181942392763e-14,
+ "rA": 3.33066907387547e-15,
+ "rc": 9.99200722162641e-16,
+ "shift": 5.819032630019629e-14,
+ "sites_using_strip_bound": 13846055,
+ "moments": {
+  "s0": {
+   "upper": 7.338122104674047,
+   "box_part": 7.3381194733256665,
+   "tail_part": 2.631348380126774e-06
+  },
+  "s_star": {
+   "upper": 5.1481960233925115,
+   "box_part": 5.148146688624299,
+   "tail_part": 4.933476821280008e-05
+  },
+  "s_sig": {
+   "upper": 32.0613606686357,
+   "box_part": 32.05980036354729,
+   "tail_part": 0.0015603050884096786
+  }
+ },
+ "s_star_note": "sum_z ||s(z)|| |z_nu| (any fixed nu)",
+ "d_marg_tail_beyond_R": {
+  "m(t)<=": "avg_s/2 e^{-eta t} F0^3",
+  "mp(t)<=": "avg_s/2 e^{-eta t} F1 F0^2",
+  "F0": 5.87536097108558,
+  "F1": 16.759933270277845
+ },
+ "ns_small": {
+  "(0, 0, 0, 0)": 0.8334740091658187,
+  "(1, 0, 0, 0)": 0.22282477339303153,
+  "(1, 1, 0, 0)": 0.057905917377539196,
+  "(2, 0, 0, 0)": 0.023973715053406137
+ },
+ "time_s": 1.6783900260925293
+}
+        1.75 real         1.74 user         0.12 sys
+           842694656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               52547  page reclaims
+                  20  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                 101  involuntary context switches
+         24610834303  instructions retired
+          7579003783  cycles elapsed
+           829293648  peak memory footprint

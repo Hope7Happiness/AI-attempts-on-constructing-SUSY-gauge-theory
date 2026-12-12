@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_dec10",
+  "human_operator": "Li Botao",
+  "availability_note": "Historical inputs retain their existing recorded evidence availability; this packet makes no main-only score or donor continuum claim.",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "scope": "Original action, current, odd variation, full defect and source Ward identity"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "scope": "Original Wilson displacement and stress, sections 2, 3 and 9 only"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "scope": "Full declared interacting compact domain and norm theorem"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob": "08960e226b35d863f765518642d6941dde22fb3e",
+      "scope": "Full all-degree Majorana forest before compact integration"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "scope": "Local polynomial independent-slot/root composition"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "scope": "Guard and absolute-mean source support conversion"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "ref": "060bbb817a775fdffec43e2393f6dc53f626bba1",
+      "blob": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "scope": "Original component radius and full stabilized reference"
+    },
+    {
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "scope": "Prior single-defect theorem; no duplicate credit"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "scope": "Prior exact finite nonlinear contact identities; no duplicate credit"
+    },
+    {
+      "path": "n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md",
+      "ref": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+      "blob": "5eabe7c683623fd08993813101db19bdd6d21064",
+      "scope": "Prior coupling-shrinking coarse domain and square-zero even marks; novelty comparison"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "Pfaffian determinant": 18,
+    "below corank": 40,
+    "charge unitary": 2,
+    "full skew": 18,
+    "global quartic maximum": 1,
+    "good event Gram bound": 456,
+    "improved full cofactor": 1368,
+    "lift accretivity": 2,
+    "lift inverse norm": 2,
+    "ordered Wick": 1216,
+    "physical row l2": 6,
+    "physical row l4over3": 6,
+    "physical source degree": 36,
+    "quartic maximizing point": 1,
+    "rational finite bound": 1,
+    "saturated singular source": 2,
+    "sharp shear characteristic": 1,
+    "sharp shear root": 1,
+    "vacuum domination": 18
+  },
+  "total": 3195,
+  "scope": "Finite cofactors, singular sources, norm constants and normalization only."
+}

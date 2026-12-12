@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit",
+  "reviewer_family": "OpenAI GPT",
+  "author_family": "OpenAI GPT",
+  "review_type": "distinct same-family internal AI analytic and scope review",
+  "input_main": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+  "route": "adjoint_overlap",
+  "decision": "accepted at the explicit bounded scope",
+  "files_reviewed": [
+    {
+      "path": "actual_fiber_local_mass_connected.md",
+      "git_blob": "fb7aeef45799d595a78328b8509e4ab07c053ec7",
+      "sha256": "ce10d395a208fa2abd9725b4d70d02d46a17e5204c752d7f90ac4be42910836b",
+      "bytes": 20628
+    },
+    {
+      "path": "check_actual_fiber_local_mass_connected.py",
+      "git_blob": "60d4d32cc870ce27f2f6759f3e7c6b67564da2f5",
+      "sha256": "8724d23e0c1a2221113a3474599c677e14c89e7ca53a965aef955993f840a02f",
+      "bytes": 12235
+    },
+    {
+      "path": "actual_fiber_local_mass_connected_inputs.json",
+      "git_blob": "7845ba19453d55a28bd725f74d57a230d903bcb3",
+      "sha256": "c9915a32d6b90753b59aeb913a8d9c9ecd06f0d204a4f8f0631e1b754b2f4d40",
+      "bytes": 2215
+    },
+    {
+      "path": "actual_fiber_local_mass_connected_checks.json",
+      "git_blob": "316cc8b76867efd697bf00fe708e1b19202686a0",
+      "sha256": "d915ce678f4180c6d6d6372b1eee95075ea893e8bb9886bf8cf5e2c869b024af",
+      "bytes": 1319
+    }
+  ],
+  "review_file": {
+    "path": "actual_fiber_local_mass_connected_review.md",
+    "git_blob": "c360db11768183208d0b57a6249a8f07d8129dfb",
+    "sha256": "1a622218f5ec94eb36bec69aa5a53ebf23dee63d71438f0df6e1662598c5f5af",
+    "bytes": 7753
+  },
+  "command_actually_run": "python3 -I -B /workspace/scratch/807300edf870/overlap-work/check_actual_fiber_local_mass_connected.py --input-root /workspace/scratch/807300edf870/susy-lattice/n1/research/overlap_adjoint_20261205",
+  "replay_exit_code": 0,
+  "replay_status": "PASS",
+  "reviewer_replay_adds_primary_assertions": false,
+  "score_change_requested": false,
+  "scientific_grade_change": false,
+  "criterion_change": false,
+  "scope_boundary": "First-fiber mass analyticity and complete connected sources in a small total-row radius; original physical extension only at positive mass. No massless physical normalization, spatial activity summability, or B08.5/C14-C18 closure."
+}

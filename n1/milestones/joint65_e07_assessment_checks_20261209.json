@@ -1,0 +1,56 @@
+{
+  "ledger_blob": "600a1b86251043259ba24277b6c1e5d7563aae7c",
+  "assessment_blob": "5b7d53321170a755c6a45d0e4005b75e8c7e10d5",
+  "graded_test_blob": "8cf9d8c208eecaee063758a4cd5a6fa49594e7a0",
+  "manager_blob": "9cd99acc9c0a1f0ad904a172268fa0b4683fdfb6",
+  "milestone_tree_preserved_except": [
+    "wilson_majorana:E07"
+  ],
+  "prior_36_state_payloads_preserved": true,
+  "prior_1061_evidence_prefix_preserved": true,
+  "prior_wilson_scope_nested_verbatim": true,
+  "review_scope_old_prefix_preserved": true,
+  "generated_products_verified": [
+    "README.md",
+    "catalog.md",
+    "assessment.json",
+    "obstructions.md"
+  ],
+  "route_scores": {
+    "native_original": 39.8,
+    "native_corners": 37.8,
+    "wilson_majorana": 58.58,
+    "adjoint_overlap": 55.9
+  },
+  "main_only_route_scores": {
+    "native_original": 34.8,
+    "native_corners": 32.8,
+    "wilson_majorana": 17.1,
+    "adjoint_overlap": 40.9
+  },
+  "route_credit_breakdown": {
+    "native_original": {
+      "completed_weight": 25,
+      "graded_incomplete_credit": 14.8
+    },
+    "native_corners": {
+      "completed_weight": 26,
+      "graded_incomplete_credit": 11.8
+    },
+    "wilson_majorana": {
+      "completed_weight": 40.48,
+      "graded_incomplete_credit": 18.1
+    },
+    "adjoint_overlap": {
+      "completed_weight": 36.8,
+      "graded_incomplete_credit": 19.1
+    }
+  },
+  "cross_route_coverage": 61.4,
+  "main_only_cross_route_coverage": 51.9,
+  "explicit_grade_count": 0,
+  "graded_status_reassessment_count": 37,
+  "all_nine_E07_closure_inputs_assessed_main": true,
+  "new_E07_scope_review_kind": "scope_review",
+  "scope": "Independent local implementation review; final coordinator snapshot pending publication."
+}

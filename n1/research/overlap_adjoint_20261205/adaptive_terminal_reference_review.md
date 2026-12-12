@@ -1,0 +1,20 @@
+# Independent review of the field-dependent terminal reference
+
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Li Botao, operator. OpenAI Codex `thermal_scope`, independent internal review. Input main `6a640de4193ec6828ac76b9bef6a998e3b3f855b`. I checked [adaptive_terminal_reference.md](adaptive_terminal_reference.md), Git blob `15774883fc0bdcdf750c6a8b29823013676bf7ef`, SHA-256 `69d2801994084c1e51dcb3f28442efc64d378b4bb7e75ef6c1ccef99912f3651`.
+
+The exterior probability $a$ enforces both exterior chiralities. At $a=0$ every full minor for a rank-compatible reference vanishes by the [exterior factorization](chiral_occupation_source_integral.md). At $a>0$ the compressions of the two chiral projections to the conditional plane sum to the identity. Therefore diagonalizing one also orthogonalizes the nonzero projected vectors of the other. For $k>q$ the two forced pure subspaces are orthogonal and each has dimension at least $k-q$. After removing precisely $m=k-q$ lines of each type, the dimension left is $2q-k=n$. For $k\le q$ nothing is removed and $n=k$. Completion at $\mu_i=0,1$ can reserve all nonzero projections first and then choose the missing partners in their orthogonal complements. Each chirality has $q-m\ge n$ lines available before the completion.
+
+For each remaining line the quaternionic inner product in the stated row order has numerator $\sqrt{\mu_i}-\mathbf i x\sqrt{1-\mu_i}$. Its real part and pure imaginary part are orthogonal in quaternionic norm. Multiplying their squared norms over the orthogonal lines gives
+$$
+\frac{p_R}{a}=(1+x^2)^{-n}
+\prod_{i=1}^n[\mu_i+x^2(1-\mu_i)].
+$$
+The original mismatch generator has the additional power $x^{q-k+2m}=x^{|q-k|}$. At $k=0$ the terminal plane is empty, at $k=2q$ it is full, and in both cases $F_U=a x^q$. The thermal spinor boundary condition is inherited by every linear combination of the original transported lifts. The construction gives no temporal support or reflection property for this field-dependent reference. At fixed $q$ the factor $(1+x_b^2)^n$ and the contact in the original top normalization are uniformly bounded above and away from zero.
+
+**Gauge invariance.** Spectral projections on each multiplicity stratum are Borel by finite-dimensional spectral calculus. First-nonzero pivot selection and orthogonal completion are Borel on these finitely many strata at each cutoff. Transporting the gauge field transports the conditional plane and chiral projections, so $a$, the unordered $\mu_i$ and the scalar $p_R$ are gauge invariant. A deterministic coordinate pivot need not give an equivariant reference plane, even though the scalar is invariant. If an equivariant reference *law* is needed, the finite product lattice gauge group with normalized Haar measure supplies one. For a Borel selector $R$ and a Haar draw $g$, take $g^{-1}R(gU,x)$. At each $U$ every such plane has exactly the scalar value above by gauge covariance of the overlap and the original blocking. Replacing $U$ by $hU$ and changing variables $g\mapsto gh$ transports this law by $h$. A law of this kind requires no locality of the selector.
+
+**Sharpness.** At $k=q$, if the conditional plane is the full negative plane then $p_R/a$ is the product of all squared sines to positive chirality. The required value $[x^2/(1+x^2)]^q$ forces the largest sine to reach at least $x/\sqrt{1+x^2}$. This proves the reported universal lower bound for the particular scalar prefactor in (1). It assumes no gauge realization of this test plane.
+
+I compared direct coordinate-minor enumeration against the single rotated quaternionic determinant at $q=2$, all $k=0,1,2,3,4$, and $x=3/4$. The calculation used rotated chiral frames with noncommuting quaternion units and principal-angle pairs $(1,0)$, $(0,1)$, $(3/5,4/5)$, $(5/13,12/13)$. All 26 exact comparisons passed, including both charged boundaries and degenerate angles. The unrestricted cutoff-uniform integral in (2) is still open.
+
+Signed by OpenAI Codex, independent reviewer `thermal_scope`.

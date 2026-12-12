@@ -435,3 +435,55 @@ in [map1.4](history/map_1_4_0/README.md), with a full hash manifest. Current
 manager output preserves historical map rendering. The prior map1.4 tests
 retain their expectations and now read that explicit frozen fixture; new
 map1.5 controls cover preservation, rational sums and anchor/replay rejection.
+# 2026-12-05: map 1.6.0 adds the independently assessed adjoint overlap route
+
+Owner: Li Botao. Scoring Issue #307; research Issue #305, PR #308 after merged
+PR #306. Implementation: GPT-6 Astra Pro root; distinct internal AI scope and
+implementation reviews are pinned in the ledger. The complete preceding
+milestone tree is preserved at `history/map_1_5_0/` with Git tree
+`6cc4d2261c529f61fc26ea8fb279b1975c920817`.
+
+All 75 original identifiers map to themselves. All 86 atomic criteria,
+weights, dependencies, old route records and 100-point budgets remain.
+The fourth route is `adjoint_overlap`, the complete measure defined in its
+research packet. It receives no inherited Wilson/native points.
+
+The independently reviewed old-evidence baseline is A01–A08 plus B01,
+exactly10. Route registration recognizes this baseline with zero new
+mathematical increment. The new, separately reviewed full-source C08 mass
+endpoint earns exactly1 under unchanged criteria, yielding overlap11.
+Native25/26 and Wilson1012/25=40.48 are preserved; headline40.48 is their
+maximum, not a union. Overlap was previously unassessed, not scored zero.
+The 51-point target remains unproved.
+
+The canonical manager and coordinator support the fourth route and its
+distinct registration anchor, preserve exact rational arithmetic and reject
+baseline or proof replay. Generated tables derive their columns from the
+route registry. Previous evidence-availability labels are carried forward
+without a new main-only audit of the older routes. The coordinator's actual
+assessment commit/blob pins are refreshed only after publication of the
+generated assessment bytes. See [map1.6 scope](overlap_route_1_6.md).
+
+
+# 2026-12-06: map 1.7.0 graded credit
+
+Owner directive (verbatim): "change the score system: completely avoid
+\"A milestone scores only when it is fully complete\" like terms." Owner
+choices: credit rule = graded steps; a grade raise needs other-family review.
+Implementation: Claude Opus 5.5; distinct code review pending.
+
+Each atomic route record earns its exact weight times a grade. Defaults:
+complete 1, partial 1/2, open 0, blocked 0. Allowed explicit grades:
+complete 1; partial 1/4, 1/2, 3/4; open or blocked 0, 1/4. A non-default
+grade needs `grade_basis` and a `grade_review` by a reviewer from a
+different model family than the author, citing pinned scope-review
+evidence. No record has an explicit grade yet.
+
+No status, weight, acceptance clause, dependency, evidence pin or route
+changed; no new science is claimed. Route scores (previous → revised):
+native 25 → 39.8 and 26 → 37.8, Wilson 40.48 → 47.08, overlap 36.8 → 38.8.
+Main-only: 20 → 34.8, 21 → 32.8, 0 → 6.6, 22.8 → 24.8. Coverage
+40.8 → 52.4. Map 1.6.0 is frozen at `history/map_1_6_0/` with Git tree
+`ed1fb424621bca3c11c58f22f951221839c33472`; its scoring block and accepted
+revision stay in the ledger as `scoring.legacy_map_1_6_0` and
+`scoring_revision.completion_audit`, and all map 1.6.0 checks still run.

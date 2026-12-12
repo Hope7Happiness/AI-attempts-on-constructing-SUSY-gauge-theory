@@ -121,8 +121,8 @@ def post_revision_deltas(assessment, route_ids, milestone_ids):
     require(isinstance(updates, list), "assessment.assessment_updates: expected a list")
     seen_commits, seen_atoms = {anchor}, set()
     refined = assessment.get("refined_milestones", {})
-    if assessment["map_version"] in {"1.4.0", "1.5.0"}:
-        expected_anchor = "accepted_revision_commit" if assessment["map_version"] == "1.4.0" else "accepted_proof_commit"
+    if assessment["map_version"] in {"1.4.0", "1.5.0", "1.6.0"}:
+        expected_anchor = "accepted_proof_commit" if assessment["map_version"] == "1.5.0" else "accepted_revision_commit"
         require(anchor_fields == [expected_anchor],
                 "map" + assessment["map_version"] + " requires its declared accepted anchor")
         baseline_atoms = revision.get("baseline_completed_route_atoms")
@@ -214,6 +214,112 @@ def post_revision_deltas(assessment, route_ids, milestone_ids):
     return totals
 
 
+PLACEHOLDER_COMMIT = "0" * 40
+
+
+def pending_pins(source):
+    """Pins that can only be filled after the assessment bytes are committed.
+
+    A placeholder is explicit: `pending_pins` names the fields, the commit is forty
+    zeros and the pull request is 0. Fill them, delete `pending_pins`, then render.
+    """
+    if "pending_pins" not in source:
+        return set()
+    pending = source["pending_pins"]
+    strings(pending, "milestone_source.pending_pins", nonempty=True)
+    require(set(pending) <= {"commit", "pull_request"} and len(set(pending)) == len(pending),
+            "milestone_source.pending_pins: only commit and pull_request may be pending")
+    if "commit" in pending:
+        require(source["commit"] == PLACEHOLDER_COMMIT, "milestone_source.commit: pending pin must be forty zeros")
+    if "pull_request" in pending:
+        require(source["pull_request"] == 0, "milestone_source.pull_request: pending pin must be 0")
+    return set(pending)
+
+
+def validate_graded_assessment(assessment, route_ids):
+    """Map 1.7.0 (graded_v1): route score = sum of weight x grade over atomic records."""
+    require(assessment.get("scoring_rule") == "graded_v1", "map1.7.0 requires the graded_v1 scoring rule")
+    revision = assessment["scoring_revision"]
+    fields(revision, ("from_map_version", "to_map_version", "review_status", "review_basis",
+                      "distinct_code_review", "accounting_change_reason", "completion_audit"), "graded scoring revision")
+    require((revision["from_map_version"], revision["to_map_version"]) == ("1.6.0", "1.7.0"),
+            "graded scoring revision: expected map1.6.0 -> 1.7.0")
+    if revision["review_status"] == "accepted" and revision["review_basis"] == "owner_directive":
+        fields(revision.get("owner_directive"), ("date", "text"), "scoring_revision.owner_directive")
+        string(revision["owner_directive"]["text"], "scoring_revision.owner_directive.text")
+    total = assessment["total_points"]
+    # A later scientific reassessment does not change the historical migration totals.
+    changes = {kind: {route: Fraction(0) for route in route_ids} for kind in ("", "main_only_")}
+    seen = set()
+    # Only a recorded completion can contribute grade one here. Whole-weight
+    # history is checked independently by post_revision_deltas.
+    history = assessment.get("assessment_updates", [])
+    require(isinstance(history, list), "assessment_updates: expected a list")
+    finished = set()
+    for row in history:
+        fields(row, ("commit", "completed_route_atoms"), "graded completion record")
+        sha(row["commit"], "graded completion record.commit")
+        strings(row["completed_route_atoms"], "graded completion record.completed_route_atoms")
+        finished.update((key, row["commit"]) for key in row["completed_route_atoms"])
+    for item in assessment.get("graded_status_reassessments", []):
+        fields(item, ("route", "atom", "weight", "previous_status", "status", "previous_grade", "grade",
+                      "previous_main_only", "main_only", "scope_review"), "graded_status_reassessments")
+        route, atom = item["route"], item["atom"]
+        require(route in route_ids and isinstance(atom, str) and re.fullmatch(r"[A-F][0-9]{2}(?:\.[1-9][0-9]*)*", atom)
+                and (route, atom) not in seen, "duplicate or invalid reassessed route atom")
+        seen.add((route, atom))
+        incomplete = {"open", "partial", "blocked"}
+        require(item["previous_status"] in incomplete and item["previous_status"] != item["status"]
+                and item["status"] in incomplete | {"complete"},
+                "invalid change from a graded migration status")
+        require(isinstance(item["scope_review"], str) and re.fullmatch(r"[0-9a-f]{40}:.+", item["scope_review"]),
+                "a reassessment needs an immutable scope review")
+        if item["status"] == "complete":
+            require((route + ":" + atom, item["scope_review"].split(":", 1)[0]) in finished,
+                    "completion review must match the proof update for this route atom")
+        weight = item["weight"]
+        score(weight, "reassessed atom weight", total)
+        require(weight > 0, "reassessed atom weight must be positive")
+        for prefix, sign in (("previous_", -1), ("", 1)):
+            grade = item[prefix + "grade"]
+            allowed = {Fraction(1, 4), Fraction(1, 2), Fraction(3, 4)} if item[prefix + "status"] == "partial" else {0, Fraction(1, 4)}
+            if item[prefix + "status"] == "complete":
+                allowed = {1}
+            require(type(grade) in (int, Fraction) and grade in allowed, "invalid reassessed grade")
+            require(type(item[prefix + "main_only"]) is bool, "invalid reassessed evidence availability")
+            changes[""][route] += sign * weight * grade
+            if item[prefix + "main_only"]:
+                changes["main_only_"][route] += sign * weight * grade
+    for kind, key in (("", "route_scores"), ("main_only_", "main_only_route_scores")):
+        values = {}
+        for name in ("previous_" + kind + "route_scores_rational", "graded_" + kind + "increment_rational",
+                     "revised_" + kind + "route_scores_rational"):
+            require(isinstance(revision.get(name), dict) and set(revision[name]) == route_ids,
+                    "scoring_revision." + name + ": routes disagree")
+            values[name] = {route: rational_score(revision[name][route], "scoring_revision." + name + "." + route, total)
+                            for route in route_ids}
+        for route in route_ids:
+            require(values["previous_" + kind + "route_scores_rational"][route]
+                    + values["graded_" + kind + "increment_rational"][route]
+                    == values["revised_" + kind + "route_scores_rational"][route]
+                    and values["revised_" + kind + "route_scores_rational"][route] + changes[kind][route]
+                    == assessment[key][route],
+                    "assessment: previous plus graded increment disagrees with the copied " + key)
+    fields(assessment, ("route_credit_breakdown", "grade_counts"), "graded assessment")
+    for route in route_ids:
+        record = assessment["route_credit_breakdown"].get(route)
+        fields(record, ("completed_weight", "graded_incomplete_credit"), "route_credit_breakdown." + route)
+        score(record["completed_weight"], "completed_weight", total)
+        score(record["graded_incomplete_credit"], "graded_incomplete_credit", total)
+        require(record["completed_weight"] + record["graded_incomplete_credit"] == assessment["route_scores"][route],
+                "assessment: completed weight plus graded credit disagrees with the route score")
+        counts = assessment["grade_counts"].get(route)
+        require(isinstance(counts, dict) and set(counts) == {"1", "3/4", "1/2", "1/4", "0"}
+                and all(type(n) is int and n >= 0 for n in counts.values())
+                and sum(counts.values()) == assessment["atomic_gate_count"],
+                "assessment: grade counts disagree with the atomic gate count")
+
+
 def validate(project, assessment, task_document, assessment_bytes, published=False):
     fields(project, ("schema_version", "repository", "snapshot_date", "observed_main",
                      "completion_target", "milestone_source", "routes", "pull_requests"), "project")
@@ -250,10 +356,11 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
     source = project["milestone_source"]
     fields(source, ("commit", "branch", "pull_request", "assessment_path", "assessment_blob",
                     "assessed_main", "proof_commit"), "milestone_source")
+    pending = pending_pins(source)
     for name in ("commit", "assessment_blob", "assessed_main", "proof_commit"):
         sha(source[name], "milestone_source." + name)
     string(source["branch"], "milestone_source.branch")
-    integer(source["pull_request"], "milestone_source.pull_request")
+    integer(source["pull_request"], "milestone_source.pull_request", minimum=0 if "pull_request" in pending else 1)
     path(source["assessment_path"], "milestone_source.assessment_path")
     require(git_blob_sha(assessment_bytes) == source["assessment_blob"],
             "assessment.json bytes do not match the pinned source Git blob SHA")
@@ -325,6 +432,15 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
         require(category_budget == assessment["total_points"] and category_scores == assessment["route_scores"],
                 "assessment: copied category totals disagree with assessment totals")
         revision = assessment["scoring_revision"]
+        history_scores = assessment["route_scores"]
+        if assessment["map_version"] == "1.7.0":
+            # The completion record of map 1.6.0 stays in force: its anchors and later
+            # proof updates must still add up to the weight of complete gates.
+            validate_graded_assessment(assessment, route_ids)
+            revision = revision["completion_audit"]
+            history_scores = {route: assessment["route_credit_breakdown"][route]["completed_weight"]
+                              for route in route_ids}
+            assessment = dict(assessment, map_version="1.6.0", scoring_revision=revision)
         if assessment["map_version"] == "1.4.0" and assessment.get("assessment_state") == "reviewed":
             require("accepted_revision_commit" in revision and "accepted_proof_commit" not in revision
                     and "assessment_updates" in assessment,
@@ -333,6 +449,13 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             require("accepted_proof_commit" in revision and "accepted_revision_commit" not in revision
                     and "assessment_updates" in assessment,
                     "reviewed map1.5.0 needs its new-proof anchor and update list")
+        if assessment["map_version"] == "1.6.0" and assessment.get("assessment_state") == "reviewed":
+            require("accepted_revision_commit" in revision and "accepted_proof_commit" not in revision
+                    and "assessment_updates" in assessment,
+                    "reviewed map1.6.0 needs its independent-route anchor and update list")
+            require(revision.get("added_routes") == ["adjoint_overlap"]
+                    and revision.get("previously_unassessed_routes") == ["adjoint_overlap"],
+                    "map1.6.0 must declare the independent previously unassessed route")
         fields(revision, ("from_map_version", "original_route_scores", "original_assessment_path",
                           "revised_accounting_baseline_rational", "accounting_change_reason"), "scoring_revision")
         string(revision["from_map_version"], "scoring_revision.from_map_version")
@@ -340,21 +463,25 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             string(revision["original_map_version"], "scoring_revision.original_map_version")
         string(revision["accounting_change_reason"], "scoring_revision.accounting_change_reason")
         path(revision["original_assessment_path"], "scoring_revision.original_assessment_path")
-        require(set(revision["original_route_scores"]) == route_ids
-                == set(revision["revised_accounting_baseline_rational"]),
+        original_routes = (route_ids - {"adjoint_overlap"}
+                           if assessment["map_version"] == "1.6.0" else route_ids)
+        require(set(revision["original_route_scores"]) == original_routes
+                and route_ids == set(revision["revised_accounting_baseline_rational"]),
                 "assessment: historical accounting routes disagree")
         for route in route_ids:
-            score(revision["original_route_scores"][route], "scoring_revision.original_route_scores." + route,
-                  assessment["total_points"])
+            if route in original_routes:
+                score(revision["original_route_scores"][route], "scoring_revision.original_route_scores." + route,
+                      assessment["total_points"])
             rational_score(revision["revised_accounting_baseline_rational"][route],
                            "scoring_revision.revised_accounting_baseline_rational." + route,
                            assessment["total_points"])
         later_increments = post_revision_deltas(assessment, route_ids, milestone_ids)
-        if assessment["map_version"] in {"1.4.0", "1.5.0"}:
+        if assessment["map_version"] in {"1.4.0", "1.5.0", "1.6.0"}:
             fields(revision, ("previous_route_scores_rational", "accounting_only_score_increment_rational",
                               "no_new_proof_route_scores_rational"), "hundredth-unit revision")
             for route in route_ids:
-                previous = rational_score(revision["previous_route_scores_rational"][route], "previous score", 100)
+                previous = (Fraction(0) if assessment["map_version"] == "1.6.0" and route == "adjoint_overlap"
+                            else rational_score(revision["previous_route_scores_rational"][route], "previous score", 100))
                 accounting = rational_score(revision["accounting_only_score_increment_rational"][route], "accounting change", 100)
                 baseline = rational_score(revision["no_new_proof_route_scores_rational"][route], "revised baseline", 100)
                 declared = rational_score(revision["revised_accounting_baseline_rational"][route], "declared baseline", 100)
@@ -372,8 +499,9 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
             path(revision["previous_assessment_path"], "scoring_revision.previous_assessment_path")
             for name in ("previous_route_scores_rational", "no_new_proof_route_scores_rational",
                          "new_mathematical_score_increment_rational"):
-                require(set(revision[name]) == route_ids, "scoring_revision." + name + ": routes disagree")
-                for route in route_ids:
+                expected_routes = original_routes if name == "previous_route_scores_rational" else route_ids
+                require(set(revision[name]) == expected_routes, "scoring_revision." + name + ": routes disagree")
+                for route in expected_routes:
                     rational_score(revision[name][route], "scoring_revision." + name + "." + route,
                                    assessment["total_points"])
             for route in route_ids:
@@ -381,7 +509,7 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                                           "successive baseline", assessment["total_points"])
                 increment = rational_score(revision["new_mathematical_score_increment_rational"][route],
                                            "successive increment", assessment["total_points"])
-                require(baseline + increment + later_increments[route] == assessment["route_scores"][route],
+                require(baseline + increment + later_increments[route] == history_scores[route],
                         "assessment: successive baseline plus historical and post-revision mathematical increments disagrees")
 
     require(isinstance(project["pull_requests"], list), "project.pull_requests: expected list")
@@ -500,7 +628,10 @@ def render_priority(project):
 def render(project, assessment, task_document):
     url = repo_url(project)
     source = project["milestone_source"]
-    catalog = url + "/blob/" + source["commit"] + "/n1/milestones/catalog.md"
+    pending = pending_pins(source)
+    # A pending commit pin links to the scoring branch until the host fills it.
+    pin = source["branch"] if "commit" in pending else source["commit"]
+    catalog = url + "/blob/" + pin + "/n1/milestones/catalog.md"
     baseline_note = (
         "**快照中的 observed `main` 与评分所用 `main` 不同；新增研究尚未在这个 pinned assessment 中重新评分。**"
         if project["observed_main"] != source["assessed_main"] else
@@ -519,11 +650,14 @@ def render(project, assessment, task_document):
         "Snapshot date: **" + project["snapshot_date"] + "**. 这里记录可复核快照，不冒充实时科研评分。", "",
         "- Observed `main`: [`" + project["observed_main"] + "`](" + url + "/commit/" + project["observed_main"] + ").",
         "- Milestone assessment used `main`: [`" + source["assessed_main"] + "`](" + url + "/commit/" + source["assessed_main"] + ").",
-        "- Milestone ledger: [PR #" + str(source["pull_request"]) + "](" + url + "/pull/" + str(source["pull_request"]) + "), pin [`" + source["commit"] + "`](" + url + "/commit/" + source["commit"] + ").",
+        ("- Milestone ledger: " + ("pull request pending" if "pull_request" in pending else
+            "[PR #" + str(source["pull_request"]) + "](" + url + "/pull/" + str(source["pull_request"]) + ")")
+         + ", pin " + ("pending (branch `" + source["branch"] + "`)" if "commit" in pending else
+            "[`" + source["commit"] + "`](" + url + "/commit/" + source["commit"] + ")") + "."),
         "- Proof packet pin: [`" + source["proof_commit"] + "`](" + url + "/commit/" + source["proof_commit"] + ").",
-        "- Canonical scientific sources: " + file_link(project, source["assessment_path"], source["commit"], "assessment")
-        + " · [milestone catalog](" + catalog + ") · " + file_link(project, "n1/milestones/workflow.md", source["commit"], "acceptance workflow")
-        + " · " + file_link(project, "n1/milestones/obstructions.md", source["commit"], "known obstructions") + ".", "",
+        "- Canonical scientific sources: " + file_link(project, source["assessment_path"], pin, "assessment")
+        + " · [milestone catalog](" + catalog + ") · " + file_link(project, "n1/milestones/workflow.md", pin, "acceptance workflow")
+        + " · " + file_link(project, "n1/milestones/obstructions.md", pin, "known obstructions") + ".", "",
         baseline_note + " 更新协调文件不改变 scientific score。",
         "The local assessment file is an exact copy of the pinned source blob; it is not a new ledger.", "",
         "| Route | Scope | Main + reviewed PR evidence at assessment | Assessed main only |",
@@ -539,16 +673,49 @@ def render(project, assessment, task_document):
         assessment["map_version"], assessment["milestone_count"]), ""]
     if assessment.get("schema_version") == 2:
         revision = assessment["scoring_revision"]
+        graded = assessment.get("scoring_rule") == "graded_v1"
+        reason_label = "Scoring revision: " if graded else "Historical map-refinement record: "
+        reason = revision["accounting_change_reason"]
+        if graded:
+            revision = revision["completion_audit"]
         historical = str(PurePosixPath(source["assessment_path"]).parent / revision["original_assessment_path"])
         lines += ["**{} atomic gates within the {} stable milestone identifiers.**".format(
             assessment["atomic_gate_count"], assessment["milestone_count"]), "",
-            "Source assessment state: **{}**. Historical map-refinement record: ".format(
-                assessment.get("assessment_state", "recorded")) + revision["accounting_change_reason"], "",
+            "Source assessment state: **{}**. ".format(assessment.get("assessment_state", "recorded")) + reason_label + reason, ""]
+        if graded:
+            graded_revision = assessment["scoring_revision"]
+            def graded_scores(name):
+                return "; ".join(route["title"] + " " + score_text(rational_score(
+                    graded_revision[name][route["id"]], name, assessment["total_points"])) for route in project["routes"])
+            lines += [
+                "Scoring rule `graded_v1`: on each route an atomic gate earns its weight times a grade. "
+                "Defaults: complete 1, partial 1/2, open or blocked 0. A different grade (partial 1/4 or 3/4; "
+                "open or blocked 1/4) needs a stated basis and sign-off by a reviewer from a different model family "
+                "than the author. A status change still needs the full acceptance statement and a separate scope review.", "",
+                "Map 1.6.0 route scores: {}. Graded migration increment: {}. Initial map 1.7.0 route scores: {}. "
+                "Main-only: {} before, {} after.".format(
+                    graded_scores("previous_route_scores_rational"), graded_scores("graded_increment_rational"),
+                    graded_scores("revised_route_scores_rational"),
+                    graded_scores("previous_main_only_route_scores_rational"),
+                    graded_scores("revised_main_only_route_scores_rational")), "",
+            ]
+            if assessment.get("graded_status_reassessments"):
+                lines += ["**Scientific reassessments relative to the frozen graded migration**", "",
+                          "| Route | Gate | Status | Grade | Review |", "|---|---|---|---|---|"]
+                for item in assessment["graded_status_reassessments"]:
+                    commit, review_path = item["scope_review"].split(":", 1)
+                    lines.append("| {} | {} | {} → {} | {} → {} | {} |".format(
+                        item["route"], item["atom"], item["previous_status"], item["status"],
+                        score_text(item["previous_grade"]), score_text(item["grade"]),
+                        file_link(project, review_path, commit, "Scope review")))
+                lines.append("")
+            lines += ["**Completion record kept from map 1.6.0 (complete gates):**", ""]
+        lines += [
             "Original map {} route scores: {}. ".format(
                 revision.get("original_map_version", revision["from_map_version"]),
                 "; ".join(route["title"] + " " + score_text(revision["original_route_scores"][route["id"]])
-                          for route in project["routes"]))
-            + file_link(project, historical, source["commit"], "Original assessment")
+                          for route in project["routes"] if route["id"] in revision["original_route_scores"]))
+            + file_link(project, historical, pin, "Original assessment")
             + ". The initial decimal increase is retrospective accounting for existing proof, not new mathematical credit. "
             + "This coordination page copies the pinned assessment and assigns no independent credit.", ""]
         if "previous_route_scores_rational" in revision:
@@ -556,22 +723,29 @@ def render(project, assessment, task_document):
             def revision_scores(name):
                 return "; ".join(route["title"] + " " + score_text(rational_score(
                     revision[name][route["id"]], name, assessment["total_points"]))
+                    for route in project["routes"] if route["id"] in revision[name])
+            if "accounting_only_score_increment_rational" in revision:
+                accounting = revision_scores("accounting_only_score_increment_rational")
+            else:
+                accounting = "; ".join(route["title"] + " " + score_text(
+                    rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
+                                   "old evidence baseline", assessment["total_points"])
+                    - rational_score(revision["previous_route_scores_rational"][route["id"]],
+                                     "previous score", assessment["total_points"]))
                     for route in project["routes"])
-            accounting = "; ".join(route["title"] + " " + score_text(
-                rational_score(revision["no_new_proof_route_scores_rational"][route["id"]],
-                               "old evidence baseline", assessment["total_points"])
-                - rational_score(revision["previous_route_scores_rational"][route["id"]],
-                                 "previous score", assessment["total_points"]))
-                for route in project["routes"])
             lines += [
                 "Previous map {} route scores: {}. ".format(
                     revision["from_map_version"], revision_scores("previous_route_scores_rational"))
-                + file_link(project, previous, source["commit"], "Previous assessment") + ". "
+                + file_link(project, previous, pin, "Previous assessment") + ". "
                 + "Applying map {} to the old evidence gives {}. ".format(
                     assessment["map_version"], revision_scores("no_new_proof_route_scores_rational"))
                 + "Historical accounting increase for this revision: {}. ".format(accounting)
                 + "Historical mathematical increase accepted with this refinement: {}.".format(
                     revision_scores("new_mathematical_score_increment_rational")), ""]
+            if revision.get("previously_unassessed_routes"):
+                lines += ["Previously unassessed routes: {}. No prior score of zero is asserted; their initial old-evidence baseline is recorded separately from new mathematical credit.".format(
+                    "; ".join(route["title"] for route in project["routes"]
+                              if route["id"] in revision["previously_unassessed_routes"])), ""]
             if "assessment_updates" in assessment:
                 updates = assessment["assessment_updates"]
                 lines += ["**Later reviewed proof updates under the unchanged map:**", "",
@@ -589,8 +763,13 @@ def render(project, assessment, task_document):
                         ", ".join(update["completed_route_atoms"]) or "None"))
                 lines += ["", "Post-revision mathematical increase: {}. Accounting increase: zero for every route. ".format(
                     "; ".join(route["title"] + " " + score_text(totals[route["id"]]) for route in project["routes"]))
-                    + "The current scores above equal the historical old-evidence baseline plus its accepted proof increment "
-                    + "plus these later proof increments; no historical proof is counted twice.", ""]
+                    + ("The complete-gate weights equal the historical old-evidence baseline plus its accepted proof "
+                       "increment plus these later proof increments; no historical proof is counted twice. "
+                       "Graded credit of incomplete gates: {}.".format("; ".join(
+                           route["title"] + " " + score_text(assessment["route_credit_breakdown"][route["id"]]["graded_incomplete_credit"])
+                           for route in project["routes"])) if graded else
+                       "The current scores above equal the historical old-evidence baseline plus its accepted proof increment "
+                       "plus these later proof increments; no historical proof is counted twice."), ""]
     lines += [
         "## Task queue · 可领取任务", "",
         "Priority 1 is the first wave; 2–3 are queued extensions. 每个 issue 只有一位 human owner，可使用多个明确署名的 AI agents。",

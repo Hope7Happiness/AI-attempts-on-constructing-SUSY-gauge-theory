@@ -1,0 +1,102 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "candidate_gate": "C17",
+  "candidate_grade": "Default partial only after a distinct full-criterion review; this manifest awards no points.",
+  "immutable_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "cache_file": "exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "role": "Original full Haar and Majorana ternary blocks, normalized noise, common mixed-resolution contact, and dilation."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md",
+      "cache_file": "wilson_quadratic_amputation_dec07.md",
+      "git_blob": "0fa2e28964fa6c31669f3cb57891e88e66e4af18",
+      "role": "Original negative exponent, accretive nonnormal Wilson matrix, charge identity and full source-saturated null strata."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md",
+      "cache_file": "wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "role": "Original bare-zero positive full vacuum and physical joint sequence; no negative critical-mass claim."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md",
+      "cache_file": "conditional_valence_blocking.md",
+      "git_blob": "4c77bd214c9a6da11759c2fcd14e61f6b4356c71",
+      "role": "Source dictionary and conditional tower bookkeeping only; its normal overlap covariance estimate is replaced by a full Wilson accretivity argument."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md",
+      "cache_file": "conditional_valence_blocking_scope_review.md",
+      "git_blob": "dacb3a470ca127d2ac6ea840f788670d97c55ac9",
+      "role": "Prior scope boundary: normalized source after all retained fermions are integrated is not unintegrated local interaction closure."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Reservoir/Pixels.lean",
+      "cache_file": "Pixels.lean",
+      "git_blob": "a936323955675217d8411c3479c583acbffd609d",
+      "role": "November visible_ratio and active_step mechanism, inspected with its actual-run and normalization hypotheses. Wilson supplies its own source law and quantitative estimates; no donor trajectory or positivity is imported."
+    }
+  ],
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+      "git_blob": "2c0bef2e5532383a30184da25e2af7a4600b5128",
+      "sha256": "e435be9a08a1594b18c3e54f80050301de85fa3b9c5587a14a3dadd5e8b9c166",
+      "bytes": 15354
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+      "git_blob": "e5783ff2d9a9e3a6f938a704c935a417b79bccfd",
+      "sha256": "ef8813009415a20d39bd1317a7dca771bfc935d53e7aa365e5f6f43061e88363",
+      "bytes": 13522
+    }
+  ],
+  "companion_theorem": "wilson_conditional_quadratic_domain_dec09.md supplies positive proper coarse-fiber vacuum marginal in this same research packet; its immutable publication commit must be recorded by the assessment.",
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py --source-root /workspace/scratch/5aff62b73364/dec09_source_cache"
+  ],
+  "receipt": "wilson_valence_tower_checks_dec09.json",
+  "source_audit_replay": "Place the exact immutable_sources bytes under their cache_file names in a directory and pass --source-root DIRECTORY.",
+  "source_budget": "K = 1/mu_* + A/2; S = sum_i w_i M_i; u = exp(K S^2/2)-1. KS^2 <= 2 log(9/8) and sum_i |z_i| ||h_i||_infinity <= log(3/2).",
+  "results": [
+    "Real summed log-increment square bound u^2/(1-u)^2 and absolute conditional drift bound u^2/[2(1-u)^2].",
+    "Complex summed log-increment square bound 36u^2/(1-3u)^2 and absolute conditional drift bound 54u^2/(1-3u)^2.",
+    "All bounded physical gauge-spectator derivatives of the accumulated drift by explicit Cauchy factorials and tube radii."
+  ],
+  "scope": "All original integration variables and interactions remain. Only external positive physical valence insertions with a fixed mass floor and bounded physical gauge spectators are estimated, after complete retained-fermion integration. Exact finite fixtures are not the physical Haar integral or an analytic limit.",
+  "excluded_claims": [
+    "C17 completion",
+    "Uniform scale-tail decay rate",
+    "Unintegrated local interaction closure",
+    "Coarse-link analytic-domain estimates",
+    "Unfiltered ordinary-gluino or physical-current bounds",
+    "Interacting critical-mass calibration",
+    "C15 or complete C18 credit",
+    "Donor Lean compilation"
+  ]
+}

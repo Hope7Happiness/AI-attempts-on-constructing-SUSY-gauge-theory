@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "executed_checks": [
+    {
+      "exact_assertions": 1135,
+      "inherited_fixture_assertions": 0,
+      "receipt": "wilson/local_mass_history_checks.json",
+      "result": "passed",
+      "sha256": "d702927836f7da0b7c7da673dcba746be1070713f58f59fb9a80864cc9af5139"
+    },
+    {
+      "exact_assertions": 31088,
+      "inherited_fixture_assertions": 4196,
+      "receipt": "wilson/full_source_negative_mass_checks.json",
+      "result": "passed",
+      "sha256": "fbb8622d66f5b123feeed512820009590bbcb15a799bc9221db5819237cd4474"
+    },
+    {
+      "exact_assertions": 671,
+      "inherited_fixture_assertions": 0,
+      "receipt": "wilson/optimal_coincident_bilinear_checks.json",
+      "result": "passed",
+      "sha256": "810d1f3afb2d981750b92b4601b1ef072019f877972b106d2ecdb5deeb145bb6"
+    },
+    {
+      "exact_assertions": 6615,
+      "inherited_fixture_assertions": 0,
+      "receipt": "overlap/uncapped_logarithmic_transport_checks.json",
+      "result": "passed",
+      "sha256": "9038184954502865c281336c8718c8cbf0db6dacc29b92309c122400deccf870"
+    }
+  ],
+  "input_commit": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "input_tree": "e4852d420cb2baca041978d3710957623b5ae9a2",
+  "locally_verified_unchanged_input_blobs": 120,
+  "original_blob_count": 6463,
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "requested_increment": 0,
+  "reviewed_proofs": [
+    {
+      "proof": "wilson/local_mass_history_bound.md",
+      "proof_sha256": "d8669d845bdf53e6647253252d9accd57028876b20cea7de4d1923e0a7a64778",
+      "review": "reviews/wilson_mass_history_review.md",
+      "review_sha256": "13e2e1bfdbffa12cc875b7807192f72257ac2f26435b3bb816a9cd0ed1f6c5c7"
+    },
+    {
+      "proof": "wilson/joint_complex_scalar_gauge_sources.md",
+      "proof_sha256": "05f0d2e163849f9576286e292a7ae7741e040adb6e71bfa9c306e3d28084cc27",
+      "review": "reviews/joint_complex_source_review.md",
+      "review_sha256": "cb9784bb2a5a8eb81e8322f3abb29b7976358836b42f8f84a0da5fcc7b0b5815"
+    },
+    {
+      "proof": "wilson/full_source_negative_mass_bound.md",
+      "proof_sha256": "b48742ed7db02fb0bcf4419d26877dd9265dd87c869e27661aa9a226003b8633",
+      "review": "reviews/full_source_negative_tube_review.md",
+      "review_sha256": "c784c77164cc899f50a03a62534d951d7b156adae6effe48a127f3dccc2105fa"
+    },
+    {
+      "proof": "wilson/physical_sources_negative_tube.md",
+      "proof_sha256": "12365799c7ab183e29d7c70807f9056748005c9b343428872542fb63ed8d24fa",
+      "review": "reviews/full_source_negative_tube_review.md",
+      "review_sha256": "c784c77164cc899f50a03a62534d951d7b156adae6effe48a127f3dccc2105fa"
+    },
+    {
+      "proof": "wilson/optimal_coincident_bilinear.md",
+      "proof_sha256": "409e79e99860d2afdd755e56fba858c5bd8a65d2cee6d28770050eaaa8aab3ff",
+      "review": "reviews/optimal_coincident_bilinear_review.md",
+      "review_sha256": "ca394d95694e4265fabe37f42038d85b1f06e6c6fa924d5f0d4367df30052808"
+    },
+    {
+      "proof": "overlap/uncapped_logarithmic_transport.md",
+      "proof_sha256": "ba6b81bda15b0b67f22e2086bb7e424d132c24ca739f048c5b73b713cc34ccf6",
+      "review": "reviews/overlap_transport_review.md",
+      "review_sha256": "13be2741098b48b17263a4c5e7b94aaf531d84be511878a5666f1ed57036f3b0"
+    }
+  ],
+  "route_scores_rational": {
+    "adjoint_overlap": {
+      "denominator": 10,
+      "numerator": 559
+    },
+    "wilson_majorana": {
+      "denominator": 50,
+      "numerator": 2929
+    }
+  },
+  "scope": "Exact finite algebra and immutable source checks; uniform analytic results require the separately attributed written reviews. No interacting Haar simulation or formal proof build.",
+  "score_map": "1.7.0",
+  "timezone": "Asia/Shanghai"
+}

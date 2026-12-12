@@ -1,0 +1,106 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "candidate_gate": "D12",
+  "candidate_grade": "Default partial only after distinct full-criterion review; no points awarded by the manifest.",
+  "immutable_sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md",
+      "cache_file": "wilson_equation_distributions_dec07.md",
+      "git_blob": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+      "role": "Actual full positive vacuum and same joint continuum/expanding-volume bounded gauge-history law, bare-zero bulk sequence."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07.md",
+      "cache_file": "wilson_gauge_history_reconstruction_dec07.md",
+      "git_blob": "655c241ca7959556fbfb745e54698ef8bfd27498",
+      "role": "Arbitrary positive-time gauge histories, reflected positivity, complete dyadic semigroup proof and uniform test-translation bounds."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08.md",
+      "cache_file": "wilson_boundary_operators_dec08.md",
+      "git_blob": "2e270cef2884dc7fbc9e6283ba79316a4139f1ac",
+      "role": "Actual bounded spatial Wilson boundary operators and explicit energy-controlled domains."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/Reconstruction/AllGrades/GChess.lean",
+      "cache_file": "GChess.lean",
+      "git_blob": "69d8e6889e919100388ba39dbf2999be4b83be92",
+      "declaration": "coreSchwarz",
+      "lines": [
+        24,
+        33
+      ],
+      "role": "Positive reflected-kernel Cauchy-Schwarz mechanism only; its odd-source positivity is not transferred. Original Wilson gauge histories supply the needed premise.",
+      "build_performed": false
+    }
+  ],
+  "external_mathematical_input": {
+    "author": "V. S. Varadarajan",
+    "title": "Groups of Automorphisms of Borel Spaces",
+    "journal": "Transactions of the American Mathematical Society 109 (1963), 191-220",
+    "theorems": [
+      "4.2",
+      "4.4"
+    ],
+    "doi": "10.1090/S0002-9947-1963-0159923-5",
+    "inspected_author_full_text": "https://www.researchgate.net/publication/243771684_Groups_of_Automorphisms_of_Borel_Spaces",
+    "hypotheses_checked": [
+      "The actual countable bounded history law is a probability on a compact metrizable, hence standard Borel, space.",
+      "R4 is locally compact and second countable, and its action is continuous.",
+      "The actual probability is invariant under all four translations."
+    ],
+    "not_imported": "Reflection positivity, positive-energy reconstruction, and the remote-source realization of components are proved in the present Wilson application, not supplied by the decomposition theorem."
+  },
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+      "git_blob": "30b741d536c376d5ed335c6ce88652e21b12a73e",
+      "sha256": "59246fd6bad78b122f05cc885f5b352a4da7667ae4f44a6f4616187a1ae3cdc6",
+      "bytes": 14902
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py",
+      "git_blob": "00c3342e421bd56a944cebdf7c54893d23d96de0",
+      "sha256": "75fd1e366370429268fbeaedd45620585d14a89b54e08cf112142a51321b8474",
+      "bytes": 9524
+    }
+  ],
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_vacuum_dec09.py --source-root /workspace/scratch/5aff62b73364/dec09_source_cache"
+  ],
+  "receipt": "wilson_joint_vacuum_checks_dec09.json",
+  "source_audit_replay": "Place the exact immutable sources under their cache_file names and pass --source-root DIRECTORY.",
+  "cluster_axiom": "Joint spacetime Cesaro clustering over [0,T] times [-R,R]^3 as bothT andR independently tend to infinity; unique joint time/space invariant vector only.",
+  "boundary_prescription": "Increasing finite invariant-sector partitions, positive-time square-root approximants supported beyond time n, and normalized |g_n|^2 insertions in the original full finite measure. First cutoff limit at fixedn, then n-to-infinity, or one explicitly controlled diagonal sequence.",
+  "normalization_error": "With epsilon_n=2^(-n-4), the complete normalized reading error is <=6 M_F epsilon_n/(1-3epsilon_n).",
+  "scope": "Bounded spatial Wilson gauge cylinders in the existing actual common bulk law. No full renormalized gluino or current algebra is claimed.",
+  "excluded_claims": [
+    "D12 completion",
+    "Spatial-only or pointwise clustering",
+    "Uniqueness of ker H or a unique physical phase",
+    "Nonvacuum interacting witness",
+    "Forward-light-cone or Lorentz reconstruction",
+    "Physical vacuum-energy normalization",
+    "Infrared supercharge limit or any F gate",
+    "Mass gap, confinement or condensate",
+    "Absence of other topological sectors"
+  ]
+}

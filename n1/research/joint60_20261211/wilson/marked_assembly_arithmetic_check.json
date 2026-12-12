@@ -1,0 +1,99 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana",
+  "date": "2026-12-11",
+  "input_main": "30547abd7e244914dc7db866fa854e93794b83bb",
+  "scope": "Exact scalar arithmetic; no physical integral or analytic theorem is evaluated.",
+  "passed": 18,
+  "checks": [
+    {
+      "name": "single-link first derivative",
+      "exact_value": "35/6",
+      "passed": true
+    },
+    {
+      "name": "single-link second derivative",
+      "exact_value": "385/2",
+      "passed": true
+    },
+    {
+      "name": "single-link third derivative",
+      "exact_value": "40880/9",
+      "passed": true
+    },
+    {
+      "name": "244-link first derivative",
+      "exact_value": "4270/3",
+      "passed": true
+    },
+    {
+      "name": "244-link second derivative",
+      "exact_value": "2064545",
+      "passed": true
+    },
+    {
+      "name": "double-radius first derivative",
+      "exact_value": "2135/3",
+      "passed": true
+    },
+    {
+      "name": "double-radius second derivative",
+      "exact_value": "2064545/4",
+      "passed": true
+    },
+    {
+      "name": "full gauge dimension",
+      "exact_value": "732",
+      "passed": true
+    },
+    {
+      "name": "coarse derivative extraction from fine roots",
+      "exact_value": "324",
+      "passed": true
+    },
+    {
+      "name": "weak plus density precision",
+      "exact_value": "12/11",
+      "passed": true
+    },
+    {
+      "name": "density share of joint precision",
+      "exact_value": "1/45",
+      "passed": true
+    },
+    {
+      "name": "marked Gaussian precision share",
+      "exact_value": "1/32",
+      "passed": true
+    },
+    {
+      "name": "localized determinant bound",
+      "exact_value": "True",
+      "passed": true
+    },
+    {
+      "name": "primitive reserve",
+      "exact_value": "35/64",
+      "passed": true
+    },
+    {
+      "name": "strict primitive reserve",
+      "exact_value": "True",
+      "passed": true
+    },
+    {
+      "name": "first rooted moment",
+      "exact_value": "4/9",
+      "passed": true
+    },
+    {
+      "name": "second rooted moment",
+      "exact_value": "20/27",
+      "passed": true
+    },
+    {
+      "name": "third rooted moment",
+      "exact_value": "44/27",
+      "passed": true
+    }
+  ]
+}
