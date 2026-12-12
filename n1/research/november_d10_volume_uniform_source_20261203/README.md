@@ -9,3 +9,8 @@ Wilson–Majorana, issue [#301](https://github.com/lbotao399-stack/AI-attempts-o
 Audit at main `b9bda3c88e49e29b6b728694fad9766aec1c70cb`: the D04 and D07 source packets are present verbatim. The Fourier estimate spends spatial regularity above (3(r-1)/2) in the first (r-1) positions, and the signed cyclic estimate uses (2N_t) Schatten factors at the **same** (Z). Unabsorbed conclusions here are the general joint-test bound and a restricted hierarchy on those bounded charts. Pinned `python3 -I -B verify_compact.py` passed; its 8,192 rescaled-Pfaffian minor checks, 496 nonzero singular-fixture marks and 25 mixed-contact graph identities are finite verification, not continuum or thermodynamic estimates.
 
 The unrestricted physical D10 hierarchy, a common nonzero interacting limit, renormalized local scalar and stress contacts, and a critical Ward history remain open. No change to any assessment.
+
+
+## Two-cut and thermal analyticity supplement
+
+[Antipodal gauge spectators](two_cuts.md) have a joint total variation bound under the original signed Z, even with admitted neutral bulk marks in both arcs. Unequal arcs can fail. [Thermal time tubes](thermal_time_tube.md) and the [signed gap spectrum](thermal_gap_spectrum.md) preserve the same denominator and give finite-cutoff negative-frequency tails, and positive-orthant support conditional on a common outer limit. These statements do not establish a physical interacting continuum limit, arbitrary histories, equal-time extension, or positivity. The relevant exact Lean/Python/JS receipts and independent reviews are separately attributed and retained.
