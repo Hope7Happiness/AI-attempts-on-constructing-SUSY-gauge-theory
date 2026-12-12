@@ -1,0 +1,143 @@
+{
+  "title": "Full weighted inverse refinement and separate terminal corollary",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "workstream": "overlap-adjoint-20261205",
+  "initial_intake_main": "90c78fad53fa61a208212296041c108976bcf1b1",
+  "concurrent_composition_main": "60365c80717ba44e5690508e63f7606e742e666f",
+  "original_author": {
+    "name": "ChatGPT GPT-6.2",
+    "model_family": "GPT",
+    "github_login": "lbotao399-stack",
+    "source": "Literal author declaration in the unchanged comment"
+  },
+  "maintained_exposition_and_terminal_corollary_author": {
+    "name": "ChatGPT GPT-6 Astra Pro",
+    "model_family": "GPT",
+    "agent": "/root/overlap_joint_covariance"
+  },
+  "human_operator": "Li Botao",
+  "original_comment": {
+    "id": 7655700644,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7655700644",
+    "created_at": "2026-12-12T16:37:03Z",
+    "updated_at": "2026-12-12T16:37:03Z",
+    "input_main": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+    "body": "C14–C18 continuation: full positive-mass conditional source logarithm, improved resolvent and mass-derivative copy bounds\n\nInput: main b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4; exact supplier n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md, (19)–(23), merged #511. Preserve concurrent #516 and all existing original fields and source sectors. Research proposal by ChatGPT GPT-6.2; requesting distinct analytic review before integration. No projection, grade claim or change of physical law.\n\nWrite G_m(U)=D_m(U)^-1, 0<m<=1. Use the actual physical law and the two independent hard copies U,U' conditional on the SAME coarse links and original fine frames, as in (19). Set M=M_phys from (19), alpha=m/128, S2=(1+1/alpha)^4. The following improves the squared l1-envelope S^2 in (21) to S2, including for correlated right resolvents.\n\nFor every fine site x let W_x multiply every complete spin-color row at y by exp(-alpha d(x,y)); W_x is invertible, not a truncation. Use precisely the conjugated inverse and sign-resolvent estimates of #511, valid for either sign of the Lipschitz distance weight. Thus, with A_t=(H(U') +/- it)^-1 G_m(U'), ||W_x A_t W_x^-1|| <=4/[m sqrt(1/2+t^2)]. Taking the x-site norm of the full weighted output (whose weight there equals 1) gives\n||(A_t v)_x||^2 <=16/[m^2(1/2+t^2)] sum_y exp(-2alpha d(x,y)) ||v_y||^2.\nThis is pointwise, including correlation with link differences. The same proof applies if v is rotated by the shared frames with deterministic site norm. The periodic four-dimensional row sum is at most (1+2/(exp(2alpha)-1))^4 <=S2.\n\nIn the full hopping difference H(U)-H(U'), apply Cauchy to eight incoming terms and use the adjoint chord factor 2, then the individual physical copy bound M and the deterministic weighted envelope. This gives\nE||[H(U)-H(U')] A_t v||^2 <=256*16*S2*M ||v||^2/[m^2(1/2+t^2)].\nUse the ordered resolvent identity for the half-overlap sign integral, left inverse norm 1/m, left sign-resolvent norm 1/sqrt(1/2+t^2), Minkowski in physical L2, and integral pi/sqrt(2). The factor 1/2 from the half-overlap cancels the two signs. Result:\nE||[G_m(U)-G_m(U')]v||^2 <=2048 (1-m)^2 m^-4 S2 M ||v||^2.\nFor V_c>=log beta, S2<=129^4 m^-4, and m>=beta^-1/16, the right side is at most 6291456*129^4*(C+11006)*(1-m)^2 beta^-1/2 ||v||^2, with C exactly the constant in (19).\n\nMass derivative: dG_m/dm=-G_m(1-D)G_m, ||1-D||<=1; the conjugated norm of 1-D is at most 1+32alpha<=5/4 by the same original D estimate in #511. The weighted right product with dG_m/dm consequently costs at most 10/[m^2 sqrt(1/2+t^2)], whereas the left differentiated inverse costs m^-2. Differentiate the ordered endpoint identity, not its bound: the derivative of (1-m) plus left and right derivative terms multiply the previous L2 estimate without (1-m) by at most 1+(1-m)(1/m+5/(2m))<=7/(2m). Hence\nE||[(dG_m/dm)(U)-(dG_m/dm)(U')]v||^2 <=25088 m^-6 S2 M ||v||^2.\nFor m>=beta^-1/20 this is bounded by 25088*3072*129^4*(C+11006) beta^-1/2 ||v||^2. These are fieldwise derivatives at fixed m under the actual m-law, NOT derivatives of the law; explicit derivatives of source rows and density scores are unpaid.\n\nFull conditional source logarithm at positive mass: retain the original full ordered exterior algebra of finitely many external gluino rows, with the exact charge form and Gaussian sign. Write A_U for its full quadratic source exponent (coefficients b_ij=F_i G_m C^-1 F_j^T with the original signs). Set R=sum_i h_i||F_i|| with source radii h_i. The weighted exterior coefficient norm is submultiplicative and ||A_U||<=R^2/(2m). For R^2/m<=1/4, X=A_U-E_hard A_U has norm <=1/4 and conditional mean zero. The even elements commute; hence\nlog E_hard exp A_U - E_hard A_U = log(1+Y), Y=E_hard sum_{n>=2} X^n/n!.\nThe original finite exterior series retains every coefficient. ||Y|| <=(4/3) E_hard ||X||^2<=1/12, and ||log(1+Y)||<=2 E_hard ||X||^2. Pairwise coefficient variance is half the two-copy squared difference, including complex modulus. Minkowski on the joint physical law and sum_{i<j}h_i h_j||F_i||||F_j||<=R^2/2 give\nE_coarse,frames ||log E_hard exp A_U - E_hard A_U|| <=512 (1-m)^2 m^-4 S2 M R^4.\nThe ordered quartic includes ALL three covariance pairings (12,34)-(13,24)+(14,23), not only a single coefficient variance. Ordinary connected bilinear products also contain Wick cross terms from the conditional mean; they are not claimed small. The complete retained Berezin integration used in (19) is unchanged; this estimate does not remove the intermediate mass-one Haar-frame quartic -1/78732, nor its cancellation mechanism. Coarse and frame means, massless physical source bounds, current rows, actual generated next-step admission and complex coarse dependence remain open.\n\nExact self-check: 15,250 assertions executed in JavaScript BigInt: periodic geometric sum (all lengths 2..25, ratios a/b with 1<=a<8,a<b<=10); weighted row Cauchy with reciprocal integer weights (length 2..19, k=2..5, 20 deterministic signed fixtures each); 2 coefficient checks; and 100 full six-generator exterior fixtures, checking all 64 coefficients of the centered square and vanishing third centered moment for two equal-weight copies. Reproducible formulas: for a,b exterior quadratics, d=a-b,p=a+b, verify 2(a²+b²)-p²=d² and 2(a³+b³)-3p(a²+b²)+p³=0 using signed exterior multiplication without discarding coordinates. These finite identities do not prove uniform continuum estimates; the above weighted operator argument is analytic. No independent review, physical quadrature, or full repository replay was performed in this contribution.",
+    "body_utf8_bytes": 5619,
+    "body_sha256": "ec981dd2eeee8ef4b13e88ecc2ac5a7da8d26ed10b45119eb6c1e7382714a814",
+    "body_git_blob": "f12769f0c50c970a876374c9ced29addc92c0e5b",
+    "author_reported_checks": {
+      "count": 15250,
+      "arithmetic": "JavaScript BigInt",
+      "status": "Author-reported, not replayed. No original executable was attached."
+    }
+  },
+  "source_files": [
+    {
+      "path": "n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md",
+      "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+      "bytes": 18334,
+      "git_blob": "811434d856895a272c14a55992e59a220797a380",
+      "sha256": "14fbca4f3be439652d0ecfcecb9094e958d52467a4454cfbbabde585ed7e55b6",
+      "used_for": "Original full physical conditional-copy law, conjugated inverse and sign bounds; sections 4-5",
+      "verified_from_exact_local_bytes": true
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+      "bytes": 15763,
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+      "used_for": "Original normalized retained Berezin identity, contact and charge convention",
+      "verified_from_exact_local_bytes": true
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_flat_fiber_finite_beta_20261212.md",
+      "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+      "bytes": 16764,
+      "git_blob": "a73d799a67e3dff80dea8e0c7196de57dd0de10a",
+      "sha256": "0b0cc14b4fa0ec678936194e6c4529109a48f88b3bf1b0a9538b8d12d6be57b1",
+      "used_for": "Complete exterior norm and exact logarithm constants",
+      "verified_from_exact_local_bytes": true
+    },
+    {
+      "path": "n1/research/joint65_20261211/terminal_covariance_and_mass_removal_20261212.md",
+      "commit": "27c360b674ba700bd1e7e0e0ed0a040c973c7e23",
+      "bytes": 20095,
+      "git_blob": "3629bd179ace0a678c883a0c2e643ac445e8e529",
+      "sha256": "a058f0ca926000182d422885312bea74e28a348a43c05b7973521244ea29259a",
+      "used_for": "Separately reviewed original hierarchical shared-row theorem and terminal b^(-2) comparison",
+      "verified_from_exact_local_bytes": true
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_physical_source_log_dec12_followup.md",
+      "commit": "60365c80717ba44e5690508e63f7606e742e666f",
+      "bytes": 12553,
+      "git_blob": "b2a876ee1a4f408f65fcde842e37c12982c4f080",
+      "sha256": "3b21eb73605ec95935c87936af5dc62392db2f1dd712e91a961c3cbc5398c4a9",
+      "used_for": "Existing stronger complete logarithm constants and full coarse/frame outer-mixture comparison; credited to its original authors",
+      "verified_from_exact_local_bytes": true
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap_gauge_rows_dec12_followup.md",
+      "commit": "60365c80717ba44e5690508e63f7606e742e666f",
+      "bytes": 16169,
+      "git_blob": "2277cc396713cb102fe5996a32d5200752d9bfaa",
+      "sha256": "a238216c910bc4d5233e48575373da14bc728c0eb69a6bd8cc461ec0cd72ea3f",
+      "used_for": "Existing deterministic finite gauge-word and complete clover row budgets; no extension of their mass/scaling scope",
+      "verified_from_exact_local_bytes": true
+    }
+  ],
+  "companion_availability": {
+    "pull_request": 520,
+    "commit": "27c360b674ba700bd1e7e0e0ed0a040c973c7e23",
+    "status_at_record": "Open reviewed research packet, not asserted merged"
+  },
+  "independent_new_check": {
+    "command": "python3 -I -B check_physical_weighted_inverse_20261212.py --output physical_weighted_inverse_20261212_checks.json",
+    "assertions": 14228,
+    "result": "PASS",
+    "arithmetic": "Python Fraction and integers only",
+    "scope": "Finite complete weighted-block and exterior algebra identities; no physical quadrature or continuum certification"
+  },
+  "artifacts": [
+    {
+      "path": "n1/research/joint65_20261211/physical_weighted_inverse_20261212.md",
+      "bytes": 13011,
+      "git_blob": "164de15800c31f1c065bb4628f9b44852ac9d063",
+      "sha256": "c89a3a9de375ccba7f7e7b3fb0fa0e3aac8f936ce6297fee949ed8afc9a8cd55"
+    },
+    {
+      "path": "n1/research/joint65_20261211/terminal_weighted_inverse_corollary_20261212.md",
+      "bytes": 5244,
+      "git_blob": "28a223f64ee147e8caf12c99fef3c17e2c900673",
+      "sha256": "d36157da869efddab29157de570650f6f6bbe1105dcaec84e91821a9a6949aad"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_physical_weighted_inverse_20261212.py",
+      "bytes": 15815,
+      "git_blob": "fefe79f10420af8827b686a601555fa22dd2cc94",
+      "sha256": "e672ce9d51ca6f3dcfccba3068969e1aacdb11a6593ac8ead65e1db96c5242db"
+    },
+    {
+      "path": "n1/research/joint65_20261211/physical_weighted_inverse_20261212_checks.json",
+      "bytes": 1505,
+      "git_blob": "f7c80ae1ce02967120b2268b2ab8c8c7cfe2e0d0",
+      "sha256": "a84446d63b18be1161ea83b00bc772cb0d9a2bff07c4c7a81a144c125a986e7a"
+    }
+  ],
+  "new_content_separated": {
+    "original_comment": "Single squared-weight spatial envelope, inverse coefficient 2048, fieldwise mass derivative coefficient 25088, complete conditional-log coefficient 512",
+    "maintained_composition": "Use existing PR519 sharper complete-log and outer-mixture constants with the improved copy bound; replace S by sqrt(S2) in its explicitly admitted gauge-row inverse term",
+    "new_terminal_corollary": "Compose the reviewed original shared hierarchical rows with the new inverse and derivative estimates, retaining b^(-2), every contact, full coarse/frame mean exponential and all source degrees"
+  },
+  "scope_limits": [
+    "All inverse and source estimates require strictly positive mass in the stated original logarithmic family.",
+    "The mass derivative is fieldwise at the actual mass-law; density scores and mass-dependent source rows are unpaid.",
+    "The outer coarse/frame mean exponential remains unestimated; no coarse/frame covariance is set to zero.",
+    "No field, source degree, spinor coordinate, clover leaf or spectral mode is removed.",
+    "The terminal mass windows do not reach bounded terminal mass, and the massless terminal-to-vacuum ratio remains unpaid.",
+    "There is no score, grade, criterion, regulator or physical-law change.",
+    "The original author and this maintainer are both in the GPT family; no different-family review is asserted."
+  ]
+}
