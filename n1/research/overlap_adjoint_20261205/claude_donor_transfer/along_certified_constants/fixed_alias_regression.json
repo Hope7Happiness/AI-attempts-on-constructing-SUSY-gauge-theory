@@ -1,0 +1,25 @@
+{
+  "original_input_commit": "0ae32e7b874cee486488de96dfae989af05de275",
+  "original_certifier_git_blob": "c2471778594ba4b186cefc31793b552ff4c1b295",
+  "original_certifier_sha256": "63dc7611848195ef9304c0438efef435c2781e5da99953d763ad822dcfeb28b5",
+  "original_meanvalue_alias_mismatches": 26,
+  "original_meanvalue_only_mismatches": 18,
+  "historical_defect_reproduced_in_this_run": true,
+  "fixed_boxes_passed": 26,
+  "frozen_alias_calls_identical": true,
+  "point_frozen_replay_identical": true,
+  "requested_mu_exact": "3/20",
+  "threshold_rounded_up": true,
+  "high_precision_diagnostic_samples": 636,
+  "high_precision_diagnostics_are_not_the_trigonometric_proof": true,
+  "complete_cover_certified": false,
+  "proof_basis": "Rational Taylor and rounding envelope; exact double-angle identities; rational Machin pi; frozen Schur-complement aliases; separately reviewed endpoint-dot error bound.",
+  "sha256": {
+    "w39_cert.py": "0124b18d4d1602859e8d56098ff42aef2470a0ca5cc19b61ba9f1738f47a7666",
+    "rigorous_trig.py": "452a33ed21c7fb42829fb520e52d2a47010c1b5c041a5a0e292a79f42488350a",
+    "interval_congruence_fast.py": "4298965d9c91b985db0e82ad01ef826424ed3547437097bef88cf07a8b4e799b",
+    "alias_accepted_audit.json": "834b2e8695a480c22d453c61ccd45593eba21e9efbdd22077504a6d03454419f",
+    "regression_fixed_alias.py": "1f29439fead28be89cc27e6fc3cae0e95c2047b45931c8b7056124f661ccedd5"
+  },
+  "imported_interval_source_sha256": "bda12e50728203fea25d10708c5f7e97f76a2b77b3bdc0e111854b9924607a4b"
+}
