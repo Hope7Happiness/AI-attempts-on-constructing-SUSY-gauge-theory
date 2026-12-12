@@ -1,0 +1,70 @@
+# Exact proof replays
+
+These are finite algebra and provenance checks, not interacting-volume simulations. Use Python 3 with SymPy 1.14.0. Run from a repository checkout with the named Git objects locally available. If a pin is missing, fetch the archived source while online first; do not substitute a same-named main file. The recipe below writes only to a temporary scratch tree, not the checkout.
+
+## Wilson negative-cap kernel and original-cut beta response
+
+```sh
+set -eu
+root=$(git rev-parse --show-toplevel)
+work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
+snapshot=a86693580d45f1e822ed25a2605322a41495a083
+donor=ec52621d5f3b68c565bc20562091d8332c18b6bb
+input=921a1441fc3c99e454e96e083ce8881ceb7313ac
+beta_input=6e6b8a885167a7d4005d531344b4b8f713c34380
+dir=n1/research/cliff40_20261126/15
+
+put() {
+    mkdir -p "$work/$(dirname "$2")"
+    git -C "$root" show "$1:$2" > "$work/$2"
+}
+
+p="$dir/b08_tuning_continuation_20261201/source"
+for name in verify_complete_source_active_kernel.py source_registry.json verification_receipt.json; do
+    put "$snapshot" "$p/$name"
+done
+# The archived receipt binds the donor bytes, not the link-repaired main copy.
+put "$donor" "$p/complete_source_active_negative_kernel.md"
+put "$input" 'n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/residual/complete_source_on_negative_mass_kernel.md'
+put "$input" 'n1/research/cliff40_20261126/15/b08_bv_signed_overlap_20261201/source/complete_inside_clover_source_identity.md'
+put "$input" 'n1/research/cliff40_20261126/15/b08_actual_tuning_20261201/negative/complete_negative_mass_square_and_source_sewing.md'
+put "$input" 'n1/research/cliff40_20261126/15/b08_bv_exact_center_20261129/haar/inputs/current_and_ward.md'
+python3 -I -B "$work/$p/verify_complete_source_active_kernel.py" \
+    --check-receipt "$work/$p/verification_receipt.json"
+
+p="$dir/b08_relative_ordered_20261129/thermal"
+for name in physical_beta_response_at_original_cut.md verify_physical_beta_response.py verification.json; do
+    put "$snapshot" "$p/$name"
+done
+put "$beta_input" "$dir/b08_current_transport_20261129/exact_kinetic_placement.md"
+put "$beta_input" "$dir/b08_ordered_current_20261129/source/complete_ordered_remainder_bounds.md"
+python3 -I -B "$work/$p/verify_physical_beta_response.py" > "$work/beta_actual.json"
+cmp "$work/beta_actual.json" "$work/$p/verification.json"
+```
+
+The first verifier checks the four archival inputs, two scientific groups and published receipt. The second reproduces the exact original thermal-response receipt. Neither measures a signed Ward endpoint.
+
+## Hard-product and terminal checks
+
+From `n1/research/joint65_20261211` at the source snapshot:
+
+```sh
+python3 -I -B check_blocked_curl_dec12.py
+python3 -I -B check_hierarchical_spectrum_dec12.py
+```
+
+These require no extra input files. Fresh exact-blob replays checked 60,858 and 22,369 identities respectively. They do not verify an interacting gauge integral, probability of an admitted gap, or the complete inherited source criterion.
+
+## Original paths for mirrored inputs
+
+The six relative links below were inherited when the source notes were mirrored in `joint65_20261211/wilson/inputs`. Keep the exact mirror bytes used by the provenance receipts. Follow these original paths instead.
+
+| Mirrored file | Original proof at the frozen source snapshot |
+| --- | --- |
+| `02_wilson_mass_normalization.md` | [thermal_mass_endpoint.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage30_20261124/wilson/axial_mass/thermal_mass_endpoint.md) · `14dc55340136` |
+| `02_wilson_mass_normalization.md` | [signed_mass_transfer_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md) · `5505e61ed432` |
+| `01_conditional_density_and_full_sources.md` | [full_block_source_probe.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_20261124/sources/full_block_source_probe.md) · `ff60d94a8f9a` |
+| `01_conditional_density_and_full_sources.md` | [positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_20261124/currents/positive_mass_contact.md) · `80ff6b6517f5` |
+| `01_conditional_density_and_full_sources.md` | [negative_mass_density_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md) · `85cc7f3d106b` |
+| `04_exact_blocking.md` | [scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage30_20261124/wilson/scope_and_packets.md) · `c845963c19bc` |
