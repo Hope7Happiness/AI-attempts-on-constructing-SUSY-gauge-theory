@@ -17,7 +17,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
 | [`n1/research/cliff40_20261126/07`](cliff40_20261126/07) | 15 | Cliff40 07: Body `Rep` Regular Activities from the Full Fermionic Logarithm |  |
 | [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
-| [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 20 | Marked connected responses of the actual conditional law | #156, #160, #164 |
+| [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 23 | Marked connected responses of the actual conditional law | #156, #160, #164 |
 | [`n1/research/cliff40_20261126/11`](cliff40_20261126/11) | 9 | Cliff40 11 -- Full Source-Radius Transport, Repeated-Insertion Contact Preservation, and Division-Free Saturat |  |
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
 | [`n1/research/cliff40_20261126/13`](cliff40_20261126/13) | 6 | Cliff40-13: the coupled physical Ward response | #158 |
