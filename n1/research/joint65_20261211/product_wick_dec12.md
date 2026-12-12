@@ -223,8 +223,9 @@ $$
 on the physical domain has global compact extensions term by term,
 using the guarded power on the right. Here $j$ counts the remaining
 factors and $\ell$ counts complete groups of $q$ factors. The rooted
-cost of the latter series is bounded by four times the rooted cost
-of the grouped power by differentiating the geometric majorant.
+cost of the latter series is bounded by the rooted cost of identity
+plus four times that of the grouped power, since the terms with
+$\ell\ge1$ use the derivative of the geometric majorant.
 The same grouping works for bounded scalar coefficients of the
 original powers. It gives $\log A$ by the trace-log series before
 taking a trace, and $A^{-1/2}$ for positive $A$ by the binomial series.
