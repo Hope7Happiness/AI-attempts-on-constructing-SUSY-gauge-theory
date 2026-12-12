@@ -180,8 +180,11 @@ force block by a smooth cutoff equal to one at norm up to
 $12\theta$ and zero from $24\theta$ on, using its squared norm.
 Its anchored cost is at most $C\theta$ in the same global compact
 norm, shrinking the positive mark radius after fixing $\theta$.
-An anchored cost sums all terms of one output coordinate, with
-that coordinate in the assigned supports. No cutoff is applied
+For each link anchor sum the costs of all terms in its three
+coordinates, including that anchor in the assigned supports. Use
+the maximum over links. Enlarge $K$ for this induced matrix norm.
+This dominates the maximum Euclidean link-block norm used for the
+chart and the $T_J^{-1}$ estimate below. No cutoff is applied
 to the physical integral.
 
 The nonlinear force $N_B(v)=D_vS_B(v)-f_B-H_Bv$ uses the original
