@@ -6719,3 +6719,61 @@ source integrals and Wilson mass selection remain open. C14 and
 C18 retain their default partial grades on both routes.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Thermal electric representations and the signed clover contact
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14, C18, E10, E12, E13. Operator Li Botao. OpenAI Codex GPT-6, author.
+[Scientific input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/04c6c744a6e8bbbf2a6531316e6fea11ecee35e2),
+[electric proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fb10ac2bd657d0e0352e556a258618d23626cc60),
+[clover proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e0b11acf98a06889aca3c3ada8954728a8f3839a).
+
+Use $N=32\cdot 3^j$, $\beta/\log N$ in a compact positive interval
+and $\eta=(1+\log\beta)/\lfloor\beta^{1/12}\rfloor$.
+For the [single-gap electric law](n1/research/joint65_20261211/electric_thermal_law_dec12.md)
+the positive Wilson representation radii have the Gaussian
+comparison with covariance $1-P_k$ per color. Here $P_k$ restricts
+the periodic curl projection to the selected faces. The original
+spatial face chords instead use $P_k$, as do arbitrary overlap
+face chords. The Wilson temporal half-trace deficit has signed
+mean $(3/4+O(\sqrt\eta))/\beta$ on any compact mass interval in
+$(-1,\infty)$.
+
+The [clover calculation](n1/research/joint65_20261211/signed_clover_contact_dec12.md)
+gives $\langle |F_p|^2\rangle/g^2=\kappa+O(\eta^{1/4})$ in every
+Wilson plane on $|m|\le1/2592$, including temporal planes.
+For overlap $0\le m\le1$ the error is $O(\sqrt\eta)$.
+Here $3/14\le\kappa\le3/4$. The ordered bare equation contacts
+have leading matrices $-6\kappa\,1_4$ and $+6\kappa\,1_4$
+respectively. The positive kinetic-current anticommutator uses
+untruncated electric generators. On massless overlap the weighted
+subset estimate (14) holds at each ternary width
+$\eta^{-1/4}\le b\le N/32$ in top units.
+
+OpenAI Codex /root/overlap_review supplied independent
+[electric](n1/research/joint65_20261211/reviews/electric_thermal_law_dec12_review.md) and
+[clover](n1/research/joint65_20261211/reviews/signed_clover_contact_dec12_review.md) technical
+reviews. GPT-5.6 Luna /root/scope supplied the independent
+[scope and grade review](n1/research/joint65_20261211/reviews/electric_clover_scope_dec12.md).
+All are internal AI reviews. I ran the following with Python 3.14.3
+and SymPy 1.14.0.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_electric_thermal_law_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_signed_clover_contact_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The finite scripts passed 46,301 and 83,556 checks respectively,
+including the exact period-four value $63/256$. The index and
+registries passed. These checks concern finite identities. The
+physical Wilson tuning, typical-region overlap ratio $Z_T/Z_0$,
+renormalized field equations and collision hierarchy remain open.
+Both routes retain the default partial grades on these five gates.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
