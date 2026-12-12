@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-11",
+  "assessment_date": "2026-12-12",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "ebf7797977670bd6c550ebc90cb76f057abc928a",
-  "assessed_main_tree": "75533a336c1a8a09f069b2f7c3382b6fa1d0601b",
+  "assessed_main": "273f9dd0e56da557f47bb04152d118b982e38027",
+  "assessed_main_tree": "b46d1a66b962a6b2398f13f8c397277af6214b79",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -58,7 +58,10 @@
     "ebf7797977670bd6c550ebc90cb76f057abc928a",
     "8ecdee4a745432d4ffd613b54054cffe6682b720",
     "30547abd7e244914dc7db866fa854e93794b83bb",
-    "64911eb18b25fcc04419b0b864dbc9ea8f7acb10"
+    "64911eb18b25fcc04419b0b864dbc9ea8f7acb10",
+    "273f9dd0e56da557f47bb04152d118b982e38027",
+    "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+    "e0db2ff6877dbcad0645d7fe72ad54e410580f7c"
   ],
   "assessment_updates": [
     {
@@ -13458,6 +13461,416 @@
       "kind": "proof_note",
       "id": "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd345f8212dc5bd2f684d497edde3888f98a10cb/n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "4778f66dbf814da6492bd6d9864a572b1fd78078",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "ce8b3fc390f8c424f7aaeadbec5a932d930798bc",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/response_1212/review_wilson_d05.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "ff220c6d670c1bed5e93aa2e02f936a89aecd5a3",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_wilson_d05.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/review_wilson_d05.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "path": "archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/overlap_boundary.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "b6e0cf12e91db9554ebd1e525db24ff7ab249728",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/overlap_boundary.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/overlap_boundary.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/response_1212/review_boundary.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "56478a2a8e43eb05407997b289de14c3e441d83f",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_boundary.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/review_boundary.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "2360875ccd895312c3a81387a997aa24de145a33",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "e6bc5f14af2224481749680b5a6e9ccca0993ea5",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/response_1212/overlap_sector_selection.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "2ea75bc54d2d2231ddfd377acfae46bb29d4d536",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/overlap_sector_selection.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/overlap_sector_selection.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/response_1212/check_sector_selection.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "7b3702888e04c4c5ee16f24c978e58d4e18522ec",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/check_sector_selection.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/check_sector_selection.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/review_overlap_d12.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "441cbae0a7bac78f9b4842980229d0dc03d6f035",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_overlap_d12.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/review_overlap_d12.md"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "30b741d536c376d5ed335c6ce88652e21b12a73e",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "300320df98048a49fc8316a4abe5372381745765",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/README.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "35bc4641bc7d7274a3780ebf60c6cb26e8c2ce7c",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "a6d388039b94078c485244e2a58ef4c42c6acc69",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/review_charges.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "2d91a88a9146c668537357ec46f07e3596adaeb5",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md"
+    },
+    {
+      "path": "archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "f37728aca631a1df23a32d17fbf766ceb417d6b2",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md"
+    },
+    {
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "50b42ec89ef245ab6de16727ec9f6831679ddab8",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md"
+    },
+    {
+      "path": "n1/research/wilson_physical_flux_current/current_review.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "a9f846c6c9024805c4ebe89c2d0fe30ca42f233d",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md"
+    },
+    {
+      "path": "n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "64b55894e880ddd74466521c216f81345589811d",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md"
+    },
+    {
+      "path": "n1/research/wilson_physical_flux_current/screening.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "b94a1c81f6fa372c762f1f9b66c21eb205e77c36",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md"
+    },
+    {
+      "path": "n1/research/wilson_physical_flux_current/tube_review.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "39562850c9a70b24a20c7101b7ab32d0d982f7fc",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md"
+    },
+    {
+      "path": "n1/research/wilson_temporal_clover_sources/README.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "3b7dba0c5327349111559c0e0d488c220c8fbc9e",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "b1a2910c5fdb50635f6c970d40a6427c01ee6bf6",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "cc17273b427fccfcf5144cda2476c999451cbc27",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/wilson_infrared.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "1d4ceb20d8c2936599613951f42906beec33023f",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_infrared.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_infrared.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/graph_products.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "fdc2a1fdcbe32983b1fa40d062719888c8ecebe4",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/graph_products.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/graph_products.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/review_graph_products.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "771df697fd479f40f7e2b4f10cf01b705e5157d7",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_graph_products.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/spin_translation.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "cf604641aa38c8636fbd3e492eba4b80e21535d5",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/spin_translation.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/spin_translation.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/check_spin_translation.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "e0ed1f86ef7a2e3e8ae6f74d3e0cf7eeef61def0",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/check_spin_translation.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/check_spin_translation.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/review_spin_translation.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "b9a20d7c3bad45430cec3e4a3af1936ab47306f3",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_spin_translation.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/review_spin_translation.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/vacuum_zero.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "09b90e2eb7510a9a9a036b7b5cf7e7aace35e5fb",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "proof_note",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/vacuum_zero.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/vacuum_zero.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "c408e24690f2f819d1bf0996bd325b60a4515c78",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/iterate_1212/review_vacuum.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "b5d69bed7186b15ca02892bd40a38e47032cc010",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_vacuum.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_vacuum.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/charges_1212/check_infrared.py",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "9ce36b1b19af881268f603c94d85d22c31185f0d",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "verification_script",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/check_infrared.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/check_infrared.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_1212/review_ir.md",
+      "commit": "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
+      "blob_sha": "4c7a1cbdef32ca2a022f252853ce37038a1fda9d",
+      "availability": "assessed_main",
+      "pull_request": 436,
+      "kind": "scope_review",
+      "id": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/review_ir.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/review_ir.md"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md"
+    },
+    {
+      "path": "n1/research/wilson_low_band/README.md",
+      "commit": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+      "blob_sha": "f14e3e7f286e63dc7b3520a2469790aade5f7806",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_low_band/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_low_band/README.md"
     }
   ],
   "milestones": [
@@ -28873,13 +29286,46 @@
           "next_action": "Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.",
-          "next_action": "Choose a separated renormalized interaction witness, calculate its full Gaussian/Wick prediction from independently fixed two-point data and composite subtraction rules, and prove that the actual continuum value differs by a definite nonzero amount; alternatively justify and evaluate a physical interaction observable that vanishes in every relevant Gaussian theory."
+          "status": "partial",
+          "closure_note": "The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical. Separately reviewed partial result: At fixed disjoint physical time windows the canonical mixed Majorana mass and incident adjoint-plaquette covariance has zero complete elementary Wick prediction. Its exact physical numerator has degree 12V-5 with strictly negative leading coefficient, so the finite covariance differs from that prediction except at finitely many masses per cutoff.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "At fixed disjoint physical time windows the canonical mixed Majorana mass and incident adjoint-plaquette covariance has zero complete elementary Wick prediction. Its exact physical numerator has degree 12V-5 with strictly negative leading coefficient, so the finite covariance differs from that prediction except at finitely many masses per cutoff."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_wilson_d05.md",
+              "sections": "Analytic review and unchanged D05 acceptance",
+              "scope": "Distinct same-family internal AI review. Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to D05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to D05",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the unfluxed compact Wilson thermal law, even sufficiently fine periods, beta positive and m greater than -1. The hopping Jacobian multiplies all canonical integrals equally and cancels from the covariance.",
+            "The two-step gauge trace includes both temporal leaves and spatial plaquettes. Complementary Majorana minors retain all singular sectors. The large-mass series extracts only polynomial coefficients."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff."
+          ],
+          "remaining_condition": "Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff.",
+          "next_action": "Bound the mixed numerator at the coupled Ward masses with the full renormalized Wick subtraction, including any composite mixing.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_wilson_d05.md"
         },
         "adjoint_overlap": {
           "status": "partial",
@@ -29421,24 +29867,54 @@
           "partial_status_review": "9372242928191a9cb2a8d0b2c59df24850197ad7:n1/research/november_majorana_transfer_20261201/wilson_gauge_history_reconstruction_dec07_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.",
+          "status": "partial",
+          "closure_note": "No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied. Separately reviewed partial result: After the joint four-space limit, independent shrinking positive-time profiles of spatial Wilson words give the same positive reflected boundary space with a cyclic unit vector and continuous spatial translations. On all bounded positive-time gauge histories a quotient and completion retain the exact signed pairing and a strongly continuous forward contraction semigroup.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/overlap_boundary.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "After the joint four-space limit, independent shrinking positive-time profiles of spatial Wilson words give the same positive reflected boundary space with a cyclic unit vector and continuous spatial translations. On all bounded positive-time gauge histories a quotient and completion retain the exact signed pairing and a strongly continuous forward contraction semigroup."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_boundary.md",
+              "sections": "Analytic review and unchanged D08 acceptance",
+              "scope": "Distinct same-family internal AI review. Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Direct input to D08",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md",
+              "sections": "Direct input to D08",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Direct input to D08",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the existing massless adjoint thermal law, its stationary gauge histories and physical reflection. The trace uses the four-space limit before shrinking the averaging profiles.",
+            "The auxiliary norm uses the absolute value of the compressed reflection operator. Only the boundary is proved positive here. The bulk generator is accretive and need not be a physical Hamiltonian."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "Default partial only. No completed gate or nondefault grade.",
+            "Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied."
+          "next_action": "Control the sign of the reflected covariance on the orthogonal complement of the boundary, then the graded form with ordinary odd states.",
+          "remaining_condition": "Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_boundary.md"
         }
       },
       "evidence": [
@@ -29541,24 +30017,54 @@
           "partial_status_review": "70371bd99a821602873a860955de379cfad1a691:n1/research/november_majorana_transfer_20261201/wilson_boundary_operators_dec08_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.",
+          "status": "partial",
+          "closure_note": "No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality. Separately reviewed partial result: On the positive boundary space and the larger auxiliary completion, spatial Wilson-cylinder fields are bounded operator-valued distributions with conjugate adjoints, null descent and commuting equal-time products. Smooth spatial insertions averaged inside a Euclidean time interval have explicit generator bounds and preserve a common dense smooth domain.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/overlap_boundary.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "On the positive boundary space and the larger auxiliary completion, spatial Wilson-cylinder fields are bounded operator-valued distributions with conjugate adjoints, null descent and commuting equal-time products. Smooth spatial insertions averaged inside a Euclidean time interval have explicit generator bounds and preserve a common dense smooth domain."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_boundary.md",
+              "sections": "Analytic review and unchanged D09 acceptance",
+              "scope": "Distinct same-family internal AI review. Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Direct input to D09",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md",
+              "sections": "Direct input to D09",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Direct input to D09",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use actual fixed spatial shapes on the joint massless four-space subsequence and the same reflected completion as D08. The multiplier bound uses the absolute spatial test integral.",
+            "Joint spatial and time smoothness requires bounded derivatives of spatial translates of all orders. The binomial bounds use the Euclidean contraction generator. Normality concerns bounded boundary multipliers only."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "Default partial only. No completed gate or nondefault grade.",
+            "Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality."
+          "next_action": "Establish the positive bulk Hamiltonian and transfer the graph bounds to physical real-time insertions, then the unbounded and odd generators.",
+          "remaining_condition": "Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/review_boundary.md"
         }
       },
       "evidence": [
@@ -29960,24 +30466,69 @@
           "partial_status_review": "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09_scope_review.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No specified extremal/clustered positive-energy continuum vacuum representation is constructed.",
+          "status": "partial",
+          "closure_note": "No specified extremal/clustered positive-energy continuum vacuum representation is constructed. Separately reviewed partial result: The actual four-space overlap gauge histories admit translation-ergodic components selected by bounded remote gauge insertions with full balanced equation contacts. Rectangles with arbitrarily slowly diverging time width give averaged clustering. The bounded-history reflection defect equals the exchanged component mass plus the integrated defect of fixed components.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/overlap_sector_selection.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "The actual four-space overlap gauge histories admit translation-ergodic components selected by bounded remote gauge insertions with full balanced equation contacts. Rectangles with arbitrarily slowly diverging time width give averaged clustering. The bounded-history reflection defect equals the exchanged component mass plus the integrated defect of fixed components."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/response_1212/check_sector_selection.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_overlap_d12.md",
+              "sections": "Analytic review and unchanged D12 acceptance",
+              "scope": "Distinct same-family internal AI review. Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md",
+              "sections": "Direct input to D12",
+              "scope": "Ergodic decomposition input only. No Wilson positivity is transferred to overlap."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Direct input to D12",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md",
+              "sections": "Direct input to D12",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md",
+              "sections": "Direct input to D12",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Direct input to D12",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Use the existing joint zero-mass four-space sequence with thermal spin seam and the positive original gauge marginal. Pay the numerator and denominator errors relative to each selector probability before increasing the selector index.",
+            "Apply joint equation-equation subtraction across lists. A physical equal-time spatial plane may be exceptional. A nonnegative Hamiltonian in a selected gauge sector is conditional on the missing reflected sign."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "Default partial only. No completed gate or nondefault grade.",
+            "Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No specified extremal/clustered positive-energy continuum vacuum representation is constructed."
+          "next_action": "Control arbitrary positive-time gauge-history tests under the massless overlap law, then the full graded renormalized source hierarchy and its infrared boundaries.",
+          "remaining_condition": "Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_overlap_d12.md"
         }
       },
       "evidence": [
@@ -33127,13 +33678,86 @@
           "next_action": "Prove one energy-bound estimate for a spatially localized supercurrent integral on the physical domain."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "A local current Ward identity does not by itself define an unbounded spatial charge.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "A local current Ward identity does not by itself define an unbounded spatial charge.",
-          "next_action": "Prove one energy-bound estimate for a spatially localized supercurrent integral on the physical domain."
+          "status": "partial",
+          "closure_note": "A local current Ward identity does not by itself define an unbounded spatial charge. Separately reviewed partial result: At fixed positive spacing the four-component centered Wilson supercurrent has localized space-cutoff and real-time-smeared approximants with a common invariant smooth-energy domain, volume-independent energy bounds and an exact vacuum norm test from separated physical data.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "At fixed positive spacing the four-component centered Wilson supercurrent has localized space-cutoff and real-time-smeared approximants with a common invariant smooth-energy domain, volume-independent energy bounds and an exact vacuum norm test from separated physical data."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Analytic review and unchanged F01 acceptance",
+              "scope": "Distinct same-family internal AI review. Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F01",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F01",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F01",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use zero temperature followed by the common spatial subsequence at fixed spacing, beta at least four and absolute bare mass at most 1/2592. Retain the full original current including both electric leaves and the fermion contact conventions.",
+            "The explicit spatial cutoff and physical factor 1/(g sqrt(a)) enter the energy estimate, whose cost is not uniform as the spacing vanishes or the radius grows."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement."
+          ],
+          "remaining_condition": "Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement.",
+          "next_action": "Transport the centered electric energy bound with actual mixing and subtraction coefficients on the same critical family.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33204,13 +33828,111 @@
           "next_action": "Estimate the norm of the difference of two charge cutoffs on a local finite-energy vector and prove a Cauchy bound."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "No global charge limits or profile-independence estimates have been established.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "No global charge limits or profile-independence estimates have been established.",
-          "next_action": "Estimate the norm of the difference of two charge cutoffs on a local finite-energy vector and prove a Cauchy bound."
+          "status": "partial",
+          "closure_note": "No global charge limits or profile-independence estimates have been established. Separately reviewed partial result: At fixed positive spacing on the whole Wilson smooth energy domain, contributions outside a shrinking window of energy and lattice phase differences vanish faster than every inverse radius power in every energy graph norm. This applies to both orders of the localized products and reduces the Cauchy and profile-independence problems to the remaining small transfers.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "At fixed positive spacing on the whole Wilson smooth energy domain, contributions outside a shrinking window of energy and lattice phase differences vanish faster than every inverse radius power in every energy graph norm. This applies to both orders of the localized products and reduces the Cauchy and profile-independence problems to the remaining small transfers."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md",
+              "sections": "Analytic review and unchanged F02 acceptance",
+              "scope": "Distinct same-family internal AI review. Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Required input for F02",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Required input for F02",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Required input for F02",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_infrared.md",
+              "sections": "Test profiles",
+              "scope": "Definitions of scaled profiles only. No credit for a vacuum test under the excited-state transfer estimates."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/graph_products.md",
+              "sections": "Input for F02",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md",
+              "sections": "Input for F02",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F02",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F02",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F02",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the original centered current with compact profiles scaled in space and time by the same radius, after the ground-state and common spatial-subsequence limits.",
+            "Control transfer differences between arbitrary states. No spectral gap or restriction of the physical states is assumed. The near-diagonal contribution is retained."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization."
+          ],
+          "remaining_condition": "Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization.",
+          "next_action": "Control matrix elements at shrinking energy and phase differences including degenerate states and establish a Cauchy bound there.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33280,13 +34002,111 @@
           "next_action": "Bound the large-radius integrated flux between two time slices and pass the charge cutoff limit."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Local divergence identities leave possible surface contributions and domain-limit exchanges.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Local divergence identities leave possible surface contributions and domain-limit exchanges.",
-          "next_action": "Bound the large-radius integrated flux between two time slices and pass the charge cutoff limit."
+          "status": "partial",
+          "closure_note": "Local divergence identities leave possible surface contributions and domain-limit exchanges. Separately reviewed partial result: For any sequence of localized Wilson charges pointwise bounded on the full smooth energy domain, their time commutators tend to zero with an explicit inverse-radius power at fixed positive spacing. Closedness then proves Hamiltonian intertwining for any strong limit on this domain. Spatial boundary derivatives have a separate conditional estimate.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "For any sequence of localized Wilson charges pointwise bounded on the full smooth energy domain, their time commutators tend to zero with an explicit inverse-radius power at fixed positive spacing. Closedness then proves Hamiltonian intertwining for any strong limit on this domain. Spatial boundary derivatives have a separate conditional estimate."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md",
+              "sections": "Analytic review and unchanged F03 acceptance",
+              "scope": "Distinct same-family internal AI review. Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Required input for F03",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Required input for F03",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Required input for F03",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_infrared.md",
+              "sections": "Test profiles",
+              "scope": "Definitions of scaled profiles only. No credit for a vacuum test under the excited-state transfer estimates."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/graph_products.md",
+              "sections": "Input for F03",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md",
+              "sections": "Input for F03",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F03",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F03",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F03",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use scaled space and time profiles and the physical Hamiltonian. Baire uniform boundedness on the complete smooth energy domain requires the stated pointwise boundedness hypothesis.",
+            "The boundary flux estimate additionally requires pointwise boundedness of the undifferentiated spatial currents. Neither condition follows from the high-transfer estimate."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain."
+          ],
+          "remaining_condition": "Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain.",
+          "next_action": "Establish the missing temporal and spatial current bounds on local vectors with the required physical scaling.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33356,13 +34176,86 @@
           "next_action": "Use current reflection/Hermiticity and uniform approximant estimates to prove graph convergence and adjoint-domain inclusion."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "There are no constructed physical charge operators whose adjoints can yet be controlled.",
-          "next_action": "Use current reflection/Hermiticity and uniform approximant estimates to prove graph convergence and adjoint-domain inclusion."
+          "status": "partial",
+          "closure_note": "There are no constructed physical charge operators whose adjoints can yet be controlled. Separately reviewed partial result: At fixed positive spacing the localized centered Wilson current smearings and their physical reflected partners have closures that are mutual Hilbert adjoints on the spatial-subsequence representation. The adjoint argument uses the common smooth-energy domain and a resolvent estimate for the doubled symmetric operator.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "At fixed positive spacing the localized centered Wilson current smearings and their physical reflected partners have closures that are mutual Hilbert adjoints on the spatial-subsequence representation. The adjoint argument uses the common smooth-energy domain and a resolvent estimate for the doubled symmetric operator."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Analytic review and unchanged F04 acceptance",
+              "scope": "Distinct same-family internal AI review. Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F04",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F04",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F04",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Retain the original Wilson thermal transfer, zero-temperature then spatial-subsequence limit, both electric terms and the whole Majorana spinor. Use compact real-time smearing at fixed spacing and finite spatial radius.",
+            "The closed local adjoint pair is proved before either refinement or spatial charge removal. Formal adjunction alone would not prove this domain assertion."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain."
+          ],
+          "remaining_condition": "Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain.",
+          "next_action": "Control the graph limits of the reflected pairs after physical current renormalization and the infrared limit.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33432,13 +34325,96 @@
           "next_action": "Specify an energy-controlled local domain and establish the uniform estimates needed for two successive charge operations."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Formal Ward identities do not supply domains for products of unbounded charges.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Formal Ward identities do not supply domains for products of unbounded charges.",
-          "next_action": "Specify an energy-controlled local domain and establish the uniform estimates needed for two successive charge operations."
+          "status": "partial",
+          "closure_note": "Formal Ward identities do not supply domains for products of unbounded charges. Separately reviewed partial result: On the fixed-spacing Wilson common spatial subsequence the smooth-energy domain supports arbitrary finite words of localized approximants and adjoints, translations and the stated local operations. Their energy graph inner products converge through spatial box removal, including the two orders in each anticommutator.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/graph_products.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "On the fixed-spacing Wilson common spatial subsequence the smooth-energy domain supports arbitrary finite words of localized approximants and adjoints, translations and the stated local operations. Their energy graph inner products converge through spatial box removal, including the two orders in each anticommutator."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md",
+              "sections": "Analytic review and unchanged F05 acceptance",
+              "scope": "Distinct same-family internal AI review. Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Required input for F05",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Required input for F05",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Required input for F05",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F05",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F05",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F05",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the reviewed centered localized current and its graph bounds at adjacent energy orders, keeping the complete physical kinetic and spatial slice representation and all adjoints.",
+            "The simultaneous growing-radius comparison selects a subsequence for agreement at the same moving cutoff. It supplies no radius Cauchy estimate. No vacuum annihilation is assumed."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders."
+          ],
+          "remaining_condition": "Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders.",
+          "next_action": "Estimate the variation with radius of the infinite-box product on one local energy domain, uniformly through refinement.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33585,13 +34561,101 @@
           "next_action": "Pass current covariance and domain estimates through the spatial charge limit."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators.",
-          "next_action": "Pass current covariance and domain estimates through the spatial charge limit."
+          "status": "partial",
+          "closure_note": "Correct spinor transformation of a formal current is insufficient for the global unbounded operators. Separately reviewed partial result: With the original centered Wilson current on the common positive-spacing graph domains, both Weyl components transform under the double cover of the proper cubic group. The localized operators have time and lattice translation commutators. Their smooth spatial derivative comparison on the stated packets includes an explicit error estimate.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/spin_translation.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "With the original centered Wilson current on the common positive-spacing graph domains, both Weyl components transform under the double cover of the proper cubic group. The localized operators have time and lattice translation commutators. Their smooth spatial derivative comparison on the stated packets includes an explicit error estimate."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/check_spin_translation.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_spin_translation.md",
+              "sections": "Analytic review and unchanged F07 acceptance",
+              "scope": "Distinct same-family internal AI review. Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Required input for F07",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Required input for F07",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Required input for F07",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F07",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F07",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F07",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Retain the true physical spatial and kinetic slices, coherent Majorana rows and all electric leaves, including the unbounded centered terms. Fix the same infinite-volume subsequence as for the localized current.",
+            "The full spatial translation formula retains the Brillouin boundary. The smooth derivative estimate applies only on the stated low spatial phase packets at fixed physical support."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains."
+          ],
+          "remaining_condition": "Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains.",
+          "next_action": "Pass the physical graph bounds through refinement and the global limit, including control of spatial phase tails and boosts.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_spin_translation.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -33820,13 +34884,126 @@
           "next_action": "Control the charge-approximant norm on the vacuum and prove its limit is zero with the physically fixed stress-tensor normalization."
         },
         "wilson_majorana": {
-          "status": "open",
-          "closure_note": "Neither vacuum charge domains nor annihilation by the full physical supercharges has been proved.",
-          "closure_evidence": [],
-          "hypothesis_checks": [],
-          "excluded_claims": [],
-          "remaining_condition": "Neither vacuum charge domains nor annihilation by the full physical supercharges has been proved.",
-          "next_action": "Control the charge-approximant norm on the vacuum and prove its limit is zero with the physically fixed stress-tensor normalization."
+          "status": "partial",
+          "closure_note": "Neither vacuum charge domains nor annihilation by the full physical supercharges has been proved. Separately reviewed partial result: For bare mass from zero through 1/2592 the normalized separated Wilson currents decay faster than every inverse separation power with an explicit polynomial price in beta. At each positive spacing the radius-scaled current and adjoint actions on the selected ground vector tend to zero in every smooth energy graph norm. The independent spectral condition characterizes strong convergence of these vacuum vectors on the wider signed interval.",
+          "closure_evidence": [
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/vacuum_zero.md",
+              "sections": "Full mathematical argument at the stated scope",
+              "scope": "For bare mass from zero through 1/2592 the normalized separated Wilson currents decay faster than every inverse separation power with an explicit polynomial price in beta. At each positive spacing the radius-scaled current and adjoint actions on the selected ground vector tend to zero in every smooth energy graph norm. The independent spectral condition characterizes strong convergence of these vacuum vectors on the wider signed interval."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py",
+              "sections": "Complete exact checker",
+              "scope": "Finite checks of the proof identities only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_vacuum.md",
+              "sections": "Analytic review and unchanged F10 acceptance",
+              "scope": "Distinct same-family internal AI review. Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/README.md",
+              "sections": "Required input for F10",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/check_current_operators.py",
+              "sections": "Required input for F10",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md",
+              "sections": "Required input for F10",
+              "scope": "Reviewed localized-current input at fixed positive spacing only."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/wilson_infrared.md",
+              "sections": "Input for F10",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/check_infrared.py",
+              "sections": "Input for F10",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/wilson_1212/review_ir.md",
+              "sections": "Input for F10",
+              "scope": "Additional fixed-spacing input only. No further credit assigned."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md",
+              "sections": "Direct input to F10",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md",
+              "sections": "Direct input to F10",
+              "scope": "Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/current_review.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/infinite_volume_time.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/screening.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_physical_flux_current/tube_review.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_temporal_clover_sources/README.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            },
+            {
+              "source": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_low_band/README.md",
+              "sections": "Direct input to F10",
+              "scope": "Original immutable source used at its stated scope in the linked proof."
+            }
+          ],
+          "hypothesis_checks": [
+            "Use the same thermal transfer, ground limit and spatial subsequence with all electric leaves. The endpoint inverse estimate uses only a local box, avoiding a full-volume exceptional probability.",
+            "Time widths scale with the spatial radii. On the stated nonnegative-mass logarithmic refinement even smooth single-current vacuum excitations collapse under any fixed polynomial rescaling. This is a decoupling obstruction."
+          ],
+          "excluded_claims": [
+            "Default partial only. No completed gate or nondefault grade.",
+            "Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound."
+          ],
+          "remaining_condition": "Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound.",
+          "next_action": "Control the mixed renormalized current at the physical Ward mass and its low-energy vacuum spectral weight while retaining the physical translation normalization.",
+          "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_vacuum.md"
         },
         "adjoint_overlap": {
           "status": "open",
@@ -34714,7 +35891,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes. The 10 December joint hierarchy review in merged research PR #426 accepts only default partial E16 separately on Wilson and adjoint overlap. The complete original conditional current/stress/contact hierarchy has a new connected bound, including same-support products and all finite original-generator descendants. Separate internal AI analytic and criterion reviews corrected the half-trace second derivative, coefficient Gram explanation, occurrence factorials and both support reserves. Scores gain exactly one half each, to59.08 and56.40; neither reaches60. Completed-leaf weights, all acceptance clauses, weights, old evidence objects, old route payloads and historical availability labels are unchanged. New Wilson E16 input bytes were matched on main; four direct overlap C04/C11 inputs retain open-PR268 availability, so new main-only credit is one half for Wilson and zero for overlap. No E09, E11, full E16, physical coarse integration or continuum normalization is inferred. The 11 December 2026 research in merged PR #429 is bound to actual head 8ecdee4a745432d4ffd613b54054cffe6682b720 and main merge ebf7797977670bd6c550ebc90cb76f057abc928a. Its distinct internal joint C16 scope review accepts only the existing default partial category for each actual first-block conditional terminal-response inverse, adding exactly one point to Wilson–Majorana and one to adjoint overlap. The complete Wilson marked compact remainder and overlap conditional volume inverse remain within their stated domains. No gate completes and no criterion, dependency, weight, explicit grade, other route payload or old evidence object changes. The direct historical overlap PR #268 inputs retain their original open-pull-request availability, so the overlap increment earns no main-only credit. Wilson has a uniform finite-box inverse but no proved common volume inverse. Both physical coarse integration and arbitrarily deep coupled tuning remain open; the resulting overlap score is 57.40, still exactly 2.60 below the requested 60.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes. The 10 December joint hierarchy review in merged research PR #426 accepts only default partial E16 separately on Wilson and adjoint overlap. The complete original conditional current/stress/contact hierarchy has a new connected bound, including same-support products and all finite original-generator descendants. Separate internal AI analytic and criterion reviews corrected the half-trace second derivative, coefficient Gram explanation, occurrence factorials and both support reserves. Scores gain exactly one half each, to59.08 and56.40; neither reaches60. Completed-leaf weights, all acceptance clauses, weights, old evidence objects, old route payloads and historical availability labels are unchanged. New Wilson E16 input bytes were matched on main; four direct overlap C04/C11 inputs retain open-PR268 availability, so new main-only credit is one half for Wilson and zero for overlap. No E09, E11, full E16, physical coarse integration or continuum normalization is inferred. The 11 December 2026 research in merged PR #429 is bound to actual head 8ecdee4a745432d4ffd613b54054cffe6682b720 and main merge ebf7797977670bd6c550ebc90cb76f057abc928a. Its distinct internal joint C16 scope review accepts only the existing default partial category for each actual first-block conditional terminal-response inverse, adding exactly one point to Wilson–Majorana and one to adjoint overlap. The complete Wilson marked compact remainder and overlap conditional volume inverse remain within their stated domains. No gate completes and no criterion, dependency, weight, explicit grade, other route payload or old evidence object changes. The direct historical overlap PR #268 inputs retain their original open-pull-request availability, so the overlap increment earns no main-only credit. Wilson has a uniform finite-box inverse but no proved common volume inverse. Both physical coarse integration and arbitrarily deep coupled tuning remain open; the resulting overlap score is 57.40, still exactly 2.60 below the requested 60. On 12 December 2026 merged PR #436, research head 52fb2def1d17510e9f0b1fc0d65383e05e67b423, assessed main 273f9dd0e56da557f47bb04152d118b982e38027, supplies only the reviewed default partial records for adjoint_overlap D08, adjoint_overlap D09, adjoint_overlap D12, wilson_majorana D05, wilson_majorana F01, wilson_majorana F02, wilson_majorana F03, wilson_majorana F04, wilson_majorana F05, wilson_majorana F07, wilson_majorana F10. Direct inputs are matched on main e0db2ff6877dbcad0645d7fe72ad54e410580f7c including the archived Wilson transfer text. All previous evidentiary labels, route payloads, criteria, weights and completion records remain unchanged. The critical continuum witness, full positive-energy overlap vacuum and global physical charges remain open. Wilson–Majorana now has 66.08 points and adjoint overlap 59.9 points. Route totals are separate.",
   "scoring_revision": {
     "from_map_version": "1.6.0",
     "to_map_version": "1.7.0",
