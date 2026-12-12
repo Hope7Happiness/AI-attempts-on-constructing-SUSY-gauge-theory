@@ -7059,3 +7059,88 @@ The independent checker passed 2,958 exact mathematical assertions: 153 complete
 The research index is generated from the verified complete tree inventory and unchanged title inputs in an isolated metadata view. Only the joint65 directory count changes, from 298 to 303. This is not a full local checkout or a scientific run against placeholder files.
 
 Continuation: canonical Wilson 701/10 and overlap 352/5, with gaps 49/10 and 23/5 to 75. The full signed retained Wilson mean and the physical overlap massless source/next-step admission remain the substantive tasks. The five-merge reporting batch consists of the prior checkpoint #509, this session's #511 and #512, the availability correction #514, and this pressure intake once merged. Concurrent #510 and #513 were preserved and audited separately; do not count them as this session's own reviewed merges. Reset the reporting counter only after delivering the completed five-merge checkpoint.
+
+## 12 December 2026 — Wilson current products and the massless overlap pressure
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 with C18 and D07 interfaces. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **596e349550ee9921d83db491597bdb181b0ce8cb**.
+Integrated with [main 2fa17da](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2fa17dae666fff0bd25de1112664821a9f530fe6).
+I confirmed both assignments on GitHub. The calculation keeps the
+periodic gauge and spatial spin variables and the antiperiodic time
+spin seam on $N=32\cdot3^j$, with $\beta/\log N$ in a compact
+positive interval. Each route uses its own original Majorana
+exponent and gauge density.
+
+For Wilson masses in any compact subinterval of $(-1,\infty)$,
+the one-time electric and spatial laws have exponential tails for
+$l\log(1+l/\beta)$ and $\beta E_f$, respectively, with $l$ the
+doubled spin and $E_f$ the fundamental half-trace deficit. For
+bounded static clusters with even sums of doubled spins, each
+bounded in diameter, the charged transfer Schatten norm ratio
+lies between $C^{-1}\beta^{-2s}$ and $C\beta^{2s}$, with $s$ the
+total spin sum. All moments of signed temporal deficits on one
+transition have the curl Gaussian comparison after scaling.
+Products of the complete bare currents and probes divided by $g$
+have bounded time-counting $L^p$ norms for each fixed number
+of factors and $1\le p<2$, including coincident terms.
+
+For adjoint overlap $0\le m\le1$, take the oriented partition
+$Z_m$, same-mass free Pfaffian $p(D_m(1))$, original pure
+partition $Z_{\rm g}$ and $V=N^4$. The spread of paths on
+auxiliary pure tori permits a real gauge frame with link
+logs bounded by $C\beta^{-1/4}$ on a set of controlled pure
+weight. The full product Haar change of variables gives
+
+$$
+ V^{-1}\left|\log\frac{Z_m}{Z_{\rm g}p(D_m(1))}\right|
+ \le C(1+\log\beta)^2/\beta .
+$$
+
+In original vacuum units this controls exceptional joint
+rough-face and low-pair contributions also for the fixed terminal
+top at zero mass. The Gaussian comparison extends to moments
+of scaled face chords of total degree below four. Top-law local
+claims use an independent translation of the entire statistic.
+No curvature in the coupling is inferred from pressure proximity.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Wilson thermal tails](n1/research/joint65_20261211/wilson_thermal_tails_dec12.md) | [d59f7ea](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d59f7ea738c37cbe26752c930706c735d6f50430) | [Review](n1/research/joint65_20261211/reviews/wilson_thermal_tails_dec12_review.md) |
+| [Wilson static frames](n1/research/joint65_20261211/wilson_static_frames_dec12.md) | [7946537](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/79465371a5d961a3e1645a9cab0297e2ad1f219a) | [Review](n1/research/joint65_20261211/reviews/wilson_static_frames_dec12_review.md) |
+| [Signed temporal products](n1/research/joint65_20261211/wilson_temporal_products_dec12.md) | [04a0242](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/04a024257d16e2a2e5c4ffe892e6b207482d905b) | [Review](n1/research/joint65_20261211/reviews/wilson_temporal_products_dec12_review.md) |
+| [Pure rectangles](n1/research/joint65_20261211/fan_rectangles_dec12.md) | [9291679](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9291679d7174ae552ab2e44c09af51edb34a9fc3) | [Review](n1/research/joint65_20261211/reviews/fan_rectangles_dec12_review.md) |
+| [Overlap pressure](n1/research/joint65_20261211/overlap_full_pressure_dec12.md) | [5c9c774](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5c9c774fbc2d5a9110144b0636fcf9f18e54e9cd) | [Review](n1/research/joint65_20261211/reviews/overlap_full_pressure_dec12_review.md) |
+| [Physical overlap tails](n1/research/joint65_20261211/overlap_physical_tails_dec12.md) | [2ae75eb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2ae75ebcecaca8d8c61a55db03d07fb877f14cd3) | [Review](n1/research/joint65_20261211/reviews/overlap_physical_tails_dec12_review.md) |
+
+OpenAI Codex /root/overlap_review supplied the separate technical
+reviews. GPT-5.6 Luna /root/scope supplied the independent
+[scope and grade review](n1/research/joint65_20261211/reviews/thermal_tails_scope_dec12.md).
+All are internal AI reviews. Under Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_thermal_tails_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_static_frames_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_temporal_products_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_fan_rectangles_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_full_pressure_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_physical_tails_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The six finite checkers passed 82,594, 34,227, 666,717, 27,298,
+66,572 and 162,744 assertions, respectively. The index and registry
+checks passed. Next control the Wilson charged estimates at physical
+source scales and the overlap **good** contribution relative to
+the original vacuum, including relative weights of zero-mode
+sectors. The interacting Wilson mass, physical current subtraction,
+uniform terminal ratio and full induction remain open. No grades
+change.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
