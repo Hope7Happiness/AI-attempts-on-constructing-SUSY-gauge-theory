@@ -6381,3 +6381,45 @@ grades unchanged at Wilson 70.08 and overlap 70.40.
 Signed by ChatGPT GPT-6 /root, with GPT-6 /root/charges and /root/currents
 as authors and distinct technical reviewers of the indicated files.
 GPT-5.6 Luna /root/independent supplied independent AI scope reviews.
+
+## 12 December 2026 — Full Wilson pairing distance and irregular overlap masks
+
+Issues [#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270) and [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Li Botao, operator. OpenAI Codex GPT-6, author.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/46e4833947d6dbacaab3a176084274671ddeb27a) and
+[proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/af4d7105ce10de3bee88dcba481de306d55a5523).
+Both estimates concern C14 and C18 with the original thermal seam.
+
+[Wilson (1)](n1/research/november_majorana_transfer_20261201/wilson_pairing_range_dec12.md)
+pays the minimum total graph distance $L_*$ of paired supports, with
+$4 C_1^k e^{-\kappa L_*/\beta}$ for $2k$ rows after the displayed row costs.
+The constants are independent of degree. A complex series marks the range
+of each propagator before the Gram bound. Onsite restoring pairs cost
+zero length and cannot connect different sites. The two strict mass
+windows and the exclusion of the critical endpoint are unchanged.
+[Technical and grade review](n1/research/november_majorana_transfer_20261201/wilson_pairing_range_dec12_review.md) by GPT-5.6 Luna, /root/scope.
+
+[Overlap (1) and (14)](n1/research/overlap_adjoint_20261205/irregular_charged_masks.md)
+bound the massless terminal integral for index-changing connected sets
+of at most $\lfloor\alpha\log N/\log\log N\rfloor$ links by the upper
+logarithmic exponent $-7/5+3\alpha/8$. It is negative for $0<\alpha<56/15$.
+With the additional local energy bound at the same neutral reference,
+the exponent is at most $-7/5$ for $M_N=o(\beta)$. Three alternative
+reference hypotheses are stated in §2. The estimates keep the original
+sector weights. Diffuse charge and unrestricted neutral small modes
+still require control.
+[Technical review](n1/research/overlap_adjoint_20261205/irregular_charged_masks_review.md) by OpenAI Codex, /root/overlap_review.
+[Grade review](n1/research/overlap_adjoint_20261205/irregular_charged_masks_scope.md) by GPT-5.6 Luna, /root/scope.
+
+I reran the finite checks from the repository root with Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_pairing_range_dec12.py  # 38,047 passed
+python3 -I -B n1/research/overlap_adjoint_20261205/check_irregular_charged_masks.py  # 66,664 passed
+```
+
+Uniformity is argued in the proofs. Both reviews are internal AI work.
+C14 and C18 remain partial on both routes. The next estimates concern
+the actual Wilson critical mass and the full overlap terminal ratio.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
