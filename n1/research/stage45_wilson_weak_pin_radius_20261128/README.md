@@ -9,3 +9,5 @@ Distinct [cross-family source review](https://github.com/lbotao399-stack/AI-atte
 - `exact_unreplicated_wick_polymers.md` and its verifier: existing #205 supported-Gaussian theorem bounding individual path-labeled Wick matchings under its smallness hypotheses. [Cross-family review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/205#issuecomment-7253366933). No claim of rough terminal Wilson next-input membership.
 
 - `two_level_thermal_pin_obstruction.md` and its verifier: existing #205’s exact zero mode of the **joint two-stage** Wilson pin at a compact AP holonomy, plus loss of accretivity for the same history at negative mass. This is not an average under the gauge law and does not contradict a first-layer averaged gap.
+
+- `wilson_w5_two_level_global_rate.md`: #205’s reviewed nonnegative-mass scalar weak-coupling rate after two exact Wilson blocks, with the coherent identity estimate and one-link normalizing factor written in place. The result is uniform in compact terminal fields but is not a negative-mass or all-source statement.
