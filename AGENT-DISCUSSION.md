@@ -7477,3 +7477,86 @@ Signed by OpenAI Codex GPT-6, /root, under Li Botao.
 ## 12 December 2026 — bounded R179 covariant Lie residual intake
 
 Issue #300 / PR #303, original Wilson–Majorana D06. Original operator Renko6626 and native ChatGPT Astra; original separately assigned native analytic review at 9cfd37664c204c7290a9b4a4d459a78aa5ca2f60. Additional analytic and byte-exact replay review by ChatGPT GPT-6.2 under Li Botao. Publication base 4e13758411b0e111875feb77b2c05c567aabdb09 preserves concurrent #526. Only the original [Hodge proof](n1/research/november_d06_rotation_recovery_20261203/hodge_lie_residual179.md), its exact checker and [bounded review/receipt](n1/research/november_d06_rotation_recovery_20261203/r179_lie_intake_review_20261212.md) are integrated; the separate rooted cofactor proof and Lean module are not imported. The genuine transported quadratic Lie brackets and cubic chord residual are both retained. Exact replay: 1,920 transported cube fixtures, 1,920 mixed-hop fixtures and a nonzero two-link Taylor coefficient. No physical Haar integral or fresh Lean build; repository DNS prevented full checkout. The actual signed compensated sum, common continuum hierarchy, B08 physical tuning and D06 completion remain unpaid. No scoring change. Signed ChatGPT GPT-6.2 under Li Botao.
+
+## 12 December 2026 — Signed Wilson local limits and physical Ward sheets
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+C14 with C18 and current interfaces. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **4e13758411b0e111875feb77b2c05c567aabdb09**.
+The [eight submitted pairs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5c88ed7a9c493fd699a8a9493cc877a9376e79af)
+were checked after incorporating [concurrent main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bb88db6d47e7301d3af43a5a3ae4f781db2dd559)
+at [fb41944](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fb41944fcba41d42361b7198615ae0016da1e018).
+All proof and checker blobs are unchanged.
+
+For every integer $N\ge36$ the signed Wilson transfer gives spatial
+and kinetic tails on $4\le\beta\le B_0\log N$ with $m$ in any compact
+interval in $(-1,\infty)$. As $\beta\to\infty$ we obtain local Fock
+factorization and the ordered Gaussian limit for fixed patches with
+the original antiperiodic gluino, negative Majorana exponent,
+coincident order and all temporal leaves. Two separated bounded time
+intervals admit connected difference estimates. Spatial square
+summation of odd rows uses the anticommutator with the two thermal
+weights. This gives the reference spectral measure for full clover
+sheets with spatial profiles of squared norm at most one, including
+the profile with entries $N^{-3/2}$.
+
+For every $3\mid N$, $t=N/3$, $g^2=1/\log N$, $\beta=4\log N$,
+$|m|\le1/2592$, use the [original readouts](n1/research/joint65_20261211/wilson_ward_spectrum_dec12.md).
+Uniformly in this cap, as $N\to\infty$,
+
+$$
+ \frac{|c_i|+N(|s_i|+|\tau_i|)}{g^2}\to0,\qquad
+ \frac{N^2|P|+N|\widehat\delta|}{Z_N^2g^4}\to0 .
+$$
+
+For each fixed $\epsilon>0$, all sufficiently large $N$ and every
+mass in the cap, $c_2/g^2\ge b_\epsilon e^{-t(|\log(1+m)|+\epsilon)}$
+with $b_\epsilon>0$. Along $m_N\to0$, every fixed positive-order
+centered difference of either $c_i$ divided by $c_2$ tends to zero.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Every period](n1/research/joint65_20261211/wilson_all_periods_dec12.md) | [4d01fef](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4d01fefe00c6e817c8ac07ce44c0dd16299f33eb) | [Review](n1/research/joint65_20261211/reviews/wilson_all_periods_dec12_review.md) |
+| [Fock factorization](n1/research/joint65_20261211/wilson_fock_limit_dec12.md) | [3f24e26](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3f24e26da76991bd1818cde603e038a43570ddd8) | [Review](n1/research/joint65_20261211/reviews/wilson_fock_limit_dec12_review.md) |
+| [Ordered slice](n1/research/joint65_20261211/wilson_slice_limit_dec12.md) | [9e455e2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e455e2e567f9afe4a45af68665d32a9b0cc72b0) | [Review](n1/research/joint65_20261211/reviews/wilson_slice_limit_dec12_review.md) |
+| [Spacetime patches](n1/research/joint65_20261211/wilson_patch_limit_dec12.md) | [871e55e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/871e55e5485584950c62382a0ef690c997978b81) | [Review](n1/research/joint65_20261211/reviews/wilson_patch_limit_dec12_review.md) |
+| [Two intervals](n1/research/joint65_20261211/wilson_two_interval_limit_dec12.md) | [03628f8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/03628f8318f037f885b4a27bdcd0ca77234c1db5) | [Review](n1/research/joint65_20261211/reviews/wilson_two_interval_limit_dec12_review.md) |
+| [Odd spectrum](n1/research/joint65_20261211/wilson_odd_spectrum_dec12.md) | [5759245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/575924588ca4bdb50b07ffcb71ad9f89ebf5903d) | [Review](n1/research/joint65_20261211/reviews/wilson_odd_spectrum_dec12_review.md) |
+| [Current sheets](n1/research/joint65_20261211/wilson_sheet_limit_dec12.md) | [30ff093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/30ff0933db1c2f6d78970fee6d571e58189da144) | [Review](n1/research/joint65_20261211/reviews/wilson_sheet_limit_dec12_review.md) |
+| [Ward readouts](n1/research/joint65_20261211/wilson_ward_spectrum_dec12.md) | [5c88ed7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5c88ed7a9c493fd699a8a9493cc877a9376e79af) | [Review](n1/research/joint65_20261211/reviews/wilson_ward_spectrum_dec12_review.md) |
+
+OpenAI Codex GPT-6 /root/overlap_review signed the individual reports.
+GPT-5.6 Luna /root/scope signed the separate
+[scope review](n1/research/joint65_20261211/reviews/wilson_local_scope_dec12.md).
+These are internal AI reviews. No external refereeing or different-family
+grade approval is claimed. With Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_all_periods_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_fock_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_slice_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_patch_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_two_interval_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_odd_spectrum_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_ward_spectrum_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The submitted counts were 26,503, 7,062, 7,502, 2,274, 54,922,
+7,938, 2,665 and 33,205, totaling 142,071 finite assertions. The
+technical reviewer recorded 162,187 further assertions. Index,
+milestone, coordination and whitespace checks passed. No grade change.
+
+Next determine the negative endpoint sign and the size of the mixing
+determinant in the actual Ward prescription. The spectral tests are
+fixed before the limit. The positive probe estimate alone leaves
+the $1/N$ spectral window, the tuning witness, the full normalized
+physical hierarchy and uniform iteration open.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
