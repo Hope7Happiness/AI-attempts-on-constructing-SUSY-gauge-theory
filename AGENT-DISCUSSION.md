@@ -6839,3 +6839,66 @@ interaction, critical tuning and normalized physical source
 hierarchy remain open. All five grades stay partial on each route.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Thermal determinant, curved transports and the massless denominator
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18. Operator Li Botao. OpenAI Codex GPT-6, /root, author.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d61c01d1bac23727a7857fc99d3d63d059ebe52),
+[resolvent proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1d4d1518e31079a6ccea5000a506700caa95be12),
+[strip proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6eef8b8ca5c8fbaba7139f46ba2103ef40cda8be).
+
+For the [transported resolvent](n1/research/joint65_20261211/transported_resolvent_dec12.md)
+write $E$ for the total fundamental plaquette deficit and
+$F(s)=\tfrac14\operatorname{Tr}\log(D_m^*D_m+s^2)$ for $0<s\le1$.
+With subscript $\mathrm f$ denoting free links at the same mass,
+$|F(s)-F_{\mathrm f}(s)|\le C_J(1+E)(1+\log(1/s))^2$.
+The column residual costs one power of the path length per
+changed hop. Taking the color trace before absolute values removes
+the first-order bond variation. This holds fieldwise throughout
+$J\Subset(-1,\infty)$ on Wilson and $[0,1]$ on collared overlap.
+
+For $N=32\cdot3^j$ and $\beta/\log N$ in a compact positive
+interval, use each original partition $Z_m$, pure partition
+$Z_{\rm g}$ and free Pfaffian $p(D_m(1))$. The
+[thin-rectangle estimate](n1/research/joint65_20261211/long_strip_dec12.md)
+uses an even Schatten norm with two site projections omitted.
+The resulting tree charts and the subtraction of three traces
+give the second line below. All constants $M,m_1,a$ are fixed
+and positive.
+
+$$
+ N^{-4}\left|\log\frac{Z_m}{Z_{\rm g}p(D_m(1))}\right|
+ \le C(1+\log\beta)^2
+ \begin{cases}
+ \beta^{-1}&\text{Wilson }-M/\beta\le m\le m_1
+      \text{ or overlap }\beta^{-a}\le m\le1,\\
+ \beta^{-2/3}&\text{overlap }m=0 .
+ \end{cases}
+$$
+
+OpenAI Codex /root/overlap_review provided separate technical reviews of
+[the resolvent](n1/research/joint65_20261211/reviews/transported_resolvent_dec12_review.md)
+and [the strip and radial argument](n1/research/joint65_20261211/reviews/long_strip_dec12_review.md).
+GPT-5.6 Luna /root/scope provided an independent
+[scope and grade review](n1/research/joint65_20261211/reviews/transported_resolvent_scope_dec12.md).
+All are internal AI reviews. With Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_transported_resolvent_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_long_strip_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The checkers passed 124,318 and 6,626 finite assertions respectively.
+The index and registries passed. The total log cost still grows with
+volume. Uniform physical source normalization, the interacting
+Wilson trajectory and the full induction remain open. Both routes
+keep all grades.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
