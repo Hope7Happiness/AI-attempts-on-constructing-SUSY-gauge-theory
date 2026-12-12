@@ -1,0 +1,334 @@
+{
+  "main": "c8b20ade0087bc3dee538e635c40548a6f503185",
+  "ledger_blob": "fd0c8040deacdd6d2a3aec4ee09ef941919d9c8e",
+  "needles": [
+    "cliff40_20261126/20/",
+    "SameWitnessClosureAudit",
+    "same_witness_closure_and_gate_matrix",
+    "four_log_n_schedule_collapses_physical_scale",
+    "cliff40_20261126/17/",
+    "cliff40_20261126/19/",
+    "thermal_centered_obstruction.md",
+    "composed_kernel_and_gap.md",
+    "graded_pair_transfer.md",
+    "15_majorana_block.md"
+  ],
+  "hits": [],
+  "ledger_path": "n1/milestones/ledger.json",
+  "inspected_routes": [
+    "wilson_majorana",
+    "adjoint_overlap"
+  ],
+  "route_evidence": [
+    {
+      "id": "B08",
+      "routes": {
+        "wilson_majorana": {
+          "status": "open",
+          "closure_sources": [],
+          "remaining_condition": "Complete B08.3-B08.5 on the same original Wilson law and physical mass condition."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "80ba820edd50aa6db812c763453a0e2443e43c0b:n1/research/overlap_adjoint_20261205/ward_mass_response.md",
+            "80ba820edd50aa6db812c763453a0e2443e43c0b:n1/research/overlap_adjoint_20261205/ward_mass_denominator_patches.md",
+            "80ba820edd50aa6db812c763453a0e2443e43c0b:n1/research/overlap_adjoint_20261205/check_ward_mass_response.py",
+            "80ba820edd50aa6db812c763453a0e2443e43c0b:n1/research/overlap_adjoint_20261205/ward_mass_scope_review.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibration_review.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_domain_review.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md",
+            "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/check_ward_mass_independent_scalar.py"
+          ],
+          "remaining_condition": "Prove actual critical source/locality domain and identify the original condition with the full renormalized local soft mass."
+        }
+      }
+    },
+    {
+      "id": "B09",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/joint.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/positive/review_comparison.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/wilson/README.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/wilson/rates.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/wilson/check_wilson.py",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/action/review_wilson.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/sources.json",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/README.md",
+            "b5a81e62427dd0edde91f1bba29b0bd4bbbea476:n1/research/joint65_20261211/seventy_1212/check_joint.py",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/graded_1212/operators.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/graded_1212/tangent.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/wilson_1212/README.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/joint65_20261211/wilson_1212/vacuum_zero.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/overlap_adjoint_20261205/open_box_pressure.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md",
+            "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/wilson_compact_ward_root/README.md"
+          ],
+          "remaining_condition": "Supply these properties at the interacting critical mass, with all renormalized sources and a physical interaction scale."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume_review.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume_scope_review.md"
+          ],
+          "remaining_condition": "Uniform interacting conditioning, a matched physical interaction scale, arbitrary ordinary sources and full reflection positivity on that trajectory remain open."
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "routes": {
+        "wilson_majorana": {
+          "status": "complete",
+          "closure_sources": [
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/exact_blocking.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/exact_blocking_verification.json"
+          ]
+        },
+        "adjoint_overlap": {
+          "status": "complete",
+          "closure_sources": [
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "routes": {
+        "wilson_majorana": {
+          "status": "complete",
+          "closure_sources": [
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/exact_blocking.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/exact_blocking_verification.json"
+          ]
+        },
+        "adjoint_overlap": {
+          "status": "complete",
+          "closure_sources": [
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "routes": {
+        "wilson_majorana": {
+          "status": "complete",
+          "closure_sources": [
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/joint_density_norm.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/infrared/wilson_block_norm_independent_review.md",
+            "8dacbdc8b7edef99362347318f66de3fa810fbcd:n1/research/stage30_20261124/wilson/exact_blocking_verification.json"
+          ]
+        },
+        "adjoint_overlap": {
+          "status": "complete",
+          "closure_sources": [
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/uv20_joint_density_norm.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.md",
+            "8c5e088f6f4712d30eaa44b1aa00a7413f8bbe3a:n1/research/overlap_adjoint_20261205/review20_acceptance.json"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C14",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [],
+          "remaining_condition": "Prove the physical normalized source and composite estimates on a mass domain containing the interacting critical trajectory; control any absolute-to-signed partition ratio or replace that comparison by a valid same-measure mechanism."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md"
+          ],
+          "remaining_condition": "All source sectors and a mass-uniform one-scale coefficient-vector price are retained. Its extensive volume and temporal-cutoff dependence do not establish the required physical-resolution infrared/source integrability."
+        }
+      }
+    },
+    {
+      "id": "C16",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/check_guarded_rough_kernel.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/check_marked_assembly_arithmetic.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/check_sources.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/check_su2_kernel_coupling.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/check_terminal_calibration.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/guarded_rough_kernel_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/guarded_rough_kernel_coefficients.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/marked_assembly_arithmetic_check.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/source_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/sources.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/su2_kernel_coupling_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/su2_kernel_coupling_derivatives.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/terminal_calibration_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/wilson/uniform_even_coupling_remainder.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_classical_response_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_complete_coupling_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_complete_coupling_review.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_kernel_derivative_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_rough_coefficient_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/wilson_terminal_inverse_review.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage35_followup_20261124/gauge/averaged_compact_block.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage35_followup_20261124/kernel_normalization/curved_stationary_mean.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage35_followup_20261124/gauge/composed_reference_atoms.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage30_20261124/wilson/fine/determinant_local_norm.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/complete_coarse_analytic_first_step.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/auxiliary_gaussian_extensions.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/extraction/complete_reference_budget.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/extraction/full_output_finite_cutoff_extraction.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/extraction/guarded_compact_majorana_atoms.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/compact_cycle_homotopy.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/all_depth_guarded_action_matching.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/local_staircase_analytic_reference.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/coefficient_energy_exponential.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/quartic/finite_collar_gaussian_coefficients.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/extraction/coarse_composition_and_guard_support.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/compact/all_depth_stationary_mean.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+            "30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage40_connected_20261124/quartic/all_depth_finite_covariance_core.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.json"
+          ],
+          "remaining_condition": "Prove a common Wilson conditional volume inverse, physical retained coarse integration and fixed-data normalization, simultaneous remaining mass, wavefunction and marginal conditions, actual output admission at later scales and one compatible arbitrarily deep ultraviolet trajectory. The proved gauge-coupling inverse is conditional after one block at a fixed terminal physical spacing."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/acceptance_and_algebra_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_sources.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_terminal_calibration.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_volume_inverse.py",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/conditional_terminal_inverse.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/independent_classical_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/source_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/sources.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/terminal_calibration_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_calibrated_inverse.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_checks.json",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_review.md",
+            "64911eb18b25fcc04419b0b864dbc9ea8f7acb10:n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+            "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+            "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+            "bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+            "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+            "1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md",
+            "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.json"
+          ],
+          "remaining_condition": "Prove the simultaneous remaining relevant and marginal parameter conditions, physical retained coarse integration and fixed-data normalization, actual output admission at later scales, and one compatible arbitrarily deep ultraviolet trajectory. The proved infinite-volume inverse is conditional at one fixed terminal spacing."
+        }
+      }
+    },
+    {
+      "id": "C17",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_valence_tower_dec09.py",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_checks_dec09.json",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_valence_tower_sources_dec09.json",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md"
+          ],
+          "remaining_condition": "The full local unintegrated effective interaction, ordinary unfiltered gluino and physical current sources, coarse-link analytic derivatives, uniform scale-tail decay, critical-mass calibration and the complete one-step induction remain unproved."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md",
+            "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking_review.md",
+            "ab34ad288be3f76198814a383de415471c896e3c:n1/research/overlap_adjoint_20261205/conditional_valence_blocking_scope_review.md"
+          ],
+          "remaining_condition": "A cutoff-uniform tail-decay rate, local effective interactions, complex gauge domains, derivative losses and cumulative bounds for unrestricted external sources remain open."
+        }
+      }
+    },
+    {
+      "id": "C18",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/check_wilson_spatial_pressure_dec09.py",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_check_dec09.json",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_sources_dec09.json",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_review.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09_scope_review.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_review.md",
+            "20c81a7a584bd7bbb7f075150311114b44cb6b7f:n1/research/november_majorana_transfer_20261201/wilson_conditional_valence_tower_dec09_scope_review.md"
+          ],
+          "remaining_condition": "Cancellation with the prescribed accumulated renormalization scalar on a moving physical trajectory, continuum vacuum normalization, negative critical-mass calibration and the full ordinary/current source family remain unproved."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md"
+          ],
+          "remaining_condition": "The actual single-scale vacuum lower bound and complete density upper bound are explicit. Vacuum extraction, common-history normalization and uniform physical source ratios through the actual induction remain missing."
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "routes": {
+        "wilson_majorana": {
+          "status": "partial",
+          "closure_sources": [],
+          "remaining_condition": "Mass endpoints and exact all-degree transport are not uniform physical-spacing convergence of the full source hierarchy."
+        },
+        "adjoint_overlap": {
+          "status": "partial",
+          "closure_sources": [
+            "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/physical_valence_rows.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/physical_valence_rows_review.md",
+            "87398827de511ce65aa1c63c0bcf69700bc5cd09:n1/research/overlap_adjoint_20261205/physical_valence_rows_scope_review.md"
+          ],
+          "remaining_condition": "Four unmodified rows can saturate a charge-four kernel. Their physical normalization, the zero valence-mass limit, and nonvanishing of a separated continuum four-point function remain open."
+        }
+      }
+    }
+  ],
+  "conclusion": "No direct ledger reference to the rejected PR 281 interpretations or listed source files was found. C05/C06/C10 credits use distinct exact blocking/norm proofs; C16/C17/C18 credits explicitly retain the missing actual all-depth/critical-trajectory conditions. This is a dependency check of identified defects, not a fresh validation of every credited theorem.",
+  "score_change_requested": false
+}

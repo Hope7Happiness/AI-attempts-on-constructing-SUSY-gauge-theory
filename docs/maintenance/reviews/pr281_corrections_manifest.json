@@ -1,0 +1,10 @@
+{
+  "same_witness_closure_and_gate_matrix.md": {
+    "sha256": "0e852326c95fc048e71e5c1790592ddb5be076bafdbb2f27026ac6d6b5a301dc",
+    "bytes": 74741
+  },
+  "README.md": {
+    "sha256": "23f07bfc210ef63d552f866e6d3c295555f31a4eac43b568684c54430d4f844b",
+    "bytes": 5006
+  }
+}

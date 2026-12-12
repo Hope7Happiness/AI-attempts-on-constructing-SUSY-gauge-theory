@@ -1,4 +1,4 @@
-# Cliff40 20: Same-Witness Physical Closure, Seven-Gate Audit Matrix, and `--trust=0` Lean Evidence
+# Cliff40 20: Same-Witness Descriptor and Provenance Audit with Historical Lean Evidence
 
 ## Packet Overview
 
@@ -14,21 +14,33 @@
 
 | File | Summary & Scope |
 | :--- | :--- |
-| `same_witness_closure_and_gate_matrix.md` | Fixes the canonical Wilson-Majorana witness $\mathcal{W}_{\star}(N, m)$ (`beta = 4/g_a^2`, $s_G = 11/(3\pi^2)$, $s_{\mathrm{SYM}} = 3/\pi^2$, $s_{2,\mathrm{SYM}} = 3/\pi^4$, centered ratio-3 calendar with $4 \mid R_m \implies 4 \mid n_{s,m}$, antiperiodic temporal / periodic spatial BCs `(-1)^(3^s) = -1`, single pre-observable bare trajectory $(b_N, z_N, \mu_N)$, canonical rescalings, undivided signed Pfaffian denominator); reconciles `R1`--`R6`; audits all `21` clauses of `B08, B09, C14--C18` (+ `B10`) against `n1/milestones/catalog.md`; and classifies formal Lean evidence. |
-| `SameWitnessClosureAudit.lean` | Standalone pure-core **Lean 4.19.0** module (`zero Mathlib`, `0` `sorry`, **Zero Custom Axioms: standard Lean kernel axioms only** `{propext, Classical.choice, Quot.sound}`) compiling at `--trust=0` with **`23` public theorems** and `#print axioms` on every public theorem. |
-| `verify_same_witness_closure.py` | Exact `int` + `fractions.Fraction` verifier (`0` floats, AST self-audited, **`704` passed exact assertions**) checking 7-bit ASCII compliance across all packet files, `64/64` 1-to-1 `source_registry.json` citations & `git_blob`s, `20`-node `cliff40` DAG acyclicity (`47` edges vs `coordination/tasks.json`), reconciliations `R1`--`R6` (including exact `8`-generator 2-site AP Grassmann Berezin/GW calculation), `23`-theorem Lean alignment, and negative controls `NC1`--`NC4` + `CS1`--`CS3`. |
-| `source_registry.json` | Machine-readable provenance manifest pinning `64` sources (`47` `main` at `2bc49aaf`, `11` `pinned_november_upstream`, `6` `open_pr_not_merged_premise`), all verified by `git_blob`, `sha256`, and byte count. |
-| `scope_review.md` | 2-round independent adversarial mathematical, Lean, provenance, and governance review (`ACCEPT`). |
+| `same_witness_closure_and_gate_matrix.md` | Records a required Wilson-Majorana descriptor, historical seven-gate audit, finite consistency checks and unresolved physical supplier obligations. The dated correction distinguishes record equality from analytic closure, restores Ward-calibration assumptions, distinguishes refinement depth from lattice side, and corrects the physical-scale, seam-parity and centered-trace interpretations. |
+| `SameWitnessClosureAudit.lean` | Preserved authored pure-core Lean 4.19.0 algebra, with 23 public declarations and historical compilation receipts. Its descriptor/status predicates and theorem names do not construct physical measures or certify live repository facts. No fresh integration-time Lean compilation is claimed. |
+| `verify_same_witness_closure.py` | Preserved original exact finite checker. The reported 704-assertion run is historical. It checks finite algebra, declared dependencies, source hashes and statement alignment; it does not prove physical analytic closure. Its original full command requires the specified Git objects and source cache. |
+| `source_registry.json` | Immutable historical source manifest: 64 pins at their declared commits, with Git blobs, SHA256 values and byte counts. Its status and score fields are historical data, not the live canonical ledger. |
+| `scope_review.md` | Preserved historical two-round review. Stronger physical interpretations are superseded by the dated integration correction and its distinct review. |
 | `README.md` | This packet summary, strict non-claims, and standalone verification commands. |
 
 ## Strict Non-Claims & Governance Boundaries
 
-1. **Zero Score or Milestone Promotion**: `score_change_requested = false`; canonical route scores (`25/40`, `26/40`, `40/40`) remain unchanged (`[MAIN-MILESTONE-LEDGER]`). All seven audited gates (`B08, B09, C14, C15, C16, C17, C18`) remain **`OPEN`** on `main` at `2bc49aaf` (`SameWitnessClosureAudit.topological_same_witness_closure_and_repo_honesty`).
-2. **Open Cross-Zero Critical Mass Bridge**: Positive/nonnegative reference bounds (`m >= 0` or `m = +1/2592`) and the diagnostic $\beta_N = 4 \log N$ curve (`[MAIN-NOV-SPATIAL-TILT]`) are **never** conflated with the interacting negative critical bare mass $\mu_N = m_c(g_N^2) = -c_W g_N^2 + \dots < 0$ (`NC1`, `NC2`); the negative-mass signed-Pfaffian denominator and physical-resolution source bridge remain explicitly marked `OPEN`.
-3. **Quarantine of Companion Open PRs**: Companion unmerged PRs (`#268`, `#273/#274` `04/`, `#275` `07/`, `#208` `09/`, `#278` `19/`) carry `"ref_status": "open_pr_not_merged_premise"` and are blocked from `main` closure by `open_pr_premise_blocks_main_closure` (`NC4b`).
+1. **Zero Score or Milestone Promotion**: `score_change_requested = false`. The values `25/40`, `26/40`, `40/40` and the seven-gate statuses are frozen historical data at `2bc49aaf`, not asserted current scores. The hardcoded Lean status model certifies only its own descriptor logic. This integration proves no physical gate and requests no points.
+2. **Open Cross-Zero Critical Mass Bridge**: The required negative-mass descriptor must still be identified with the interacting Ward root. Positive-reference estimates, diagnostic coupling paths and perturbative leading coefficients do not supply that identification or a uniform physical source bound. The missing bridge remains an analytic supplier requirement.
+3. **Historical Companion Statuses**: The original pins keep their authored `open_pr_not_merged_premise` labels. Later integration of a corrected companion changes no physical assumption automatically. The complete-support locality and body-activity premises of `04/` and `07/`, source and signed-normalization premises of `19/`, and their simultaneous validity on one actual history must still be proved.
 4. **No Phase II--IV or Continuum Claims**: Zero claims are made on `D01`--`D12`, `E01`--`E16`, `F01`--`F10`, or 4D continuum existence (`[MAIN-AGENTS-POLICY]`, `[MAIN-NOVEMBER-PRIORITY]`). Separate scope review belongs to a distinct review agent.
 
-## Standalone Verification Commands
+## Integration correction, 12 December 2026
+
+The accepted result is a descriptor/provenance consistency audit. A full
+conditional analytic implication with the actual supplier predicates is still
+missing. `SameWitnessClosure` consists of a graph ranking, record equalities
+and status labels; it contains no physical field, operator estimate, Ward
+root, source bound or measure. Its original declaration names and comments
+are preserved as authored algebra, and do not enlarge the scope of the
+formal statements. The corrected main note explains the exact boundaries.
+The original review and build records remain historical. Current integration
+needs a separate analytic review and current ledger assessment.
+
+## Original Standalone Verification Commands (Historical Environment)
 
 Run from the repository root or `/tmp` (`0` `.olean` or `.pyc` artifacts written into the repository):
 

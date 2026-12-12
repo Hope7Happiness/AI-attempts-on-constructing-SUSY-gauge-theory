@@ -1,0 +1,217 @@
+{
+  "task": "cliff40-04",
+  "issue": 138,
+  "parent_issue": 116,
+  "umbrella_issue": 134,
+  "branch": "work/138-november-effective-inverse-jets",
+  "base_commit": "85526eb1237315a51e674408f064023da3a32b7a",
+  "declared_task_baseline": "8a3955f7e378c1e7779e4e9123f4a83a8ce63e84",
+  "route": "wilson_majorana",
+  "milestone": "C15",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini, Blitz Pod A-1)",
+  "upstream_november_sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/AnalyticBridge/NONFLAT_COVARIANCE_LOCALITY/Inverse.lean",
+      "git_blob": "4966c51edae2b86838419dd77704c852b7f5bde0",
+      "lines": "31-79",
+      "declarations": [
+        "PolePrices",
+        "price_steps",
+        "price_shrink",
+        "purchase",
+        "inverseFare",
+        "BoardPrices",
+        "BoardPrices.cap"
+      ],
+      "use": "Donor curved-covariance inverse-jet pricing interface (adapted here from symmetric Dirac normal operators to non-Hermitian accretive skew-Majorana fluctuation operators)."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Further/CURVED_GAUSSIAN_JETS/LocalJets.lean",
+      "git_blob": "71fc8f2f7d54f82c96211195a941c1b5235dc46b",
+      "lines": "25-130",
+      "declarations": [
+        "slab",
+        "probe",
+        "err",
+        "covariance",
+        "columns_pay",
+        "defect_pay",
+        "error_eq",
+        "error_pay"
+      ],
+      "use": "Donor local-window resolvent approximation and exponential boundary-defect factorization (adapted in Proposition 3.1 to symmetric-ellipsoid skew-Majorana windows)."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Finite/Core.lean",
+      "git_blob": "5d7023d99f5dd9d7de4e99da376785561095154a",
+      "lines": "28-97",
+      "declarations": [
+        "Regulator",
+        "Regulator.D",
+        "Regulator.density",
+        "Regulator.gaugeRate",
+        "Regulator.partition"
+      ],
+      "use": "Donor finite-volume Wilson regulator with antiperiodic temporal seams and complete Grassmann insertion algebra."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/MeltQ.lean",
+      "git_blob": "6c0a109ab583d12ebe43eaa0d3970015e7fe7322",
+      "lines": "98-140",
+      "declarations": [
+        "Supply",
+        "purchasing",
+        "token",
+        "keyWorth",
+        "Epitome"
+      ],
+      "use": "Donor post-ratio coupling-entrance threshold purchasing and coupled history packaging."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "GaugeFieldConstruction/BifoldPV.lean",
+      "git_blob": "4bab6115bdf272c0aa9f74f5a33a9a5cc4c54077",
+      "lines": "77-118",
+      "declarations": [
+        "NboltPV",
+        "AcclimatedPV",
+        "bareViewPV",
+        "RaiseProjectPV",
+        "GrassRepresentationPV",
+        "DigramPV"
+      ],
+      "use": "Donor acclimated small-field indicator and bare Fock/Grassmann boundary audit (contrasted here with our unprojected single-Majorana full-fiber formulation)."
+    }
+  ],
+  "repository_sources": [
+    {
+      "label": "Priority",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+      "use": "1 December 2026 program directive, upstream November pins, and no-projection/single-Majorana rules."
+    },
+    {
+      "label": "Catalog",
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "use": "Frozen C15 acceptance statement and unchanged canonical route scores 25/26/40."
+    },
+    {
+      "label": "ROUTE",
+      "commit": "cfdabc5d342474f46eaf425c24367afaa7c2d2e3",
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321",
+      "use": "Route W-Oct retained-Grassmann Proposition P and composed ratio-3 blocking architecture."
+    },
+    {
+      "label": "03_norms",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/october_recovery_20261125/03_norms_induction.md",
+      "git_blob": "416d2d81ea105d5c5f67bdc2ee2aeddf33bc1e35",
+      "sha256": "03b047cf2578826c53387b780a34af7ae929464a22a0884fa811b09f0dcf9aeb",
+      "use": "October BudgetPoint, dirBound, coverNumber, supBounds, EBound, Ac.Hit, and Calendar.Fits definitions."
+    },
+    {
+      "label": "N15",
+      "commit": "17afe8b9a789252b287ff4faab11af546ad16052",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79",
+      "sha256": "e22e2acfead29bab1f5a9aa0145ccd5cd23510dc827d647228435cd5062a02f1",
+      "use": "Euclidean Clifford, charge-conjugation, quaternionic-reality, and antiperiodic-seam conventions."
+    },
+    {
+      "label": "W1",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/october_route_20261125/w1_body_soul/README.md",
+      "git_blob": "e8aff9d1c45e01d043204311b113a3693a4e0356",
+      "sha256": "4bf4b88ee6715cfa2fbb7bbca57bc7fa27282d4fef09b8d04a364466a3c397de",
+      "use": "Gram-Hadamard Pfaffian bound Lemma S.3-S.4 and quaternionic reality subalgebra J."
+    },
+    {
+      "label": "W2",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/README.md",
+      "declared_pr_commit": "72cd7b4a952082f23555239bfa7ea9eef3b4bca4",
+      "git_blob": "0bc0a81ab45038645f95770e81be53c757315991",
+      "sha256": "bc31ae7a553a1dfbd2e211aace869192562c500721c075008418b0efdf37cad6",
+      "use": "Parent #116 fermion-block composition, contact bounds, and compact-history massless obstruction."
+    },
+    {
+      "label": "OpenCov",
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/operator/open_covariance_supplier.md",
+      "git_blob": "d22e3ef62262c49bdce75d7f5fe1a6a9ae8e43f7",
+      "sha256": "a0838e76c05a66c98e28f293d38e08bfd63963135eb98753a036525420a49ce2",
+      "use": "Bare Wilson open-word localization and ordered Cauchy Lie-increment jet framework upgraded here to the effective operator class."
+    },
+    {
+      "label": "C01",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "git_blob": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "use": "Dependency cliff40-01: literal composed ratio-3 kernel, full matrix contact c_L (flat c_L = (1 - 1/L)/2), and fine-link complex perturbation bounds."
+    },
+    {
+      "label": "C03",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/cliff40_20261126/03/admitted_curved_history.md",
+      "git_blob": "75ed57ac564ec4296b8d05c090e3c1bb965c16db",
+      "sha256": "2aae2a74c228b53750063d89364b602f5117a53eed58b3c6f5f9b61944827300",
+      "use": "Dependency cliff40-03: curved-history fluctuation gap Re M_k >= gamma_k I and changing odd-ratio calendar."
+    },
+    {
+      "label": "C05",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
+      "git_blob": "c045b3de441d0ef35dae4a8c07339cdd7f517cb5",
+      "sha256": "e58fb573d50c0d195cbe10f2a1e4bfdd9b50d352814ac9fbd8ea8ca797596440",
+      "use": "Sibling cliff40-05: curved covariant reference D_{mu,z}(V) belonging to the admitted effective class A_k and weighted Combes-Thomas conventions."
+    },
+    {
+      "label": "NovAdj",
+      "commit": "85526eb1237315a51e674408f064023da3a32b7a",
+      "path": "n1/research/november_majorana_transfer_20261201/adjoint_full_operator_audit.md",
+      "git_blob": "e0df2c4aea51bad1a8258f4d1d01f2cfa63d50e8",
+      "sha256": "f3f3083e3c1dae7fdd2c97caa3fbded1a2df86d9d7e702b6ff6883f947bafa03",
+      "use": "Merged Issue #270 audit of complete adjoint spin-color reality, temporal-only seam extension, and no-projection scope boundary."
+    }
+  ],
+  "new_lean_module": "n1/research/cliff40_20261126/04/EffectiveInverseJets.lean",
+  "lean_toolchain": "Lean 4.19.0 (commit 6caaee842e94)",
+  "new_lean_declarations": [
+    "WilsonMajorana.Cliff40Task04.combesThomas_conjugation_gap",
+    "WilsonMajorana.Cliff40Task04.combesThomas_rate_margin",
+    "WilsonMajorana.Cliff40Task04.complexTube_perturbation_margin",
+    "WilsonMajorana.Cliff40Task04.weightedRow_submultiplicative",
+    "WilsonMajorana.Cliff40Task04.matNeumann_telescope",
+    "WilsonMajorana.Cliff40Task04.neumann_series_bound",
+    "WilsonMajorana.Cliff40Task04.schur_skewCongruence_contact",
+    "WilsonMajorana.Cliff40Task04.nearFar_truncation_bound",
+    "WilsonMajorana.Cliff40Task04.pureFast_contact_nonvanishing",
+    "WilsonMajorana.Cliff40Task04.cover_and_anchor_movement_bounds",
+    "WilsonMajorana.Cliff40Task04.fineToCoarse_sep_bound",
+    "WilsonMajorana.Cliff40Task04.cauchy_jet_factorial_bound"
+  ],
+  "lean_axioms_used": [
+    "propext",
+    "Quot.sound"
+  ],
+  "lean_build_run": true,
+  "score_change_requested": false
+}
