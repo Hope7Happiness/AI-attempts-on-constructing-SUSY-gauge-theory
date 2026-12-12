@@ -48,6 +48,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
 | [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 29 | D10: Restricted joint source charts and local rescaling contacts |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 140 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
+| [`n1/research/november_semichiral_supercurrent_contacts_20261201`](november_semichiral_supercurrent_contacts_20261201) | 3 | Finite semi-chiral contact algebra and cube flux |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
 | [`n1/research/october_route_20261125/l1_lean_interface`](october_route_20261125/l1_lean_interface) | 29 | L1 · Two coupled calibrations on one Wilson–Majorana history |  |
