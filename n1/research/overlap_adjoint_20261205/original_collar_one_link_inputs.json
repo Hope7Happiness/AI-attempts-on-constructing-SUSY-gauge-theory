@@ -1,0 +1,70 @@
+{
+  "input_main": "46e4833947d6dbacaab3a176084274671ddeb27a",
+  "route": "adjoint_overlap",
+  "issue": 305,
+  "inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "bytes": 10494,
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "bytes": 15763,
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+      "git_blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1",
+      "bytes": 3524,
+      "sha256": "b042e958cc69b58789102b37128ae1443f5dfbe9c92f16d13faa063bc592f881"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+      "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+      "bytes": 26141,
+      "sha256": "b1d745ce25709eff3fe3ea06a1afe1e021d124f23666c1928d71bcd06a5a7592"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md",
+      "git_blob": "fb7aeef45799d595a78328b8509e4ab07c053ec7",
+      "bytes": 20628,
+      "sha256": "ce10d395a208fa2abd9725b4d70d02d46a17e5204c752d7f90ac4be42910836b"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+      "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+      "bytes": 7838,
+      "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484"
+    }
+  ],
+  "external_input": {
+    "author": "Andras Prekopa",
+    "year": 1973,
+    "title": "On logarithmic concave measures and functions",
+    "declaration": "Theorem 6, printed page 342",
+    "url": "https://rutcor.rutgers.edu/Prekopa/pdf/SCIENT2.pdf",
+    "use": "Log concavity under marginalization; the strong constant is derived explicitly in the new note."
+  },
+  "local_hydration": "Exact Git blobs at the input main; selective snapshot, not complete checkout.",
+  "november_donor": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Operator/Gap.lean",
+      "git_blob": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+      "declarations": "WilsonFrame.lap,diff,inc,H0,H,gap",
+      "use": "Full Wilson stencil, safe sign gap and literal full half-overlap only; no restricted field space imported."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "declarations": "WilsonFrame.overlap,gw",
+      "use": "Full Wilson stencil, safe sign gap and literal full half-overlap only; no restricted field space imported."
+    }
+  ]
+}

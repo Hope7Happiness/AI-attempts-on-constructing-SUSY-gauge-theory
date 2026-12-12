@@ -1,0 +1,35 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "96521ccab2fe4edeb7b144998da93f2a101f5bf7",
+  "base_after_440": "c1b58a6cf1d92f5b176565be6fc568571f6b93ce",
+  "input_git_blobs": {
+    "n1/research/continuum_20261124/all_slab_majorana_transfer.md": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+    "n1/research/joint65_20261211/graded_1212/algebra/README.md": "2886cb429f54cb42579b81f7add33d190662f838",
+    "n1/research/joint65_20261211/graded_1212/operators.md": "f3197d4d4b857cf777a9b8ab09b20817b15e8190",
+    "n1/research/joint65_20261211/graded_1212/tangent.md": "71ebd841cd77c8aa575b5362882bcfd5edfeae56",
+    "n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md": "dff230f36891eb7d7ef5a217160e477b536bc704",
+    "n1/research/joint65_20261211/graded_1212/ward/coefficient.md": "3ff724fe860d31661690938714a334a0881c2d6e",
+    "n1/research/joint65_20261211/wilson_1212/README.md": "35bc4641bc7d7274a3780ebf60c6cb26e8c2ce7c",
+    "n1/research/joint65_20261211/wilson_1212/vacuum_zero.md": "09b90e2eb7510a9a9a036b7b5cf7e7aace35e5fb",
+    "n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume.md": "de226220e090f1900c02f9c4ab9d61177ef32bfa",
+    "n1/research/overlap_adjoint_20261205/gauge_weight.md": "b48862a87ad76d1e70707bb647f582671a73238f",
+    "n1/research/overlap_adjoint_20261205/marked_locality.md": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+    "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": "1fd51842e3580d4434ec28a75565c891257b1d13",
+    "n1/research/overlap_adjoint_20261205/normalization_gate_audit.md": "1854ee3dc31335fb7db71f13be3bc583d64f2f37",
+    "n1/research/overlap_adjoint_20261205/open_box_pressure.md": "6a3ef2023650ae51c84dc03caecc0b97e092f962",
+    "n1/research/overlap_adjoint_20261205/reflected_null_direction.md": "6ee5a9453fe61b5bad042d910d9c5c8775348fd3",
+    "n1/research/overlap_adjoint_20261205/running_local_wilson_law.md": "7f433d049d39cf1f46d652bf4a3da28cbb80682c",
+    "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md": "b556461134bc79ebd40b319440b0d72159e09b34",
+    "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+    "n1/research/overlap_adjoint_20261205/ward_mass_thermal_signs.md": "9f793a490aa6be6d54071f1882c6fe4d77d57d98",
+    "n1/research/stage30_20261124/wilson/ward/current_and_ward.md": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md": "50b42ec89ef245ab6de16727ec9f6831679ddab8",
+    "n1/research/wilson_compact_ward_root/README.md": "8e02e5bcfed5d3b941a5ea8b4121582cc4758ed5"
+  },
+  "prior_pull_request_inputs": {
+    "n1/research/openai_november_reproduction_20261201/overlap/E03_EXACT_VACUUM_CONTACT.md": "cf725256ec10b54dd856de1b31521df7cfd25844",
+    "n1/research/openai_november_reproduction_20261201/overlap/E05_FIRST_LIFT_CURRENT_LOCAL_SUBTRACTION.md": "9aff3d193b84ed43b391d880cbf8002a843569e1",
+    "n1/research/openai_november_reproduction_20261201/overlap/E05_PHYSICAL_AP_FULL_LEFT_TAG_ADDENDUM.md": "36869335b88483138338c0d01c9f582b265069a5",
+    "n1/research/openai_november_reproduction_20261201/overlap/E05_AMENDED_INDEPENDENT_BYTE_ACCEPTANCE.md": "9aff3d193b84ed43b391d880cbf8002a843569e1"
+  }
+}

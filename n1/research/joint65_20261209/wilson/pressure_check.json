@@ -1,0 +1,32 @@
+{
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "exact_assertions": 1412,
+  "groups": {
+    "immutable_sources": 2,
+    "full_noncommuting_metric": 8,
+    "complete_spin_charge": 22,
+    "complete_color_transport": 7,
+    "complete_bond": 36,
+    "forward_reverse_majorana": 1305,
+    "actual_cut_geometry": 12,
+    "exact_constants": 19,
+    "negative_mass_fermion_only": 1
+  },
+  "source_audit": [
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "git_blob": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "sha256": "8d48a3edec183429c497e453ea0265a51586eef38d75eb5a9dcf188a343c2879"
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "git_blob": "a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b",
+      "sha256": "ba6b373597366559ba1b69c71c9d41d6ce3f1525341c2da94221d204e7fa0709"
+    }
+  ],
+  "new_massless_fermion_bond_constant": 12,
+  "old_massless_fermion_bond_constant": 1344,
+  "exact_improvement_factor": 112,
+  "negative_mass_scope": "fermionic interpolation only",
+  "scientific_scope": "Finite exact algebra and geometry; analytic pressure proof is separate; no continuum claim or score change."
+}

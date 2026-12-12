@@ -1,0 +1,349 @@
+{
+ "runs": {
+  "E1eps_8.6_0+,1+,2+": {
+   "which": "E1eps",
+   "target": 8.6,
+   "all_ok": true,
+   "bound": 8.599999990908454,
+   "nev": 39608134,
+   "nacc": 19679295,
+   "parts": {
+    "0+": {
+     "ok": true,
+     "best": 8.599998844114461,
+     "nev": 5266164,
+     "nacc": 2608896,
+     "ndisc": 52468,
+     "minw": 0.015625,
+     "time": 181.1954801082611,
+     "bestbox_lo": [
+      0.71875,
+      0.90625,
+      0.25,
+      0.875
+     ],
+     "bestbox_hi": [
+      0.734375,
+      0.921875,
+      0.265625,
+      0.90625
+     ]
+    },
+    "1+": {
+     "ok": true,
+     "best": 8.59999979636332,
+     "nev": 24366344,
+     "nacc": 12080538,
+     "ndisc": 209364,
+     "minw": 0.015625,
+     "time": 818.7068541049957,
+     "bestbox_lo": [
+      0.390625,
+      0.875,
+      0.40625,
+      0.125
+     ],
+     "bestbox_hi": [
+      0.40625,
+      0.890625,
+      0.4375,
+      0.15625
+     ]
+    },
+    "2+": {
+     "ok": true,
+     "best": 8.599999990908454,
+     "nev": 9975626,
+     "nacc": 4989861,
+     "ndisc": 0,
+     "minw": 0.015625,
+     "time": 336.79936480522156,
+     "bestbox_lo": [
+      0.34375,
+      0.953125,
+      0.46875,
+      0.71875
+     ],
+     "bestbox_hi": [
+      0.3515625,
+      0.96875,
+      0.484375,
+      0.734375
+     ]
+    }
+   },
+   "sha256": {
+    "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+    "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+    "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+    "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+    "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+    "certify.py": "72b902067385763e30d3756470b9d2b319be16bf0616a6020858f2145c3cb3b5"
+   },
+   "peak_rss_bytes": 331579392,
+   "wall_s": 1336.78
+  },
+  "E1out_8.6362": {
+   "which": "E1out",
+   "target": 8.6362,
+   "all_ok": true,
+   "bound": 8.63619985371602,
+   "nev": 2617038,
+   "nacc": 1289077,
+   "parts": {
+    "None": {
+     "ok": true,
+     "best": 8.63619985371602,
+     "nev": 2617038,
+     "nacc": 1289077,
+     "ndisc": 42980,
+     "minw": 0.0003834951969712286,
+     "time": 37.97308707237244,
+     "bestbox_lo": [
+      3.1412091583928223,
+      0.000958737992428526,
+      0.0026844663787998725,
+      0.0007669903939428207
+     ],
+     "bestbox_hi": [
+      3.1415926535897936,
+      0.001150485590914231,
+      0.0030679615757712828,
+      0.001150485590914231
+     ]
+    }
+   },
+   "sha256": {
+    "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+    "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+    "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+    "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+    "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+    "certify.py": "9cf5c4986fb3e5257f84aa0b7ade2b33a3f998c5aa2d0bfbf844b36eed000eaa"
+   },
+   "peak_rss_bytes": 209862656,
+   "wall_s": 38.05
+  },
+  "E2_1000_0+,1+,1-,2+": {
+   "which": "E2",
+   "target": 1000.0,
+   "all_ok": true,
+   "bound": 999.9999570794126,
+   "nev": 18974425,
+   "nacc": 9344812,
+   "parts": {
+    "0+": {
+     "ok": true,
+     "best": 999.996612764928,
+     "nev": 678897,
+     "nacc": 332075,
+     "ndisc": 15259,
+     "minw": 0.03125,
+     "time": 18.329742193222046,
+     "bestbox_lo": [
+      0.90625,
+      0.40625,
+      0.03125,
+      0.8125,
+      -0.25
+     ],
+     "bestbox_hi": [
+      0.9375,
+      0.4375,
+      0.0625,
+      0.875,
+      -0.1875
+     ]
+    },
+    "1+": {
+     "ok": true,
+     "best": 999.9999570794126,
+     "nev": 8057403,
+     "nacc": 3966093,
+     "ndisc": 125729,
+     "minw": 0.0078125,
+     "time": 217.5119869709015,
+     "bestbox_lo": [
+      0.40625,
+      0.125,
+      0.0625,
+      0.25,
+      -0.125
+     ],
+     "bestbox_hi": [
+      0.4375,
+      0.15625,
+      0.09375,
+      0.28125,
+      -0.0625
+     ]
+    },
+    "1-": {
+     "ok": true,
+     "best": 999.9999084052248,
+     "nev": 9765931,
+     "nacc": 4810291,
+     "ndisc": 145861,
+     "minw": 0.0078125,
+     "time": 262.75586891174316,
+     "bestbox_lo": [
+      0.0546875,
+      0.1484375,
+      0.0,
+      0.1875,
+      0.234375
+     ],
+     "bestbox_hi": [
+      0.0625,
+      0.15625,
+      0.0078125,
+      0.1953125,
+      0.25
+     ]
+    },
+    "2+": {
+     "ok": true,
+     "best": 999.9993269314259,
+     "nev": 472194,
+     "nacc": 236353,
+     "ndisc": 0,
+     "minw": 0.0625,
+     "time": 12.995893955230713,
+     "bestbox_lo": [
+      0.125,
+      -0.75,
+      0.0,
+      0.75,
+      -0.125
+     ],
+     "bestbox_hi": [
+      0.1875,
+      -0.6875,
+      0.0625,
+      0.8125,
+      0.0
+     ]
+    }
+   },
+   "sha256": {
+    "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+    "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+    "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+    "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+    "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+    "certify.py": "9cf5c4986fb3e5257f84aa0b7ade2b33a3f998c5aa2d0bfbf844b36eed000eaa"
+   },
+   "peak_rss_bytes": 282099712,
+   "wall_s": 511.67
+  },
+  "E2p_320": {
+   "which": "E2p",
+   "target": 320.0,
+   "all_ok": true,
+   "bound": 319.99999959475343,
+   "nev": 139087891,
+   "nacc": 66627456,
+   "parts": {
+    "None": {
+     "ok": true,
+     "best": 319.99999959475343,
+     "nev": 139087891,
+     "nacc": 66627456,
+     "ndisc": 5849363,
+     "minw": 0.000766990393942818,
+     "time": 3006.5369107723236,
+     "bestbox_lo": [
+      0.0030679615757712828,
+      1.0185632431560658,
+      0.03067961575771283,
+      0.024543692606170262,
+      -0.171875
+     ],
+     "bestbox_hi": [
+      0.0061359231515425655,
+      1.0246991663076084,
+      0.036815538909255395,
+      0.027611654181941545,
+      -0.16875
+     ]
+    }
+   },
+   "sha256": {
+    "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+    "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+    "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+    "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+    "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+    "certify.py": "72b902067385763e30d3756470b9d2b319be16bf0616a6020858f2145c3cb3b5"
+   },
+   "peak_rss_bytes": 311001088,
+   "wall_s": 3006.61
+  },
+  "E2p_400": {
+   "which": "E2p",
+   "target": 400.0,
+   "all_ok": true,
+   "bound": 399.99999976192925,
+   "nev": 16683141,
+   "nacc": 7907686,
+   "parts": {
+    "None": {
+     "ok": true,
+     "best": 399.99999976192925,
+     "nev": 16683141,
+     "nacc": 7907686,
+     "ndisc": 884153,
+     "minw": 0.0015624999999999944,
+     "time": 345.7587101459503,
+     "bestbox_lo": [
+      0.024543692606170262,
+      -1.0062913968529807,
+      0.1963495408493621,
+      0.12271846303085132,
+      0.125
+     ],
+     "bestbox_hi": [
+      0.036815538909255395,
+      -0.9940195505498957,
+      0.22089323345553236,
+      0.14726215563702158,
+      0.1375
+     ]
+    }
+   },
+   "sha256": {
+    "arith.py": "e692d305e42167557a056877a3e616ed6c127e19bcbfb974a591d287fac6171c",
+    "closed.py": "c6b4e3ff0fcb4ebaf943853f86660de53e1c564dbc628147db8fc7d190059228",
+    "eps.py": "efc747a827d0dc739100e437f2c13cad1dbd1d041c74bac19b2bcc4bd3bea5b5",
+    "common_eval.py": "7aafbfb505bb06a52c3f6624ffad526e95309e6a254c918729d4794a6d04fff5",
+    "driver.py": "cabb8867ebac4aee343cca24b29fb1c1342fe9bf44b642ab60b71b29f068670b",
+    "certify.py": "9cf5c4986fb3e5257f84aa0b7ade2b33a3f998c5aa2d0bfbf844b36eed000eaa"
+   },
+   "peak_rss_bytes": 292765696,
+   "wall_s": 345.82
+  }
+ },
+ "certified": {
+  "E1": 8.63619985371602,
+  "E1out": 8.63619985371602,
+  "E1in": 8.599999990908454,
+  "E2": 999.9999570794126,
+  "E2p": 319.99999959475343
+ },
+ "aux_sha256": {
+  "test_ref.py": "38bf6c91a80aea75dd95c447d17d855f20b5386ad7d3d4e5feee85b62522b90e",
+  "test_interval.py": "ed65169ccb3855b4490002095b2a6973bdbf6aec863ccd4b17a7bea638653fbf",
+  "test_eps.py": "2c0494ff644ec0f4538efa0f3f8c8d878fde41012a4ca629cde437320fe4908d",
+  "sym_limit.py": "a18a968b43e81218adbe483dfbaca320ca9b7b56fb959422beaef4d6c3c24584",
+  "sym_f2form.py": "e4b1fb121cf9774bc683d02b2d8add005fa3095c73502d1c6e56b87a1bf51d80",
+  "sym_corner.py": "ca8c025905c8d15b2700c140ff7eca241efc35be803944868b1e25ce4826f492",
+  "check_mp.py": "4632462f377031f1834423db172c5882cd8d91ff2c954a2561670d38854a122d",
+  "refine_max.py": "c74e67ae076d8cccd1355239151decbad29d9467dc39f403c3cf3d901ed3d386",
+  "refine_e2.py": "4dd4c0cfa10f8a3753531137fb527a0c0dd347db94cac80f2005d76a65b1ea6d",
+  "explore_deps.py": "75c1bc8698d7fa6bba8a788fdc34481939eae9f5d8d1f94e2d035162f69e103d",
+  "consts.py": "6400325d7a593ee940b239b4c9d0bda8a60c5fd1a847e9ed9697325c9fafc38e",
+  "make_receipt.py": "e31e4e6b1aa94c91dad83eb63efcee98673d9a72b9b737bf921a6f186654855f",
+  "certify_v0.py": "72b902067385763e30d3756470b9d2b319be16bf0616a6020858f2145c3cb3b5"
+ },
+ "note": "runs E1eps_8.6 and E2p_320 used certify_v0.py (sha256 72b90206...); it differs from certify.py only by the line scale = None and the argument scale=scale, equal to the default of driver.run"
+}

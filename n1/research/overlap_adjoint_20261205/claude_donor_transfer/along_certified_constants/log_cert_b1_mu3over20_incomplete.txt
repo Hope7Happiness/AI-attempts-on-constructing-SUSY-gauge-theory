@@ -1,0 +1,4 @@
+depth 0: tested 330, failed 330, 7.0s
+depth 1: tested 1320, failed 1319, 29.9s
+depth 2: tested 5252, failed 5073, 130.7s
+depth 3: tested 17994, failed 11023, 499.3s

@@ -1,0 +1,32 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+  "inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/charge_fiber_poincare_and_source_control.md",
+      "git_blob": "1c65d6fd4b9f1debe02a44a50c5f0c46d3f15d84",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/overlap_adjoint_20261205/charge_fiber_poincare_and_source_control.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+      "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/overlap_adjoint_20261205/first_lift_local_action.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+      "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md",
+      "git_blob": "fb7aeef45799d595a78328b8509e4ab07c053ec7",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope_check.py",
+      "git_blob": "544ed6d9f78a37e6d56772f15bcbb805ded9e26a",
+      "immutable_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/46e4833947d6dbacaab3a176084274671ddeb27a/n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope_check.py"
+    }
+  ],
+  "scope": "The checker uses exact finite algebraic fixtures. The original charge-orbit probabilities and uniform analytic estimates are supplied by the pinned proofs, not by these fixtures."
+}

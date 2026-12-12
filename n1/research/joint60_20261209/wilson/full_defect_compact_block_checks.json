@@ -1,0 +1,98 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_construction",
+  "exact_assertions": 485,
+  "exact_odd_logarithm": {
+    "all_position_saturation": "1",
+    "fine_dimension": 6,
+    "marked_log_terms": 2,
+    "source_dimension": 3,
+    "zero_scalar_saturation": "-5/7"
+  },
+  "full_gaussian_cubic": {
+    "complete_cubic_triples": 220,
+    "external_mean_coordinates": 12,
+    "fine_dimension": 12,
+    "normalization": "complete normalized Berezin integral on twelve fine positions",
+    "omitted_contact_rejections": [
+      120,
+      20,
+      120
+    ]
+  },
+  "gamma_and_hopping": {
+    "adjoint_colours": 3,
+    "clifford_blades": 16,
+    "hopping_cases": 72,
+    "largest_observed_exact_hopping_sum": "496/25",
+    "spinor_coordinates": 4
+  },
+  "human_operator": "Li Botao",
+  "immutable_sources": [
+    {
+      "bytes": 17273,
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "source_commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd"
+    },
+    {
+      "bytes": 11249,
+      "git_blob_sha": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f",
+      "source_commit": "8dacbdc8b7edef99362347318f66de3fa810fbcd"
+    },
+    {
+      "bytes": 25779,
+      "git_blob_sha": "1e9a2b7d9826ec8757304489d361d0bf1aab961c",
+      "path": "n1/research/stage35_followup_20261124/gauge/curved_operator_extension.md",
+      "sha256": "7c4fca39606fad9ce7ff837f0d3e33ca44c16535706f78e8d77f877c7920642a",
+      "source_commit": "724a2c5c7779f23ca1ae4438220ff155008e53eb"
+    },
+    {
+      "bytes": 35111,
+      "git_blob_sha": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "sha256": "9dde21f23bc8508b2b5c32032e89c40aae6f8a92a18b90414948ca0e18b9d22b",
+      "source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+    },
+    {
+      "bytes": 6764,
+      "git_blob_sha": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md",
+      "sha256": "d9a0f5c39b3be3db57ad4157eb2159ceedfd273ef935ce633ebfb2e6f5d4aa9c",
+      "source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+    },
+    {
+      "bytes": 13896,
+      "git_blob_sha": "08960e226b35d863f765518642d6941dde22fb3e",
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "sha256": "1117512cb92554eb161fcba12608b45a5ee4dea5e295127c6ef7c8b6a75e5f17",
+      "source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+    },
+    {
+      "bytes": 10374,
+      "git_blob_sha": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md",
+      "sha256": "0fa5ffb8d3eb2c7bd7691d54b121396a0ba65d86589c59353325bce0dab44888",
+      "source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+    },
+    {
+      "bytes": 12539,
+      "git_blob_sha": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md",
+      "sha256": "134c5ca80d181d57e22d250bd3dfc1ae485e1d4b37dc9a0d7bd4073be8c4dcf0",
+      "source_commit": "060bbb817a775fdffec43e2393f6dc53f626bba1"
+    }
+  ],
+  "input_commit": "1617836c3360bdd26a4ec40f516f9c2bcb6b3332",
+  "raw_bound_arithmetic": {
+    "Bianchi": "144",
+    "Wilson": "432",
+    "cubic": "432",
+    "force": "360",
+    "mass": "36",
+    "product": "1296"
+  },
+  "scope": "finite exact checks; analytic conditional one-block uniformity is separate"
+}

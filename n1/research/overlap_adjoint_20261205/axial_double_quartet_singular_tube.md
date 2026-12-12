@@ -1,0 +1,61 @@
+# The source integral at a genuinely singular double-quartet crossing
+
+Issue #305, adjoint overlap C14. Li Botao, operator. OpenAI Codex, derivation. Input main `69a039692849ee3c5f27804495945c37a4eae471`. There are exact constant thermal $SU(2)$ links with eight massless overlap zero modes at every sufficiently fine cutoff. The real gauge derivative on their low chiral matrix has rank fifteen. Nevertheless the joint small-value probability on a full gauge-orbit neighborhood has the same powers as at a regular rank-sixteen point. The upper bound follows from curvature in two real gauge directions.
+
+### Constant true links with two resonances
+
+In the [dimensionless axial connection](double_quartet_thermal_construction.md) take the constant link transports with the spatial strength $a/\pi$ near $\sqrt{3/2}$ and temporal strength $t/\pi$ near four. At each dimensionless temporal frequency $p=1,3$ the original Wilson numerator preserves the same two spin-color states in each chirality as in [the single-frequency polar calculation](constant_holonomy_quartet_shift.md). In the corresponding chiral frames the rescaled low Cayley Weyl determinant, up to a fixed nonzero real basis factor and the chosen units of $\pi$, is an even real analytic function of $1/N$ extending to its continuum value
+$$
+ p(t/\pi-p)-2a^2/\pi^2 .
+$$
+Indeed the proof of the polar formula uses the temporal frequency only in the shift momentum; its power series is analytic in both strengths and $1/N$, with the removable single power of $1/N$ in the scaled Cayley operator canceled before taking its determinant. The determinant at the two frequencies has Jacobian
+$$
+ \begin{pmatrix}-2&1\\-2&3\end{pmatrix}
+$$
+with respect to $(a^2/\pi^2,t/\pi)$ at zero spacing. This determinant is $-4$. The real analytic implicit function theorem therefore gives unique nearby real strengths $a_N,t_N$ tuning both zeros for sufficiently large $N$. The time-reversed antiunitary partners provide the negative frequencies. The [gap and detection at the continuum axial center](double_quartet_thermal_construction.md), smooth spectral convergence, and smooth dependence of the two finite Fourier blocks give the positive ninth gap, eight detected fine zero modes and no other kernel. The converging strengths differ from their continuum limits by $O(N^{-2})$; the half overlap changes in operator norm by $O(N^{-3})$ under that change.
+
+There is a cancellation in the first shift of the time holonomy. Write $e=\pi/N$. The single-frequency root expansion at fixed $a$ gives, for $p=1,3$,
+$$
+ t_N/\pi=p+\frac{2a_N^2}{p\pi^2}
+    +\frac{p^3}{6}\frac{2a_N^2}{p^2\pi^2}
+        \left(1-\frac{2a_N^2}{p^2\pi^2}
+                +\frac{4a_N^4}{p^4\pi^4}\right)e^2+O(e^4).
+$$
+This follows by replacing the physical input frequency $\pi$ by $p\pi$ in the projected cubic hopping coefficient of the single-frequency proof. The two coefficients evaluated at the continuum center are $7/2$ and $7/6$. Equating the two equations yields
+$$
+ a_N^2/\pi^2=\frac32-\frac74 e^2+O(e^4),\qquad
+ t_N/\pi=4+O(e^4).
+$$
+The [finite rotational-symmetry calculation](axial_double_quartet_finite_rank.md) proves that the full first gauge derivative at this exact center has rank fifteen for every sufficiently large cutoff.
+
+### Curvature in the missing real coordinate
+
+In addition to the fifteen [first-order temporal controls](double_quartet_gauge_derivative.md), use the cosine variations of $A_3^3,A_4^3$ at frequencies $8\pi,16\pi$ as in the [temporal Schur calculation](double_quartet_thermal_construction.md). The two real amplitudes at frequency $k\pi$ are $s_k,u_k$ in units of $\pi$. After solving for the fifteen range coordinates, the quadratic term in the remaining real coordinate at the continuum axial center is
+$$
+ \frac{s_8u_8}{30}+\frac{s_{16}u_{16}}{126}.
+$$
+For each $k$, the two denominators sum to $6/(k^2-4)$ and $2/(k^2-4)$ at $p=1,3$; their difference divided by two is the coefficient. Distinct frequencies cannot return to the same temporal line in two insertions. A quadratic correction from eliminating the fifteen controls lies in their linear range and is killed by the missing coordinate. Setting $s_8=u_8$ and $s_{16}=u_{16}$ gives a positive definite Hessian in only two real parameters.
+
+For this conclusion one may use either the Weyl Schur map or the moving low singular frames used for the gauge integration. Here are details of that comparison. At nearby continuum parameters, the true chiral operator maps its smaller moving spectral plane into its larger moving plane. The ambient Weyl operator thus splits between moving low and hard planes in both domain and codomain, with invertible hard block. In the fixed-base splitting, make right graph lifts from the fixed low domain so that the hard output in the fixed-base splitting vanishes. Orthogonal projection of these lifts onto the moving low domain is an invertible map near the center. Their total output belongs to the fixed low codomain, whose projection onto the moving low codomain is also invertible. Projecting the operator equation onto the moving low codomain gives the moving low Weyl matrix multiplied on both sides by smooth invertible matrices to obtain the fixed-base Schur matrix. At the center both vanish. Along the two cosine parameters the entire first derivative vanishes. Consequently their projected second differentials agree after the constant frame changes at the center, also after the fifteen range coordinates are eliminated. A fixed real change from orthonormal to unnormalized output entries reproduces the coefficients just computed.
+
+The same positive Hessian bound, up to a smaller fixed margin, holds in the moving scaled Cayley chart of the true links, and uniformly after arbitrary raw fine-link perturbations of maximum chord $\epsilon/N$ for sufficiently small $\epsilon$. To justify second-derivative convergence, use a fixed real parameter ball in the smooth seventeen-parameter connection family. At any fixed parameter the continuum low spectral plane has eight smooth vectors with a uniform separating contour. Sampling its eigenvectors gives residual $O(1/N)$ for the corresponding scaled Hermitian matrix by [smooth overlap consistency](smooth_thermal_singular_values.md). The Riesz gap therefore makes the eight-dimensional fine plane converge to the sampled plane in norm on those frames; dimension equality follows from smooth spectral convergence. Projecting the initial sampled frames and Gram-normalizing gives convergence of the moving coordinate matrices: their scaled low-operator matrix elements can be evaluated in the sampled eigenbasis by the same residual estimate (first projecting those samples into the low plane). In the resulting finite matrix the low Cayley denominator tends to identity. The argument applies equally to the $O(N^{-2})$ changes of central strengths just derived. On a smaller ball the first three parameter derivatives of the moving low matrices are bounded independently of $N$. Indeed a derivative of order $j\ge1$ of a true link costs $C_j N^{-j}$, a fixed Wilson contour differentiates the physical operator $2ND$ with bounds $C_j N^{1-j}$, and the fixed scaled low contour differentiates its low projection and restricted operator, using the contour variable in the numerator for the latter. The fixed Gram and Cayley inverses preserve these bounds. Pointwise convergence plus these bounds yields convergence of the first and second derivatives on interior compact balls by finite differences (or compactness in $C^2$ and uniqueness of the pointwise limit).
+
+Finally write any raw base as $\exp(X_e)U^\circ_e$ at the tuned links, with $\max_e\|X_e\|\le C\epsilon/N$. At parameter value $t$ hold the left perturbations fixed and use the true smooth links $U_e(t)$ to obtain $\exp(X_e)U_e(t)$. At each fixed $t$ this acts on the original fields by a deterministic right Haar translation. Up to order three the Wilson-stencil differences from the smooth family are at most $C\epsilon/N$, so the scaled low-operator and projection contours, with their Gram frames, give $C\epsilon$ changes through second derivatives. The gap and detection persist in the same raw balls. This gives the uniform Hessian margin also after changing fields on every fine link.
+
+### Bounded pushforward through the singular chart
+
+Use as output coordinates the fifteen linear range coordinates and the one annihilating scalar of the continuum calculation. This is one fixed real-linear coordinate change on the sixteen entries. First change variables in the fifteen strong parameters at fixed values of the two cosine parameters. For uniform domain control, work on a small outer ball in the strong controls where their Jacobian differs by less than half its lower slope from the central linear map. On smaller concentric parameter balls the inverse exists for all target range values occurring in the inner domain and all cosine parameters in a common disk: this follows by contraction in the outer strong ball, choosing the inner radii and allowed central errors sufficiently small compared with its radius. The volume Jacobian in each direction is bounded above and below. At fixed range output the reduced scalar on that disk has real Hessian bounded below by $c\,1$ with $c>0$. This follows by continuity of the implicit second derivatives from their central values and the uniform estimates above.
+
+For a twice differentiable function on a closed planar disk with Hessian at least $c\,1$, its image measure from Lebesgue area has density at most $2\pi/c$. Indeed take a minimum on the closed disk. On each ray inside the disk starting at that minimum, the one-sided radial derivative is initially nonnegative and at radius $r$ is at least $cr$. Thus $r\,dr$ integrates over the inverse image of any Borel subset $J$ of the real line to at most $|J|/c$ on that ray, by monotonicity. Integrating the polar angle proves the claim, including boundary minima. Fubini over the fifteen range variables now bounds the seventeen-parameter preimage volume of *every* low matrix Borel set by a constant times its ordinary sixteen-dimensional volume. The argument needs no positive lower bound on the missing first derivative. For this upper estimate the upper Haar calculation may use a fixed small parameter domain, provided the slightly enlarged raw balls remain within the same chart margins.
+
+### The two normalized gauge laws
+
+On the orbit tube of maximum chord $\epsilon/N$ around these **constant singular centers**, use the ordered paired values $z_1=2N\sigma_1(D)$ and $z_2=2N\sigma_5(D)$. For $V=N^4$, $\beta=4\log N/K_0$ and fixed sufficiently small $\epsilon>0$, the true top and vacuum laws satisfy
+$$
+ \left|\log\mathbb P_*(\mathcal T_\epsilon,z_1<s_1,z_2<s_2)
+       +9V\log N-\tfrac92V\log(1+\beta)-d_1\log s_1-d_2\log s_2
+ \right|\le C_\epsilon V,\qquad 0<s_1\le s_2<s_0(\epsilon),
+$$
+with $(d_1,d_2)=(4,12)$ for the physical top and $(6,14)$ for the original vacuum. The [two-quartet Schur estimate and orbit count](double_quartet_orbit_probability.md) give the same hard product, eight soft slots and $N^{-9V}$ Haar factor at this center. In their upper-bound proof replace the regular coordinate change by the bounded seventeen-parameter pushforward just proved. The quaternionic singular-value Jacobian and unrestricted partition pressures are identical. For a lower bound take a regular zero of the [temporal unfolding](double_quartet_thermal_construction.md) sufficiently close to the axial connection that its edge chords are at most $\epsilon/(4N)$ from this central family at all sufficiently large cutoffs. This uses continuous dependence of transport on the potentials, convergence of the axial strengths and the $O(1/N)$ parameter correction in the true-link transfer. Its smaller gauge-orbit tube of radius at most $\epsilon/(4N)$ is then contained in the stated tube. The regular-tube lower bound applies with constants fixed after $\epsilon$ is chosen. The same upper pushforward and lower inclusion give the sharp two-prefix inverse-moment tests of that proof. In particular no extra logarithm in $s_1,s_2$ is required at the rank-fifteen center.
+
+Signed by OpenAI Codex, coordinating investigator.

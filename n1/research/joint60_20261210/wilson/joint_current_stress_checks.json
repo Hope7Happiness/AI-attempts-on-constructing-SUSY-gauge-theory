@@ -1,0 +1,130 @@
+{
+  "assertions": 239,
+  "assertions_by_group": {
+    "all_order_recursion": 24,
+    "coefficientwise_Fubini": 2,
+    "contact_costs": 4,
+    "full_spinor": 65,
+    "graded_contacts": 22,
+    "nested_source_orders": 15,
+    "nonlinear_joint_sources": 5,
+    "ordinary_even_marks": 5,
+    "physical_factors": 10,
+    "scalar_word_majorants": 56,
+    "seed_budgets": 12,
+    "source_blobs": 10,
+    "source_restrictions": 4,
+    "summable_radii": 3,
+    "zero_vacuum_saturation": 2
+  },
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_dec10",
+  "contact_allocation": {
+    "checked_contact_orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "core_budget_over_epsilon_P": "1/54",
+    "generator_budget_over_epsilon_P": "1/54",
+    "raw_contact_formula": "13000 * 480**n * factorial(n+1) * h_fine**(n+2)",
+    "total_budget_over_epsilon_P": "1/27"
+  },
+  "date": "2026-12-10",
+  "full_finite_exterior_fixture": {
+    "connected_four_current": "1/25",
+    "connected_joint_coefficients": 767,
+    "connected_third_stress": "36/125",
+    "fine_fermion_coordinates": 4,
+    "full_joint_coefficients": 168,
+    "normalized_top_original_source": "3/5",
+    "odd_current_marks": 4,
+    "ordinary_even_mark_max_degrees": [
+      3,
+      2
+    ],
+    "original_source_coordinates": 4,
+    "singular_sector_top_source": "1",
+    "singular_sector_vacuum": "0",
+    "unnormalized_scalar": "5"
+  },
+  "human_operator": "Li Botao",
+  "input_main": "bd345f8212dc5bd2f684d497edde3888f98a10cb",
+  "result": "PASS",
+  "schema_version": 1,
+  "scope": "Exact finite algebra and source provenance only. The conditional compact-block domain, uniform support norm and all-order analytic bounds are proved in the companion note, not by this receipt. No physical Haar integral, continuum limit, critical tuning or score is certified.",
+  "source_audit": [
+    {
+      "actual": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "expected": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+    },
+    {
+      "actual": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "expected": "c0622959cf28b586e86b71bf18abdea4ca146998",
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md"
+    },
+    {
+      "actual": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "expected": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951",
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md"
+    },
+    {
+      "actual": "08960e226b35d863f765518642d6941dde22fb3e",
+      "expected": "08960e226b35d863f765518642d6941dde22fb3e",
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md"
+    },
+    {
+      "actual": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "expected": "7bfcc41dafaef87ff8444ee7ad0217f064cb03de",
+      "path": "n1/research/stage40_connected_20261124/extraction/stabilizing_compensator_input.md"
+    },
+    {
+      "actual": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "expected": "6fc4b75abe882cb535afa5c18d02b2cbfb5c740a",
+      "path": "n1/research/stage40_connected_20261124/extraction/all_depth_guarded_majorana_sources.md"
+    },
+    {
+      "actual": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "expected": "0e7fc3774222a5a8788a9968fc5ae6239abe91a5",
+      "path": "n1/research/stage40_connected_20261124/extraction/global_stabilized_majorana_reference.md"
+    },
+    {
+      "actual": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "expected": "1444825970278d6fcaf873fadd5eec94973cf27c",
+      "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md"
+    },
+    {
+      "actual": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "expected": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md"
+    },
+    {
+      "actual": "5eabe7c683623fd08993813101db19bdd6d21064",
+      "expected": "5eabe7c683623fd08993813101db19bdd6d21064",
+      "path": "n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md"
+    }
+  ],
+  "timezone": "Asia/Shanghai",
+  "word_budgets": {
+    "adjoint_entry": 2,
+    "clover_component": 16,
+    "current_output": 288,
+    "displacement_field": 6,
+    "displacement_link": 24,
+    "odd_field": 96,
+    "scaled_odd_link": 21,
+    "stress_Haar": 18,
+    "stress_fermion": 6480,
+    "stress_gauge": 6144,
+    "uniform_seed": 13000
+  }
+}

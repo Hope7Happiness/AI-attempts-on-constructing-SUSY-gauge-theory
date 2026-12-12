@@ -1,0 +1,22 @@
+{"k": [1.9933479276406731, -0.10659558674992889, 0.27244778164501543, -2.6180160196263063], "delta": 0.8029900937340416, "max |delta(gk)-delta(k)| over 384 g": 2.886579864025407e-15}
+{"k": [2.200966938843257, 0.24006010338235675, -1.0337331162624486, 3.059772018132983], "delta": 0.7743056676642605, "max |delta(gk)-delta(k)| over 384 g": 2.3314683517128287e-15}
+{"k": [-1.696611793137642, 2.984571080227727, 2.5880245186974697, 1.7491431976464842], "delta": 0.6700503603779101, "max |delta(gk)-delta(k)| over 384 g": 2.3314683517128287e-15}
+{"delta at sup point": 0.885282557881601}
+       24.73 real        26.25 user         0.39 sys
+           138166272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               13625  page reclaims
+                 573  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 735  voluntary context switches
+               14340  involuntary context switches
+        150961620477  instructions retired
+         78710260724  cycles elapsed
+           112657008  peak memory footprint

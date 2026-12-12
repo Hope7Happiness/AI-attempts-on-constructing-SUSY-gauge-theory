@@ -1,0 +1,87 @@
+{
+  "author": "OpenAI GPT-6 Astra Pro /root/scope_audit_dec09",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "source_repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_directory": "n1/research/overlap_adjoint_20261205",
+  "donor_repository": "yang-mills-group/OpenAI-chiral-20261115",
+  "donor_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "donor_path": "YM/CF/Lattice/Overlap.lean",
+  "sources": [
+    {
+      "path": "gauge_weight.md",
+      "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "bytes": 10494,
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "repository_path": "n1/research/overlap_adjoint_20261205/gauge_weight.md"
+    },
+    {
+      "path": "measure_and_chiral.md",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "bytes": 21321,
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "repository_path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+    },
+    {
+      "path": "free_anchor.md",
+      "git_blob": "a6630ce6ec7a0ac0f3a639699374b2165152c787",
+      "bytes": 6316,
+      "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "repository_path": "n1/research/overlap_adjoint_20261205/free_anchor.md"
+    },
+    {
+      "path": "quantitative_normalization.md",
+      "git_blob": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+      "bytes": 9769,
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "ref": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "repository_path": "n1/research/overlap_adjoint_20261205/quantitative_normalization.md"
+    },
+    {
+      "path": "donor_Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "bytes": 3574,
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "ref": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository_path": "YM/CF/Lattice/Overlap.lean"
+    }
+  ],
+  "scope": "Original finite massless vacuum lower bound; no pressure continuity or new criterion grade.",
+  "outputs": [
+    {
+      "path": "overlap_extensive_vacuum_lower_dec09b.md",
+      "git_blob": "be61c2209d9b44f0edd5b573ca58d7b02662d1e0",
+      "sha256": "ebf31bc5403339fcc9d88fc09a2c4f2c771a57d50a1e59a639b8fad4f2b381ed",
+      "bytes": 13123
+    },
+    {
+      "path": "check_overlap_extensive_vacuum_dec09b.py",
+      "git_blob": "18ae3f644d7c1aa3d0990f7bb90c61b2bd6b806f",
+      "sha256": "a398d5dfc45732ab85877d52f9b3f39f955dcaf7dabdf8a3b5c9faf3177c7776",
+      "bytes": 11771
+    },
+    {
+      "path": "overlap_extensive_vacuum_checks_dec09b.json",
+      "git_blob": "db56e7e5e72e89fcaaf04a3be4a34915ef566106",
+      "sha256": "6dd30e009d8989904a5e2398c5567b8468f86acdbbe1e36690c1efe68b676caf",
+      "bytes": 27819
+    }
+  ],
+  "replay": "python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_extensive_vacuum_dec09b.py --source-root /ABSOLUTE/PATH/TO/IMMUTABLE_SOURCE_CACHE --output /ABSOLUTE/PATH/TO/overlap_extensive_vacuum_checks_dec09b.json",
+  "publication_base": "0ad8d368ecaf69697e6b898e12d7faa3a0198e57",
+  "repository_directory": "n1/research/overlap_adjoint_20261205",
+  "source_cache_reproduction": "Fetch each sources entry at its immutable repository/ref/repository_path, preserve the exact UTF-8 bytes, and save it under its path basename in a chosen cache directory. Every original Git blob, SHA-256 and length is checked. The source-root argument is required; no machine-specific cache path is assumed.",
+  "relocation_changes": {
+    "proof": "Exact original bytes retained; only repository filename changed.",
+    "checker": "Only required explicit --source-root and the renamed adjacent source-manifest locator changed. Every mathematical check is unchanged.",
+    "receipt": "Exact original bytes retained; only repository filename changed.",
+    "scientific_or_scoring_changes": "None. Original finite extensive vacuum bound only; overlap C18 remains partial without additional credit."
+  }
+}

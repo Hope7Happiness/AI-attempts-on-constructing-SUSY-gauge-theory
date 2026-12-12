@@ -1,0 +1,24 @@
+/Users/libotao/MinerU/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/libotao/MinerU/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/libotao/MinerU/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2325: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+        3.37 real         2.47 user         0.28 sys
+           167804928  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               17269  page reclaims
+                1051  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 724  voluntary context switches
+                6181  involuntary context switches
+         11461057625  instructions retired
+          8898914710  cycles elapsed
+           150782600  peak memory footprint

@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "exact_assertions": 46,
+  "checks": [
+    "reciprocal_induction_order_0",
+    "nonzero_weight_product_order_0",
+    "zero_weight_reciprocal_order_0",
+    "zero_weight_product_order_0",
+    "common_weight_constant_order_0",
+    "reciprocal_induction_order_1",
+    "nonzero_weight_product_order_1",
+    "zero_weight_reciprocal_order_1",
+    "zero_weight_product_order_1",
+    "common_weight_constant_order_1",
+    "reciprocal_induction_order_2",
+    "nonzero_weight_product_order_2",
+    "zero_weight_reciprocal_order_2",
+    "zero_weight_product_order_2",
+    "common_weight_constant_order_2",
+    "reciprocal_induction_order_3",
+    "nonzero_weight_product_order_3",
+    "zero_weight_reciprocal_order_3",
+    "zero_weight_product_order_3",
+    "common_weight_constant_order_3",
+    "reciprocal_induction_order_4",
+    "nonzero_weight_product_order_4",
+    "zero_weight_reciprocal_order_4",
+    "zero_weight_product_order_4",
+    "common_weight_constant_order_4",
+    "reciprocal_induction_order_5",
+    "nonzero_weight_product_order_5",
+    "zero_weight_reciprocal_order_5",
+    "zero_weight_product_order_5",
+    "common_weight_constant_order_5",
+    "nonzero_alias_decay_factor",
+    "summable_alias_majorant_telescopes",
+    "four_coordinate_majorant",
+    "full_remainder_regularization",
+    "full_overlap_scalar_identity",
+    "origin_denominator",
+    "parseval_derivative_count",
+    "parseval_polynomial_identity",
+    "four_dimensional_lattice_shell",
+    "shell_upper_bound_positive_polynomial",
+    "lattice_sum_upper_bound",
+    "weight_comparison_square",
+    "fourier_constant",
+    "immutable_source_blocked_art_safe.md",
+    "immutable_source_blocked_art_uniform_safe.md",
+    "immutable_source_along_levels_uniform.md"
+  ],
+  "source_commit": "0ae32e7b874cee486488de96dfae989af05de275",
+  "source_files": {
+    "blocked_art_safe.md": {
+      "git_blob": "f32c6afd4918e3c49d92a965203223659535f0d1",
+      "sha256": "6cd0d5680a3e05e56a285c209727c7db81ab226b4e50a55ff3e11bf8a9f7ca34",
+      "bytes": 6873
+    },
+    "blocked_art_uniform_safe.md": {
+      "git_blob": "f674458857ff5be0d20a7c76f625d06a6b1251f0",
+      "sha256": "d4f3e1ad526a061c6c9a56fb63b20c104c2e36b74fa2c691c050c73238df8d0b",
+      "bytes": 20855
+    },
+    "along_levels_uniform.md": {
+      "git_blob": "3d893c5f06cc0274f81a954093c9cb7c2a6fd40c",
+      "sha256": "dc56f12d67eba25fa9511f2ec47328bff83f54455f847f8ec8e36caa245d7b67",
+      "bytes": 30127
+    }
+  },
+  "proof": {
+    "filename": "all_level_free_second_moments_exact.md",
+    "git_blob": "8a68fa94734bbe1a5acb31527b472bba634982c0",
+    "sha256": "d24fce3bc9aac12e586f1dee9649daed2f2ce5794ddfa5d627f3064319ef2407"
+  },
+  "scope": "Exact finite algebraic identities and rational inequalities only. The accompanying analytic proof supplies uniform derivative bounds, the untruncated alias limit, and the Fourier moment theorem."
+}

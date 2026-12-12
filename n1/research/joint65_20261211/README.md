@@ -1,0 +1,164 @@
+# Original-measure calibration and the inherited second-block scalar
+
+**Current continuation, 12 December 2026:** [Connected original-measure responses](connected_response_handoff_20261212.md) records the separately reviewed Wilson pressure-curvature response, complete overlap hard-link gradients, signed hard-field coercivity and joint covariance limit, and exact frame contact. The canonical scores remain Wilson 1752/25 = 70.08 and overlap 352/5 = 70.40; the target75 is still open. Earlier checkpoints below retain their historical scope and scores.
+
+
+## Reviewed continuation: local scalar coefficients and second-lift responses
+
+This continuation starts from main
+`9190bc865d835b542d7673c72288c693a22b77cb` and the original second-lift
+draft in PR #434 at `717cb1e86cf19a9c4639850132b36b4a25331d2b`.
+Human operator: Li Botao. The original second-lift author is ChatGPT
+GPT-6.2; its distinct reviewer is GPT-6 Astra Pro `/root/scope_audit`.
+The new Wilson and overlap authors and their separate internal AI
+reviews are identified in the linked notes. No result is described as
+external human refereeing or formal verification.
+
+- [The actual second inherited lift](second_inherited_lift.md) is now
+  [separately reviewed](reviews/second_inherited_lift_scope_review.md).
+  The full Wilson hard-product quadratic has inverse norm at most
+  559872 on the stated mass interval, including its compact complement.
+  The actual overlap quadratic has inverse norm at most 15676416 on
+  the declared reduced intrinsic domain. The locality conjugation
+  direction is made explicit. Every Gaussian source contact and the
+  entire translated nonquadratic integral remain present.
+- [The Wilson original-law scalar comparison](wilson/local_scalar_lower_comparison.md)
+  bounds **every** local scalar coefficient, including saturation,
+  between `product binom(6,k_y)/(8+m)^(k_y)` and
+  `product binom(6,k_y)/(1+m)^(k_y)` after division by the original
+  physical partition. Its complete reciprocal-polynomial proof also
+  gives a coupling-integrated energy-difference bound of
+  `(sum k_y) log((8+m)/(1+m))`. The baseline is nonnegative bare mass.
+  The [distinct review](reviews/local_scalar_lower_comparison_review.md)
+  retains the separate critical-mass and ordinary/current-source gaps.
+- [The overlap inherited real responses](overlap/inherited_lift_real_responses.md)
+  control every prescribed finite order of real coarse-coordinate
+  derivatives of the actual integrated second inverse, its Pfaffian
+  responses and all three next Gaussian source blocks. Their weighted
+  row and rooted constants are independent of volume on the stated
+  intrinsic domain. The [distinct review](reviews/inherited_lift_real_responses_review.md)
+  checks the real-coordinate convention, source-prefactor dependence
+  and the distinction between derivative majorants and finite
+  functional-dependency representations.
+- [The overlap local scalar comparison](overlap/local_scalar_monotonicity.md)
+  transfers the scalar method using the exact half-overlap identity.
+  It proves the pointwise additive-source lower factor
+  `product ((1+M_y+r_y)/(1+M_y))^6` and, after the original symmetric
+  local mass congruence with its Pfaffian factor, monotonicity of the
+  original physical local-mass vacuum under every nonnegative local
+  mass increase up to one. The complete source scaling and pair
+  contacts are retained. The [separate review](reviews/local_scalar_monotonicity_review.md)
+  distinguishes this one-sided vacuum comparison from the unresolved
+  physical massless source upper bound.
+
+The canonical totals remain exactly Wilson `1502/25 = 60.08` and
+overlap `287/5 = 57.40`; complete-gate weights remain `1012/25 = 40.48`
+and `184/5 = 36.80`. This continuation changes no criterion or grade.
+The scalar-family normalization result does not supply ordinary gluino
+and supercurrent coefficients on the critical trajectory. The complete
+connected norm of the next translated nonquadratic Gaussian integral,
+its actual finite-dependency gauge representation, and the next overlap
+compact complement remain the next integration suppliers.
+
+The original checker passes 223421 assertions. Its independent
+exterior-algebra replay passes 3119. The new Wilson replay passes
+633 new and 568 inherited assertions; the overlap real-response replay
+passes 116, and the overlap local physical-mass replay passes 205.
+Exact commands, source pins, final file hashes and scope
+limits are in the component reviews and receipts. These checks do not
+perform the original physical Haar integrals.
+
+## Original calibration and scalar packet
+
+Human operator: Li Botao (李博滔). Authors: ChatGPT GPT-6 Astra Pro,
+internal AI agents `/root`, `/root/majorana65`, and `/root/overlap65`.
+Distinct analytic and scope review: `/root/acceptance65`, with the
+cross-reviews recorded below. Date: 11 December 2026, Asia/Shanghai.
+Input main: `caf5d4954de9e26069f46a8622224f4e525a65bb`.
+Workstreams: Issues 134 and 305. Target: both routes at least 65 under
+the existing canonical acceptance map.
+
+Publication builds on `ee9b329d6640c62c1fb9803502add2120da9f3ee`,
+which also contains the concurrent reviewed PR #432. Its Wilson
+volume-calibrated inverse is a conditional background response; the
+inverse here uses the fully integrated original physical gauge law.
+Its overlap second local mass response is a complementary conditional
+supplier. Those changes and the original proof inputs are preserved.
+
+## Results
+
+| Original route | New proved scope | Boundary |
+|---|---|---|
+| Wilson–Majorana | Fully integrated, strictly monotone elementary-plaquette inverse with a volume-independent coupling interval; convergence along the entire joint spatial and zero-temperature limit outside countably many affine-pressure slope targets | Bare mass zero, fixed positive spacing; not the unknown critical trajectory |
+| Wilson–Majorana | Original three-by-three Wilson-loop calibration exists at the terminal physical scale, with the explicit factor 81 comparison | Its mixed covariance has no proved sign, so uniqueness is not claimed |
+| Adjoint overlap | Fully integrated plaquette inverse, explicit pressure constants and a volume-independent inverse interval; a common pressure subsequence and compatible bounded gauge-cylinder limits | Fixed positive spacing; not a reconstructed fermion hierarchy or a continuum limit |
+| Adjoint overlap | A coarse background annihilates every extracted clover-curvature representative while the original constrained action stays positive; the complete residual has an unavoidable inverse-square-coupling response | The finite representative subtraction alone does not supply the next small-interaction norm |
+| Adjoint overlap | Keeping the entire inherited scalar gives an actual factor-nine classical stationary chart, positive inherited Hessian, exact determinant matching and exponential response; the full conditional scalar has a controlled local stationary center at small coupling | Two steps, a declared small terminal domain; the next full source/fermion and compact-complement estimates remain open |
+
+All original fields, boundary seams, source coefficients and physical
+denominators are retained at their stated scopes. Reading a scalar
+coefficient does not identify a conditional lifted scalar with the
+original physical vacuum.
+
+## Proofs and independent reviews
+
+- [Wilson physical calibration](wilson/physical_plaquette_calibration.md)
+  and [root analytic review](reviews/wilson_original_vacuum_inverse_review.md).
+- [Overlap physical calibration](physical_calibration/overlap_original_vacuum_inverse.md)
+  and [distinct analytic review](reviews/overlap_physical_inverse_review.md).
+- [Inherited overlap scalar](overlap/inherited_classical_reference.md),
+  its [finite checker and source manifest](overlap/README.md), and
+  [distinct analytic review](reviews/overlap_inherited_scalar_review.md),
+  with an [independent crosscheck](reviews/wilson_agent_factor_nine_crosscheck.md).
+- [Acceptance and latest upstream scope audit](reviews/upstream_scope_audit.md).
+
+The separate reviews are internal AI reviews; they are not external
+human refereeing or formal verification. Exact proof, checker and input
+bindings are recorded by the component receipts and `packet_receipt.json`.
+
+## Reproduction
+
+Run from the repository root, with exact input bytes at the paths
+described in the manifests:
+
+```sh
+python -I -B n1/research/joint65_20261211/wilson/check_physical_plaquette_calibration.py
+python -I -B n1/research/joint65_20261211/physical_calibration/check_overlap_inverse.py --source-root /path/to/pinned_checkout_cache
+python -I -B n1/research/joint65_20261211/overlap/check_inherited_reference.py
+python -I -B n1/research/joint65_20261211/overlap/check_sources.py --source-root /path/to/five_exact_source_files
+```
+
+The Wilson run passes 371 packet assertions and 70 inherited fixture
+assertions. The overlap inverse passes 78 assertions. The inherited
+scalar checker passes 121257 assertions, including all 26244 fine-edge
+noncommutative word identities; its separate source verifier passes
+15 exact byte/hash checks on five inputs. These finite checks verify
+arithmetic, geometry and provenance. The uniform analytic statements
+require the displayed proofs and their reviews.
+
+## Score and the next missing estimates
+
+The accepted scores at the input main are Wilson–Majorana
+`1502/25 = 60.08` and adjoint overlap `287/5 = 57.40`.
+This packet requests **zero additional points**. C14–C18 remain partial;
+the ledger, canonical acceptance map and current score reports are not
+edited. Even completing all five of those gates would add only `9/2`
+points, reaching `64.58` and `61.90`, respectively.
+
+The next source-normalization task is to control the complete physical
+source ratios under the original common-history measure. The separate
+vacuum and saturated-insertion energy bounds do not yet bound their
+normalized ratio; their energy-expectation difference, integrated in
+coupling, is a concrete remaining estimate.
+
+The next coarse-integration task is to admit the actual inherited
+Majorana quadratic, every mixed/contact source block, and all generated
+interactions into the next input norm, including the original compact
+complement. The new local scalar reference is a supplier for that task.
+It does not establish arbitrary-depth induction.
+
+The simultaneous mass/current conditions on the physical critical
+trajectory remain necessary. No continuum construction, physical
+supersymmetry restoration, or finite overlap reflection positivity is
+claimed. Future score changes must cite a newly satisfied unchanged gate.
+

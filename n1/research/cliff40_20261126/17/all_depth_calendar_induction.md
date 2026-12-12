@@ -204,6 +204,8 @@ We say the coupled RG family satisfies **`Hypothesis H_step`** if:
    \le \frac{2}{\gamma_{s+1}}\,3^{-(s+1)}\,\|f_{\mathrm{phys}}\|_{\mathcal{H}_0}^2.
    \]
 
+The reported analyticity reserves are chosen monotonically: $h_s\le h_{s+1}\le h_{\mathrm{UV}}$ and $\widehat r_{\mathrm{src},s}\le\widehat r_{\mathrm{src},s+1}\le\widehat r_{\mathrm{src},\mathrm{UV}}$. If the available domains are larger, report the lower certified radii $h_s=h_{s+1}-\ell^{\mathrm{jet}}_{s+1}$ and $\widehat r_{\mathrm{src},s}=\widehat r_{\mathrm{src},s+1}/(1+\delta^{\mathrm{src}}_{s+1})$ instead. The entrance bounds below ensure these radii are positive. Restricting an analyticity radius preserves the complete source polynomial and supplies the upper bounds required in (B6) and (B8); no field or source sector is removed.
+
 ### 2.2 Elementary telescoping majorant lemma
 
 **Lemma 2.1 (Closed-form convergent majorants independent of UV depth $N_{\mathrm{RG}}$).** Let $s_1 := s_{\mathrm{SYM}}\log 3 = \frac{3\log 3}{\pi^2} > 0$, $\beta_{\mathrm{ref}} > 0$, and $B_0 := \beta_{\mathrm{ref}} / s_1 > 0$, so $\hat{b}_s = s_1(B_0 + s)$.
@@ -229,7 +231,7 @@ We say the coupled RG family satisfies **`Hypothesis H_step`** if:
 3. *(Irrelevant geometric series and pure-fast source contact sum):* Since $3 > \frac{25}{9}$, $3^{-1/2} < \frac{3}{5}$, so for all $N_{\mathrm{RG}} \ge 0$,
    \[
    \sum_{s=0}^{N_{\mathrm{RG}}} 3^{-s/2}
-   < \sum_{s=0}^{N_{\mathrm{RG}}} \Bigl(\frac{3}{5}\Bigr)^s
+   \le \sum_{s=0}^{N_{\mathrm{RG}}} \Bigl(\frac{3}{5}\Bigr)^s
    = \frac{5}{2}\Bigl(1 - \bigl(\tfrac{3}{5}\bigr)^{N_{\mathrm{RG}}+1}\Bigr)
    < \frac{5}{2},
    \qquad
@@ -417,7 +419,7 @@ Let $\mathcal{W}_{\mathrm{loc}}$ be a countable dense $\mathbb{Q}(\mathrm{i})$-g
 
 ## 4. Theorem 3: Calendar-slope compatibility audit and scoped obstruction for unshifted $\beta_N = 4\log N$
 
-Issue `#151` mandates: *"Report any calendar incompatibility as an obstruction."* Several auxiliary finite-cutoff collar and local-rate discussions (cf. the general logarithmic coupling-band analysis in `[Joint1L]` Section 4) inspect the concrete bare coupling sequence $\beta_N = 4\log N$ on an $N^4$ lattice. We prove rigorously that prescribing **unshifted literal $\beta_N = 4\log N$ at fixed physical box size $R = N a_N$** is **incompatible** with a finite-reference interacting continuum limit for four-dimensional $\mathrm{SU}(2)$ $\mathcal{N}=1$ SYM.
+Issue `#151` mandates: *"Report any calendar incompatibility as an obstruction."* Several auxiliary finite-cutoff collar and local-rate discussions (cf. the general logarithmic coupling-band analysis in `[Joint1L]` Section 4) inspect the concrete bare coupling sequence $\beta_N = 4\log N$ on an $N^4$ lattice. For trajectories satisfying the accumulated-drift hypothesis (25), we prove that prescribing **unshifted literal $\beta_N = 4\log N$ at fixed physical box size $R = N a_N$** is incompatible with a fixed finite reference inverse coupling. The estimate concerns that trajectory parameter; it does not prove Gaussianity or triviality of a complete continuum hierarchy.
 
 ### 4.1 Certified rational bounds on $\pi^2$ and the $\mathrm{SU}(2)$ $\mathcal{N}=1$ SYM one-loop slope
 
@@ -438,62 +440,74 @@ Consequently, the slope excess of the coefficient $4$ over $s_{\mathrm{SYM}} = \
 
 *Proof.* Recall the elementary integral identity on $[0, 1]$ (`\int_0^1 \frac{x^4(1-x)^4}{1 + x^2}\,\mathrm{d}x = \frac{22}{7} - \pi > 0`), while $\int_0^1 \frac{x^4(1-x)^4}{1+x^2}\,\mathrm{d}x < \frac{1}{1}\int_0^1 x^4(1-x)^4\,\mathrm{d}x = \frac{1}{630}$ gives $\pi > \frac{22}{7} - \frac{1}{630} = \frac{1979}{630} > \frac{223}{71}$ (since $1979 \times 71 = 140509 > 140490 = 223 \times 630$)! Squaring $\frac{223}{71} < \pi < \frac{22}{7}$ gives $\frac{49729}{5041} < \pi^2 < \frac{484}{49}$. Cross-multiplying $15123 \times 1000 = 15123000 < 15167345 = 305 \times 49729$ proves $\frac{3}{\pi^2} < \frac{15123}{49729} < \frac{305}{1000} < \frac{31}{100}$, yielding (24). $\square$
 
-### 4.2 Statement and proof of the calendar-slope obstruction
+### 4.2 Exact calendar-slope obstruction and necessary scale matching
 
-**Theorem 3 (Scoped calendar-slope obstruction for unshifted bare $\beta_N = 4\log N$ at fixed physical period).** Consider a family of $N_k^4$ lattices with $N_k = R_0 \cdot 3^{k}$ ($R_0 \in 4\mathbb{N}_{>0}$ fixed, UV depth $k \to \infty$) at **fixed physical torus period** $p = R_0 a_{\mathrm{phys}} > 0$ (`a_k = 3^{-k} a_{\mathrm{phys}} = p / N_k`), and suppose an RG trajectory $(b_{k, s})_{0 \le s \le k}$ satisfies the $\mathrm{SU}(2)$ $\mathcal{N}=1$ SYM step inequality
+**Theorem 3 (Conditional calendar-slope obstruction).** Consider the fixed-period family $N_k=R_0 3^k$, with $R_0\in4\mathbb N_{>0}$ and $p=R_0a_{\mathrm{phys}}$. Suppose the same trajectory satisfies
 \[
-\bigl|b_{k, s+1} - b_{k, s} - s_{\mathrm{SYM}}\log 3\bigr| \le \delta_s
-\qquad (0 \le s < k)
+\left|b_{k,s+1}-b_{k,s}-s_{\mathrm{SYM}}\log3\right|\le\delta_s,
+\qquad
+\sum_{s=0}^{k-1}\delta_s\le\eta k\log3+C_{\mathrm{rem}},
+\qquad 0\le\eta\le\frac12,
 \tag{25}
 \]
-with sub-leading cumulative drift $\sum_{s=0}^{k-1} \delta_s \le \eta\,k\log 3 + C_{\mathrm{rem}}$ for some $0 \le \eta \le \frac{1}{2}$ and $C_{\mathrm{rem}} \ge 0$ (which holds with $\eta = 0$ on every asymptotically free $\mathrm{SU}(2)$ $\mathcal{N}=1$ SYM trajectory by `Sequence.Slope` / Theorem 1, including two-loop $\log k$ drift since $\log k = o(k\log 3)$).
+where $C_{\mathrm{rem}}$ is independent of $k$. A positive fixed $\eta$ can absorb logarithmic two-loop drift. The choice $\eta=0$ requires a bounded total drift; logarithmic growth alone does not give that bound.
 
-1. **IR coupling divergence under literal $\beta_{N_k} = 4\log N_k$ (`\beta = 4/g^2` convention):** If the UV bare coupling is prescribed as $b_{k, k} = 4\log N_k = 4\log R_0 + 4 k\log 3$, then the renormalized inverse coupling $b_{k, 0}$ at the physical reference scale $a_0 = a_{\mathrm{phys}}$ obeys for all $k \ge 1$:
-   \[
-   b_{k, 0}
-   \ge \Bigl(4 - \frac{3}{\pi^2} - \eta\Bigr)\,k\log 3 + 4\log R_0 - C_{\mathrm{rem}}
-   > \frac{319}{100}\,k\log 3 + 4\log R_0 - C_{\mathrm{rem}}
-   \xrightarrow[k \to \infty]{} +\infty
-   \tag{26}
-   \]
-   (and for $\eta = 0$, $b_{k, 0} > \frac{369}{100}\,k\log 3 + 4\log R_0 - C_{\mathrm{rem}} \to +\infty$). Thus **no** finite reference coupling $\beta_{\mathrm{ref}} \in (0, \infty)$ can be reached at fixed physical period $p$: the renormalized physical gauge coupling $g_{\mathrm{R}}^2(a_{\mathrm{phys}}) = 4 / b_{k, 0} \to 0$ collapses to the trivial free limit, and under two-loop perturbative matching (`[Joint1L]` Eq. (162) with $K = 1$), the dynamically generated scale $\Lambda_{N_k}$ collapses in physical box units as
-   \[
-   p\,\Lambda_{N_k} \asymp N_k^{1 - \frac{4\pi^2}{3}}\,(\log N_k)^{1/3}
-   < N_k^{-12}\,(\log N_k)^{1/3}
-   \xrightarrow[k \to \infty]{} 0
-   \qquad
-   \Bigl(\text{since } \frac{4\pi^2}{3} - 1 > \frac{4 \cdot 49729}{3 \cdot 5041} - 1 = \frac{183793}{15123} > 12\Bigr).
-   \tag{27}
-   \]
-   (In unit-plaquette normalization $t_{N_k} = \frac{1}{g_0^2} = 4\log N_k \iff \beta_{N_k} = 16\log N_k$, the divergence is even stronger: $b_{k, 0} > \frac{1519}{100}\,k\log 3 - C_{\mathrm{rem}} \to +\infty$ and $p\Lambda_{N_k} < N_k^{-51}(\log N_k)^{1/3} \to 0$.)
-
-2. **Exact geometric obstruction and matched backward-shooting resolution:** Conversely, a bare sequence with $b_{\mathrm{UV}}(N_k) = 4\log N_k$ can match a fixed finite reference coupling $b_{k, 0} = \beta_{\mathrm{ref}}$ at scale $a_{\mathrm{phys}}$ **if and only if** the number of RG steps $s(k)$ from $a_{\mathrm{UV}}$ to $a_{\mathrm{phys}}$ satisfies $s(k)\log 3 = \frac{4\pi^2}{3}\log N_k\,(1 + o(1))$, so $a_{\mathrm{UV}} = 3^{-s(k)} a_{\mathrm{phys}} \asymp a_{\mathrm{phys}} N_k^{-4\pi^2/3}$. Multiplying by $N_k$ forces the physical torus period $p_k = N_k a_{\mathrm{UV}}$ to collapse super-polynomially to zero:
-   \[
-   \frac{p_k}{a_{\mathrm{phys}}}
-   = \frac{N_k\,a_{\mathrm{UV}}}{a_{\mathrm{phys}}}
-   = N_k \cdot 3^{-s(k)}
-   \asymp N_k^{1 - \frac{4\pi^2}{3}}
-   < N_k^{-12}
-   \xrightarrow[k \to \infty]{} 0
-   \tag{28}
-   \]
-   (equivalently, keeping $p_k \ge R_0 a_{\mathrm{phys}}$ non-shrinking at bare coupling $4\log M_k$ requires $N_k = p_k / a_{\mathrm{UV}} \gtrsim R_0 M_k^{4\pi^2/3} \gg M_k^{13}$, i.e., $R_k = p_k / a_{\mathrm{phys}}$ would have to grow as $N_k^{4\pi^2/3 - 1}$ if $M_k$ were replaced by $N_k / R_k$, rather than $b_{\mathrm{UV}} = 4\log N_k$ in the actual side $N_k$). Hence, on an $N_k^4$ lattice of fixed or non-shrinking physical period $p_m = N_k a_{\mathrm{UV}} = R_m a_{\mathrm{phys}}$, **the UV bare coupling MUST follow the matched backward-shot asymptotic law**
-   \[
-   b^*_{N_k} = \frac{3}{\pi^2}\log\frac{a_{\mathrm{phys}}}{a_{\mathrm{UV}}} + \frac{1}{\pi^2}\log\log\frac{a_{\mathrm{phys}}}{a_{\mathrm{UV}}} + O(1)
-   = \frac{3}{\pi^2}\log\Bigl(\frac{N_k}{R_m}\Bigr) + \frac{1}{\pi^2}\log\log\Bigl(\frac{N_k}{R_m}\Bigr) + O(1)
-   \tag{29}
-   \]
-   constructed in Theorem 1 (matching `MirrorW` / `FullRun` / `[Joint1L]` Eq. (138)), while any local collar or action-band lemma used along the trajectory must cover the band $b \in [\frac{1}{4}\log N_k,\, \frac{1}{2}\log N_k]$ containing $\frac{3}{\pi^2}\log N_k \approx 0.3040\log N_k$ rather than holding only at $\beta_N = 4\log N_k$.
-
-*Proof.*
-**(1)** Summing $b_{k, s} \ge b_{k, s+1} - s_{\mathrm{SYM}}\log 3 - \delta_s$ over $0 \le s < k$ gives
+1. **Fixed-period obstruction.** For $k\ge1$, if $b_{k,k}=4\log N_k$, exact telescoping gives
 \[
-b_{k, 0} \ge b_{k, k} - s_{\mathrm{SYM}}\,k\log 3 - \sum_{s=0}^{k-1} \delta_s
-\ge \bigl(4\log R_0 + 4 k\log 3\bigr) - s_{\mathrm{SYM}}\,k\log 3 - \eta\,k\log 3 - C_{\mathrm{rem}}
-= \Bigl(4 - \frac{3}{\pi^2} - \eta\Bigr) k\log 3 + 4\log R_0 - C_{\mathrm{rem}}.
+\begin{aligned}
+b_{k,0}
+&\ge4\log R_0+
+\left(4-\frac3{\pi^2}-\eta\right)k\log3-C_{\mathrm{rem}}\\
+&>4\log R_0+\frac{319}{100}k\log3-C_{\mathrm{rem}}.
+\end{aligned}
+\tag{26}
 \]
-By Lemma 4.1, $4 - \frac{3}{\pi^2} > \frac{3695}{1000}$, so for $\eta \le \frac{1}{2} = \frac{500}{1000}$, $4 - \frac{3}{\pi^2} - \eta > \frac{3195}{1000} > \frac{319}{100} > 0$, proving (26); (27) follows from `[Joint1L]` Eq. (162) with $K = 1$ and $\pi^2 > \frac{49729}{5041}$.
-**(2)** Setting $b_{k, 0} = \beta_{\mathrm{ref}}$ in $|b_{k, s(k)} - \beta_{\mathrm{ref}} - s_{\mathrm{SYM}} s(k)\log 3| \le o(s(k)\log 3)$ with $b_{k, s(k)} = 4\log N_k$ gives $s(k)\log 3 = \frac{4}{s_{\mathrm{SYM}}}\log N_k (1 + o(1)) = \frac{4\pi^2}{3}\log N_k (1 + o(1))$. Since $a_{\mathrm{UV}} = 3^{-s(k)} a_{\mathrm{phys}} = e^{-s(k)\log 3} a_{\mathrm{phys}}$, $p_k / a_{\mathrm{phys}} = N_k e^{-s(k)\log 3} = N_k^{1 - \frac{4\pi^2}{3} + o(1)} \to 0$ because $\frac{4\pi^2}{3} - 1 > 12 > 0$. Conversely, when $p_m = R_m a_{\mathrm{phys}}$ is fixed ($N_k = R_m 3^k$, $s(k) = k$), Theorem 1(1)--(2) gives $b^*_{N_k} = \bar{b}_k + O(1) = \beta_{\mathrm{ref}} + \frac{3}{\pi^2} k\log 3 + \frac{1}{\pi^2}\log(1 + k/B_0) + O(1)$, which is (29). $\square$
+Indeed, Lemma 4.1 gives $3/\pi^2<305/1000$, and
+$4-305/1000-1/2=3195/1000>319/100$.
+Thus $b_{k,0}\to+\infty$. Wherever $b_{k,0}>0$, the reference gauge coupling $4/b_{k,0}$ tends to zero. This excludes a fixed finite reference inverse coupling under (25). It does not prove convergence, Gaussianity or triviality of the complete graded physical hierarchy, and it supplies no nonperturbative formula for a generated physical scale.
+
+2. **Necessary bound when the number of steps changes.** Suppose an actual trajectory instead uses $s(k)$ steps, has $b_{k,0}=\beta_{\mathrm{ref}}$, $b_{k,s(k)}=4\log N_k$, and satisfies
+\[
+\sum_{s=0}^{s(k)-1}\delta_s
+\le\frac1{1000}s(k)\log3+C_{\mathrm{rem}}.
+\]
+Its exact upper telescoping inequality implies
+\[
+s(k)\log3\ge
+\frac{4\log N_k-\beta_{\mathrm{ref}}-C_{\mathrm{rem}}}
+     {s_{\mathrm{SYM}}+1/1000}.
+\tag{27}
+\]
+Using only $a_{\mathrm{UV}}=3^{-s(k)}a_{\mathrm{phys}}$ and $p_k=N_ka_{\mathrm{UV}}$ therefore gives
+\[
+\frac{p_k}{a_{\mathrm{phys}}}
+\le
+\exp\!\left(\frac{\beta_{\mathrm{ref}}+C_{\mathrm{rem}}}
+ {s_{\mathrm{SYM}}+1/1000}\right)
+N_k^{\,1-4/(s_{\mathrm{SYM}}+1/1000)}.
+\tag{28}
+\]
+The exponent is strictly less than $-12$, since
+\[
+s_{\mathrm{SYM}}+\frac1{1000}
+<\frac{306}{1000}=\frac{153}{500},
+\qquad
+\frac4{s_{\mathrm{SYM}}+1/1000}>
+\frac{2000}{153}>13.
+\]
+The prefactor in (28) is independent of $N_k$, so the physical period tends to zero. This is a necessary estimate for a trajectory already satisfying the stated drift bound. A leading slope condition alone neither fixes the finite reference coupling nor proves such a trajectory exists.
+
+3. **The matched calendar supplied by Theorem 1.** Under its full `H_step` and entrance hypotheses, with $N_k=R_m3^k$, Theorem 1 gives the exact bound
+\[
+\left|
+b^*_{N_k}-\beta_{\mathrm{ref}}-
+\frac3{\pi^2}k\log3-
+\frac3{\pi^4}\log3\sum_{j=0}^{k-1}\frac1{\hat b_j}
+\right|\le\frac3{16}.
+\tag{29}
+\]
+This is $|b^*_{N_k}-\bar b_k|\le3/16$ with the already defined deterministic center expanded exactly. Existence here uses Theorem 1's full contract and its contraction proof. It is not a converse deduced from leading-order slope agreement. The critical Ward-mass identification and complete physical admission remain the named open suppliers.
+
 
 ---
 

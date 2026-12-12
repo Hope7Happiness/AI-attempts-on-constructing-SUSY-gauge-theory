@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "status": "accepted_at_declared_bounded_scope",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/scope_audit",
+    "human_operator": "Li Botao",
+    "distinct_from_author": true,
+    "same_model_family": true,
+    "external_human_review": false,
+    "formal_verification": false
+  },
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "historical_lift_submission": {
+    "pull_request": 434,
+    "commit": "717cb1e86cf19a9c4639850132b36b4a25331d2b",
+    "proof_blob": "cde935b80c4a3f406d45f17143532f1c40fe3999",
+    "review_uses_repaired_local_lift": true
+  },
+  "files": [
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_lift_real_responses.md",
+      "bytes": 18728,
+      "sha256": "029ca2c2c6e6a3889fd4ae6d0faef7126de79fc31cdd82944287e92f6ab0ac19",
+      "git_blob": "299876799ca1a4a6a729fe8536b225a62013697c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_inherited_lift_real_responses.py",
+      "bytes": 8954,
+      "sha256": "7bc03e55bafeb0b9e2eada8d1d74b2b91e7e7e6576d83d72b5705722b480e66d",
+      "git_blob": "9a8acd6f70349e901a402d5255ac32e3f468fed9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_lift_real_responses_checks.json",
+      "bytes": 1570,
+      "sha256": "7ae6149b9d66907b06f3fdffd7705b2cea3b5fe4cf117b534c5b9a8633deb047",
+      "git_blob": "7461a3c3153ef3b7952645e35bfaf59b3e84a4e7"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/inherited_lift_real_responses_review.md",
+      "bytes": 8310,
+      "sha256": "e80633b9487a7d109ee6f575047e002f5dca5a35fd85be69627ae7bc9094c0dd",
+      "git_blob": "4889b51052a2c72df358ab0bd164cc743e57be56"
+    },
+    {
+      "path": "n1/research/joint65_20261211/second_inherited_lift.md",
+      "bytes": 26487,
+      "sha256": "4ed1717b18984e55f451274040ba15535f1cecbe18980d5f662a39a430915b4a",
+      "git_blob": "b199fbe45a9bffa833a9e6792d5f55a25a75681c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/second_inherited_lift_scope_review.md",
+      "bytes": 11174,
+      "sha256": "d9c9149387692ec9310c7ec743e50a5930acbd950a224baed34bdd497f1d9450",
+      "git_blob": "7b87e1c9a51b7bcac7e85b131def26f505069307"
+    }
+  ],
+  "imported_sources": [
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "bytes": 12341,
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "exact_blob_match": true
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "bytes": 8699,
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc",
+      "git_blob": "076f60f1139c421823687f582f4d9afa046122e6",
+      "exact_blob_match": true
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "commit": "1d383577891aae0fb515c86c5817da9657528b94",
+      "bytes": 14252,
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "exact_blob_match": true
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "bytes": 23375,
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "git_blob": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "exact_blob_match": true
+    },
+    {
+      "path": "n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "bytes": 27807,
+      "sha256": "7588385efade62849e237948b98e5de2667da11266619bff191afd3f34fcf8ab",
+      "git_blob": "53376ad07a14fd4da4136cc5ba07044273839811",
+      "exact_blob_match": true
+    }
+  ],
+  "executed_check": {
+    "command": "python3 -I -B n1/research/joint65_20261211/overlap/check_inherited_lift_real_responses.py",
+    "exit_status": 0,
+    "exact_assertions": 116,
+    "checks": {
+      "nonnormal_and_noncommuting_controls": 3,
+      "inverse_vs_adjugate_all_real_jets": 15,
+      "two_sided_inverse_jets": 30,
+      "mixed_second_derivative": 3,
+      "missing_term_negative_controls": 5,
+      "complete_charge_compatible_fixture": 5,
+      "pfaffian_log_vs_full_determinant_jets": 15,
+      "pfaffian_first_and_second_response": 2,
+      "exact_spatial_generating_functions": 33,
+      "inverse_and_root_constants": 5
+    }
+  },
+  "clarifications_verified": [
+    "Uniform source claims apply to fixed raw source families with supplied uniform jet budgets; physical coupling and spacing powers remain explicit.",
+    "The derivative theorem concerns real coordinate jets; ordered right-invariant derivatives require a separate finite pullback and radius choice.",
+    "The Pfaffian orientation retains inherited Majorana antiunitary reality, charge compatibility and accretivity.",
+    "The common positive mark radius uses uniform suprema of the declared input budgets.",
+    "Inverse shortest-path response majorants at a fixed background are not claimed to be finite functional dependencies."
+  ],
+  "accepted_scope": "Actual inherited second-lift inverse, lifted-Pfaffian and three complete Gaussian source blocks have the stated volume-independent rooted finite-order real-coordinate response bounds on the reduced intrinsic overlap domain, conditional on the pinned first-gas suppliers.",
+  "open_obligations": [
+    "Complete translated nonquadratic Gaussian integral and connected logarithm norm.",
+    "Full next-input membership including the next compact complement.",
+    "Physical vacuum-normalized source ratios and renormalized physical source powers.",
+    "Arbitrary-depth and continuum induction."
+  ],
+  "score_effect": {
+    "new_credit": "0",
+    "criteria_changed": [],
+    "wilson_graded": "1502/25",
+    "overlap_graded": "287/5",
+    "wilson_complete_gate_weights": "1012/25",
+    "overlap_complete_gate_weights": "184/5"
+  }
+}
