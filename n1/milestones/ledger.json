@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-12",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "273f9dd0e56da557f47bb04152d118b982e38027",
-  "assessed_main_tree": "b46d1a66b962a6b2398f13f8c397277af6214b79",
+  "assessed_main": "cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5",
+  "assessed_main_tree": "7cdde751944d747219fb5b9f78bb1e6ff3a6658a",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -61,7 +61,9 @@
     "64911eb18b25fcc04419b0b864dbc9ea8f7acb10",
     "273f9dd0e56da557f47bb04152d118b982e38027",
     "52fb2def1d17510e9f0b1fc0d65383e05e67b423",
-    "e0db2ff6877dbcad0645d7fe72ad54e410580f7c"
+    "e0db2ff6877dbcad0645d7fe72ad54e410580f7c",
+    "cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5",
+    "3e07755a6fc6960f7637fc49509691963920c5d2"
   ],
   "assessment_updates": [
     {
@@ -13871,6 +13873,336 @@
       "kind": "proof_note",
       "id": "e0db2ff6877dbcad0645d7fe72ad54e410580f7c:n1/research/wilson_low_band/README.md",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_low_band/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/README.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "e99e2da296c0dce96fcae2966dc21015695dead9",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/algebra/README.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "2886cb429f54cb42579b81f7add33d190662f838",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/algebra/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "80db40fc2e9f26b15425c1b1ff91e37d0f630353",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "e578c61ac9c61f8972cb5135543a623251baf55c",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "6f125adae2d8a5dfcf59acce7e509b56f5c217c8",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "scope_review",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/check_limit.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "c34864d7288b91eceffac27dcb38ddc03365902f",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/check_limit.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/infrared/README.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "a8092c4a4ee7742ae99948daa8360b02bd58a4bc",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/infrared/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "6f5c99504755dc45f1c0aaf2e805b21bd941f2c4",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "1d23958eacc2a669e7ae79cd8afe608688759531",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "0187e535c97470b45c67f1078b3ef546c03504bd",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "scope_review",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/operators.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "f3197d4d4b857cf777a9b8ab09b20817b15e8190",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/operators.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/sources.json",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "c1d7af9cfb35f1b10bf9474adfbcb7e04f6b3979",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_record",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/sources.json"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/tangent.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "71ebd841cd77c8aa575b5362882bcfd5edfeae56",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/tangent.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/README.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "fb39e910c52d79bff1fa24d00d47b85ff75884b2",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/README.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "dff230f36891eb7d7ef5a217160e477b536bc704",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "e68eb2d774ce4e77eb9cb871f26dd69af15d71bd",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "1f8cd500be2d184aec587de6f2a8a12b477b5d2d",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "verification_script",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/check_ward.py"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "3ff724fe860d31661690938714a334a0881c2d6e",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "proof_note",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/coefficient.md"
+    },
+    {
+      "path": "n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+      "commit": "3e07755a6fc6960f7637fc49509691963920c5d2",
+      "blob_sha": "64e13e04993082be43e16ad968d4a1ae68e87246",
+      "availability": "assessed_main",
+      "pull_request": 438,
+      "kind": "scope_review",
+      "id": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e07755a6fc6960f7637fc49509691963920c5d2/n1/research/joint65_20261211/graded_1212/ward/review_algebra.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "8b753814d1a1fdb5ff5cd1b89fb8df02dd714b85",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "a0ca962a332b4d341d1352ea2f06fbb30d8a1c9a",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "2360875ccd895312c3a81387a997aa24de145a33",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/gauge_weight.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/marked_locality.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/marked_locality.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/marked_locality.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/measure_and_chiral.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "542e08dfa2ad678a10a28bcca20a6f0867cda540",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/nonabelian_center_index.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "e794fda16bf615a6487418078558eb755806045a",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_energy_law.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "20fe06fb65aa402b32c2b054694b8c9aaf9596ec",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/running_energy_law.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "7f433d049d39cf1f46d652bf4a3da28cbb80682c",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/running_local_wilson_law.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "b556461134bc79ebd40b319440b0d72159e09b34",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/spectral_mass.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "commit": "273f9dd0e56da557f47bb04152d118b982e38027",
+      "blob_sha": "b329e53892664337843c780a5750c964309e57af",
+      "availability": "assessed_main",
+      "pull_request": null,
+      "kind": "proof_note",
+      "id": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/273f9dd0e56da557f47bb04152d118b982e38027/n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md"
     }
   ],
   "milestones": [
@@ -32458,24 +32790,117 @@
           "next_action": "Match the existing local pairing counterterms to a spectator-independent current mixing prescription and prove low-energy convergence under that same prescription."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed.",
+          "status": "partial",
+          "closure_note": "No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed. Separately reviewed partial result: The original running law gives a spectator-uniform averaged clover response. In the short-distance theory the one-gluino current matrices are uniquely fixed by a nondegenerate transformation contact, with the stated improvement freedom.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Scoped proof for E09",
+              "scope": "The original running law gives a spectator-uniform averaged clover response. In the short-distance theory the one-gluino current matrices are uniquely fixed by a nondegenerate transformation contact, with the stated improvement freedom."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Distinct internal AI scope review for E09",
+              "scope": "Default partial only. Prove a common renormalized current at fixed interacting distances, including mixing and all unfiltered spectator correlations."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No renormalized supercurrent distribution with one physical transformation normalization and spectator-independent mixing is constructed."
+          "next_action": "Prove a common renormalized current at fixed interacting distances, including mixing and all unfiltered spectator correlations.",
+          "remaining_condition": "Prove a common renormalized current at fixed interacting distances, including mixing and all unfiltered spectator correlations.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md"
         }
       },
       "evidence": [
@@ -32688,24 +33113,117 @@
           "next_action": "Prove the current defect tends to zero for a dense physical insertion algebra with a norm bound extending the result to its declared completion."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established.",
+          "status": "partial",
+          "closure_note": "No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established. Separately reviewed partial result: Both spinor chiralities obey separated divergence identities against arbitrary fixed finite degree in the stated ultraviolet limits. The fixed-box weak-coupling argument treats undivided minors including saturated fields.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Scoped proof for E11",
+              "scope": "Both spinor chiralities obey separated divergence identities against arbitrary fixed finite degree in the stated ultraviolet limits. The fixed-box weak-coupling argument treats undivided minors including saturated fields."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Distinct internal AI scope review for E11",
+              "scope": "Default partial only. Bound the full breaking and unfiltered saturation terms uniformly in the coupled physical limit, with distributional continuity for every separated test."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No full separated continuum supersymmetry Ward identities for arbitrary physical insertions and both chiralities are established."
+          "next_action": "Bound the full breaking and unfiltered saturation terms uniformly in the coupled physical limit, with distributional continuity for every separated test.",
+          "remaining_condition": "Bound the full breaking and unfiltered saturation terms uniformly in the coupled physical limit, with distributional continuity for every separated test.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md"
         }
       },
       "evidence": [
@@ -33760,24 +34278,132 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.",
+          "status": "partial",
+          "closure_note": "No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed. Separately reviewed partial result: Real-time and spatial smearings of all components of the short-distance current act on a dense color-singlet domain with energy and particle bounds independent of radius for the indicated widths.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F01",
+              "scope": "Real-time and spatial smearings of all components of the short-distance current act on a dense color-singlet domain with energy and particle bounds independent of radius for the indicated widths."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F01",
+              "scope": "Default partial only. Carry the renormalized interacting current to the physical domain with quantitative uniform energy control."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed."
+          "next_action": "Carry the renormalized interacting current to the physical domain with quantitative uniform energy control.",
+          "remaining_condition": "Carry the renormalized interacting current to the physical domain with quantitative uniform energy control.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -33935,24 +34561,162 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No infrared convergence of charge approximants on a specified dense physical domain is proved.",
+          "status": "partial",
+          "closure_note": "No infrared convergence of charge approximants on a specified dense physical domain is proved. Separately reviewed partial result: Strong graph convergence holds in the gapless ultraviolet space for the specified profiles. The vacuum threshold is sharp at T equal to the square root of the radius and the ballistic multiplier gives a profile obstruction. The signed original law isolates the remaining small angles.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F02",
+              "scope": "Strong graph convergence holds in the gapless ultraviolet space for the specified profiles. The vacuum threshold is sharp at T equal to the square root of the radius and the ballistic multiplier gives a profile obstruction. The signed original law isolates the remaining small angles."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F02",
+              "scope": "Default partial only. Control the massless soft interval, all higher cofactors and profile independence for admissible physical interacting charges."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/marked_locality.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/spectral_mass.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No infrared convergence of charge approximants on a specified dense physical domain is proved."
+          "next_action": "Control the massless soft interval, all higher cofactors and profile independence for admissible physical interacting charges.",
+          "remaining_condition": "Control the massless soft interval, all higher cofactors and profile independence for admissible physical interacting charges.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -34109,24 +34873,162 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No limiting physical charge has proved time independence and controlled boundary flux.",
+          "status": "partial",
+          "closure_note": "No limiting physical charge has proved time independence and controlled boundary flux. Separately reviewed partial result: The short-distance limit intertwines time translations. Time commutators and each smeared spatial boundary flux have quantitative decay. Original-law estimates keep the complete signed divergence and soft remainder.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F03",
+              "scope": "The short-distance limit intertwines time translations. Time commutators and each smeared spatial boundary flux have quantitative decay. Original-law estimates keep the complete signed divergence and soft remainder."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F03",
+              "scope": "Default partial only. Prove the interacting conservation limit and uniform boundary estimates on the same physical domain."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/marked_locality.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/spectral_mass.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No limiting physical charge has proved time independence and controlled boundary flux."
+          "next_action": "Prove the interacting conservation limit and uniform boundary estimates on the same physical domain.",
+          "remaining_condition": "Prove the interacting conservation limit and uniform boundary estimates on the same physical domain.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -34258,24 +35160,132 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_charges.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No physical supercharges have proved closability, closed domains and Majorana adjoint relations.",
+          "status": "partial",
+          "closure_note": "No physical supercharges have proved closability, closed domains and Majorana adjoint relations. Separately reviewed partial result: On the positive short-distance space the doubled resolvent argument identifies the Hilbert adjoints of the localized chiral operators. Limiting conversions have maximal closed domains and the reflected partners are mutual adjoints.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F04",
+              "scope": "On the positive short-distance space the doubled resolvent argument identifies the Hilbert adjoints of the localized chiral operators. Limiting conversions have maximal closed domains and the reflected partners are mutual adjoints."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F04",
+              "scope": "Default partial only. Construct the corresponding interacting positive space and prove the Majorana adjoint relation there."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No physical supercharges have proved closability, closed domains and Majorana adjoint relations."
+          "next_action": "Construct the corresponding interacting positive space and prove the Majorana adjoint relation there.",
+          "remaining_condition": "Construct the corresponding interacting positive space and prove the Majorana adjoint relation there.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -34417,24 +35427,162 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_graph_products.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No common dense domain invariant under physical charge products, translations and observables is constructed.",
+          "status": "partial",
+          "closure_note": "No common dense domain invariant under physical charge products, translations and observables is constructed. Separately reviewed partial result: One dense ultraviolet singlet domain supports both orders of every finite charge word, translations and the stated local operations. Sector estimates pass products through strong energy-graph limits.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F05",
+              "scope": "One dense ultraviolet singlet domain supports both orders of every finite charge word, translations and the stated local operations. Sector estimates pass products through strong energy-graph limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F05",
+              "scope": "Default partial only. Establish these invariances and exchanges on an interacting domain for the full renormalized observable algebra."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No common dense domain invariant under physical charge products, translations and observables is constructed."
+          "next_action": "Establish these invariances and exchanges on an interacting domain for the full renormalized observable algebra.",
+          "remaining_condition": "Establish these invariances and exchanges on an interacting domain for the full renormalized observable algebra.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -34494,24 +35642,162 @@
           "next_action": "Integrate one complete Ward identity, including its contacts, and prove convergence to the graded operator commutator."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra.",
+          "status": "partial",
+          "closure_note": "No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra. Separately reviewed partial result: The integrated ultraviolet current acts by graded commutators on the curvature and spinor generators with the Euclidean ordering sign. The action extends to smeared Wick products and color singlets.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+              "sections": "Scoped proof for F06",
+              "scope": "The integrated ultraviolet current acts by graded commutators on the curvature and spinor generators with the Euclidean ordering sign. The action extends to smeared Wick products and color singlets."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+              "sections": "Distinct internal AI scope review for F06",
+              "scope": "Default partial only. Pass the normalized action and allowed equation contacts to the interacting physical operator algebra."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No physical charge commutator is identified with the full renormalized supersymmetry action on the observable algebra."
+          "next_action": "Pass the normalized action and allowed equation contacts to the interacting physical operator algebra.",
+          "remaining_condition": "Pass the normalized action and allowed equation contacts to the interacting physical operator algebra.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md"
         }
       },
       "evidence": [
@@ -34658,24 +35944,132 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/charges_1212/review_spin_translation.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.",
+          "status": "partial",
+          "closure_note": "No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains. Separately reviewed partial result: Both Weyl blocks carry the continued rotation and boost action on the limiting short-distance space. The tilted-plane flux bounds and momentum estimates give covariance and domain control of the integrated operators.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F07",
+              "scope": "Both Weyl blocks carry the continued rotation and boost action on the limiting short-distance space. The tilted-plane flux bounds and momentum estimates give covariance and domain control of the integrated operators."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F07",
+              "scope": "Default partial only. Prove Lorentz and translation covariance of the interacting charges on the reconstructed physical domains."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains."
+          "next_action": "Prove Lorentz and translation covariance of the interacting charges on the reconstructed physical domains.",
+          "remaining_condition": "Prove Lorentz and translation covariance of the interacting charges on the reconstructed physical domains.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -34735,24 +36129,162 @@
           "next_action": "Integrate the complete current-current contact identity with two cutoff functions and control every boundary and operator-limit term."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient.",
+          "status": "partial",
+          "closure_note": "No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient. Separately reviewed partial result: The ultraviolet mixed bracket yields the same reconstructed translations. A local stress contact, gauge cancellation and absence of an extra scalar are proved there. The coefficient is four for the literal unit components, exposing a mismatch.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+              "sections": "Scoped proof for F08",
+              "scope": "The ultraviolet mixed bracket yields the same reconstructed translations. A local stress contact, gauge cancellation and absence of an extra scalar are proved there. The coefficient is four for the literal unit components, exposing a mismatch."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+              "sections": "Distinct internal AI scope review for F08",
+              "scope": "Default partial only. Match the required coefficient two with the physical transformation and stress contacts, and prove the operator identity in the interacting representation."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No physical mixed charge anticommutator is proved equal to the same reconstructed four-momentum with the required coefficient."
+          "next_action": "Match the required coefficient two with the physical transformation and stress contacts, and prove the operator identity in the interacting representation.",
+          "remaining_condition": "Match the required coefficient two with the physical transformation and stress contacts, and prove the operator identity in the interacting representation.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md"
         }
       },
       "evidence": [
@@ -34814,24 +36346,162 @@
           "next_action": "Track the full same-chirality current contact and boundary terms before imposing the vacuum-sector boundary conditions."
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain.",
+          "status": "partial",
+          "closure_note": "No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain. Separately reviewed partial result: The symmetric same-chirality contact and operator bracket vanish in the reconstructed ultraviolet vacuum sector. The gradient, global color and possible central surface terms are treated on the common domain.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+              "sections": "Scoped proof for F09",
+              "scope": "The symmetric same-chirality contact and operator bracket vanish in the reconstructed ultraviolet vacuum sector. The gradient, global color and possible central surface terms are treated on the common domain."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+              "sections": "Distinct internal AI scope review for F09",
+              "scope": "Default partial only. Prove the interacting same-chirality algebra with the actual vacuum boundary conditions and analyze any other claimed sectors."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No same-chirality physical charge algebra and allowed surface-sector terms are proved on a common domain."
+          "next_action": "Prove the interacting same-chirality algebra with the actual vacuum boundary conditions and analyze any other claimed sectors.",
+          "remaining_condition": "Prove the interacting same-chirality algebra with the actual vacuum boundary conditions and analyze any other claimed sectors.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md"
         }
       },
       "evidence": [
@@ -35006,24 +36676,192 @@
           "partial_status_review": "52fb2def1d17510e9f0b1fc0d65383e05e67b423:n1/research/joint65_20261211/iterate_1212/review_vacuum.md"
         },
         "adjoint_overlap": {
-          "status": "open",
-          "closure_note": "No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.",
+          "status": "partial",
+          "closure_note": "No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them. Separately reviewed partial result: The ultraviolet vacuum is in the domains of the charges and adjoints and is annihilated in the universal profile limit. The infrared norm is computed directly without a gap or energy shift. The original signed vacuum form has a separate soft-mode criterion.",
           "closure_evidence": [
             {
               "source": "d712caa70bd46cc6ddf427afa395af3f0edb82f0:n1/research/overlap_adjoint_20261205/overlap_baseline_review.md",
               "sections": "Full independent 86-atom review",
               "scope": "Only the frozen old-evidence baseline A01-A08 and B01 is complete."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/operators.md",
+              "sections": "Scoped proof for F10",
+              "scope": "The ultraviolet vacuum is in the domains of the charges and adjoints and is annihilated in the universal profile limit. The infrared norm is computed directly without a gap or energy shift. The original signed vacuum form has a separate soft-mode criterion."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md",
+              "sections": "Distinct internal AI scope review for F10",
+              "scope": "Default partial only. Select and control the interacting physical sector, including the massless soft estimates and the F08 normalization."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/tangent.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/check_limit.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/central_holonomies.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/coefficient.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_ward.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/review_ward_tangent.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_tangent_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/sources.json",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/README.md",
+              "sections": "Packet and inputs",
+              "scope": "Source pins, calculation scope and reproducibility."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_operator_review.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/check_algebra.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/review_algebra.md",
+              "sections": "Review of supporting results",
+              "scope": "Internal AI review at the stated scope."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/ward/check_reflected_mode.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/README.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/infrared/check_infrared.py",
+              "sections": "Finite replay",
+              "scope": "Checks finite algebra only."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/chiral_ghost_square_plaquette.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/e01_symmetry_audit.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/gauge_weight.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/marked_locality.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/mixed_ghost_spatial_plaquette_translation.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/pfaffian_gram_bound.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_energy_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/running_local_wilson_law.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/spectral_mass.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
+            },
+            {
+              "source": "273f9dd0e56da557f47bb04152d118b982e38027:n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+              "sections": "Input used in the cited calculation",
+              "scope": "Only at the stated hypotheses and order of limits."
             }
           ],
           "hypothesis_checks": [
             "Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.",
-            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component."
+            "The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.",
+            "Weak coupling first at fixed thermal box for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents."
           ],
           "excluded_claims": [
-            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion."
+            "No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.",
+            "No interacting reconstruction, no completion and no change of normalization or grade rule."
           ],
-          "next_action": "Supply a separately reviewed proof resolving the named remaining condition.",
-          "remaining_condition": "No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them."
+          "next_action": "Select and control the interacting physical sector, including the massless soft estimates and the F08 normalization.",
+          "remaining_condition": "Select and control the interacting physical sector, including the massless soft estimates and the F08 normalization.",
+          "partial_status_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
         }
       },
       "evidence": [
@@ -35891,7 +37729,7 @@
       ]
     }
   ],
-  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes. The 10 December joint hierarchy review in merged research PR #426 accepts only default partial E16 separately on Wilson and adjoint overlap. The complete original conditional current/stress/contact hierarchy has a new connected bound, including same-support products and all finite original-generator descendants. Separate internal AI analytic and criterion reviews corrected the half-trace second derivative, coefficient Gram explanation, occurrence factorials and both support reserves. Scores gain exactly one half each, to59.08 and56.40; neither reaches60. Completed-leaf weights, all acceptance clauses, weights, old evidence objects, old route payloads and historical availability labels are unchanged. New Wilson E16 input bytes were matched on main; four direct overlap C04/C11 inputs retain open-PR268 availability, so new main-only credit is one half for Wilson and zero for overlap. No E09, E11, full E16, physical coarse integration or continuum normalization is inferred. The 11 December 2026 research in merged PR #429 is bound to actual head 8ecdee4a745432d4ffd613b54054cffe6682b720 and main merge ebf7797977670bd6c550ebc90cb76f057abc928a. Its distinct internal joint C16 scope review accepts only the existing default partial category for each actual first-block conditional terminal-response inverse, adding exactly one point to Wilson–Majorana and one to adjoint overlap. The complete Wilson marked compact remainder and overlap conditional volume inverse remain within their stated domains. No gate completes and no criterion, dependency, weight, explicit grade, other route payload or old evidence object changes. The direct historical overlap PR #268 inputs retain their original open-pull-request availability, so the overlap increment earns no main-only credit. Wilson has a uniform finite-box inverse but no proved common volume inverse. Both physical coarse integration and arbitrarily deep coupled tuning remain open; the resulting overlap score is 57.40, still exactly 2.60 below the requested 60. On 12 December 2026 merged PR #436, research head 52fb2def1d17510e9f0b1fc0d65383e05e67b423, assessed main 273f9dd0e56da557f47bb04152d118b982e38027, supplies only the reviewed default partial records for adjoint_overlap D08, adjoint_overlap D09, adjoint_overlap D12, wilson_majorana D05, wilson_majorana F01, wilson_majorana F02, wilson_majorana F03, wilson_majorana F04, wilson_majorana F05, wilson_majorana F07, wilson_majorana F10. Direct inputs are matched on main e0db2ff6877dbcad0645d7fe72ad54e410580f7c including the archived Wilson transfer text. All previous evidentiary labels, route payloads, criteria, weights and completion records remain unchanged. The critical continuum witness, full positive-energy overlap vacuum and global physical charges remain open. Wilson–Majorana now has 66.08 points and adjoint overlap 59.9 points. Route totals are separate.",
+  "review_scope": "Scope review of pinned repository arguments and their hypotheses, with separate independent reviews of every new closing packet. The stage-30 review corrected common complex-chart source constants, canonical/oriented Berezin normalization, thermal coordinate-group assumptions, and the distinction between generic skew kernels and the actual bare-zero Wilson kernel. Exact finite checks verify only their executed identities. External analytic inputs are explicit and were not all re-proved. No external human refereeing or formal proof certification is claimed. The stage-35 review accepts only the nonnegative-bare-mass Wilson E03 and E05 packets. It separately checks the first-step cluster scope, actual free fermion locality, full source saturation and the two probe obstructions. The recorded thin-edge obstruction is strengthened to all closed Wilson currents; it prevents an unsupported all-step C11 inference. Exact finite programs are replayed only for their declared algebraic claims. The follow-up separately accepts Wilson B10 structural compatibility and the complete curved-background C11 component. Reviews check full normalization, all winding paths and finite volumes, connected support after nonlinear mean substitution, the complete Gaussian determinant, coefficientwise Majorana Gram bounds, source radii and the exact product-measure cluster application. At that stage, C07/C12/C14 remained partial and C15-C18 remained open at their existing scope. Intermediate flat-chart and 33-point audits are preserved as historical inputs and superseded only by the explicitly reviewed curved theorem. The stage40 continuation has separately attributed AI reviews of compact coercivity, positive cuts, complete quartic/source identities, an independently different rational calculation of all 495 coefficients, forest transformation, complete GOOD extraction and positive-reference/global-chart scope. A finite-torus path-symmetry issue and the full coarse-coefficient support in the chart counterexample were corrected during review. The stage40 bounded results remained partial under the unchanged acceptance criteria. The PR 36 complete quartic and final scope reviews support the existing C07 point, now published mechanically. The locality continuation has separate AI reviews of the full compact curvature reference and inverse atoms, complete source compensation, real local support, analytic soft-weight tails, mark-independent weighted product contraction and conditional 68-channel extraction. Full analytic compact joining and later-depth compensated physical membership remain open; C12/C13 receive zero additional credit. The independently reviewed PR35 connected compact C07 proof is retained alongside the canonical PR36 and locality packets. Its integration preserves the native-original C09 assessment and the finite-torus reflection obstruction from canonical commit3a1ef24ce9aa14136449c3935b159c9be1332f9c. No duplicate C07 point is assigned. The C13 continuation has two independent actual coarse-analytic assembly reviews, a full-output extraction review, a separate cover-template review, a direct Ward/large-gauge review and a frozen-clause audit. The old atomwise-invariant extraction is explicitly conditional and is not the physical closure. Two different exact programs check the finite gauge test matrix, including its fourth-order orientation-odd response; those calculations do not certify the analytic theorem. Only C13 gains two Wilson points, at its explicit complete first-step scope. C12 scale work and C15/C16 remain separate and uncredited. The final C12 continuation has two complete-component assembly reviews, two independent exact-history reviews, separately reviewed scalar/Majorana/forest inputs and a frozen-clause scope audit. The same actual input class is nonempty at every depth and includes the exact stabilizing correction. Its local complement and explicit scale sums use the existing C11 norm, while the true global tagged history uses C10 without substituting a local chart bound. The concurrent fixed-relative-coordinate kernel pole is preserved and checked against the guarded construction. Only C12 gains two Wilson points, reaching40 with all criteria unchanged. C14 critical physical-source normalization, C15 actual next-input closure and C16 physical tuning remain separate. Concurrent PR65, merged into canonical8b2f2e4e158e95b70745e02cf91e2926d3805a96, contributes its complete25-file compact-map/source-joining packet and immutable evidence unchanged. Its prior partial C12/C13 assessment remains in the historical update records; the independently reviewed PR35 closure is the current status. Its original review record follows: The compact-joining continuation has separately attributed AI reviews of the normalized changing compact reference, actual cross-cell obstruction, complete strong-source forest and rooted sum, corrected positive-reference moments and scalar budget, exact radial/shear and finite-depth compact changes, full Haar Jacobians, and the Cayley pole. The integration review corrected a summary prefactor omission while retaining the complete reference multiplier. The core forest overlap with PR52 is explicitly attributed. All source degrees and finite check scopes remain explicit. The physical mixed joining and later-family hypotheses remain open; all completion statuses and scores are unchanged. The complete-interface packet at 41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a was independently reviewed by the GPT-6 Astra Pro scope-review and coordinating agents, each outside their authored results. Its conditional and algebraic C14/C15 progress preserves all criteria and statuses; no new completion credit is assigned. The Issue83 packet at ca4c1a29a649893923487212a70d5de458fe7ffa has a separate GPT-6 Astra Pro mathematical scope review, independent exact replays, and an explicitly bounded counterexample statement. The preliminary 9^4 basis-dependent diagnostic was rejected and replaced by the original-basis 12^4 rational certificate before acceptance. Its complete-source and thermal examples retain their actual domains; the abstract transfer example is not identified with Wilson dynamics. No milestone criterion or route record changes. The B08 running-domain packet at f93e673a00254e362fda297b2ba8ff8b993837d1 has distinct internal AI analytic, scientific-conjunction, recursive-accounting and integration reviews. Only the original Wilson simultaneous finite-domain leaf B08.2.1 is accepted for one new tenth. All absolute critical-domain conditioning, actual tuning, compatible trajectory and source/locality obligations retain their prior status. Complete current faithfulness and polynomial absolute responses are separately reviewed supporting results without additional credit. No external human refereeing or formal proof verification is claimed. The absolute-anchor packet at 5e00d7b396f2292603f10d290053175e56e2f2a2 has distinct internal AI analytic, criterion and implementation reviews. Only the newly quantified absolute calibration is credited as B08.2.2.1. Candidate intervals do not locate actual critical masses. The complete theta-interface source estimates are supporting unscored results. No external human refereeing or formal proof verification is claimed. The map 1.4.0 refinement has a distinct scientific-conjunction and nonoverlap review and a separate implementation review. It recognizes two earlier proved obligations for 1/50 accounting-only credit. No original acceptance, prior route record or previous proof credit is replaced. Actual tuning remains open and new supporting calculations receive no additional completion credit. The 1 December2026 distinct internal AI review accepts the complete explicit original positive endpoint under the existing B08.3.4 criterion. It audits every coefficient, the full source-circle constants, every required cutoff, the common auxiliary interval and the unchanged small-cap critical requirement. Only this previously uncredited atom gains1/25; inherited coefficient results and auxiliary current-form notes gain0. The mathematical acceptance and exact implementation reviews remain separately attributed; no external human refereeing or formal certification is claimed. The map1.6 overlap addition has a separately attributed full86-atom scientific scope review. Earlier route records and availability labels are preserved; this is not a re-audit of their main-only availability. Registration recognizes the old-evidence ten-point baseline. C08 is credited only when its separate published new proof and distinct scope review are bound. The independently reviewed December5 overlap temporal-source/blocking and Ward packets supply exactly B04/B05/B06/C05/C06/C10/E02/E04/E06 under unchanged map1.6. Their two actual scientific publication checkpoints add6+3 to overlap11, reaching20. Joint positivity, massless uniform bounds, renormalized current contacts and continuum supersymmetry remain unproved. The first-block overlap packet adds only separately reviewed original unit atoms C01, C02, C03, C04, C09, E03 from draft PR #268. All new evidence is labeled open pull request. No claim of critical tuning, interacting continuum or joint reflection positivity follows. The separately reviewed overlap E05 first-lift AP current subtraction contributes one original proof point from draft #268, not any change of criterion or weighting. The separately reviewed overlap C07 full-fiber connected rooted quartic contributes one original proof point from draft #268, not any change of criterion or weighting. The independently reviewed PR #316 proofs close A09 and E01 on the actual adjoint overlap route, with unchanged acceptance and weights. PR #320 separately reviews the overlap B08.1 physical Ward prescription. Distinct internal AI reviews accept only the complete original overlap C11, C12 and C13 component gates on their explicit actual incoming domain; the unchanged C14-C18 physical induction obligations remain. Open PR268 analytic suppliers retain their availability. Independently reviewed merged PR #325 supplies original overlap B08.2–B08.4 through the direct, actual massless route on a single selected bare coupling family. The proof does not close B08.5 or change another route. The separately signed overlap reassessment accepts default partial status for B03, B07, D04 and E10. Its restricted temporal, spatial-limit, balanced continuum and equation-contact results each earn one half point. No atom has newly completed. The signed D01 and E07 review accepts the same-Weyl physical two-row spectral estimate and the restricted one-ghost Ward cancellation. Each contributes one point of default partial credit. Their remaining physical channels stay open. The signed D03, D06 and D10 review accepts the balanced contact extension, continuous translation invariance and the joint expanding-box limit of the restricted four-space hierarchy. Their respective default partial contributions are 1, 0.5 and 1 point. A separate signed D11 review awards 1 default partial point for compact exact center-background covariance of the vacuum and fundamental transports on the same limit. A third signed review awards D07 0.5 point for reflected positivity of common-profile spatial Wilson dictionaries. Signed scope reviews accept B09 for the common thermal Ward trajectory, B10 for the reflected-form equality through exact blocking, D02 for the fixed-mass valence-source hierarchy and E15 for the restricted temporal mixed bracket. Their default partial contributions are 0.5, 0.5, 1 and 0.5. The signed C15 review awards one default partial point for next-input control of one unintegrated coarse Weyl pair. The signed C17 review awards one default partial point for a uniform marked-source radius and accumulated conditional logarithmic drift after the retained fermions have been integrated. The 7 December source-exchange packet in merged PR #410 has separately attributed internal AI analytic and full-criterion scope reviews, plus independent mutual review of the inverse-source derivations. Only Wilson D03, D04 and D11 and overlap B08.5 change from open to the existing default partial grade. The original measure, scalar body, full fields, saturation and unproved source sectors are retained; finite exact replays are distinguished from the written analytic uniformity arguments. The Wilson full-field inverse companion is unscored. No gate completes, no criterion or weight changes, and all earlier records and availability labels are preserved. The reviewed source-contact and temporal-reconstruction packet in merged PR #412 changes only Wilson D08 and overlap E12 from open to the existing default partial grade. It constructs positive continuous time evolution for the actual bounded spatial Wilson-history limit, and full nonlinear amputated overlap transformation contacts with their scalar and gauge responses. Distinct internal AI analytic and full-criterion reviews retain the restricted source scope and every remaining continuum condition. No gate completes, no criterion or weight changes, no additional companion gate is awarded, and all historical evidence remains preserved. Joint-60 continuation at merged research PR #420 adds only the distinctly reviewed default partial Wilson E08 and adjoint-overlap D05 suppliers, one point each. All criteria, weights, historical states/evidence and availability labels remain. The requested score 60 is not reached: Wilson is 57.58 and overlap 55.90. No other gate or completion credit is supported. The 9 December joint65 assessment accepts only the distinctly reviewed Wilson E07 equation-surplus physical-defect supplier at default partial grade. All four E07 clauses were compared; the unrestricted physical source and critical-trajectory conditions remain. The new partial award is exactly2*(1/2)=1, giving Wilson2929/50=58.58; overlap559/10=55.90 is unchanged. The new overlap logarithmic endpoint and both retained obstruction notes earn no additional credit. Only the new E07 input provenance was audited for main-only availability. No criterion, weight, explicit grade or completed-gate subtotal changes. The 10 December joint hierarchy review in merged research PR #426 accepts only default partial E16 separately on Wilson and adjoint overlap. The complete original conditional current/stress/contact hierarchy has a new connected bound, including same-support products and all finite original-generator descendants. Separate internal AI analytic and criterion reviews corrected the half-trace second derivative, coefficient Gram explanation, occurrence factorials and both support reserves. Scores gain exactly one half each, to59.08 and56.40; neither reaches60. Completed-leaf weights, all acceptance clauses, weights, old evidence objects, old route payloads and historical availability labels are unchanged. New Wilson E16 input bytes were matched on main; four direct overlap C04/C11 inputs retain open-PR268 availability, so new main-only credit is one half for Wilson and zero for overlap. No E09, E11, full E16, physical coarse integration or continuum normalization is inferred. The 11 December 2026 research in merged PR #429 is bound to actual head 8ecdee4a745432d4ffd613b54054cffe6682b720 and main merge ebf7797977670bd6c550ebc90cb76f057abc928a. Its distinct internal joint C16 scope review accepts only the existing default partial category for each actual first-block conditional terminal-response inverse, adding exactly one point to Wilson–Majorana and one to adjoint overlap. The complete Wilson marked compact remainder and overlap conditional volume inverse remain within their stated domains. No gate completes and no criterion, dependency, weight, explicit grade, other route payload or old evidence object changes. The direct historical overlap PR #268 inputs retain their original open-pull-request availability, so the overlap increment earns no main-only credit. Wilson has a uniform finite-box inverse but no proved common volume inverse. Both physical coarse integration and arbitrarily deep coupled tuning remain open; the resulting overlap score is 57.40, still exactly 2.60 below the requested 60. On 12 December 2026 merged PR #436, research head 52fb2def1d17510e9f0b1fc0d65383e05e67b423, assessed main 273f9dd0e56da557f47bb04152d118b982e38027, supplies only the reviewed default partial records for adjoint_overlap D08, adjoint_overlap D09, adjoint_overlap D12, wilson_majorana D05, wilson_majorana F01, wilson_majorana F02, wilson_majorana F03, wilson_majorana F04, wilson_majorana F05, wilson_majorana F07, wilson_majorana F10. Direct inputs are matched on main e0db2ff6877dbcad0645d7fe72ad54e410580f7c including the archived Wilson transfer text. All previous evidentiary labels, route payloads, criteria, weights and completion records remain unchanged. The critical continuum witness, full positive-energy overlap vacuum and global physical charges remain open. Wilson–Majorana now has 66.08 points and adjoint overlap 59.9 points. Route totals are separate. On 12 December 2026, merged #438 at cf0ddbd0f5fe9eaa2eb915d9a9666ff571ce6df5 with research head 3e07755a6fc6960f7637fc49509691963920c5d2 supplies distinct internal AI reviews of overlap E09, E11 and F01 through F10 for default partial status. The unfiltered ultraviolet calculation takes weak coupling at fixed box first. The logarithmic trajectory uses restricted rows for the graded limit. The signed infrared reduction keeps the soft remainder. This is no interacting supersymmetry claim. The mixed current coefficient is four under the literal convention, leaving two unmatched. No acceptance, weight, earlier evidence, Wilson record, frozen route or completed gate changes.",
   "scoring_revision": {
     "from_map_version": "1.6.0",
     "to_map_version": "1.7.0",
