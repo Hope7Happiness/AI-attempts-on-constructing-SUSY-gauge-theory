@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "human_operator": "Li Botao",
+  "base_commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+  "base_tree": "afe3484413fb444324904d47e39e66c7d7be03e1",
+  "source_pr": 303,
+  "source_head": "8031da81c4bf9947468958d08c22df756acc2e78",
+  "core_and_distinct_review_blobs": {
+    "n1/research/november_d06_rotation_recovery_20261203/midpoint_and_plane_force177.md": "a38d92a0cae79daecb562b2c2f40d9d858ee5e5c",
+    "n1/research/november_d06_rotation_recovery_20261203/check_midpoint_forces177.py": "08f382d98d80118828301465d9f89881da802838",
+    "n1/research/november_d06_rotation_recovery_20261203/verify_sharp_locality177.py": "c2c91bde65f2b977ae52df6dd50f012281384abf",
+    "n1/research/november_d06_rotation_recovery_20261203/r177_bounded_intake_20261212.json": "eef2d7edfb186c97a35e09ae2cf5724722c4ddc0",
+    "n1/research/november_d06_rotation_recovery_20261203/r177_bounded_intake_review_20261212.md": "3bd5aaffd03c08c5d4b708781c45697d2c4b1c2d",
+    "n1/research/november_d06_rotation_recovery_20261203/actual_sharp_locality177.md": "59a7d5653d08735c1621451a864994aa42557934"
+  },
+  "root_analytic_review": "Read both complete maintained proof notes, both checkers and the separately signed review. Checked rank and trace variation, polynomial degree and parity, normalized log-error oscillation, moving-cutoff shell, held-collar covariance, midpoint lift parity, force factor 1/8 and both exact transport signs. No change to scientific statements or review signatures.",
+  "inverse_link_transformations_restored_upstream": true,
+  "root_replays": [
+    {
+      "command": "python3 -I -B source/verify_sharp_locality177.py",
+      "cwd": "round2/pr303",
+      "input_blob": "c2c91bde65f2b977ae52df6dd50f012281384abf",
+      "exit_code": 0,
+      "named_checks": 7292
+    },
+    {
+      "command": "python3 -I -B source/check_midpoint_forces177.py",
+      "cwd": "round2/pr303",
+      "input_blob": "08f382d98d80118828301465d9f89881da802838",
+      "exit_code": 0,
+      "fixtures": {
+        "noncommuting_force_transport": 1152,
+        "midpoint": 100,
+        "force_contrast": 1
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "formal_replay_claimed": false,
+  "physical_quadrature_claimed": false,
+  "index_baseline": "Full main tree inventory plus cached exact title inputs reproduced main index 09a540a0090f94348db6749a6007fb5babae90c3; metadata workspace is not a complete scientific checkout.",
+  "scientific_scope": "Positive sharp normalized conditionals and exact original Wilson endpoint identities; no full signed rotation estimate, retained-mean covariance, full physical source hierarchy or calibrated critical trajectory theorem.",
+  "scoring": {
+    "changes": false,
+    "canonical_wilson": "701/10",
+    "canonical_adjoint_overlap": "352/5",
+    "ledger_blob_preserved": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+    "assessment_blob_preserved": "a3e2847d4abcce66bd25621d40487c007ae7eb17"
+  },
+  "hosted_workflow": "No hosted result is asserted by this pre-publication receipt."
+}
