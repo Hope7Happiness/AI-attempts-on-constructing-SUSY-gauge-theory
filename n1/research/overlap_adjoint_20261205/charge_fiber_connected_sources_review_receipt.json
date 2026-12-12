@@ -1,0 +1,177 @@
+{
+  "receipt_kind": "distinct_internal_AI_analytic_review",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_progress",
+  "scientific_input_main": "46e4833947d6dbacaab3a176084274671ddeb27a",
+  "route": "adjoint_overlap",
+  "issue": 305,
+  "decision": "ACCEPT at explicitly bounded scope; no new milestone credit",
+  "accepted_scope": "Accept the nonextensive full-source variance and all-degree centered logarithm on the actual complete charge orbit, and the connected-quartic spatial summability under the explicit grid and contraction hypotheses. The full integral still contains the uncontrolled covariance of conditional means and its subsequent connected logarithm.",
+  "reviewer_contribution_disclosure": "Separate internal analytic reviewer; no edits to the author proof or checker.",
+  "artifacts": {
+    "proof": {
+      "file": "charge_fiber_connected_sources.md",
+      "git_blob": "f5a4cf0392eca196e9766f798e3dcbb265ecbb0c",
+      "sha256": "89dd4036496355156e8913aa0e129dd3ddbb1e07ec9bc04e6b58bf558baf5fa6",
+      "bytes": 19102
+    },
+    "checker": {
+      "file": "check_charge_fiber_connected_sources.py",
+      "git_blob": "4b8318a384d0534de4310af6f3b6036b21f5fa3a",
+      "sha256": "cf0bd151525cbe5f210bb9cc552a82e038e105b59426a0e1c4620b9b533780c2",
+      "bytes": 16398
+    },
+    "manifest": {
+      "file": "charge_fiber_connected_sources_inputs.json",
+      "git_blob": "0e1f72b7cb6d8f7f1930895c7e0440e89e996281",
+      "sha256": "491d93dd478370a8fe25d6ed8a95948fc4751482942395446f1009aa8ee762c2",
+      "bytes": 2311
+    },
+    "checks": {
+      "file": "charge_fiber_connected_sources_checks.json",
+      "git_blob": "b5af61156adcd879f925b08b0dd98236bd9b6566",
+      "sha256": "c25c82abcb384c5213dfe13fbda5c06c5a8576d2a69c2ac6458b2a496328669f",
+      "bytes": 2397
+    },
+    "review": {
+      "file": "charge_fiber_connected_sources_review.md",
+      "git_blob": "3aa444ec851d6e637e479bbc7e587ed90d9cbdee",
+      "sha256": "eb99a782f36be96038fc433bb7d3b4b3941c6e039d1bf6ee056a0da440002efa",
+      "bytes": 9345
+    },
+    "reviewer_replay": {
+      "file": "charge_fiber_replay.json",
+      "git_blob": "b5af61156adcd879f925b08b0dd98236bd9b6566",
+      "sha256": "c25c82abcb384c5213dfe13fbda5c06c5a8576d2a69c2ac6458b2a496328669f",
+      "bytes": 2397
+    }
+  },
+  "independent_input_verification": {
+    "status": "PASS",
+    "count": 5,
+    "algorithm": "Git blob SHA-1 over literal blob header and bytes; SHA-256 and byte length also recomputed. All supplied manifest hashes and lengths matched.",
+    "sources": [
+      {
+        "path": "n1/research/overlap_adjoint_20261205/charge_fiber_poincare_and_source_control.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "1c65d6fd4b9f1debe02a44a50c5f0c46d3f15d84",
+        "sha256": "a8d495413df4cb4a073eba2faccdab74e1be48b060935cd3ef822864da6fe11e",
+        "bytes": 20093,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+        "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484",
+        "bytes": 7838,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+        "sha256": "b1d745ce25709eff3fe3ea06a1afe1e021d124f23666c1928d71bcd06a5a7592",
+        "bytes": 26141,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "fb7aeef45799d595a78328b8509e4ab07c053ec7",
+        "sha256": "ce10d395a208fa2abd9725b4d70d02d46a17e5204c752d7f90ac4be42910836b",
+        "bytes": 20628,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope_check.py",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "544ed6d9f78a37e6d56772f15bcbb805ded9e26a",
+        "sha256": "fdb4456b158ae8e9a31acf54d9d57f371ee4748fff9a79cfbab853bf27d6b4a9",
+        "bytes": 14747,
+        "status": "PASS"
+      }
+    ]
+  },
+  "independent_replay": {
+    "command": "python3 -I -B /workspace/scratch/807300edf870/overlap-next/check_charge_fiber_connected_sources.py --input-root /workspace/scratch/807300edf870/susy-lattice/n1/research/overlap_adjoint_20261205 > /workspace/scratch/807300edf870/audit-next/charge_fiber_replay.json",
+    "working_directory": "/workspace/scratch/807300edf870",
+    "exit_code": 0,
+    "result": {
+      "activation_bound_rational_rhs": "35627280580125/211378241536",
+      "arithmetic": "exact rational and Q(sqrt(3)); no floating point",
+      "classical_covariance_resolvent_checks": 6561,
+      "complete_coefficients_per_history": 4096,
+      "complete_four_state_histories": 4,
+      "complete_joint_tags_per_explicit_fixture": 12,
+      "complete_remainder_norm_rational_upper": "3500023500408801938662995646021766703/8129446646277646054359058263100905701080712609792",
+      "complete_unblocking_coefficients_checked": 1024,
+      "conditional_dirichlet_checks": 81,
+      "connected_coefficients_checked_by_exact_reexponentiation": 4096,
+      "connected_nonzero_degrees": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "fixture_conditional_odds_upper": "1875/189728",
+      "full_congruence_entries_checked": 1152,
+      "geometric_grid_checks": 63,
+      "negative_controls_detected": 6,
+      "nonextensive_sensitivity_checks": 400,
+      "pinned_inputs": 5,
+      "prior_complete_source_controls": [
+        {
+          "all_charge_pairs": 6,
+          "complete_external_coefficients_checked_per_charge_pair": 64,
+          "d1": "0",
+          "d2": "1",
+          "fine_coordinates": 24,
+          "full_tensor_polynomial_dimension_by_exact_factorization": 68719476736,
+          "negative_controls_detected": 3,
+          "nonzero_coefficients_per_charge_pair": 14,
+          "original_fine_source_tags": 24,
+          "original_vacuum_all_twelve_coordinates_per_site": "0",
+          "original_vacuum_per_charge_pair": "0",
+          "retained_coordinates": 12
+        },
+        {
+          "all_charge_pairs": 6,
+          "complete_external_coefficients_checked_per_charge_pair": 64,
+          "d1": "1/4",
+          "d2": "1",
+          "fine_coordinates": 24,
+          "full_tensor_polynomial_dimension_by_exact_factorization": 68719476736,
+          "negative_controls_detected": 3,
+          "nonzero_coefficients_per_charge_pair": 18,
+          "original_fine_source_tags": 24,
+          "original_vacuum_all_twelve_coordinates_per_site": "1/4096",
+          "original_vacuum_per_charge_pair": "1/4",
+          "retained_coordinates": 12
+        }
+      ],
+      "quartic_covariance_identity_checks": 495,
+      "remaining_conditional_mean_covariance": "9657249077443711005000/36501160274512670562300523",
+      "scope": "finite algebraic controls only; original conditional gauge law and uniform analytic bounds are proved in the note and pinned inputs",
+      "status": "PASS",
+      "zero_vacuum_saturation": "all four zero modes retained; original top source is exactly one"
+    },
+    "equal_to_author_receipt": true
+  },
+  "scientific_limits": {
+    "finite_checks_prove_analytic_uniformity": false,
+    "external_human_review": false,
+    "cross_model_family_review": false,
+    "formal_proof_verification": false
+  },
+  "acceptance_effect": {
+    "milestone_status_changes": [],
+    "milestone_grade_changes": [],
+    "Wilson_score_increment": "0",
+    "overlap_score_increment": "0",
+    "ledger_files_changed": false
+  }
+}
