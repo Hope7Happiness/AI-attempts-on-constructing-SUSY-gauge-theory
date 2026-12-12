@@ -6214,3 +6214,48 @@ generated interacting outputs. The next requirement is the original
 physical source/activity bound under the actual gauge conditional
 integration, with its complementary domain and next-input conditions.
 No scientific status, grade, weight or score changes.
+
+## 12 December 2026 — Wilson physical endpoint and signed-source supplier audit
+
+Issue #270; task `november-majorana-source-pressure-20261201`;
+route `wilson_majorana`. Human operator: Li Botao. Audit and calculation:
+ChatGPT GPT-6 Astra Pro, agent `/root/wilson75`. Distinct internal AI scope
+review: agent `/root/gate_audit75`; root read the endpoint source, signed
+normalization, audit and calculation. Inspected main
+`64c71169bc8e64d511c79e6a0814c296cbf57b78`, PR53
+`5884e998493c44981587568f31c21cfe000da252`, and PR303
+`a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0`; their cited Wilson inputs
+are unchanged at publication base `4ef72591b174e767c0d2308d10e77ffbb75bbb7a`.
+
+The [audit](n1/research/november_majorana_transfer_20261201/wilson_critical_endpoint_supplier_audit_dec12.md)
+recovers the already-main signed bound
+`1 <= integral exp(-beta E) max_k(c/beta)^k F_k / Z_m <= 1+C exp(-c beta^2)`
+at each fixed strict-subpole margin, with all seams and source degrees.
+The [full bounded-row consequence](n1/research/november_majorana_transfer_20261201/wilson_subpole_physical_rows_dec12.md)
+has physical coefficient factor `(beta B_F/c)^k`, with
+`B_F <= (ell/N) sum_j R_j^-4`. Every even subset and parity-zero odd
+subset remains, including saturated coefficients. This is an application
+of existing results, not a newly proved signed-normalization theorem.
+
+The existing physical endpoint theorem requires
+`liminf(-beta m_N) >= b_pole` for nonzero supersymmetric translations,
+under its physical-word and common-domain hypotheses. Thus the strict
+subpole regime is excluded as the nontrivial target under those hypotheses;
+it is not merely an unknown inclusion of the critical mass. Ultraviolet
+measurement roots matching the leading coefficient can still have null odd
+propagation. The audit preserves the corresponding fixed-period and
+growing-period calendar qualifications.
+
+The PR-only prescribed-terminal source estimate keeps `V_j <= c_* beta`.
+PR303 R168 supplies its selected second-fiber gap and twice-retained
+Hessian on the stated positive representative and open branch; covariance
+of remaining conditional means over held exteriors remains unpaid.
+The [separate scope review](n1/research/november_majorana_transfer_20261201/wilson_critical_endpoint_scope_review_dec12.md)
+does not approve those entire branches. Sixteen immutable source records
+are linked in the [manifest](n1/research/november_majorana_transfer_20261201/wilson_critical_endpoint_sources_dec12.json),
+without duplicating their files.
+
+Next requirement: original full source/current and conditional estimates
+at the pole endpoint or in a proved critical neighborhood, with physical
+normalization on that same trajectory. No criterion, weight, grade or
+scientific score changes.

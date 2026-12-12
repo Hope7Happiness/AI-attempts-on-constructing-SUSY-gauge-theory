@@ -1,5 +1,29 @@
 # November sources: Majorana pairs and pressure at the physical Ward mass
 
+## 12 December audit: the physical endpoint and strongest source supplier
+
+The [supplier audit](wilson_critical_endpoint_supplier_audit_dec12.md)
+recovers the already-proved strict-subpole signed normalization and locates
+its exact copy on main. The [complete bounded-row calculation](wilson_subpole_physical_rows_dec12.md)
+retains every source subset and extends the later displayed microscopic
+negative tube by applying that existing theorem. It adds no new
+signed-normalization result.
+
+The cited physical endpoint theorem shows, under its original
+physical-word and common-supercharge-domain hypotheses, that a nonzero
+supersymmetric translation requires `liminf(-beta m_N) >= b_pole`.
+Fixed strict-subpole bounds therefore cannot certify the intended
+nontrivial limit. Matching the leading endpoint coefficient alone is
+insufficient: the cited ultraviolet-root example still has null odd
+physical propagation.
+
+The [distinct internal AI review](wilson_critical_endpoint_scope_review_dec12.md)
+checks this domain inference, exact physical-row scaling and immutable
+source provenance. It also records the limited scope of the prescribed
+late-terminal hierarchy and PR303 R168's two retained integrations.
+The remaining held-exterior covariance, full critical source/current
+norms and actual Ward trajectory stay open. No gate or grade changes.
+
 ## 12 December 2026 continuation
 
 The [complete signed source-moment estimate](wilson_signed_source_moments_dec12.md)

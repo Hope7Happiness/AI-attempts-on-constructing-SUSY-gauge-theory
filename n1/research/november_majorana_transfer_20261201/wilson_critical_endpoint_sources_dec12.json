@@ -1,0 +1,154 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson75",
+  "date": "2026-12-12 Asia/Shanghai",
+  "scope": "Read-only source recovery, exact bounded-row corollary, scoped review; no criterion or grade change.",
+  "main": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+  "pr303_head": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+  "pr53_head": "5884e998493c44981587568f31c21cfe000da252",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "548321c0d44bf166c895ad11d69bf25978425a54",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "git_blob": "f2f17d338387bba7ef075c905fcffe116fae9151",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/548321c0d44bf166c895ad11d69bf25978425a54/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard.md",
+      "source_key": "inputs/01_signed_subpole.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "git_blob": "ac1c62074de335b7338d19a31d90f461d78eed5d",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_signed_chessboard_review.md",
+      "source_key": "inputs/02_signed_subpole_review.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "git_blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64c71169bc8e64d511c79e6a0814c296cbf57b78/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md",
+      "source_key": "inputs/03_physical_rows.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/joint60_followup_20261209/wilson/physical_sources_negative_tube.md",
+      "git_blob": "32f281e800bb31dc19db7a554b7b9ce3cd5c4081",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64c71169bc8e64d511c79e6a0814c296cbf57b78/n1/research/joint60_followup_20261209/wilson/physical_sources_negative_tube.md",
+      "source_key": "inputs/04_negative_tube.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_prescribed_hierarchy.md",
+      "git_blob": "e190e5aa9469c6f8b6812fc9546a21f0509b169e",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_prescribed_hierarchy.md",
+      "source_key": "inputs/05_prescribed_terminal_hierarchy.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+      "git_blob": "a00ceab94f313d31631ca919a6272ce876516776",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint.md",
+      "source_key": "inputs/06_physical_endpoint.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+      "path": "n1/research/november_d06_rotation_recovery_20261203/adaptive_retained_mask168.md",
+      "git_blob": "5697987cba48bf787370d24995f177f8966d15c3",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0/n1/research/november_d06_rotation_recovery_20261203/adaptive_retained_mask168.md",
+      "source_key": "inputs/07_adaptive_retained_mask168.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+      "path": "n1/research/november_d06_rotation_recovery_20261203/twice_retained_fermion_hessian168.md",
+      "git_blob": "f9cd5eea33e338ded8152cbad29358c09c5a7723",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0/n1/research/november_d06_rotation_recovery_20261203/twice_retained_fermion_hessian168.md",
+      "source_key": "inputs/08_twice_retained_hessian168.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+      "path": "n1/research/november_d06_rotation_recovery_20261203/next168.md",
+      "git_blob": "e9a2a5f99c409db314cc254c06e4e4844a505864",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0/n1/research/november_d06_rotation_recovery_20261203/next168.md",
+      "source_key": "inputs/09_next168.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "64c71169bc8e64d511c79e6a0814c296cbf57b78",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/64c71169bc8e64d511c79e6a0814c296cbf57b78/n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "source_key": "inputs/10_main_subpole_mass_derivatives.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+      "path": "n1/research/november_d06_rotation_recovery_20261203/adaptive_retained_mask_audit168.md",
+      "git_blob": "9369160d37bc79e5aa2cfd3312f4057a52023528",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0/n1/research/november_d06_rotation_recovery_20261203/adaptive_retained_mask_audit168.md",
+      "source_key": "inputs/11_adaptive_retained_audit168.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0",
+      "path": "n1/research/november_d06_rotation_recovery_20261203/twice_retained_fermion_hessian_audit168.md",
+      "git_blob": "98f148a8a659101a82dbe3ebe10e781a149207ec",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8c4e8e99abf24a1b98b48fd45ecac426eaf90b0/n1/research/november_d06_rotation_recovery_20261203/twice_retained_fermion_hessian_audit168.md",
+      "source_key": "inputs/12_twice_retained_audit168.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+      "git_blob": "5bf24fbc348d8b3d0b0438779c2c655c5496df68",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_physical_endpoint_review.md",
+      "source_key": "inputs/13_physical_endpoint_review.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_prescribed_hierarchy_review.md",
+      "git_blob": "ec955e7d88f7234c5e2b771d5599dc92518da871",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_prescribed_hierarchy_review.md",
+      "source_key": "inputs/14_prescribed_terminal_review.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "git_blob": "d062cb9aca38896c799c9aab7014fcb0ee2d4127",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/critical_mass_subpole_separated_sources.md",
+      "source_key": "inputs/15_separated_sources.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "5884e998493c44981587568f31c21cfe000da252",
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges.md",
+      "git_blob": "70e990c0f61d7a4a6322b09f439fdf6c503e69e2",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5884e998493c44981587568f31c21cfe000da252/n1/research/october_ym_majorana_20261124/wilson/signed_window/necessary_mass_for_supercharges.md",
+      "source_key": "inputs/16_supercharge_algebra.md"
+    }
+  ],
+  "publication_base_main": "154e3f550b563977d207c7684456a7356dab35a7",
+  "publication_preparer": "ChatGPT GPT-6 Astra Pro /root/gate_audit75",
+  "publication_note": "Input mirrors are not included; each source_key resolves to its immutable GitHub URL. The original inspected main pin and original authorship are preserved. Publication base adds overlap files only.",
+  "audited_publication_files": [
+    {
+      "filename": "wilson_critical_endpoint_supplier_audit_dec12.md",
+      "git_blob": "c735cfa577e30c7e31b0bc34a751e1fb113b63e9",
+      "sha256": "4ca823c93a0ae840dbdeeffa1ae7b20ef50d15646781c6a26a6db3f642743683"
+    },
+    {
+      "filename": "wilson_subpole_physical_rows_dec12.md",
+      "git_blob": "0d08cefdd4aa71bec732a0985d580cd276827d17",
+      "sha256": "df10931d96c8826217f1c8d629f6b255d1891bb372aff741f857fa95be64b6d1"
+    }
+  ]
+}
