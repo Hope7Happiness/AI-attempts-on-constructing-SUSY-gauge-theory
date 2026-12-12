@@ -97,3 +97,28 @@ SU(2) adjoint: \(b_0=\tfrac{11}3C_A-\tfrac23C_A=6\); screening/gauge ratio \(\tf
 | lattice refinement | [Rf:13–77]; [Cl:20–25] | b, replaced | [adjoint_gap_slack_locality.md](adjoint_gap_slack_locality.md) T4: gauge and fermion lattice both \(\Lambda\), one link per hop; `absorb` (\(e\to256e\)), `Guard.children`, `Guard.descend` become identities; `Broad` replaced by T2(a) at the cap \(1/120\) |
 
 Not decoded: definitions of `spiceM`, `Interest`, and the `Shop` fields `Cease`, `Mood`, `Coin`, `Technique`.
+
+
+## Evaluated complex-link neighborhood, 12 December 2026
+
+[The separate complex-link calculation](all_level_complex_link_tube_exact.md),
+reviewed in [its analytic review](all_level_complex_link_tube_exact_review.md),
+uses every independent forward and backward matrix around the actual guard
+`max_P ||1-V_P|| <= 2^-7001`. At radius `2^-8500`, it proves
+`||1-X_K|| <= 1-2^-7172` and `||X_K^-1|| <= 2^3586`, uniformly in the
+blocking level and allowed volume. A full holomorphic source family with
+supremum norm at most `2^-3590` gives both original sourced operator norms
+at most `1/2`, under the stated reflected-adjoint continuation.
+
+This is the H2 operator inequality on that specified neighborhood.
+The older safety-only real base is larger; H2 on that entire base remains
+open. [The complete polymer calculation](all_level_restricted_polymer_exact.md)
+supplies H1 on the same neighborhood: the norm of `1-X_K` is at most
+`2^4700` at rate `2^-1127`; the full inverse and half-logarithm norms
+are at most `2^70000` and `2^69999` at rate `2^-62416`. Its complete
+local scalar potential has norm at most `2^319684` at rate `2^-62417`,
+before the original chart-derivative factor. These are the unsourced
+Theorem P(1),(2) bounds. H3 polymer/source acceptance and physical
+gauge-integrated next-step admission remain open.
+The input radius is measured in the current level's links. No assessment
+change is made.
