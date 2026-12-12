@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-12",
+  "task": "cliff40-11",
+  "pull_request": 280,
+  "reviewer": "ChatGPT / GPT-6 Astra Pro; delegated agent score_frontier",
+  "original_author": "Google Antigravity (Gemini); human operator Li Botao",
+  "original_head": "085e02ba8ee538ee36cd33da09bffbf7f9bf0789",
+  "independently_fetched_original_blobs": {
+    "README.md": "a7d73a9a5d51a253b21d96f8431ce9f3d9d46842",
+    "SourceRadiusTransportSaturation.lean": "2183630c4e5e840b72e814beb6bd3e9cbb80e2bf",
+    "scope_review.md": "c0057649bb53fcbd89b947c170c5feb8afb266ed",
+    "source_radius_transport_and_saturation.md": "96e12542f072ff6f37e6a0566c7b3383ef035a53",
+    "source_registry.json": "6df732a7fff0440aec44fe874bef8db160b43216",
+    "verify_source_radius_transport_saturation.py": "b1b078529d46fbc11e2b2bde2c6d3786df694b48"
+  },
+  "verdict": "accept corrected packet as explicitly conditional interface; original unrestricted analytic acceptance superseded",
+  "files": {
+    "README.md": {
+      "sha256": "36d0e5ffe942a86eb76733253efb4ce8c620501c67e271713909ee76bf48ea8f",
+      "git_blob": "3f317c2c85af0824d7c9b1faa67f29ff9e14972e",
+      "bytes": 14917
+    },
+    "SourceRadiusTransportSaturation.lean": {
+      "sha256": "c78864f2ef82230d76d321c435c4baaf889c17551099b8b3d964bc5a0e63440d",
+      "git_blob": "2183630c4e5e840b72e814beb6bd3e9cbb80e2bf",
+      "bytes": 56279
+    },
+    "check_integration_scope_20261212.py": {
+      "sha256": "6d1f7551618cc61b340e05ef0833aa58701a8c56f1f674a7c678163d6c773211",
+      "git_blob": "1f5442608ba0fd4571d0d1ddfe596da2e7b1089e",
+      "bytes": 12880
+    },
+    "integration_scope_correction_20261212.md": {
+      "sha256": "7c94838e5bb94d6914c6314309d5ea6ae002e7ef7f986ac436ef0f1029ad3873",
+      "git_blob": "1fbc59273c48431b2dc1a0fc80d81ac032933de3",
+      "bytes": 14857
+    },
+    "scope_review.md": {
+      "sha256": "151d8dd8c4e02711a4870617702ad619b0da0cf70345e0f854fe1df6d238653a",
+      "git_blob": "c0057649bb53fcbd89b947c170c5feb8afb266ed",
+      "bytes": 4527
+    },
+    "source_radius_transport_and_saturation.md": {
+      "sha256": "9eda1f19466b7cfbfbd714b967c35c0130ebce2f466aebb31f77a0138e0a00c4",
+      "git_blob": "75e7882c8b9543e07c924902cf841093f13f03c7",
+      "bytes": 83770
+    },
+    "source_registry.json": {
+      "sha256": "c372363243bbc56e5e21c7bf8de3b1efa4155aeb90e25b45db965a54993b4d9f",
+      "git_blob": "6df732a7fff0440aec44fe874bef8db160b43216",
+      "bytes": 13179
+    },
+    "verify_source_radius_transport_saturation.py": {
+      "sha256": "b481b85154c0382153fe08cd64326683c1f0782f98abbb4c6ba71b5b46e41b8a",
+      "git_blob": "b1b078529d46fbc11e2b2bde2c6d3786df694b48",
+      "bytes": 69554
+    }
+  },
+  "verification": {
+    "original": {
+      "task": "cliff40-11",
+      "issue": 145,
+      "branch": "work/145-november-source-radius-saturation",
+      "base_sha": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "hygiene_audit": {
+        "ast_nodes_audited": 11834,
+        "float_violations": 0,
+        "ascii_checked_files": [
+          "README.md",
+          "SourceRadiusTransportSaturation.lean",
+          "check_integration_scope_20261212.py",
+          "integration_receipt_20261212.json",
+          "integration_scope_correction_20261212.md",
+          "scope_review.md",
+          "source_radius_transport_and_saturation.md",
+          "source_registry.json",
+          "verify_source_radius_transport_saturation.py"
+        ],
+        "status": "PASS"
+      },
+      "suite_1_coupled_transport": {
+        "coarse_nonzero_blades": 92,
+        "z_cond_zero_body": "125681/708750",
+        "gamma_k_min": "37/36",
+        "h_int_sq_collar_ok": true,
+        "max_kappa_r": "1650/1693",
+        "max_kappa_sf": "7524/11851",
+        "shift_lhs": "183216/296275",
+        "rooted_shift_lhs": "366432/296275",
+        "shift_budget": "3/2",
+        "canonical_dilations_L9": {
+          "gluino_spinor_Delta_3_2": 243,
+          "gluino_bilinear_Delta_3": 9,
+          "supercurrent_Delta_7_2": 3,
+          "stress_or_ward_defect_Delta_4": 1
+        },
+        "status": "PASS"
+      },
+      "suite_2_composite_collisions": {
+        "scalar_tadpole": "4788/3797",
+        "pseudoscalar_tadpole": "0",
+        "pp_collision_bubble": "-3240/3797",
+        "status": "PASS"
+      },
+      "suite_3_ward_pushforward": {
+        "generators_verified": [
+          "traceless_axial_gamma5",
+          "traceful_mixed_generator"
+        ],
+        "pre_integration_blades_checked": 256,
+        "coarse_spectators_verified": 3,
+        "status": "PASS"
+      },
+      "suite_4_all_degree_saturation": {
+        "even_masks_verified": 128,
+        "odd_masks_verified": 128,
+        "top_saturation_coeff": "2304/60809",
+        "reciprocal_pf_cm8": "2304/60809",
+        "volume_scaling_top_saturation": {
+          "1": 4,
+          "2": 16,
+          "3": 64
+        },
+        "status": "PASS"
+      },
+      "suite_5_near_zero_quartet_transfer": {
+        "quartet_trajectory": [
+          {
+            "eps": "1",
+            "pf_phys": "4",
+            "pf_fluc": "25/4",
+            "d_coarse_ev": "9/5",
+            "top_eta4_coeff": "-47889/10000"
+          },
+          {
+            "eps": "1/10",
+            "pf_phys": "1/25",
+            "pf_fluc": "49/100",
+            "d_coarse_ev": "9/14",
+            "top_eta4_coeff": "-151641/40000"
+          },
+          {
+            "eps": "1/100",
+            "pf_phys": "1/2500",
+            "pf_fluc": "169/625",
+            "d_coarse_ev": "9/104",
+            "top_eta4_coeff": "-591489/160000"
+          },
+          {
+            "eps": "1/1000",
+            "pf_phys": "1/250000",
+            "pf_fluc": "63001/250000",
+            "d_coarse_ev": "9/1004",
+            "top_eta4_coeff": "-58999041/16000000"
+          },
+          {
+            "eps": "0",
+            "pf_phys": "0",
+            "pf_fluc": "1/4",
+            "d_coarse_ev": "0",
+            "top_eta4_coeff": "-2304/625"
+          }
+        ],
+        "eps0_saturated_eta4_coeff": "-2304/625",
+        "status": "PASS"
+      },
+      "suite_6_low_mode_cofactor_criterion": {
+        "delta_plus": "3/4",
+        "delta_minus": "1/20",
+        "delta_sign": "7/10",
+        "e_w_low": "7/10",
+        "k_cof_envelope": "22371/1280",
+        "lambda_subradius": "448/22371",
+        "normalized_perturbation_norm": "15246288219904/250461854112412881",
+        "status": "PASS"
+      },
+      "suite_7_negative_controls": {
+        "NC1_omitted_denominator_errors": {
+          "1": "81/25",
+          "10": "891/25",
+          "100": "8991/25",
+          "1000": "89991/25"
+        },
+        "NC2_collision_contact_gap": "1",
+        "NC3_broken_ward_nonzero_masks": 7,
+        "NC4_naive_physical_inverse_norms": {
+          "1/10": "10",
+          "1/100": "100",
+          "1/1000": "1000"
+        },
+        "NC4_lifted_schur_norms": {
+          "1/10": "20/7",
+          "1/100": "50/13",
+          "1/1000": "1000/251"
+        },
+        "status": "PASS"
+      },
+      "overall_status": "PASS"
+    },
+    "integration": {
+      "assertions": 26453,
+      "complete_source_masks_checked": 4096,
+      "continued_pfaffian_branch": [
+        "-117/64",
+        "11/16"
+      ],
+      "corrected_pin_bound": "972",
+      "finite_torus": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "incorrect_ward_sign_nonzero_blades": 63,
+      "local_gaussian_quartic": "9/64",
+      "original_head": "085e02ba8ee538ee36cd33da09bffbf7f9bf0789",
+      "preserved_file_sha256": {
+        "SourceRadiusTransportSaturation.lean": "c78864f2ef82230d76d321c435c4baaf889c17551099b8b3d964bc5a0e63440d",
+        "scope_review.md": "151d8dd8c4e02711a4870617702ad619b0da0cf70345e0f854fe1df6d238653a",
+        "source_registry.json": "c372363243bbc56e5e21c7bf8de3b1efa4155aeb90e25b45db965a54993b4d9f",
+        "verify_source_radius_transport_saturation.py": "b481b85154c0382153fe08cd64326683c1f0782f98abbb4c6ba71b5b46e41b8a"
+      },
+      "residual_moments": [
+        "30",
+        "96/5"
+      ],
+      "saturated_nonzero_cofactors": 16,
+      "saturated_zero_cofactors": 1965,
+      "scope": "finite exact controls; physical conditional suppliers remain obligations",
+      "score_change_requested": false,
+      "site_pin": "583443/1024",
+      "spin_color_coordinates_per_site": 12,
+      "status": "PASS"
+    },
+    "fresh_lean_run": false
+  },
+  "remaining_physical_suppliers": [
+    "complete supported block/source-product row bounds with all gauge reads",
+    "common-root derivative transport with a separate paid support-exponent reserve",
+    "complete residual-Pfaffian forest atom and jet/tree majorants",
+    "actual H-10 conditional chart with entire Gaussian exponent admitted",
+    "joint gauge-and-gluino supersymmetry Ward variation",
+    "all-depth radius and trajectory supplier bounds",
+    "terminal signed vacuum screen and cofactor envelope"
+  ],
+  "source_field_contact_deletions": false,
+  "remote_mutations": false,
+  "score_change_requested": false,
+  "additional_review_source": {
+    "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+    "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+    "blob": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+    "scope": "common-root ordered-derivative transport and separate support reserve"
+  },
+  "distinct_review_contributions": [
+    "analytic Pfaffian branch instead of principal scalar root",
+    "explicit (18)--(20) assumptions in Theorem 3A(2)",
+    "paid common-root product supplier before the shift estimate"
+  ],
+  "historical_signed_review_byte_identical": true
+}
