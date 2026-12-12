@@ -7837,3 +7837,86 @@ Next bound the remaining cofactor for several low quartets and
 separated chiral profiles under the original gauge weight.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Strip estimates and the first pressure correction for both regulators
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18 at the Wilson B08 interface. Input main
+**9cc248044e78044d4f25d7c2b365d0b67b80a875**.
+Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
+
+The first missing estimate was a simultaneous bound on the
+transport errors after projection onto a small spectral space.
+For the original thermal families at $V=N^4$ and $\beta/\log N$
+in a compact positive interval, put $q=\beta^{-1/3}$. The
+resulting all-slot count at height $t\ge0$ satisfies
+
+$$
+  \operatorname{Tr}\Pi_t\le C_B V(t^4+q^4)
+$$
+
+except at pure cost $e^{-BVq^2}$. For positive $t\to0$ with
+$q/t\to0$ and $m/t\to\alpha$, the leading count divided by
+$Vt^4$ is $(1-\alpha^2)_+^2$ times $3/(8\pi^2)$ on Wilson
+and $6/\pi^2$ on overlap. The degree proof records the positive
+laws and the original-divisor exceptional estimates separately.
+The Wilson comparison keeps the actual signed partition. With
+the respective first corrections $a(m)$ the pressure result is
+
+$$
+ \left|\frac{\beta}V\log\frac{Z_m}{Z_{\rm g}p_{m,\rm f}}-a(m)\right|
+                      \le C\beta^{-1/220}.
+$$
+
+Wilson uses all sufficiently large integer sides and
+$-M\beta^{-1/4-1/440}\le m\le m_1$ for fixed positive $M,m_1$.
+Overlap uses $N=32\cdot3^j$, $0\le m\le1$ and the entire collar.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [Wilson clipping](n1/research/joint65_20261211/wilson_clipped_rows_dec12.md) | [a3692eb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a3692eb1715cd1563bf41fe4c18118a5ec70b7e3) | [2,522](n1/research/joint65_20261211/reviews/wilson_clipped_rows_dec12_review.md) | 13,986 |
+| [Joint strips](n1/research/joint65_20261211/joint_strip_law_dec12.md) | [6e5b676](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e5b6762b4bffa3de8b90c625bcbe481766b7842) | [9,946](n1/research/joint65_20261211/reviews/joint_strip_law_dec12_review.md) | 54,248 |
+| [Projected residuals](n1/research/joint65_20261211/joint_projected_residual_dec12.md) | [4c2e1fa](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4c2e1fa2ab6ae98d240138b217c1178c38273a70) | [52,436](n1/research/joint65_20261211/reviews/joint_projected_residual_dec12_review.md) | 27,015 |
+| [Two-sided trace](n1/research/joint65_20261211/joint_two_sided_trace_dec12.md) | [d505066](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d5050662939f9eae94e5ea8c3ac930bc74ee2f63) | [18,538](n1/research/joint65_20261211/reviews/joint_two_sided_trace_dec12_review.md) | 6,282 |
+| [Signed Wilson rows](n1/research/joint65_20261211/wilson_signed_comparison_dec12.md) | [cc081c0](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/cc081c029e029bc863b06ce40eb4480b15935abf) | [9,976](n1/research/joint65_20261211/reviews/wilson_signed_comparison_dec12_review.md) | 10,164 |
+| [Spectral kernels](n1/research/joint65_20261211/joint_spectral_kernel_dec12.md) | [ed070fb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed070fb85cd0b5b54efc67d6a7165c95d2939790) | [8,695](n1/research/joint65_20261211/reviews/joint_spectral_kernel_dec12_review.md) | 6,544 |
+| [Prescribed degree](n1/research/joint65_20261211/joint_degree_law_dec12.md) | [c2b816f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2b816fc45a5525e8c9d244eb85c8acbcc54eab2) | [23,110](n1/research/joint65_20261211/reviews/joint_degree_law_dec12_review.md) | 26,855 |
+| [Signed quartic estimate](n1/research/joint65_20261211/wilson_quartic_dec12.md) | [05657d7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/05657d7bbbc9fd9a480c0a0f13ba5994e53fe8c4) | [30,660](n1/research/joint65_20261211/reviews/wilson_quartic_dec12_review.md) | 8,264 |
+| [Pressure integrals](n1/research/joint65_20261211/joint_pressure_integral_dec12.md) | [d60c961](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d60c961bd7e1dedecddad16c665f0a551599f147) | [4,376](n1/research/joint65_20261211/reviews/joint_pressure_integral_dec12_review.md) | 25,925 |
+
+OpenAI Codex GPT-6 /root/overlap_review supplied the technical
+reviews. [Separate scope review](n1/research/joint65_20261211/reviews/joint_strip_scope_dec12.md)
+by /root/scope. Both are internal AI reviews. This packet also
+includes the [extended scope review](n1/research/joint65_20261211/reviews/overlap_opening_scope_dec12.md)
+for #533, which now covers the fourth proof on terminal words
+and currents. Its original three-result review was merged before
+that extension arrived.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_clipped_rows_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_strip_law_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_projected_residual_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_two_sided_trace_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_signed_comparison_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_spectral_kernel_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_degree_law_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_quartic_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_joint_pressure_integral_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+Python 3.14.3 with SymPy 1.14.0 passed 179,283 submitted
+finite assertions. The technical reviews report 160,259
+independent assertions. Index, ledger, coordination and
+whitespace checks passed. No grade changes. The counting
+limit stops above physical resolution. A bound on the log
+cost per site still permits an extensive total loss. Next
+control the physical low-mode contributions in the original
+normalization and the signed mass interval needed for tuning.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
