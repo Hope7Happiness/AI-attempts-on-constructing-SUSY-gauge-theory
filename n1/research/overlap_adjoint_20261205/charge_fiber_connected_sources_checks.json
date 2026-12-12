@@ -1,0 +1,59 @@
+{
+  "activation_bound_rational_rhs": "35627280580125/211378241536",
+  "arithmetic": "exact rational and Q(sqrt(3)); no floating point",
+  "classical_covariance_resolvent_checks": 6561,
+  "complete_coefficients_per_history": 4096,
+  "complete_four_state_histories": 4,
+  "complete_joint_tags_per_explicit_fixture": 12,
+  "complete_remainder_norm_rational_upper": "3500023500408801938662995646021766703/8129446646277646054359058263100905701080712609792",
+  "complete_unblocking_coefficients_checked": 1024,
+  "conditional_dirichlet_checks": 81,
+  "connected_coefficients_checked_by_exact_reexponentiation": 4096,
+  "connected_nonzero_degrees": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "fixture_conditional_odds_upper": "1875/189728",
+  "full_congruence_entries_checked": 1152,
+  "geometric_grid_checks": 63,
+  "negative_controls_detected": 6,
+  "nonextensive_sensitivity_checks": 400,
+  "pinned_inputs": 5,
+  "prior_complete_source_controls": [
+    {
+      "all_charge_pairs": 6,
+      "complete_external_coefficients_checked_per_charge_pair": 64,
+      "d1": "0",
+      "d2": "1",
+      "fine_coordinates": 24,
+      "full_tensor_polynomial_dimension_by_exact_factorization": 68719476736,
+      "negative_controls_detected": 3,
+      "nonzero_coefficients_per_charge_pair": 14,
+      "original_fine_source_tags": 24,
+      "original_vacuum_all_twelve_coordinates_per_site": "0",
+      "original_vacuum_per_charge_pair": "0",
+      "retained_coordinates": 12
+    },
+    {
+      "all_charge_pairs": 6,
+      "complete_external_coefficients_checked_per_charge_pair": 64,
+      "d1": "1/4",
+      "d2": "1",
+      "fine_coordinates": 24,
+      "full_tensor_polynomial_dimension_by_exact_factorization": 68719476736,
+      "negative_controls_detected": 3,
+      "nonzero_coefficients_per_charge_pair": 18,
+      "original_fine_source_tags": 24,
+      "original_vacuum_all_twelve_coordinates_per_site": "1/4096",
+      "original_vacuum_per_charge_pair": "1/4",
+      "retained_coordinates": 12
+    }
+  ],
+  "quartic_covariance_identity_checks": 495,
+  "remaining_conditional_mean_covariance": "9657249077443711005000/36501160274512670562300523",
+  "scope": "finite algebraic controls only; original conditional gauge law and uniform analytic bounds are proved in the note and pinned inputs",
+  "status": "PASS",
+  "zero_vacuum_saturation": "all four zero modes retained; original top source is exactly one"
+}

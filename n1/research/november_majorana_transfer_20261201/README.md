@@ -469,3 +469,36 @@ arbitrary other composite insertions remain open. It earns no new atomic
 credit. The [current gate audit](../joint65_20261211/reviews/both75_remaining_gates_20261212.md)
 identifies the unchanged B08 and C14--C18 obligations that would bring both
 routes to exactly 75.
+
+
+## Signed pressure on the full mass interval above minus one, 12 December 2026
+
+The [original signed pressure theorem](wilson_signed_pressure_dec12.md)
+establishes the fixed-coupling thermodynamic pressure for every `m > -1`.
+It includes both the infinite-spatial limit at fixed time extent and the
+joint rectangular limit of all four periods, with unrestricted aspect
+ratios. The ordinary physical thermal spin structure has the same limits
+as the all-antiperiodic spin structure. Their finite pressure difference
+is at most `24/(m+1) * (1/L_1+1/L_2+1/L_3)`.
+
+The proof uses the complete positive canonical transfer, its original
+Berezin normalization, all Fock states, and a full signed seam interpolation.
+It also transfers the exact log-mass convexity and scalar-response bounds
+to the thermodynamic limit. For spatial cubes, `-1 < m <= 0` and even
+`N_t >= 4`, the finite-to-infinite spatial pressure error is bounded by
+`72(1+beta)/L - 6 log(1+m)`. In the window `m=-b/beta`, `beta>b>0`, this is
+at most `72(1+beta)/L + 6b/(beta-b)`; no strict-subpole restriction is used.
+
+The [separate internal AI review](wilson_signed_pressure_review_dec12.md)
+accepts the theorem at this scope. The [checker](check_wilson_signed_pressure_dec12.py)
+passes 337 exact assertions. Its [finite receipt](wilson_signed_pressure_checks_dec12.json),
+[nine-source manifest](wilson_signed_pressure_sources_dec12.json), and
+[review receipt](wilson_signed_pressure_review_receipt_dec12.json) distinguish
+finite algebra from the analytic pressure proof. Only the two historical
+or foreign inputs are vendored; current inputs retain their repository paths.
+
+This supplies pressure and its stated comparison errors. It does not
+establish the critical mass, convergence of the running pressure, the
+prescribed vacuum-scalar cancellation, or uniformly normalized physical
+source ratios through the scale induction. C18 remains partial; no new
+atomic credit is requested.
