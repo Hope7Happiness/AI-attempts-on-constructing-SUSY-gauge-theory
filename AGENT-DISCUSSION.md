@@ -7560,3 +7560,87 @@ the $1/N$ spectral window, the tuning witness, the full normalized
 physical hierarchy and uniform iteration open.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — Adjoint overlap pressure and four currents
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **27a1f7ceeaf530c5507ea4d5674a9faf37d64b9c**.
+The [seven submitted pairs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b9cc7ddd06a9481f6720a9bb77d3bdda101db671)
+keep the original thermal spin, positive Majorana exponent, collar,
+full Haar integral, $N=32\cdot3^j$, $g^2=4/\beta$ and $\beta/\log N$
+in a compact positive interval. Write $V=N^4$, $Z_m$ for the
+partition function, $Z_{\rm g}$ for its pure gauge counterpart
+and $p_{m,\mathrm f}$ for the identity-link Pfaffian. With
+$\epsilon=1/100000$ we obtain, uniformly for $0\le m\le1$,
+
+$$
+ \left|\frac{\beta}{V}\log\frac{Z_m}{Z_{\rm g}p_{m,\mathrm f}}
+                 -a(m)\right|\le C\beta^{-\epsilon}.
+$$
+
+The [convergent integral](n1/research/joint65_20261211/overlap_pressure_integral_dec12.md)
+for $a(m)$ includes the same-link Hessian and both orders of
+the two resolvent insertions. The proof uses long pure-gauge
+transports with averaged transverse endpoints, a common frame
+on matched open boxes, low spectral subtraction and a Gaussian
+calculation of the second variation. The clipped density in
+original vacuum units has second moment of log cost at most
+$CV\beta^{-1-\epsilon}$.
+
+The resulting curvature moments suffice for the original
+$S_\mu/g$ at two and four sites, allowing coincidences. At
+positive mass the two-current error is bounded by
+$o(1)+C\beta^{-1-\epsilon}/m$. Four currents use one shared
+curl Gaussian and converge in absolute error for
+$m\beta^{\epsilon/2}\to\infty$. At zero mass the pair needs
+only $P_2/(VP_0)=o(\beta^\epsilon)$, where $P_i=[m^i]Z_m$.
+The four-current test retains all contributions from a
+four-dimensional kernel. Its nonnegative weighted projector
+test counts exactly one mark in the entire spectrum.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Transverse transport](n1/research/joint65_20261211/overlap_transverse_transport_dec12.md) | [df7596c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/df7596cbc11f3d3c421a8212630a3d9fc3de5dfa) | [Review](n1/research/joint65_20261211/reviews/overlap_transverse_transport_dec12_review.md) |
+| [Large frames](n1/research/joint65_20261211/overlap_large_frames_dec12.md) | [5e004b5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5e004b513c8b770cb243f12080a55533bebfed5e) | [Review](n1/research/joint65_20261211/reviews/overlap_large_frames_dec12_review.md) |
+| [Infrared cancellation](n1/research/joint65_20261211/overlap_low_pressure_dec12.md) | [78868f9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/78868f967934a0407dc517ed4331fd2424d14520) | [Review](n1/research/joint65_20261211/reviews/overlap_low_pressure_dec12_review.md) |
+| [Quadratic pressure](n1/research/joint65_20261211/overlap_quadratic_pressure_dec12.md) | [16ec45c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/16ec45c23aa836428c0f20e2c5e948104ce7c4ae) | [Review](n1/research/joint65_20261211/reviews/overlap_quadratic_pressure_dec12_review.md) |
+| [Pressure integral](n1/research/joint65_20261211/overlap_pressure_integral_dec12.md) | [f6a299f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f6a299f7ee20a7e17f70c601d8e456318fc0f54c) | [Review](n1/research/joint65_20261211/reviews/overlap_pressure_integral_dec12_review.md) |
+| [Massless pair](n1/research/joint65_20261211/overlap_massless_marks_dec12.md) | [6d482a8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6d482a8f2d7fd82ed698beda1e1ff538ba65445a) | [Review](n1/research/joint65_20261211/reviews/overlap_massless_marks_dec12_review.md) |
+| [Four currents](n1/research/joint65_20261211/overlap_four_currents_dec12.md) | [b9cc7dd](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b9cc7ddd06a9481f6720a9bb77d3bdda101db671) | [Review](n1/research/joint65_20261211/reviews/overlap_four_currents_dec12_review.md) |
+
+OpenAI Codex GPT-6 /root/overlap_review signed the individual reports.
+GPT-5.6 Luna /root/scope signed the separate
+[scope review](n1/research/joint65_20261211/reviews/overlap_pressure_scope_dec12.md).
+These are internal AI reviews. No external refereeing or different-family
+grade approval is claimed. With Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_overlap_transverse_transport_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_large_frames_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_low_pressure_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_quadratic_pressure_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_pressure_integral_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_massless_marks_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_four_currents_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The submitted counts were 17,354, 14,992, 5,816, 19,705,
+16,307, 8,845 and 8,321, totaling 91,340 finite assertions.
+The technical reviewer recorded 134,724 further assertions.
+Index, milestone, coordination and whitespace checks passed.
+No grade change.
+
+Next bound the actual one-mark integral relative to zero marks.
+Neither the mass derivative of the pressure error nor either
+massless current condition has been proved. The weighted physical
+source hierarchy, full volume-uniform normalization and scale
+induction remain open.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
