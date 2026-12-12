@@ -1,0 +1,6 @@
+'SeparatedClusters.even_remaining' depends on axioms: [propext, Quot.sound]
+'SeparatedClusters.even_positive_edges' depends on axioms: [propext, Quot.sound]
+'SeparatedClusters.triple_product_split' depends on axioms: [propext]
+'SeparatedClusters.third_cumulant_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeparatedClusters.matched_wick_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeparatedClusters.two_term_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
