@@ -26,8 +26,9 @@ $$
 
 Here $L_s$ is exactly the analytic comparison in §4 of the
 cited proof. The upper estimate holds on the disks too.
-Consequently (1) with changed constants also holds for the
-absolute values of all the following ratios off the disks:
+Consequently outside the disks the absolute value of each
+of the following ratios is between $e^{-CM(1+\log(1/h))}$
+and $e^{CM(1+\log(1/h))}$, increasing $C$ if necessary.
 
 $$
  \frac{P}{Z_N^2},\qquad \frac{\widehat\delta}{Z_N^2},
@@ -37,8 +38,9 @@ $$
 $$
 
 The derivative in (2) uses the fourth polynomial divided by
-$\widehat\delta^2$. These are two-sided size bounds. In
-particular no sign follows.
+$\widehat\delta^2$. The lower estimate on the denominator in
+(1) costs the factor with $\log(1/h)$ in the upper estimate
+on each ratio as well. No sign follows.
 
 For the proof assemble the zero lists in (8) of the cited
 proof into one multiset of length $n\le CM$. For $n=0$ no
@@ -96,7 +98,7 @@ $$
 $$
 
 Indeed the pointwise estimate in
-[`2,4 of the zero estimate](wilson_ward_zero_count_dec12.md)
+[Sections 2 and 4 of the zero estimate](wilson_ward_zero_count_dec12.md)
 for each vacuum or two-row minor in units $|L_s(m)|$ is
 bounded by
 
