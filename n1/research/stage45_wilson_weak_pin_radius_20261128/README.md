@@ -11,3 +11,5 @@ Distinct [cross-family source review](https://github.com/lbotao399-stack/AI-atte
 - `two_level_thermal_pin_obstruction.md` and its verifier: existing #205’s exact zero mode of the **joint two-stage** Wilson pin at a compact AP holonomy, plus loss of accretivity for the same history at negative mass. This is not an average under the gauge law and does not contradict a first-layer averaged gap.
 
 - `wilson_w5_two_level_global_rate.md`: #205’s reviewed nonnegative-mass scalar weak-coupling rate after two exact Wilson blocks, with the coherent identity estimate and one-link normalizing factor written in place. The result is uniform in compact terminal fields but is not a negative-mass or all-source statement.
+
+- `frustrated_w5_rare_cap_obstruction.md`: #205’s explicit frustrated center torus. The cost mismatch rules out the published rare allocation for that prescribed one-step reference even after a common vacuum shift. It does not rule out another reference or all W5 approaches.
