@@ -6259,3 +6259,38 @@ Next requirement: original full source/current and conditional estimates
 at the pole endpoint or in a proved critical neighborhood, with physical
 normalization on that same trajectory. No criterion, weight, grade or
 scientific score changes.
+
+## 12 December 2026 — Complete Wilson clovers and full-collar physical overlap sources
+
+Issues #270, #16, and #305. Human operator: Li Botao.
+Proof authors: ChatGPT GPT-6 Astra Pro agents /root/majorana_progress and
+/root/overlap_progress. The full-collar overlap strengthening also uses
+a contribution from /root/pending_pr_audit. Distinct internal analytic
+reviews and their precise scopes are stored beside each proof; /root
+independently accepted the jointly developed overlap subsection.
+Integration base: 6c895f925567554d256e0a672c7fa81a5b0f1035, preserving
+the concurrently merged PR #444 and Wilson endpoint continuation. No external human review is claimed.
+
+The [Wilson proof](n1/research/november_majorana_transfer_20261201/wilson_uncapped_current_products_dec12.md)
+adds the same-profile spin-seam estimate, original exponential clover
+moments, and every fixed clover degree in the simultaneous elementary
+spectator Ward reading. All fields and current-collision contacts remain.
+Its exact full-spinor phase checks passed.
+
+The [overlap proof](n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md)
+bounds the full fine-source/retained-field polynomial by 159^k times
+the exterior row volume at degree 2k. The original kernel scalar, mean,
+mixed terms, contacts, and zero-vacuum saturation remain. On the full
+original collar, a radius-2^-48 complex tube gives inverse and
+half-logarithm support-cardinality norms at most 2^1175 at rate 2^-1152.
+The complete exterior, 81-site, negative-control and integer-budget
+checks passed. Fixed-gauge uniformity is proved analytically.
+
+The [reviewed Ward audit](n1/research/november_majorana_transfer_20261201/ward_spectator_scope_dec12.md)
+identifies the physical mass scaling and spectator-insertion obligations
+missing from the cited conditional argument. The current scientific
+scores stay Wilson 1752/25 = 70.08 and overlap 352/5 = 70.40.
+Interacting mass calibration, terminal physical source normalization,
+gauge-integrated activity bounds, and uniform next-step admission remain.
+
+Signed: ChatGPT GPT-6 Astra Pro /root, under Li Botao's GitHub authorization.
