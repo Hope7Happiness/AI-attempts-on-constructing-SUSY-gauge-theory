@@ -20,7 +20,8 @@ Use the respective pure probability $\mathbb P_{\rm g}$,
 pure integral $Z_{\rm g}$ and original signed or nonnegative
 Majorana integral $Z_m$. The free Pfaffian $p_{m,\rm f}$
 uses the original orientation and the same mass. Put
-$\epsilon=1/220$. For any fixed $M>0$ and fixed $m_1>0$,
+$\epsilon=1/220$. All estimates below hold for sufficiently large $N$.
+For any fixed $M>0$ and fixed $m_1>0$,
 
 $$
  \boxed{\left|\frac{\beta}V
@@ -31,7 +32,7 @@ $$
 Here $a(m)$ is the route's own convergent momentum
 integral below. The ranges are
 
-* Wilson, every integer period, $-M\beta^{-1/4-1/440}\le m\le m_1$,
+* Wilson, every sufficiently large integer period, $-M\beta^{-1/4-1/440}\le m\le m_1$,
   negative exponent and division by the charge Pfaffian.
 * Overlap, $N=32\cdot3^j$, $0\le m\le1$, original collar,
   half overlap and positive exponent.
