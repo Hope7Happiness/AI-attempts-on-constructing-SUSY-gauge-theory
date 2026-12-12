@@ -7782,3 +7782,58 @@ or a controlled residual on the original family. The exceptional
 disks can still contain the prescribed mass or a common root.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — A collective estimate for the lowest neutral overlap quartet
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap, C14 and C18.
+Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
+Input main **7cd04130c4fd087b984ac7ce257df1064d7c31ed**.
+The first missing estimate was a gain over the one-link bound
+on the undivided cofactor. Use the original thermal massless
+measure, $V=N^4$, $L=\lfloor V^{1/8}\rfloor$ and
+$s_*=\sqrt L/(\beta V)$. On the positive gauge locus keep
+all fermionic zeros in [class (1)](n1/research/joint65_20261211/overlap_joint_opening_dec12.md).
+For its hard product $p_h$ and lowest quartet value $\sigma$,
+
+$$
+ \frac{s_*^2}{Z_0}\int_{\mathcal A}p_h\,d\mu_\beta\le C,\qquad
+ \mathbb P_0(\mathcal A,\sigma\le s)\le C(s/s_*)^6
+                    \quad(0<s\le s_*).
+$$
+
+This improves the admitted product of terminal visibilities
+by $\sqrt L$. The two-current comparison retains the unresolved
+signed soft line and the four-current comparison retains the
+positive mark on the complement, including singular saturation.
+
+| Proof | Commit | Technical review |
+|---|---|---|
+| [Simultaneous variations](n1/research/joint65_20261211/overlap_many_links_dec12.md) | [ca65812](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ca6581287974d3e017ae0b2141836a29511f4ca9) | [Review](n1/research/joint65_20261211/reviews/overlap_many_links_dec12_review.md) |
+| [Cofactor integral](n1/research/joint65_20261211/overlap_joint_opening_dec12.md) | [8fd794c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8fd794c10f6d744f8e3f2ab701c40142143b191a) | [Review](n1/research/joint65_20261211/reviews/overlap_joint_opening_dec12_review.md) |
+| [Density](n1/research/joint65_20261211/overlap_joint_density_dec12.md) | [94f3290](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/94f3290154bde3e3619629f5fb4b4d5aaca987a5) | [Review](n1/research/joint65_20261211/reviews/overlap_joint_density_dec12_review.md) |
+| [Terminal words and currents](n1/research/joint65_20261211/overlap_opening_sources_dec12.md) | [32cc8b0](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/32cc8b0b4cfa518c058d2933563b7a5739f2140c) | [Review](n1/research/joint65_20261211/reviews/overlap_opening_sources_dec12_review.md) |
+
+Technical reviews by OpenAI Codex GPT-6 /root/overlap_review.
+[Separate scope review of the first three results](n1/research/joint65_20261211/reviews/overlap_opening_scope_dec12.md).
+Both are internal AI reviews. The cofactor review covers the
+gauge-locus clarification at 8fd794c.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_overlap_many_links_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_joint_opening_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_joint_density_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_opening_sources_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four checkers passed 42,684 finite assertions. The technical
+reviews record 1,074,622 independent assertions. Index, ledger,
+coordination and whitespace checks passed. No grade changes.
+Next bound the remaining cofactor for several low quartets and
+separated chiral profiles under the original gauge weight.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
