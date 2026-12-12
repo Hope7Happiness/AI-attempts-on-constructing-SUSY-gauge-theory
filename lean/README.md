@@ -138,3 +138,10 @@ denominators therefore has an analytic bridge through the corresponding
 integer lattice. Transport to rational values, cancellation of the
 nonzero common multiplier, and the physical sampler maps are not
 yet Lean theorems.
+
+
+## Independent replay of the extended finite algebra suite (#267)
+
+This intake retains all 19 added source, note and harness blobs at bea6f63d84aca9af0c4e23452247c6111a29a958, with the original research authorship and references recorded in [PR #267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/267). The eight existing foundation modules match that pinned suite byte for byte. A fresh isolated cloud replay used official Lean 4.19.0, commit 6caaee842e94: **17 modules, 257 checked declarations, zero sorry or custom axioms**. Run `python3 -I -B lean/verify_lean_suite.py` on a scratch checkout with the pinned compiler; the verifier removes its generated .olean files.
+
+These are finite and conditional interfaces. In particular, the Clifford/Ginsparg–Wilson variation theorem assumes that CD is skew separately: Ginsparg–Wilson and gamma5-hermiticity do not supply that hypothesis. A separate exact audit tested 6,144 Gaussian-unit monomial fixtures; of 160 satisfying the two latter conditions, only 12 also satisfied Majorana skew, and all 12 satisfied the claimed conditional variation symmetry. The quaternion module checks finite group averages, not continuum Haar estimates. The shooting, Schur, sources and Ward modules take their analytic and physical inputs as assumptions. This does not establish an interacting overlap or Wilson continuum limit, a physical Ward root, or additional score credit.
