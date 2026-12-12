@@ -1,0 +1,47 @@
+{
+  "arithmetic": "Python Fraction and integers only; no floating point",
+  "assertions": 14228,
+  "exterior_fixture": {
+    "coefficients_retained": 64,
+    "copies": "Both two equal copies and three unequal probability weights",
+    "fixtures": 32,
+    "generators": 6
+  },
+  "full_weighted_fixture": {
+    "complete_row_positions_per_site": 12,
+    "fixtures": 12,
+    "periods": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "scope": "Complete invertible-weight operator identity; not a physical Haar integration",
+    "sites": 36,
+    "total_coordinates": 432
+  },
+  "limitations": [
+    "Finite exact checks do not establish physical Haar moments or continuum uniformity.",
+    "The inverse and derivative estimates use the analytic input at strictly positive mass.",
+    "A fieldwise derivative is not a derivative of the probability law.",
+    "No massless hierarchy, coarse/frame mean control or score change is claimed."
+  ],
+  "original_comment_checks": {
+    "author_claim": 15250,
+    "language": "JavaScript BigInt",
+    "status": "Author-reported, not replayed; original executable unavailable"
+  },
+  "result": "PASS",
+  "sections": {
+    "all_three_quartic_pairings": 480,
+    "complete_three_copy_exterior": 4096,
+    "complete_two_copy_exterior": 4096,
+    "exact_constants": 13,
+    "four_dimensional_row_sum": 72,
+    "full_weighted_block": 49,
+    "geometric_constant": 200,
+    "mass_derivative_constants": 4100,
+    "mass_windows": 42,
+    "periodic_squared_weights": 1080
+  }
+}

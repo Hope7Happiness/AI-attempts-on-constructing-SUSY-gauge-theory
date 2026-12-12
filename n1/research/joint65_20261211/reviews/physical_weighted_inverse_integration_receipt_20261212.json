@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "pull_request": 520,
+  "parent_research_commit": "27c360b674ba700bd1e7e0e0ed0a040c973c7e23",
+  "main_base": "60365c80717ba44e5690508e63f7606e742e666f",
+  "bound_artifacts": {
+    "physical_weighted_inverse_20261212.md": "164de15800c31f1c065bb4628f9b44852ac9d063",
+    "terminal_weighted_inverse_corollary_20261212.md": "28a223f64ee147e8caf12c99fef3c17e2c900673",
+    "check_physical_weighted_inverse_20261212.py": "fefe79f10420af8827b686a601555fa22dd2cc94",
+    "physical_weighted_inverse_20261212_checks.json": "f7c80ae1ce02967120b2268b2ab8c8c7cfe2e0d0",
+    "physical_weighted_inverse_20261212_sources.json": "425439dbd0f94db44ea55efbc12071d90896640c",
+    "reviews/physical_weighted_inverse_review_20261212.md": "72f7d6430dbae5c365379703d2082e8641b6a035",
+    "reviews/physical_weighted_inverse_review_receipt_20261212.json": "b96c1c7ad454eb602150e4b674d664ca23293fbe"
+  },
+  "root_analytic_review": "Read both complete final notes, original physical copy source, exact original comment and six-source record, PR519 source-log and complete gauge-row notes, and separate review. Verified the invertible full weighted vector, all eight hopping incidences, 2048/25088, fieldwise derivative scope, exact terminal b^-2 and source budgets, unchanged contacts, all conditional degrees and full outer mean exponential. No analytic blocker found.",
+  "root_replay": {
+    "command": "python -I -B check_physical_weighted_inverse_20261212.py",
+    "exit_code": 0,
+    "exact_assertions": 14228,
+    "stdout_matches_frozen_receipt_byte_for_byte": true
+  },
+  "source_verification": {
+    "immutable_tree_pins": 6,
+    "exact_local_git_sha1_sha256_and_byte_counts": 6,
+    "original_live_comment_body_matches": true,
+    "original_comment_id": 7655700644,
+    "original_comment_updated_at": "2026-12-12T16:37:03Z"
+  },
+  "original_javascript_assertions": {
+    "count": 15250,
+    "status": "Author-reported, not replayed; executable not attached."
+  },
+  "prior_research_preserved": "Initial PR520 packet and all concurrent PR519 blobs remain unchanged. Original attribution and open-at-record source availability remain accurate.",
+  "ledger_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+  "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+  "scores": {
+    "wilson_majorana": "701/10",
+    "adjoint_overlap": "352/5"
+  },
+  "score_change": 0,
+  "limitations": [
+    "Strictly positive mass and original physical conditional-copy probability only.",
+    "No derivative of the physical law or source normalizer.",
+    "No uniform massless top/vacuum ratio, coarse/frame mean bound or full next-input induction.",
+    "No physical Haar quadrature, fresh Lean build or hosted workflow success asserted."
+  ]
+}
