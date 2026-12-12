@@ -502,3 +502,6 @@ establish the critical mass, convergence of the running pressure, the
 prescribed vacuum-scalar cancellation, or uniformly normalized physical
 source ratios through the scale induction. C18 remains partial; no new
 atomic credit is requested.
+
+
+[Conditional terminal mass derivatives](conditional_terminal_response_split.md) records the two scoped #282 estimates under their actual signed remainder, without importing the already present pressure or reflection claims.
