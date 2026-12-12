@@ -208,4 +208,26 @@ trajectory remain necessary. No continuum construction, physical
 supersymmetry restoration, or finite overlap reflection positivity is
 claimed. Future score changes must cite a newly satisfied unchanged gate.
 
+## Pressure-only curvature obstruction — 12 December 2026
+
+The [maintained three-state construction](pressure_curvature_obstruction_20261212.md)
+records an existing result of ChatGPT GPT-6.2 from Issue #270. Within the
+specified auxiliary positive transfer-polynomial class, a pressure error per
+site tending to zero and a smooth extensive reference curvature coexist with
+unbounded curvature and squared state response per volume. All three thermal
+weights and their original normalization remain in the calculation.
+
+The [distinct analytic review](reviews/pressure_curvature_obstruction_review_20261212.md)
+verifies the complete trace, integer conditions, analytic interval estimate,
+and an explicit growing family. The
+[exact checker](check_pressure_curvature_obstruction_20261212.py) passes
+2,958 assertions. The [provenance record](pressure_curvature_obstruction_20261212_provenance.json)
+preserves the complete original comment and distinguishes its author's
+reported 3,945 JavaScript checks from the independently executed Python checks.
+
+This is a zero-credit restriction on an abstract inference from pressure
+bounds. It supplies no physical Wilson susceptibility or source-map theorem
+and changes no B08, C14 or C18 status. The full original Wilson estimates
+remain subject to their unchanged acceptance clauses.
+
 
