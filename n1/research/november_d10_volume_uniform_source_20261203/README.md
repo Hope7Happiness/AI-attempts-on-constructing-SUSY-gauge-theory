@@ -14,3 +14,8 @@ The unrestricted physical D10 hierarchy, a common nonzero interacting limit, ren
 ## Two-cut and thermal analyticity supplement
 
 [Antipodal gauge spectators](two_cuts.md) have a joint total variation bound under the original signed Z, even with admitted neutral bulk marks in both arcs. Unequal arcs can fail. [Thermal time tubes](thermal_time_tube.md) and the [signed gap spectrum](thermal_gap_spectrum.md) preserve the same denominator and give finite-cutoff negative-frequency tails, and positive-orthant support conditional on a common outer limit. These statements do not establish a physical interacting continuum limit, arbitrary histories, equal-time extension, or positivity. The relevant exact Lean/Python/JS receipts and independent reviews are separately attributed and retained.
+
+
+## Pinned inverse obstruction
+
+[The absolute pinned-inverse obstruction](pinned_inertia.md) concerns the actual fixed-terminal Wilson pin. A high-index flux endpoint exceeds the finite-rank inertia budget and forces a pinned kernel; the actual smooth pin gives the linear Haar sublevel tail and divergence of the p≥1 absolute inverse moments under Haar or pure Wilson gauge measure. This does not assert divergence after Pfaffian weighting, or for the complete signed undivided sources. The separate rank/Lean/math review and receipts are preserved at the original [immutable scope](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/36d2373e85ab5b6ee93522f2dff39a3a6f1de54d/n1/research/november_d10_volume_uniform_source_20261203/rank_independent_review/REVIEW.md). The new audit independently replayed exact donor integer flux and spectral-filter fixtures; no new Lean build is claimed.
