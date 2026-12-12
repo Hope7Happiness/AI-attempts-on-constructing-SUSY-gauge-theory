@@ -1,5 +1,7 @@
 # Cliff40 04: Effective inverse locality and supported analytic jets
 
+**12 December 2026 integration correction.** The original acceptance below does not certify the corrected theorem statements. The original head `3bb55e9d8bcac47b470df4d5cfb77947ad13a632` had domain, anisotropic-torus, and Cauchy-tube gaps; [integration_scope_correction_20261212.md](integration_scope_correction_20261212.md) records them and the bounded repairs. All 12 physical components, the exact composed contact, and all three Gaussian source terms remain present. Admission to an actual physical history and all score changes remain unproved. A separate reviewer must review this correction before integration.
+
 - **Task / Issue:** `cliff40-04` / [Issue #138](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/138); parent [#116](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/116); umbrella [#134](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/134).
 - **Route / Frozen Gate:** `wilson_majorana` / `C15` (interfacing with `C14`, `C16`, `C17`).
 - **Human Operator:** Li Botao (`lbotao399-stack`).

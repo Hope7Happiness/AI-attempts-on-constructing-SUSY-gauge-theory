@@ -1,0 +1,56 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "human_operator": "Li Botao",
+  "date": "2026-12-07",
+  "input_main": "40753c018e513e1c0114269c7270aa2318530ee5",
+  "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py",
+  "exit_code": 0,
+  "assertions_passed": 189,
+  "output_sha256": "3b76c707f1044a737ee8c2691e83c6b88f865fa3b0213f31652df5aca0789a49",
+  "source_files_verified": 9,
+  "reviewed_files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07.md",
+      "bytes": 19146,
+      "git_blob": "73708757cad3fc2c050edf3ba5194a867465bc37",
+      "sha256": "1447b6c13945da3ce6c0b3807da0c83af007575b9677f39a1a60b0d5bcaaf984"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_full_amputated_susy_contacts_dec07.py",
+      "bytes": 19049,
+      "git_blob": "6728840864277de20ac5fe8b46d66eef88a9d36c",
+      "sha256": "8ca7322e7e8df2d9a1f6d9c95b47e2e1316c36e33da39f5660207405624fc873"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_sources.json",
+      "bytes": 2930,
+      "git_blob": "c12ef70b2393964847a64655a8788cbd8b3838aa",
+      "sha256": "d7625f0a9496b5d7a85b5b3e8b048db97f643f2af76de25da77dcea58de439fd"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_checks.json",
+      "bytes": 11759,
+      "git_blob": "4d5e1d7b4cbcc6e003dcfbdfd225a4f8cf48ca0b",
+      "sha256": "5d1fc200dd5f8548dbb04d046139162f0f5aa7b07b7adec0340e1333a351908e"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_review.md",
+      "bytes": 6073,
+      "git_blob": "5e4324bb00ca51ea0a5111c6b4779aad259fb3b3",
+      "sha256": "1a5c8eeafa30167e457edd62173244a6ae9ec13615ae9931295f7e29108ada77"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_scope_review.md",
+      "bytes": 4743,
+      "git_blob": "3ad4782dcfde13275961816bdf0b8b97098adc4f",
+      "sha256": "020b752b9f02d958f8a63042386e8491fa0166735a6cfcfafef9dfeb0c0028e0"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/full_amputated_susy_contacts_dec07_independent_replay.md",
+      "bytes": 5344,
+      "git_blob": "797b1d2d7ad46f7de09383892dc50b58417d1a8c",
+      "sha256": "60c3a288e78dc95fb0e9c8ac9a95132105488dc10e34f0eb5d350cfbd81f2620"
+    }
+  ],
+  "scope": "Independent exact finite replay and internal AI analytic review. The 189 checks are finite diagnostics; no physical Haar integration, continuum convergence, external human or formal proof certification is claimed."
+}

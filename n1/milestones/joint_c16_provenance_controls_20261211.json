@@ -1,0 +1,59 @@
+{
+  "application_sha256": "b0d0ff16fbe8d3c3febacec7babc31b3cbbdb962a06d36926e6391bf17c8f871",
+  "publication_sha256": "1598d41fdd91c357cdb6968188effdf7edeef53dea703eac0322bf773793ac94",
+  "negative_controls": [
+    {
+      "case": "arbitrary_40_hex_historical_commit_with_genuine_published_bytes",
+      "rejected": true,
+      "reason": "New source commit lacks an independently observed commit/tree binding: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md"
+    },
+    {
+      "case": "genuine_other_historical_commit_without_the_source_path",
+      "rejected": true,
+      "reason": "Source path/blob is absent from its stated historical commit: bd345f8212dc5bd2f684d497edde3888f98a10cb:n1/research/joint60_20261211/wilson/conditional_terminal_inverse.md"
+    },
+    {
+      "case": "merged_pull_request_targeting_a_different_branch",
+      "rejected": true,
+      "reason": "The publication must target main in the stated repository"
+    },
+    {
+      "case": "merged_pull_request_targeting_a_different_repository",
+      "rejected": true,
+      "reason": "The publication must target main in the stated repository"
+    },
+    {
+      "case": "commit_observation_from_another_repository",
+      "rejected": true,
+      "reason": "Commit observation belongs to another repository or pin"
+    },
+    {
+      "case": "wilson_source_manifest_omitted",
+      "rejected": true,
+      "reason": "The reviewed wilson_majorana input manifest and its complete direct source chain are required"
+    },
+    {
+      "case": "wilson_direct_supplier_omitted",
+      "rejected": true,
+      "reason": "Direct analytic input omitted: 30547abd7e244914dc7db866fa854e93794b83bb:n1/research/stage35_followup_20261124/kernel_normalization/exact_normalization.md"
+    },
+    {
+      "case": "historical_overlap_pr268_supplier_omitted",
+      "rejected": true,
+      "reason": "Direct analytic input omitted: 1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md"
+    },
+    {
+      "case": "historical_pr268_availability_relabelled",
+      "rejected": true,
+      "reason": "Cannot relabel old evidence: 1d383577891aae0fb515c86c5817da9657528b94:n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md"
+    },
+    {
+      "case": "unaccepted_route_requested",
+      "rejected": true,
+      "reason": "Route is not accepted: wilson_majorana"
+    }
+  ],
+  "rejected_cases": 10,
+  "live_ledger_and_assessment_unchanged": true,
+  "scope": "Actual bounded provenance/accounting rejections; no additional scientific acceptance."
+}

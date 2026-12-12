@@ -8,6 +8,8 @@ Branch: `work/138-november-effective-inverse-jets`.
 Base commit on `main`: `85526eb1237315a51e674408f064023da3a32b7a` (incorporating task baseline `8a3955f7e378c1e7779e4e9123f4a83a8ce63e84` and the 1 December 2026 November construction priority directive).
 Date: 1 December 2026.
 
+**Integration correction, 12 December 2026.** The original head `3bb55e9d8bcac47b470df4d5cfb77947ad13a632` had unsupported domain, small-torus, and Cauchy-tube statements. This corrected copy makes their restrictions and repairs explicit; see [integration_scope_correction_20261212.md](integration_scope_correction_20261212.md) for the original claims, exact controls, provenance, and remaining admission requirements. No actual renormalization-group trajectory or score is admitted here.
+
 ---
 
 ## 1. Pinned conventions, November donor interface, and scope boundary
@@ -116,7 +118,9 @@ K_k(V; m) := C_k D_k(V; m) = m C_k + \sum_{\omega \in \Omega_k} C_k D_{k,\omega}
 \]
 where $\Omega_k$ is an index set of **connected link-support atoms** satisfying:
 
-1. **Connected link support and multilinear walk structure.** Each $\omega \in \Omega_k$ has endpoints $(x_\omega^-, x_\omega^+) \in \Lambda_k \times \Lambda_k$ with $D_{k,\omega}(V) = \mathbf{1}_{\{x_\omega^-\}} D_{k,\omega}(V) \mathbf{1}_{\{x_\omega^+\}}$, a finite connected unoriented edge set $E_\omega \subset \mathrm{Links}(\Lambda_k)$ whose vertex set $V(E_\omega) \subset \Lambda_k$ is $\ell^1$-connected and contains $\{x_\omega^-, x_\omega^+\}$, and an integer link-degree $\ell(\omega) \ge |E_\omega| \ge \operatorname{dist}_{1,\Lambda_k}(x_\omega^-, x_\omega^+)$ ($\ell(\omega) = 0 \implies E_\omega = \emptyset$ and $x_\omega^- = x_\omega^+$) such that $D_{k,\omega}(\widetilde{V})$ is a finite sum of multilinear products of at most $\ell(\omega)$ oriented signed link matrices $\widetilde{V}_{e_1},\dots,\widetilde{V}_{e_s}$ ($e_r \in E_\omega$, $0 \le s \le \ell(\omega)$) with link-independent spin-color amplitude $w_\omega \ge 0$:
+Connectivity and $|E_\omega|$ count the underlying unoriented edges; every maximum in (10) and (16) includes both oriented link matrices for each such edge.
+
+1. **Connected link support and multilinear walk structure.** Each $\omega \in \Omega_k$ has endpoints $(x_\omega^-, x_\omega^+) \in \Lambda_k \times \Lambda_k$ with $D_{k,\omega}(V) = \mathbf{1}_{\{x_\omega^-\}} D_{k,\omega}(V) \mathbf{1}_{\{x_\omega^+\}}$, a finite connected unoriented edge set $E_\omega \subset \mathrm{Links}(\Lambda_k)$ whose vertex set $V(E_\omega) \subset \Lambda_k$ is $\ell^1$-connected and contains $\{x_\omega^-, x_\omega^+\}$ when $E_\omega$ is nonempty (an atom with $E_\omega=\emptyset$ and coincident endpoints has the single endpoint as its site support), and an integer link-degree $\ell(\omega) \ge |E_\omega| \ge \operatorname{dist}_{1,\Lambda_k}(x_\omega^-, x_\omega^+)$ ($\ell(\omega) = 0 \implies E_\omega = \emptyset$ and $x_\omega^- = x_\omega^+$) such that $D_{k,\omega}(\widetilde{V})$ is a finite sum of multilinear products of at most $\ell(\omega)$ oriented signed link matrices $\widetilde{V}_{e_1},\dots,\widetilde{V}_{e_s}$ ($e_r \in E_\omega$, $0 \le s \le \ell(\omega)$) with link-independent spin-color amplitude $w_\omega \ge 0$:
    \[
    \|D_{k,\omega}(\widetilde{V})\| \le w_\omega \bigl(\max_{e \in E_\omega} \|\widetilde{V}_e\|\bigr)^{\ell(\omega)},
    \qquad
@@ -158,7 +162,7 @@ where $\Omega_k$ is an index set of **connected link-support atoms** satisfying:
 \widetilde{V}_{e^{-1}}(\mathbf{z}) := \widetilde{V}_e(\mathbf{z})^{-1}.
 \tag{14}
 \]
-Because $\operatorname{ad} X \in \mathfrak{so}(3)$ satisfies $(\operatorname{ad} X)^T = -\operatorname{ad} X$ for every $X \in \mathfrak{su}(2)$, each factor $\exp(z_r \operatorname{ad} A_{r,e})$ is complex orthogonal: $(\exp(z_r \operatorname{ad} A_{r,e}))^T = \exp(-z_r \operatorname{ad} A_{r,e}) = (\exp(z_r \operatorname{ad} A_{r,e}))^{-1}$. Consequently $\widetilde{V}_e(\mathbf{z})^T = \widetilde{V}_e(\mathbf{z})^{-1} = \widetilde{V}_{e^{-1}}(\mathbf{z})$ for all $\mathbf{z} \in \mathbb{C}^n$, so $K_k(\widetilde{V}(\mathbf{z}); m)^T = -K_k(\widetilde{V}(\mathbf{z}); m)$, $c_{L_k}(\widetilde{V}(\mathbf{z}))^T = c_{L_k}(\widetilde{V}(\mathbf{z}))$, and $(C_k M_k(\widetilde{V}(\mathbf{z}); m))^T = -C_k M_k(\widetilde{V}(\mathbf{z}); m)$ hold identically throughout $\mathbb{C}^n \times \mathbb{C}$ wherever $c_{L_k}(\widetilde{V}(\mathbf{z}))$ is invertible. $\square$
+Because $\operatorname{ad} X \in \mathfrak{so}(3)$ satisfies $(\operatorname{ad} X)^T = -\operatorname{ad} X$ for every $X \in \mathfrak{su}(2)$, each factor $\exp(z_r \operatorname{ad} A_{r,e})$ is complex orthogonal: $(\exp(z_r \operatorname{ad} A_{r,e}))^T = \exp(-z_r \operatorname{ad} A_{r,e}) = (\exp(z_r \operatorname{ad} A_{r,e}))^{-1}$. Consequently $\widetilde{V}_e(\mathbf{z})^T = \widetilde{V}_e(\mathbf{z})^{-1} = \widetilde{V}_{e^{-1}}(\mathbf{z})$ for all $\mathbf{z} \in \mathbb{C}^n$, so $K_k(\widetilde{V}(\mathbf{z}); m)^T = -K_k(\widetilde{V}(\mathbf{z}); m)$, $c_{L_k}(\widetilde{V}(\mathbf{z}))^T = c_{L_k}(\widetilde{V}(\mathbf{z}))$, and $(C_k M_k(\widetilde{V}(\mathbf{z}); m))^T = -C_k M_k(\widetilde{V}(\mathbf{z}); m)$ hold wherever the atom series converges locally uniformly and $c_{L_k}(\widetilde{V}(\mathbf{z}))$ is invertible, in particular on the common tube proved below. The exponential atom budget does not assert convergence for arbitrary complex increments in all of $\mathbb{C}^n$. $\square$
 
 ### 2.2 Common complex tube and weighted Combes-Thomas bounds
 
@@ -263,7 +267,7 @@ Then for every $(\widetilde{V}, m) \in \mathcal{T}_k(V_0; \varepsilon_k) \times 
 \]
 For $D_k(\widetilde{V}; m) - m I = \sum_{\omega \in \Omega_k} D_{k,\omega}(\widetilde{V})$, (10) and $\varepsilon_k \le \frac{\alpha_k}{4}$, $\alpha_{1,k} \le \frac{\alpha_k}{2}$ give:
 - $e^{\alpha_{1,k}\ell(\omega)} \|D_{k,\omega}(\widetilde{V})\| \le w_\omega e^{(\alpha_{1,k} + \varepsilon_k)\ell(\omega)} \le w_\omega e^{\frac{3}{4}\alpha_k \ell(\omega)} \le w_\omega e^{\alpha_k \ell(\omega)}$, so $\|D_k(\widetilde{V}; m) - m I\|_{\mathrm{op},\alpha_{1,k}} \le M_{D,k}$ by (12); combining with (25) yields $\|M_k(\widetilde{V}; m) - m I\|_{\mathrm{op},\alpha_{1,k}} \le M_{\mathrm{off},k}$.
-- $\|D_{k,\omega}(\widetilde{V}) - D_{k,\omega}(V_0)\| \le w_\omega \ell(\omega)(1 + \varepsilon_k)^{\ell(\omega)}\varepsilon_k \le w_\omega \bigl(\ell(\omega) e^{-\alpha_k \ell(\omega)/4}\bigr) e^{\alpha_k \ell(\omega)/2} \varepsilon_k \le \frac{4}{\alpha_k e} \varepsilon_k w_\omega e^{\alpha_k \ell(\omega)}$ (using $\sup_{t \ge 0} t e^{-t} = e^{-1}$ at $t = \alpha_k \ell(\omega)/4$), so Schur's test and (12) give
+- Including the weight needed for the following norm, $e^{\alpha_k\ell(\omega)/2}\|D_{k,\omega}(\widetilde{V}) - D_{k,\omega}(V_0)\| \le \varepsilon_k w_\omega \ell(\omega)e^{3\alpha_k\ell(\omega)/4} = \varepsilon_k w_\omega e^{\alpha_k\ell(\omega)}\ell(\omega)e^{-\alpha_k\ell(\omega)/4} \le \frac{4}{\alpha_k e}\varepsilon_k w_\omega e^{\alpha_k\ell(\omega)}$ (using $\sup_{t \ge 0} t e^{-t} = e^{-1}$ at $t = \alpha_k \ell(\omega)/4$), so Schur's test and (12) give
   \[
   \|D_k(\widetilde{V}; m) - D_k(V_0; m_{0,k})\|_{\ell^2 \to \ell^2} \le |m - m_{0,k}| + \|D_k(\widetilde{V}; m_{0,k}) - D_k(V_0; m_{0,k})\|_{\mathrm{op},\alpha_k/2} \le \delta_{m,k} + L_{D,k}\varepsilon_k.
   \tag{26}
@@ -386,6 +390,8 @@ With $(W_y\psi)(u) := e^{\tilde{\mu}_k \operatorname{dist}_1(u,y)}\psi(u)$, the 
 
 ### 3.3 Theorem 2: Linear-cover polymer decomposition for $D'_{k+1}$, $Y_k$, and $F_k$
 
+**Majorana domain restriction.** In Theorem 2 and the complete Majorana source identities used in Theorem 3, restrict the tube (16) to link assignments satisfying $\widetilde V_{e^{-1}}=\widetilde V_e^T$. Ordered complex Lie increments (14) stay on this complex-orthogonal locus. The generic invertible-matrix tube in (16) remains a valid domain for the accretive operator estimates of Theorem 1 and the window resolvent estimates, but skew-symmetrization cannot reproduce a non-skew inverse there. No physical field component is removed by this domain restriction.
+
 While Proposition 3.1 bounds any single finite-window truncation, an infinite connected-cover polymer sum $\sum_\Gamma e^{\kappa \operatorname{cov}_B(X_\Gamma)} \|A_\Gamma\|$ requires $\operatorname{cov}_B(X_\Gamma)$ to grow **linearly** in word order rather than as $d^4$. We achieve this by combining grouped open box words for $(M_k^{[R_{0,k}]})^{-1}$ with the long-atom Neumann series in $\Delta M_k^{> R_{0,k}}$.
 
 Set on the complex tube $\mathcal{T}_k(V_0; \varepsilon_k) \times \mathcal{D}_k(m_{0,k}; \delta_{m,k})$:
@@ -415,7 +421,7 @@ M_k(\widetilde{V}; m)^{-1}
 \]
 (which reduces to the single $u = 0$ term whenever $D_k$ has finite range $\le R_{0,k}$).
 
-Fix an effective grouping radius $B_{\mathrm{eff},k} \ge 4 R_{0,k}$ (either $B_{\mathrm{eff},k} = B_k$ for fine-scale covers on $\Lambda_k$, or $B_{\mathrm{eff},k} = L_k B_{k+1}$ for coarse-scale covers lifted from $\Lambda_{k+1}$; on small finite lattices with $\min_\nu N_{k,\nu} \le 4 B_{\mathrm{eff},k}$, take the trivial $1$-box partition $\mathcal{B}_k = \{\Lambda_k\}$ with $s_k = 1$). Set
+Fix an effective grouping radius $B_{\mathrm{eff},k} \ge 4 R_{0,k}$ (either $B_{\mathrm{eff},k} = B_k$ for fine-scale covers on $\Lambda_k$, or $B_{\mathrm{eff},k} = L_k B_{k+1}$ for coarse-scale covers lifted from $\Lambda_{k+1}$). The grouping length below is not reset when one coordinate period is short. Set
 \[
 s_k := \Bigl\lfloor \frac{B_{\mathrm{eff},k}}{4 R_{0,k}} \Bigr\rfloor \ge 1,
 \qquad
@@ -424,7 +430,7 @@ w_k := s_k R_{0,k} \le \frac{1}{4} B_{\mathrm{eff},k},
 d_{\mathrm{box},k} := 12\,(2 w_k)^4.
 \tag{40}
 \]
-Partition each coordinate circle $\mathbb{Z}/N_{k,\nu}\mathbb{Z}$ (when $N_{k,\nu} > 4 B_{\mathrm{eff},k}$) into intervals of lengths in $[w_k, 2 w_k]$; their 4D products form disjoint boxes $\mathrm{Box}_a \subset \Lambda_k$ ($a \in \mathcal{B}_k$) with center $o_a \in \mathrm{Box}_a$, fiber projection $P_a$ ($\operatorname{rank} P_a \le d_{\mathrm{box},k}$), and cell-completed $w_k$-collar
+Partition each coordinate circle independently. If $N_{k,\nu}\le 2w_k$, use its whole circle as one interval. Otherwise use $\lceil N_{k,\nu}/(2w_k)\rceil$ intervals of the two adjacent integer lengths whose sum is $N_{k,\nu}$; these lengths lie in $[w_k,2w_k]$. Their 4D products form disjoint boxes $\mathrm{Box}_a \subset \Lambda_k$ ($a \in \mathcal{B}_k$) with center $o_a \in \mathrm{Box}_a$, fiber projection $P_a$ ($\operatorname{rank} P_a \le d_{\mathrm{box},k}$), and cell-completed $w_k$-collar
 \[
 Z_a := \bigcup\Bigl\{ \mathcal{C}_{L_k}(X) : \operatorname{sep}_{\Lambda_k}\bigl(\mathcal{C}_{L_k}(X),\, \mathrm{Box}_a\bigr) \le w_k \Bigr\}
 \subseteq \mathrm{halo}_{B_{\mathrm{eff},k}}(o_a).
@@ -452,9 +458,9 @@ X_\Gamma^{\mathrm{coarse}} := \pi_k(X_\Gamma) \subseteq \Lambda_{k+1}.
 \]
 Partition the index set $\mathcal{I}_k$ of nonzero polymers $\Gamma$ into the **near** family $\mathcal{I}_k^{\mathrm{near}} := \{\Gamma : u = 0 \text{ and } n_0 = 0\}$ and the **far** family $\mathcal{I}_k^{\mathrm{far}} := \{\Gamma : u \ge 1 \text{ or } n_0 \ge 1\}$. Write $R_k(\widetilde{V}) := C_k Q_{L_k}(\widetilde{V})^T c_{L_k}(\widetilde{V})^{-1} = Q_{L_k}(\widetilde{V})^T c_{L_k}(\widetilde{V})^{-1} C_{k+1}$.
 
-**Theorem 2 (Genuine connected link-support decompositions preserving contact terms and near/far split).** Under the hypotheses of Theorem 1 on $\mathcal{T}_k(V_0; \varepsilon_k) \times \mathcal{D}_k(m_{0,k}; \delta_{m,k})$:
+**Theorem 2 (Genuine connected link-support decompositions preserving contact terms and near/far split).** Under the hypotheses of Theorem 1, on the complex-orthogonal portion of $\mathcal{T}_k(V_0; \varepsilon_k) \times \mathcal{D}_k(m_{0,k}; \delta_{m,k})$ specified above:
 
-1. **Exact skew-polymer resolution of $(C_k M_k)^{-1}$ and connected cover bounds.** Every $S_\Gamma(\widetilde{V}; m)$ is holomorphic on the common complex tube, cylindrical (`LocalOn` / `UsesFinal`) on the connected cell-complete fine support $X_\Gamma$, preserves all antiperiodic temporal seam signs, satisfies exact skew-symmetry $S_\Gamma(\widetilde{V}; m)^T = -S_\Gamma(\widetilde{V}; m)$ whenever $\widetilde{V}_{e^{-1}} = \widetilde{V}_e^T$, and obeys
+1. **Exact skew-polymer resolution of $(C_k M_k)^{-1}$ and connected cover bounds.** Every $S_\Gamma(\widetilde{V}; m)$ is holomorphic on the common complex tube, cylindrical (`LocalOn` / `UsesFinal`) on the connected fine support $X_\Gamma$, with cell-complete endpoint collars, preserves all antiperiodic temporal seam signs, satisfies exact skew-symmetry $S_\Gamma(\widetilde{V}; m)^T = -S_\Gamma(\widetilde{V}; m)$ whenever $\widetilde{V}_{e^{-1}} = \widetilde{V}_e^T$, and obeys
    \[
    \bigl(C_k M_k(\widetilde{V}; m)\bigr)^{-1}
    = \sum_{\Gamma \in \mathcal{I}_k^{\mathrm{near}}} S_\Gamma(\widetilde{V}; m)
@@ -462,7 +468,7 @@ Partition the index set $\mathcal{I}_k$ of nonzero polymers $\Gamma$ into the **
    =: S_k^{\mathrm{near}}(\widetilde{V}; m) + S_k^{\mathrm{far}}(\widetilde{V}; m),
    \tag{45}
    \]
-   with operator norm
+   as the grouped resolvent identity specified in the proof. Under (51) it is also an absolutely and normally convergent sum of the individual supported polymers. The atom interiors in (44) need not be cell-complete; the endpoint collars are, which is exactly what multiplication by $R_k$ requires. With operator norm
    \[
    \|S_\Gamma(\widetilde{V}; m)\|_{\ell^2 \to \ell^2}
    \le \tau_k^{u+1}\,\rho_{0,k}^{\sum_{r=0}^u (n_r s_k + \ell_r)} \prod_{r=1}^{u} \bigl(w_{\omega_r} e^{\frac{1}{4}\alpha_k \ell(\omega_r)}\bigr)
@@ -518,7 +524,7 @@ Partition the index set $\mathcal{I}_k$ of nonzero polymers $\Gamma$ into the **
    \qquad
    \frac{2\kappa}{B_{\mathrm{eff},k}} \le \frac{\alpha_k}{2},
    \qquad
-   q_{\mathrm{bridge},k}(\kappa) := \frac{81\,(2 w_k)^4\,\tau_k M_{D,k}\,s_k\,e^{3\kappa - \frac{1}{4}\alpha_k R_{0,k}}}{1 - a_{\mathrm{word},k}(\kappa)} < 1,
+   q_{\mathrm{bridge},k}(\kappa) := \begin{cases} 0,& \ell(\omega)\le R_{0,k}\text{ for every atom},\\ \dfrac{81\,(2 w_k)^4\,\tau_k M_{D,k}\,s_k\,e^{3\kappa - \frac{1}{4}\alpha_k R_{0,k}}}{1 - a_{\mathrm{word},k}(\kappa)},&\text{otherwise} \end{cases} < 1,
    \tag{51}
    \]
    the rooted near and far operator sums obey (uniformly in $|\Lambda_k|$):
@@ -534,14 +540,14 @@ Partition the index set $\mathcal{I}_k$ of nonzero polymers $\Gamma$ into the **
    \]
 
 *Proof.*
-**(1)--(2)** Substituting $\sum_{a \in \mathcal{B}_k} P_a = I_{\mathcal{H}_k}$ into $(M_k^{[R_{0,k}]})^{-1} = \tau_k \sum_{r=0}^\infty (T_k^{(0)})^r$ with $r = n s_k + \ell$ ($0 \le \ell < s_k$) gives $(M_k^{[R_{0,k}]})^{-1} = \sum_{n,\ell,\boldsymbol{a}} W_{n,\ell,\boldsymbol{a}}$; inserting this and $\Delta M_k^{> R_{0,k}} = \sum_{\ell(\omega) > R_{0,k}} D_{k,\omega}$ into (39), multiplying on the right by $C_k^{-1}$, and applying $A \mapsto \frac{1}{2}(A - A^T)$ (which fixes $S_k = (C_k M_k)^{-1}$ because $S_k^T = -S_k$) yields (45). Connectedness of $X_\Gamma$ and (47) follow from Lemma 3.1: adjacent boxes $a_i^{(r)}, a_{i+1}^{(r)}$ in a nonzero factor have $\operatorname{sep}_{\Lambda_k}(\mathrm{Box}_{a_i^{(r)}}, \mathrm{Box}_{a_{i+1}^{(r)}}) \le w_k$, so their $B_{\mathrm{eff},k}$-balls intersect, while at each bridge $x_{\omega_r}^- \in \mathrm{Box}_{a_{n_{r-1}+1}^{(r-1)}} \subseteq Z_{a_{n_{r-1}+1}^{(r-1)}}$ and $x_{\omega_r}^+ \in \mathrm{Box}_{a_0^{(r)}} \subseteq Z_{a_0^{(r)}}$ connect $V(E_{\omega_r})$ to both adjacent chains. For (48), $M_k^{-1} = S_k C_k$ and $R_k^T = (Q_{L_k}^T c_{L_k}^{-1} C_{k+1})^T = -C_{k+1} c_{L_k}^{-1} Q_{L_k}$ give
+**(1)--(2)** Before the absolute-summability admission (51), use the following order of summation: sum the finitely many box labels at each fixed power, perform the power series within each inverse segment, and then sum the tail insertion order in (39). Each inverse segment and the outer resolvent series converge in operator norm by (38)--(39). An unordered absolutely convergent sum of individual box words is asserted only under (51); convergence of the unsplit operator series alone does not supply it. Substituting $\sum_{a \in \mathcal{B}_k} P_a = I_{\mathcal{H}_k}$ into $(M_k^{[R_{0,k}]})^{-1} = \tau_k \sum_{r=0}^\infty (T_k^{(0)})^r$ with $r = n s_k + \ell$ ($0 \le \ell < s_k$) gives $(M_k^{[R_{0,k}]})^{-1} = \sum_{n,\ell,\boldsymbol{a}} W_{n,\ell,\boldsymbol{a}}$; inserting this and $\Delta M_k^{> R_{0,k}} = \sum_{\ell(\omega) > R_{0,k}} D_{k,\omega}$ into (39), multiplying on the right by $C_k^{-1}$, and applying $A \mapsto \frac{1}{2}(A - A^T)$ (which fixes $S_k = (C_k M_k)^{-1}$ because $S_k^T = -S_k$) yields (45). Connectedness of $X_\Gamma$ and (47) follow from Lemma 3.1: adjacent boxes $a_i^{(r)}, a_{i+1}^{(r)}$ in a nonzero factor have $\operatorname{sep}_{\Lambda_k}(\mathrm{Box}_{a_i^{(r)}}, \mathrm{Box}_{a_{i+1}^{(r)}}) \le w_k$, so their $B_{\mathrm{eff},k}$-balls intersect, while at each bridge $x_{\omega_r}^- \in \mathrm{Box}_{a_{n_{r-1}+1}^{(r-1)}} \subseteq Z_{a_{n_{r-1}+1}^{(r-1)}}$ and $x_{\omega_r}^+ \in \mathrm{Box}_{a_0^{(r)}} \subseteq Z_{a_0^{(r)}}$ connect $V(E_{\omega_r})$ to both adjacent chains. For (48), $M_k^{-1} = S_k C_k$ and $R_k^T = (Q_{L_k}^T c_{L_k}^{-1} C_{k+1})^T = -C_{k+1} c_{L_k}^{-1} Q_{L_k}$ give
 \[
 -L_k^{-1} c_{L_k}^{-1} Q_{L_k} M_k^{-1} Q_{L_k}^T c_{L_k}^{-1}
 = -L_k^{-1} C_{k+1}^{-1}\bigl(C_{k+1} c_{L_k}^{-1} Q_{L_k}\bigr) S_k \bigl(C_k Q_{L_k}^T c_{L_k}^{-1}\bigr)
 = + L_k^{-1} C_{k+1}^{-1} R_k^T S_k R_k,
 \]
 and $\bigl(C_{k+1} \cdot L_k^{-1} C_{k+1}^{-1} R_k^T S_\Gamma R_k\bigr)^T = L_k^{-1}(R_k^T S_\Gamma^T R_k) = -L_k^{-1} R_k^T S_\Gamma R_k$. Because every $Z_a$ in (41) is already a union of complete $L_k$-cells $\mathcal{C}_{L_k}(X)$, multiplying $S_\Gamma$ on the right or left by $R_k$ (which acts blockwise inside $\mathcal{C}_{L_k}(X)$) introduces no link outside $X_\Gamma$.
-**(3)** Fix $a_0^{(0)} = a_*$ (and symmetrically $a_{n_u+1}^{(u)} = a_*$; the factor $\frac{1}{2}$ in (43) cancels the factor $2$ from summing both orientations). A single open word segment $r$ has at most $81^{n_r + 1}$ continuations, $s_k$ residues $\ell_r \in \{0,\dots,s_k-1\}$, and cover factor $e^{\kappa(n_r+2)}$, summing over $n_r \ge 0$ to $\tau_k s_k \cdot 81 e^{2\kappa} \sum_{n_r \ge 0} (81 e^\kappa \rho_{0,k}^{s_k})^{n_r} = \frac{81 \tau_k s_k e^{2\kappa}}{1 - a_{\mathrm{word},k}(\kappa)}$. At each bridge from a fixed right-endpoint box $b$, there are $|\mathrm{Box}_b| \le (2 w_k)^4$ sites $x \in \mathrm{Box}_b$, and for each $x \in \mathrm{Box}_b$ (using $\frac{2\kappa}{B_{\mathrm{eff},k}} \le \frac{\alpha_k}{2}$ so $\frac{2\kappa}{B_{\mathrm{eff},k}} + \frac{1}{4}\alpha_k \le \frac{3}{4}\alpha_k$):
+**(3)** Fix $a_0^{(0)} = a_*$, and separately the right endpoint. If the two endpoint boxes differ, $W_\Gamma C_k^{-1}$ and its transpose occupy opposite off-diagonal blocks, so $\|S_\Gamma\|=\frac12\|W_\Gamma C_k^{-1}\|$. These factors pay the union of the two rooted orientations. If the endpoint boxes coincide, that polymer is counted only once in the union and $\|S_\Gamma\|\le\|W_\Gamma C_k^{-1}\|$ suffices. Thus the common one-orientation majorant below bounds the endpoint-union sum in (52), without an assumed cancellation of norms. A single open word segment $r$ has at most $81^{n_r + 1}$ continuations, $s_k$ residues $\ell_r \in \{0,\dots,s_k-1\}$, and cover factor $e^{\kappa(n_r+2)}$, summing over $n_r \ge 0$ to $\tau_k s_k \cdot 81 e^{2\kappa} \sum_{n_r \ge 0} (81 e^\kappa \rho_{0,k}^{s_k})^{n_r} = \frac{81 \tau_k s_k e^{2\kappa}}{1 - a_{\mathrm{word},k}(\kappa)}$. At each bridge from a fixed right-endpoint box $b$, there are $|\mathrm{Box}_b| \le (2 w_k)^4$ sites $x \in \mathrm{Box}_b$, and for each $x \in \mathrm{Box}_b$ (using $\frac{2\kappa}{B_{\mathrm{eff},k}} \le \frac{\alpha_k}{2}$ so $\frac{2\kappa}{B_{\mathrm{eff},k}} + \frac{1}{4}\alpha_k \le \frac{3}{4}\alpha_k$):
 \[
 \sum_{\omega : x_\omega^- = x,\, \ell(\omega) > R_{0,k}} e^{\kappa\bigl(\frac{2\ell(\omega)}{B_{\mathrm{eff},k}} + 1\bigr)} w_\omega e^{\frac{1}{4}\alpha_k \ell(\omega)}
 \le e^\kappa \sum_{\omega : x_\omega^- = x,\, \ell(\omega) > R_{0,k}} w_\omega e^{\frac{3}{4}\alpha_k \ell(\omega)}
@@ -620,7 +626,7 @@ In the inherited $\mathfrak{su}(2)$ color norm (`YM/Gauge/Colors.lean`), $\|\ope
 s_{0,k} := \frac{\varepsilon_k}{2} \le \frac{1}{48(L_k - 1)} < \frac{1}{2}.
 \tag{59}
 \]
-Whenever $\max_{e \in E(Y)} \sum_{i=1}^n |z_i| \|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} \le s_{0,k}$, submultiplicativity of the operator norm gives $\|\widetilde{V}_e(\mathbf{z}) - \widetilde{V}_{0,e}\| \le e^{s_{0,k}} - 1 \le 2 s_{0,k} = \varepsilon_k$ (since $e^s - 1 \le \frac{s}{1-s} \le 2s$ for $0 \le s \le \frac{1}{2}$) and identically $\|\widetilde{V}_e(\mathbf{z})^{-1} - \widetilde{V}_{0,e}^{-1}\| \le \varepsilon_k$, so $\widetilde{V}(\mathbf{z}) \in \mathcal{T}_k(V_0; \varepsilon_k)$.
+Before using a Cauchy polydisc, set every direction to zero outside the read links $E(Y)$. Cylindrical locality leaves every ordered derivative of $A_{k,Y}$ unchanged. For these restricted directions all links outside $E(Y)$ stay at their reference values. Whenever $\max_{e \in E(Y)} \sum_{i=1}^n |z_i| \|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} \le s_{0,k}$, submultiplicativity of the operator norm gives $\|\widetilde{V}_e(\mathbf{z}) - \widetilde{V}_{0,e}\| \le e^{s_{0,k}} - 1 \le 2 s_{0,k} = \varepsilon_k$ (since $e^s - 1 \le \frac{s}{1-s} \le 2s$ for $0 \le s \le \frac{1}{2}$) and identically $\|\widetilde{V}_e(\mathbf{z})^{-1} - \widetilde{V}_{0,e}^{-1}\| \le \varepsilon_k$, so $\widetilde{V}(\mathbf{z}) \in \mathcal{T}_k(V_0; \varepsilon_k)$.
 
 For each polymer $\Gamma \in \mathcal{I}_k$, combine all three outputs of Theorem 2 into the complete Grassmann source polymer (`[OpenCov]` Eq. (12), `[C01]` Eqs. (13), (26))
 \[
@@ -698,7 +704,7 @@ B_{\mathrm{src},k}(h_k, \rho_{\max}) := \frac{72}{L_k} h_k^2 + \frac{12}{\sqrt{L
    }
    \tag{65}
    \]
-   and the exact same bounds (replacing $d_{\mathrm{box},k}^2 B_{\mathrm{src},k}$ by $36 L_k^{-1}$, $12$, and $1/2$ respectively) control the ordered operator jets of $D'_{k+1,\mathrm{near/far}}$, $Y_k^{\mathrm{near/far}}$, and the bilinear matrix jets of $F_k^{\mathrm{near/far}}$, while the contact jet $D'_{k+1,\mathrm{contact}}(V) = c_{L_k}(V)^{-1}$ on $\mathcal{C}_{L_k}(X)$ ($\operatorname{cov} = 1$, $\operatorname{diam}_\infty(\mathcal{C}_{L_k}(X)) = L_k - 1$) satisfies
+   and the exact same bounds (replacing $d_{\mathrm{box},k}^2 B_{\mathrm{src},k}$ by $144 L_k^{-1}$, $12$, and $1/2$ respectively) control the ordered operator jets of $D'_{k+1,\mathrm{near/far}}$, $Y_k^{\mathrm{near/far}}$, and the bilinear matrix jets of $F_k^{\mathrm{near/far}}$, while the contact jet $D'_{k+1,\mathrm{contact}}(V) = c_{L_k}(V)^{-1}$ on $\mathcal{C}_{L_k}(X)$ ($\operatorname{cov} = 1$, $\operatorname{diam}_\infty(\mathcal{C}_{L_k}(X)) = L_k - 1$) satisfies
    \[
    \sum_{n=0}^{r_k} \frac{\rho_{\mathrm{jet}}^n}{n!}
    \sup_{\mathrm{dirBound}(L_k X, A_i)}
@@ -708,7 +714,7 @@ B_{\mathrm{src},k}(h_k, \rho_{\max}) := \frac{72}{L_k} h_k^2 + \frac{12}{\sqrt{L
    \]
 
 *Proof.*
-**(1)** For $n = 0$ both (62) and (63) equal $\|A_{k,Y}(V_0)\| \le M_Y$. For $n \ge 1$, under `dirBound(x_0, A_i)` and Lemma 4.1(2), every link $e \in E(Y)$ satisfies $\|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} = 2\|A_{i,e}\| \le 2 t_k(1 + \operatorname{sep}(x_0, o_Y))^{q_k}(1 + \operatorname{diam}_\infty(Y))^{q_k}$ (and $\le 2$ when $\|A_i\|_\infty \le 1$). Setting the Cauchy polydisc radii $r_i := \frac{s_{0,k}}{2 n t_k(1 + \operatorname{sep}(x_0, o_Y))^{q_k}(1 + \operatorname{diam}_\infty(Y))^{q_k}}$ ($i = 1,\dots,n$) gives $\sum_{i=1}^n |z_i| \|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} \le s_{0,k}$ on $\{|z_i| \le r_i\}$, so $\widetilde{V}(\mathbf{z}) \in \mathcal{T}_k(V_0; \varepsilon_k)$. Cauchy's integral formula in the $n$ distinct complex variables $(z_1, \dots, z_n)$ gives
+**(1)** For $n = 0$ both (62) and (63) equal $\|A_{k,Y}(V_0)\| \le M_Y$. For $n \ge 1$, first restrict the directions to $E(Y)$ as explained after (59). Under `dirBound(x_0, A_i)` and Lemma 4.1(2), every link $e \in E(Y)$ satisfies $\|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} = 2\|A_{i,e}\| \le 2 t_k(1 + \operatorname{sep}(x_0, o_Y))^{q_k}(1 + \operatorname{diam}_\infty(Y))^{q_k}$ (and $\le 2$ when $\|A_i\|_\infty \le 1$). Setting the Cauchy polydisc radii $r_i := \frac{s_{0,k}}{2 n t_k(1 + \operatorname{sep}(x_0, o_Y))^{q_k}(1 + \operatorname{diam}_\infty(Y))^{q_k}}$ ($i = 1,\dots,n$) gives $\sum_{i=1}^n |z_i| \|\operatorname{ad} A_{i,e}\|_{\mathrm{op}} \le s_{0,k}$ on $\{|z_i| \le r_i\}$, so $\widetilde{V}(\mathbf{z}) \in \mathcal{T}_k(V_0; \varepsilon_k)$. Cauchy's integral formula in the $n$ distinct complex variables $(z_1, \dots, z_n)$ gives
 \[
 \bigl\|\nabla^n_{[A_1,\dots,A_n]} A_{k,Y}(V_0)\bigr\|
 = \Bigl\|\frac{1}{(2\pi\mathrm{i})^n}\oint_{|z_1|=r_1}\cdots\oint_{|z_n|=r_n}
@@ -717,7 +723,7 @@ B_{\mathrm{src},k}(h_k, \rho_{\max}) := \frac{72}{L_k} h_k^2 + \frac{12}{\sqrt{L
 \tag{67}
 \]
 Multiplying by $\frac{\rho_{\mathrm{jet}}^n}{n!}$ and applying $n^n / n! \le e^n$ (from $e^n = \sum_{j \ge 0} n^j / j! \ge n^n / n!$) yields (62) and (63).
-**(2)** At $x_0 = o_\Gamma \in X_\Gamma$, $\operatorname{sep}(x_0, o_\Gamma) = 0$. Using $N^m \le \frac{m!}{\varepsilon_{\mathrm{cov}}^m} e^{\varepsilon_{\mathrm{cov}} N}$ for $N = \operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)$ and $m = q_k n$ converts $(\operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma))^{q_k n} e^{\kappa_{\mathrm{out}} \operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)}$ into $\frac{(q_k n)!}{\varepsilon_{\mathrm{cov}}^{q_k n}} e^{(\kappa_{\mathrm{out}} + \varepsilon_{\mathrm{cov}})\operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)}$. Summing over $0 \le n \le r_k$ and applying (61) and Theorem 2(3) at $\kappa = \kappa_{\mathrm{out}} + \varepsilon_{\mathrm{cov}}$ proves (65) (where normal convergence of the holomorphic series on $\mathcal{T}_k(V_0; \varepsilon_k)$ justifies term-by-term differentiation). On $\mathcal{C}_{L_k}(X)$ centered at $L_k X$, $\operatorname{sep}_{\Lambda_k}(e.1, L_k X) \le \frac{L_k - 1}{2} \le L_k - 1 \implies 1 + \operatorname{sep}_{\Lambda_k}(e.1, L_k X) \le L_k$, and $\|c_{L_k}(\widetilde{V}; X)^{-1}\| \le 6$ gives (66). $\square$
+**(2)** The coarse operator factor in (65) is $L_k^{-1}\|R_k\|^2\le144L_k^{-1}$ because the available complex-tube bound is $\|R_k\|\le12$; the original factor $36L_k^{-1}$ was not derived from that bound. For the coordinate coefficient price (61), both endpoint boxes together contain at most $2d_{\mathrm{box},k}$ fast coordinates, and the intersected coarse cells contain at most that many retained coordinates. For each coefficient matrix, the entry sum is at most $(2d_{\mathrm{box},k})^{3/2}$ times its operator norm, by Cauchy--Schwarz and the Frobenius/operator norm bound. This is at most $d_{\mathrm{box},k}^2$ times that norm because $d_{\mathrm{box},k}\ge8$. Hence the three coefficients in (61) remain $72/L_k$, $12/\sqrt{L_k}$, and $1/2$, with every source leg retained. At $x_0 = o_\Gamma \in X_\Gamma$, $\operatorname{sep}(x_0, o_\Gamma) = 0$. Using $N^m \le \frac{m!}{\varepsilon_{\mathrm{cov}}^m} e^{\varepsilon_{\mathrm{cov}} N}$ for $N = \operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)$ and $m = q_k n$ converts $(\operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma))^{q_k n} e^{\kappa_{\mathrm{out}} \operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)}$ into $\frac{(q_k n)!}{\varepsilon_{\mathrm{cov}}^{q_k n}} e^{(\kappa_{\mathrm{out}} + \varepsilon_{\mathrm{cov}})\operatorname{cov}_{B_{\mathrm{eff},k}}^{\Lambda_k}(X_\Gamma)}$. Summing over $0 \le n \le r_k$ and applying (61) and Theorem 2(3) at $\kappa = \kappa_{\mathrm{out}} + \varepsilon_{\mathrm{cov}}$ proves (65) (where normal convergence of the holomorphic series on $\mathcal{T}_k(V_0; \varepsilon_k)$ justifies term-by-term differentiation). On $\mathcal{C}_{L_k}(X)$ centered at $L_k X$, $\operatorname{sep}_{\Lambda_k}(e.1, L_k X) \le \frac{L_k - 1}{2} \le L_k - 1 \implies 1 + \operatorname{sep}_{\Lambda_k}(e.1, L_k X) \le L_k$, and $\|c_{L_k}(\widetilde{V}; X)^{-1}\| \le 6$ gives (66). $\square$
 
 ---
 

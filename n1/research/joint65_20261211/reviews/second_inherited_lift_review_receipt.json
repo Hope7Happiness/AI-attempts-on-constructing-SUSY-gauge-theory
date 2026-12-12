@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/scope_audit",
+  "review_type": "Distinct internal AI analytic and scope review; same model family, not external human review or formal verification",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "submitted_pr": 434,
+  "submitted_head": "717cb1e86cf19a9c4639850132b36b4a25331d2b",
+  "repair": "Section 4 uses exp(-t d(x,y)) and gives the exact inverse entry relation under multiplier-times-matrix-times-inverse-multiplier conjugation.",
+  "decision": "Accept repaired conditional second-lift theorem; no gate, grade, criterion or score changes.",
+  "bound_files": {
+    "second_inherited_lift.md": {
+      "sha256": "4ed1717b18984e55f451274040ba15535f1cecbe18980d5f662a39a430915b4a",
+      "bytes": 26487
+    },
+    "check_second_inherited_lift.js": {
+      "sha256": "b603bc1470e689a7aff14d56646c2bb0d6abae8546882604fe4edd7b3fa92e17",
+      "bytes": 5970
+    },
+    "reviews/check_second_inherited_lift_review.py": {
+      "sha256": "9c84db25d1046fb6a4072e79589ff615e33d13816ab87e54d73d197aced845d7",
+      "bytes": 9135
+    },
+    "reviews/second_inherited_lift_scope_review.md": {
+      "sha256": "d9c9149387692ec9310c7ec743e50a5930acbd950a224baed34bdd497f1d9450",
+      "bytes": 11174
+    }
+  },
+  "sources": [
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/04_exact_blocking.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "e002bf79664cbee709479407f7ae9a9728935fc1"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/01_conditional_density_and_full_sources.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "2195f5cb7f72078265f789f89a6d5d365b467ab4"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/inputs/03_averaged_compact_block.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "6344e448e447f0f84770451e227539759b0bad19"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "a67850ec843abc8e7ffcdafa965e80ceb9f71194"
+    },
+    {
+      "path": "n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "blob": "53376ad07a14fd4da4136cc5ba07044273839811"
+    }
+  ],
+  "commands": [
+    {
+      "command": "node n1/research/joint65_20261211/check_second_inherited_lift.js",
+      "exit_code": 0,
+      "assertions": 223421
+    },
+    {
+      "command": "python3 -I -B n1/research/joint65_20261211/reviews/check_second_inherited_lift_review.py",
+      "exit_code": 0,
+      "assertions": 3119,
+      "full_polynomial_comparisons": 12,
+      "coefficient_field": "Q(sqrt(3))",
+      "gaussian_signs": [
+        -1,
+        1
+      ],
+      "interaction_degrees": [
+        4,
+        6
+      ],
+      "spectator_parities": [
+        "even",
+        "odd"
+      ]
+    }
+  ],
+  "canonical_score_preserved": {
+    "wilson_majorana": {
+      "numerator": 1502,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 287,
+      "denominator": 5
+    }
+  },
+  "complete_gate_weight_preserved": {
+    "wilson_majorana": {
+      "numerator": 1012,
+      "denominator": 25
+    },
+    "adjoint_overlap": {
+      "numerator": 184,
+      "denominator": 5
+    }
+  },
+  "additional_credit": {
+    "wilson_majorana": 0,
+    "adjoint_overlap": 0
+  },
+  "limits": [
+    "No physical gauge integration executed.",
+    "No arbitrary-depth or full next-input norm theorem.",
+    "No original-vacuum source ratio on the critical trajectory.",
+    "Overlap quadratic gap has the declared small intrinsic coarse domain and small-coupling restriction.",
+    "Wilson global gap applies to the hard-product map, not the averaged compact map."
+  ],
+  "source_byte_checks": {
+    "checked_files": 8,
+    "method": "Exact Git blob SHA-1 of local source bytes matched immutable GitHub fetch_file blob for each cited input."
+  },
+  "publication_status_edit": "After analytic acceptance, the proof header and original-draft history were updated to link this distinct review. No mathematical statement changed in this status edit."
+}

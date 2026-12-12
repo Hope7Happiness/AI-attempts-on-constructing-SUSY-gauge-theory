@@ -1,0 +1,174 @@
+{
+  "task": "cliff40-19",
+  "issue": 153,
+  "milestone_interface": [
+    "C14",
+    "C18"
+  ],
+  "branch": "work/153-november-normalized-source-integrability",
+  "input_main": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "score_change_requested": false,
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "ref_status": "pinned_upstream",
+      "role": "November marked-to-unmarked blocked density transport (Calibration.Transported, L167-171)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/VStages/MirrorW.lean",
+      "git_blob": "1070b2a64061e184027470c0b9921c79dcc28c9d",
+      "ref_status": "pinned_upstream",
+      "role": "November Grassmann Pixel source relay across RG levels (Tavern / mirror, L56-65)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Pressure/Interior.lean",
+      "git_blob": "b86bb6c1ef7bc0aa08598ab4ee7499800f88c40a",
+      "ref_status": "pinned_upstream",
+      "role": "Complex Harnack pressure exponent kappa_press = 5 (L26-49; blob audited in pressure_source_manifest.json)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Ignite.lean",
+      "git_blob": "09416cef2bd7dfe62f8330f4510e05079e982504",
+      "ref_status": "pinned_upstream",
+      "role": "Normalized marked-read ratio over unsquared partitionZ (vowel / solder / compass, L37-39)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "git_blob": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "ref_status": "pinned_upstream",
+      "role": "Grassmann-even buffered reflection doubling and mark submultiplicativity (Metered, twiceX, twiceCash, funnel, brush, homestead, L22-160)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "ref_status": "main",
+      "role": "Workstream 3 mandate (Physical sources and signed normalization: C14, C18; #14, #121, #145, #152, #153)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "AGENTS.md",
+      "git_blob": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "ref_status": "main",
+      "role": "Canonical score discipline (25/26/40), 7-bit ASCII rule, and non-circularity gates"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "ref_status": "main",
+      "role": "Frozen acceptance criteria for A04, C14, and C18"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w5_soul_step/README.md",
+      "git_blob": "a13b52020bf42c55090f9875a9370ecf9b158761",
+      "ref_status": "main",
+      "role": "W5 connected Majorana tree logarithm (Section 2) and non-implication of conditional mixing from kernel bounds (L14, L173, L207-219)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/CONTINUE.md",
+      "git_blob": "5996aef6f8db5d3dee90c6dba05634ec252060b6",
+      "ref_status": "main",
+      "role": "Odd-ratio L^(-6 V_c) scalar (L52-57) and distinction between single-link oscillation and connected cumulants (L44-46, L82-84)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/operator/open_covariance_supplier.md",
+      "git_blob": "d22e3ef62262c49bdce75d7f5fe1a6a9ae8e43f7",
+      "ref_status": "main",
+      "role": "Exact Gaussian source exponent & coincident Schur contact (Eqs. (11)-(12), (14)) and open-word leg translation bound (Eq. (28), H-04-step)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/01/README.md",
+      "git_blob": "20bd6f86b2f10f92d0d7e0e2f98e3c975cb763c5",
+      "ref_status": "main",
+      "role": "cliff40-01 composed/odd-ratio kernel and bare fluctuation gap (H-01-step)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/03/README.md",
+      "git_blob": "974a344b62920b4afc94f290ceb19d5e94412506",
+      "ref_status": "main",
+      "role": "cliff40-03 curved-history fluctuation gap admission (H-01-step)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/10/README.md",
+      "git_blob": "102683a9313ebaea1dc631dc61637164103da032",
+      "ref_status": "main",
+      "role": "cliff40-10 source-stable compatible-gas Ursell decay and conditional log-difference stability under nu_V (H-10-step, Eqs. (1)-(4))"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/18/README.md",
+      "git_blob": "d82c95058f652d7a61364b7c9a313c3184f31e38",
+      "ref_status": "main",
+      "role": "cliff40-18 summary (H-18 terminal signed-Pfaffian normalization contract)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/18/CONTINUE.md",
+      "git_blob": "11e72f8cb7056d967f6b542d58c22d489a68ae0f",
+      "ref_status": "main",
+      "role": "cliff40-18 handoff into cliff40-19 (Z_raw / Z_canonical / Z_hat relation)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/cliff40_20261126/18/terminal_normalization.md",
+      "git_blob": "9161d3b8ebb97ffdafbab9d0b87d79714b812202",
+      "ref_status": "main",
+      "role": "cliff40-18 Eqs. (2)-(4), (16)-(18), (21), (23), (33), (35), (38)-(39) (L545-561): 8-zero-mode holonomy, inverse-free minors, and signed floor c_p > 0"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/november_majorana_transfer_20261201/critical_pressure_transfer.md",
+      "git_blob": "afa1be1cb9620f93ec62a43ec8e09cd1054be2eb",
+      "ref_status": "main",
+      "role": "Full-density upper budget U_{N,p} (Eqs. (14)-(15)), complex Harnack exponent 5 (Eqs. (17)-(19)), and real-axis exponent 2 (Eqs. (22)-(24))"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/november_majorana_transfer_20261201/pressure_source_manifest.json",
+      "git_blob": "dcd217696ab104dd30b5165ffd2876c86168bdbf",
+      "ref_status": "main",
+      "role": "Verified Git blob receipt for OpenAI-QCD-20261104 proof/YM/Massive/Pressure/Interior.lean"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/november_majorana_transfer_20261201/graded_pair_transfer.md",
+      "git_blob": "5cbe45f5ff525637b58e04eddb7384cef6aec638",
+      "ref_status": "main",
+      "role": "Volume-free separated equal-parity even & odd pair bound via separating plane and reflection supremum (Section 3, L97-99)"
+    }
+  ],
+  "formal_status": "Standalone pure-core Lean 4.19.0 module NormalizedSourceIntegrability.lean compiled and verified with `lean -t 0` (19 public theorems + 1 rank map, 0 sorry, 0 custom axioms: propext and Quot.sound only); exact zero-float rational lattice checks, finite single-step Schur + conditional-variance Proposition 3 witness, and negative controls NC1-NC4 verified in verify_normalized_source_integrability.py."
+}

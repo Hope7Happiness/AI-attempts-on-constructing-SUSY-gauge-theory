@@ -1,0 +1,442 @@
+# The complete Wilson defect on physical equation-surplus sources
+
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro,
+`/root/majorana_proof`. Date: 9 December 2026, Asia/Shanghai.
+Route: Wilson–Majorana. Task: `november-majorana-source-pressure-20261201`,
+Issue #270, coordinated with the full-current workstream, Issue #16.
+Input main: `ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d`.
+
+## Statement and source family
+
+The complete original Wilson supersymmetry defect, divided by the original
+current coupling and expressed in physical units, tends to zero after the
+full Haar and Berezin integrations when tested against a contact-prescribed
+word with three more equation insertions than ordinary gluino insertions.
+The bound below is uniform in the cutoff, physical volume, gauge field and
+every nonnegative bare mass in the original mass window. It includes
+coincident tests. For a larger equation surplus it is exactly zero.
+
+Every physical integration variable, every spinor and color degree, the
+unsquared Majorana Pfaffian, all saturation sectors and every original
+term of the defect remain. The restriction is on the test family. In
+particular, the statement does not estimate a word made only from ordinary
+gluinos, nor does it identify an interacting critical mass trajectory.
+
+The physical current itself has zero reading in this particular family
+because it has only one gluino. Thus the result is quantitative control
+of the complete defect and its collision terms. It supplies no nonzero
+separated supercurrent or gluino propagation.
+
+All imported proofs below are read at the input main:
+
+* `n1/research/stage30_20261124/wilson/ward/current_and_ward.md`,
+  equations (1), (15), (19)–(22): original current, complete defect,
+  full odd variation, physical spinor scaling and undivided Ward identity.
+* `n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md`,
+  equations (2)–(7): original positive marginal at nonnegative mass,
+  complete equation-contact prescription and physical source rows.
+* `n1/research/joint60_20261209/wilson/full_defect_compact_block.md`,
+  section 2: complete point-split cubic coefficient bound,
+  retaining both differentiated hopping orientations.
+
+The original Wilson finite-minor and normalization suppliers already
+audited against the November source transfer are used within their
+proved scope. No donor continuum theorem or conditional compact-block
+theorem estimates the remaining physical Haar integral here.
+
+## 1. Unchanged defect and physical current normalization
+
+Keep the original notation, full negative fermion exponent, charge form,
+periodic spatial boundary condition and antiperiodic temporal seam. The
+current is `S_mu/g`, and its complete defect is
+
+\[
+\begin{aligned}
+B(x)={}&-R_{\rm product}(x)-R_{\rm Bianchi}(x)-R_{\rm force}(x)
+ +m\sum_a\gamma(F^a(x))\lambda^a(x)\\
+&+\sum_a\gamma(F^a(x))(W\lambda)^a(x)\\
+&+\frac{g^2}{4}\sum_{\mu,a}\gamma_\mu\lambda_x^a
+ \left[\lambda^TC\left(X_{(x,\mu),a}D_W
+ +\sum_b(\operatorname{Ad}U_{x-\mu,\mu}^{-1})^{ab}
+ X_{(x-\mu,\mu),b}D_W\right)\lambda\right].
+\end{aligned}
+\tag{1}
+\]
+
+The first five summands have degree one in the complete gluino field.
+The last summand has degree three, is point split, and retains its
+coefficient `g^2/4`. No coincident Fierz relation replaces it.
+
+The original physical relations are
+`lambda_cell=a_n^(3/2) lambda_physical` and
+`xi_cell=a_n^(-1/2) xi_physical` for the commuting Ward spinor. Thus
+the physical smeared breaking after dividing the original Ward identity
+by `g_N` is precisely
+
+\[
+ \frac{a_n^{-1/2}}{g_N}\sum_x\xi(a_nx)^TCB(x),
+ \qquad\text{equivalently}\quad
+ \frac{B(x)}{g_Na_n^{9/2}}.
+\tag{2}
+\]
+
+This normalization is fixed before evaluating the expectation. Use the
+previously declared physical sequence
+
+\[
+a_n=\frac1{36\,3^n},\qquad L_n=3^n,\qquad
+N_n=36\,3^{2n},\qquad
+0\le m_n\le\frac1{2592},\qquad
+\beta_{N_n}=4\log N_n,\qquad g_N^2=\frac1{\log N_n}.
+\tag{3}
+\]
+
+The previous `m_n=0` sequence is included. The theorem also applies to
+every common subsequence selected for the existing gauge/equation
+hierarchy. Equation (3) is not asserted to solve B08 or C16.
+
+## 2. The complete equation-contact source polynomial
+
+In this section `xi` denotes the odd equation-source tags from the
+equation-source proof, rather than the commuting Ward spinor in (2).
+The original odd ordinary-source tags are `eta`, placed after `xi`.
+At fixed links the full source polynomial obeys
+
+\[
+\begin{aligned}
+Z(\eta,\xi;U)
+ &=\exp\!\left[-\xi^TC^{-1}\eta
+             -\frac12\xi^TD_WC^{-1}\xi\right]Z(\eta;U),\\
+e^{+\xi^TD_WC^{-1}\xi/2}Z(\eta,\xi;U)
+ &=e^{-\xi^TC^{-1}\eta}Z(\eta;U).
+\end{aligned}
+\tag{4}
+\]
+
+The entire first factor on the second line is the fixed
+equation–equation contact prescription. It includes the complete Wilson
+operator, mass, both hopping orientations and thermal seam. Every pair
+and every multiple pairing generated by its finite exponential remains.
+It is applied to the combined source list before extracting coefficients,
+including the extra ordinary sources that represent (1).
+
+Equation (4) is an undivided polynomial identity. Its existing proof uses
+`D_W+epsilon` in both action and equation for `epsilon>0`, then takes the
+coefficientwise polynomial limit. It therefore holds on singular fields
+as well. No background Pfaffian is inverted and no saturated source is
+deleted. Gauge-dependent test rows remain inside the same identity and
+inside the original Haar integral.
+
+Choose `k` full equation rows and `l` full ordinary rows. Their physical
+smearing factors are respectively `a_n^(3/2)` and `a_n^(5/2)` per row.
+After the global prescription, a coefficient with more equation rows
+than available ordinary slots is zero. When the numbers agree, the
+ordered physical equation-first word is exactly
+
+\[
+(-1)^{k(k-1)/2}\det M\,
+ \frac{\operatorname{Pf}(CD_W)}{\operatorname{Pf}(C)}.
+\tag{5}
+\]
+
+Here `M` is the existing complete `C^{-1}` pairing matrix of the ordered
+equation and ordinary rows. Its Kronecker deltas identify paired sites.
+The physical-word sign (5) includes conversion from left odd sources;
+the source-polynomial sign is instead `(-1)^(k(k+1)/2)`.
+
+## 3. Exact full-defect reduction and ordering sign
+
+Read `B(x)` on the left of the ordered contact-prescribed word, with
+all `k` equations before all `l` ordinary fields, and take
+
+\[
+k=l+3.
+\tag{6}
+\]
+
+For each degree-one summand of (1), the number of ordinary-field slots
+is `l+1<k`. Equation (4) makes the entire summand zero before Haar
+integration. This holds separately for the full product, Bianchi and
+gauge-force remainders, the mass term and the Wilson term, retaining
+every original gauge coefficient.
+
+For the cubic there are exactly `l+3=k` ordinary slots. For each ordered
+monomial of its original expression, put its three slots first in the
+ordinary list, followed by the original `l` ordinary slots. Moving
+those three fields across the `k` equations and applying (5) gives
+its exact normalized coefficient
+
+\[
+(-1)^{3k+k(k-1)/2}
+ \left\langle
+ (\text{its original gauge coefficient})\,\det M
+ \right\rangle_{m_n}.
+\tag{7}
+\]
+
+The brackets are the original fully integrated vacuum marginal
+`exp(-S_W/g_N^2) Pf(CD_W)dU/[Pf(C)Z_m]`, a probability for (3).
+The gauge coefficient is the literal last line of (1), including
+`g_N^2/4`, both differentiated links and every adjoint transport.
+Equation (7) is summed over that complete cubic polynomial. It is
+an exact calculation of every ordered collision coefficient in this
+family, with no field slot or spinor-color contraction omitted.
+
+All `k!` determinant pairings remain. Each original ordinary row pairs
+with an equation at the same site; the other three equations pair with
+the original cubic slots at `x` or its nearest neighbors. The remaining
+independent positions are the defect position and the `l` ordinary
+positions, together with any gauge-spectator positions.
+
+For `k>l+3` every summand instead has too few ordinary slots: the full
+coefficient is exactly zero. For `k=l+3`, if every equation test stays
+a fixed positive physical distance from the defect test, it is exactly
+zero at every sufficiently fine cutoff. The next estimate controls the
+complete collision family, including the surviving cubic contacts.
+
+## 4. Uniform physical bound after the full gauge integral
+
+The inherited complete cubic coefficient bound, for each output spinor
+row, is
+
+\[
+\frac{g_N^2}{4}\,4\,3\,(48+96)=432g_N^2.
+\tag{8}
+\]
+
+The number `48` includes both differentiated Wilson hopping blocks for
+one color derivative. The number `96` includes the complete adjoint
+backward transport. All four directions, all three colors and both
+thermal signs remain. Contraction against an arbitrary full output
+covector of Euclidean norm at most one costs at most
+
+\[
+\sqrt{4}\,432g_N^2=864g_N^2,
+\tag{9}
+\]
+
+by Cauchy–Schwarz and unitarity of the original charge form. This is a
+bound for the complete spinor output. Every equation and ordinary fiber
+row may be an arbitrary full spinor-color covector of norm at most one.
+Its `C^{-1}` pairing costs at most one. For other rows multiply by their
+actual norms. Isometric adjoint parallel transports preserve the bound;
+complete gauge-invariant color contractions are included with their
+actual finite tensor norms.
+
+Use the existing `h` for the number of bounded physical gauge-cylinder
+spectators and `L_1,...,L_h` for those cylinders. Let `Phi` be the smooth
+compact joint spacetime test of the defect position, `k` equation
+positions, `l` ordinary positions and `h` gauge base points. Its support
+lies in the product of copies of `[-R,R]^4`, with `R>0`. The support
+and nearest-neighbor collar eventually lie away from the thermal seam.
+For a finite sum of full fiber tensor tests, sum the displayed bounds
+over that sum, as in the existing equation distribution theorem.
+
+Before the remaining site sums, the complete physical factor is
+
+\[
+\frac{a_n^{-1/2}}{g_N}\,
+a_n^{3k/2}a_n^{5l/2}a_n^{4h}g_N^2
+=g_N a_n^{4(l+h+1)},
+\qquad k=l+3.
+\tag{10}
+\]
+
+There are `l+h+1` independent positions. Each has at most
+`(2R/a_n+2)^4` possible sites. Its physical cell volume, with `a_n<=1`,
+bounds that count by `(2R+2)^4`. The original positive gauge marginal
+bounds the full spectator product by the product of its suprema.
+Equations (7)–(10) therefore prove
+
+\[
+\boxed{
+\left|\text{physical contact-prescribed coefficient of }
+             \frac{B}{g_Na_n^{9/2}}\right|
+\le
+\frac{864(l+3)!}{\sqrt{\log(36\,3^{2n})}}
+(2R+2)^{4(l+h+1)}\|\Phi\|_\infty
+\prod_{j=1}^{h}\|L_j\|_\infty .}
+\tag{11}
+\]
+
+This tends to zero for every fixed test, source degree and cylinder
+list. It is a bound under the full original normalized law. No inverse
+conditional partition bound enters: the undivided identity factors out
+the same complete Pfaffian as the original vacuum marginal. It includes
+singular backgrounds and every collision. The estimate is uniform over
+all masses in (3), and over gauge-dependent row families with the stated
+uniform full fiber norm. It assumes no propagator cutoff limit.
+
+## 5. All contact variations remain in the Ward identity
+
+The test word is the coefficient of the single source polynomial (4).
+Its gauge-dependent counterterm is varied by the original odd
+supersymmetry derivation. In the original left-odd-tag convention,
+
+\[
+\begin{aligned}
+Q\,e^{\xi^TD_WC^{-1}\xi/2}
+ &=\left(Q\frac{\xi^TD_WC^{-1}\xi}{2}\right)
+       e^{\xi^TD_WC^{-1}\xi/2},\\
+Q\frac{\xi^TD_WC^{-1}\xi}{2}
+ &=-\frac12\xi^T(QD_W)C^{-1}\xi.
+\end{aligned}
+\tag{12}
+\]
+
+The minus sign is from the first fixed odd `xi`. The odd quantity
+`Q D_W` is not moved through an odd tag without its sign. It includes
+every original link variation. The variation of the equation-source
+insertion includes both `Q D_W` and the original `Q lambda`; each
+gauge-dependent test transport is varied too.
+
+For this full polynomial `O`, including these derivative contacts,
+the exact Ward identity divided by the original coupling remains
+
+\[
+-\sum_{x,\mu}(\partial_\mu^c\xi_x)^TC
+ \left\langle\frac{S_\mu(x)}{g_N}O\right\rangle
+=\langle Q_\xi O\rangle
+-\sum_x\xi_x^TC\left\langle\frac{B(x)}{g_N}O\right\rangle.
+\tag{13}
+\]
+
+Here `xi` is again the commuting Ward spinor, with physical scaling (2).
+In (6) the left side vanishes because the current is degree one. Thus
+(11) also bounds the *complete* right-side source variation, including
+(12), in this fixed family. No equation-contact variation is discarded.
+This supplies neither an unrestricted renormalized Ward identity nor a
+nonzero separated current reading.
+
+## 6. The complete cubic contact is exactly thirty times the spinor identity
+
+The estimate concerns surviving collision coefficients. Use the complete
+central-site field and all eight neighboring four-spinor/three-color
+fields in the literal cubic of (1). Their full dimension is
+`9*4*3=108`. The eight neighbors are distinct on the original `N>=36`
+tori. Give the complete third exterior power its Hilbert norm induced
+by the original full site-spin-color norm. With `g^2` removed, the Gram
+of the four complete output coefficient tensors is exactly
+
+\[
+30\mathbf1_4,
+\qquad\operatorname{tr}(30\mathbf1_4)=120.
+\tag{14}
+\]
+
+Here is the analytic calculation at identity incident links. The
+original `1/4` in (1), the two skew-transpose hopping blocks, and the
+antisymmetry of the two center fields give the coefficient tensor with
+the spin factor `gamma_mu` and `C(1-gamma_mu)` for the forward neighbor,
+and `gamma_mu` and `C(1+gamma_mu)` for the backward neighbor. The full
+adjoint-color contraction is six. Its direct term and exchanged
+center-slot term give the following complete spinor Gram for either
+oriented neighbor:
+
+\[
+\begin{aligned}
+\frac{3}{16}\Bigl\{&
+2\operatorname{tr}\!\left[
+ C(1\mp\gamma_\mu)\bigl(C(1\mp\gamma_\mu)\bigr)^\dagger
+\right]\mathbf1_4\\
+&+2\gamma_\mu\left[
+ C(1\mp\gamma_\mu)\bigl(C(1\mp\gamma_\mu)\bigr)^\dagger
+\right]^T\gamma_\mu^\dagger\Bigr\}
+&=\frac{3}{16}(20\mathbf1_4\pm4\gamma_\mu)
+=\frac{15}{4}\mathbf1_4\pm\frac34\gamma_\mu.
+\end{aligned}
+\tag{15}
+\]
+
+Indeed `gamma_mu^T C=-C gamma_mu`, `C^dagger C=1`,
+`gamma_mu^2=1` and `tr gamma_mu=0`; the matrix inside square brackets
+is `2(1+gamma_mu^T)` for the upper signs and
+`2(1-gamma_mu^T)` for the lower signs. The two opposite neighbors give
+`15/2` times the full spinor identity. Different neighbor contributions
+are orthogonal because their third field belongs to different sites.
+Summing all four directions proves (14).
+
+This equality holds for every incident compact-link configuration.
+The eight incident edges form a tree. Independent gauge transformations
+at the eight neighbors set all their links to identity while the center
+transformation stays identity. The original transported cubic is gauge
+covariant, and these transformations act unitarily on the complete local
+field and its full exterior power. They preserve the entire Gram.
+Remote links do not enter this cubic. A thermal seam supplies only a
+unitary sign on the corresponding neighbor coordinate. Thus no field
+configuration restriction is used in (14).
+
+Two independently written exterior checkers calculate all original
+coefficients. Each output row has 273 nonzero exterior coefficients,
+absolute coefficient sum 84 and squared coefficient sum 30. The full
+off-diagonal Gram entries vanish. These finite computations check the
+analytic identity (15), rather than replace its pointwise argument.
+
+The exact original-integral interpretation uses the
+Hermitian dual of the complete cubic coefficient tensor as a three-
+equation source tensor, multiplying its equation rows by the original
+charge form. The entire antisymmetric tensor and all four output
+spinors are contracted. In (7), `k=3`, the ordering sign is positive
+and the charge-adjusted equation pairings are identities. The undivided
+reading is therefore exactly `30 g_N^2` times the full spinor identity
+and the original vacuum Pfaffian, at every gauge field. Normalization
+by the original positive partition function gives exactly
+
+\[
+30g_N^2\mathbf1_4.
+\tag{16}
+\]
+
+The physical defect carries `1/(g_N a_n^(9/2))`, while the three
+physical equation slots carry `a_n^(9/2)`. With the common local
+collision prescription and a smooth scalar anchor test `f`, the
+complete physical reading is exactly
+
+\[
+30g_N\,a_n^4\sum_x f(a_nx)\,\mathbf1_4
+=\frac{30a_n^4\sum_x f(a_nx)}{\sqrt{\log N_n}}\mathbf1_4.
+\tag{17}
+\]
+
+All three original neighboring equation positions remain in this
+local collision tensor. For arbitrary independently smeared smooth
+tests, those positions remain in (7) and (11); equation (14) alone
+does not replace them by coincident diagonal values.
+
+This nonzero contact tends to zero with the stated physical coefficient.
+It supplies no nonzero separated interaction witness.
+
+The independent full-Gram calculation and checker were supplied by
+ChatGPT GPT-6 Astra Pro `/root/score_audit`; `/root` independently
+derived and reviewed (15) and its gauge-covariance extension. They are
+separately attributed internal AI work under Li Botao. The author of
+the present note independently rechecked the oriented Grams and the
+full source ordering.
+
+## 7. Novelty and remaining condition
+
+The earlier equation theorem gives (4)–(5). The earlier current theorem
+gives (1) and (13). The initial compact-block theorem gives a conditional
+connected expansion for the full defect. The new estimate (11) requires
+the original point-split cubic, its exact coupling coefficient, the
+physical inverse-spacing factor of the current, three additional
+equation dilations and every coincident site sum. Equation (10) pays
+those inverse-spacing factors. The resulting decay is proved after
+the entire original gauge integral, without a conditional coarse domain.
+
+The test family has equation surplus and no nonzero separated ordinary
+current reading. The unrestricted physically renormalized gluino and
+current sources, one-surplus-equation tests, a negative tuned mass,
+fixed-scale running coupling, all operator mixing and the common full
+physical hierarchy remain open. The E07 requirement that every physical
+source-weighted regulator defect be controlled is not completed.
+
+The adjacent checker independently tests the global equation-contact
+exponential, source/physical signs, singular undivided identities, the
+complete Wilson point-split cubic, physical scale exponents and exact
+constants. Finite checks support the executed identities; the uniform
+bound follows from the analytic proof (4)–(11).
+
+This note changes no criterion, status, grade or score. A proposed
+default-partial E07 assessment requires a separate full-criterion
+review retaining the precise source restriction above.

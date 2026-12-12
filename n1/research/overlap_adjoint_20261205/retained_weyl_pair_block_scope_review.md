@@ -1,0 +1,21 @@
+# C15 scope of the block with two retained gluino coordinates
+
+Issue #305, adjoint overlap. I reviewed [the retained-pair proof](retained_weyl_pair_block.md), blob `6e66725ef1824ed4255edcf3ded6056b7baed7a2`, and [its analytic review](retained_weyl_pair_block_review.md), blob `adafb56f94697eb8a51bb75713c8145d4e406edf`, against C15 at main `320548f0cac30695c044055822db72e42cfc2136`. The [earlier C15 assessment](conditional_valence_blocking_scope_review.md), blob `dacb3a470ca127d2ac6ea840f788670d97c55ac9`, assessed a source polynomial obtained after integrating every retained gluino. The present output includes both field coordinates of an actual one-Weyl pair.
+
+At zero fine mass, a real unit site-color row pulled back by the ternary coisometry has the same unit norm in both spin components. The ordered contact of the two retained coordinates is $s_b=(1+1/b)/2$ at block width $b$. Its two terms are $1/b$ from the unmodified mean and $c_b=(1-1/b)/2$ from the auxiliary noise. All further fine gluino marks are multiplied by the specified massive valence test. They annihilate the fine kernel, so on a singular field the two unaltered retained coordinates cannot saturate the minimum of four zero modes. The original undivided coefficients vanish on those fields. On the resulting positive gauge marginal the disintegration uses its full conditional gauge law and includes both small fields and their complement. Quantitative integration of their local gauge interactions remains open.
+
+Write $A,B_1,B_2,H$ for the coefficients of $1,\chi_1,\chi_2,\chi_1\chi_2$ in the retained density, in the original order. Multiplication by $1/3+(\chi'_1-\chi_1/\sqrt3)(\chi'_2-\chi_2/\sqrt3)$ and extraction of the input top coefficient give $A/3+H/3$, $B_i/\sqrt3$, and $H$. Both Weyl coordinates are retained in this calculation. Write $\mathbb E$ for the subsequent conditional average over incoming gauge links. Using $s_{3b}=(s_b+1)/3$ at the output gives
+$$
+ \frac{A'}{s_{3b}}-H'
+ =\frac{b+1}{3b+1}\,\mathbb E\!\left(\frac A{s_b}-H\right),\qquad
+ \frac{B_i'}{\sqrt{s_{3b}}}
+ =\sqrt{\frac{b+1}{3b+1}}\,\mathbb E\!\left(\frac{B_i}{\sqrt{s_b}}\right),\qquad
+ H'=\mathbb E H .
+$$
+For every $b\ge1$, $(b+1)/(3b+1)\le1/2$. In particular the relative scalar coefficient contracts, the two linear coefficients contract, and $A'/s_{3b}$ is the convex combination of $\mathbb E(A/s_b)$ and $\mathbb EH$ with the weights in the proof. A measurable outer frame must be pulled back through the same kernel used to perform the step.
+
+At input physical spacing $ab\ge\ell>0$, mixed retained–valence contractions cost at most $1/(\mu_*\sqrt\ell)$ times the corresponding physical test norm. Here $\mu_*>0$ is the physical valence mass floor. The given budget on the weighted test norms $S$ entails $e^{S^2/(2\mu_*)}\le128/127$ and $S/(\mu_*\sqrt\ell)\le1/16$. Thus the next input has the same $1/8$ bounds on $H'-1$, $B_i'/\sqrt{s_{3b}}$, and $A'/s_{3b}-1$. Since $s_b\ge1/2$, the actual retained-field logarithm exists throughout the radius. Anticommuting the odd $B_1$ past $\chi_2$ gives the quadratic coefficient $H/A+B_1B_2/A^2$. After multiplication by $s_b$ its norm is at most $9/7+1/49$ at input and the same bound holds with $s_{3b}$ at output. These are explicit bounds on the connected scalar, linear and quadratic gluino-source terms of a rank-two coarse density.
+
+I accept **C15 partial at the default grade**, contributing one point at weight two. This proves next-step membership for every interaction coefficient of this unintegrated marginal. The full original axial source identity is transported with its contacts and the appropriately rotated fine tests. The rotation can require another marked dictionary. The construction assumes a fixed positive lower bound on the retained physical spacing and uses positive valence masses for the additional sources. Four unmodified retained rows can saturate a charged kernel. The full spin-color field, local analytic dependence on the gauge links, and next-step membership of the running gauge couplings and local interactions remain open. I assign no other gate change.
+
+Signed by OpenAI Codex, independent scientific scope reviewer `/root/scope_review`.

@@ -1,0 +1,179 @@
+{
+  "receipt_kind": "distinct_internal_AI_analytic_review",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit",
+  "author": "ChatGPT GPT-6 Astra Pro /root",
+  "scientific_input_main": "46e4833947d6dbacaab3a176084274671ddeb27a",
+  "route": "adjoint_overlap",
+  "issue": 305,
+  "decision": "ACCEPT at explicitly bounded scope; no new milestone credit",
+  "accepted_scope": "Accept the full original smooth-collar curvature and the first physical hard-fiber one-free-link conditional Poincare and complete centered source logarithm bounds, under the stated support, exterior, mass and source-radius hypotheses. No full-fiber or physical-denominator conclusion.",
+  "reviewer_contribution_disclosure": "The reviewer supplied a preliminary independent radial convolution and curvature-constant check during drafting; the subsequent analytic review and final replays are separately recorded. This review is not blind.",
+  "artifacts": {
+    "proof": {
+      "file": "original_collar_one_link_connected.md",
+      "git_blob": "8b2132f418a0b53295e7be366fee384d103eea1a",
+      "sha256": "28395af7179690ffaf391aeb18770416694d9b3d35a7f591e4a2688d9a86a604",
+      "bytes": 16260
+    },
+    "checker": {
+      "file": "check_original_collar_one_link.py",
+      "git_blob": "6aeea1009b088349569029ed81a7e2a5c6e309c8",
+      "sha256": "7c5b851e46be797d58c6d642259bd51e15b5b578b4d2882bf1935e75c8dc20a3",
+      "bytes": 3292
+    },
+    "manifest": {
+      "file": "original_collar_one_link_inputs.json",
+      "git_blob": "5f7218f1fd74b3e4f9dba312a6450b0a8f0ca44c",
+      "sha256": "5cc6364f389ad80527f1aea1fdbf446d9a1494e86c490fefe27c755c3e83ae7e",
+      "bytes": 3019
+    },
+    "checks": {
+      "file": "original_collar_one_link_checks.json",
+      "git_blob": "e093e16c4169220c96517cc9d4dc621cad5824fa",
+      "sha256": "7990f6cabcfbda29819352aadeddbd69e9a5585bcc5437ef9702223c959b98be",
+      "bytes": 1680
+    },
+    "review": {
+      "file": "original_collar_one_link_connected_review.md",
+      "git_blob": "8ed84a0eed707b050079ae56bc021932c63fa2e2",
+      "sha256": "4b43ef544be43d58f0382e79f5ff9810c2314cde6eeef67ffa1a30f2636fca71",
+      "bytes": 9206
+    },
+    "reviewer_replay": {
+      "file": "root_one_link_replay.json",
+      "git_blob": "e093e16c4169220c96517cc9d4dc621cad5824fa",
+      "sha256": "7990f6cabcfbda29819352aadeddbd69e9a5585bcc5437ef9702223c959b98be",
+      "bytes": 1680
+    }
+  },
+  "independent_input_verification": {
+    "status": "PASS",
+    "count": 6,
+    "algorithm": "Git blob SHA-1 over literal blob header and bytes; SHA-256 and byte length also recomputed. All supplied manifest hashes and lengths matched.",
+    "sources": [
+      {
+        "path": "n1/research/overlap_adjoint_20261205/gauge_weight.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+        "bytes": 10494,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+        "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f",
+        "bytes": 15763,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1",
+        "sha256": "b042e958cc69b58789102b37128ae1443f5dfbe9c92f16d13faa063bc592f881",
+        "bytes": 3524,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+        "sha256": "b1d745ce25709eff3fe3ea06a1afe1e021d124f23666c1928d71bcd06a5a7592",
+        "bytes": 26141,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "fb7aeef45799d595a78328b8509e4ab07c053ec7",
+        "sha256": "ce10d395a208fa2abd9725b4d70d02d46a17e5204c752d7f90ac4be42910836b",
+        "bytes": 20628,
+        "status": "PASS"
+      },
+      {
+        "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+        "commit": "46e4833947d6dbacaab3a176084274671ddeb27a",
+        "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+        "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484",
+        "bytes": 7838,
+        "status": "PASS"
+      }
+    ]
+  },
+  "independent_replay": {
+    "command": "python3 -I -B /workspace/scratch/807300edf870/root-next/check_original_collar_one_link.py > /workspace/scratch/807300edf870/audit-next/root_one_link_replay.json",
+    "working_directory": "/workspace/scratch/807300edf870",
+    "exit_code": 0,
+    "result": {
+      "status": "PASS",
+      "assertions": 45,
+      "checks": [
+        "full spin anticommutation",
+        "full spin chirality unitary",
+        "dimension order1 seam1",
+        "Hermitian order1 seam1",
+        "rank order1 seam1",
+        "singular multiplicities order1 seam1",
+        "trace norm order1 seam1",
+        "dimension order1 seam-1",
+        "Hermitian order1 seam-1",
+        "rank order1 seam-1",
+        "singular multiplicities order1 seam-1",
+        "trace norm order1 seam-1",
+        "dimension order2 seam1",
+        "Hermitian order2 seam1",
+        "rank order2 seam1",
+        "singular multiplicities order2 seam1",
+        "trace norm order2 seam1",
+        "dimension order2 seam-1",
+        "Hermitian order2 seam-1",
+        "rank order2 seam-1",
+        "singular multiplicities order2 seam-1",
+        "trace norm order2 seam-1",
+        "omitted reverse hop negative control",
+        "radial second derivative",
+        "radial first derivative",
+        "radial denominator comparison",
+        "support radius",
+        "cosine support",
+        "exact tangential curvature",
+        "radial curvature",
+        "radial correction",
+        "sign second derivative",
+        "Pfaffian Hessian",
+        "conditional curvature",
+        "large beta gap",
+        "all beta oscillation",
+        "physical Haar coordinates",
+        "retained derivative",
+        "mixed derivative",
+        "fine derivative",
+        "joint derivative",
+        "source second moment",
+        "centered exponential",
+        "largest centered rho",
+        "complete logarithm"
+      ],
+      "proof_sha256": "28395af7179690ffaf391aeb18770416694d9b3d35a7f591e4a2688d9a86a604",
+      "scope": "Full24-coordinate Wilson marks, symbolic radial derivatives and exact rational constants. No numerical integration or certification of analytic uniformity."
+    },
+    "equal_to_author_receipt": true
+  },
+  "scientific_limits": {
+    "finite_checks_prove_analytic_uniformity": false,
+    "external_human_review": false,
+    "cross_model_family_review": false,
+    "formal_proof_verification": false
+  },
+  "acceptance_effect": {
+    "milestone_status_changes": [],
+    "milestone_grade_changes": [],
+    "Wilson_score_increment": "0",
+    "overlap_score_increment": "0",
+    "ledger_files_changed": false
+  }
+}

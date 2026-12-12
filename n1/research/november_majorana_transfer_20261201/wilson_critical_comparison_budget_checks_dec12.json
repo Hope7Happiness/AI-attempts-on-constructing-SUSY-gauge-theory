@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "exact Brillouin moments": 5,
+    "exact shear norm": 5,
+    "full source penalty": 144,
+    "full vacuum penalty": 6,
+    "moment assembly": 1,
+    "numerator nonnegative decomposition": 1,
+    "sharp vacuum exponent": 3,
+    "singular saturated degree": 1,
+    "singular subdegree": 11,
+    "strict Cauchy denominator": 1,
+    "strict Cauchy numerator": 1,
+    "weighted Cauchy margin": 1
+  },
+  "total": 180,
+  "scope": "Finite full-spinor-color cofactors and exact one-loop polynomial moments only."
+}

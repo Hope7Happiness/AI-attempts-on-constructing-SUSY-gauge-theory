@@ -123,7 +123,7 @@ Source: [milestone overview].
 | F | Construct supercharges, algebra and vacuum | 15 | 0 | 0 | 0 |
 | **Total** | **75 milestones, map version 1.0.0** | **100** | **25** | **26** | **40** |
 
-The headline is the largest coherent route total. Scores from different routes are not added. A partial milestone earns zero until its full existing criterion is met.
+The headline is the largest coherent route total. Scores from different routes are not added. This table uses the map 1.0.0 whole-weight rule; since map 1.7.0 each atomic gate earns its weight times a grade (default: complete 1, partial 1/2, open or blocked 0).
 
 The canonical snapshot also records main-only scores **20, 21, 0**. Those refer to the *assessed* main commit **7c62ba71c9e4894236129c370281db5d34cac63b**, not to a new assessment of the main commit inspected for this briefing. Publishing the score summary on main does not place all its research evidence on main.
 

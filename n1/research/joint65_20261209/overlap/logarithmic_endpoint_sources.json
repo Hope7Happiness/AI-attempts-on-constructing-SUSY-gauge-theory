@@ -1,0 +1,54 @@
+{
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "source_repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "sources": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_massless_pressure.md",
+      "blob": "03ac1f705f4a2923b233b0c86ef255d2188b8617"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_overlap_spectral_density.md",
+      "blob": "1ba6edf96a2c77fac662c568c6366e9a144f21bf"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_uncapped_logarithmic_spectrum.md",
+      "blob": "f3147a19e654c15c5fa1a265df83444fbe686ceb"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_physical_mode_count.md",
+      "blob": "8382e50563d641c0aacd7bf9d6e2ac5a0794a0d6"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/massless_relative_pressure.md",
+      "blob": "777dfc5251be59316e85106afe00d310b7b64253"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/mirror_join_pressure.md",
+      "blob": "a8cf9fdfee6289f4193824e8faca247d228f5f9f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/quadratic_pfaffian_comparison.md",
+      "blob": "4d31d6c850d0f0266158edd1d5d1137137f8a91b"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/coherent_time_slice_sources.md",
+      "blob": "dfecf899b3a2e1dd10f4359c7a637db3180c71a9"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/running_terminal_rank.md",
+      "blob": "2fa68e1e3d602cbf6b5282ec0c2e81c41f92a1d7"
+    }
+  ],
+  "additional_sources": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_normalization_equivalence.md",
+      "blob": "ef6705e3d242dbf45e254e813260a56b1f1575b1"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Lattice/Overlap.lean",
+      "blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86"
+    }
+  ]
+}

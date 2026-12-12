@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao (李博滔)",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "status": "separately_reviewed_research_continuation_no_new_gate",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "existing_pull_request": 434,
+  "original_pull_request_head": "717cb1e86cf19a9c4639850132b36b4a25331d2b",
+  "publication_branch": "work/joint65-second-inherited-lift-20261211",
+  "publication_base_tree": "303556ff22e2e6efefef3fdf03bffd39a79d6e44",
+  "authorship_and_review": [
+    {
+      "component": "second inherited lift",
+      "author": "ChatGPT GPT-6.2 scheduled continuation",
+      "reviewer": "GPT-6 Astra Pro /root/scope_audit",
+      "additional_reviewer": "GPT-6 Astra Pro /root"
+    },
+    {
+      "component": "Wilson every-degree local scalar lower comparison",
+      "author": "GPT-6 Astra Pro /root/wilson_research",
+      "reviewer": "GPT-6 Astra Pro /root",
+      "additional_reviewer": "GPT-6 Astra Pro /root/scope_audit"
+    },
+    {
+      "component": "overlap real inherited responses",
+      "author": "GPT-6 Astra Pro /root/overlap_research",
+      "reviewer": "GPT-6 Astra Pro /root/scope_audit",
+      "additional_reviewer": "GPT-6 Astra Pro /root"
+    },
+    {
+      "component": "overlap original local physical mass monotonicity",
+      "author": "GPT-6 Astra Pro /root/overlap_research",
+      "reviewer": "GPT-6 Astra Pro /root/scope_audit",
+      "additional_reviewer": "GPT-6 Astra Pro /root"
+    }
+  ],
+  "review_type": "Distinct internal AI analytic reviews and exact finite replay; same model family. Neither external human refereeing nor formal verification.",
+  "files": [
+    {
+      "path": "n1/research/joint65_20261211/README.md",
+      "bytes": 10163,
+      "sha256": "ec1e8a08545f5d5a22fc7c014d2d8107eb6b200ee94be5b6b8b695719ff23c3e",
+      "git_blob": "6f8815750f38d3aa9227a400c1edb29954c44052"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_second_inherited_lift.js",
+      "bytes": 5970,
+      "sha256": "b603bc1470e689a7aff14d56646c2bb0d6abae8546882604fe4edd7b3fa92e17",
+      "git_blob": "3ee7a1ecaff24aea67c50ccee70da27996920996"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_inherited_lift_real_responses.py",
+      "bytes": 8954,
+      "sha256": "7bc03e55bafeb0b9e2eada8d1d74b2b91e7e7e6576d83d72b5705722b480e66d",
+      "git_blob": "9a8acd6f70349e901a402d5255ac32e3f468fed9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+      "bytes": 13816,
+      "sha256": "f9cdfeac5d5ef049ac688e54ea2eb690d02f02da8e298a92d13b8ce18bb04857",
+      "git_blob": "8ddef9fef1c09688d39de558ae9d863965c92424"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_lift_real_responses.md",
+      "bytes": 18728,
+      "sha256": "029ca2c2c6e6a3889fd4ae6d0faef7126de79fc31cdd82944287e92f6ab0ac19",
+      "git_blob": "299876799ca1a4a6a729fe8536b225a62013697c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/inherited_lift_real_responses_checks.json",
+      "bytes": 1570,
+      "sha256": "7ae6149b9d66907b06f3fdffd7705b2cea3b5fe4cf117b534c5b9a8633deb047",
+      "git_blob": "7461a3c3153ef3b7952645e35bfaf59b3e84a4e7"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/local_scalar_monotonicity.md",
+      "bytes": 10122,
+      "sha256": "d27375ba51b42d98e5d322b701189c157f4e250ac695fdf58e5c17bf2dfa3ccb",
+      "git_blob": "9b8a7fc50823ed1624c1b735b0ced6041fccc5a6"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/local_scalar_monotonicity_checks.json",
+      "bytes": 2832,
+      "sha256": "dd5d08b527cefc0ebcf8e2971750eb4d2a23fd44b66559a563764211ad4f27ca",
+      "git_blob": "425b04a4412c6e1937f6b80a307ba7d32b284908"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/check_second_inherited_lift_review.py",
+      "bytes": 9135,
+      "sha256": "9c84db25d1046fb6a4072e79589ff615e33d13816ab87e54d73d197aced845d7",
+      "git_blob": "f172f1e48f1e21f6cfb9cff1a142bf9578b080b3"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/inherited_lift_real_responses_review.md",
+      "bytes": 8310,
+      "sha256": "e80633b9487a7d109ee6f575047e002f5dca5a35fd85be69627ae7bc9094c0dd",
+      "git_blob": "4889b51052a2c72df358ab0bd164cc743e57be56"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/inherited_lift_real_responses_review_receipt.json",
+      "bytes": 6407,
+      "sha256": "21a39609292cc482e3bfc892c589c027099e52c51ced24d3848426bf401b7d53",
+      "git_blob": "8f4e7b38006da422f610fc9cbfe0243716cd3ee2"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_lower_comparison_review.md",
+      "bytes": 9109,
+      "sha256": "b185516c5dd02b2600340f406aa29d9a8fe6a8b754331194cf153abaafea20f4",
+      "git_blob": "61e407f0645db07b7e67fe5bf0878e8ea0efc9c4"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_lower_comparison_review_receipt.json",
+      "bytes": 3356,
+      "sha256": "decb85be3bbf42b72dec01e6fc1ed0424d7cc2891e8e19d548a1911039db2f82",
+      "git_blob": "2c2257f4ff6df779c4a916c7cc08b36c85341382"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_monotonicity_review.md",
+      "bytes": 5244,
+      "sha256": "57e46e0bc47acc3ab11a2e8695ceb58009808fd15de6a019167ec9944842ac03",
+      "git_blob": "81fc4b9422c459ff098290b1d455b4e25cfa1522"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_monotonicity_review_receipt.json",
+      "bytes": 5171,
+      "sha256": "61a95621a020048171bb9ae41d2943064ae4a8a2a60476168d5d8f97088cc7c5",
+      "git_blob": "7a248fc47d4e06bac1e98218e2ca81e93aa604b9"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_reciprocal_cross_review.md",
+      "bytes": 5309,
+      "sha256": "3e0ed65b96f0f0ccb3335437416d7ec4972ea160623abec71828ff9c1a7a9270",
+      "git_blob": "22a5fa4b62ee81f30f1a8e53c0db127d268ca1b2"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/second_inherited_lift_review_receipt.json",
+      "bytes": 4999,
+      "sha256": "ae5f1cbbb41714e7c75f42268654a8ba4b906f855108e23cdecb94782a02ed48",
+      "git_blob": "1f2e6deef6315fb08d5d78260a5c76a1a3cff242"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/second_inherited_lift_scope_review.md",
+      "bytes": 11174,
+      "sha256": "d9c9149387692ec9310c7ec743e50a5930acbd950a224baed34bdd497f1d9450",
+      "git_blob": "7b87e1c9a51b7bcac7e85b131def26f505069307"
+    },
+    {
+      "path": "n1/research/joint65_20261211/second_inherited_lift.md",
+      "bytes": 26487,
+      "sha256": "4ed1717b18984e55f451274040ba15535f1cecbe18980d5f662a39a430915b4a",
+      "git_blob": "b199fbe45a9bffa833a9e6792d5f55a25a75681c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/check_local_scalar_lower_comparison.py",
+      "bytes": 10862,
+      "sha256": "0797d1590a3a84774c0663c7e0d10b767f16269db8ce42bd8ba3ac81f2d17cd3",
+      "git_blob": "5aaa8af882338062b466190bff0e7eab74cfac1c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/local_scalar_lower_checks.json",
+      "bytes": 2349,
+      "sha256": "a0d838163123f8cc9f8f7b9fabf888f75cd57e7639d13d1fa5b0eadcd7df942c",
+      "git_blob": "81d3e9cb3dfcf00169178148964ae0613e8f3619"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/local_scalar_lower_comparison.md",
+      "bytes": 18812,
+      "sha256": "7493482a8a4632a2de19f49c73e59749a9b501ea7e580cd2287d6dcaf561e789",
+      "git_blob": "615111fde33601b1345f931678dd544db1ce76ae"
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson/local_scalar_lower_sources.json",
+      "bytes": 1451,
+      "sha256": "5e81f96f130b32dbe76d4228f4b635a5f261f2bc937fbd7e2d7d4e2ee7581e29",
+      "git_blob": "0dcd43e502b168ec3b921561fa707b71639e8920"
+    }
+  ],
+  "component_review_bindings_checked": 19,
+  "integration_cross_review": {
+    "reviewer": "GPT-6 Astra Pro /root/wilson_research",
+    "scope": "README continuation, Wilson theorem review and first three component receipts",
+    "records": 32,
+    "byte_and_hash_fields": 76,
+    "mismatches": 0,
+    "historical_remote_donors": "Three missing local donor paths independently fetched at 1d383577891aae0fb515c86c5817da9657528b94 and matched."
+  },
+  "checks_actually_run_by_root": [
+    {
+      "command": "node n1/research/joint65_20261211/check_second_inherited_lift.js",
+      "exit_code": 0,
+      "exact_assertions": 223421
+    },
+    {
+      "command": "python -I -B n1/research/joint65_20261211/reviews/check_second_inherited_lift_review.py",
+      "exit_code": 0,
+      "exact_assertions": 3119
+    },
+    {
+      "command": "python -I -B n1/research/joint65_20261211/wilson/check_local_scalar_lower_comparison.py",
+      "exit_code": 0,
+      "new_exact_assertions": 633,
+      "inherited_exact_assertions": 568
+    },
+    {
+      "command": "python -I -B n1/research/joint65_20261211/overlap/check_inherited_lift_real_responses.py",
+      "exit_code": 0,
+      "exact_assertions": 116
+    },
+    {
+      "command": "python -I -B n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+      "exit_code": 0,
+      "exact_assertions": 205
+    }
+  ],
+  "research_index": {
+    "path": "n1/research/INDEX.md",
+    "scope": "n1/research/joint65_20261211",
+    "file_count": 55,
+    "method": "Target row regenerated from the complete immutable Git tree file inventory plus this packet, using the recursive file-count rule in docs/maintenance/research_index.py. Existing title and archive PR columns preserved. No full generator execution claimed for the partial local snapshot.",
+    "binding": {
+      "path": "n1/research/INDEX.md",
+      "bytes": 16539,
+      "sha256": "bd2ab91823eec4aae3987f646245bfa5404584de5f5c79dd07da5c49cb6337d0",
+      "git_blob": "2b012bbc94de6ef8a2612876849cbe1564909ba5"
+    }
+  },
+  "canonical_assessment": {
+    "commit": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+    "pull_request": 430,
+    "wilson_graded": "1502/25",
+    "overlap_graded": "287/5",
+    "wilson_complete_gate_weight": "1012/25",
+    "overlap_complete_gate_weight": "184/5",
+    "new_credit": "0",
+    "criteria_or_grade_changes": [],
+    "preserved_blobs": [
+      {
+        "path": "n1/milestones/assessment.json",
+        "git_blob": "f19d56c939d8131cc8848cfce4979644182944dc"
+      },
+      {
+        "path": "n1/milestones/ledger.json",
+        "git_blob": "009c35c1212384ac59a174871a67d6d1afe20243"
+      },
+      {
+        "path": "coordination/project.json",
+        "git_blob": "464b1cc4a7a7d65a061cffda9153726b25ba0a33"
+      }
+    ]
+  },
+  "limits": [
+    "The local snapshot is partial; a full-checkout coordination or research-index suite was not run.",
+    "Finite rational and exterior-algebra controls do not evaluate the interacting physical Haar integrals or provide formal verification.",
+    "Wilson coefficient bounds and the coupling primitive apply to local additive scalars at nonnegative baseline bare mass. Ordinary gluino/current coefficients and the critical trajectory remain open.",
+    "Overlap physical local-mass monotonicity is a vacuum comparison for ordered profiles in [0,1]. No physical-source coefficient positivity or massless source upper bound follows.",
+    "Real derivative majorants are not finite functional-dependency representations for a new compact gauge integration.",
+    "The entire translated nonquadratic integral norm, its next compact gauge representation and the next overlap compact complement remain open.",
+    "All original field coordinates, sources, contacts and physical normalizations are retained. No full gate is claimed from a restricted source family."
+  ]
+}

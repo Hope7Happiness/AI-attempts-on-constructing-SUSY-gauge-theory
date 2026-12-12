@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root under Li Botao",
+  "research_head": "8ecdee4a745432d4ffd613b54054cffe6682b720",
+  "research_merge": "ebf7797977670bd6c550ebc90cb76f057abc928a",
+  "candidate_ledger_blob": "009c35c1212384ac59a174871a67d6d1afe20243",
+  "candidate_assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+  "commands": [
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "script_git_blob": "a6e927d26aa1977eba5498ac0c668894bcac4103",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "script_git_blob": "e1f00ef68ddb23d697fe70dbcf64dc3f5ac7069f",
+      "exit_code": 0,
+      "tests_run": 18
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "script_git_blob": "9cd99acc9c0a1f0ad904a172268fa0b4683fdfb6",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_current_supplier_scoring.py",
+      "script_git_blob": "cfe88a167f631e8d40395d8217f0ac6e61ea1c86",
+      "exit_code": 0,
+      "tests_run": 14
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
+      "script_git_blob": "ae8f0ddcf9794356e52b4909edd6dde070724436",
+      "exit_code": 0,
+      "tests_run": 32
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_graded_scoring.py",
+      "script_git_blob": "1c2e1a59ab3691bb05bb350d7b9fdf19df1efcae",
+      "exit_code": 0,
+      "tests_run": 14
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "script_git_blob": "a8f12e4bd66f14a4c275ff5e59797eaf6d114688",
+      "exit_code": 0,
+      "tests_run": 8
+    },
+    {
+      "command": "python3 -I -B coordination/test_priority_fractional_integration.py",
+      "script_git_blob": "1343936e6a999c4eda22d8857481c6441ddb4bb8",
+      "exit_code": 0,
+      "tests_run": 4
+    }
+  ],
+  "total_tests": 90,
+  "check_commands": 2,
+  "all_passed": true,
+  "coordination_copy_exact": true,
+  "publication_pin_state": "Resolved to the actual canonical assessment commit c94685fdb1c1a903d68e0e84207d3f901c680401 and actual pull request 430; no pending pins remain.",
+  "scope": "Required accounting/provenance/rendering regressions only. Scientific acceptance is the separately signed immutable joint C16 scope review, not these tests.",
+  "final_pointer_checks": {
+    "source_commit": "c94685fdb1c1a903d68e0e84207d3f901c680401",
+    "pull_request": 430,
+    "assessment_blob": "f19d56c939d8131cc8848cfce4979644182944dc",
+    "commands": [
+      {
+        "command": "python3 -I -B coordination/manage.py check",
+        "exit_code": 0,
+        "tasks": 43,
+        "pull_request_snapshots": 45
+      },
+      {
+        "command": "python3 -I -B n1/milestones/test_graded_scoring.py GradedScoring.test_13_coordination_copy_accepts_the_graded_assessment",
+        "exit_code": 0,
+        "tests_run": 1
+      }
+    ],
+    "coordination_copy_exact": true
+  }
+}

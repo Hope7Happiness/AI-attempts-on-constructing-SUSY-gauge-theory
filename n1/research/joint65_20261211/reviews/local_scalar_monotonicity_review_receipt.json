@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "status": "accepted_at_declared_bounded_scope",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "agent": "/root/scope_audit",
+    "human_operator": "Li Botao",
+    "distinct_from_author": true,
+    "same_model_family": true,
+    "external_human_review": false,
+    "formal_verification": false
+  },
+  "files": [
+    {
+      "path": "n1/research/joint65_20261211/overlap/local_scalar_monotonicity.md",
+      "bytes": 10122,
+      "sha256": "d27375ba51b42d98e5d322b701189c157f4e250ac695fdf58e5c17bf2dfa3ccb",
+      "git_blob": "9b8a7fc50823ed1624c1b735b0ced6041fccc5a6"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+      "bytes": 13816,
+      "sha256": "f9cdfeac5d5ef049ac688e54ea2eb690d02f02da8e298a92d13b8ce18bb04857",
+      "git_blob": "8ddef9fef1c09688d39de558ae9d863965c92424"
+    },
+    {
+      "path": "n1/research/joint65_20261211/overlap/local_scalar_monotonicity_checks.json",
+      "bytes": 2832,
+      "sha256": "dd5d08b527cefc0ebcf8e2971750eb4d2a23fd44b66559a563764211ad4f27ca",
+      "git_blob": "425b04a4412c6e1937f6b80a307ba7d32b284908"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/local_scalar_monotonicity_review.md",
+      "bytes": 5244,
+      "sha256": "57e46e0bc47acc3ab11a2e8695ceb58009808fd15de6a019167ec9944842ac03",
+      "git_blob": "81fc4b9422c459ff098290b1d455b4e25cfa1522"
+    }
+  ],
+  "immutable_inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "bytes": 10234,
+      "sha256": "37afa5c959a3bfae9bd86406d6304887afddd9a0db3510e57c269229e95f7425",
+      "git_blob": "f147a4b3a61fe622be2d04e432dcf75577bb3149",
+      "independent_remote_blob_match": true
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "commit": "9190bc865d835b542d7673c72288c693a22b77cb",
+      "bytes": 8206,
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+      "git_blob": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "independent_remote_blob_match": true
+    }
+  ],
+  "executed_check": {
+    "command": "python3 -I -B n1/research/joint65_20261211/overlap/check_local_scalar_monotonicity.py",
+    "exit_status": 0,
+    "exact_assertions": 205,
+    "checks": {
+      "full_charge_form": 3,
+      "half_overlap_circle": 6,
+      "complete_fixture": 6,
+      "full_pfaffian_vs_site_determinant": 8,
+      "noncommuting_firm_identity": 6,
+      "noncommuting_control": 6,
+      "inverse_identity": 6,
+      "exact_all_principal_minors": 48,
+      "local_charge_compatibility": 6,
+      "positive_orientation": 6,
+      "additive_product_lower_bound": 30,
+      "log_derivative_lower_bound": 30,
+      "ordered_product_negative_control": 1,
+      "full_symmetric_physical_congruence": 4,
+      "one_sided_mass_negative_control": 2,
+      "full_physical_pfaffian": 2,
+      "physical_berezin_factor": 2,
+      "physical_local_monotonicity": 2,
+      "original_homogeneous_normalization": 8,
+      "physical_vacuum_endpoints": 4,
+      "singular_vacuum": 2,
+      "singular_regularization": 1,
+      "singular_limit_without_vacuum_division": 5,
+      "complete_raw_source_covariance": 1,
+      "complete_raw_source_prefactor": 1,
+      "omitted_source_scaling_control": 1,
+      "complete_doubled_source_law": 3,
+      "omitted_pair_contact_control": 1,
+      "complete_site_saturation": 4
+    }
+  },
+  "independent_analytic_checks": [
+    "Exact firm half-overlap operator identity retains noncommuting local scalar profiles.",
+    "Full inverse congruence preserves the Hermitian inequality without normality of the shifted operator.",
+    "Majorana orientation and the complete twelve-coordinate trace give the precise factor six.",
+    "Physical nonuniform mass uses symmetric scalar congruence; its Pfaffian determinant factor exactly cancels the additive lower product.",
+    "The raw source scales by (1+M)^(1/2), with Berezin Jacobian product_y (1+M_y)^(-6).",
+    "The doubled-source law retains its negative pair contact and additional physical source rescaling.",
+    "The mass-one endpoint uses ordered real profile approximants and vacuum continuity only."
+  ],
+  "accepted_scope": "Original additive scalar vacuum lower comparison for arbitrary nonnegative local profiles, and original physical local-mass vacuum monotonicity for ordered profiles in [0,1], before and after the unchanged nonnegative gauge integral.",
+  "scope_exclusions": [
+    "No upper bound for general original physical source coefficients.",
+    "No claim of physical local-mass coefficient positivity or its transfer from additive coefficients.",
+    "No singular source substitution evaluated at mass one.",
+    "No critical trajectory, massless physical source ratio, arbitrary-depth closure or continuum construction."
+  ],
+  "score_effect": {
+    "new_credit": "0",
+    "criteria_changed": [],
+    "wilson_graded": "1502/25",
+    "overlap_graded": "287/5"
+  }
+}

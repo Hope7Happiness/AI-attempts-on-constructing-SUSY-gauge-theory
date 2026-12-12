@@ -1,0 +1,383 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "source_commit": "0ae32e7b874cee486488de96dfae989af05de275",
+  "human_operator": "Li Botao",
+  "original_author_system": "Claude",
+  "reviewer_system": "ChatGPT GPT-6 Astra Pro",
+  "source_hash_method": "Connector base64 bytes checked against connector-returned Git blob SHA, not newline-normalized cache.",
+  "source_files": [
+    {
+      "path": "fine_coarse_overlap.md",
+      "git_blob": "1b539a40a85d8d5bb454d374f0840f19e37bf96d",
+      "sha256": "e55f95248c4398ca74380b961e9cf6ac4bcae1add29caff97fb9e9dda9ff3bf2",
+      "bytes": 36864,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "gauge_side_ample.md",
+      "git_blob": "b5005062d12a3b591cda93dacaeba6528f46d1e1",
+      "sha256": "266e06cfb61b0bc80ab74e85fe2b3af48bf0cab9bafe7f24fd5450c880083a9a",
+      "bytes": 17013,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants.md",
+      "git_blob": "22ddf0aa766ebc5d20f21207e607ee10145e7ab4",
+      "sha256": "7eaad07164908d12258618929073261f05e0aed920e89910d0f1c646a2877b8d",
+      "bytes": 15367,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants/w39_cert.py",
+      "git_blob": "c2471778594ba4b186cefc31793b552ff4c1b295",
+      "sha256": "63dc7611848195ef9304c0438efef435c2781e5da99953d763ad822dcfeb28b5",
+      "bytes": 22242,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants/cert_b1_mu0.15.json",
+      "git_blob": "64d2604d94f6664604694a54f617c0fc03e1bc83",
+      "sha256": "1d08c3f9cc8b12f6714987398fe0dc72c497e8fa2a7ccd85452523f6e97fa6c0",
+      "bytes": 836,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_uniform_safe/w26_ivl_w11.py",
+      "git_blob": "47a0f8870a61b2b96f5bc28110b67993c8625867",
+      "sha256": "bda12e50728203fea25d10708c5f7e97f76a2b77b3bdc0e111854b9924607a4b",
+      "bytes": 5176,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_safe.md",
+      "git_blob": "f32c6afd4918e3c49d92a965203223659535f0d1",
+      "sha256": "6cd0d5680a3e05e56a285c209727c7db81ab226b4e50a55ff3e11bf8a9f7ca34",
+      "bytes": 6873,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_uniform_safe.md",
+      "git_blob": "f674458857ff5be0d20a7c76f625d06a6b1251f0",
+      "sha256": "d4f3e1ad526a061c6c9a56fb63b20c104c2e36b74fa2c691c050c73238df8d0b",
+      "bytes": 20855,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_all_levels.md",
+      "git_blob": "286938a502708f993d20dc648602611a379edec5",
+      "sha256": "d8ac4392dd3446a6c1a3e8efbe4a7129b2c3ba249b0c46d79622d9b0b4b938ee",
+      "bytes": 43592,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_uniform_inverse.md",
+      "git_blob": "900ef23135345377b4113db0e0e2e1c3406ad1e8",
+      "sha256": "c7ab4bb4fe728f33335f928faaf463c1cf796f340927de0746845459c2882b38",
+      "bytes": 28092,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_involution_vs_art.md",
+      "git_blob": "001cd742782f0429eda6f318cafb94013f284053",
+      "sha256": "2b8beb445d79431d66b9f5cd36217a94c5b711de2d01cb6e21925008d324e433",
+      "bytes": 26145,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_safe_certified.md",
+      "git_blob": "2426c84c885fe623500586c09fffe455febb58cd",
+      "sha256": "d48c3cddabe8507a1f06e8bc68733edf1551f20e49c9d868c1e57764b2035e82",
+      "bytes": 12970,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "donor/Pairs.lean",
+      "git_blob": "e4f3dc46613098ba26c09d9777bc14336c402e24",
+      "sha256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+      "bytes": 7128,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Compressed.lean",
+      "git_blob": "600b261d9c206dd09cd0323c2e173e01b868a137",
+      "sha256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+      "bytes": 5647,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Line.lean",
+      "git_blob": "8893cc0f03745e877208fae40b0ed769078d3f1c",
+      "sha256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+      "bytes": 6017,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Quant.lean",
+      "git_blob": "42764137bf0ed6ab283e0dadee83949153a3c847",
+      "sha256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+      "bytes": 7491,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "c15_transfer_map.md",
+      "git_blob": "63c1b8dff9130ed95a020e80f7eacfcec9afedb3",
+      "sha256": "d557cdb5ca9723d7ebc0efe4c7324baa2b302428c68521cb1f8bd7765af8a36f",
+      "bytes": 26837,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_levels_uniform.md",
+      "git_blob": "3d893c5f06cc0274f81a954093c9cb7c2a6fd40c",
+      "sha256": "dc56f12d67eba25fa9511f2ec47328bff83f54455f847f8ec8e36caa245d7b67",
+      "bytes": 30127,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    }
+  ],
+  "artifacts": [
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_curved_inverse_exact.md",
+      "sha256": "c548b2e2721baf4a493049a552c637d6dc9b102792bc6629ca07d5201c2fd158",
+      "git_blob": "649300b5e5148a0b06183066acd6eb49925173f7",
+      "bytes": 14847
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_evaluated_constants_exact.md",
+      "sha256": "d85d4ad594d9d6d8747820ef5e6edca37cd61868af27c42dd15751941887e4e8",
+      "git_blob": "816210cdf16e5e9bb1e5354a81910ccc835db410",
+      "bytes": 22261
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_evaluated_constants_exact_checks.json",
+      "sha256": "61849f720b6189538db0f73b4f4b519c47d3e47120524319ff69b8c11c7d76b4",
+      "git_blob": "c6cd817a2713aec2f5faaf754e2cf053039573cf",
+      "bytes": 6271
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_evaluated_constants_exact_review.md",
+      "sha256": "2141c0fcf82fd9d43a0328f793d17fcc8fdd0e17c37c72dd2e67eb1dc31c4c0c",
+      "git_blob": "d76ce3bc0abd8bb7f10bf01732db5048bcccbd91",
+      "bytes": 12420
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_evaluated_constants_scalar_review.md",
+      "sha256": "bc8415ede7f5bad1e97b9ab0b68e1b68740d4130b463c815884ba09fe3c74fb9",
+      "git_blob": "831aeb8d3835edff2f0f5085bb8df71674fa2fd0",
+      "bytes": 5745
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_free_gap_exact.md",
+      "sha256": "7938bab1ce70c9de02fc4cae7b924e374b206c9076f798bfb5ee972b8d026b76",
+      "git_blob": "ba69fc3013547a1284543a8664214bbc0e13a2f6",
+      "bytes": 14624
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_free_gap_exact_review.md",
+      "sha256": "c6461c76897d0e2b9e4aac7644accf9823f4088fef5bc792b70e4a71fd83bf78",
+      "git_blob": "7b33becc5e1d87baa862a9aa27a205681b4bcc28",
+      "bytes": 8352
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_free_gap_exact_review_receipt.json",
+      "sha256": "6ca98e48b6ee52546ebb4b99da07e4573594889a71e85e0f7507404f11d0b188",
+      "git_blob": "78615b3069acded8fb5f6c3cc5a17fb8a5524980",
+      "bytes": 1711
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_free_second_moments_exact.md",
+      "sha256": "d24fce3bc9aac12e586f1dee9649daed2f2ce5794ddfa5d627f3064319ef2407",
+      "git_blob": "8a68fa94734bbe1a5acb31527b472bba634982c0",
+      "bytes": 17299
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_free_second_moments_exact_checks.json",
+      "sha256": "0e414e69a6ef81449feb0453225e1f490d960375ae9a3577becc81b95173e453",
+      "git_blob": "f4b3020af4f65874a0c0cda6429dc001fb4b0bee",
+      "bytes": 2902
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/all_level_regular_moments_curved_review.md",
+      "sha256": "919ec55308685b8bf0f961da9b0163646f401fe93c33125197f141c91c1dda38",
+      "git_blob": "65821d1d3a35cd53dc9b29fbba1eb66b8b8f3808",
+      "bytes": 10343
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants.md",
+      "sha256": "ab52ac1ebdc8ea0914069c63cf9b96282648caa831e6f48f3beebcfb77ecebce",
+      "git_blob": "85a1f491fdcb592be82a21942126b08000933ae1",
+      "bytes": 17947
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/REVIEW_STATUS.md",
+      "sha256": "212673b397b231d79a43ed1632e43b4b3adea67ee198e016b1ecce14ac3871e8",
+      "git_blob": "444896ae2fb6918508ae2cdcdfc8a35a9cd2ec69",
+      "bytes": 4250
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/alias_accepted_audit.json",
+      "sha256": "834b2e8695a480c22d453c61ccd45593eba21e9efbdd22077504a6d03454419f",
+      "git_blob": "42b352d36fd2e6e8fbfe1cfdebb4e991fc5abb3d",
+      "bytes": 25574
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/cert_b1_mu0.15.json",
+      "sha256": "4e8a9f8a4cecc4a25109d629f75efa7d1c70be09e021f12835d7e1a8dd76d62a",
+      "git_blob": "8c30d067f09c578ffed5058c686843e29403152d",
+      "bytes": 2067
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/certifier_repair_root_review.md",
+      "sha256": "3a0bbcce234d4b52fa9c88147e797a895b4ea7d920aa72bf35ec3381c2482979",
+      "git_blob": "0464bffe3874561d5e83c64ae3d6d50595020f9c",
+      "bytes": 4544
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/check_interval_congruence_fast.py",
+      "sha256": "3023661b5597b0953687cd03e7370d7e552cbada7fbaea9a6df0876001e381ac",
+      "git_blob": "c06abc72a79b0754946348486b1fffbbd24676f6",
+      "bytes": 10045
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/fixed_alias_regression.json",
+      "sha256": "a93b81169d3486cf763090743d09c1eabfd472d891f65c095d18be855ef082e4",
+      "git_blob": "defc9d6169ede40552b9110d602af8c2b66d33f8",
+      "bytes": 1511
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/interval_congruence_fast.py",
+      "sha256": "4298965d9c91b985db0e82ad01ef826424ed3547437097bef88cf07a8b4e799b",
+      "git_blob": "2b41cb201f760da56aa939ad38beba0500e0ffaf",
+      "bytes": 1745
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/interval_congruence_fast_review.md",
+      "sha256": "59812f45a26e11adf64f7e56d3524cbdeef7d65c98b7c42a804573b03cd5ade3",
+      "git_blob": "7fe36827eb36486514fbc3c9f25e8d867b3b3bb5",
+      "bytes": 7877
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/interval_congruence_fast_review_receipt.json",
+      "sha256": "2cd7630d65345ec67b8c648d35c889d1e03bd5e533abf8f2fa86a6399ab9dd28",
+      "git_blob": "93b0dfd22c65f8a55d55abe3a8ab39dc3b852200",
+      "bytes": 2753
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/log_cert_b1_mu3over20_incomplete.txt",
+      "sha256": "81877c96e8c2522a4bab2e0949d83e6d6f6b4a08779ac33cff483118a5a223cf",
+      "git_blob": "59276e1941cf65d43182492b96c108d237ecd9e3",
+      "bytes": 165
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/regression_fixed_alias.py",
+      "sha256": "1f29439fead28be89cc27e6fc3cae0e95c2047b45931c8b7056124f661ccedd5",
+      "git_blob": "50cdc688aa4fd49ddd68453ab780a60909fab6c5",
+      "bytes": 5663
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/repaired_cover_status.json",
+      "sha256": "c7c19766fba3818ac0a1101776fd063d03186b46ed82a4e3e907426c4173d46a",
+      "git_blob": "77d3982341a315384c92894087ec1111ce820ae9",
+      "bytes": 3089
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/rigorous_trig.py",
+      "sha256": "452a33ed21c7fb42829fb520e52d2a47010c1b5c041a5a0e292a79f42488350a",
+      "git_blob": "6162c7a5f55126e519df4c98edf193950796106b",
+      "bytes": 3824
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/along_certified_constants/w39_cert.py",
+      "sha256": "0124b18d4d1602859e8d56098ff42aef2470a0ca5cc19b61ba9f1738f47a7666",
+      "git_blob": "70a6bb244877deff63a2b7084c51f249cea8ba44",
+      "bytes": 24355
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/c15_transfer_map.md",
+      "sha256": "f6c15d9ea91c71fb8d707a3caee0706a9288b0c220f9423cc8c5d24eb61ed654",
+      "git_blob": "291613d5337c2215c57ec19691d5e29eaebca668",
+      "bytes": 28855
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/check_all_level_evaluated_constants_exact.py",
+      "sha256": "aff8b594b065ff0637ce0ba60e71137f0f4d47a7b7bb83388ad6bb0257bfdb16",
+      "git_blob": "ba9be92b9b53e3f5de8b37e6c7b08e0c4ac685b9",
+      "bytes": 12295
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/check_all_level_free_gap_exact.py",
+      "sha256": "d585ad43600f92d3d19645e65a2af64d7a6b1021de4686793de7b72568e9ab43",
+      "git_blob": "129e288ba34865b98e55c8d6a922d2dd50d318a7",
+      "bytes": 7766
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/check_all_level_free_second_moments_exact.py",
+      "sha256": "26f8a569c9a5310b2fae3f5802230edc7211d8e8adb791d0f58ec69d39a8f1f8",
+      "git_blob": "4bc00deb86716d6bfc989831eb2bc4a2ddd77dc4",
+      "bytes": 6094
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/pr381_independent_review.md",
+      "sha256": "a9939df6b5661f42816f415afa267b702287c9bf4388368c79fdb8279b1c96e2",
+      "git_blob": "9c2b5e9f1d372cacdf36779165650525e6823732",
+      "bytes": 14447
+    },
+    {
+      "repository_path": "n1/research/overlap_adjoint_20261205/claude_donor_transfer/source_exact_manifest.json",
+      "sha256": "39af0a36fab2611749d49d9bacb43cb7d206411a632724aa3389d43c5598b831",
+      "git_blob": "b845b57040b524e4ab696e9da00924a6970cbc17",
+      "bytes": 7293
+    }
+  ],
+  "acceptance_scope": "Internal AI reviews accepted exact all-level free inverse702027/256; evaluated actual-level plaquette threshold2^-7001, curved inverse2^3585 and gap sqrt(1-2^-7170), full finite-volume anchored overlap2^(-21510|Lambda|), density and strict original Hops norm domain. Qualitative W31 conclusions are acknowledged as pre-existing. Old3/20interval claim invalidated; repaired full cover stopped incomplete. No full C15 closure or score change.",
+  "verification": {
+    "free_inverse_exact_assertions": 811,
+    "analytic_moments_exact_assertions": 46,
+    "evaluated_constants_exact_assertions": 110,
+    "fast_interval_exact_assertions": 21512,
+    "historical_alias_mismatches_reproduced": 26,
+    "historical_meanvalue_only_mismatches_reproduced": 18,
+    "repaired_alias_boxes_passed": 26,
+    "trigonometric_high_precision_diagnostic_samples": 636,
+    "diagnostics_do_not_replace_analytic_proof": true,
+    "complete_3over20_cover_certified": false
+  }
+}

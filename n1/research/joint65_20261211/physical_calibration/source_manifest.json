@@ -1,0 +1,39 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/overlap_adjoint_20261205/massless_vacuum_pressure.md",
+      "git_blob": "e37c565065ac23cbfa3491e9bf0df671766ee27a",
+      "sha256": "4c7b4d2802e062c90c8eb005a437c3c370fc65e74a52b3c634a89da8d8e197b4",
+      "bytes": 6141
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/overlap_adjoint_20261205/running_massless_pressure.md",
+      "git_blob": "03ac1f705f4a2923b233b0c86ef255d2188b8617",
+      "sha256": "1b08f807258e6d560f697376ed2b35bf41820f4ad53439b382bd573010c02132",
+      "bytes": 9406
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+      "bytes": 21321
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "path": "n1/research/overlap_adjoint_20261205/spectral_mass.md",
+      "git_blob": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+      "bytes": 8206
+    }
+  ],
+  "scope": "Actual immutable bytes of the four analytic inputs; no numerical integration or Lean build."
+}

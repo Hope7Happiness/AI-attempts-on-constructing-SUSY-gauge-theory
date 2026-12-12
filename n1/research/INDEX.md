@@ -12,9 +12,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |
-| [`n1/research/cliff40_20261126/04`](cliff40_20261126/04) | 6 | Cliff40 04: Effective inverse locality and supported analytic jets |  |
+| [`n1/research/cliff40_20261126/04`](cliff40_20261126/04) | 8 | Cliff40 04: Effective inverse locality and supported analytic jets |  |
 | [`n1/research/cliff40_20261126/05`](cliff40_20261126/05) | 7 | Cliff40 05: Covariant interacting Dirac reference and irrelevant bilinear contraction | #177 |
 | [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
+| [`n1/research/cliff40_20261126/07`](cliff40_20261126/07) | 15 | Cliff40 07: Body `Rep` Regular Activities from the Full Fermionic Logarithm |  |
 | [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
 | [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 14 | Marked connected responses of the actual conditional law | #156, #160, #164 |
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
@@ -22,7 +23,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 24 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
 | [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 23 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
 | [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 44 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
+| [`n1/research/cliff40_20261126/17`](cliff40_20261126/17) | 6 | Cliff40 17: All-depth calendar induction and summability in physical units |  |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
+| [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 6 | Cliff40 19: Complete Normalized Physical-Source Integrability (`C14` / `C18` Conditional Bridge) |  |
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
@@ -31,15 +34,28 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
-| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 27 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
+| [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
+| [`n1/research/joint60_20261210`](joint60_20261210) | 24 | Joint current, stress and contact bounds in both original compact blocks |  |
+| [`n1/research/joint60_20261211`](joint60_20261211) | 48 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
+| [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
+| [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
+| [`n1/research/joint65_20261211`](joint65_20261211) | 259 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
+| [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 65 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
+| [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
+| [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 5 | D10: Restricted joint source charts and local rescaling contacts |  |
+| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 139 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
+| [`n1/research/october_route_20261125/l1_lean_interface`](october_route_20261125/l1_lean_interface) | 17 | L1 · Two coupled calibrations on one Wilson–Majorana history |  |
 | [`n1/research/october_route_20261125/w1_body_soul`](october_route_20261125/w1_body_soul) | 8 | W1 — Proposition P: reality, Gram bound, sub-step composition | #129 |
 | [`n1/research/october_route_20261125/w2_fermion_block`](october_route_20261125/w2_fermion_block) | 36 | W2: an actual October fermion-block supplier | #131 |
 | [`n1/research/october_route_20261125/w4_fermion_rg_map`](october_route_20261125/w4_fermion_rg_map) | 27 | October route W4: exact free fermion renormalization | #128 |
 | [`n1/research/october_route_20261125/w5_soul_step`](october_route_20261125/w5_soul_step) | 51 | W5: complete connected expansions and the free Dirac spatial bridge | #133, #159 |
 | [`n1/research/october_route_20261125/w6_two_parameter_shooting`](october_route_20261125/w6_two_parameter_shooting) | 9 | W6. Coupled reset on arbitrary parameter sets and its insertion into two-parameter shooting | #169 |
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 1870 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
