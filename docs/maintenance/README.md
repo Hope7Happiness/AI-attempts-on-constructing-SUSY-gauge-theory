@@ -1,5 +1,7 @@
 # Repository maintenance initiative / 仓库维护倡议
 
+Current SUSY lattice: [proof handoff](PROOF_HANDOFF.md) · [exact replay and source pins](PROOF_REPLAY.md).
+
 Status: independent audit and maintenance proposal, not a new scientific milestone.
 Snapshot: 2026-11-27T14:09:26+00:00; inspected main: [4bb0851fdd0866460526fb331f37e0a4838b4e5d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4bb0851fdd0866460526fb331f37e0a4838b4e5d).
 Human operator: guoshaoyang-pku; audit and documentation: ChatGPT (independent Chat).
