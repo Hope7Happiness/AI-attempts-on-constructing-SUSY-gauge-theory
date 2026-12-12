@@ -24,3 +24,5 @@ A fresh independent replay of the exact Python/SymPy verifier passed the nonsing
 - `two_slot_extension.md`, `multi_slot_extension.md`, their two checkers and `ContactRestoration.lean`: one coherent fixed-roster collision extension on #303's calibrated free sequence. Frozen separated-kernel inputs retained. The pair and full-diagonal subtractions do not settle compatibility across rosters, cluster factorization or interacting Ward contact identities.
 
 - `spectator_contact.md` and its separate review/checkers: #303's strict-subpole four-normal intrinsic contact extended to one bounded pair-weighted gauge spectator, with an explicit nonconstant example and nonzero limit. Fixed period/original signed law; no claim about a general third derivative, full spectator rotations, or the complete Hessian.
+
+- `native_angular_deformation.md`, `AngularTransport.lean` and both verifier entry files: #303's finite undivided native Haar/Berezin angular identity for scalar sources. The action/insertion bound needs the stated frozen transfer and current/test hypotheses. The one-slot lattice fixture is not a proof of the entire finite source polynomial or its continuum limit.
