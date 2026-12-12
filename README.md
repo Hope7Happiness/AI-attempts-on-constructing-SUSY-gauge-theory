@@ -10,16 +10,16 @@ Milestone map 1.7.0: 75 milestones, 86 atomic gates, 100 points. On each route a
 
 | Route | Regulator | Status | Score |
 |---|---|---|---:|
-| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **60.08** |
-| **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **57.40** |
+| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **66.08** |
+| **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **59.90** |
 | Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 37.8 |
 | Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 39.8 |
 
 Scores, evidence pins and unchanged acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), and the [canonical coordination snapshot](COORDINATION.md). The full original field and source hierarchies, actual critical trajectory, renormalized supersymmetry currents, four physical supercharges and their common domain remain the target.
 
-The current canonical assessment is [pull request #430](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/430), pinned at `c94685fdb1c1a903d68e0e84207d3f901c680401`. It includes the separately reviewed first-block C16 coupling calibration on both routes, following the earlier E07 and joint-current hierarchy assessments. The remaining gaps to 65 are exactly **4.92** for Wilson and **7.60** for overlap. This display matches the existing canonical assessment; correcting the former README values awards no new points.
+The current canonical assessment is [pull request #437](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/437), pinned at `c4256a5006fa93ca993bf1d8027438405bd0b139`. Wilson exceeds 65 by **1.08**. Adjoint overlap needs **5.10** more. See the [review](n1/milestones/joint65_assessment_review_20261212.md) for scope and remaining assumptions.
 
-The scores include separately reviewed older pull-request evidence. Fully completed-gate weights remain **40.48** and **36.80**; the remaining credited weight comes from default partial grades. The historical Wilson completed-gate change `40+0.22+0.26=40.48` and [its integration record](coordination/reviews/main_score_integration_20261202/README.md) are preserved. Neither active route has reached 65.
+The scores include separately reviewed older pull-request evidence. Fully completed-gate weights remain **40.48** and **36.80**; the remaining credited weight comes from default partial grades. The historical Wilson completed-gate change `40+0.22+0.26=40.48` and [its integration record](coordination/reviews/main_score_integration_20261202/README.md) are preserved.
 
 ## Where things are
 
