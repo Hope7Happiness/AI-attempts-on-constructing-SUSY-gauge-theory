@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.7.0 · 75 milestones · 100 points · assessed 2026-12-11.**
+**Map 1.7.0 · 75 milestones · 100 points · assessed 2026-12-12.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -6407,7 +6407,7 @@ Next route action: Bound surplus ordinary gluino rows and extend the common limi
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
 | Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
@@ -6429,9 +6429,26 @@ Next route action: Bound surplus ordinary gluino rows and extend the common limi
 
 Remaining condition: The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
 
-**Wilson–Majorana assessment.** The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
+**Wilson–Majorana assessment.** The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical. Separately reviewed partial result: At fixed disjoint physical time windows the canonical mixed Majorana mass and incident adjoint-plaquette covariance has zero complete elementary Wick prediction. Its exact physical numerator has degree 12V-5 with strictly negative leading coefficient, so the finite covariance differs from that prediction except at finitely many masses per cutoff.
 
-Remaining condition: The interacting logarithmic trajectory lacks the required nonzero separated limiting witness; the chiral-pair ratio and source-profile concentration remain dynamical.
+Hypothesis checks:
+
+- Use the unfluxed compact Wilson thermal law, even sufficiently fine periods, beta positive and m greater than -1. The hopping Jacobian multiplies all canonical integrals equally and cancels from the covariance.
+- The two-step gauge trace includes both temporal leaves and spatial plaquettes. Complementary Majorana minors retain all singular sectors. The large-mass series extracts only polynomial coefficients.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_separated_mass.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — At fixed disjoint physical time windows the canonical mixed Majorana mass and incident adjoint-plaquette covariance has zero complete elementary Wick prediction. Its exact physical numerator has degree 12V-5 with strictly negative leading coefficient, so the finite covariance differs from that prediction except at finitely many masses per cutoff.
+- [n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/check_wilson_separated_mass.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/response_1212/review_wilson_d05.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/review_wilson_d05.md), sections Analytic review and unchanged D05 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to D05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to D05 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+
+Remaining condition: Independently fix composite and physical coupling normalizations and prove a nonzero separated continuum margin on the actual critical trajectory. Its mass could be an exceptional root at every cutoff.
+
+Next route action: Bound the mixed numerator at the coupled Ward masses with the full renormalized Wick subtraction, including any composite mixing.
 
 **Adjoint overlap assessment.** The original massless overlap two-source same-Weyl kernel obeys a full undivided contact identity on invertible and singular fields. It fixes each color-singlet bilinear contact to three before the four-source comparison. For two fixed disjoint physical profiles, all three Wick pairings from the independently fixed two-point data give 9-3*3-3*3+9=0, whereas the actual full Haar/Berezin coefficient is strictly positive. Both chiralities, all source sectors and vacuum-zero saturated contributions remain. The new supplier is the complete matched-data Gaussian discriminator; the earlier finite chiral positivity is an imported input. Remaining condition: A strictly positive cutoff-independent lower margin for the full separated coefficient is unproved after the multiplicative composite and interacting coupling/scale normalizations have been fixed independently. A common continuum limit with that margin is still required. Finite strict positivity and the complete Gaussian comparator therefore do not complete D05.
 
@@ -6613,7 +6630,7 @@ Next route action: Establish reflected lower bounds for arbitrary physical histo
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6652,22 +6669,29 @@ Remaining condition: The full renormalized graded physical hierarchy, interactin
 
 Next route action: Extend the same limiting reflected-space construction to the full renormalized gluino and current hierarchy with its collision domains, establish the interacting calibration and nonvacuum witness, and verify Lorentz covariance and the joint spectrum on that same hierarchy.
 
-**Adjoint overlap assessment.** No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.
+**Adjoint overlap assessment.** No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied. Separately reviewed partial result: After the joint four-space limit, independent shrinking positive-time profiles of spatial Wilson words give the same positive reflected boundary space with a cyclic unit vector and continuous spatial translations. On all bounded positive-time gauge histories a quotient and completion retain the exact signed pairing and a strongly continuous forward contraction semigroup.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the existing massless adjoint thermal law, its stationary gauge histories and physical reflection. The trace uses the four-space limit before shrinking the averaging profiles.
+- The auxiliary norm uses the absolute value of the compressed reflection operator. Only the boundary is proved positive here. The bulk generator is accretive and need not be a physical Hamiltonian.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; Default partial only. No completed gate or nondefault grade.; Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/joint65_20261211/charges_1212/overlap_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/overlap_boundary.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — After the joint four-space limit, independent shrinking positive-time profiles of spatial Wilson words give the same positive reflected boundary space with a cyclic unit vector and continuous spatial translations. On all bounded positive-time gauge histories a quotient and completion retain the exact signed pairing and a strongly continuous forward contraction semigroup.
+- [n1/research/joint65_20261211/response_1212/review_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/review_boundary.md), sections Analytic review and unchanged D08 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Direct input to D08 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Direct input to D08 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md), sections Direct input to D08 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
 
-Remaining condition: No complete full-space hierarchy satisfying the required reconstruction conditions and no corresponding physical Hilbert-space/Poincare reconstruction are supplied.
+Remaining condition: Supply the full graded reconstruction hypotheses on one renormalized hierarchy and prove physical bulk positivity, continuous Minkowski and Lorentz transformations and the forward-energy spectrum.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control the sign of the reflected covariance on the orthogonal complement of the boundary, then the graded form with ordinary odd states.
 
 **Supporting or partial evidence:**
 
@@ -6682,7 +6706,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
-| Adjoint overlap | open | 0 | 0/2 | Not closed |
+| Adjoint overlap | partial | 1/2 | 1/2 | Not closed |
 
 **Full credit requires:**
 
@@ -6722,22 +6746,29 @@ Remaining condition: The full renormalized local gauge--gluino field hierarchy, 
 
 Next route action: Extend the same physical operator construction and energy estimates to the full renormalized local gauge--gluino and current families, control their microscopic contact prescriptions, and prove spacelike locality on the same critically calibrated interacting hierarchy.
 
-**Adjoint overlap assessment.** No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.
+**Adjoint overlap assessment.** No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality. Separately reviewed partial result: On the positive boundary space and the larger auxiliary completion, spatial Wilson-cylinder fields are bounded operator-valued distributions with conjugate adjoints, null descent and commuting equal-time products. Smooth spatial insertions averaged inside a Euclidean time interval have explicit generator bounds and preserve a common dense smooth domain.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use actual fixed spatial shapes on the joint massless four-space subsequence and the same reflected completion as D08. The multiplier bound uses the absolute spatial test integral.
+- Joint spatial and time smoothness requires bounded derivatives of spatial translates of all orders. The binomial bounds use the Euclidean contraction generator. Normality concerns bounded boundary multipliers only.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; Default partial only. No completed gate or nondefault grade.; Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/joint65_20261211/charges_1212/overlap_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/overlap_boundary.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — On the positive boundary space and the larger auxiliary completion, spatial Wilson-cylinder fields are bounded operator-valued distributions with conjugate adjoints, null descent and commuting equal-time products. Smooth spatial insertions averaged inside a Euclidean time interval have explicit generator bounds and preserve a common dense smooth domain.
+- [n1/research/joint65_20261211/response_1212/review_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/review_boundary.md), sections Analytic review and unchanged D09 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Direct input to D09 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Direct input to D09 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md), sections Direct input to D09 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
 
-Remaining condition: No renormalized local fields are realized as closable operator-valued distributions on physical domains with energy bounds and graded locality.
+Remaining condition: Realize all renormalized generating fields with graded spacelike locality, physical energy bounds and operator domains sufficient for current and charge integrals. Electric generator estimates remain open.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Establish the positive bulk Hamiltonian and transfer the graph bounds to physical real-time insertions, then the unbounded and odd generators.
 
 **Supporting or partial evidence:**
 
@@ -6893,7 +6924,7 @@ Next route action: Control nonexact sectors and match the physical renormalizati
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
-| Adjoint overlap | open | 0 | 0/1 | Not closed |
+| Adjoint overlap | partial | 1/2 | 0.5/1 | Not closed |
 
 **Full credit requires:**
 
@@ -6933,22 +6964,32 @@ Remaining condition: The renormalized gluino/current local algebra, its physical
 
 Next route action: Extend this actual componentwise positive-energy and boundary construction to the full renormalized physical local algebra and the infrared current/charge limits.
 
-**Adjoint overlap assessment.** No specified extremal/clustered positive-energy continuum vacuum representation is constructed.
+**Adjoint overlap assessment.** No specified extremal/clustered positive-energy continuum vacuum representation is constructed. Separately reviewed partial result: The actual four-space overlap gauge histories admit translation-ergodic components selected by bounded remote gauge insertions with full balanced equation contacts. Rectangles with arbitrarily slowly diverging time width give averaged clustering. The bounded-history reflection defect equals the exchanged component mass plus the integrated defect of fixed components.
 
 Hypothesis checks:
 
 - Finite rectangular lattice with spatial extents>=2, even temporal extent>=2, periodic gauge/spatial fields, temporal-antiperiodic Majorana field, beta>=0, real m>=0. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 - The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
+- Use the existing joint zero-mass four-space sequence with thermal spin seam and the positive original gauge marginal. Pay the numerator and denominator errors relative to each selector probability before increasing the selector index.
+- Apply joint equation-equation subtraction across lists. A physical equal-time spatial plane may be exceptional. A nonnegative Hamiltonian in a selected gauge sector is conditional on the missing reflected sign.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.
+Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; Default partial only. No completed gate or nondefault grade.; Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges.
 
 Closure evidence:
 
 - [n1/research/overlap_adjoint_20261205/overlap_baseline_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d712caa70bd46cc6ddf427afa395af3f0edb82f0/n1/research/overlap_adjoint_20261205/overlap_baseline_review.md), sections Full independent 86-atom review (assessed main; scope review) — Only the frozen old-evidence baseline A01-A08 and B01 is complete.
+- [n1/research/joint65_20261211/response_1212/overlap_sector_selection.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/overlap_sector_selection.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — The actual four-space overlap gauge histories admit translation-ergodic components selected by bounded remote gauge insertions with full balanced equation contacts. Rectangles with arbitrarily slowly diverging time width give averaged clustering. The bounded-history reflection defect equals the exchanged component mass plus the integrated defect of fixed components.
+- [n1/research/joint65_20261211/response_1212/check_sector_selection.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/response_1212/check_sector_selection.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/charges_1212/review_overlap_d12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/review_overlap_d12.md), sections Analytic review and unchanged D12 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges.
+- [n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/november_majorana_transfer_20261201/wilson_joint_vacuum_sector_dec09.md), sections Direct input to D12 (assessed main; proof note) — Ergodic decomposition input only. No Wilson positivity is transferred to overlap.
+- [n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md), sections Direct input to D12 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/four_space_reflected_spatial_words.md), sections Direct input to D12 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md), sections Direct input to D12 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/overlap_adjoint_20261205/sources20_temporal_forms.md), sections Direct input to D12 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
 
-Remaining condition: No specified extremal/clustered positive-energy continuum vacuum representation is constructed.
+Remaining condition: Establish reflection positivity and a positive-energy representation on the full renormalized physical algebra with a vacuum sector and infrared conditions for spatial charges.
 
-Next route action: Supply a separately reviewed proof resolving the named remaining condition.
+Next route action: Control arbitrary positive-time gauge-history tests under the massless overlap law, then the full graded renormalized source hierarchy and its infrared boundaries.
 
 **Supporting or partial evidence:**
 
@@ -8423,7 +8464,7 @@ Construct all supercharge operators on common domains and prove the exact physic
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
 | Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
@@ -8438,6 +8479,35 @@ Construct all supercharge operators on common domains and prove the exact physic
 **Next concrete action:** Prove one energy-bound estimate for a spatially localized supercurrent integral on the physical domain.
 
 **Difficulty:** operator-valued distribution estimate.
+
+**Wilson–Majorana assessment.** A local current Ward identity does not by itself define an unbounded spatial charge. Separately reviewed partial result: At fixed positive spacing the four-component centered Wilson supercurrent has localized space-cutoff and real-time-smeared approximants with a common invariant smooth-energy domain, volume-independent energy bounds and an exact vacuum norm test from separated physical data.
+
+Hypothesis checks:
+
+- Use zero temperature followed by the common spatial subsequence at fixed spacing, beta at least four and absolute bare mass at most 1/2592. Retain the full original current including both electric leaves and the fermion contact conventions.
+- The explicit spatial cutoff and physical factor 1/(g sqrt(a)) enter the energy estimate, whose cost is not uniform as the spacing vanishes or the radius grows.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — At fixed positive spacing the four-component centered Wilson supercurrent has localized space-cutoff and real-time-smeared approximants with a common invariant smooth-energy domain, volume-independent energy bounds and an exact vacuum norm test from separated physical data.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Analytic review and unchanged F01 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F01 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F01 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F01 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Identify and normalize the renormalized continuum supercurrent and prove the localized approximant estimates on the reconstructed physical domain after refinement.
+
+Next route action: Transport the centered electric energy bound with actual mixing and subtraction coefficients on the same critical family.
 
 **Adjoint overlap assessment.** No physical renormalized supercurrent or localized supercharge approximants on quantitative physical domains are constructed.
 
@@ -8468,7 +8538,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
 | Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
@@ -8484,6 +8554,40 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Estimate the norm of the difference of two charge cutoffs on a local finite-energy vector and prove a Cauchy bound.
 
 **Difficulty:** hard infrared and domain theorem.
+
+**Wilson–Majorana assessment.** No global charge limits or profile-independence estimates have been established. Separately reviewed partial result: At fixed positive spacing on the whole Wilson smooth energy domain, contributions outside a shrinking window of energy and lattice phase differences vanish faster than every inverse radius power in every energy graph norm. This applies to both orders of the localized products and reduces the Cauchy and profile-independence problems to the remaining small transfers.
+
+Hypothesis checks:
+
+- Use the original centered current with compact profiles scaled in space and time by the same radius, after the ground-state and common spatial-subsequence limits.
+- Control transfer differences between arbitrary states. No spectral gap or restriction of the physical states is assumed. The near-diagonal contribution is retained.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — At fixed positive spacing on the whole Wilson smooth energy domain, contributions outside a shrinking window of energy and lattice phase differences vanish faster than every inverse radius power in every energy graph norm. This applies to both orders of the localized products and reduces the Cauchy and profile-independence problems to the remaining small transfers.
+- [n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md), sections Analytic review and unchanged F02 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization.
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Required input for F02 (assessed main; proof note) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Required input for F02 (assessed main; verification script) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Required input for F02 (assessed main; scope review) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/charges_1212/wilson_infrared.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_infrared.md), sections Test profiles (assessed main; proof note) — Definitions of scaled profiles only. No credit for a vacuum test under the excited-state transfer estimates.
+- [n1/research/joint65_20261211/wilson_1212/graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/graph_products.md), sections Input for F02 (assessed main; proof note) — Additional fixed-spacing input only. No further credit assigned.
+- [n1/research/joint65_20261211/iterate_1212/review_graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_graph_products.md), sections Input for F02 (assessed main; scope review) — Additional fixed-spacing input only. No further credit assigned.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F02 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F02 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F02 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Prove convergence and time and spatial profile independence on the whole physical domain for the remaining low-transfer terms, uniformly through physical current renormalization.
+
+Next route action: Control matrix elements at shrinking energy and phase differences including degenerate states and establish a Cauchy bound there.
 
 **Adjoint overlap assessment.** No infrared convergence of charge approximants on a specified dense physical domain is proved.
 
@@ -8514,7 +8618,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
 | Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
@@ -8529,6 +8633,40 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Bound the large-radius integrated flux between two time slices and pass the charge cutoff limit.
 
 **Difficulty:** surface-term and domain estimate.
+
+**Wilson–Majorana assessment.** Local divergence identities leave possible surface contributions and domain-limit exchanges. Separately reviewed partial result: For any sequence of localized Wilson charges pointwise bounded on the full smooth energy domain, their time commutators tend to zero with an explicit inverse-radius power at fixed positive spacing. Closedness then proves Hamiltonian intertwining for any strong limit on this domain. Spatial boundary derivatives have a separate conditional estimate.
+
+Hypothesis checks:
+
+- Use scaled space and time profiles and the physical Hamiltonian. Baire uniform boundedness on the complete smooth energy domain requires the stated pointwise boundedness hypothesis.
+- The boundary flux estimate additionally requires pointwise boundedness of the undifferentiated spatial currents. Neither condition follows from the high-transfer estimate.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_transfer_limit.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — For any sequence of localized Wilson charges pointwise bounded on the full smooth energy domain, their time commutators tend to zero with an explicit inverse-radius power at fixed positive spacing. Closedness then proves Hamiltonian intertwining for any strong limit on this domain. Spatial boundary derivatives have a separate conditional estimate.
+- [n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_transfer_limit.md), sections Analytic review and unchanged F03 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain.
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Required input for F03 (assessed main; proof note) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Required input for F03 (assessed main; verification script) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Required input for F03 (assessed main; scope review) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/charges_1212/wilson_infrared.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_infrared.md), sections Test profiles (assessed main; proof note) — Definitions of scaled profiles only. No credit for a vacuum test under the excited-state transfer estimates.
+- [n1/research/joint65_20261211/wilson_1212/graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/graph_products.md), sections Input for F03 (assessed main; proof note) — Additional fixed-spacing input only. No further credit assigned.
+- [n1/research/joint65_20261211/iterate_1212/review_graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_graph_products.md), sections Input for F03 (assessed main; scope review) — Additional fixed-spacing input only. No further credit assigned.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F03 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F03 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F03 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Control the actual spatial flux and breaking term and prove time independence of the limiting renormalized physical charges on the continuum domain.
+
+Next route action: Establish the missing temporal and spatial current bounds on local vectors with the required physical scaling.
 
 **Adjoint overlap assessment.** No limiting physical charge has proved time independence and controlled boundary flux.
 
@@ -8559,7 +8697,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
 | Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
@@ -8574,6 +8712,35 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Use current reflection/Hermiticity and uniform approximant estimates to prove graph convergence and adjoint-domain inclusion.
 
 **Difficulty:** unbounded-operator theorem.
+
+**Wilson–Majorana assessment.** There are no constructed physical charge operators whose adjoints can yet be controlled. Separately reviewed partial result: At fixed positive spacing the localized centered Wilson current smearings and their physical reflected partners have closures that are mutual Hilbert adjoints on the spatial-subsequence representation. The adjoint argument uses the common smooth-energy domain and a resolvent estimate for the doubled symmetric operator.
+
+Hypothesis checks:
+
+- Retain the original Wilson thermal transfer, zero-temperature then spatial-subsequence limit, both electric terms and the whole Majorana spinor. Use compact real-time smearing at fixed spacing and finite spatial radius.
+- The closed local adjoint pair is proved before either refinement or spatial charge removal. Formal adjunction alone would not prove this domain assertion.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — At fixed positive spacing the localized centered Wilson current smearings and their physical reflected partners have closures that are mutual Hilbert adjoints on the spatial-subsequence representation. The adjoint argument uses the common smooth-energy domain and a resolvent estimate for the doubled symmetric operator.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Analytic review and unchanged F04 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F04 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F04 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F04 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Establish closability and the physical Majorana adjoint relations for the actual limiting global supercharges on the required common physical domain.
+
+Next route action: Control the graph limits of the reflected pairs after physical current renormalization and the infrared limit.
 
 **Adjoint overlap assessment.** No physical supercharges have proved closability, closed domains and Majorana adjoint relations.
 
@@ -8604,7 +8771,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
 | Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
@@ -8620,6 +8787,37 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Specify an energy-controlled local domain and establish the uniform estimates needed for two successive charge operations.
 
 **Difficulty:** common-domain and product-limit theorem.
+
+**Wilson–Majorana assessment.** Formal Ward identities do not supply domains for products of unbounded charges. Separately reviewed partial result: On the fixed-spacing Wilson common spatial subsequence the smooth-energy domain supports arbitrary finite words of localized approximants and adjoints, translations and the stated local operations. Their energy graph inner products converge through spatial box removal, including the two orders in each anticommutator.
+
+Hypothesis checks:
+
+- Use the reviewed centered localized current and its graph bounds at adjacent energy orders, keeping the complete physical kinetic and spatial slice representation and all adjoints.
+- The simultaneous growing-radius comparison selects a subsequence for agreement at the same moving cutoff. It supplies no radius Cauchy estimate. No vacuum annihilation is assumed.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/wilson_1212/graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/graph_products.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — On the fixed-spacing Wilson common spatial subsequence the smooth-energy domain supports arbitrary finite words of localized approximants and adjoints, translations and the stated local operations. Their energy graph inner products converge through spatial box removal, including the two orders in each anticommutator.
+- [n1/research/joint65_20261211/iterate_1212/review_graph_products.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_graph_products.md), sections Analytic review and unchanged F05 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders.
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Required input for F05 (assessed main; proof note) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Required input for F05 (assessed main; verification script) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Required input for F05 (assessed main; scope review) — Reviewed localized-current input at fixed positive spacing only.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F05 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F05 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F05 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Construct the common invariant domain after physical renormalization and pass the actual infrared charge limits through both product orders.
+
+Next route action: Estimate the variation with radius of the infinite-box product on one local energy domain, uniformly through refinement.
 
 **Adjoint overlap assessment.** No common dense domain invariant under physical charge products, translations and observables is constructed.
 
@@ -8696,7 +8894,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | open | 0 | 0/1 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | Not closed |
 | Adjoint overlap | open | 0 | 0/1 | Not closed |
 
 **Full credit requires:**
@@ -8711,6 +8909,38 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Pass current covariance and domain estimates through the spatial charge limit.
 
 **Difficulty:** covariance of unbounded symmetry generators.
+
+**Wilson–Majorana assessment.** Correct spinor transformation of a formal current is insufficient for the global unbounded operators. Separately reviewed partial result: With the original centered Wilson current on the common positive-spacing graph domains, both Weyl components transform under the double cover of the proper cubic group. The localized operators have time and lattice translation commutators. Their smooth spatial derivative comparison on the stated packets includes an explicit error estimate.
+
+Hypothesis checks:
+
+- Retain the true physical spatial and kinetic slices, coherent Majorana rows and all electric leaves, including the unbounded centered terms. Fix the same infinite-volume subsequence as for the localized current.
+- The full spatial translation formula retains the Brillouin boundary. The smooth derivative estimate applies only on the stated low spatial phase packets at fixed physical support.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/iterate_1212/spin_translation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/spin_translation.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — With the original centered Wilson current on the common positive-spacing graph domains, both Weyl components transform under the double cover of the proper cubic group. The localized operators have time and lattice translation commutators. Their smooth spatial derivative comparison on the stated packets includes an explicit error estimate.
+- [n1/research/joint65_20261211/iterate_1212/check_spin_translation.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/check_spin_translation.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/charges_1212/review_spin_translation.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/review_spin_translation.md), sections Analytic review and unchanged F07 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains.
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Required input for F07 (assessed main; proof note) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Required input for F07 (assessed main; verification script) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Required input for F07 (assessed main; scope review) — Reviewed localized-current input at fixed positive spacing only.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F07 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F07 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F07 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Construct the continuous Poincare action and prove both spinor transformation laws and the translation commutators for the limiting global charges on their physical domains.
+
+Next route action: Pass the physical graph bounds through refinement and the global limit, including control of spatial phase tails and boosts.
 
 **Adjoint overlap assessment.** No limiting charge operator has proved Lorentz spinor covariance and translation compatibility on its domains.
 
@@ -8833,7 +9063,7 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | open | 0 | 0/2 | Not closed |
+| Wilson–Majorana | partial | 1/2 | 1/2 | Not closed |
 | Adjoint overlap | open | 0 | 0/2 | Not closed |
 
 **Full credit requires:**
@@ -8849,6 +9079,43 @@ Next route action: Supply a separately reviewed proof resolving the named remain
 **Next concrete action:** Control the charge-approximant norm on the vacuum and prove its limit is zero with the physically fixed stress-tensor normalization.
 
 **Difficulty:** supersymmetric vacuum and infrared charge theorem.
+
+**Wilson–Majorana assessment.** Neither vacuum charge domains nor annihilation by the full physical supercharges has been proved. Separately reviewed partial result: For bare mass from zero through 1/2592 the normalized separated Wilson currents decay faster than every inverse separation power with an explicit polynomial price in beta. At each positive spacing the radius-scaled current and adjoint actions on the selected ground vector tend to zero in every smooth energy graph norm. The independent spectral condition characterizes strong convergence of these vacuum vectors on the wider signed interval.
+
+Hypothesis checks:
+
+- Use the same thermal transfer, ground limit and spatial subsequence with all electric leaves. The endpoint inverse estimate uses only a local box, avoiding a full-volume exceptional probability.
+- Time widths scale with the spatial radii. On the stated nonnegative-mass logarithmic refinement even smooth single-current vacuum excitations collapse under any fixed polynomial rescaling. This is a decoupling obstruction.
+
+Outside this credit: Default partial only. No completed gate or nondefault grade.; Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound.
+
+Closure evidence:
+
+- [n1/research/joint65_20261211/wilson_1212/vacuum_zero.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/vacuum_zero.md), sections Full mathematical argument at the stated scope (assessed main; proof note) — For bare mass from zero through 1/2592 the normalized separated Wilson currents decay faster than every inverse separation power with an explicit polynomial price in beta. At each positive spacing the radius-scaled current and adjoint actions on the selected ground vector tend to zero in every smooth energy graph norm. The independent spectral condition characterizes strong convergence of these vacuum vectors on the wider signed interval.
+- [n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_vacuum_zero.py), sections Complete exact checker (assessed main; verification script) — Finite checks of the proof identities only.
+- [n1/research/joint65_20261211/iterate_1212/review_vacuum.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_vacuum.md), sections Analytic review and unchanged F10 acceptance (assessed main; scope review) — Distinct same-family internal AI review. Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound.
+- [n1/research/joint65_20261211/wilson_1212/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/README.md), sections Required input for F10 (assessed main; proof note) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/wilson_1212/check_current_operators.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/check_current_operators.py), sections Required input for F10 (assessed main; verification script) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/iterate_1212/review_charges.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/iterate_1212/review_charges.md), sections Required input for F10 (assessed main; scope review) — Reviewed localized-current input at fixed positive spacing only.
+- [n1/research/joint65_20261211/charges_1212/wilson_infrared.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/wilson_infrared.md), sections Input for F10 (assessed main; proof note) — Additional fixed-spacing input only. No further credit assigned.
+- [n1/research/joint65_20261211/charges_1212/check_infrared.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/charges_1212/check_infrared.py), sections Input for F10 (assessed main; verification script) — Additional fixed-spacing input only. No further credit assigned.
+- [n1/research/joint65_20261211/wilson_1212/review_ir.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/52fb2def1d17510e9f0b1fc0d65383e05e67b423/n1/research/joint65_20261211/wilson_1212/review_ir.md), sections Input for F10 (assessed main; scope review) — Additional fixed-spacing input only. No further credit assigned.
+- [archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/source_transfer_theorem.md), sections Direct input to F10 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/archive/dormant_routes/native_25_26/stage25_20261124/wilson_source_locality.md), sections Direct input to F10 (assessed main; proof note) — Original Wilson thermal transfer input retained under its archived path on main. Historical availability labels remain unchanged.
+- [n1/research/continuum_20261124/all_slab_majorana_transfer.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/continuum_20261124/all_slab_majorana_transfer.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage30_20261124/wilson/ward/current_and_ward.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage30_20261124/wilson/ward/current_and_ward.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/wilson_source_compatibility.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/current_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/current_review.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/infinite_volume_time.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/infinite_volume_time.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/screening.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/screening.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_physical_flux_current/tube_review.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_physical_flux_current/tube_review.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_temporal_clover_sources/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_temporal_clover_sources/README.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/stage35_followup_20261124/sources/conditional_density_and_full_sources.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+- [n1/research/wilson_low_band/README.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e0db2ff6877dbcad0645d7fe72ad54e410580f7c/n1/research/wilson_low_band/README.md), sections Direct input to F10 (assessed main; proof note) — Original immutable source used at its stated scope in the linked proof.
+
+Remaining condition: Establish vacuum domains and annihilation by all limiting global charges on the actual renormalized interacting trajectory, with the physical momentum normalization of F08. No result at an unknown negative Ward root follows from the nonnegative-mass bound.
+
+Next route action: Control the mixed renormalized current at the physical Ward mass and its low-energy vacuum spectral weight while retaining the physical translation normalization.
 
 **Adjoint overlap assessment.** No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them.
 
