@@ -1,0 +1,77 @@
+{
+  "input_main": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/measure_and_chiral.md",
+      "git_blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+      "git_blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1",
+      "sha256": "b042e958cc69b58789102b37128ae1443f5dfbe9c92f16d13faa063bc592f881"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/first_lift_local_action.md",
+      "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+      "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md",
+      "git_blob": "0e3f0a0128872d03f5139a7c52617dd503ae7d17",
+      "sha256": "45946cec36e13873b795065c44432128d3889a8d14c2270455534131a4374872"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/quantum_supplier_obstructions_dec09.md",
+      "git_blob": "9bfcf9d65077cd135665c92f28f0bc57f4f23918",
+      "sha256": "74a02199b5a5a58e0a07c5c9be01f455b14a4c064da891c33d5084664828a29a"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/conditional_valence_blocking.md",
+      "git_blob": "4c77bd214c9a6da11759c2fcd14e61f6b4356c71",
+      "sha256": "007002c3e8479a9bfccef4f81f9fe577f834fb5bf1b5f6d928cc932c40c3f742"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+      "path": "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md",
+      "git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e"
+    }
+  ],
+  "source_scope": "Full original first block; all-domain source response, no physical normalization bound",
+  "upstream_definition": {
+    "repository": "yang-mills-group/OpenAI-chiral-20261115",
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "path": "YM/CF/Lattice/Overlap.lean",
+    "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+    "declarations": [
+      "WilsonFrame.overlap",
+      "WilsonFrame.gw"
+    ],
+    "read_lines": [
+      42,
+      98
+    ],
+    "import_scope": "Unrestricted half-overlap definition and full Ginsparg-Wilson identity; no restricted columns"
+  }
+}

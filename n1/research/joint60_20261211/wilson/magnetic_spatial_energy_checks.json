@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "exact_assertions": 1657,
+  "full_spinor_metric_cases": 9,
+  "quaternion_clover_cases": 625,
+  "source_files_verified": [
+    "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+    "n1/research/wilson_signed_magnetic_contact/README.md",
+    "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+    "n1/research/continuum_20261124/all_slab_majorana_transfer.md"
+  ],
+  "input_main": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana",
+  "human_operator": "Li Botao",
+  "scope": "Exact finite algebra, source hashes and scalar constants only; no gauge integral or continuum construction."
+}

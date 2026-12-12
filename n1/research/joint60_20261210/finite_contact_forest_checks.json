@@ -1,0 +1,71 @@
+{
+  "assertions": 33695,
+  "arithmetic": "exact rational and integer",
+  "fixtures": [
+    {
+      "exponent_sign": 1,
+      "fine_coordinates": 12,
+      "original_odd_source_rows": 4,
+      "occurrence_marks": 5,
+      "normalized_polynomial_terms": 256,
+      "connected_polynomial_terms": 231,
+      "full_auxiliary_pfaffian": "86151409/117649"
+    },
+    {
+      "exponent_sign": -1,
+      "fine_coordinates": 12,
+      "original_odd_source_rows": 4,
+      "occurrence_marks": 5,
+      "normalized_polynomial_terms": 256,
+      "connected_polynomial_terms": 231,
+      "full_auxiliary_pfaffian": "86151409/117649"
+    }
+  ],
+  "pinned_sources": [
+    {
+      "path": "n1/research/stage40_connected_20261124/quartic/majorana_forest_before_compact_integration.md",
+      "blob": "08960e226b35d863f765518642d6941dde22fb3e"
+    },
+    {
+      "path": "n1/research/stage35_followup_20261124/gauge/analytic_majorana_gram.md",
+      "blob": "c3164539b470265661eadf373a58d913be1f58ac"
+    },
+    {
+      "path": "n1/research/stage40_connected_20261124/compact/uniform_interacting_compact_component.md",
+      "blob": "48ebb8f7a62e39833bffa066a3c3ae8a52c4f951"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/complete_quantum_defect_local_expansion_dec09b.md",
+      "blob": "0e3f0a0128872d03f5139a7c52617dd503ae7d17"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/double_current_legendre_contacts_dec08.md",
+      "blob": "b7e0a3ef6ad909ba5007fa9b676501a9a087f98a"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+      "blob": "c0622959cf28b586e86b71bf18abdea4ca146998"
+    },
+    {
+      "path": "n1/research/stage45_october_curved_composites_20261128/conditional_composite_sources.md",
+      "blob": "5eabe7c683623fd08993813101db19bdd6d21064"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "blob": "076f60f1139c421823687f582f4d9afa046122e6"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "blob": "2ab2e6d9431211000d31f548f6ea59e127593e75"
+    },
+    {
+      "path": "n1/research/openai_november_reproduction_20261201/overlap/REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103"
+    }
+  ],
+  "scope": "Finite Berezin, mixed contact, source restriction, connected cumulant, and reserve identities. The uniform compact estimate is analytic, not numerical."
+}

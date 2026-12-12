@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "source_files": 5,
+  "exact_byte_checks": 15,
+  "checks": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/intrinsic_hard_fiber_geometry.md",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "bytes": 11739,
+      "sha256": "a2bd103bfbff34bd7bc5d98c8c2890f8e516f97be33d6eac873abc1640dc7348",
+      "blob_sha": "a67850ec843abc8e7ffcdafa965e80ceb9f71194"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/real_compact_input_stability.md",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "bytes": 11898,
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8",
+      "blob_sha": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/continuation40/uv/full_real_output_extraction.md",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "bytes": 23375,
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1",
+      "blob_sha": "bc72f6c2bee444a82cdc8f815768874120553b2f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/conditional_terminal_inverse.md",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "bytes": 19670,
+      "sha256": "6e0c394f908fb2aaea646719823fdaa4fd990aec7ed81129341f2cb20837a6f0",
+      "blob_sha": "e1dbe60d78feb8f695915efa479eea3f0e9e28d8"
+    },
+    {
+      "path": "n1/research/overlap_even_remainder_20261210/uniform_even_coupling_remainder.md",
+      "commit": "caf5d4954de9e26069f46a8622224f4e525a65bb",
+      "bytes": 27807,
+      "sha256": "7588385efade62849e237948b98e5de2667da11266619bff191afd3f34fcf8ab",
+      "blob_sha": "53376ad07a14fd4da4136cc5ba07044273839811"
+    }
+  ],
+  "checker_sha256": "15121cf7f616b494359171b058dd7746442b63e637e218c4c65a0f966b0e9861"
+}

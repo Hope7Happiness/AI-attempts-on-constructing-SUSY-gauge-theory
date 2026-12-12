@@ -1,0 +1,171 @@
+{
+  "method": "GitHub connector base64 fetch; decoded bytes checked against connector Git blob SHA; cached copies kept unchanged for running computation.",
+  "files": [
+    {
+      "path": "fine_coarse_overlap.md",
+      "git_blob": "1b539a40a85d8d5bb454d374f0840f19e37bf96d",
+      "sha256": "e55f95248c4398ca74380b961e9cf6ac4bcae1add29caff97fb9e9dda9ff3bf2",
+      "bytes": 36864,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "gauge_side_ample.md",
+      "git_blob": "b5005062d12a3b591cda93dacaeba6528f46d1e1",
+      "sha256": "266e06cfb61b0bc80ab74e85fe2b3af48bf0cab9bafe7f24fd5450c880083a9a",
+      "bytes": 17013,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants.md",
+      "git_blob": "22ddf0aa766ebc5d20f21207e607ee10145e7ab4",
+      "sha256": "7eaad07164908d12258618929073261f05e0aed920e89910d0f1c646a2877b8d",
+      "bytes": 15367,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants/w39_cert.py",
+      "git_blob": "c2471778594ba4b186cefc31793b552ff4c1b295",
+      "sha256": "63dc7611848195ef9304c0438efef435c2781e5da99953d763ad822dcfeb28b5",
+      "bytes": 22242,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_certified_constants/cert_b1_mu0.15.json",
+      "git_blob": "64d2604d94f6664604694a54f617c0fc03e1bc83",
+      "sha256": "1d08c3f9cc8b12f6714987398fe0dc72c497e8fa2a7ccd85452523f6e97fa6c0",
+      "bytes": 836,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_uniform_safe/w26_ivl_w11.py",
+      "git_blob": "47a0f8870a61b2b96f5bc28110b67993c8625867",
+      "sha256": "bda12e50728203fea25d10708c5f7e97f76a2b77b3bdc0e111854b9924607a4b",
+      "bytes": 5176,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_safe.md",
+      "git_blob": "f32c6afd4918e3c49d92a965203223659535f0d1",
+      "sha256": "6cd0d5680a3e05e56a285c209727c7db81ab226b4e50a55ff3e11bf8a9f7ca34",
+      "bytes": 6873,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_uniform_safe.md",
+      "git_blob": "f674458857ff5be0d20a7c76f625d06a6b1251f0",
+      "sha256": "d4f3e1ad526a061c6c9a56fb63b20c104c2e36b74fa2c691c050c73238df8d0b",
+      "bytes": 20855,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_all_levels.md",
+      "git_blob": "286938a502708f993d20dc648602611a379edec5",
+      "sha256": "d8ac4392dd3446a6c1a3e8efbe4a7129b2c3ba249b0c46d79622d9b0b4b938ee",
+      "bytes": 43592,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_uniform_inverse.md",
+      "git_blob": "900ef23135345377b4113db0e0e2e1c3406ad1e8",
+      "sha256": "c7ab4bb4fe728f33335f928faaf463c1cf796f340927de0746845459c2882b38",
+      "bytes": 28092,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_involution_vs_art.md",
+      "git_blob": "001cd742782f0429eda6f318cafb94013f284053",
+      "sha256": "2b8beb445d79431d66b9f5cd36217a94c5b711de2d01cb6e21925008d324e433",
+      "bytes": 26145,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "blocked_art_safe_certified.md",
+      "git_blob": "2426c84c885fe623500586c09fffe455febb58cd",
+      "sha256": "d48c3cddabe8507a1f06e8bc68733edf1551f20e49c9d868c1e57764b2035e82",
+      "bytes": 12970,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "donor/Pairs.lean",
+      "git_blob": "e4f3dc46613098ba26c09d9777bc14336c402e24",
+      "sha256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+      "bytes": 7128,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Compressed.lean",
+      "git_blob": "600b261d9c206dd09cd0323c2e173e01b868a137",
+      "sha256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+      "bytes": 5647,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Line.lean",
+      "git_blob": "8893cc0f03745e877208fae40b0ed769078d3f1c",
+      "sha256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+      "bytes": 6017,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "donor/Quant.lean",
+      "git_blob": "42764137bf0ed6ab283e0dadee83949153a3c847",
+      "sha256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+      "bytes": 7491,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115"
+    },
+    {
+      "path": "c15_transfer_map.md",
+      "git_blob": "63c1b8dff9130ed95a020e80f7eacfcec9afedb3",
+      "sha256": "d557cdb5ca9723d7ebc0efe4c7324baa2b302428c68521cb1f8bd7765af8a36f",
+      "bytes": 26837,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": true,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    },
+    {
+      "path": "along_levels_uniform.md",
+      "git_blob": "3d893c5f06cc0274f81a954093c9cb7c2a6fd40c",
+      "sha256": "dc56f12d67eba25fa9511f2ec47328bff83f54455f847f8ec8e36caa245d7b67",
+      "bytes": 30127,
+      "cached_copy_equal": false,
+      "cached_copy_has_one_extra_trailing_newline": false,
+      "source_commit": "0ae32e7b874cee486488de96dfae989af05de275"
+    }
+  ]
+}

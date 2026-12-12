@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "immutable_sources": 17,
+  "sources": [
+    {
+      "path": "C04_FULL_SOURCE_SCHUR_AND_ROOTED_NORM.md",
+      "git_blob": "8497573c13a93bec3cfa5aca769949ec03b0c01f",
+      "bytes": 14252,
+      "sha256": "25329ef10190e7e843676c15554c18c89a37cd0ffad96dd6ed00a975a770eab7"
+    },
+    {
+      "path": "GUARDED_CHUNK_NETWORK_EXPANSION.md",
+      "git_blob": "076f60f1139c421823687f582f4d9afa046122e6",
+      "bytes": 8699,
+      "sha256": "790cf30e7ac937501b26a30bdad41a609002637edd93448f614aef6c8ba05dfc"
+    },
+    {
+      "path": "EXACT_FIRST_COMPACT_REAL_COEFFICIENT_GAS.md",
+      "git_blob": "2ab2e6d9431211000d31f548f6ea59e127593e75",
+      "bytes": 16079,
+      "sha256": "ee6594d9d720a731a843800d75f32e55b9551633216e7b08118035507c2ddc59"
+    },
+    {
+      "path": "REAL_COARSE_JETS_OF_COMPACT_COEFFICIENT_GAS.md",
+      "git_blob": "bc584e9c0b2b13110dc5350ff4b01bfa2c514103",
+      "bytes": 12341,
+      "sha256": "09e8df66d3208872b84f201a17f10f1d8ac5fe8e13281a96f5de754803ddf72c"
+    },
+    {
+      "path": "real_compact_input_stability.md",
+      "git_blob": "4f776fdb0ac84fb26cc9fa1ad52fb621f1919874",
+      "bytes": 11898,
+      "sha256": "104d23a15db9ed1b2e9dd64d7e1945e6865cf20ebe7a30bb2f2edf2d32ae47e8"
+    },
+    {
+      "path": "full_real_output_extraction.md",
+      "git_blob": "bc72f6c2bee444a82cdc8f815768874120553b2f",
+      "bytes": 23375,
+      "sha256": "6915d43265ba9d91c2fbad0966a16bcec1c96ed575a77499412c4215cc7a22c1"
+    },
+    {
+      "path": "e01_symmetry_audit.md",
+      "git_blob": "a0ca962a332b4d341d1352ea2f06fbb30d8a1c9a",
+      "bytes": 10961,
+      "sha256": "b93276188d784e7068d47520a4b9ed5302e9b79a34fbb0a72ad105c3fb08bc75"
+    },
+    {
+      "path": "uv20_exact_blocking.md",
+      "git_blob": "f1c9be16f985bef85869c7c86f04981537aa3ca4",
+      "bytes": 15763,
+      "sha256": "8556e72c4134d4cf227b5d9821d42398a1a32224ad6fe4cccfac3b8e47028d3f"
+    },
+    {
+      "path": "first_lift_local_action.md",
+      "git_blob": "df0b6e1aa5025dd0c342fb6d0e286055647459f2",
+      "bytes": 7838,
+      "sha256": "fc0335f34b35ba186b801abb42f22fb83e4f44d08f68a376e0eec75ae00e1484"
+    },
+    {
+      "path": "ward20_current_and_defect.md",
+      "git_blob": "b329e53892664337843c780a5750c964309e57af",
+      "bytes": 17934,
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e"
+    },
+    {
+      "path": "quantum_supplier_obstructions_dec09.md",
+      "git_blob": "9bfcf9d65077cd135665c92f28f0bc57f4f23918",
+      "bytes": 11949,
+      "sha256": "74a02199b5a5a58e0a07c5c9be01f455b14a4c064da891c33d5084664828a29a"
+    },
+    {
+      "path": "verify_overlap.py",
+      "git_blob": "a44feca2f350f0c68c8db0ff474cb7cbf8d9804b",
+      "bytes": 19261,
+      "sha256": "1103aa31ae886164280ab30b179e12f8f30d126196d98dcd5ca526adff94966a"
+    },
+    {
+      "path": "e01_rectangular_check.py",
+      "git_blob": "94aba1b034234e9429dd610f3c744e1ab9d75289",
+      "bytes": 3690,
+      "sha256": "3d59669c4ad8cc26a2965c47f65f651e9e20fa42c06b03ada084fa7e1b4d6942"
+    },
+    {
+      "path": "check_full_source_legendre_axial_dec07.py",
+      "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "bytes": 11096,
+      "sha256": "7454e7911cc235dcf697b40f58f889749c56b99ca959f2c15602c1bb9c517645"
+    },
+    {
+      "path": "four_space_balanced_equations.md",
+      "git_blob": "2360875ccd895312c3a81387a997aa24de145a33",
+      "bytes": 9194,
+      "sha256": "76fba1ac9dd6edbeb4a06c76afa5d4d924ea0abd5787b0c6932e885e63c03850"
+    },
+    {
+      "path": "ward_mass_calibrated_domains.md",
+      "git_blob": "847d363ac6a1bc8c273dcc58bf1f90abe32a4275",
+      "bytes": 8156,
+      "sha256": "8a0ae4b1c0e83bd77fc9ddfd1391332c735ec43ead3e797d5d4553145defff95"
+    },
+    {
+      "path": "donor_Overlap.lean",
+      "git_blob": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+      "bytes": 3574,
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2"
+    }
+  ]
+}

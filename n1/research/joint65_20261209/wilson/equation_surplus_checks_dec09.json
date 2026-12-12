@@ -1,0 +1,258 @@
+{
+  "actual_wilson_cubic": {
+    "actual_normalized_cubic_readings": [
+      {
+        "contact_prescribed": "1/2",
+        "equation_slots": [
+          0,
+          7,
+          17
+        ],
+        "output": 0,
+        "raw": "1/2"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          0,
+          7,
+          17
+        ],
+        "output": 1,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          0,
+          7,
+          17
+        ],
+        "output": 2,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          0,
+          7,
+          17
+        ],
+        "output": 3,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          3,
+          7,
+          17
+        ],
+        "output": 0,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "1/2",
+        "equation_slots": [
+          3,
+          7,
+          17
+        ],
+        "output": 1,
+        "raw": "1/2"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          3,
+          7,
+          17
+        ],
+        "output": 2,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          3,
+          7,
+          17
+        ],
+        "output": 3,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          6,
+          7,
+          17
+        ],
+        "output": 0,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          6,
+          7,
+          17
+        ],
+        "output": 1,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "-1",
+        "equation_slots": [
+          6,
+          7,
+          17
+        ],
+        "output": 2,
+        "raw": "-1"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          6,
+          7,
+          17
+        ],
+        "output": 3,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          7,
+          9,
+          17
+        ],
+        "output": 0,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          7,
+          9,
+          17
+        ],
+        "output": 1,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "0",
+        "equation_slots": [
+          7,
+          9,
+          17
+        ],
+        "output": 2,
+        "raw": "0"
+      },
+      {
+        "contact_prescribed": "1/2",
+        "equation_slots": [
+          7,
+          9,
+          17
+        ],
+        "output": 3,
+        "raw": "1/2"
+      }
+    ],
+    "complete_thermal_dimension": 192,
+    "full_spinor_gram": "Matrix([[30, 0, 0, 0], [0, 30, 0, 0], [0, 0, 30, 0], [0, 0, 0, 30]])",
+    "full_stencil_coordinates": 108,
+    "l1_per_output": [
+      "84",
+      "84",
+      "84",
+      "84"
+    ],
+    "monomials_per_output": [
+      273,
+      273,
+      273,
+      273
+    ],
+    "thermal_bare_mass": 0,
+    "thermal_periods": [
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "author": "ChatGPT GPT-6 Astra Pro /root/majorana_proof",
+  "equation_contact_polynomials": {
+    "even_degree_surplus_words": 56,
+    "fixtures": [
+      {
+        "all_cubic_words": 20,
+        "equations": 3,
+        "fine_coordinates": 6,
+        "ordinary_rows": 0,
+        "singular": false,
+        "vacuum": "-4"
+      },
+      {
+        "all_cubic_words": 20,
+        "equations": 3,
+        "fine_coordinates": 6,
+        "ordinary_rows": 0,
+        "singular": true,
+        "vacuum": "0"
+      },
+      {
+        "all_cubic_words": 56,
+        "equations": 4,
+        "fine_coordinates": 8,
+        "ordinary_rows": 1,
+        "singular": false,
+        "vacuum": "5"
+      },
+      {
+        "all_cubic_words": 56,
+        "equations": 4,
+        "fine_coordinates": 8,
+        "ordinary_rows": 1,
+        "singular": true,
+        "vacuum": "0"
+      }
+    ],
+    "omitted_contact_rejections": 152
+  },
+  "exact_assertions": 784,
+  "human_operator": "Li Botao",
+  "immutable_sources": {
+    "performed": true,
+    "pins": [
+      {
+        "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+        "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+        "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md"
+      },
+      {
+        "git_blob_sha": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+        "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+        "path": "n1/research/november_majorana_transfer_20261201/wilson_equation_distributions_dec07.md"
+      },
+      {
+        "git_blob_sha": "1444825970278d6fcaf873fadd5eec94973cf27c",
+        "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+        "path": "n1/research/joint60_20261209/wilson/full_defect_compact_block.md"
+      }
+    ]
+  },
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "physical_scaling": {
+    "full_output_bound": 864,
+    "g_exponent": 1,
+    "nonnegative_mass_window": "[0, 1/2592]",
+    "per_output_cubic": 432,
+    "spacing_cases": 225
+  },
+  "scope": "finite exact algebra and optional source audit; analytic uniformity is proved separately"
+}

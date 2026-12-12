@@ -1,0 +1,126 @@
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:49: RuntimeWarning: divide by zero encountered in matmul
+  assert nrm(a[0] @ ad[1] + ad[1] @ a[0]) < 1e-14 and nrm(a[2] @ ad[2] + ad[2] @ a[2] - np.eye(D)) < 1e-14
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:49: RuntimeWarning: overflow encountered in matmul
+  assert nrm(a[0] @ ad[1] + ad[1] @ a[0]) < 1e-14 and nrm(a[2] @ ad[2] + ad[2] @ a[2] - np.eye(D)) < 1e-14
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:49: RuntimeWarning: invalid value encountered in matmul
+  assert nrm(a[0] @ ad[1] + ad[1] @ a[0]) < 1e-14 and nrm(a[2] @ ad[2] + ad[2] @ a[2] - np.eye(D)) < 1e-14
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:53: RuntimeWarning: divide by zero encountered in matmul
+  Ah = sum(X[i, j] * ad[i] @ a[j] for i in range(m) for j in range(m))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:53: RuntimeWarning: overflow encountered in matmul
+  Ah = sum(X[i, j] * ad[i] @ a[j] for i in range(m) for j in range(m))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:53: RuntimeWarning: invalid value encountered in matmul
+  Ah = sum(X[i, j] * ad[i] @ a[j] for i in range(m) for j in range(m))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:56: RuntimeWarning: divide by zero encountered in matmul
+  for k in range(m + 1): pw.append(pw[-1] @ Ah)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:56: RuntimeWarning: overflow encountered in matmul
+  for k in range(m + 1): pw.append(pw[-1] @ Ah)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:56: RuntimeWarning: invalid value encountered in matmul
+  for k in range(m + 1): pw.append(pw[-1] @ Ah)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:59: RuntimeWarning: divide by zero encountered in matmul
+  Om = adag(u[:, 0]) @ adag(u[:, 1]) @ adag(u[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:59: RuntimeWarning: overflow encountered in matmul
+  Om = adag(u[:, 0]) @ adag(u[:, 1]) @ adag(u[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:59: RuntimeWarning: invalid value encountered in matmul
+  Om = adag(u[:, 0]) @ adag(u[:, 1]) @ adag(u[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:60: RuntimeWarning: divide by zero encountered in matmul
+  G = (Im + X) @ u; Om2 = adag(G[:, 0]) @ adag(G[:, 1]) @ adag(G[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:60: RuntimeWarning: overflow encountered in matmul
+  G = (Im + X) @ u; Om2 = adag(G[:, 0]) @ adag(G[:, 1]) @ adag(G[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:60: RuntimeWarning: invalid value encountered in matmul
+  G = (Im + X) @ u; Om2 = adag(G[:, 0]) @ adag(G[:, 1]) @ adag(G[:, 2]) @ vac
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:66: RuntimeWarning: divide by zero encountered in matmul
+  for i in reversed(s): src = ad[i] @ src; ket = adag((Im + X)[:, i]) @ ket
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:66: RuntimeWarning: overflow encountered in matmul
+  for i in reversed(s): src = ad[i] @ src; ket = adag((Im + X)[:, i]) @ ket
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:66: RuntimeWarning: invalid value encountered in matmul
+  for i in reversed(s): src = ad[i] @ src; ket = adag((Im + X)[:, i]) @ ket
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:54: RuntimeWarning: divide by zero encountered in matmul
+  def comm(x, y): return x @ y - y @ x
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:54: RuntimeWarning: overflow encountered in matmul
+  def comm(x, y): return x @ y - y @ x
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:54: RuntimeWarning: invalid value encountered in matmul
+  def comm(x, y): return x @ y - y @ x
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:74: RuntimeWarning: divide by zero encountered in matmul
+  "e^A a^dag_k e^-A - a^dag((1+X)e_k)": max(nrm(eA @ ad[k] @ emA - adag((Im + X)[:, k])) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:74: RuntimeWarning: overflow encountered in matmul
+  "e^A a^dag_k e^-A - a^dag((1+X)e_k)": max(nrm(eA @ ad[k] @ emA - adag((Im + X)[:, k])) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:74: RuntimeWarning: invalid value encountered in matmul
+  "e^A a^dag_k e^-A - a^dag((1+X)e_k)": max(nrm(eA @ ad[k] @ emA - adag((Im + X)[:, k])) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:75: RuntimeWarning: divide by zero encountered in matmul
+  "e^A a_k e^-A - sum_j (1-X)_kj a_j": max(nrm(eA @ a[k] @ emA - sum((Im - X)[k, j] * a[j] for j in range(m))) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:75: RuntimeWarning: overflow encountered in matmul
+  "e^A a_k e^-A - sum_j (1-X)_kj a_j": max(nrm(eA @ a[k] @ emA - sum((Im - X)[k, j] * a[j] for j in range(m))) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:75: RuntimeWarning: invalid value encountered in matmul
+  "e^A a_k e^-A - sum_j (1-X)_kj a_j": max(nrm(eA @ a[k] @ emA - sum((Im - X)[k, j] * a[j] for j in range(m))) for k in range(m)),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:77: RuntimeWarning: divide by zero encountered in matmul
+  "graph: e^A Omega_P - Slater((1+X)u)": nrm(eA @ Om - Om2),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:77: RuntimeWarning: overflow encountered in matmul
+  "graph: e^A Omega_P - Slater((1+X)u)": nrm(eA @ Om - Om2),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:77: RuntimeWarning: invalid value encountered in matmul
+  "graph: e^A Omega_P - Slater((1+X)u)": nrm(eA @ Om - Om2),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:78: RuntimeWarning: divide by zero encountered in matmul
+  "graph: |e^A Omega_P|^2 - det(1+u*X*Xu)": abs(np.vdot(eA @ Om, eA @ Om).real - np.linalg.det(np.eye(3) + H(X @ u) @ (X @ u)).real),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:78: RuntimeWarning: overflow encountered in matmul
+  "graph: |e^A Omega_P|^2 - det(1+u*X*Xu)": abs(np.vdot(eA @ Om, eA @ Om).real - np.linalg.det(np.eye(3) + H(X @ u) @ (X @ u)).real),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:78: RuntimeWarning: invalid value encountered in matmul
+  "graph: |e^A Omega_P|^2 - det(1+u*X*Xu)": abs(np.vdot(eA @ Om, eA @ Om).real - np.linalg.det(np.eye(3) + H(X @ u) @ (X @ u)).real),
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:93: RuntimeWarning: divide by zero encountered in matmul
+  P = H(Q) @ Q; If = np.eye(nf)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:93: RuntimeWarning: overflow encountered in matmul
+  P = H(Q) @ Q; If = np.eye(nf)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:93: RuntimeWarning: invalid value encountered in matmul
+  P = H(Q) @ Q; If = np.eye(nf)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:101: RuntimeWarning: divide by zero encountered in matmul
+  Mb = (((If + sgn * chi) / 2) @ (If - P))[np.ix_(blk, blk)]
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:101: RuntimeWarning: overflow encountered in matmul
+  Mb = (((If + sgn * chi) / 2) @ (If - P))[np.ix_(blk, blk)]
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:101: RuntimeWarning: invalid value encountered in matmul
+  Mb = (((If + sgn * chi) / 2) @ (If - P))[np.ix_(blk, blk)]
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:107: RuntimeWarning: divide by zero encountered in matmul
+  res = {"QQ^dag-1": nrm(Q @ H(Q) - np.eye(nc)), "Q chi - chi' Q": nrm(Q @ chi - chic @ Q), "U unitary": nrm(H(Uu) @ Uu - If)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:107: RuntimeWarning: overflow encountered in matmul
+  res = {"QQ^dag-1": nrm(Q @ H(Q) - np.eye(nc)), "Q chi - chi' Q": nrm(Q @ chi - chic @ Q), "U unitary": nrm(H(Uu) @ Uu - If)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:107: RuntimeWarning: invalid value encountered in matmul
+  res = {"QQ^dag-1": nrm(Q @ H(Q) - np.eye(nc)), "Q chi - chi' Q": nrm(Q @ chi - chic @ Q), "U unitary": nrm(H(Uu) @ Uu - If)}
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:111: RuntimeWarning: divide by zero encountered in matmul
+  res["U*PU-cutM(lows)"] = nrm(H(Uu) @ P @ Uu - cut(lows))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:111: RuntimeWarning: overflow encountered in matmul
+  res["U*PU-cutM(lows)"] = nrm(H(Uu) @ P @ Uu - cut(lows))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:111: RuntimeWarning: invalid value encountered in matmul
+  res["U*PU-cutM(lows)"] = nrm(H(Uu) @ P @ Uu - cut(lows))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:112: RuntimeWarning: divide by zero encountered in matmul
+  res["U*chi U-chi"] = nrm(H(Uu) @ chi @ Uu - chi)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:112: RuntimeWarning: overflow encountered in matmul
+  res["U*chi U-chi"] = nrm(H(Uu) @ chi @ Uu - chi)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:112: RuntimeWarning: invalid value encountered in matmul
+  res["U*chi U-chi"] = nrm(H(Uu) @ chi @ Uu - chi)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:115: RuntimeWarning: divide by zero encountered in matmul
+  Wu = H(Q) @ Pc @ Q + ((If + sg * chi) / 2) @ (If - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:115: RuntimeWarning: overflow encountered in matmul
+  Wu = H(Q) @ Pc @ Q + ((If + sg * chi) / 2) @ (If - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:115: RuntimeWarning: invalid value encountered in matmul
+  Wu = H(Q) @ Pc @ Q + ((If + sg * chi) / 2) @ (If - P)
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:120: RuntimeWarning: divide by zero encountered in matmul
+  res[f"U*W_{u_}U-(cutM(reefS)+desk f Pi_c)"] = nrm(H(Uu) @ Wu @ Uu - (cut(reef) + desk))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:120: RuntimeWarning: overflow encountered in matmul
+  res[f"U*W_{u_}U-(cutM(reefS)+desk f Pi_c)"] = nrm(H(Uu) @ Wu @ Uu - (cut(reef) + desk))
+/private/tmp/claude-501/s/778581959142/scratchpad/w32/w32_check.py:120: RuntimeWarning: invalid value encountered in matmul
+  res[f"U*W_{u_}U-(cutM(reefS)+desk f Pi_c)"] = nrm(H(Uu) @ Wu @ Uu - (cut(reef) + desk))
+        0.09 real         0.06 user         0.01 sys
+            37699584  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3529  page reclaims
+                 150  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  19  voluntary context switches
+                 116  involuntary context switches
+           815322768  instructions retired
+           306456015  cycles elapsed
+            22282672  peak memory footprint

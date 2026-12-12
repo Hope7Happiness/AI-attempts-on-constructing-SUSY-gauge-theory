@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "exact_assertions": 280,
+  "method": "Gaussian rational matrices, rational scalar inequalities, and formal Taylor coefficients",
+  "matrix_output_dimension": 12,
+  "matrix_input_dimension": 972,
+  "sites": 81,
+  "shortest_paths": 633,
+  "independent_oriented_links_used": 216,
+  "formal_taylor_order": 5,
+  "scope": "Finite algebra checks only; the separate signed review assesses analytic uniformity.",
+  "proof": {
+    "path": "all_level_complex_link_tube_exact.md",
+    "bytes": 15463,
+    "git_blob": "39b8b77a3fb4b2320bfddb5720c1f2ca22af16e1",
+    "sha256": "54d092242aa314d99ecd31bb68eb005222b4cd1805defed544bd7f72ce1df8ab"
+  },
+  "immutable_sources": [
+    {
+      "path": "all_level_evaluated_constants_exact.md",
+      "bytes": 22261,
+      "git_blob": "816210cdf16e5e9bb1e5354a81910ccc835db410",
+      "sha256": "d85d4ad594d9d6d8747820ef5e6edca37cd61868af27c42dd15751941887e4e8"
+    },
+    {
+      "path": "donor:YM/CF/Tulip/Lens.lean",
+      "bytes": 6035,
+      "git_blob": "69083f010e29ce3e954bf3bd0a579d8a6cfeaf8a",
+      "sha256": "f8bb21867bf693ba7b48fb57682b7c48533e0e14ee2433f768d337f81f182918"
+    },
+    {
+      "path": "donor:YM/CF/Tulip/Tag.lean",
+      "bytes": 3851,
+      "git_blob": "c26046e436af8f19f1133603ec655b2ceb478573",
+      "sha256": "93c522bf86c29983c77493a8bffb0ad5601c41c2e0e52740154da36c78ee8352"
+    }
+  ],
+  "checker": {
+    "path": "check_all_level_complex_link_tube_review.py",
+    "bytes": 12691,
+    "git_blob": "1ac6f8379d4e43ca6fc263aabc1d30236de6d813",
+    "sha256": "7255d7eb8a860d914ea03a9d9f8767e642d12858ec0877cc090166b49f8e8983"
+  },
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit; AI review, not formal verification"
+}

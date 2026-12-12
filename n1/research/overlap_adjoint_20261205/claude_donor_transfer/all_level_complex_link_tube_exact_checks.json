@@ -1,0 +1,124 @@
+{
+  "status": "passed",
+  "exact_assertions": 54,
+  "checks": [
+    "strip_input",
+    "coth_small_argument",
+    "zeroth_scalar_exponential_sum",
+    "first_scalar_exponential_sum",
+    "full_exponential_first_moment",
+    "full_tube_inside_halfstrip",
+    "coarse_tube_inside_halfstrip",
+    "path_coarse_amplification",
+    "initial_full_hop_variation",
+    "coarse_sign_input_exponent",
+    "initial_real_admissibility",
+    "initial_real_gap",
+    "coarse_real_sign_safety",
+    "fine_sign_input_small",
+    "coarse_sign_input_small",
+    "slack_perturbation_factor",
+    "slack_common_margin",
+    "polarity_geometric_sum",
+    "polarity_geometric_derivative_sum",
+    "full_polarity_difference",
+    "fine_polarity_exponent",
+    "coarse_polarity_exponent",
+    "fine_complex_involution_norm",
+    "coarse_complex_involution_norm",
+    "full_center_path_variation",
+    "complete_cell_Cauchy_factor",
+    "unnormalized_Q_norm",
+    "Gram_variation",
+    "Gram_branch_domain",
+    "Gram_inversehalf_geometric_norm",
+    "Gram_inversehalf_Lipschitz",
+    "Gram_inversehalf_variation",
+    "normalized_Q_variation",
+    "both_complex_Q_factor",
+    "full_W_difference",
+    "full_X_difference",
+    "evaluated_X_difference",
+    "real_gap_square_range",
+    "real_defect_margin",
+    "real_defect_exponent",
+    "complete_tube_defect_margin",
+    "full_complex_inverse_Neumann_factor",
+    "full_complex_inverse_norm",
+    "full_original_source_factors",
+    "full_original_source_norm_domain",
+    "immutable_source_shop_inputs.md",
+    "immutable_source_centre_anchored_block.md",
+    "immutable_source_blocked_art_centre_block.md",
+    "immutable_source_adjoint_gap_slack_locality.md",
+    "immutable_source_blocked_art_safe_certified.md",
+    "immutable_source_fine_coarse_overlap.md",
+    "immutable_source_all_level_evaluated_constants_exact.md",
+    "immutable_source_Lens.lean",
+    "immutable_source_Tag.lean"
+  ],
+  "route_source_commit": "0ae32e7b874cee486488de96dfae989af05de275",
+  "donor_source_commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+  "source_files": {
+    "shop_inputs.md": {
+      "git_blob": "702c4a357e063353c57ee7f4bc1b8eb57e514b17",
+      "sha256": "363225172049aab79a8007516709acccf11ac87bf1d14876e9ef9352e8885d66",
+      "bytes": 27589
+    },
+    "centre_anchored_block.md": {
+      "git_blob": "598dca75ef51013c556072d94912ce19cb919814",
+      "sha256": "fe8a8feb4f050acae8890f67acbf6443f2c5f98852323b0ae8cbe964255d628d",
+      "bytes": 23852
+    },
+    "blocked_art_centre_block.md": {
+      "git_blob": "a3712087c7557a6b353ded95e2d135195222bd24",
+      "sha256": "d072f276e5e97d86371d320976d1cf8e162171aa50f0ff7bc355f1285506fd75",
+      "bytes": 21404
+    },
+    "adjoint_gap_slack_locality.md": {
+      "git_blob": "e6c844c9636ae12d749a2652b044ad3333c57c9b",
+      "sha256": "49d5ede8cb74db85661f3bd9507b71a0ef55c55cf31b8e49aaa44691ff905a99",
+      "bytes": 9805
+    },
+    "blocked_art_safe_certified.md": {
+      "git_blob": "2426c84c885fe623500586c09fffe455febb58cd",
+      "sha256": "d48c3cddabe8507a1f06e8bc68733edf1551f20e49c9d868c1e57764b2035e82",
+      "bytes": 12970
+    },
+    "fine_coarse_overlap.md": {
+      "git_blob": "1b539a40a85d8d5bb454d374f0840f19e37bf96d",
+      "sha256": "e55f95248c4398ca74380b961e9cf6ac4bcae1add29caff97fb9e9dda9ff3bf2",
+      "bytes": 36864
+    },
+    "all_level_evaluated_constants_exact.md": {
+      "git_blob": "816210cdf16e5e9bb1e5354a81910ccc835db410",
+      "sha256": "d85d4ad594d9d6d8747820ef5e6edca37cd61868af27c42dd15751941887e4e8",
+      "bytes": 22261
+    },
+    "Lens.lean": {
+      "git_blob": "69083f010e29ce3e954bf3bd0a579d8a6cfeaf8a",
+      "sha256": "f8bb21867bf693ba7b48fb57682b7c48533e0e14ee2433f768d337f81f182918",
+      "bytes": 6035
+    },
+    "Tag.lean": {
+      "git_blob": "c26046e436af8f19f1133603ec655b2ceb478573",
+      "sha256": "93c522bf86c29983c77493a8bffb0ad5601c41c2e0e52740154da36c78ee8352",
+      "bytes": 3851
+    }
+  },
+  "proof": {
+    "filename": "all_level_complex_link_tube_exact.md",
+    "git_blob": "39b8b77a3fb4b2320bfddb5720c1f2ca22af16e1",
+    "sha256": "54d092242aa314d99ecd31bb68eb005222b4cd1805defed544bd7f72ce1df8ab"
+  },
+  "evaluated_constants": {
+    "actual_real_guard": "max_P||1-V_P||<=2^-7001",
+    "full_independent_matrix_tube_radius": "2^-8500",
+    "exponential_first_E_moment_upper": "2^1280",
+    "full_interface_defect_upper": "1-2^-7172",
+    "complex_inverse_upper": "2^3586",
+    "sufficient_complete_source_norm": "sup||A||<=2^-3590",
+    "resulting_sourced_operator_norm_upper": "1/2"
+  },
+  "scope": "Exact rational inequalities and immutable source pins. The analytic operator theorem is on the full independent-matrix tube about the evaluated guard, not the larger older real base. No H1 polymer norm or source-integrated induction is certified by these finite checks."
+}

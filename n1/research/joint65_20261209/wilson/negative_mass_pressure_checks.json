@@ -1,0 +1,181 @@
+{
+  "input_commit": "ce301a0aa5a4d3428e4f948e7f7bd04e8845f23d",
+  "status": "passed",
+  "exact_assertions": 393860,
+  "source_pins": [
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/proof.md",
+      "git_blob_sha": "91f50ab3b1ba57f35e02bda2ca5e8f23baaf2db9",
+      "sha256": "8d48a3edec183429c497e453ea0265a51586eef38d75eb5a9dcf188a343c2879",
+      "bytes": 15251
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_spatial_pressure_dec09.md",
+      "git_blob_sha": "a67208ef6c3a98a2ab31c75c3fdc72eabb8d2c9b",
+      "sha256": "ba6b373597366559ba1b69c71c9d41d6ce3f1525341c2da94221d204e7fa0709",
+      "bytes": 17684
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob_sha": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "bytes": 17273
+    }
+  ],
+  "additional_transfer_proof_read": {
+    "source_commit": "dca73e7869c364b5a1a712f1da1ce65a6974ef6a",
+    "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+    "git_blob_sha": "75324f1cb1179284b54652d2eb2dc8f16e2087a5",
+    "runtime_dependency": false
+  },
+  "geometry_cases": [
+    {
+      "shape": [
+        2,
+        8,
+        8,
+        8
+      ],
+      "axis": 1,
+      "width": 4,
+      "cut_spacetime_bonds": 256,
+      "affected_plaquettes": 768
+    },
+    {
+      "shape": [
+        2,
+        4,
+        8,
+        8
+      ],
+      "axis": 2,
+      "width": 4,
+      "cut_spacetime_bonds": 128,
+      "affected_plaquettes": 384
+    },
+    {
+      "shape": [
+        2,
+        4,
+        4,
+        8
+      ],
+      "axis": 3,
+      "width": 4,
+      "cut_spacetime_bonds": 64,
+      "affected_plaquettes": 192
+    },
+    {
+      "shape": [
+        4,
+        12,
+        4,
+        8
+      ],
+      "axis": 1,
+      "width": 4,
+      "cut_spacetime_bonds": 384,
+      "affected_plaquettes": 1152
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "axis": 2,
+      "width": 4,
+      "cut_spacetime_bonds": 128,
+      "affected_plaquettes": 384
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "axis": 3,
+      "width": 4,
+      "cut_spacetime_bonds": 128,
+      "affected_plaquettes": 384
+    },
+    {
+      "shape": [
+        2,
+        12,
+        12,
+        12
+      ],
+      "axis": 1,
+      "width": 6,
+      "cut_spacetime_bonds": 576,
+      "affected_plaquettes": 1728
+    },
+    {
+      "shape": [
+        2,
+        6,
+        12,
+        12
+      ],
+      "axis": 2,
+      "width": 6,
+      "cut_spacetime_bonds": 288,
+      "affected_plaquettes": 864
+    },
+    {
+      "shape": [
+        2,
+        6,
+        6,
+        12
+      ],
+      "axis": 3,
+      "width": 6,
+      "cut_spacetime_bonds": 144,
+      "affected_plaquettes": 432
+    },
+    {
+      "shape": [
+        2,
+        9,
+        9,
+        9
+      ],
+      "axis": 1,
+      "width": 3,
+      "cut_spacetime_bonds": 486,
+      "affected_plaquettes": 1458
+    },
+    {
+      "shape": [
+        2,
+        3,
+        9,
+        9
+      ],
+      "axis": 2,
+      "width": 3,
+      "cut_spacetime_bonds": 162,
+      "affected_plaquettes": 486
+    },
+    {
+      "shape": [
+        2,
+        3,
+        3,
+        9
+      ],
+      "axis": 3,
+      "width": 3,
+      "cut_spacetime_bonds": 54,
+      "affected_plaquettes": 162
+    }
+  ],
+  "domain": "m > -1; beta >= 0; original temporal period even >= 2; cubic spatial side >= 3",
+  "original_thermal_pressure_error": "(144/(m+1) + 36 beta)/L",
+  "uniform_physical_mass_window_error": "(373248/2591 + 36 beta)/L",
+  "scope": "Exact finite geometry, source, spin and constant checks. The signed pressure and limits are analytic theorems under the stated transfer hypotheses; no Haar simulation, continuum construction, or score award."
+}

@@ -1,0 +1,31 @@
+{
+  "fixture": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py",
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "repository_sources": [
+    {
+      "bytes": 12544,
+      "git_blob": "8ee95c44dd46648969558866bb5d678e4faa96b6",
+      "path": "n1/research/joint60_followup_20261209/wilson/check_local_mass_history.py",
+      "sha256": "757a63b27d8b7453c9abfa4690e6175c3858b826167e25398be669acc7a9f1e5"
+    },
+    {
+      "bytes": 17402,
+      "git_blob": "30d66b0d14c94e22fc72dc81e2c323fbcdf83b6d",
+      "path": "n1/research/joint60_followup_20261209/wilson/local_mass_history_bound.md",
+      "sha256": "d8669d845bdf53e6647253252d9accd57028876b20cea7de4d1923e0a7a64778"
+    },
+    {
+      "bytes": 19112,
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md",
+      "sha256": "64878b8b104f2fb50bb86ee2108def0a451ca90deca360361dc779c6c8ca8119"
+    },
+    {
+      "bytes": 9511,
+      "git_blob": "4ee9b8002ebc3b729d54cf3f2a25879079a0f901",
+      "path": "n1/research/joint65_20261211/wilson/inputs/02_wilson_mass_normalization.md",
+      "sha256": "89bee8ace296063319cd807623e1bc6b8660e6a94cd988baa5f1a67ae5eb0e9c"
+    }
+  ],
+  "source_scope": "Complete original Wilson fixture, scalar coefficient positivity, thermal upper comparison, original normalization."
+}

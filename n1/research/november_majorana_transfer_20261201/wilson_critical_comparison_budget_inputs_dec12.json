@@ -1,0 +1,18 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "4c934edfed5e3e78bb7998defb6ad66a91ef0ce0",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_research",
+  "task": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "route": "wilson_majorana",
+  "source_git_blobs": {
+    "n1/research/wilson_one_loop_mass/README.md": "8a954411ce6965136d7b3a86de3bac30eded3cf9",
+    "n1/research/joint65_20261211/seventy_1212/wilson/README.md": "5543ea40d2d18b003196af2e14a6cbd082c1d408",
+    "n1/research/stage30_20261124/wilson/ward/current_and_ward.md": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5"
+  },
+  "dependent_checker_git_blob": "15817cc9f63b6d8fdec99f6c21e7cd57669d209f",
+  "scope": "Full cofactor comparison budget and Gaussian-order coefficient margin only. No critical-mass identification or grade change."
+}

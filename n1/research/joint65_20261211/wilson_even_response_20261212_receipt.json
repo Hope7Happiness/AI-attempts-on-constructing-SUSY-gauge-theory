@@ -1,0 +1,58 @@
+{
+  "arithmetic": "fractions.Fraction only",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_mass_response",
+  "checker_blob": "7ec6879b56a6d58ca2203eda82c6c71a7528493a",
+  "checks_by_group": {
+    "complete_connected_subtraction": 108,
+    "complete_midpoint_trapezoid_comparison": 60,
+    "equal_interpolation_endpoints": 60,
+    "exact_contact_schur_inequality": 18,
+    "exact_midpoint_convexity": 180,
+    "exact_schatten_cauchy_schwarz": 180,
+    "exact_second_trace_contact_identity": 108,
+    "exact_traceless_norm": 108,
+    "finite_scalar_slope_interval": 108,
+    "full_ordered_polynomial": 108,
+    "genuinely_noncommuting_families": 3,
+    "logarithmic_convexity": 108,
+    "ordered_first_product_rule": 108,
+    "ordered_second_product_rule": 108,
+    "physical_normalizer_identity": 108,
+    "positive_connected_interpolation": 60,
+    "positive_operator_coefficients": 10,
+    "rejected_contact_free_bound": 6,
+    "restored_scalar_contact": 6,
+    "sharp_constant_equality": 6,
+    "sharp_full_state_curvature_bound": 108,
+    "state_derivative_self_adjoint": 108,
+    "strict_transfer_positivity": 18
+  },
+  "human_operator": "Li Botao",
+  "input_commit": "bd90f3b276f005664e51824c187ce37bf34cb9d9",
+  "inputs": [
+    {
+      "blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "path": "n1/research/team_20261124/b08/mass_convexity.md"
+    },
+    {
+      "blob": "23fdfe029212e1ea07a638a82aeb67a2a63dc7e4",
+      "path": "n1/research/stage41_physical_20261125/mass/thermal_state_mass_response.md"
+    },
+    {
+      "blob": "893f67f7d8ca929e450324d9ac63a467876355fd",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_signed_pressure_dec12.md"
+    },
+    {
+      "blob": "ec5b43e002138210b8cece18e0f5eb494203df9d",
+      "path": "n1/research/shaoyang-verified-evidence-20261126/C14/c14_signed_mass_curvature_susceptibility.md"
+    },
+    {
+      "blob": "b12a6b350499b95c4c2f7d7b79d8650ce16da347",
+      "path": "n1/research/november_majorana_transfer_20261201/signed_pressure_dec12_inputs/Runs.lean"
+    }
+  ],
+  "proof_blob": "96e3f7ff648fa64aa359c17fa783981ee4423575",
+  "result": "pass",
+  "scope": "Finite exact transfer-polynomial identities and inequalities; no physical Haar integration, continuum curvature bound, or score change.",
+  "total_assertions": 1795
+}
