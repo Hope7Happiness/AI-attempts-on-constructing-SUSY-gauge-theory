@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-12",
   "assessment_timezone": "Asia/Shanghai",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "852495db1c48c258e2b2655b8fc6a4210b8e264e",
-  "assessed_main_tree": "fea712aea018e34bea85a88935e6ceb23b320c87",
+  "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+  "assessed_main_tree": "963e150ba21cdcd0226bb18fbd41f5779dca865e",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -66,7 +66,8 @@
     "3e07755a6fc6960f7637fc49509691963920c5d2",
     "96521ccab2fe4edeb7b144998da93f2a101f5bf7",
     "852495db1c48c258e2b2655b8fc6a4210b8e264e",
-    "b5a81e62427dd0edde91f1bba29b0bd4bbbea476"
+    "b5a81e62427dd0edde91f1bba29b0bd4bbbea476",
+    "55730963e6a2ea757c40539c7bab107a992be62b"
   ],
   "assessment_updates": [
     {
@@ -14755,6 +14756,26 @@
       "kind": "proof_note",
       "id": "96521ccab2fe4edeb7b144998da93f2a101f5bf7:n1/research/wilson_compact_ward_root/README.md",
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/96521ccab2fe4edeb7b144998da93f2a101f5bf7/n1/research/wilson_compact_ward_root/README.md"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
+      "commit": "55730963e6a2ea757c40539c7bab107a992be62b",
+      "blob_sha": "289bc16716822f7ad63cf533c58157d1691c5eb9",
+      "availability": "assessed_main",
+      "pull_request": 512,
+      "kind": "scope_review",
+      "id": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/55730963e6a2ea757c40539c7bab107a992be62b/docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md"
+    },
+    {
+      "path": "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+      "commit": "55730963e6a2ea757c40539c7bab107a992be62b",
+      "blob_sha": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "availability": "assessed_main",
+      "pull_request": 512,
+      "kind": "proof_note",
+      "id": "55730963e6a2ea757c40539c7bab107a992be62b:n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/55730963e6a2ea757c40539c7bab107a992be62b/n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md"
     }
   ],
   "milestones": [
@@ -21568,15 +21589,31 @@
                   "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
                 },
                 "wilson_majorana": {
-                  "status": "open",
-                  "closure_note": "No inspected evidence proves the negative signal on the prescribed interacting running family at every required cutoff.",
-                  "closure_evidence": [],
-                  "hypothesis_checks": [],
+                  "status": "partial",
+                  "closure_note": "The complementary large-action contribution to the complete original signed Ward numerator (and separately its Ward denominator), in units of the original signed partition squared, is bounded by 2^(-3N^4/2) uniformly on the declared physical family. The retained equilibrium sign is not established.",
+                  "closure_evidence": [
+                    {
+                      "source": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md",
+                      "sections": "Entire file",
+                      "scope": "Distinct internal AI acceptance against the unchanged negative-side criterion"
+                    },
+                    {
+                      "source": "55730963e6a2ea757c40539c7bab107a992be62b:n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+                      "sections": "Entire file",
+                      "scope": "Uniform signed absolute tail bound at every accepted cutoff, not the retained sign"
+                    }
+                  ],
+                  "hypothesis_checks": [
+                    "Same original spatial-P/thermal-AP Wilson–Majorana law and complete two-history current rows, with no restricted partition denominator.",
+                    "The existing common-family manifest fixes 3|N, N>=36, t=N/3, beta=4 log N, and lower bare mass -1/2592 inside the proven uniform cap.",
+                    "The independently reviewed strict error controls the omitted part without dropping source or kernel strata."
+                  ],
                   "excluded_claims": [
                     "No actual tuning, endpoint sign, critical trajectory, renormalized source identification or general-theta score."
                   ],
-                  "remaining_condition": "No inspected evidence proves the negative signal on the prescribed interacting running family at every required cutoff.",
-                  "next_action": "Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof."
+                  "remaining_condition": "Prove a negative retained complete signed Ward numerator at the declared lower mass with margin exceeding the tail at every required cutoff. Establish the separate same-family nonzero Ward denominator and physical root or scaled residual for B08.3.5.",
+                  "next_action": "Bound the retained complete signed current determinant from above by a negative uniform-in-cutoff margin on this family.",
+                  "partial_status_review": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md"
                 },
                 "adjoint_overlap": {
                   "status": "complete",
@@ -41090,9 +41127,9 @@
       "assessed_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
     },
     "wilson_majorana": {
-      "availability_basis": "All historical evidence, availability labels and route payloads remain unchanged. Only default-partial Wilson E07 is newly assessed from merged research PR #422. Its six immutable research records and the three actual original input blobs were verified on the assessed main. A distinct ce301 current-source record is added for new E07 only; the old open-PR8 record and previous E08 closure stay unchanged. This scoped audit gives reviewed Wilson58.58 and main-only17.10.",
-      "assessed_main": "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
-      "latest_scope_review_commit": "60d01d709541d23bd791f2e1c1f8776b1f5ba5e6",
+      "availability_basis": "Only B08.3.3 is reassessed to default partial from merged PR #512. Existing evidence and other route statuses are preserved.",
+      "assessed_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+      "latest_scope_review_commit": "55730963e6a2ea757c40539c7bab107a992be62b",
       "preserved_prior_assessment_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
       "prior_scope_before_joint65": {
         "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial Wilson E08 initial-block supplier is added from merged research PR #420. Its eight directly used historical suppliers retain open-pull-request availability, so the main-only Wilson score does not increase.",
@@ -41104,6 +41141,24 @@
           "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
           "latest_scope_review_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
           "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
+        }
+      },
+      "prior_scope_before_signed_numerator_tail": {
+        "availability_basis": "All historical evidence, availability labels and route payloads remain unchanged. Only default-partial Wilson E07 is newly assessed from merged research PR #422. Its six immutable research records and the three actual original input blobs were verified on the assessed main. A distinct ce301 current-source record is added for new E07 only; the old open-PR8 record and previous E08 closure stay unchanged. This scoped audit gives reviewed Wilson58.58 and main-only17.10.",
+        "assessed_main": "39ea3ae2f3baa99b82b18808fae847912bd3f8f4",
+        "latest_scope_review_commit": "60d01d709541d23bd791f2e1c1f8776b1f5ba5e6",
+        "preserved_prior_assessment_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+        "prior_scope_before_joint65": {
+          "availability_basis": "All historical evidence and availability labels are preserved. Only the distinctly reviewed default partial Wilson E08 initial-block supplier is added from merged research PR #420. Its eight directly used historical suppliers retain open-pull-request availability, so the main-only Wilson score does not increase.",
+          "assessed_main": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+          "latest_scope_review_commit": "5b45584dced465f89efc72c79c40ca7d910d86f2",
+          "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b",
+          "prior_scope_before_joint60": {
+            "availability_basis": "All historical evidence and availability labels are preserved, not newly re-audited. Only the distinctly reviewed default partial suppliers C15, C17, C18, D12, E13, E14, E15 are added from merged research PR #416. Bare-loop calibration and the recorded obstruction/counterexample packets receive zero credit.",
+            "assessed_main": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+            "latest_scope_review_commit": "20c81a7a584bd7bbb7f075150311114b44cb6b7f",
+            "preserved_prior_assessment_main": "7c62ba71c9e4894236129c370281db5d34cac63b"
+          }
         }
       }
     },

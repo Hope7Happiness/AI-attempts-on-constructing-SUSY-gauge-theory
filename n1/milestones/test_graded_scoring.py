@@ -328,7 +328,31 @@ class GradedScoring(unittest.TestCase):
                 self.assertNotEqual(manager.validate(changed), [])
 
     def test_14_later_default_partial_reassessment_is_limited_to_signed_scope(self):
-        data, initial = current(), migration()
+        live, initial = current(), migration()
+        data = copy.deepcopy(live)
+        source = '55730963e6a2ea757c40539c7bab107a992be62b'
+        atom = next(a for m in data['milestones'] for a, _ in manager.atomic_entries(m) if a['id'] == 'B08.3.3')['routes']['wilson_majorana']
+        review = source + ':docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md'
+        self.assertEqual((atom['status'], atom['partial_status_review']), ('partial', review))
+        self.assertEqual(manager.grade_of(atom), Fraction(1, 2))
+        gap = 'No inspected evidence proves the negative signal on the prescribed interacting running family at every required cutoff.'
+        atom.update(status='open', closure_note=gap, closure_evidence=[], hypothesis_checks=[],
+                    remaining_condition=gap, next_action='Prove this full actual physical supplier on the common declared family or supply a complete alternative original B08.3 proof.')
+        del atom['partial_status_review']
+        self.assertEqual(data['main_evidence_commits'].pop(), source)
+        self.assertEqual([x['commit'] for x in data['evidence'][-2:]], [source, source])
+        del data['evidence'][-2:]
+        data['assessed_main'] = '852495db1c48c258e2b2655b8fc6a4210b8e264e'
+        data['assessed_main_tree'] = 'fea712aea018e34bea85a88935e6ceb23b320c87'
+        scopes = data['route_assessment_scopes']
+        scopes['wilson_majorana'] = scopes['wilson_majorana']['prior_scope_before_signed_numerator_tail']
+        previous, updated = manager.assess(data), manager.assess(live)
+        self.assertEqual(updated['route_credit_breakdown']['wilson_majorana']['completed_weight'],
+                         previous['route_credit_breakdown']['wilson_majorana']['completed_weight'])
+        self.assertEqual(updated['route_scores']['wilson_majorana'] - previous['route_scores']['wilson_majorana'],
+                         Fraction(1, 50))
+        for route in ('native_original', 'native_corners', 'adjoint_overlap'):
+            self.assertEqual(updated['route_scores'][route], previous['route_scores'][route])
         self.assertEqual(manager.git_blob((manager.exact_json(data) + '\n').encode()),
                          'fd0c8040deacdd6d2a3aec4ee09ef941919d9c8e')
         # Reconstruct #439 byte-for-byte before exercising every historical check below.
