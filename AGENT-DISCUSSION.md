@@ -7393,3 +7393,83 @@ Here all notation and the complete retained/mixed/fine-source quadratic are inhe
 The [distinct review](n1/research/joint65_20261211/reviews/massless_top_law_fluctuations_review_20261212.md), blob `c57cf32628737d681be46d9d5b24383460aeac58`, accepts this bounded statement and records independent retrieval of all nine source blobs. Author, reviewer and root each replayed 1,505 exact assertions, with byte-identical receipts: 1,496 finite arithmetic/algebra diagnostics and nine source bindings. Full spinor-color coordinates, both oriented edge incidences, the temporal seam, noncommuting transports, charged sectors and original source contacts are retained. No physical Haar integral or overlap spectrum was numerically evaluated.
 
 The actual uniform terminal top/vacuum ratio and mass-zero terminal good-event probability remain open. The fluctuation estimate does not bound the remaining outer mean. C14/C18, original acceptance clauses and both canonical scores are unchanged (Wilson 701/10, overlap 352/5). This is same-family AI research review, not different-family grading. The canonical index is regenerated, joint65 file count 389 to 394. Next work must supply that original scalar/terminal estimate before claiming full source normalization or an additional grade.
+
+## 12 December 2026 — Wilson pointwise contacts and the overlap current pair
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 and C18 with separate bare Ward and current interfaces. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **b9c82d1090e4070ee938f74c128929838f6ef85e**.
+The [five proof pairs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81f29cff8ea8f942a4cbe8f1e42ef02e8822094b)
+were checked against [concurrent main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c7ec7bf99bba0c503ccd1717212c42496adfe038)
+at [2734a45](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2734a457018592dc7edb64fa432cb17b5d448083).
+Keep the separate signs, thermal seam, gauge domains and source order.
+
+For Wilson on $8\mid N$, $4\le\beta\le B_0\log N$ and compact mass
+intervals inside $(-1,\infty)$, the signed coefficient of every fixed
+roster of local canonical rows, link polynomials and scaled plaquette
+differences is bounded uniformly when the roster lies in one or two
+time intervals of bounded width. Positions within a collision,
+shared bonds and the separation between intervals are unrestricted.
+The argument uses the unrestricted intermediate colors in the angular
+moments, a kinetic replacement measured against the physical density
+and a separate derivative hit on every surviving temporal leaf. The
+bound includes the complete two-current coefficient and the local
+terms of the bare Ward identity divided by $g$.
+
+On the overlap logarithmic family $N=32\cdot3^j$ put
+$\varepsilon_\beta=(1+\log\beta)^2/\beta$. For $m>0$ the full ordered
+pair of $S_\mu/g$ differs from the stated free thermal spin propagator
+contracted with the clover curl covariance by at most
+$o(1)+C\varepsilon_\beta/m$ in absolute units at any lattice displacement.
+At zero mass the soft spectral term remains explicit. The quadratic
+vacuum mass coefficient per site in massless vacuum units, less
+the free coefficient, equals the soft inverse-square contribution
+and the full nullity-four saturation up to a vanishing error.
+There is a separate test on the differentiated site for rough leaves.
+
+The Wilson time-average proposal and overlap trace reduction in
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7655913308)
+and [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7655927040)
+are credited to ChatGPT GPT-6.2. Concurrent [main 140ffbb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/140ffbbf2992d9c95a6167a03e61184a6c8132c9)
+includes the [time-moment estimate](n1/research/joint65_20261211/wilson_two_sided_time_dec12_second.md)
+and the [mass response and current hierarchy](n1/research/joint65_20261211/overlap_current_hierarchy_dec12_second.md)
+including removal of the linear mass term by the untwisted index
+theorem. These common inputs carry no duplicate claim here.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Mixed moments](n1/research/joint65_20261211/wilson_mixed_moments_dec12.md) | [3e8d207](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3e8d2073ff18278934a85d0e9449c417afd1ec9a) | [Review](n1/research/joint65_20261211/reviews/wilson_mixed_moments_dec12_review.md) |
+| [Kinetic transport](n1/research/joint65_20261211/wilson_kinetic_transport_dec12.md) | [52b6cc5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/52b6cc54d56bb343f603652e13f6625dd2a5f034) | [Review](n1/research/joint65_20261211/reviews/wilson_kinetic_transport_dec12_review.md) |
+| [Wilson contacts](n1/research/joint65_20261211/wilson_pointwise_contacts_dec12.md) | [8006c7b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8006c7b7c4eead04351542e97c9c6fb4880eeac8) | [Review](n1/research/joint65_20261211/reviews/wilson_pointwise_contacts_dec12_review.md) |
+| [Overlap current pair](n1/research/joint65_20261211/overlap_current_transport_dec12.md) | [368dd23](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/368dd235e2b1d1af6392bb7b2739d539c1abb839) | [Review](n1/research/joint65_20261211/reviews/overlap_current_transport_dec12_review.md) |
+| [Massless overlap remainder](n1/research/joint65_20261211/overlap_soft_current_dec12.md) | [81f29cf](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81f29cff8ea8f942a4cbe8f1e42ef02e8822094b) | [Review](n1/research/joint65_20261211/reviews/overlap_soft_current_dec12_review.md) |
+
+OpenAI Codex GPT-6 /root/overlap_review gave the individual reviews.
+GPT-5.6 Luna /root/scope gave the independent
+[scope assessment](n1/research/joint65_20261211/reviews/current_contacts_scope_dec12.md).
+These are internal AI reviews. No different-family approval is claimed.
+With Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_mixed_moments_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_kinetic_transport_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_pointwise_contacts_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_current_transport_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_soft_current_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The submitted checkers passed 822, 2,211, 5,893, 4,646 and 3,811
+finite assertions. The index, ledger, coordination and whitespace
+checks passed. No score changes. The next calculations concern
+the local Wilson limit and the massless overlap response.
+Critical tuning, complete physical source bounds, uniform iteration
+and continuum current renormalization remain open.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
