@@ -175,7 +175,7 @@ matrix budgets of §1 on the entire compact tuple space at some
 positive exponent and mark radius. On the domain where the result is
 to agree with the physical inverse suppose
 $\operatorname{Re}A\ge\alpha 1$, $\|A\|_{\rm op}\le M$ with
-$\alpha>0$. We give individual smooth global atoms for the inverse.
+$\alpha>0$. We give global atoms for the inverse through real order $k$.
 They agree in an open physical domain where these bounds hold,
 even if the **original** matrix can be singular elsewhere.
 
@@ -200,8 +200,11 @@ $2\lambda^q$ on the domain. Only endpoints within distance $R$
 can occur. On arbitrary compact tuples multiply this short entry
 $z$ by a smooth function of $|z|^2/(4\lambda^{2q})$ equal to one
 through 2 and zero from 4 on. Its modulus is then at most
-$4\lambda^q$. This preserves all jets on the domain. All finite
-derivatives required of the guarded entry are uniformly bounded
+$4\lambda^q$. This preserves all jets on the domain. With extra formal or analytic marks use the
+cutoff on the entry at zero extra marks, multiplying the entire marked
+entry by that scalar cutoff. Take the ordinary real link jets of the
+product. Shrink all extra mark radii in the marked estimate below.
+All finite derivatives required of the guarded entry are uniformly bounded
 for fixed $q$ by the chain rule and the incoming jet sums.
 The long part stays unchanged.
 
