@@ -13,7 +13,7 @@ Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
 ## 1. A local limit in the original color frames
 
 Use the [families and exceptional set](joint_projected_residual_dec12.md)
-there. Take $q=\beta^{-1/3}$, $t\to0$, $q/t\to0$
+there. Take $q=\beta^{-1/3}$, $t>0$, $t\to0$, $q/t\to0$
 and $m/t\to\alpha$ finite, allowing either sign of
 the Wilson mass. Write $\Pi_t=\mathbf1_{\{|A|\le t\}}$
 for $A=\mathrm{chir}\,D_m$ and $\Pi_{t,\mathrm f}$
