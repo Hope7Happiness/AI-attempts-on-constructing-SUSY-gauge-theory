@@ -1,0 +1,33 @@
+{
+  "scope": "Exact finite geometric and inverse-inequality controls only; no physical Haar integral or continuum certification.",
+  "groups": {
+    "all_hard_products": 110368,
+    "trial_hessian": 36,
+    "six_disjoint_surfaces": 276,
+    "linear_boundary_identity": 144,
+    "surface_cauchy_schwarz": 72,
+    "classical_constants": 24,
+    "source_generator_normalization": 2,
+    "doubled_generator_negative_control": 2,
+    "full_su2_products": 84,
+    "noncommuting_negative_control": 1,
+    "ordered_nine_face_identity": 8,
+    "nonabelian_energy_bound": 9,
+    "nine_face_constant_negative_control": 1,
+    "finite_remainder_envelopes": 3456,
+    "finite_monotonicity": 3456,
+    "finite_inverse_interval": 1728,
+    "finite_inverse_error": 3456,
+    "window_negative_control": 2
+  },
+  "total_assertions": 123125,
+  "script_sha256": "e669d09c1ac320c43dec5c3ae6326dd5b592cda6bb591346d1ad4be689bd5d6f",
+  "classical_hessian_interval": [
+    "2/3",
+    "2"
+  ],
+  "second_derivative_extraction_factor": "4/rho^2",
+  "remainder_coefficient": "2*a/(rho^2*r_g^2)",
+  "inverse_coupling_error_coefficient": "3*a/(rho^2*r_g^2)",
+  "bare_coupling_error_coefficient": "18*a/(rho^2*r_g^2)"
+}

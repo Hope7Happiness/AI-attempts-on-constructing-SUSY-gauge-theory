@@ -1,0 +1,37 @@
+{
+ "eta": [
+  11,
+  32
+ ],
+ "K": 64,
+ "boxes": 766480,
+ "refined": 0,
+ "max_level": 0,
+ "min_Re_rho2_lo": 0.2597348869200267,
+ "min_absrho2_lo": 0.25973488692002666,
+ "max_hs": 8.594328774616285,
+ "weight_check": 1.0,
+ "time_s": 3.499613046646118,
+ "tube_min_Re_rho2_lo": 0.240147964493148,
+ "tube_refinement_levels": 0,
+ "avg_s_upper": 1.6912110012826627,
+ "sup_s_upper": 4.123900137416527
+}
+        4.10 real         3.88 user         0.18 sys
+           608894976  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               44506  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 317  voluntary context switches
+                  78  involuntary context switches
+         78435615966  instructions retired
+         16370610961  cycles elapsed
+           595428240  peak memory footprint

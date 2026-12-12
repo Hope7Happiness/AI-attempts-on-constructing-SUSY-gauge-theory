@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "exact_assertions": 116,
+  "checks": {
+    "nonnormal_and_noncommuting_controls": 3,
+    "inverse_vs_adjugate_all_real_jets": 15,
+    "two_sided_inverse_jets": 30,
+    "mixed_second_derivative": 3,
+    "missing_term_negative_controls": 5,
+    "complete_charge_compatible_fixture": 5,
+    "pfaffian_log_vs_full_determinant_jets": 15,
+    "pfaffian_first_and_second_response": 2,
+    "exact_spatial_generating_functions": 33,
+    "inverse_and_root_constants": 5
+  },
+  "input_main": "9190bc865d835b542d7673c72288c693a22b77cb",
+  "additional_input": {
+    "pull_request": 434,
+    "commit": "717cb1e86cf19a9c4639850132b36b4a25331d2b",
+    "proof_blob": "cde935b80c4a3f406d45f17143532f1c40fe3999"
+  },
+  "jet_order": 4,
+  "real_marks": [
+    "z",
+    "w"
+  ],
+  "full_majorana_coordinates": 24,
+  "command": "python -I -B n1/research/joint65_20261211/overlap/check_inherited_lift_real_responses.py",
+  "files": [
+    {
+      "path": "inherited_lift_real_responses.md",
+      "bytes": 18728,
+      "sha256": "029ca2c2c6e6a3889fd4ae6d0faef7126de79fc31cdd82944287e92f6ab0ac19",
+      "git_blob": "299876799ca1a4a6a729fe8536b225a62013697c"
+    },
+    {
+      "path": "check_inherited_lift_real_responses.py",
+      "bytes": 8954,
+      "sha256": "7bc03e55bafeb0b9e2eada8d1d74b2b91e7e7e6576d83d72b5705722b480e66d",
+      "git_blob": "9a8acd6f70349e901a402d5255ac32e3f468fed9"
+    }
+  ],
+  "scope": "Exact finite rational algebra only; no physical Haar integral, analytic uniformity, next-input closure, or score certification."
+}

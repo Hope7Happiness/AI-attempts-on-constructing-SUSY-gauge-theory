@@ -1,0 +1,74 @@
+{
+  "arithmetic": "exact rational complex",
+  "fixtures": [
+    {
+      "coordinates": 4,
+      "block_width": 1,
+      "charged_summand": false,
+      "source_coefficients": 6,
+      "connected_coefficients": 5,
+      "legendre_coefficients": 5,
+      "connected_first_four_sources_quartic": [
+        "390/1681",
+        "0"
+      ],
+      "legendre_first_four_sources_quartic": [
+        "161376/2129465",
+        "0"
+      ],
+      "all_identities": "passed"
+    },
+    {
+      "coordinates": 4,
+      "block_width": 9,
+      "charged_summand": false,
+      "source_coefficients": 6,
+      "connected_coefficients": 5,
+      "legendre_coefficients": 5,
+      "connected_first_four_sources_quartic": [
+        "130/45387",
+        "0"
+      ],
+      "legendre_first_four_sources_quartic": [
+        "849644640/29977805881",
+        "0"
+      ],
+      "all_identities": "passed"
+    },
+    {
+      "coordinates": 8,
+      "block_width": 1,
+      "charged_summand": true,
+      "source_coefficients": 36,
+      "connected_coefficients": 20,
+      "legendre_coefficients": 35,
+      "connected_first_four_sources_quartic": [
+        "4225/6208",
+        "0"
+      ],
+      "legendre_first_four_sources_quartic": [
+        "101881001572577/450206918886400",
+        "0"
+      ],
+      "all_identities": "passed"
+    },
+    {
+      "coordinates": 8,
+      "block_width": 9,
+      "charged_summand": true,
+      "source_coefficients": 36,
+      "connected_coefficients": 20,
+      "legendre_coefficients": 35,
+      "connected_first_four_sources_quartic": [
+        "4225/502848",
+        "0"
+      ],
+      "legendre_first_four_sources_quartic": [
+        "17462371387392711950625/208631092847007290819584",
+        "0"
+      ],
+      "all_identities": "passed"
+    }
+  ],
+  "scope": "Complete finite exterior identities; no lattice-uniform bound is certified by these fixtures."
+}

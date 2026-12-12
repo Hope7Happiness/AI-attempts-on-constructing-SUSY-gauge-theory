@@ -1,0 +1,22 @@
+{
+  "checker_sha256": "c8a46678c6830c1b5808d659b936d72d03e51811dd8d102818535e79486349ac",
+  "complete_even_source_slots": 32768,
+  "complete_score_coefficient_sha256": "e75848f2d9cfd2a35066eae98807d305b076bf79d237f7ac7cfa63dbe110b26a",
+  "exact_assertions": 104856,
+  "fine_majorana_coordinates": 12,
+  "independent_exterior_product_targets": 57,
+  "independent_original_source_tags": 4,
+  "noncommuting_local_mass_fine_coordinates": 24,
+  "nonzero_score_response_by_total_degree": {
+    "2": 66,
+    "4": 921,
+    "6": 4516,
+    "8": 8411,
+    "10": 5660,
+    "12": 1168
+  },
+  "proof_sha256": "5d635af41177d4e020b609dbec2169c3812d9803e3fed347ccc22edec9e67d3d",
+  "retained_majorana_coordinates": 12,
+  "scope": "Exact rational full-coordinate Gaussian, normalized kernel, complete source coefficient and two-fiber even-jet identities. The fixture is not the interacting SU(2) compact integral. It proves no volume, coarse-domain, physical normalization or continuum estimate.",
+  "status": "passed"
+}

@@ -49,7 +49,10 @@ window and agents working in this repository do not need to read, cite, or maint
 - A task may finish with a rigorous obstruction or a useful bounded result.
   Closing its Issue does not complete its milestone or award points.
 - Scientific status changes require the entire existing acceptance statement
-  and a separately attributed scope review. AI review must be labeled AI review;
+  and a separately attributed scope review. Each atomic gate earns its weight
+  times a grade (default: complete 1, partial 1/2, open or blocked 0). A
+  different grade needs a stated basis and sign-off by a reviewer from a
+  different model family than the author. AI review must be labeled AI review;
   it is not external human refereeing or formal verification.
 - The canonical scientific ledger is the pinned source linked by
   `coordination/project.json`. `coordination/assessment.json` is an exact,

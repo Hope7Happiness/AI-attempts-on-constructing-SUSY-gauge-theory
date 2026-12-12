@@ -1,5 +1,24 @@
 # Cliff40 07: Body `Rep` Regular Activities from the Full Fermionic Logarithm
 
+## Integration correction (12 December 2026)
+
+The older finite-range theorem needs the explicit support and summability
+conditions in [the integration scope correction](integration_scope_correction_20261212.md).
+Finite matrix propagation does not establish locality of gauge reads.
+Per-vertex smallness does not bound a complete rooted sum. The corrected
+`H-04` retains every jointly even interaction, including odd source degree
+paired with odd internal degree, and requires the full supported residual
+Pfaffian/forest supplier before its interacting cumulant conclusion is used.
+That supplier is not proved in this packet. The flat-subtracted far-word
+constant is also corrected by a factor of two.
+
+The [supported Gaussian tail theorem](supported_tail_log.md) keeps its
+separate explicit connected-atom hypotheses and remains a bounded
+conditional result. No full generated-operator admission, interacting
+iteration, or score increase follows. The new [exact negative-control
+checker](check_gauge_read_scope_20261212.py) demonstrates the omitted
+implications with all twelve spin-color coordinates retained.
+
 ## Packet Metadata
 
 - **Task ID / GitHub Issue**: `cliff40-07` / Issue `#141` (`C15` constructive supplier, `wilson_majorana` route)
