@@ -10,9 +10,10 @@ Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
 
 ## 1. A count on a common set of links for all mass and spectral tests
 
-Use $V=N^4$ with $\beta/\log N$ in a compact positive
+Use $V=N^4$, $N\ge4$, $\beta\ge1$ and $\beta/\log N$ in a compact positive
 interval, periodic gauge fields and space, antiperiodic
-spin in time. For Wilson use all integer $N$ and the
+spin in time. All estimates below are for sufficiently large $N$.
+For Wilson use either parity of $N$ and the
 canonical negative exponent at real $m\in J\Subset(-1,\infty)$.
 For overlap use $N=32\cdot3^j$, the positive exponent,
 [full original collar](../overlap_adjoint_20261205/gauge_weight.md)
