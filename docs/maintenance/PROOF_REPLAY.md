@@ -43,11 +43,11 @@ python3 -I -B "$work/$p/verify_physical_beta_response.py" > "$work/beta_actual.j
 cmp "$work/beta_actual.json" "$work/$p/verification.json"
 ```
 
-The first verifier checks the four archival inputs, two scientific groups and published receipt. The second reproduces the exact original thermal-response receipt. Neither measures a signed Ward endpoint.
+The first verifier checks the four archival inputs, two scientific groups and published receipt. The second reproduces the exact original thermal-response receipt. Neither measures a signed Ward endpoint. The five inherited references in the beta proof resolve in [its frozen research context](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/6e6b8a885167a7d4005d531344b4b8f713c34380/n1/research/cliff40_20261126/15); only the two invoked by the verifier need to be staged.
 
 ## Hard-product and terminal checks
 
-From `n1/research/joint65_20261211` at the source snapshot:
+From `n1/research/joint65_20261211` at the source snapshot `a86693580d45f1e822ed25a2605322a41495a083`:
 
 ```sh
 python3 -I -B check_blocked_curl_dec12.py
@@ -68,3 +68,9 @@ The six relative links below were inherited when the source notes were mirrored 
 | `01_conditional_density_and_full_sources.md` | [positive_mass_contact.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_20261124/currents/positive_mass_contact.md) · `80ff6b6517f5` |
 | `01_conditional_density_and_full_sources.md` | [negative_mass_density_boundary.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage35_followup_20261124/sources/negative_mass_density_boundary.md) · `85cc7f3d106b` |
 | `04_exact_blocking.md` | [scope_and_packets.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a86693580d45f1e822ed25a2605322a41495a083/n1/research/stage30_20261124/wilson/scope_and_packets.md) · `c845963c19bc` |
+
+## Curvature/pressure and sign-capacity checks
+
+`#499`: from `n1/research/joint65_20261211` at [its exact checker revision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d6cc7cd0baa2da2e7d42a2e671e75a1c9b6c9ea0/n1/research/joint65_20261211), run `python3 -I -B check_transported_resolvent_dec12.py` and `python3 -I -B check_long_strip_dec12.py` with SymPy available. Exact-blob replays checked 124,318 and 6,626 identities. They are finite tests of the proof inputs, not measurements of the signed or overlap pressure.
+
+`#500`: [Frozen mixed capacity/orbit checker](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842b9f9b999fb70c20a69a83a2cc2091f3a39ec4/n1/research/november_d06_rotation_recovery_20261203/verify_orbit_capacity174.py). The 4,950 capacity and 1,023 sign-splice cases belong to the imported capacity result; the other cases belong to the separate orbit result. The proof's both-signs hypothesis is not verified by either group.
