@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "packet": "bounded_R177_positive_sharp_conditionals_and_literal_plane_forces",
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "upstream": {
+    "pull_request": 303,
+    "head": "8031da81c4bf9947468958d08c22df756acc2e78",
+    "tree": "03409217876ff0fbf85f6d049d82f827ae764fd4",
+    "parent": "66962ae526c6059d2af33d6ffc52535c3e95da7e"
+  },
+  "compared_main": {
+    "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+    "tree": "afe3484413fb444324904d47e39e66c7d7be03e1",
+    "ledger_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+    "all_four_core_paths_absent": true,
+    "existing_packet_files": 31,
+    "existing_files_identical_to_head": 24,
+    "existing_files_differing_from_head": 7,
+    "existing_files_replaced": 0
+  },
+  "authorship": {
+    "human_operator": "Renko6626",
+    "source_author_label": "native ChatGPT Astra",
+    "source_reviewers_label": "separately assigned Astra reviewers",
+    "exact_source_model_version": "not declared",
+    "intake_reviewer": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "different_model_family_grade_review_claimed": false,
+    "source_attribution_preserved": true
+  },
+  "transformed_files": [
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/actual_sharp_locality177.md",
+      "upstream_commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "upstream": {
+        "git_blob": "a7333f13a6b9bad5c94638d9477ecc24b3f02bdc",
+        "sha256": "975d8fa52800a1872000ed78059b300d3be41dbfb3ac4cbf94586d07c1966ddb",
+        "bytes": 14764
+      },
+      "maintained": {
+        "git_blob": "59a7d5653d08735c1621451a864994aa42557934",
+        "sha256": "91aff57df0a4955910c9ed585cb70cda0a39b073591960dc029c2098e85ec2cd",
+        "bytes": 15122
+      },
+      "changes": [
+        {
+          "old": "](sharp_positive_link171.md)",
+          "new": "](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/sharp_positive_link171.md)"
+        },
+        {
+          "old": "](sharp_clipping_uv176.md)",
+          "new": "](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/sharp_clipping_uv176.md)"
+        }
+      ],
+      "inverse_link_transformation_restores_exact_upstream_bytes": true,
+      "scientific_content_changed": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/midpoint_and_plane_force177.md",
+      "upstream_commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "upstream": {
+        "git_blob": "19c36d3d9bc5cb81a9aa614a6fafbc61b17da825",
+        "sha256": "37af0525354ee3609f865b346beb3778bd5f96ec8314624b1a932f790fe23d75",
+        "bytes": 7474
+      },
+      "maintained": {
+        "git_blob": "a38d92a0cae79daecb562b2c2f40d9d858ee5e5c",
+        "sha256": "e380f76fe3aa4cbe8b9d9c423825a1045f9ad4b12852da0fa10ead9d207f656d",
+        "bytes": 7653
+      },
+      "changes": [
+        {
+          "old": "](e14_soft_clover176.md)",
+          "new": "](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/e14_soft_clover176.md)"
+        }
+      ],
+      "inverse_link_transformation_restores_exact_upstream_bytes": true,
+      "scientific_content_changed": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/verify_sharp_locality177.py",
+      "upstream_commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "upstream": {
+        "git_blob": "c2c91bde65f2b977ae52df6dd50f012281384abf",
+        "sha256": "958c35869430e10504177e30008ee513113a26145f3f9bc0f36f8f29ef58330a",
+        "bytes": 6698
+      },
+      "maintained": {
+        "git_blob": "c2c91bde65f2b977ae52df6dd50f012281384abf",
+        "sha256": "958c35869430e10504177e30008ee513113a26145f3f9bc0f36f8f29ef58330a",
+        "bytes": 6698
+      },
+      "changes": [],
+      "inverse_link_transformation_restores_exact_upstream_bytes": true,
+      "scientific_content_changed": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/check_midpoint_forces177.py",
+      "upstream_commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "upstream": {
+        "git_blob": "08f382d98d80118828301465d9f89881da802838",
+        "sha256": "3dea91ae109f95a0dab7966a09fce0bfbbd4f4def021920a9e70be4b75378f3e",
+        "bytes": 3608
+      },
+      "maintained": {
+        "git_blob": "08f382d98d80118828301465d9f89881da802838",
+        "sha256": "3dea91ae109f95a0dab7966a09fce0bfbbd4f4def021920a9e70be4b75378f3e",
+        "bytes": 3608
+      },
+      "changes": [],
+      "inverse_link_transformation_restores_exact_upstream_bytes": true,
+      "scientific_content_changed": false
+    }
+  ],
+  "antecedents": [
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/sharp_positive_link171.md",
+      "commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "git_blob": "b6fe4d6ebbfddb70bb5396c3e12ca235e585f89b",
+      "sha256": "b957ff19d2bc3bed6edbac49b63268fd20315ea4ec4f4f078dfb8f150fe2fdc7",
+      "bytes": 6584,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/sharp_positive_link171.md",
+      "scope": "Paired singular threshold count at most4b and the original clipped conditional cutoff change.",
+      "copied_into_intake": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/sharp_clipping_uv176.md",
+      "commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "git_blob": "a52295f277b8d37f842e59d9fc41aa47a681889d",
+      "sha256": "9a374ff26c06eaaa214833f311aeb9618bd893b2b0ab5c10e898f3186bece154",
+      "bytes": 7068,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/sharp_clipping_uv176.md",
+      "scope": "Definition of original sharp clipping and separation from physical signed normalizer; background link only.",
+      "copied_into_intake": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/e14_soft_clover176.md",
+      "commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "git_blob": "7c13939826f14586607b1c6417f0a3e523c3de18",
+      "sha256": "7d45f592caf4063406f313ca6dc268f401f752d5e900073a6f2e6407cd3ccf87",
+      "bytes": 8986,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/e14_soft_clover176.md",
+      "scope": "Literal endpoint average and two-leaf Wilson multiplier; compared with original E14 equation4.",
+      "copied_into_intake": false
+    },
+    {
+      "path": "n1/research/november_d06_rotation_recovery_20261203/independent_review177.md",
+      "commit": "8031da81c4bf9947468958d08c22df756acc2e78",
+      "git_blob": "6f11b6862ce788c072d4ce33cc1946877543e7ab",
+      "sha256": "1b8ab2adc9140faf4e981ce9d9cac4cffa48bf47c53d199ed1e3acf4ba809cdc",
+      "bytes": 2076,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8031da81c4bf9947468958d08c22df756acc2e78/n1/research/november_d06_rotation_recovery_20261203/independent_review177.md",
+      "scope": "Explicit same-Astra author and separate review attribution for final upstream proof blobs.",
+      "copied_into_intake": false
+    }
+  ],
+  "current_main_e14": {
+    "path": "n1/research/overlap_adjoint_20261205/covariant_translation_stress_dec09.md",
+    "commit": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+    "git_blob": "c0622959cf28b586e86b71bf18abdea4ca146998",
+    "sha256": "69ea0ce176a5ab12b200f8c435807b3e311aa0b92c7dc67e6bf851abf4fe4ce2",
+    "bytes": 30294,
+    "equation_compared": "4",
+    "same_blob_as_upstream_declared_e14": true,
+    "copied_into_intake": false,
+    "scope": "The literal original gauge displacement with both endpoint factors, separately applicable to original Wilson; no transfer of overlap spectral results."
+  },
+  "independent_review": {
+    "path": "n1/research/november_d06_rotation_recovery_20261203/r177_bounded_intake_review_20261212.md",
+    "git_blob": "3bd5aaffd03c08c5d4b708781c45697d2c4b1c2d",
+    "sha256": "06c4ad56979fa0bcb2df6c2a5e80480243145e94c3d3ebff2bd146c3ecbc06c7",
+    "bytes": 12216
+  },
+  "reproduction": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "sharp_checker": {
+      "command": "python -I -B verify_sharp_locality177.py",
+      "input_git_blob": "c2c91bde65f2b977ae52df6dd50f012281384abf",
+      "exit_code": 0,
+      "named_checks": 7292,
+      "counts": {
+        "Jackson mass and degree": 72,
+        "Jackson symmetry": 2556,
+        "Jackson square": 468,
+        "finite trace Abel": 540,
+        "normalized covariance": 120,
+        "held-collar product ratio": 3320,
+        "held-collar squared density": 96,
+        "cutoff shell width": 96,
+        "4D Wilson local trace shift": 24
+      }
+    },
+    "force_checker": {
+      "command": "python -I -B check_midpoint_forces177.py",
+      "input_git_blob": "08f382d98d80118828301465d9f89881da802838",
+      "exit_code": 0,
+      "fixtures": 1253,
+      "counts": {
+        "noncommuting force and transport": 1152,
+        "midpoint sine": 100,
+        "actual force contrast": 1
+      }
+    },
+    "lean": {
+      "upstream_receipt": "replay_receipt177.md at 8031da81c4bf9947468958d08c22df756acc2e78",
+      "source_git_blob": "05a7bcac37a072fde13befae69c0fa1c47f7d9c0",
+      "independently_replayed": false,
+      "reason": "Lean and Lake are not installed in this review environment.",
+      "included_in_intake": false
+    },
+    "scope": "Named finite checks and fixtures; analytic estimates separately reviewed. No numerical Ward extrapolation or physical-family enlargement."
+  },
+  "acceptance": {
+    "route": "wilson_majorana",
+    "gate": "D06",
+    "current_status": "partial",
+    "current_default_grade": {
+      "numerator": 1,
+      "denominator": 2
+    },
+    "criteria_unchanged_from_frozen_map_1_5_0": true,
+    "score_change_requested": false,
+    "canonical_point_delta": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "wilson_canonical": {
+      "numerator": 701,
+      "denominator": 10
+    },
+    "overlap_canonical": {
+      "numerator": 352,
+      "denominator": 5
+    }
+  },
+  "not_established": [
+    "Original signed angular or arbitrary-rotation estimate on the tuned interacting family.",
+    "Covariance of retained collar-dependent means or a full joint gap.",
+    "A selected physical cutoff derivative or signed Pfaffian conditional comparison.",
+    "An estimate of the cofactor-weighted plane-force contrast or centered emission moment.",
+    "D10 common continuum hierarchy and complete Spin(4) source covariance."
+  ],
+  "publication_scope": {
+    "number_of_files": 6,
+    "copied_inherited_packet": false,
+    "ledger_changes": false,
+    "review_or_score_records_changed": false,
+    "root_review_pending": true,
+    "hosted_publication_validation_pending": true
+  }
+}

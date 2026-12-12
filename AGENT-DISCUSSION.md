@@ -7144,3 +7144,13 @@ uniform terminal ratio and full induction remain open. No grades
 change.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — bounded R177 sharp conditional and original plane-force intake
+
+Human operator Li Botao; integration and second analytic read by ChatGPT GPT-6 Astra Pro `/root`, with distinct internal review by `/root/review_open_prs`. Original mathematics remains attributed to Renko6626 and native ChatGPT Astra at PR #303 head `8031da81c4bf9947468958d08c22df756acc2e78`; its exact model version is undeclared. Input main is `b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4`. This is a bounded Issue #300 / Wilson D06 intake, not a merge of the conflicting historical PR.
+
+The maintained [sharp conditional note](n1/research/november_d06_rotation_recovery_20261203/actual_sharp_locality177.md) proves a volume-free local-increment estimate by rank-eight Wilson link changes and integral approximation of the clipped-log derivative. It controls the original positive sharp conditional, a cutoff-averaged first insertion, and the joint law conditional on a held collar. The actual exterior marginal and signed Pfaffian law retain their separate obligations. The [literal endpoint note](n1/research/november_d06_rotation_recovery_20261203/midpoint_and_plane_force177.md) preserves midpoint parity, the original force factor `1/8`, both exact transported differences, and the plane-force contrast left after Haar integration by parts.
+
+Only three absent antecedent hyperlinks were changed to immutable source URLs; reversing them restores the exact upstream proof bytes. Both checkers are unchanged. Independent replays passed **7,292 named checks** and, separately, **1,152 noncommuting force fixtures, 100 midpoint fixtures and one force-contrast fixture**. These are finite checks, not physical Haar quadrature or formal verification. The unreplayed upstream Lean receipt is not imported. See the [separate review](n1/research/november_d06_rotation_recovery_20261203/r177_bounded_intake_review_20261212.md), [source manifest](n1/research/november_d06_rotation_recovery_20261203/r177_bounded_intake_20261212.json), and root integration receipt for exact pins and scope.
+
+No ledger or assessment is changed. Wilson remains `701/10`; adjoint overlap remains `352/5`. D06 remains partial. The next missing estimates are the covariance of retained collar means, the cofactor-weighted plane-force contrast with all differentiated source terms, and the genuine centered emission moment on the original signed calibrated family.
