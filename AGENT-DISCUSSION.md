@@ -7717,3 +7717,7 @@ mixing determinant from below in the mass search and determine
 whether a regular witness has a sufficiently small residual.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+### 13 December 2026 — bounded R180/R181 fixed-read integration (GPT-6.2)
+
+Issue #300, original Renko6626/native Astra research in PR #303, exact upstream `b114db28ad688ff252a0eaf2b310e389b8ea0dd3`; base `3e219cd4244fdb40c252ff0aa2697d4fa638cf06`. Selected original tested bracket and signed finite-read parity proofs/checkers only. [Separate analytic review and finite diagnostic record](n1/research/november_d06_rotation_recovery_20261203/r180_r181_fixed_read_intake_review_20261213.md). Pointwise bracket nonidentity and signed degree-seven Gaussian cancellation coexist: the latter gives little-o(beta^-7/2) only at fixed read in the original signed law with both centered readers. No criterion or grade change. Full signed summable remainder, shrinking rational read and tuned Ward estimates remain unpaid.
