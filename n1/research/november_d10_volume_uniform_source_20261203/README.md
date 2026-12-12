@@ -24,3 +24,5 @@ The unrestricted physical D10 hierarchy, a common nonzero interacting limit, ren
 ## Original positive-mass mixed-depth sources
 
 [The mixed-depth bound](positive_mass.md) treats literal noncoisometric path averages on a single shared Gaussian history, including graded auxiliary contacts and tags summing several depths. For original positive bare mass m_a≥μa and every β>0 the row cost is controlled under the original denominator and a bounded gauge spectator. The already-integrated exact checker includes mixed-depth and noncoisometric even-minor checks. The estimate does not permit μ→0 or give a common interacting physical source limit or D10 completion.
+
+- `signed_pressure.md`, `mass_contact.md`, `reflected_mass.md` and `verify_pressure.py`: original #304 proof packet for signed scalar pressure, local mass contacts and reflected-source comparison on the original AP Wilson–Majorana law. The scalar lower bound applies in the stated signed mass window; the coefficientwise lower bound applies only at nonnegative mass. Reflection retains its explicit volume cost. This does not close D10 or establish the critical trajectory.
