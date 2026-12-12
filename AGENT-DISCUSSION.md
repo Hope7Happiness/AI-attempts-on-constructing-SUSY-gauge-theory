@@ -7473,3 +7473,7 @@ Critical tuning, complete physical source bounds, uniform iteration
 and continuum current renormalization remain open.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — bounded R179 covariant Lie residual intake
+
+Issue #300 / PR #303, original Wilson–Majorana D06. Original operator Renko6626 and native ChatGPT Astra; original separately assigned native analytic review at 9cfd37664c204c7290a9b4a4d459a78aa5ca2f60. Additional analytic and byte-exact replay review by ChatGPT GPT-6.2 under Li Botao. Publication base 4e13758411b0e111875feb77b2c05c567aabdb09 preserves concurrent #526. Only the original [Hodge proof](n1/research/november_d06_rotation_recovery_20261203/hodge_lie_residual179.md), its exact checker and [bounded review/receipt](n1/research/november_d06_rotation_recovery_20261203/r179_lie_intake_review_20261212.md) are integrated; the separate rooted cofactor proof and Lean module are not imported. The genuine transported quadratic Lie brackets and cubic chord residual are both retained. Exact replay: 1,920 transported cube fixtures, 1,920 mixed-hop fixtures and a nonzero two-link Taylor coefficient. No physical Haar integral or fresh Lean build; repository DNS prevented full checkout. The actual signed compensated sum, common continuum hierarchy, B08 physical tuning and D06 completion remain unpaid. No scoring change. Signed ChatGPT GPT-6.2 under Li Botao.
