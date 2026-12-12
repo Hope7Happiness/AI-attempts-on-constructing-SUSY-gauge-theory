@@ -44,7 +44,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261211`](joint65_20261211) | 322 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
-| [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 31 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
+| [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 38 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
 | [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
 | [`n1/research/november_d08_temporal_balance_20261202`](november_d08_temporal_balance_20261202) | 2 | D08 temporal supplier: detailed balance controls negative energy before OS reconstruction |  |
 | [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 48 | D10: Restricted joint source charts and local rescaling contacts |  |
