@@ -1,0 +1,29 @@
+{
+  "arithmetic": "Python integers and fractions.Fraction only",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root/wilson_supplier",
+  "checker_sha256": "31bbb050bcf8aabbe0274f9c3f9c76665712fd83b30f1b9d507e87f5dfd03fa8",
+  "checks": {
+    "actual_half_step_gaps": 333,
+    "both_adjoint_left_endpoints": 342,
+    "both_adjoint_right_endpoints": 342,
+    "complete_contact_union_count": 12,
+    "complete_trace_cauchy": 342,
+    "complete_trace_uniform_bound": 342,
+    "cyclic_largest_gap_count": 72,
+    "full_contact_profile_cauchy": 32,
+    "higher_endpoint_sum": 72,
+    "logarithmic_endpoint_sum": 24,
+    "one_sided_endpoint_negative_control": 1,
+    "two_current_exact_contact_count": 4
+  },
+  "human_operator": "Li Botao",
+  "input_main": "b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4",
+  "proof_sha256": "6c625052f1dd682183a573200f73748d9b9a1c9b0e0cf4456c57ebc517bdc6a1",
+  "scope": "Finite trace, endpoint-sum, placement and contact calculations; no physical Haar integral, critical mass construction or score certification.",
+  "source_git_blobs": {
+    "wilson_static_frames_dec12.md": "50a8bd4ef4273842443377c63415e876332d9eaf",
+    "wilson_temporal_products_dec12.md": "a969bf6b875f832b55075eabd00533b7b8161232",
+    "wilson_thermal_tails_dec12.md": "bdd92061d8a44a6f38bc55222cb440319b45cd2e"
+  },
+  "total_assertions": 1918
+}
