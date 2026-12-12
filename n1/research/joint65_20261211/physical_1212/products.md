@@ -414,3 +414,87 @@ integration. Graded permutation and adjoint relations follow by
 the tensor prescription and the common limiting pair laws. All
 fixed orders are obtained on the one sequence, without a further
 diagonal extraction. This proves the claim.
+
+## 6. Quantifiers, independence and collision consistency
+
+Here are additional details about which choices can be varied.
+
+1. For each $n$ fix the window and mass interval of joint §1 before
+   choosing $g$. For each integer $L$ in it, enumerate the finite
+   list in joint §2. This means all components of every word of length
+   at most $N$, with repetitions, reflections, contractions and each
+   path of length at most $N^3$. For a fixed member the fixed-box
+   convergence yields a positive upper threshold for accuracy $e^{-N^2}$,
+   on Wilson uniformly in $[-M/n^4,0]$ by convergence of all coefficients
+   of the finite mass polynomials and the strictly positive minimum of
+   the comparison denominator there. Equivalently apply
+   [November relative_ratio, lines 61–66](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/MassiveCompletion/PCACReadout.lean#L61-L66)
+   after extracting the common fixed-box scalar. If the numerator and
+   denominator errors are at most $\delta$, the comparison denominator
+   has minimum $z>0$ and the comparison reading is bounded by $B$, then
+   the ratio error is at most $\delta(1+B)/(z-\delta)$. Use
+   $\delta\le z e^{-N^2}/(2+2B)$. None of $z,B$ needs uniform control
+   across different boxes. Take the minimum of all these positive
+   thresholds, the finitely many additional marked thresholds of
+   [the defect proof](currents/lattice.md) when used, the threshold for
+   existence of the simple Wilson root in that interval, those for the
+   joint calibration and reflection estimates, and $e^{-n}$. The open
+   interval from zero to the minimum survives deletion of the countable
+   exceptional set of the overlap determinants. Select $g_n$ there and
+   only then evaluate the root at that $g_n$. This proves the joint
+   quantifier. Nothing bounds the minimum from below as $n$ increases.
+2. Fix the physical length unit of the joint choice and fix $\mu$ of
+   [the edge prescription](currents/extension.md) once in that unit.
+   We invoke the Ward formulas only with **that** prescription.
+   The greater flexibility of the approximation in §3 is an existence
+   statement about lattice realization. It implies no Ward identity for
+   a different choice of finite moments. Likewise if a short transport
+   tree is changed, both resulting observables have exactly the same
+   central expression, since all adjoint paths there are trivial in the
+   common frames. By (8) the difference in normalized readings is at
+   most twice its bound with the larger fixed stencil constant. No
+   path independence at finite coupling is needed or claimed.
+3. The induction invariant is the following for **every** labelled
+   edge subset, retaining isolated vertices. The prescription is the
+   sum over marked subsets in (4) including the total term if connected.
+   Its restriction whenever groups have distances greater than the
+   largest possible counterterm diameter is the product of the lower
+   prescriptions and untouched cross edges. Its total-diagonal moments
+   are (5) if applicable, it obeys (6) componentwise, and its limit
+   is the target on that subset. To check the restriction for any
+   partition, a marked connected component must lie wholly in one part.
+   Conversely the union of a choice in each part has exactly those
+   components. This is a bijection, including empty choices. Restrict
+   again inside any part and the same bijection gives the result for
+   the refined partition, independently of the sequence of cuts.
+   If two marked candidates share a vertex they cannot be distinct
+   connected components. Their simultaneous union occurs exactly once
+   as a connected marked set with its own counterterm, whose defining
+   $B$ already includes each candidate separately. This applies also
+   to distinct parallel edges or a strict edge subset with unchanged
+   vertex set. For the limiting claim on an overlap of two separation
+   charts both chart formulas are restrictions of the same expression
+   at all sufficiently small $a$. Possible differences at total
+   coincidence are exhausted by (5), or excluded by subcritical degree
+   or by the fixed elementary kernel. This proves compatibility without
+   assuming a relation to any other forest scheme. Removing a source
+   variable from a generating polynomial means setting its coefficient
+   to zero. The retained monomials have exactly the old edge sets and
+   moments. This does not mean deleting a vertex of a moment already
+   evaluated with that insertion.
+
+4. When deleting slots that already carry a transport, include all
+   remaining matrix entries of adjoint paths in the finite comparison
+   of item 1, even pure closed holonomies with no elementary slots.
+   Take up to $N$ additional paths, each of length at most $N^3$.
+   Subdivide a longer fixed concatenation into its factors if needed.
+   Use adjoint frames at both ends and average any open root indices.
+   Every such entry has absolute value at most one, so the off-chart
+   bounds in the central proof are unchanged. At each fixed box the
+   path is finite, and on the central charts the links converge,
+   up to the chosen frames, to center elements. Their adjoint product
+   converges to the identity. Dominated convergence therefore gives
+   exactly the additional coordinate thresholds used here, including
+   Wilson mass coefficients. These words with no surviving elementary
+   slots give the unit **in the comparison**, with (8) controlling
+   the error for the actual gauge integral.

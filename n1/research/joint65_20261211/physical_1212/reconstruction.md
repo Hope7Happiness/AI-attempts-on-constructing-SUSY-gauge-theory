@@ -205,3 +205,19 @@ separated Wick prediction, **including all contractions between
 composites**, is the entire answer. D05 and hence the D11 interaction
 clause cannot be satisfied by this sequence. Neither local
 reconstruction nor the charge calculation discards that limitation.
+
+For the real-time local-word domain used in [the charge argument](charges/README.md),
+the analogous density proof uses time profiles supported sufficiently
+close to zero on each fixed annulus. In detail, a nonnegative
+unit-integral profile supported in $|t|<1/(2R)$ has transform differing
+from one by at most $w/(2R)$ for $w\le R$. Its translates have an extra
+unit phase. Hence they can be put in disjoint compact time intervals
+with the same lower bound. Take spatial tests as in §2, then project
+elementary products supported in their compact union to the color
+singlet. Wick contractions of these independently smeared slots are
+finite scalars multiplying shorter invariant products. Induction
+therefore gives density of the real-time word domain, with the same
+permission for invariant compact products as in §2. It is invariant
+under multiplication by another such product. Infinitesimal translations
+differentiate its test slots by the energy bounds, so every momentum
+component also leaves this domain invariant.

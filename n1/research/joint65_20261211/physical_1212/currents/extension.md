@@ -118,7 +118,13 @@ continuity in that seminorm.
   kernels. Each internal group uses only its own variables in its own
   relative coordinates. Uniformly permuting all edges gives independent
   uniform induced orders on the disjoint internal edge sets, by counting
-  interleavings. Thus the extension there is exactly the product of
+  interleavings. In detail, with $q$ cross edges and $k_j$ internal
+  edges in cluster $j$, the number of full orders inducing a specified
+  internal order in every cluster is
+  $(q+sum_j k_j)!/prod_j k_j!$. Indeed choose positions for each
+  internal list and the cross list by a multinomial, then order the
+  cross list in $q!$ ways. The probability is $\prod_j(1/k_j!)$.
+  Thus the extension there is exactly the product of
   the extended internal graphs with the smooth factors. This proves
   the same local scaling assertion at every partial diagonal, using
   only its internal powers. It also proves compatibility when a common
@@ -126,7 +132,25 @@ continuity in that seminorm.
   In particular any forest has the ordinary tensor product extension
   in its edge differences. A smooth addition to a pair kernel is
   handled by expanding it first, keeping its smooth edges outside
-  this rule. A smooth edge needs no parameter. These facts permit the
+  this rule. A smooth edge needs no parameter.
+  Apply the counting successively down any tree of separated
+  restrictions. At a node the law of the retained internal orders
+  is again the product of uniform laws. At the leaves the same
+  factors result as from direct restriction to the leaves. An edge
+  discarded from the parameter list at an upper node is smooth on
+  that chart, so it stays an ordinary multiplier below. For two
+  overlapping groups neither containing the other, one does not
+  multiply two extensions sharing singular edges. On the intersection
+  of their separation charts one uses the common refinement of the
+  partitions. All edges between its different cells are smooth by
+  at least one separation. At an actual joint collision, two different
+  polar covers of any patch give the same distribution on every test
+  compactly supported on that patch: the integrals agree on the open
+  product of starting right half-planes, hence the meromorphic
+  continuations agree, and so does the specified average of constant
+  terms. The Ward calculation uses this particular order average and
+  the same $\mu$ everywhere. Arbitrary compatible finite changes of
+  scheme need not obey it. These facts permit the
   thermal smooth differences in the lattice matching.
 * The single edge uses $G_t$ locally integrable and holomorphic near
   zero. Distributional derivatives commute with each constant term.
