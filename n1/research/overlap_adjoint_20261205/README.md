@@ -639,3 +639,62 @@ radius per site, no uniform physical massless normalization, and no complete
 next-input or arbitrary-depth theorem. B08.5 and C14--C18 remain partial;
 the [unchanged target gates](../joint65_20261211/reviews/both75_remaining_gates_20261212.md)
 are recorded separately.
+
+
+## Continuous link and charge-fiber connected estimates, 12 December 2026
+
+The [original-collar calculation](original_collar_one_link_connected.md)
+proves the exact full-support curvature lower bound
+`Hess(-log w) >= 57597` for the existing SU(2) convolution weight.
+On an actual one-free-link conditional in the first gauge fiber, including
+the complete lifted Pfaffian, the spectral gap is at least `3 beta` for
+`beta >= 2^16`. A separate explicit positive gap holds for every
+`beta >= 0`. Every tree frame remains integrated; all original fine and
+retained coordinates are kept. The complete nonquadratic source logarithm
+is bounded by `2^36/(21 beta)` times the fourth power of the stated total
+weighted row budget. The [review](original_collar_one_link_connected_review.md),
+[45-assertion checker](check_original_collar_one_link.py),
+[input manifest](original_collar_one_link_inputs.json), and
+[review receipt](original_collar_one_link_connected_review_receipt.json)
+record the analytic and finite verification separately.
+
+The [charge-fiber estimate](charge_fiber_connected_sources.md) retains all
+charge histories with their actual original gauge and lifted-Pfaffian
+weights. A common-endpoint resolvent identity removes the number of charge
+cubes from the complete-source fluctuation bound. The entire nonquadratic
+logarithm has bound `(192/85) 156^4 26^2 delta` times the fourth power of
+the total row budget, where `delta` is the existing original single-flip
+odds bound. In addition, the full connected quartic has an explicit rooted
+spatial sum on the stated separated grid. The proof retains the separate
+covariance of charge-orbit means, which is not controlled by the conditional
+theorem. See its [review](charge_fiber_connected_sources_review.md),
+[exact checker](check_charge_fiber_connected_sources.py),
+[input manifest](charge_fiber_connected_sources_inputs.json),
+[finite receipt](charge_fiber_connected_sources_checks.json), and
+[review receipt](charge_fiber_connected_sources_review_receipt.json).
+
+The charge checker includes 6,561 exact classical covariance comparisons,
+4,096 re-exponentiated connected coefficients, 495 quartic identities,
+complete normalization and saturation fixtures, and six negative controls.
+These checks do not evaluate the original Haar integral. The two new
+conditional estimates still require a spatially summable, sector-sensitive
+bound on the full gauge integral with the physical massless denominator.
+No complete next-input admission or arbitrary-depth theorem is claimed.
+B08.5 and C14--C18 retain their existing grades and scores.
+
+The [original flat-fiber calculation](flat_fiber_influence_obstruction.md)
+tests a direct combination of these two conditional estimates. At fixed
+finite cutoff and then large coupling, the one-link Wasserstein influence
+on each shared-plaquette pair has lower limit at least `1/6`. The exact
+original tree has 240 free links and 486 faces per cell. Its absolute
+comparison matrix has spectral-radius lower limit at least `71/30 > 1`.
+No positive weighting of individual link distances yields a contraction.
+The distinct total-variation comparison has lower limit at least `71/5`.
+The complete collar and lifted Pfaffian remain in the conditional law.
+This excludes that absolute one-link comparison method; it leaves signed
+cancellations, genuinely new joint updates and block arguments available.
+It does not exchange the fixed-cutoff limit with the physical trajectory.
+The [review](flat_fiber_influence_obstruction_review.md),
+[exact checker](check_flat_fiber_influence_obstruction.py), and
+[review receipt](flat_fiber_influence_obstruction_review_receipt.json)
+record the proof, six immutable inputs and complete finite geometry.

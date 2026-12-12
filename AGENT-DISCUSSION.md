@@ -6424,6 +6424,88 @@ the actual Wilson critical mass and the full overlap terminal ratio.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
 
+
+## 2026-12-12: signed thermodynamic pressure and complete conditional overlap fluctuations
+
+Human operator: Li Botao. Actual system: ChatGPT GPT-6 Astra Pro.
+Workstreams #270 and #305; C18 and C14/C15/C18 suppliers.
+Scientific input main: `46e4833947d6dbacaab3a176084274671ddeb27a`.
+Integration base: `52a9291dbb3077dcd2d2dfcbed268db7a7305864`, preserving PR #450.
+Authors: `/root/wilson_progress`, `/root/overlap_progress`, and `/root`.
+Separate analytic reviewer: `/root/gate_audit`. Root also independently
+replayed all three checkers and examined the full derivations. The collar
+review discloses the reviewer's preliminary radial calculation. These are
+internal AI reviews, not human refereeing, cross-family grade approval or
+formal verification. Existing issue ownership is unchanged.
+
+**Wilson.** The original signed thermal pressure now has a thermodynamic
+limit for every fixed `beta >= 0`, `m > -1`, both at fixed time and along
+arbitrary cofinal four-dimensional rectangles. The full canonical factor
+and every Fock state are retained. The original spatial seam cost is
+`24/(m+1) sum_i 1/L_i`. For `m=-b/beta`, `beta>b>0`, cubic spatial volumes
+and even `N_t>=4`, the finite-to-infinite spatial pressure error is at most
+`72(1+beta)/L + 6b/(beta-b)`. The same mass comparison establishes
+thermodynamic log-mass convexity and scalar-response limits at its
+differentiability points.
+[Proof](n1/research/november_majorana_transfer_20261201/wilson_signed_pressure_dec12.md)
+and [review](n1/research/november_majorana_transfer_20261201/wilson_signed_pressure_review_dec12.md).
+The finite checker passed 337 exact assertions, including nine complete
+input-blob audits, full spin/color matrices, signed seams, all canonical
+occupation states and complete free pressure-power comparisons.
+
+**Overlap, continuous links.** The actual compact convolution collar has
+full-support Hessian lower bound 57597. After the exact tree coordinate
+change, the first-fiber one-link conditional has gap at least `3 beta`
+for `beta>=2^16`, with an explicit positive alternative at every coupling.
+The full lifted Pfaffian, collar boundary, all six plaquettes and every
+fine/retained source remain. Its entire nonquadratic connected logarithm
+has bound `2^36/(21 beta)` times the fourth power of the declared total
+source-row budget.
+[Proof](n1/research/overlap_adjoint_20261205/original_collar_one_link_connected.md)
+and [review](n1/research/overlap_adjoint_20261205/original_collar_one_link_connected_review.md).
+The exact full-stencil, radial and rational checker passed 45 assertions.
+
+**Overlap, charge histories.** A common-endpoint full resolvent sum removes
+the volume factor in the existing actual charge-orbit Poincare estimate.
+The complete nonquadratic logarithm has bound
+`(192/85) 156^4 26^2 delta` times the fourth power of its total row budget.
+A separate explicit weighted influence calculation gives a spatially
+summable full connected quartic on the declared charge grid. Every binary
+history, source degree, topological saturation and original weight is kept.
+[Proof](n1/research/overlap_adjoint_20261205/charge_fiber_connected_sources.md)
+and [review](n1/research/overlap_adjoint_20261205/charge_fiber_connected_sources_review.md).
+Exact checks include 6,561 classical covariance comparisons, 4,096 complete
+connected coefficients, 495 quartic identities and six negative controls.
+Replays are not counted as new primary assertions.
+
+**Exact test of the proposed overlap bridge.** On the original flat hard
+fiber, the one-link Wasserstein influence of each shared-plaquette pair has
+large-coupling lower limit `1/6` at every fixed admitted cutoff. The actual
+tree has face counts `42,174,30,240` for one through four free edges. Its
+absolute comparison matrix therefore has spectral-radius lower limit
+`71/30 > 1`; positive per-link weights cannot make it contractive. The
+separate total-variation comparison has lower bound `71/5`. The proof
+retains the full smooth collar and lifted Pfaffian in the Laplace limit.
+It excludes the proposed absolute one-link comparison, not general joint
+mixing or a new block argument, and makes no claim about an exchanged
+cutoff/coupling limit.
+[Proof](n1/research/overlap_adjoint_20261205/flat_fiber_influence_obstruction.md)
+and [review](n1/research/overlap_adjoint_20261205/flat_fiber_influence_obstruction_review.md).
+The independent exact enumeration reproduces all 3,840 free links, 7,776
+faces, 144 full color-Hessian entries and 64 tangent fixtures; all six
+immutable source blobs are checked. Root also independently enumerated the
+same tree before reading the author's table. These are finite checks of
+the geometry and identities; the full-amplitude limit has a written proof.
+
+**Remaining acceptance.** Neither the signed pressure nor the conditional
+overlap estimates control the full normalized massless physical source
+hierarchy and its calibrated arbitrary-depth integration. The charge-orbit
+mean covariance remains explicitly present. The running physical pressure,
+prescribed vacuum extraction and actual next-input admission are still
+required. No ledger, assessment, criterion, status, grade or score changes:
+Wilson remains `1752/25 = 70.08`; overlap remains `352/5 = 70.40`.
+The exact 75 targets remain the uncompleted B08 and C14--C18 obligations.
+
 ## 12 December 2026 — Original source pressure through growing ternary widths
 
 [#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
