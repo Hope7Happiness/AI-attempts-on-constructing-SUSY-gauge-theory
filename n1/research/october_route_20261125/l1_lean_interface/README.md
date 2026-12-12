@@ -132,3 +132,8 @@ The original author-run narrative above is historical. The immutable scientific 
 ## Fixed-volume first-shell stiffness supplement
 
 [The first-shell proof](actual_first_shell_stiffness_hessian.md) and [scope](first_shell_stiffness_scope.md) give the positively pinned Wilson body's periodic profile Hessian at adjustable large coupling parameter and fixed volume. The separately attributed [source review](independent_first_shell_stiffness_astra_measure_review.md), exact Lean scalar receipt and 1,312-fixture Python verifier accompany it. The threshold and error are not volume-uniform, so this does not give the physical running C16 calibration or change the scores.
+
+
+## Conditional exclusion of the mesoscopic negative-face supplier
+
+[The signed numerator comparison](negative_endpoint_report.md) is a corollary conditional on the exact owner theorem pinned outside main in [the source manifest](negative_supplier_source_pins.json). Its scaled value tends to 21 on that owner's shrinking mass strip and mesoscopic clock, so the controlled strip cannot supply a nonpositive lower face. The independent source and scalar Lean receipts are in [the scope note](negative_supplier_scope.md). The fixed negative mass endpoint and physical clock R=N/3 are outside the premises. No new negative-face theorem or scoring change.

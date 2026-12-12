@@ -49,7 +49,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 139 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
-| [`n1/research/october_route_20261125/l1_lean_interface`](october_route_20261125/l1_lean_interface) | 22 | L1 · Two coupled calibrations on one Wilson–Majorana history |  |
+| [`n1/research/october_route_20261125/l1_lean_interface`](october_route_20261125/l1_lean_interface) | 29 | L1 · Two coupled calibrations on one Wilson–Majorana history |  |
 | [`n1/research/october_route_20261125/w1_body_soul`](october_route_20261125/w1_body_soul) | 8 | W1 — Proposition P: reality, Gram bound, sub-step composition | #129 |
 | [`n1/research/october_route_20261125/w2_fermion_block`](october_route_20261125/w2_fermion_block) | 36 | W2: an actual October fermion-block supplier | #131 |
 | [`n1/research/october_route_20261125/w4_fermion_rg_map`](october_route_20261125/w4_fermion_rg_map) | 27 | October route W4: exact free fermion renormalization | #128 |
