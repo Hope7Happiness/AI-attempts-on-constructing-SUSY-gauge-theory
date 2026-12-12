@@ -41,7 +41,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_20261211`](joint60_20261211) | 48 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
-| [`n1/research/joint65_20261211`](joint65_20261211) | 322 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/joint65_20261211`](joint65_20261211) | 334 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 38 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
@@ -113,7 +113,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
 | [`n1/research/wilson_bare_coupling_window`](wilson_bare_coupling_window) | 3 | A thermal Wilson low-band estimate at a fixed multiple of the squared bare coupling | #61, #64, #66, #76, #81, #86, #89, #97, #100, #105 |
-| [`n1/research/wilson_compact_ward_root`](wilson_compact_ward_root) | 8 | A simple zero of the compact Wilson supercurrent Ward mass | #81, #86, #89, #97, #100, #105 |
+| [`n1/research/wilson_compact_ward_root`](wilson_compact_ward_root) | 15 | A simple zero of the compact Wilson supercurrent Ward mass | #81, #86, #89, #97, #100, #105 |
 | [`n1/research/wilson_local_gauge_marginal`](wilson_local_gauge_marginal) | 4 | A local positive gauge action for the full Wilson marginal on a bare-mass interval | #66, #76 |
 | [`n1/research/wilson_low_band`](wilson_low_band) | 3 | Small singular energies in the full thermal Wilson measure | #59, #61, #64 |
 | [`n1/research/wilson_one_loop_mass`](wilson_one_loop_mass) | 3 | The one-loop bare Wilson gluino mass |  |

@@ -230,4 +230,39 @@ bounds. It supplies no physical Wilson susceptibility or source-map theorem
 and changes no B08, C14 or C18 status. The full original Wilson estimates
 remain subject to their unchanged acceptance clauses.
 
+## Complete time moments and physical source logarithms — 12 December 2026
 
+The [Wilson time-moment extension](wilson_time_moments_dec12_followup.md)
+uses both original thermal adjoint moments to bound two complete bare
+current insertions uniformly at every separation with cyclic center gaps
+at least three. Every finite time-counting moment is bounded, including
+the explicit polynomial contact remainder. For any fixed number of currents,
+the note supplies the exact logarithmic endpoint and higher-moment bounds.
+
+The [physical overlap source-log theorem](overlap_physical_source_log_dec12_followup.md)
+extends the original positive-mass copy estimate to every degree of the
+complete stated fine-source polynomial, after all retained Berezin variables
+are integrated. Its full physical comparison retains the exact coarse/frame
+mixture. All three four-source pairings and both composite Wick exchange
+terms are explicit. The [gauge-row extension](overlap_gauge_rows_dec12_followup.md)
+also handles the stated finite gauge-word sources and all six planes and
+four leaves of the original clover polynomial, with the full coupling and
+mass factors retained. It transfers no Wilson Ward identity to overlap.
+The original physical energy bound also supplies a zero-mass gauge-row
+second moment and, at positive mass, a normalized two-current coefficient
+bound with no growing coupling factor. The inverse-mass factor and all
+physical test-row norms remain explicit.
+
+See the [root analytic review](reviews/source_moments_root_review_20261212.md),
+[overlap logarithm review](reviews/overlap_physical_source_log_dec12_followup_review.md),
+and [gauge-row review](reviews/overlap_gauge_rows_dec12_followup_review.md).
+The [integration receipt](source_moments_integration_receipt_20261212.json)
+records exact file identities, original source pins, and the finite checks
+actually executed. These are internal AI reviews and exact finite algebra
+checks, not a physical Haar quadrature or a proof of the missing uniform
+massless estimates.
+
+The new packet changes no grade. Canonical Wilson–Majorana remains
+`701/10 = 70.10`; adjoint overlap remains `352/5 = 70.40`. Physical critical
+source normalization, the remaining coarse/frame mean fluctuations, and
+complete next-step admission still require proofs under the unchanged criteria.
