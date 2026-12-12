@@ -33,11 +33,11 @@ The proofs all declare input main `f05edd12652ce05f09b14cd6e60ed7b399e4714e`. Th
 | `wilson_kinetic_transport_dec12.md` | `638320f46db1e1318213e67d8cd290322bcb3a58` |
 | `wilson_temporal_products_dec12.md` | `a969bf6b875f832b55075eabd00533b7b8161232` |
 | `wilson_sheet_limit_dec12.md` | `4a02a828eed4a2d5f9a73ab9516ac700cc98cc26` |
-| `wilson_static_frames_dec12.md` | `50a8bd4ef427384244337c63415e876332d9eaf` |
+| `wilson_static_frames_dec12.md` | `50a8bd4ef4273842443377c63415e876332d9eaf` |
 | `wilson_centered_mass_disk_20261212.md` | `4b4053f32db8fa50b692eb76d80e076ee1838327` |
 | `wilson_current_mass_response_dec12_second.md` | `62244694b968ba6fd783fa2e51c09168cf619a18` |
 | `thermal_mass_response_dec12.md` | `8ce6b397e8c87036f9fdb1c252c96a0a04980f4c` |
-| `wilson_all_periods_dec12.md` | `8440d56b7041e3d3c8f15ff8dcd290322bcb3a58` |
+| `wilson_all_periods_dec12.md` | `8440d56b7047d69a404e39a63de49972ff562650` |
 | `wilson_pointwise_contacts_dec12.md` | `331a0442da9136c7ff1f396ff487ad2bb89d8a99` |
 | `wilson_two_sided_time_dec12_second.md` | `1eb269bd52c98777aa073a07a9537a12ea0fdc54` |
 | `wilson_patch_limit_dec12.md` | `626607a1cbf3dc60934ca61aba658e8ec6a4ce16` |
@@ -49,7 +49,7 @@ The source proofs also cite the original Wilson current, canonical-source, and t
 
 Run from the repository root using only immutable tip bytes:
 
-`sh
+```sh
 for f in \
   check_wilson_casimir_interpolation_dec12.py \
   check_wilson_sheet_contacts_dec12.py \
@@ -61,7 +61,7 @@ for f in \
 do
   python3 -I -B - < <(git show 814d639f6b88088108fb2c51d4a6d837fa7dad24:n1/research/joint65_20261211/$f)
 done
-`
+```
 
 All seven commands exited with status zero. Final assertion totals were:
 
