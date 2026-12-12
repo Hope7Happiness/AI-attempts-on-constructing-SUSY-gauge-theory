@@ -67,3 +67,11 @@ occupation (1) and the original positive terminal comparison as inputs.
 The conclusion is a sufficient integral bound and a conditional cost
 of deleting weak projections. A uniform bound on the indicated gauge
 averages remains open. This is internal review of the stated scope.
+
+I ran `python3 -I -B check_profile.py` in the parent directory on
+[the finite checks](../check_profile.py) at Git blob
+`deaa58c2e5782a005302b25dd5f22d5460891509`.
+All 1,182 checks passed, including 810 fourth roots in real
+quaternionic coordinates, 40 mixtures and 80 deletions. Rational
+lower bounds on the radicals and on the positive exponential
+strengthen the tested inequalities on those fixtures.
