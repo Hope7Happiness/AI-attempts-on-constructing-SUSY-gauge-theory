@@ -1,5 +1,38 @@
 # November sources: Majorana pairs and pressure at the physical Ward mass
 
+## 12 December 2026 continuation
+
+The [complete signed source-moment estimate](wilson_signed_source_moments_dec12.md)
+extends the original comparison inverse to full `ell^(4/3)` source rows,
+improves the exceptional-configuration cofactor constant, and proves every
+fixed finite moment under the comparison law. The good-event Pfaffian Gram
+bound retains every source row and removes the Wick-pairing factorial.
+The original signed vacuum denominator is restored explicitly.
+
+The [analytic review](wilson_signed_source_moments_dec12_review.md) independently
+replayed 3,195 new and 796 inherited exact assertions. The reviewer contributed
+the Gram strengthening; its separate [cross-review](wilson_signed_source_moments_dec12_gram_review.md)
+records the complete determinant argument. These are internal AI reviews.
+
+The same calculation proves that the unrenormalized physical smeared gluino
+coefficients vanish on this mass band when `beta/N` tends to zero. Locating
+the interacting critical trajectory and paying its physical field and
+composite normalizations remain necessary. No score change is claimed.
+
+The earlier [local complex-zero pressure theorem](local_zero_pressure.md)
+from PR #287 is retained with a new [independent integration review](local_zero_pressure_dec12_review.md).
+It supplies the conditional lower bound `|f(x)| >= L^10`; the actual
+fixed-radius zero exclusion at the physical Ward mass remains unproved.
+
+The [mass-comparison budget](wilson_critical_comparison_budget_dec12.md)
+calculates the complete determinant and source-cofactor cost beyond the
+current mass-lowering interval. It also proves an exact `1/15` lower
+margin between the previously derived Gaussian-order critical-mass
+coefficient and the periodic scalar variational coefficient. Its
+[independent review](wilson_critical_comparison_budget_dec12_review.md)
+replayed 180 exact assertions. The interacting Ward-root identification
+and its nonperturbative remainder remain open.
+
 Task: [Issue 270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), `november-majorana-source-pressure-20261201`.
 Human operator: Li Botao. Date: 1 December 2026.
 Active route: Wilson–Majorana. Primary criterion: C14; interfaces C18, D02 and D07.

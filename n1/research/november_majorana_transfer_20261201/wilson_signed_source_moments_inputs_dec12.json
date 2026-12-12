@@ -1,0 +1,21 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "4c934edfed5e3e78bb7998defb6ad66a91ef0ce0",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_research",
+  "task": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "route": "wilson_majorana",
+  "milestone_suppliers": [
+    "C14",
+    "C18"
+  ],
+  "source_git_blobs": {
+    "n1/research/joint65_20261211/seventy_1212/wilson/README.md": "5543ea40d2d18b003196af2e14a6cbd082c1d408",
+    "n1/research/stage30_20261124/wilson/ward/current_and_ward.md": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+    "n1/research/joint65_20261211/seventy_1212/wilson/check_wilson.py": "527f4fc575c4a6f4449deda9c28bcfddf6e5a415"
+  },
+  "scope": "Full signed coefficient divided by P_* under the comparison gauge law. Ordinary row/coincident polynomial contacts retained. Auxiliary blocking contact factors must be retained in their full finite convolution. Physical smearing and renormalization costs explicit. No grade or milestone closure."
+}
