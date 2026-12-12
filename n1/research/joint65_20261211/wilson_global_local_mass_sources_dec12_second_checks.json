@@ -1,0 +1,35 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root; operator Li Botao",
+  "checker_sha256": "997af8cc716ba61a6698b79e6aab6dbb1c829ba3d2b6eb54dbc4e7684a04be13",
+  "counts": {
+    "all_mixed_global_local_coefficients": 4116,
+    "all_three_saturated_sources_retained": 4,
+    "complete_coefficient_positive": 588,
+    "complex_coefficient_form_domination": 37632,
+    "entire_ordered_polynomial_evaluation": 48,
+    "exponential_coefficient_majorization": 162,
+    "immutable_source_blob": 5,
+    "joint_centered_deviation": 1,
+    "joint_normalized_operator_constant": 1,
+    "joint_numerator_upper": 1,
+    "joint_partition_lower": 1,
+    "local_exponential_budget": 1,
+    "local_nonzero_source_excess": 1,
+    "local_six_mode_order_bound": 588,
+    "mixed_cauchy_optimized_radius_identity": 64,
+    "mixed_cauchy_radius_budget": 64,
+    "noncommuting_positive_coefficients": 4,
+    "normalized_constant_below_two": 1
+  },
+  "exact_assertions": 43282,
+  "input_blobs": {
+    "n1/research/intrinsic_covariance_20261125/local_mass_sources.md": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+    "n1/research/intrinsic_covariance_20261125/reviews/mass_source_scope_review.md": "982d5903b7f56336d99625e2e8771f666948e48d",
+    "n1/research/joint65_20261211/thermal_mass_response_dec12.md": "8ce6b397e8c87036f9fdb1c252c96a0a04980f4c",
+    "n1/research/joint65_20261211/wilson_centered_mass_disk_20261212.md": "4b4053f32db8fa50b692eb76d80e076ee1838327",
+    "n1/research/team_20261124/b08/mass_convexity.md": "fff2a65b9b06e07de6a0fae4e316beab04e764ea"
+  },
+  "input_main": "ed62429208e2c7aa478ad453887eff4bdad61bb3",
+  "proof_sha256": "b6487109440eddaf201202361343d77cf2458a4b498c5f28a8726ba6bc088fe8",
+  "scope": "Full finite diagnostic matrices and exact coefficient/constants. No physical Haar integral, Lean replay, or uniform analytic certification."
+}
