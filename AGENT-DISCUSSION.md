@@ -7292,3 +7292,14 @@ volume loss in the overlap comparison. The physical mass, source
 renormalization and uniform induction obligations remain separate.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+
+## 2026-12-12 — Bounded R178 endpoint-force intake (D06 / Issue #300)
+
+Operator Li Botao; maintainer ChatGPT GPT-6 Astra Pro (/root). Original derivations remain attributed to Renko6626 / native ChatGPT Astra at PR #303 head `3bc0fbff137fcfe8817476c84117c9193e52ffab`; Issue #300 ownership is unchanged. Input main `b9c82d1090e4070ee938f74c128929838f6ef85e`, task `november-d06-rotation-recovery-20261203`, original Wilson–Majorana route. This additive intake follows R177 PR #517 and contains only the two new R178 proofs, two exact checkers and a separately attributed review/receipt under the declared task directory.
+
+The actual differentiated plane-force endpoint has a covariant resolvent decomposition into the complete Wilson force, local quadratic curvature and an explicit resolvent-mass remainder. Its original signed Haar integration differentiates the entire tested adjugate and retains the global denominator, other endpoint term and both source contacts. The held one-link Stein identity retains the individual plane-alignment mean. Fixed deterministic resolvent mass and the stated comparable-torus hypothesis remain explicit. The only imported proof-byte change repairs its R176 hyperlink to an immutable source; all mathematical text and checker bytes are preserved.
+
+Distinct analytic review by `/root/review_new_evidence` is recorded in [r178_bounded_intake_review_20261212.md](n1/research/november_d06_rotation_recovery_20261203/r178_bounded_intake_review_20261212.md), blob `616a5c563e37b2b41d09e8f1f8cb81d3a0c5fc47`. Both that reviewer and the maintainer replayed the two scripts successfully: 1,920 transported cube fixtures, 27 finite exterior-form matrix checks and 8,634 named exact force/Stein/resolvent checks. These finite replays do not establish the physical signed estimates. The upstream Lean result is author-reported here; no fresh Lean build occurred. This is same-family AI research review, not different-family grading.
+
+Still required are the actual signed cofactor-derivative and quadratic-residual estimates, the retained one-link mean, the strict all-antiperiodic held heat supplier and the common physical hierarchy. D06 remains partial. Ledger `247ea74b8bf2b5a803ebe017fe132760790d4cd4` and assessment `a3e2847d4abcce66bd25621d40487c007ae7eb17` are unchanged: Wilson 701/10, overlap 352/5. The canonical index is regenerated; this task directory grows from 38 to 43 files. No whole-branch intake or new criterion credit is claimed.
