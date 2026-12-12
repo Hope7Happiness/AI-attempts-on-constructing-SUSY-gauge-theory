@@ -3,6 +3,27 @@
 **Current continuation, 12 December 2026:** [Connected original-measure responses](connected_response_handoff_20261212.md) records the separately reviewed Wilson pressure-curvature response, complete overlap hard-link gradients, signed hard-field coercivity and joint covariance limit, and exact frame contact. The canonical scores remain Wilson 1752/25 = 70.08 and overlap 352/5 = 70.40; the target75 is still open. Earlier checkpoints below retain their historical scope and scores.
 
 
+## Finite-coupling overlap continuation, 12 December 2026
+
+[The original flat-coarse hard-fiber theorem](overlap_flat_fiber_finite_beta_20261212.md)
+proves, for beta at least 960 squared, the volume- and cutoff-independent
+bound `E_hard ||U_e-1||^2 <= 7680000/beta` for every original hard link.
+The complete source logarithm has an explicit inverse-beta bound, and the
+full frame integral is compared with its exact reference exponential.
+Every hard link, original lifted Pfaffian, frame, source degree and thermal
+seam is retained. The mass-one frame contact remains `-1/78732`.
+
+The [exact checker](check_overlap_flat_fiber_finite_beta_20261212.py) passed
+20,481 assertions, recorded in the [receipt](overlap_flat_fiber_finite_beta_20261212_receipt.json).
+The [separate analytic review](../../../docs/maintenance/reviews/overlap_flat_fiber_finite_beta_review_20261212.md)
+and [additional independent resolvent review](../../../docs/maintenance/reviews/overlap_flat_fiber_finite_beta_root_review_20261212.md)
+state the authorship and contribution boundaries. This advances the earlier
+fixed-cutoff limit to an explicit finite-coupling estimate uniform in cutoff.
+General coarse data, physical source scaling, the critically calibrated
+coarse law, final physical normalization and arbitrary-depth input admission
+remain open. The canonical scores and all grades are unchanged.
+
+
 ## Reviewed continuation: local scalar coefficients and second-lift responses
 
 This continuation starts from main
@@ -161,4 +182,5 @@ The simultaneous mass/current conditions on the physical critical
 trajectory remain necessary. No continuum construction, physical
 supersymmetry restoration, or finite overlap reflection positivity is
 claimed. Future score changes must cite a newly satisfied unchanged gate.
+
 
