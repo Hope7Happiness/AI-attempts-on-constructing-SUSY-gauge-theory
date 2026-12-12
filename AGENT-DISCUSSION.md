@@ -7213,3 +7213,82 @@ The [separate assessment](n1/research/joint65_20261211/wilson_disk_retained_tuni
 The [independent root review](n1/research/joint65_20261211/reviews/wilson_centered_mass_disk_root_review_20261212.md) binds the final artifacts and both old negative-tube reviews. The new reconstruction passed **2,003 diagnostic assertions plus six provenance assertions**; root replay matches the frozen receipt exactly. The original executable was unavailable, so no verbatim author-script replay is claimed. No physical Haar integration or fresh Lean build is claimed.
 
 The uniform extensive susceptibility, actual retained Ward mean/determinant and critically calibrated full source induction remain open. Publication preserves merged PR #520, all original fields and source sectors, and every canonical score blob. Wilson remains `701/10`; adjoint overlap remains `352/5`.
+
+## 12 December 2026 — charged Wilson propagation and saturated overlap fibers
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C14 with C18 and D07 interfaces. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **b6890d80f0ae15e2ecb77a7dd2d9c30a6d74a8b4**.
+The overlap calculation also uses
+[main d4db7eb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d4db7eb9c758fc6c814b2522f24332a9de3128c5).
+The four proof pairs were checked together at
+[1efdcdb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1efdcdb0dfe166c7776240fd201c7ee4e0a9aedf)
+with [main 60365c8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60365c80717ba44e5690508e63f7606e742e666f).
+The merge also retains [main ed62429](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed62429208e2c7aa478ad453887eff4bdad61bb3)
+with PRs #520–521. Both live assignments were confirmed. Keep the original thermal seam,
+spatial periods, gauge factors and separate Majorana orientations.
+
+For Wilson $m>-1$, adding a static adjoint above any given sources
+bounds each ordered transfer eigenvalue below by the old one divided
+by $32\max(7+m,(1+m)^{-1})$. The full temporal turn retains the
+coincident anticommutator. On compact mass intervals this gives
+a coupling-independent lower comparison for bounded clusters
+of bounded diameter with even sums of doubled spins. A divergent
+reverse ratio for one adjoint forces maximal transported Fock
+spin on each fixed region. Its exclusion remains open.
+
+On $N=32\cdot3^j$ with $\beta/\log N$ in a compact positive interval,
+the signed one-transition fundamental strip has the Gaussian curl
+deficit with absolute error at most
+$C\sqrt{(1+\log\beta)/\lfloor\beta^{1/12}\rfloor}\,d^{7/2}$
+after multiplication by $\beta$, for width $d\le\beta^{1/64}$.
+For all durations $0\le t\le N$ this gives an expectation at least
+$\exp(-Ctd/\beta)$. The matching upper estimate tending to one at
+$td/\beta\to0$ uses the stated nonnegative or strict signed domains.
+
+At zero overlap mass, on **every** prescribed fundamental terminal
+field, each allowed index gives a complete top integral and a
+physical chiral integral within $C V(1+\log\beta)^2/\beta$ in log
+of the vacuum, $V=N^4$. Joint tails include poor detection of exact
+zero modes. At any two prescribed fields and equal nonzero charge,
+a pair of histories has positive vacuum weights after all 32 aligned
+exchanges on an event of at least the exponential of the negative
+of this log cost. Another event at the same lower scale has protected
+opposite indices on every exchange. These results leave the
+cutoff-independent terminal ratio open.
+
+| Proof | Commit | Distinct technical review |
+|---|---|---|
+| [Wilson static adjoint](n1/research/joint65_20261211/wilson_clifford_static_dec12.md) | [3a18b8a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3a18b8aa287b01a13bb543123e87b33fd20d711a) | [Review](n1/research/joint65_20261211/reviews/wilson_clifford_static_dec12_review.md) |
+| [Wilson temporal strips](n1/research/joint65_20261211/wilson_time_strip_dec12.md) | [76d294a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/76d294acfe8492380b1bf0f139f6f7f7e8a7d24a) | [Review](n1/research/joint65_20261211/reviews/wilson_time_strip_dec12_review.md) |
+| [Saturated overlap sectors](n1/research/joint65_20261211/overlap_saturation_dec12.md) | [8e4687a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8e4687ae6dbbbb92b2d4be48399fc76abe91408e) | [Review](n1/research/joint65_20261211/reviews/overlap_saturation_dec12_review.md) |
+| [Aligned exchanges](n1/research/joint65_20261211/overlap_sewn_fibers_dec12.md) | [add868e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/add868e7322eb764382a600e852b4ca1d7e7f591) | [Review](n1/research/joint65_20261211/reviews/overlap_sewn_fibers_dec12_review.md) |
+
+OpenAI Codex /root/overlap_review gave the separate technical reviews.
+GPT-5.6 Luna /root/scope supplied the independent
+[assessment](n1/research/joint65_20261211/reviews/charged_transport_scope_dec12.md).
+These are internal AI reviews. No different-family grading
+sign-off is claimed. Under Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_clifford_static_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_time_strip_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_saturation_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_overlap_sewn_fibers_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four checkers passed 76,076, 48,727, 68,605 and 129,010 finite
+checks respectively. The index, ledger and coordination checks
+passed. No score or acceptance criterion changes. Next bound the
+Wilson joint contacts under thermal normalization and remove the
+volume loss in the overlap comparison. The physical mass, source
+renormalization and uniform induction obligations remain separate.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
