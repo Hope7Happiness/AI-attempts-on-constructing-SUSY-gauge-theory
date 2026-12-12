@@ -45,7 +45,7 @@ compute a finite matrix sign.
 ## 2. The gap and the index
 
 In the pinned November source use
-[WilsonFrame, H0 and H, lines 21–46](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L21-L46)
+[WilsonFrame, H0 and H, lines 21–48](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L21-L48)
 and [cross_bound and gap, lines 128–216](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L128-L216).
 Here each $T_\mu$ is the unitary forward shift including
 the adjoint link and the given scalar spin seam. The
