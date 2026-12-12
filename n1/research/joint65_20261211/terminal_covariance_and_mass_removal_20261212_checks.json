@@ -1,0 +1,117 @@
+{
+  "arithmetic": "integer and Fraction",
+  "assertions": 23377,
+  "assertions_by_group": {
+    "Cauchy_tail_constant": 48,
+    "additional_hierarchical_depths": 12,
+    "adjoint_visible_axial_path_negative_control": 1,
+    "all_even_terminal_contacts": 512,
+    "all_left_source_sign_conversions": 512,
+    "all_odd_terminal_coefficients": 896,
+    "all_terminal_variables_reintegrated": 7,
+    "both_terminal_contact_bounds": 4,
+    "charge_compatibility": 1,
+    "complete_circle_identity": 7,
+    "complete_clipped_pair_bound": 300,
+    "complete_coisometry": 1,
+    "complete_joint_skew_form": 7,
+    "complex_mass_singular_value_bound": 300,
+    "covariance_constants": 6,
+    "degree_by_degree_complete_Gram_bound": 512,
+    "deterministic_profile_squared_sum": 2,
+    "direct_fine_word_equals_nested_average": 6642,
+    "exact_nonoverlap_with_massive_window": 27,
+    "finite_rank_full_determinant_identity": 4,
+    "first_saturated_degree_present": 2,
+    "full_Berezin_orientation": 1,
+    "full_adjoint_transport_is_unitary": 6642,
+    "hierarchical_coefficient": 2,
+    "hierarchical_same_coarse_and_frames": 6642,
+    "left_source_sign_negative_control": 4,
+    "mass_one_contact_sharpness": 1,
+    "mass_window_error": 27,
+    "mass_window_in_Cauchy_disk": 27,
+    "massless_saturated_kernel_retained": 2,
+    "nonzero_same_row_covariance_fixture": 1,
+    "oriented_complete_top": 7,
+    "original_contact_cancels_in_copy_difference": 1,
+    "replacement_axial_path_negative_control": 1,
+    "same_sea_and_source_normalization": 192,
+    "source_field_permutation_parity": 5,
+    "strict_complete_contact_budget": 1,
+    "terminal_covariance_window": 3,
+    "terminal_squared_dilation": 1,
+    "top_is_original_ordered_word": 7,
+    "undetected_kernel_not_divided_out": 1,
+    "unsaturated_kernel_degrees_vanish": 2,
+    "whole_spectrum_perturbation_factor": 4
+  },
+  "complete_Gaussian_fixtures": [
+    {
+      "field": "circle",
+      "fine_coordinates": 16,
+      "mass": "1/4",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 9
+    },
+    {
+      "field": "circle",
+      "fine_coordinates": 16,
+      "mass": "1/4",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 81
+    },
+    {
+      "field": "unit",
+      "fine_coordinates": 16,
+      "mass": "1",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 9
+    },
+    {
+      "field": "zero_at_positive_mass",
+      "fine_coordinates": 16,
+      "mass": "1/4",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 9
+    },
+    {
+      "field": "detected_kernel",
+      "fine_coordinates": 16,
+      "mass": "0",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 9
+    },
+    {
+      "field": "detected_kernel",
+      "fine_coordinates": 16,
+      "mass": "0",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 81
+    },
+    {
+      "field": "undetected_kernel",
+      "fine_coordinates": 16,
+      "mass": "0",
+      "source_subwords": 256,
+      "terminal_coordinates": 8,
+      "width": 9
+    }
+  ],
+  "hierarchical_path_fixtures": {
+    "all_sites_at_widths": [
+      3,
+      9
+    ],
+    "full_words_checked": 6642,
+    "replacement_axial_path_failures": 5082
+  },
+  "result": "PASS",
+  "scope": "Exact finite path, full Gaussian/contact, complex-mass scalar, and constant checks only. No gauge-integral, massless normalization, continuum, or score claim."
+}
