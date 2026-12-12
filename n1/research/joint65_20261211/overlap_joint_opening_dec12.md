@@ -13,7 +13,11 @@ $K_i$ of the simultaneous variation proof. The positive
 Majorana exponent gives $p_0=\operatorname{Pf}(CD)=|\det D|^{1/2}$
 in the original orientation. Write $d\mu_\beta$ for product
 Haar times the complete gauge weight, $Z_0=\int p_0\,d\mu_\beta$
-and $E$ for the total fundamental face deficit. Put
+and $E$ for the total fundamental face deficit. Restrict
+all field sets here to the positive **gauge** weight locus.
+Its complement contributes zero even to the undivided
+integral. Keep every zero of the fermionic Pfaffian
+on this locus. Put
 $L=\lfloor V^{1/8}\rfloor$, $h=\beta^{-1/2}$.
 For fixed $A_0,C_E,\delta>0$, take the set $\mathcal A$
 of neutral fields with one lowest quartet as above and
