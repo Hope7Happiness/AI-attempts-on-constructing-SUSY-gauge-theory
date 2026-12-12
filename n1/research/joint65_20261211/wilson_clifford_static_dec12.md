@@ -130,8 +130,8 @@ and extend by continuity. Use Hölder on the remaining powers
 $d-1,M-d+1$.
 
 The maps in (4) are specified at kinetic cuts. The adjoint runs
-between the two cuts by the original Haar projections. To read
-the fermionic ends, [the ordered source formula (8)](../november_majorana_transfer_20261201/signed_pressure_dec12_inputs/source_transfer_theorem.md)
+between the two cuts by the original Haar projections. For
+$1\le d<M$, to read the fermionic ends, [the ordered source formula (8)](../november_majorana_transfer_20261201/signed_pressure_dec12_inputs/source_transfer_theorem.md)
 in canonical units places an annihilation on the left of its
 slice factor and a creation on the right. Thus at a cut between
 two factors the two contributions to $\xi_i$ use the annihilation
@@ -140,9 +140,19 @@ moving through the kinetic square roots on the unprojected space.
 Keep the static indices at that cut. When the ends use the same
 slice the product with annihilation on the left and creation on
 the right is the joint row $c_i B c_j^\dagger$, with the stated
-order. This specifies the line observable without treating a
-coincident source map as multiplicative. At coincident cuts
-$W(0)$ above is just the isometry identity. No continuum
+order. Counting physical charged Haar gaps from left to right
+in $L^\dagger T_{R'}^d L$ gives $d-1$, plus one if the left
+end creates and one if the right end annihilates. This uses the
+unprojected convolution between the two neighboring spatial
+factors before restriction by the intertwiners.
+
+At coincident cuts $W(0)$ is the isometry identity. At $d=M$
+there is no neutral factor. Keep the single ordered cut matrix
+$L L^\dagger$ in the charged trace, with entries $\xi_i\xi_j/3$.
+In placing terms on adjacent slices, move creators to the left
+at this cut, in particular retaining
+$c_i c_j^\dagger=\delta_{ij}1-c_j^\dagger c_i$. This uses no
+multiplicative rule for a coincident Berezin source. No continuum
 normalization or mass gap for a propagating gluino follows.
 
 ## 2. Every bounded static cluster
