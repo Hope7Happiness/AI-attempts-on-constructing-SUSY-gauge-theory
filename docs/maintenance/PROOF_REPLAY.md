@@ -74,3 +74,26 @@ The six relative links below were inherited when the source notes were mirrored 
 `#499`: from `n1/research/joint65_20261211` at [its exact checker revision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d6cc7cd0baa2da2e7d42a2e671e75a1c9b6c9ea0/n1/research/joint65_20261211), run `python3 -I -B check_transported_resolvent_dec12.py` and `python3 -I -B check_long_strip_dec12.py` with SymPy available. Exact-blob replays checked 124,318 and 6,626 identities. They are finite tests of the proof inputs, not measurements of the signed or overlap pressure.
 
 `#500`: [Frozen mixed capacity/orbit checker](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/842b9f9b999fb70c20a69a83a2cc2091f3a39ec4/n1/research/november_d06_rotation_recovery_20261203/verify_orbit_capacity174.py). The 4,950 capacity and 1,023 sign-splice cases belong to the imported capacity result; the other cases belong to the separate orbit result. The proof's both-signs hypothesis is not verified by either group.
+
+## Second-lift and overlap volume-inverse smoke checks
+
+The existing second-lift checker and its independent review checker run from the root of a shallow checkout of this branch:
+
+```sh
+node n1/research/joint65_20261211/check_second_inherited_lift.js
+python3 -I -B n1/research/joint65_20261211/reviews/check_second_inherited_lift_review.py
+```
+
+Exact-blob replays passed 223,421 and 3,119 assertions. For the overlap volume inverse, the existing checker writes a receipt beside itself; stage only the checker in a temporary directory and compare the output to the tracked receipt:
+
+```sh
+set -eu
+p="$(git rev-parse --show-toplevel)/n1/research/overlap_adjoint_20261205/terminal_calibration_20261211"
+work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
+cp "$p/check_volume_inverse.py" "$work/check_volume_inverse.py"
+python3 -I -B "$work/check_volume_inverse.py"
+cmp "$work/volume_inverse_checks.json" "$p/volume_inverse_checks.json"
+```
+
+A read-only replay reproduced the tracked receipt byte-for-byte, with 367 assertions. These checks are finite algebra; they do not establish original-law admission. In the #500 smooth-law extension, the [R171 regularizer definition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/916dea17d4d69fc5301e27347208a7e4b4c6fd45/n1/research/november_d06_rotation_recovery_20261203/deep_band_comparison171.md) is needed only for the elementary single-factor bound, not for its separate marked theorem.
