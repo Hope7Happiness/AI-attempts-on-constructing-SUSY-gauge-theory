@@ -10,3 +10,5 @@ A fresh independent replay of the exact Python/SymPy verifier passed the nonsing
 ## Bare two-site thermal counterexample
 
 [The two-site obstruction](thermal_obstruction.md) concerns bare cubic gluino pairs at distinct sites of the actual fixed (2^4) AP Wilson lattice, not the local EOM contact above. The proper AP half-turn cancels the temporal projection; the spatial one is a nonzero polynomial numerator with a strict quantitative defect at sufficiently large positive bare mass. [The exact verifier](verify_thermal.py) was freshly replayed. This is a fixed finite geometry and its quantitative mass range is not that of the critical Ward trajectory; no continuum rotation statement follows.
+
+- `center_average.md`: existing PR #303’s restricted separated scalar mass-pair estimate (Renko6626; independent review in the source PR). At canonical transfer mass \(m>-1\), a radial (or rotation-invariant) center integral gives a superalgebraic cubature remainder if the transfer bound has fixed polynomial growth. This keeps the relative kernel anisotropic and does not close D06.
