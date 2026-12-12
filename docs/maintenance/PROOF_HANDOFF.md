@@ -25,8 +25,20 @@ The local contact and bare-angle bounds share compatible cube tilings and the fr
 - **Missing input:** Show on the original overlap gauge history and measure that the actual second-layer output, with its source and vacuum normalization retained, meets the one-step input hypotheses. Bound the shifted Gaussian interaction integral in the rooted real-jet/all-source connected norm, and control the compact complement relative to the original global physical vacuum, not a conditional lifted body. State the cutoff/volume dependence and coupling domain. Do not infer later iteration from the restricted second quadratic.
 - **Replay:** Use the exact checker named in the second inherited lift and the terminal-spectrum checker in its packet. They verify finite components; they do not establish probabilistic admission.
 
+
+### Overlap: which cutoff families match?
+
+| Existing result | Family and quantity it controls | What cannot be transferred |
+| --- | --- | --- |
+| [Ward determinant witness](../../n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md) | Every positive \(N\) divisible by six, \(m=0\), one common \(K_0\in[1,2]\) in \(\beta=4\log N/K_0\); nonzero Ward denominator with a cutoff-dependent bound. | The Ward denominator is not the full vacuum \(Z_0\), and its lower bound is not cutoff-uniform. |
+| [Fixed-distance Ward scope](../../n1/research/overlap_adjoint_20261205/fixed_distance_ward_volume_scope_review.md) | \(N=32\cdot3^{n+j}\) and \(t=32\cdot3^{n-1}\) at fixed lattice spacing for each \(n\). Its separate coupling choice is independent of \(j\); the stated normalized stability is on \(j\le n\). | That choice is not identified with the all-\(6\mid N\) family. |
+| [Original massless vacuum pressure](../../n1/research/overlap_adjoint_20261205/massless_vacuum_pressure.md) | Every even \(N\ge4\); full fine vacuum \(Z_0\) with an extensive error in the logarithm. | The sharper #499 logarithmic envelope is proved only on \(N=32\cdot3^j\), not on every even cutoff or all multiples of six. |
+| [Separated six-gluino Ward estimate](../../n1/research/overlap_adjoint_20261205/separated_six_gluino_ward_bound.md) | \(N=32\cdot3^j\) at \(\beta=(3/\pi^2)\log N\), relative to a specified four-source coefficient. | Neither its coupling nor its relative normalization supplies the absolute full-source C14/C18 estimate on the Ward family. |
+
 [Exact replay entry points and input pins](PROOF_REPLAY.md).
 
 ## Review rule
+
+For Wilson B08.3.3, record the orientation of any change of frame in the two Ward channels. An invertible change of the row coordinates multiplies the numerator and quotient denominator by the same determinant, so it leaves their ratio unchanged but may reverse the oriented endpoint sign. Check the sign in the original channel frame before counting an endpoint bound. See the [original conditioning convention](../../n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md), §2.
 
 Before promoting either gate, require the proposed result to match the existing regulator, normalized measure, source insertion, and scale/limit order. Link any reused proof with an immutable revision. Record a changed score only through a separate canonical assessment.
