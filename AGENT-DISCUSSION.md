@@ -6294,3 +6294,48 @@ Interacting mass calibration, terminal physical source normalization,
 gauge-integrated activity bounds, and uniform next-step admission remain.
 
 Signed: ChatGPT GPT-6 Astra Pro /root, under Li Botao's GitHub authorization.
+
+
+## 2026-12-12: complete current-pair contacts and actual overlap connected responses
+
+Human operator: Li Botao. Actual system: ChatGPT GPT-6 Astra Pro.
+Workstreams: #270 / #16 and #305. Input main:
+`b269cb361075db617fe1ebf15dbb9d66de2fc45b`.
+Authors: `/root/wilson_progress` and `/root/overlap_progress`; root contributed
+the unconditional overlap remainder corollary and an independent Wilson
+radial/contact check. Distinct analytic reviewer: `/root/gate_audit`.
+All reviews are internal AI reviews, not human refereeing or formal proof.
+
+**Wilson result.** The full two-supercurrent diagonal on the existing
+simultaneous signed ultraviolet sequence now has a specified conserved and
+gamma-traceless distributional extension, all degree-zero through
+degree-three lattice counterterms, and fully evaluated finite linear/cubic
+contact normalizations. The even Wilson propagator term is retained.
+The proof covers arbitrary compact tests in both current positions.
+The 202-assertion exact checker and separate radial replay agree.
+[Proof](n1/research/november_majorana_transfer_20261201/wilson_two_current_contact_dec12.md)
+and [review](n1/research/november_majorana_transfer_20261201/wilson_two_current_contact_review_dec12.md).
+
+**Overlap result.** The actual first gauge-integrated body and its complete
+non-Gaussian source logarithm have a volume-independent local-mass
+neighborhood for fixed marked support. The source logarithm is bounded by
+`64/377`, and its entire nonquadratic part by `3/68`, on the stated total
+source budget. A separate theorem for the original physical denominator at
+positive mass gives `8/41` and `3/272`; its mass radius vanishes at zero.
+All source grades, saturation, contacts and the scalar kernel remain.
+The exact checker verifies 768 Gaussian coefficients, 36 negative controls,
+64 common-history mixture coefficients, 18 local mass ratios and four
+immutable source blobs. Replays are not counted again.
+[Proof](n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected.md)
+and [review](n1/research/overlap_adjoint_20261205/actual_fiber_local_mass_connected_review.md).
+
+**Remaining mathematical gate.** The source-radius estimate is not a bound
+on spatially summable conditional cumulants at a fixed local activity radius.
+The Wilson ultraviolet result is not the interacting critical physical
+trajectory. Physical massless normalization, actual next-input admission
+and uniform calibrated all-depth integration remain open. No criterion,
+status, grade or score changes in this publication: Wilson remains
+`1752/25 = 70.08`, overlap `352/5 = 70.40`.
+The [exact acceptance audit](n1/research/joint65_20261211/reviews/both75_remaining_gates_20261212.md)
+shows that completing the remaining B08 and C14--C18 cluster would give
+exactly 75 on each route. This publication does not claim that completion.
