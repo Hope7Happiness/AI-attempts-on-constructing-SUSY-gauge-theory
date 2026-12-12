@@ -14,8 +14,13 @@ def check(condition):
 
 x, y, z = Matrix([[0, 1], [1, 0]]), Matrix([[0, -I], [I, 0]]), Matrix.diag(1, -1)
 pauli = (x, y, z)
-gamma = [kron(x, s) for s in pauli] + [kron(y, eye(2))]
+# YM/CF/Lattice/Cliff.lean at 986dd35e, gammaOp, grading and spinJ.
+gamma = [kron(y, s) for s in pauli] + [kron(x, eye(2))]
 chir = kron(z, eye(2))
+spinJ = kron(eye(2), I*y)
+check(gamma[0]*gamma[1]*gamma[2]*gamma[3] == chir)
+for g in gamma:
+    check(g * spinJ == spinJ * g.conjugate())
 for j, k in product(range(4), repeat=2):
     check(gamma[j]*gamma[k]+gamma[k]*gamma[j] == 2*int(j == k)*eye(4))
     check(gamma[j]*chir+chir*gamma[j] == zeros(4))
