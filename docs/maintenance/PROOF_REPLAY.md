@@ -77,7 +77,7 @@ The six relative links below were inherited when the source notes were mirrored 
 
 ## Second-lift and overlap volume-inverse smoke checks
 
-The existing second-lift checker and its independent review checker run from a shallow checkout of this branch:
+The existing second-lift checker and its independent review checker run from the root of a shallow checkout of this branch:
 
 ```sh
 node n1/research/joint65_20261211/check_second_inherited_lift.js
