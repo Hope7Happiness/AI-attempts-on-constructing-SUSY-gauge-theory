@@ -51,3 +51,8 @@ A low-spin transfer polarization isolates a positive local contribution for pure
 ## Complete separated-cluster gauge representative at fixed positive bare mass (native research, Dec 3)
 
 [Proof](separated_cluster_collapse.md) strengthens the fixed reflected slab limitation to arbitrary fixed finite separated complete source groups: internal gauge-only Wick representatives preserve all tied contacts, odd groups vanish and connected coefficients agree exponentially at subexponential normalization prices. The matched normalized mixed Wick discrepancy then reduces to the gauge-only relative Wick defect, itself unproved. No tuned mass or interacting continuum claim. [Independent review](cluster_review.md), six Lean4.36 finite helpers and 1,918 exact checks. D05 stays open at 0/2.
+
+
+### Finite representation input to the semi-chiral subtraction
+
+[Exact finite-group scope](semichiral_character_scope.md) replaces reliance on an unqualified thermal statement from #283 when using [the comparator](semichiral.md). The (H_4^+) scheme and (G_{48}^+) AP selection rules are separate; no thermal rate or H-OPE-T is assumed. The [independent exact checker](verify_semichiral_characters.py) enumerates 192 and 48 transformations.
