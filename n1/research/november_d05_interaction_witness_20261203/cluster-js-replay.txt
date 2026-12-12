@@ -1,0 +1,1 @@
+PASS Wick=847 cumulant=234 skew=357 ratio=480 total=1918

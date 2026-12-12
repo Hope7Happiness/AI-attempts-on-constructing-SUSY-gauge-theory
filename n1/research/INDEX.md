@@ -36,6 +36,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 256 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
+| [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 65 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
+| [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 139 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
