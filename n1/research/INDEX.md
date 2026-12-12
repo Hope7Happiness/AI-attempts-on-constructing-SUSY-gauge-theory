@@ -14,6 +14,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |
 | [`n1/research/cliff40_20261126/05`](cliff40_20261126/05) | 7 | Cliff40 05: Covariant interacting Dirac reference and irrelevant bilinear contraction | #177 |
 | [`n1/research/cliff40_20261126/06`](cliff40_20261126/06) | 5 | Cliff40-06: determinant curvature comparison and an exact missing-jet obstruction | #158 |
+| [`n1/research/cliff40_20261126/07`](cliff40_20261126/07) | 15 | Cliff40 07: Body `Rep` Regular Activities from the Full Fermionic Logarithm |  |
 | [`n1/research/cliff40_20261126/08`](cliff40_20261126/08) | 6 | Cliff40 08: interacting local response and forced invoices | #156 |
 | [`n1/research/cliff40_20261126/10`](cliff40_20261126/10) | 14 | Marked connected responses of the actual conditional law | #156, #160, #164 |
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
@@ -21,7 +22,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 24 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
 | [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 23 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
 | [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 44 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
+| [`n1/research/cliff40_20261126/17`](cliff40_20261126/17) | 6 | Cliff40 17: All-depth calendar induction and summability in physical units |  |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
+| [`n1/research/cliff40_20261126/19`](cliff40_20261126/19) | 6 | Cliff40 19: Complete Normalized Physical-Source Integrability (`C14` / `C18` Conditional Bridge) |  |
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
@@ -35,7 +38,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_20261211`](joint60_20261211) | 48 | Complete first-block coupling calibration: overlap and Wilson suppliers |  |
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
-| [`n1/research/joint65_20261211`](joint65_20261211) | 256 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/joint65_20261211`](joint65_20261211) | 259 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 65 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
