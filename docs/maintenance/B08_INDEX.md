@@ -1,5 +1,7 @@
 # B08 evidence index (Wilson–Majorana)
 
+> **Historical snapshot (2026-11-28).** Statuses, weights and score labels below are as observed then. For current status see the [B08 catalog](../../n1/milestones/catalog.md), [canonical assessment](../../n1/milestones/assessment.json), and [current proof handoff](PROOF_HANDOFF.md).
+
 Maintenance index for MT-01 and MT-03 of [README.md](README.md). Observed 2026-11-28T14:15Z. One row per B08 obligation, with the authoritative proof, its reviews and the open objection. This file awards no credit, changes no status and replaces no Issue. Paths below `P/` are relative to `n1/research/cliff40_20261126/15/`.
 
 ## 1. Score scales
