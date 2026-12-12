@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "reconstruction_author": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+  "original_proposal_author_label": "ChatGPT GPT-6.2",
+  "original_executable_available": false,
+  "diagnostic_assertions_passed": 2003,
+  "matrix_assertions_passed": 2000,
+  "reconstruction_constant_checks": 3,
+  "provenance_assertions_passed": 6,
+  "total_named_assertions_passed": 2009,
+  "assertion_groups": {
+    "complex_trace_domination": 1000,
+    "immutable_input_identity": 5,
+    "inner_state_constants": 1,
+    "outer_center_constant": 1,
+    "real_trace_nonnegative": 1000,
+    "source_comment_identity": 1,
+    "zero_free_series_constant": 1
+  },
+  "fixtures": {
+    "seeds": 200,
+    "coefficient_matrices_per_seed": 7,
+    "coefficient_matrices": 1400,
+    "matrix_size": [
+      2,
+      2
+    ],
+    "powers": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "noncommuting_fixture_count": 200,
+    "phase": "exp(i*pi*j/2), represented by exact Gaussian integers",
+    "all_matrix_entries_retained": true
+  },
+  "proof": {
+    "path": "wilson_centered_mass_disk_20261212.md",
+    "git_blob": "4b4053f32db8fa50b692eb76d80e076ee1838327",
+    "sha256": "fe6535b99eb46b82144cdbdc9762d7162145b3e48286fbc63f5bc606ec9a2334",
+    "bytes": 14547
+  },
+  "checker": {
+    "path": "check_wilson_centered_mass_disk_20261212.py",
+    "git_blob": "66a85e81c98ae4d6b73684ac664145daab1fb4d9",
+    "sha256": "4f80ff1c0260f394eff33e7f14b837ea68403a67e75494d445deea2787f02e74",
+    "bytes": 6896
+  },
+  "source_manifest": {
+    "path": "wilson_centered_mass_disk_20261212_sources.json",
+    "git_blob": "7600d568320f7aa50f0609b096135f7d19d6c13e",
+    "sha256": "08395110196dcefc8c5cbbeddf9c456a7348044811be582c5ed15ad7a872c5a5",
+    "bytes": 10677
+  },
+  "source_comment_sha256": "859ce1592d84ae7849b97ffbd7ac316e5fc865a7ec56562e86155923d3542091",
+  "inputs_verified_locally": true,
+  "verified_inputs": [
+    {
+      "path": "n1/research/joint65_20261211/thermal_mass_response_dec12.md",
+      "git_blob": "8ce6b397e8c87036f9fdb1c252c96a0a04980f4c",
+      "sha256": "916a2124067dbdc06d21c874d81f68685ea02b164a185b12369d461cf6e99157",
+      "bytes": 15633
+    },
+    {
+      "path": "n1/research/joint65_20261211/wilson_even_response_20261212.md",
+      "git_blob": "96e3f7ff648fa64aa359c17fa783981ee4423575",
+      "sha256": "537d0e859ca1db817c10252d79c7a2842874abea6d7199301259038f3dd4bc35",
+      "bytes": 16477
+    },
+    {
+      "path": "n1/research/team_20261124/b08/mass_convexity.md",
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "sha256": "932f6b260e537c0359d56b60ff09ff5a5cc9e1a9388b3316bc437d79a0a2da2a",
+      "bytes": 6913
+    },
+    {
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/strict_subpole_mass_derivatives/complex_mass_derivatives.md",
+      "git_blob": "07d7ec797306bae307854795da42a09ec565ec41",
+      "sha256": "6f7d853861abfe9ec69bfd1f850a108bdf4b08ffb0aede4e8abf3144470bd71a",
+      "bytes": 18075
+    },
+    {
+      "path": "n1/research/wilson_compact_ward_root/signed_numerator_tail_20261212.md",
+      "git_blob": "d44acf0a4cbee7b62893b75d5370047c06ca53a8",
+      "sha256": "5f9b4e79b0930f73914374dca16af9fadce38523d778564de21a49bb168c9b84",
+      "bytes": 13684
+    }
+  ],
+  "scope": "Exact reconstruction of specified matrix diagnostics plus documented rational constants and separately counted provenance checks. The full operator and real-input proofs supply the theorem.",
+  "excluded_claims": [
+    "No verbatim replay of the unavailable original script.",
+    "No physical Haar/Berezin integral evaluation or Lean compilation.",
+    "No scalar trace-polynomial coefficient positivity assumption.",
+    "No critical susceptibility, physical Ward root or full-scale closure.",
+    "No new score or grade."
+  ]
+}

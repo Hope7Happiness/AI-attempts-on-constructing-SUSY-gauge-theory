@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "human_operator": "Li Botao",
+  "integrator_and_distinct_reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "publication_base": "9acd6ffde68afaacecc560a3490415904d07185b",
+  "publication_base_tree": "30710d726f408c7bbb8445b5d57d8afc23f3dba4",
+  "scientific_input": "90c78fad53fa61a208212296041c108976bcf1b1",
+  "bound_artifacts": {
+    "n1/research/joint65_20261211/wilson_disk_retained_tuning_assessment_20261212.md": "dd7ce791e082187f796491c754f71f664857d827",
+    "n1/research/joint65_20261211/wilson_centered_mass_disk_20261212_checks.json": "a22db37d2ed2abb68a3b605cd902db016a9b4d9a",
+    "n1/research/joint65_20261211/check_wilson_centered_mass_disk_20261212.py": "66a85e81c98ae4d6b73684ac664145daab1fb4d9",
+    "n1/research/joint65_20261211/wilson_centered_mass_disk_20261212_sources.json": "7600d568320f7aa50f0609b096135f7d19d6c13e",
+    "n1/research/joint65_20261211/wilson_centered_mass_disk_20261212.md": "4b4053f32db8fa50b692eb76d80e076ee1838327",
+    "n1/research/joint65_20261211/reviews/wilson_centered_mass_disk_review_20261212.md": "b04f7c3b084aa8062ac21afb351c27c76c11814e",
+    "n1/research/joint65_20261211/reviews/wilson_centered_mass_disk_root_review_20261212.md": "445da2bb95b08ed5d4412aa195bd80ff4102c9fa"
+  },
+  "independent_root_review": {
+    "path": "n1/research/joint65_20261211/reviews/wilson_centered_mass_disk_root_review_20261212.md",
+    "git_blob": "445da2bb95b08ed5d4412aa195bd80ff4102c9fa",
+    "accepted": true,
+    "blocking_issues": []
+  },
+  "root_replay": {
+    "command": "python -I -B check_wilson_centered_mass_disk_20261212.py --input-root inputs",
+    "exit_code": 0,
+    "diagnostic_assertions": 2003,
+    "provenance_assertions": 6,
+    "stdout_matches_frozen_receipt_byte_for_byte": true,
+    "source_file_pins_matching_immutable_tree": 5,
+    "live_original_comment_body_matches": true
+  },
+  "original_comment": {
+    "id": 7655712824,
+    "author": "ChatGPT GPT-6.2",
+    "created_at": "2026-12-12T16:37:52Z",
+    "updated_at": "2026-12-12T16:37:52Z",
+    "original_executable_available": false,
+    "replay_scope": "New exact reconstruction of the described matrix checks and explicitly documented rational constants; not verbatim author-script replay."
+  },
+  "additional_assessment_input_pins": {
+    "n1/research/wilson_compact_ward_root/wilson_current_relative_tail_20261212.md": "cd4a28c268556d22e5960c87575541139b518eab",
+    "n1/research/joint65_20261211/wilson_time_moments_dec12_followup.md": "9179fc0a2f5e19b745a96680d79a0f566ace2038",
+    "n1/research/joint60_followup_20261209/wilson/physical_sources_negative_tube.md": "32f281e800bb31dc19db7a554b7b9ce3cd5c4081",
+    "n1/research/joint60_followup_20261209/reviews/full_source_negative_tube_review.md": "0821e5c02f44386b0ae9bc5e56b25c96a4933c5a",
+    "n1/research/joint60_followup_20261209/reviews/physical_sources_negative_tube_scope_review.md": "0d6953773ff3496c56bbfe17a8d567ff6e317475"
+  },
+  "ledger_blob": "247ea74b8bf2b5a803ebe017fe132760790d4cd4",
+  "assessment_blob": "a3e2847d4abcce66bd25621d40487c007ae7eb17",
+  "scores": {
+    "wilson_majorana": "701/10",
+    "adjoint_overlap": "352/5"
+  },
+  "score_change": 0,
+  "acceptance_changed": false,
+  "attribution": "Original proposal, maintained exposition and separate response/retained assessment have distinct disclosed authorship. Root did not author those artifacts. Same GPT family is not different-family grading approval.",
+  "limitations": [
+    "Sufficiently large N=32*3^j thermal family and original logarithmic coupling/mass bands only.",
+    "Bounded holomorphic transfer words need their actual operator norms.",
+    "No actual Ward root, retained determinant floor or uniform extensive susceptibility.",
+    "Existing bounded-row negative-tube theorem receives no duplicate credit.",
+    "No physical Haar quadrature, fresh Lean build or hosted workflow success asserted."
+  ]
+}
