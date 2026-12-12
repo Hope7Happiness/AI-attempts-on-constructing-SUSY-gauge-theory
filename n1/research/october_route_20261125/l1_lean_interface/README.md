@@ -127,3 +127,8 @@ The donor/source audit by the separate OpenAI Codex `donor` agent checked the or
 
 ## Dated acceptance handoff (2026-12-02)
 The original author-run narrative above is historical. The immutable scientific head is now `0fa46f63364b291abf68f50a4f096535064f5f64`, and the eight exact source modules have since passed an independent pinned Lean 4.32.0 build and kernel replay. The cross-family [ACCEPT review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/277#issuecomment-7327746296) is also complete. See [L1 acceptance handoff](L1_ACCEPTANCE_HANDOFF.md) for the original Issue #123 checklist, final evidence, and the actual physical obligations still open. These are conditional interfaces, not a C16 milestone closure or actual Ward root. The previous provisional status is superseded by this dated record.
+
+
+## Fixed-volume first-shell stiffness supplement
+
+[The first-shell proof](actual_first_shell_stiffness_hessian.md) and [scope](first_shell_stiffness_scope.md) give the positively pinned Wilson body's periodic profile Hessian at adjustable large coupling parameter and fixed volume. The separately attributed [source review](independent_first_shell_stiffness_astra_measure_review.md), exact Lean scalar receipt and 1,312-fixture Python verifier accompany it. The threshold and error are not volume-uniform, so this does not give the physical running C16 calibration or change the scores.
