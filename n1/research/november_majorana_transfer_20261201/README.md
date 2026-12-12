@@ -442,3 +442,30 @@ physical mass scaling and the missing geometric/insertion step in open
 PR #276. It does not accept that pull request's physical hypotheses.
 These results do not locate the interacting Ward mass or give a uniform
 physical-scale source hierarchy. No score or milestone status changes.
+
+
+## Complete two-supercurrent collision, 12 December 2026
+
+The [full pair-diagonal calculation](wilson_two_current_contact_dec12.md)
+constructs the conserved, gamma-traceless distributional extension of the
+complete Wilson two-current ultraviolet coefficient on the original signed
+simultaneous sequence. It retains every lattice contact moment through
+degree three, including the even Wilson scalar part, and evaluates all
+finite linear and cubic contact coefficients. The full original-measure
+comparison error is bounded by `C (R^11 T^(-1/128) + R^(-2))` on the stated
+common scale. The logarithmic scale change is an explicit local contact.
+
+The [distinct internal AI review](wilson_two_current_contact_review_dec12.md)
+accepts this bounded theorem. The [checker](check_wilson_two_current_contact_dec12.py)
+passes 202 exact assertions; its [receipt](wilson_two_current_contact_checks_dec12.json)
+and [seven-source manifest](wilson_two_current_contact_sources_dec12.json)
+record the actual finite verification and immutable inputs. Root separately
+replayed the check and computed the finite contact integrals by radial
+Laplacians. Those replays are not additional primary assertions.
+
+This is a complete pair-collision result on the stated ultraviolet window.
+The interacting critical trajectory and compatible nested collisions with
+arbitrary other composite insertions remain open. It earns no new atomic
+credit. The [current gate audit](../joint65_20261211/reviews/both75_remaining_gates_20261212.md)
+identifies the unchanged B08 and C14--C18 obligations that would bring both
+routes to exactly 75.

@@ -607,3 +607,35 @@ all-reference-level result in PR #444. Control of the physical terminal
 normalization, the actual gauge-integrated interactions, and next-input
 admission at arbitrary depth remains open. No C14/C15 completion or
 score change is claimed.
+
+
+## Actual gauge-integrated connected responses, 12 December 2026
+
+The [complete connected-source calculation](actual_fiber_local_mass_connected.md)
+integrates the original first gauge fiber before taking its logarithm.
+For a fixed nonempty marked site set, it proves a complex local-mass radius
+`1/(2^20 |S|)`, body ratio bound `1/127`, connected source norm `64/377`,
+and all local mass derivatives under the displayed total source budget.
+The entire induced nonquadratic part has norm at most `3/68`. Every fine
+source, retained field, mixed mean, contact coefficient and scalar kernel
+factor is preserved.
+
+The same argument applied directly to the original physical denominator
+at positive mass gives radius `m/(2^10 |S|)`, connected norm `8/41`, and
+full nonquadratic bound `3/272`. Its radius degenerates as mass tends to zero.
+The finite first-fiber normalization is not substituted for that endpoint.
+
+The [distinct internal AI review](actual_fiber_local_mass_connected_review.md)
+accepts these bounded statements and explicitly reviews the root-contributed
+unconditional source-radius remainder. The [exact checker](check_actual_fiber_local_mass_connected.py)
+verifies four source blobs, 768 Gaussian coefficients, 36 negative controls,
+64 complete common-history mixture coefficients and 18 local mass ratios.
+See the [receipt](actual_fiber_local_mass_connected_checks.json) and
+[input manifest](actual_fiber_local_mass_connected_inputs.json).
+
+The norm is a complete exterior coefficient norm at a fixed total source
+budget. It supplies no spatially summable conditional cumulants at a fixed
+radius per site, no uniform physical massless normalization, and no complete
+next-input or arbitrary-depth theorem. B08.5 and C14--C18 remain partial;
+the [unchanged target gates](../joint65_20261211/reviews/both75_remaining_gates_20261212.md)
+are recorded separately.
