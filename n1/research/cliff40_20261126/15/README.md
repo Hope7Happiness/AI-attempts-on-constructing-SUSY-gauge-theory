@@ -1,2 +1,5 @@
-undefined
+# Supersymmetry estimates for the complete physical blocking step
+
 - [Finite ordered center quotient](b08_adjoint_force_20261129/haar/finite_ordered_center_quotient.md), scoped from #227: both Haar density derivatives and ordered conditional-force terms are retained. The physical B08 rate remains outside this packet.
+
+- [#239 source-active negative-cap kernel](b08_tuning_continuation_20261201/source/complete_source_active_negative_kernel.md): the unblocked Wilson magnetic source sees four exact zero modes on odd admitted cutoffs. Full nullity four and the Haar essential-supremum obstruction are established at N=39. The checker/receipt reproduce from the [frozen donor checkout](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ec52621d5f3b68c565bc20562091d8332c18b6bb/n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201) and its recorded source inputs, not current main. The manuscript here differs only in two pinned archive URLs. No integrated signed Ward result is implied.
