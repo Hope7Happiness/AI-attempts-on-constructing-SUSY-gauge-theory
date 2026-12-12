@@ -1,0 +1,78 @@
+{
+  "title": "Read-only replay of all required baseline coordination CI commands",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "input_commit": "30547abd7e244914dc7db866fa854e93794b83bb",
+  "workflow": ".github/workflows/coordination.yml",
+  "workflow_git_blob": "ebb493ad20e52fac6bd7cb3ec1c5a7054a85b78f",
+  "baseline_ledger_git_blob": "ef80d269bb6a09a6fafcb4898940b4f1e5d1bab5",
+  "baseline_assessment_git_blob": "7033c05a9ddebca74889851267b1afc4b2bd7837",
+  "commands": [
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "script_git_blob": "a6e927d26aa1977eba5498ac0c668894bcac4103",
+      "result": "passed"
+    },
+    {
+      "command": "python3 -I -B coordination/test_manage.py",
+      "exit_code": 0,
+      "script_git_blob": "e1f00ef68ddb23d697fe70dbcf64dc3f5ac7069f",
+      "result": "passed",
+      "tests_run": 18
+    },
+    {
+      "command": "python3 -I -B n1/milestones/manage.py check",
+      "exit_code": 0,
+      "script_git_blob": "9cd99acc9c0a1f0ad904a172268fa0b4683fdfb6",
+      "result": "passed"
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_current_supplier_scoring.py",
+      "exit_code": 0,
+      "script_git_blob": "cfe88a167f631e8d40395d8217f0ac6e61ea1c86",
+      "result": "passed",
+      "tests_run": 14
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_overlap_route_scoring.py",
+      "exit_code": 0,
+      "script_git_blob": "ae8f0ddcf9794356e52b4909edd6dde070724436",
+      "result": "passed",
+      "tests_run": 32
+    },
+    {
+      "command": "python3 -I -B n1/milestones/test_graded_scoring.py",
+      "exit_code": 0,
+      "script_git_blob": "296ba23efa344a00d90c197da3f99b12995a661e",
+      "result": "passed",
+      "tests_run": 14
+    },
+    {
+      "command": "python3 -I -B coordination/test_fractional_assessment.py",
+      "exit_code": 0,
+      "script_git_blob": "a8f12e4bd66f14a4c275ff5e59797eaf6d114688",
+      "result": "passed",
+      "tests_run": 8
+    },
+    {
+      "command": "python3 -I -B coordination/test_priority_fractional_integration.py",
+      "exit_code": 0,
+      "script_git_blob": "1343936e6a999c4eda22d8857481c6441ddb4bb8",
+      "result": "passed",
+      "tests_run": 4
+    }
+  ],
+  "total_unit_tests": 90,
+  "checks_passed": 2,
+  "ledger_and_assessment_unchanged": true,
+  "fixture_reconstruction": {
+    "source": "Exact GitHub files from the input commit; every restored blob was verified before writing. Repeated historical contents were deduplicated by Git blob.",
+    "map_1_4_manifest_entries": 210,
+    "historical_requested_paths_including_mirrors_and_later_products": 463,
+    "historical_unique_blobs": 97,
+    "historical_unique_blobs_downloaded": 82
+  },
+  "scope": "Baseline accounting, fixture preservation, provenance, mutation rejection and rendering only. No new research assertion, proposed score change, physical integral or analytic theorem is certified by these tests."
+}

@@ -248,6 +248,48 @@ def validate_graded_assessment(assessment, route_ids):
         fields(revision.get("owner_directive"), ("date", "text"), "scoring_revision.owner_directive")
         string(revision["owner_directive"]["text"], "scoring_revision.owner_directive.text")
     total = assessment["total_points"]
+    # A later scientific reassessment does not change the historical migration totals.
+    changes = {kind: {route: Fraction(0) for route in route_ids} for kind in ("", "main_only_")}
+    seen = set()
+    # Only a recorded completion can contribute grade one here. Whole-weight
+    # history is checked independently by post_revision_deltas.
+    history = assessment.get("assessment_updates", [])
+    require(isinstance(history, list), "assessment_updates: expected a list")
+    finished = set()
+    for row in history:
+        fields(row, ("commit", "completed_route_atoms"), "graded completion record")
+        sha(row["commit"], "graded completion record.commit")
+        strings(row["completed_route_atoms"], "graded completion record.completed_route_atoms")
+        finished.update((key, row["commit"]) for key in row["completed_route_atoms"])
+    for item in assessment.get("graded_status_reassessments", []):
+        fields(item, ("route", "atom", "weight", "previous_status", "status", "previous_grade", "grade",
+                      "previous_main_only", "main_only", "scope_review"), "graded_status_reassessments")
+        route, atom = item["route"], item["atom"]
+        require(route in route_ids and isinstance(atom, str) and re.fullmatch(r"[A-F][0-9]{2}(?:\.[1-9][0-9]*)*", atom)
+                and (route, atom) not in seen, "duplicate or invalid reassessed route atom")
+        seen.add((route, atom))
+        incomplete = {"open", "partial", "blocked"}
+        require(item["previous_status"] in incomplete and item["previous_status"] != item["status"]
+                and item["status"] in incomplete | {"complete"},
+                "invalid change from a graded migration status")
+        require(isinstance(item["scope_review"], str) and re.fullmatch(r"[0-9a-f]{40}:.+", item["scope_review"]),
+                "a reassessment needs an immutable scope review")
+        if item["status"] == "complete":
+            require((route + ":" + atom, item["scope_review"].split(":", 1)[0]) in finished,
+                    "completion review must match the proof update for this route atom")
+        weight = item["weight"]
+        score(weight, "reassessed atom weight", total)
+        require(weight > 0, "reassessed atom weight must be positive")
+        for prefix, sign in (("previous_", -1), ("", 1)):
+            grade = item[prefix + "grade"]
+            allowed = {Fraction(1, 4), Fraction(1, 2), Fraction(3, 4)} if item[prefix + "status"] == "partial" else {0, Fraction(1, 4)}
+            if item[prefix + "status"] == "complete":
+                allowed = {1}
+            require(type(grade) in (int, Fraction) and grade in allowed, "invalid reassessed grade")
+            require(type(item[prefix + "main_only"]) is bool, "invalid reassessed evidence availability")
+            changes[""][route] += sign * weight * grade
+            if item[prefix + "main_only"]:
+                changes["main_only_"][route] += sign * weight * grade
     for kind, key in (("", "route_scores"), ("main_only_", "main_only_route_scores")):
         values = {}
         for name in ("previous_" + kind + "route_scores_rational", "graded_" + kind + "increment_rational",
@@ -259,7 +301,9 @@ def validate_graded_assessment(assessment, route_ids):
         for route in route_ids:
             require(values["previous_" + kind + "route_scores_rational"][route]
                     + values["graded_" + kind + "increment_rational"][route]
-                    == values["revised_" + kind + "route_scores_rational"][route] == assessment[key][route],
+                    == values["revised_" + kind + "route_scores_rational"][route]
+                    and values["revised_" + kind + "route_scores_rational"][route] + changes[kind][route]
+                    == assessment[key][route],
                     "assessment: previous plus graded increment disagrees with the copied " + key)
     fields(assessment, ("route_credit_breakdown", "grade_counts"), "graded assessment")
     for route in route_ids:
@@ -648,13 +692,24 @@ def render(project, assessment, task_document):
                 "Defaults: complete 1, partial 1/2, open or blocked 0. A different grade (partial 1/4 or 3/4; "
                 "open or blocked 1/4) needs a stated basis and sign-off by a reviewer from a different model family "
                 "than the author. A status change still needs the full acceptance statement and a separate scope review.", "",
-                "Map 1.6.0 route scores: {}. Graded increment: {}. Map 1.7.0 route scores: {}. "
+                "Map 1.6.0 route scores: {}. Graded migration increment: {}. Initial map 1.7.0 route scores: {}. "
                 "Main-only: {} before, {} after.".format(
                     graded_scores("previous_route_scores_rational"), graded_scores("graded_increment_rational"),
                     graded_scores("revised_route_scores_rational"),
                     graded_scores("previous_main_only_route_scores_rational"),
                     graded_scores("revised_main_only_route_scores_rational")), "",
-                "**Completion record kept from map 1.6.0 (complete gates):**", ""]
+            ]
+            if assessment.get("graded_status_reassessments"):
+                lines += ["**Scientific reassessments relative to the frozen graded migration**", "",
+                          "| Route | Gate | Status | Grade | Review |", "|---|---|---|---|---|"]
+                for item in assessment["graded_status_reassessments"]:
+                    commit, review_path = item["scope_review"].split(":", 1)
+                    lines.append("| {} | {} | {} → {} | {} → {} | {} |".format(
+                        item["route"], item["atom"], item["previous_status"], item["status"],
+                        score_text(item["previous_grade"]), score_text(item["grade"]),
+                        file_link(project, review_path, commit, "Scope review")))
+                lines.append("")
+            lines += ["**Completion record kept from map 1.6.0 (complete gates):**", ""]
         lines += [
             "Original map {} route scores: {}. ".format(
                 revision.get("original_map_version", revision["from_map_version"]),

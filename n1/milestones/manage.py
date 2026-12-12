@@ -862,6 +862,41 @@ def validate_graded(ledger):
                     node + ' ' + field + ': state the graded sentence in place of the whole-weight sentence.')
             require(view_nodes.get(node, {}).get(field) == frozen_nodes[node][field],
                     node + ' ' + field + ': only the whole-weight sentence may change.')
+        # The completion audit counts whole completed weights. A post-migration
+        # completion also needs the grade difference from the frozen record.
+        history = ledger['assessment_updates']
+        prior_updates = frozen['assessment_updates']
+        require(history[:len(prior_updates)] == prior_updates,
+                'post-migration history must preserve the entire completion baseline.')
+        later = {key: update['commit'] for update in history[len(prior_updates):]
+                 for key in update['completed_route_atoms']}
+        for milestone in ledger['milestones']:
+            for atom, _ in atomic_entries(milestone):
+                for route, state in atom['routes'].items():
+                    completion = state.get('completion_status_review')
+                    key = route + ':' + atom['id']
+                    initial = frozen_nodes[atom['id']]['routes'][route]['status']
+                    if initial != 'complete' and state['status'] == 'complete':
+                        evidence = {ref['source'] for ref in state['closure_evidence']}
+                        require(key in later and completion in evidence and kinds.get(completion) == 'scope_review'
+                                and sources[completion]['commit'] == later[key]
+                                and any(kinds.get(ref) == 'proof_note' and
+                                        sources[ref]['commit'] == later[key] for ref in evidence)
+                                and bool(state.get('hypothesis_checks')),
+                                key + ': completion needs a new proof and distinct review in the recorded update.')
+                    else:
+                        require(completion is None and key not in later, key + ': unexpected completion review or update.')
+                    changed = state['status'] != initial and state['status'] != 'complete'
+                    review = state.get('partial_status_review')
+                    if not changed:
+                        require(review is None, atom['id'] + ': unexpected partial status review.')
+                        continue
+                    refs = {ref['source'] for ref in state['closure_evidence']}
+                    require(initial != 'complete' and review in refs and kinds.get(review) == 'scope_review'
+                            and any(kinds.get(ref) == 'proof_note' for ref in refs)
+                            and bool(state.get('hypothesis_checks')) and bool(state.get('remaining_condition')),
+                            atom['id'] + ': changing an incomplete status requires its distinct scope review, '
+                            'proof, hypotheses and remaining condition.')
         old = assess(frozen)
         for kind, frozen_key in (('', 'route_scores'), ('main_only_', 'main_only_route_scores')):
             previous = exact('previous_' + kind + 'route_scores_rational')
@@ -960,6 +995,23 @@ def assess_graded(ledger):
     }
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
+    reviewed = [(part, weight, route, state) for milestone in ledger['milestones']
+                for part, weight in atomic_entries(milestone) for route, state in part['routes'].items()
+                if 'partial_status_review' in state or 'completion_status_review' in state]
+    if reviewed:
+        migration = json.loads((HERE / 'history/map_1_6_0/ledger.json').read_bytes(), parse_float=Fraction)
+        original = {part['id']: part for milestone in migration['milestones'] for part, _ in atomic_entries(milestone)}
+        original_sources = {src['id']: src for src in migration['evidence']}
+        changes = []
+        for part, weight, route, state in reviewed:
+            before = original[part['id']]['routes'][route]
+            changes.append({'route': route, 'atom': part['id'], 'weight': weight,
+                            'previous_status': before['status'], 'status': state['status'],
+                            'previous_grade': grade_of(before), 'grade': grade_of(state),
+                            'previous_main_only': on_main(before, original_sources),
+                            'main_only': on_main(state, sources),
+                            'scope_review': state.get('completion_status_review') or state['partial_status_review']})
+        result['graded_status_reassessments'] = changes
     return result
 
 

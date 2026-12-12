@@ -1,34 +1,48 @@
 {
- "b": 1,
- "mu": 0.15,
- "m": 8,
- "maxdepth": 16,
- "NS": 4,
- "certified": true,
- "stats": {
-  "boxes_tested": 203339,
-  "certified_direct": 0,
-  "certified_meanvalue_only": 146762,
-  "certified_by_depth": {
-   "0": 0,
-   "1": 3,
-   "2": 118,
-   "3": 5181,
-   "4": 26066,
-   "5": 62524,
-   "6": 43380,
-   "7": 9490
+  "b": 1,
+  "mu": 0.15,
+  "m": 8,
+  "maxdepth": 16,
+  "NS": 4,
+  "certified": false,
+  "stats": {
+    "boxes_tested": 203339,
+    "certified_direct": 0,
+    "certified_meanvalue_only": 146762,
+    "certified_by_depth": {
+      "0": 0,
+      "1": 3,
+      "2": 118,
+      "3": 5181,
+      "4": 26066,
+      "5": 62524,
+      "6": 43380,
+      "7": 9490
+    },
+    "failed_at_maxdepth": 0
   },
-  "failed_at_maxdepth": 0
- },
- "failed_boxes_first50": [],
- "time_s": 3319.30370593071,
- "implies": {
-  "min_k lambda_min(Re X_K) >": 0.15,
-  "sup_k ||b_hat|| <": 2.581988897471612,
-  "sup_k ||H_b|| <": 2.3804761428476175,
-  "delta_free <": 0.9219544457292889,
-  "min_k sigma_min(X_K) >": 0.38729833462074165
- },
- "rigor": "binary64; outward rounding by nextafter (w26_ivl_w11 R); libm sin/cos widened 2e-15 rel + 1e-15 abs; float sums inflated by 2 n 2^-53; eigh only for congruence matrices (V^H V - I certified)"
+  "failed_boxes_first50": [],
+  "time_s": 3319.30370593071,
+  "original_claimed_certified": true,
+  "certificate_status": "invalidated_historical_receipt",
+  "invalidation": {
+    "reviewed_source_commit": "0ae32e7b874cee486488de96dfae989af05de275",
+    "original_receipt_git_blob": "64d2604d94f6664604694a54f617c0fc03e1bc83",
+    "original_certifier_git_blob": "c2471778594ba4b186cefc31793b552ff4c1b295",
+    "reason": "Mean-value box and center calls selected their Schur-complement alias sets independently; a 72-box diagnostic found 26 accepted differing sets, of which 18 passed only the mean-value branch. The stored old cover contains no alias witness sufficient to repair its proof. This does not refute the claimed lower bound.",
+    "replacement_receipt": "cert_b1_mu3over20.json",
+    "replacement_status": "stopped_incomplete; no complete replacement certificate",
+    "review": "pr381_independent_review.md",
+    "original_receipt_sha256": "1d08c3f9cc8b12f6714987398fe0dc72c497e8fa2a7ccd85452523f6e97fa6c0",
+    "original_certifier_sha256": "63dc7611848195ef9304c0438efef435c2781e5da99953d763ad822dcfeb28b5",
+    "progress_receipt": "repaired_cover_status.json"
+  },
+  "historical_implies_claimed_not_certified": {
+    "min_k lambda_min(Re X_K) >": 0.15,
+    "sup_k ||b_hat|| <": 2.581988897471612,
+    "sup_k ||H_b|| <": 2.3804761428476175,
+    "delta_free <": 0.9219544457292889,
+    "min_k sigma_min(X_K) >": 0.38729833462074165
+  },
+  "historical_rigor_claim": "binary64; outward rounding by nextafter (w26_ivl_w11 R); libm sin/cos widened 2e-15 rel + 1e-15 abs; float sums inflated by 2 n 2^-53; eigh only for congruence matrices (V^H V - I certified)"
 }

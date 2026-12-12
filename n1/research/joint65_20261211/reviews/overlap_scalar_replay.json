@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "arithmetic": "exact integers and fractions only",
+  "assertions": 121257,
+  "groups": {
+    "action_second_jet_constants": 4,
+    "all_21_curvature_products_zero": 1134,
+    "all_clover_leaves_cancel": 324,
+    "all_fine_trial_plaquettes": 972,
+    "all_nine_cell_actual_swap_sequences": 26244,
+    "all_nine_cell_noncommutative_word_identities": 26244,
+    "all_nine_cell_word_interchange_counts": 26244,
+    "all_nine_cell_word_path_lengths": 26244,
+    "coarse_plaquette_angles": 324,
+    "disjoint_coordinate_partition": 4,
+    "exact_completed_square": 27,
+    "exact_constrained_minimum": 27,
+    "exact_two_step_field_counts": 10,
+    "explicit_constants": 4,
+    "global_27_chart_not_certified": 1,
+    "hierarchical_tree_acyclic": 6560,
+    "hierarchical_tree_connected": 1,
+    "hierarchical_tree_internal_edges": 6560,
+    "nine_cell_word_maxima": 1,
+    "nine_face_flux_identity": 54,
+    "original_hard_products": 216,
+    "rational_hessian_determinant_matching": 9,
+    "rational_inherited_inverse_identity": 9,
+    "rational_inherited_spectral_bounds": 18,
+    "rational_schur_inverse": 9,
+    "relative_reference_word_bounds": 4,
+    "retained_nonlocal_entry": 9
+  },
+  "field_counts": {
+    "sites": 6561,
+    "all_links": 26244,
+    "first_orbits": 6480,
+    "first_solved": 324,
+    "second_orbits": 80,
+    "combined_orbits": 6560,
+    "first_free": 19440,
+    "second_free": 240,
+    "combined_free": 19680,
+    "terminal_hard_solves": 4
+  },
+  "C9": 179983619481600000,
+  "J9": 1151280000,
+  "schur_fixtures": [
+    {
+      "dimension": 4,
+      "nonlocal_entry": "-1/24"
+    },
+    {
+      "dimension": 5,
+      "nonlocal_entry": "-1/115"
+    },
+    {
+      "dimension": 6,
+      "nonlocal_entry": "-1/551"
+    },
+    {
+      "dimension": 7,
+      "nonlocal_entry": "-1/2640"
+    },
+    {
+      "dimension": 8,
+      "nonlocal_entry": "-1/12649"
+    },
+    {
+      "dimension": 9,
+      "nonlocal_entry": "-1/60605"
+    },
+    {
+      "dimension": 10,
+      "nonlocal_entry": "-1/290376"
+    },
+    {
+      "dimension": 11,
+      "nonlocal_entry": "-1/1391275"
+    },
+    {
+      "dimension": 12,
+      "nonlocal_entry": "-1/6665999"
+    }
+  ],
+  "scope": "Exact local group-word exponents, all 26244 noncommutative fine-edge word identities by free reduction and their interchange counts, actual two-level forest combinatorics, and complete rational Schur fixtures. No numerical physical gauge integral, Pfaffian replacement, analytic cluster convergence, or score verification.",
+  "proof_sha256": "e1da4738c52b61ad69ee0f2537dc2cf47e6e19af0d92ae3c41a02d98a494b477",
+  "checker_sha256": "8768a522775c779b4b98fd98a1dc0b5fdac4ee77bac70995f69b5a9028246412"
+}

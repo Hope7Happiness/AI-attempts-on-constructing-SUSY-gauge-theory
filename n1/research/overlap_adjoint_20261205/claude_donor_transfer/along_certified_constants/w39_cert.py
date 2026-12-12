@@ -1,8 +1,9 @@
 """W39 (Issue #305, adjoint_overlap, C15 'one-step interface'): certified min_k lambda_min(Re X_K(k)) > mu at V = 1, level b.
 usage: python3 -I w39_cert.py ROUTE_DIR b mu [m] [maxdepth] [out.json] [NS]
   ROUTE_DIR = claude_donor_transfer/ (read only; imports blocked_art_uniform_safe/w26_ivl_w11.py: R, rcos, rsin, dn, up).
-Rigour: binary64, outward rounding by nextafter after every elementary operation (W11/W26 ivl), libm sin/cos widened by
-  2e-15 rel + 1e-15 abs; float sums inflated by 2 n 2^-53; numpy eigh produces congruence matrices V only (V^H V certified).
+Rigour: IEEE 754 binary64 basic arithmetic and sqrt, rounded out by nextafter; rational Machin pi and Taylor sine/cosine enclosures.
+  Float sums inflated by 2 n 2^-53; numpy eigh produces congruence matrices V only (V^H V certified).
+  The alias selection is frozen between each interval derivative and its center matrix; exact requested mu is rounded upward.
 Per box of a cover of F = {0 <= k1 <= k2 <= k3 <= k4 <= pi} (note (C.4)): alpha_l - mu > 0 (l not in S) and In K'(k) = (4 NS + 4, 4, 0)
   for all k in the box, by (i) direct interval enclosure of K' or (ii) mean-value form
   K'(k) in K'(k_c) + sum_mu delta_mu dK'/dk_mu(box)  (forward-mode derivatives in interval arithmetic) + Weyl.
@@ -14,9 +15,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROUTE = os.path.abspath(sys.argv[1])
 sys.path.insert(0, os.path.join(ROUTE, "blocked_art_uniform_safe"))
 import w26_ivl_w11 as I                                           # noqa: E402
-R, rcos, rsin, dn, up = I.R, I.rcos, I.rsin, I.dn, I.up
+R, dn, up = I.R, I.dn, I.up
+sys.path.insert(0, HERE)
+from rigorous_trig import install
+rsin, rcos, PI, rational_interval, rsincos = install(R, dn, up)
 INF = np.inf
-TWOPI = R(dn(2 * np.pi), up(2 * np.pi))
+TWOPI = 2. * PI
 THIRD = R(dn(1 / 3.), up(1 / 3.))
 LS = np.array(list(itertools.product(range(3), repeat=4)))      # alias l; index 0 = (0,0,0,0)
 U53 = 2.0 ** -53
@@ -113,13 +117,13 @@ def ameet(a, b):
 
 
 def acos(a):
-    s = rsin(a.v)
-    return A(rcos(a.v), [-(s * x) for x in a.d])
+    s, c = rsincos(a.v)
+    return A(c, [-(s * x) for x in a.d])
 
 
 def asin(a):
-    c = rcos(a.v)
-    return A(rsin(a.v), [c * x for x in a.d])
+    s, c = rsincos(a.v)
+    return A(s, [c * x for x in a.d])
 
 
 def adiv_pos(a, d):
@@ -155,16 +159,20 @@ def adot(a, b):
 
 
 # ---------------- symbols ----------------
-def gw(t):
+def gw(t, return_alpha_beta=False):
     """g = sin t/(om+ka), w = sin t/(om-ka); ka = 3 - sum cos t, om = sqrt(ka^2 + S), S = sum sin^2 t;
     om+ka and S/(om-ka) (om^2-ka^2 = S) intersected, same for om-ka."""
-    c = [acos(x) for x in t]; s = [asin(x) for x in t]
+    pairs = [rsincos(x.v) for x in t]
+    c = [A(cv, [-(sv * y) for y in x.d]) for x, (sv, cv) in zip(t, pairs)]
+    s = [A(sv, [cv * y for y in x.d]) for x, (sv, cv) in zip(t, pairs)]
     ka = 3. - (c[0] + c[1] + c[2] + c[3])
     S = s[0].sqr() + s[1].sqr() + s[2].sqr() + s[3].sqr()
     om = (ka.sqr() + S).sqrt()
     opk = om + ka; omk = om - ka
     opk2 = ameet(opk, adiv_pos(S, omk)); omk2 = ameet(omk, adiv_pos(S, opk))
     g = [asan(adiv_pos(x, opk2)) for x in s]; w = [asan(adiv_pos(x, omk2)) for x in s]
+    if return_alpha_beta:
+        return g, w, adiv_pos(opk, 2.*om), [adiv_pos(x, 2.*om) for x in s]
     return g, w
 
 
@@ -181,12 +189,14 @@ def asinc(x):
     ser = R(np.where(okS, (f(Xu) - Xu * Xu * Xu * R5040).l, -INF), np.where(okS, f(Xl).u, INF))
     okd = v.l > 0
     vi = rwhere(okd, v, 1.).inv()
-    cf = R(np.where(okd, (rsin(v) * vi).l, -INF), np.where(okd, (rsin(v) * vi).u, INF))
+    sv, cv = rsincos(v)
+    svi = sv * vi
+    cf = R(np.where(okd, svi.l, -INF), np.where(okd, svi.u, INF))
     val = meet(ser, cf)
     v3 = v * X; v5 = v3 * X; v7 = v5 * X
     dser = (-(v * R3) + v3 * R30) - v5 * R840 + v7 * R45360
     dser = R(np.where(okS, dser.l, -INF), np.where(okS, dser.u, INF))
-    dcf = (v * rcos(v) - rsin(v)) * vi.sqr()
+    dcf = (v * cv - sv) * vi.sqr()
     dcf = R(np.where(okd, dcf.l, -INF), np.where(okd, dcf.u, INF))
     der = meet(dser, dcf)
     return A(val, [san(der * y) for y in x.d])
@@ -302,13 +312,22 @@ def assemble(blocks, B):
     return CM(R(rl, ru), R(il, iu))
 
 
-def kprime(lev, mu, K):
-    """K: 4 A-arrays of shape (B,) (coarse k). returns (K' value CM, [dK'/dk_mu CM], ok) ; note (C.3)."""
+def kprime(lev, mu, K, aliases=None, return_aliases=False):
+    """K: 4 A-arrays of shape (B,). Keep optional aliases fixed over a box.
+    Return the original triple, or append its aliases when return_aliases=True.
+    """
     B = K[0].v.l.shape[0]
     rep = lambda x: R(np.repeat(x.l[:, None], 81, 1), np.repeat(x.u[:, None], 81, 1))
     P = [(A(rep(K[m].v), [rep(x) for x in K[m].d]) + TWOPI * LS[:, m].astype(float)[None]) * THIRD for m in range(4)]
-    Aa, ws, g0, r = lev.symbol(P)
-    al, be, v = alpha_beta(Aa, ws, g0, r)
+    if lev.b == 1:
+        g0, ws, al, be = gw(P, return_alpha_beta=True)
+        Aa = const(R(np.ones_like(P[0].v.l)))
+        z = const(R(np.zeros_like(P[0].v.l)))
+        r = [z, z, z, z]
+        v = g0
+    else:
+        Aa, ws, g0, r = lev.symbol(P)
+        al, be, v = alpha_beta(Aa, ws, g0, r)
     amp = None
     for m in range(4):
         f = (1. + 2. * acos(P[m])) * THIRD
@@ -321,11 +340,22 @@ def kprime(lev, mu, K):
     Ac = (s0 * asub(Aa, s0_)) * tt
     rcf = [(s0 * asub(r[m], s0_) + rc[m]) * tt for m in range(4)]
     alc, bec, _ = alpha_beta(Ac, [asub(x, s0_) for x in ws], [asub(x, s0_) for x in g0], rcf)
-    # explicit set S (NS blocks): l = 0 and the NS-1 aliases l != 0 of smallest alpha_l (box centre); (C.4) with S
+    # Select S once from the interval midpoint enclosure; freeze it for the center evaluation.
     NS = lev.NS
     cen = 0.5 * (al.v.l + al.v.u); cen[:, 0] = -INF
     cen = np.where(np.isnan(cen), INF, cen)
-    Sidx = np.argsort(cen, 1, kind="stable")[:, :NS]
+    if aliases is None:
+        Sidx = np.argsort(cen, 1, kind="stable")[:, :NS]
+    else:
+        Sidx = np.asarray(aliases, dtype=np.int64)
+        if Sidx.shape != (B, NS):
+            raise ValueError("alias selection has the wrong shape")
+        if not ((Sidx >= 0) & (Sidx < 81)).all():
+            raise ValueError("alias index outside 0,...,80")
+        if not (Sidx == 0).any(1).all():
+            raise ValueError("the regular alias 0 must be retained")
+        if NS > 1 and (np.diff(np.sort(Sidx, axis=1), axis=1) == 0).any():
+            raise ValueError("retained aliases must be distinct")
     inS = np.zeros(cen.shape, bool); inS[np.arange(B)[:, None], Sidx] = True
     dr = al - mu
     okm = (dr.v.l > 0) | inS
@@ -371,7 +401,7 @@ def kprime(lev, mu, K):
         return assemble(blk, B)
     Kv = K12(lambda a_: a_.v)
     Kd = [K12(lambda a_, j=j: a_.d[j]) for j in range(4)]
-    return Kv, Kd, ok
+    return (Kv, Kd, ok, Sidx.copy()) if return_aliases else (Kv, Kd, ok)
 
 
 # ---------------- certified inertia / norms ----------------
@@ -395,9 +425,14 @@ def cmul_left(Vh, K):
     return CM(ar, ai)
 
 
+# Keep the original products for separately attributed regression only.
+cmul_right_slow, cmul_left_slow = cmul_right, cmul_left
+from interval_congruence_fast import install as install_congruence
+cmul_right, cmul_left = install_congruence(R, CM, dn, up)
+
 def mag_up(M):
     a = np.maximum(np.abs(M.re.l), np.abs(M.re.u)); b = np.maximum(np.abs(M.im.l), np.abs(M.im.u))
-    return up(up(np.hypot(a, b)) * (1 + 1e-15))
+    return (R(a).sqr() + R(b).sqr()).sqrt().u
 
 
 def rowsum_up(x):
@@ -441,8 +476,8 @@ def herm_norm_up(K):
     nc = up(lam / dn(1. - eV))
     rad = np.maximum(np.maximum(up(K.re.u - Kc.real), up(Kc.real - K.re.l)), 0.)
     radi = np.maximum(np.maximum(up(K.im.u - Kc.imag), up(Kc.imag - K.im.l)), 0.)
-    rr = up(up(np.hypot(rad, radi)) * (1 + 1e-15))
-    r1 = up(np.sum(rr, 1) * (1 + 60 * U53)).max(1); ri = up(np.sum(rr, 2) * (1 + 60 * U53)).max(1)
+    rr = (R(rad).sqr() + R(radi).sqr()).sqrt().u
+    r1 = up(np.sum(rr, 1) * (1 + 4 * Kc.shape[-1] * U53)).max(1); ri = up(np.sum(rr, 2) * (1 + 4 * Kc.shape[-1] * U53)).max(1)
     nr = up(np.sqrt(up(r1 * ri)) * (1 + 1e-15))
     out = up(nc + nr)
     return np.where(good & g2 & np.isfinite(out), out, INF)
@@ -453,14 +488,14 @@ def coarse_A(lo, hi):
     return [A(R(lo[:, m], hi[:, m]), [o if j == m else z for j in range(4)]) for m in range(4)]
 
 
-def box_test(lev, mu, lo, hi):
+def box_test(lev, mu, lo, hi, direct=True):
     """certified: Re X_K(k) - mu > 0 for all k in prod [lo, hi]."""
-    Kv, Kd, okb = kprime(lev, mu, coarse_A(lo, hi))
-    nd = inertia_direct(Kv)
+    Kv, Kd, okb, aliases = kprime(lev, mu, coarse_A(lo, hi), return_aliases=True)
+    nd = inertia_direct(Kv) if direct else np.full(len(lo), -1)
     ok_direct = okb & (nd == 4)
     kc = 0.5 * (lo + hi)
     hw = np.maximum(up(kc - lo), up(hi - kc))
-    K0, _, ok0 = kprime(lev, mu, coarse_A(kc, kc))
+    K0, _, ok0 = kprime(lev, mu, coarse_A(kc, kc), aliases=aliases)
     cl, cu, Rr, eV, good = gersh(K0)
     neg = up(cu + Rr) < 0; posd = dn(cl - Rr) > 0
     dist = np.where(neg, -up(cu + Rr), dn(cl - Rr))
@@ -471,7 +506,7 @@ def box_test(lev, mu, lo, hi):
         eps = up(eps + con[:, j])
     ok_mv = okb & ok0 & good & (neg | posd).all(1) & (neg.sum(1) == 4) & (marg > eps)
     con = np.where(np.isfinite(con), con, 1e300 * hw)
-    return ok_direct | ok_mv, dict(marg=np.where(ok0, marg, -1.), eps=eps, direct=ok_direct, mv=ok_mv, con=con)
+    return ok_direct | ok_mv, dict(marg=np.where(ok0, marg, -1.), eps=eps, direct=ok_direct, mv=ok_mv, con=con, aliases=aliases)
 
 
 def in_simplex(lo, hi):
@@ -486,7 +521,10 @@ def implies(mu):
 
 
 def main():
-    b = int(sys.argv[2]); mu = float(sys.argv[3])
+    b = int(sys.argv[2])
+    from fractions import Fraction
+    requested_mu = Fraction(sys.argv[3])
+    mu = float(rational_interval(requested_mu).u)
     m = int(sys.argv[4]) if len(sys.argv) > 4 else 8
     maxd = int(sys.argv[5]) if len(sys.argv) > 5 else 6
     out = sys.argv[6] if len(sys.argv) > 6 else os.path.join(HERE, "cert_b%d.json" % b)
@@ -494,9 +532,9 @@ def main():
     lev = Level(b)
     lev.NS = int(sys.argv[7]) if len(sys.argv) > 7 else 1
     t0 = time.time()
-    h = np.pi / m
+    h = float(PI.u) / m
     idx = np.array(list(itertools.combinations_with_replacement(range(m), 4)), float)
-    lo = np.where(idx == 0, 0., dn(idx * h)); hi = np.where(idx == m - 1, up(np.pi), up((idx + 1) * h))
+    lo = np.where(idx == 0, 0., dn(idx * h)); hi = np.where(idx == m - 1, float(PI.u), up((idx + 1) * h))
     queue = [(lo, hi, 0)]
     st = {"boxes_tested": 0, "certified_direct": 0, "certified_meanvalue_only": 0, "certified_by_depth": {}, "failed_at_maxdepth": 0}
     failed = []
@@ -504,7 +542,7 @@ def main():
         lo, hi, d = queue.pop(0)
         okall = np.zeros(len(lo), bool); con = np.zeros((len(lo), 4))
         for s_ in range(0, len(lo), batch):
-            okb, info = box_test(lev, mu, lo[s_:s_ + batch], hi[s_:s_ + batch])
+            okb, info = box_test(lev, mu, lo[s_:s_ + batch], hi[s_:s_ + batch], direct=False)
             okall[s_:s_ + batch] = okb; con[s_:s_ + batch] = info["con"]
             st["certified_direct"] += int(info["direct"].sum())
             st["certified_meanvalue_only"] += int((info["mv"] & ~info["direct"]).sum())
@@ -533,9 +571,9 @@ def main():
             keep = in_simplex(nl, nh)
             cl_.append(nl[keep]); ch_.append(nh[keep])
         queue.append((np.concatenate(cl_), np.concatenate(ch_), d + 1))
-    res = {"b": b, "mu": mu, "m": m, "maxdepth": maxd, "NS": lev.NS, "certified": st["failed_at_maxdepth"] == 0, "stats": st,
+    res = {"b": b, "mu": mu, "requested_mu_exact": str(requested_mu), "frozen_aliases": True, "meanvalue_only_cover": True, "regular_b1_alpha_beta": True, "interval_congruence": "outward_endpoint_dot_products", "m": m, "maxdepth": maxd, "NS": lev.NS, "certified": st["failed_at_maxdepth"] == 0, "stats": st,
            "failed_boxes_first50": failed, "time_s": time.time() - t0, "implies": implies(mu),
-           "rigor": "binary64; outward rounding by nextafter (w26_ivl_w11 R); libm sin/cos widened 2e-15 rel + 1e-15 abs; "
+           "rigor": "IEEE 754 binary64 basic arithmetic and sqrt; outward rounding by nextafter (w26_ivl_w11 R); rational Machin pi; Taylor sine/cosine endpoints; frozen alias selection; "
                     "float sums inflated by 2 n 2^-53; eigh only for congruence matrices (V^H V - I certified)"}
     json.dump(res, open(out, "w"), indent=1)
     print(json.dumps({k: res[k] for k in ("b", "mu", "certified", "stats", "time_s", "implies")}))
@@ -543,3 +581,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "integration_author": "ChatGPT GPT-6 Astra Pro /root",
+  "review_type": "Distinct internal AI integration and existing-default-partial acceptance review",
+  "not_external_human_refereeing": true,
+  "not_different_model_family": true,
+  "publication": {
+    "pull_request": 429,
+    "state_when_checked": "open",
+    "commit": "87dd1e64951ade9e650ed35cef191daed997ff0c",
+    "tree": "12be163898ebcd30832d4020fb78beb73945212b",
+    "parent": "30547abd7e244914dc7db866fa854e93794b83bb"
+  },
+  "tree_audit": {
+    "parent_non_directory_entries": 6523,
+    "published_non_directory_entries": 6544,
+    "unchanged_parent_entries": 6522,
+    "modified_parent_entries": [
+      "n1/research/INDEX.md"
+    ],
+    "added_entries": 21,
+    "deleted_entries": 0,
+    "published_changed_blobs_verified": 22,
+    "ledger_blob": "ef80d269bb6a09a6fafcb4898940b4f1e5d1bab5",
+    "assessment_blob": "7033c05a9ddebca74889851267b1afc4b2bd7837",
+    "ledger_and_assessment_unchanged": true
+  },
+  "criterion": {
+    "id": "C16",
+    "title": "Construct the ultraviolet running-parameter trajectory",
+    "weight": 2,
+    "acceptance": [
+      "Solve the relevant/marginal recursion with an explicit renormalization condition at a fixed physical scale.",
+      "Prove bounds for its nonperturbative remainder and show the coupling remains in the domain required by the one-step theorem.",
+      "Relate each tuned bare parameter to the fixed physical data; an arbitrarily chosen logarithmic coupling path alone is insufficient."
+    ],
+    "dependencies": [
+      "C09",
+      "C13",
+      "C15"
+    ]
+  },
+  "proposed_change": {
+    "route": "adjoint_overlap",
+    "milestone": "C16",
+    "before": "open",
+    "after": "partial",
+    "grade_rule": "existing status default",
+    "grade": {
+      "numerator": 1,
+      "denominator": 2
+    },
+    "point_increment": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "new_route_score": {
+      "numerator": 287,
+      "denominator": 5
+    }
+  },
+  "unchanged_route_scores": {
+    "wilson_majorana": {
+      "numerator": 1477,
+      "denominator": 25
+    },
+    "native_original": {
+      "numerator": 199,
+      "denominator": 5
+    },
+    "native_corners": {
+      "numerator": 189,
+      "denominator": 5
+    }
+  },
+  "unchanged": {
+    "map_version": "1.7.0",
+    "scoring_rule": "graded_v1",
+    "atomic_gate_count": 86,
+    "criteria": true,
+    "dependencies": true,
+    "weights": true,
+    "prior_evidence": true,
+    "nondefault_grade_count": 0
+  },
+  "scope": "Actual first-block conditional terminal-response inverse and its conditional volume limit; no retained physical coarse integration, simultaneous remaining parameter tuning, next-step admission, arbitrary ultraviolet depth, or C16 completion.",
+  "excluded_awards": [
+    "wilson_majorana:C16",
+    "wilson_majorana:D05",
+    "Any additional milestone"
+  ],
+  "review_contribution_disclosure": "The reviewer contributed the overlap classical geometric lemma; its distinct review is by /root/majorana. This review does not represent self-review of that lemma as independent.",
+  "baseline_ci": {
+    "unit_tests": 90,
+    "checks_passed": 2,
+    "receipt": "ci_baseline_replay.json",
+    "receipt_sha256": "a20ca7a502587f3460741d72f39b9cff88d2a143468a1f4fa30be1958e2e45e1",
+    "scope": "Read-only parent-baseline bookkeeping and provenance; a future score edit requires separate validation."
+  },
+  "published_files": [
+    {
+      "path": "n1/research/INDEX.md",
+      "sha": "86b8ed77954c894a0593f08b729311b71e9fbf68",
+      "status": "modified",
+      "bytes": 16406,
+      "sha256": "fc8e2cdcec04a17f48c9083b5887aa0194465bb7a49b5115f958cb3ce61c77ce"
+    },
+    {
+      "path": "n1/research/joint60_20261211/README.md",
+      "sha": "3a5e1d2498dbd15dff6996adad513c9c074b5c0f",
+      "status": "added",
+      "bytes": 4854,
+      "sha256": "ecb77c17fe222b491f8697753009a8eb73fe8fa48c31a459acea1fe4aa80a190"
+    },
+    {
+      "path": "n1/research/joint60_20261211/integration_receipt.json",
+      "sha": "9140a2061a91aef3d1863f3795b48d23a57d6186",
+      "status": "added",
+      "bytes": 6762,
+      "sha256": "59c59a581ab85d68e100965a4d5c53434999165643b889775d05a3e49522a365"
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/gaussian_comparator_independent_review.md",
+      "sha": "7ff0b494dc43b39d93974e994c9d205e36023522",
+      "status": "added",
+      "bytes": 3571,
+      "sha256": "cf1acd0aedfbc4ca528a7b38a38e38675f624833f010d56de95bde81f171c8de"
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_gaussian_comparator_obstruction.md",
+      "sha": "b3211ade20d3964ee11e188d7f878e06d1548e7f",
+      "status": "added",
+      "bytes": 12289,
+      "sha256": "566fcb33ac9213eca9074e7e17a5202ac10fdf9f3e1d4bfb24b6994c8d578cb1"
+    },
+    {
+      "path": "n1/research/joint60_20261211/reviews/wilson_kernel_derivative_review.md",
+      "sha": "4969c9e17148e37abd9bb1004cdb105463401f65",
+      "status": "added",
+      "bytes": 3422,
+      "sha256": "980a3db55059772dc8e519bb189dd0455763d4c659e0a2cda7dea9ddeb6bc7ca"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/check_su2_kernel_coupling.py",
+      "sha": "0ec7b690dff364d51c0875a1ae0a912999165ea1",
+      "status": "added",
+      "bytes": 2915,
+      "sha256": "2b612dd5a8f928e472996d2b2b6cbc7ff0bd0e01a9d4524ea75e7707936d6bc5"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/su2_kernel_coupling_checks.json",
+      "sha": "03a085ef4eb61e2096441afd721a9708fd7add45",
+      "status": "added",
+      "bytes": 1602,
+      "sha256": "b145fa0637516fafcd17c8f1266e14700cfe737f2c7622fb6f1d6b3617c2bc60"
+    },
+    {
+      "path": "n1/research/joint60_20261211/wilson/su2_kernel_coupling_derivatives.md",
+      "sha": "190fd6afe24eee3ea8edae4f8bf5e8e8d546b802",
+      "status": "added",
+      "bytes": 9499,
+      "sha256": "c467cbd16bc5c6aaec126dc7f35fc0cdd015f5df84210985b0aceefd3fabc178"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/README.md",
+      "sha": "39cf753b9a637c66e83d6a8d783e28c5a93d4222",
+      "status": "added",
+      "bytes": 5197,
+      "sha256": "2c64512c0d304c8e3c96db019a1235af5508d346301f18dabaeaf6028d35a3ea"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/acceptance_and_algebra_review.md",
+      "sha": "692971f3939b09d739761211de29ee3c3b514028",
+      "status": "added",
+      "bytes": 8011,
+      "sha256": "62e455d58e8df331f73ab3f3057d740cb52789a5f53f85a147f13fee92c1b94f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_sources.py",
+      "sha": "a09e04cead0564639ddd6e86dc818474ed713872",
+      "status": "added",
+      "bytes": 1652,
+      "sha256": "5e20ae9689e36be6c7e765a3f8fc484d2f59d89d3d6d9fdf8162369ca085a7c7"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_terminal_calibration.py",
+      "sha": "deb8bec1369a6d692deab78634bb71a12aa260f4",
+      "status": "added",
+      "bytes": 10905,
+      "sha256": "e669d09c1ac320c43dec5c3ae6326dd5b592cda6bb591346d1ad4be689bd5d6f"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/check_volume_inverse.py",
+      "sha": "1cc0b905f7b07ad873fe91ad104fee2c04bcca0e",
+      "status": "added",
+      "bytes": 2061,
+      "sha256": "121571bb33962e57bfa610a49d2f27129bccaf803377ae30f1640dbf1911db2e"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/conditional_terminal_inverse.md",
+      "sha": "e1dbe60d78feb8f695915efa479eea3f0e9e28d8",
+      "status": "added",
+      "bytes": 19670,
+      "sha256": "6e0c394f908fb2aaea646719823fdaa4fd990aec7ed81129341f2cb20837a6f0"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/independent_classical_review.md",
+      "sha": "4944604117cb42d4344072e3d15277faac5454db",
+      "status": "added",
+      "bytes": 2521,
+      "sha256": "381c0983cd58d53a4ea7594aa0c852a89cb6bf23aad1dd5950f4379001d88863"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/source_checks.json",
+      "sha": "5a78ffe217f6fdc5aa70dd39119efb39dfe3188d",
+      "status": "added",
+      "bytes": 2295,
+      "sha256": "00f80bd65eff54bce0cf8c1794e0b832582ee7298c40b06d8c8b7a49cd989232"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/sources.json",
+      "sha": "79529979fdfd29908eac87f4702829965684e1a6",
+      "status": "added",
+      "bytes": 4128,
+      "sha256": "7eaff1258709202c556a74ef1d47a1f8edbe4a33c496335e634ef45ad3d7c446"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/terminal_calibration_checks.json",
+      "sha": "3b2751cdda98a3aca48717414359ff1e9c028306",
+      "status": "added",
+      "bytes": 1189,
+      "sha256": "f45ae7ed2dc1d1d33a175a18c0a46dd1b0997778e1facd144f5ccc082ac42f23"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_calibrated_inverse.md",
+      "sha": "9faa6fe0589bd2ad716414e0bdfaf7eee9367564",
+      "status": "added",
+      "bytes": 8169,
+      "sha256": "0bdc5f6163c2c70f24b63433bad44ea4b40ab48b2280d3ea3c446574672c0d65"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_checks.json",
+      "sha": "bb06c0cbb34d404d832816cc690e5f4c7fe10acb",
+      "status": "added",
+      "bytes": 354,
+      "sha256": "fb0bdde609b637e074b1357546d113245c3b4efa10d03d4d4c2a4d76855dbe7e"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/terminal_calibration_20261211/volume_inverse_review.md",
+      "sha": "bb6fe1ba3180049de5d2edf32ebd8ccc7064e539",
+      "status": "added",
+      "bytes": 7669,
+      "sha256": "9f69584b78444972ad47448ada1d3655f1e55e0a86859ff4f457fd67cb8664c1"
+    }
+  ]
+}

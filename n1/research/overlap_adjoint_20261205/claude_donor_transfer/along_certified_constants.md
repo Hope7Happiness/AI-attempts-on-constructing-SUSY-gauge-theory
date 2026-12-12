@@ -1,26 +1,49 @@
-# Route `massive`: certified free constants for [along_all_levels.md] Theorem 2
+# Route `massive`: free constants, historical interval claim and corrected status
 
-Issue #305, route `adjoint_overlap`, C15 row 'one-step interface' (donor `massive`; certified constants for [along_all_levels.md] Theorem 2). Human operator: Li Botao. Author: Claude subagent W39 (Anthropic); host re-check of the b = 1 consequences by hand (\(X^{-1}=1+iH\Rightarrow\mathrm{Re}\,X=(1+H^2)^{-1}\); \(\lambda_{\min}(\mathrm{Re}\,\hat X_K)>0.15\Rightarrow\Vert H\Vert^2<\tfrac1{0.15}-1\), \(\Vert H\Vert<2.3805\), \(\Vert\hat b\Vert<2.5820\), \(\delta=\Vert H\Vert(1+\Vert H\Vert^2)^{-1/2}<0.92196\)); cover (3319 s) not replayed by the host. Proposed for distinct non-Claude review; no gate claimed.
+> **Review correction, 2026-12-12:** The original complete-cover claim at the
+> exact threshold \(3/20\) is invalidated. The interval-box and center calls
+> could use different retained alias sets in their mean-value comparison.
+> The old receipt now has `certified: false`; its statistics, logs, and
+> previous numerical consequences are historical claims, not a valid proof.
+> The repaired complete cover remains incomplete at this publication
+> checkpoint. See [the independent review](pr381_independent_review.md)
+> and the repaired receipt status in
+> [along_certified_constants/](along_certified_constants/).
+>
+> Independently of that numerical replay,
+> [the exact all-level calculation](all_level_free_gap_exact.md) proves
+> \(\|X_K(1)^{-1}\|\le702027/256\) at every blocking level, including
+> the infinite level. This quantifies the existing qualitative free-gap
+> theorem in [W31](along_levels_uniform.md); the latter already proves
+> existence of a common curved-field threshold. The separate
+> [evaluated analytic constants](all_level_evaluated_constants_exact.md)
+> now prove the exact actual-field condition \(\eta_b\le2^{-7001}\),
+> with \(\|X_K(V)^{-1}\|\le2^{3585}\) at every physical blocking level.
+> These new powers-of-two bounds do not reinstate the old interval claim
+> or certify the old decimal tables. No C15 score change is claimed.
+
+
+**Original author record (historical numerical claim; superseded by the review correction above).** Issue #305, route `adjoint_overlap`, C15 row 'one-step interface' (donor `massive`; certified constants for [along_all_levels.md] Theorem 2). Human operator: Li Botao. Author: Claude subagent W39 (Anthropic); host re-check of the b = 1 consequences by hand (\(X^{-1}=1+iH\Rightarrow\mathrm{Re}\,X=(1+H^2)^{-1}\); \(\lambda_{\min}(\mathrm{Re}\,\hat X_K)>0.15\Rightarrow\Vert H\Vert^2<\tfrac1{0.15}-1\), \(\Vert H\Vert<2.3805\), \(\Vert\hat b\Vert<2.5820\), \(\delta=\Vert H\Vert(1+\Vert H\Vert^2)^{-1/2}<0.92196\)); cover (3319 s) not replayed by the host. Proposed for distinct non-Claude review; no gate claimed.
 
 ## 0. Sources, rigour
 
 Route `claude_donor_transfer/` (read only): [aal] `along_all_levels.md` (§2 (2.1)–(2.7), §5, §6, §8), `along_all_levels/w30_sym.py`; [aui] `along_uniform_inverse.md`; [bus] `blocked_art_uniform_safe.md`, `blocked_art_uniform_safe/w26_ivl_w11.py` (W11/W26 intervals).
-Folder [along_certified_constants/](along_certified_constants/): `w39_cert.py` (certified cover), `w39_check.py` (float checks), `run_guard.sh` (copy of `along_all_levels/run_guard.sh`), outputs `cert_b*_mu*.json`, `check.json`, logs `log_*.txt`, `time_*.txt` (`/usr/bin/time -l`), `explore/` (float exploration, not used in any bound).
+Folder [along_certified_constants/](along_certified_constants/): `w39_cert.py` (repaired cover program; complete replay pending), `w39_check.py` (float checks), `run_guard.sh` (copy of `along_all_levels/run_guard.sh`), outputs `cert_b*_mu*.json`, `check.json`, logs `log_*.txt`, `time_*.txt` (`/usr/bin/time -l`), `explore/` (float exploration, not used in any bound).
 Usage: `python3 -I <script> ROUTE_DIR [args] [out.json]`; every run under `run_guard.sh` (kill above 1900 MB), `OMP_NUM_THREADS=MKL_NUM_THREADS=OPENBLAS_NUM_THREADS=1`, one process at a time.
-Rigour: binary64; every elementary operation of `w26_ivl_w11.R` rounded outward by `nextafter`; libm `sin`, `cos` widened by \(2\times10^{-15}\) relative \(+10^{-15}\) absolute (as W26); float sums of \(n\) terms widened by \(2n\,2^{-53}\sum|\cdot|\); `numpy.linalg.eigh` only produces congruence matrices \(V\), whose use is certified by \(\|V^HV-1\|_\infty<\frac12\) in interval arithmetic.
+**Historical arithmetic description, replaced in the repaired program:** Rigour: binary64; every elementary operation of `w26_ivl_w11.R` rounded outward by `nextafter`; libm `sin`, `cos` widened by \(2\times10^{-15}\) relative \(+10^{-15}\) absolute (as W26); float sums of \(n\) terms widened by \(2n\,2^{-53}\sum|\cdot|\); `numpy.linalg.eigh` only produces congruence matrices \(V\), whose use is certified by \(\|V^HV-1\|_\infty<\frac12\) in interval arithmetic.
 
-## 1. Results
+## 1. Historical numerical claim; no completed repaired certificate
 
-(1.1) (2.7) of [aal], certified by (C.1)–(C.5) (`w39_cert.py`, `cert_b1_mu0.15.json`; \(N_S=4\), \(m=8\), \(d_{\max}=16\)); float column: [aal (2.7)]:
+(1.1) Historical reported claim for (2.7) of [aal], invalidated by the alias-selection defect. Original files: `w39_cert.py`, `cert_b1_mu0.15.json`. The following table is retained only as the original unverified claim; float column: [aal (2.7)].
 
-| \(b\) | certified \(\min_k\lambda_{\min}(\mathrm{Re}\,\hat X_K)>\) | \(\sup_k\|\hat b\|<\) | \(\sup_k\|H_b\|<\) | \(\delta_{\rm free}(b)<\) | \(\min_k\sigma_{\min}(\hat X_K)>\) | float \(\sup\|\hat b\|\), \(\sup\|H_b\|\), \(\delta_{\rm free}\), \(\min\sigma_{\min}\) |
+| \(b\) | historical claim (not certified): \(\min_k\lambda_{\min}(\mathrm{Re}\,\hat X_K)>\) | \(\sup_k\|\hat b\|<\) | \(\sup_k\|H_b\|<\) | \(\delta_{\rm free}(b)<\) | \(\min_k\sigma_{\min}(\hat X_K)>\) | float \(\sup\|\hat b\|\), \(\sup\|H_b\|\), \(\delta_{\rm free}\), \(\min\sigma_{\min}\) |
 |---|---|---|---|---|---|---|
 | 1 | 0.15 | 2.5820 | 2.3805 | 0.92196 | 0.38729 | 2.150290, 1.903614, 0.885283, 0.465054 |
 | 3, 9, 27, 81, \(\infty\) | — | — | — | — | — | [aal (2.7)] (float) |
 
-\(b=1\) cover: 203339 boxes tested, 146762 certified (all by (C.5)(ii)), depths 1–7, none failed; 3319 s; peak RSS 257 MB (`time_cert_b1_mu0.15.txt`).
-\(V=1\), \(b=1\), \(\mathbb Z^4\): \(X_K(1)\) has symbol \(\hat X_K\) [aal (2.3)] \(\Rightarrow\|X_K(1)^{-1}\|=\sup_k\|\hat b\|<2.5820\), \(\delta_1(V{=}1)<0.92196\).
-(1.2) Theorem 2: no input of (5.1) is changed (§3); certified \(\eta_{**}\): none.
+**Historical run report, invalid as a certificate:** \(b=1\) cover: 203339 boxes tested, 146762 reported accepted (all by (C.5)(ii)), depths 1–7, none failed; 3319 s; peak RSS 257 MB (`time_cert_b1_mu0.15.txt`).
+**Conditional consequence only; the required repaired bound has not been established:** \(V=1\), \(b=1\), \(\mathbb Z^4\): \(X_K(1)\) has symbol \(\hat X_K\) [aal (2.3)] \(\Rightarrow\|X_K(1)^{-1}\|=\sup_k\|\hat b\|<2.5820\), \(\delta_1(V{=}1)<0.92196\).
+(1.2) The old sampled-table inputs of Theorem 2 are unchanged. A distinct, evaluated analytic choice of the actual coarse-field threshold and complete kernel budgets is proved in [all_level_evaluated_constants_exact.md](all_level_evaluated_constants_exact.md); it does not certify the decimal entries below.
 (1.3) O3 of [aal]: forms of \(\hat X_K\), \(\mathrm{Re}\,\hat X_K\) regular at \(k=0\): (C.3)–(C.4).
 
 ## 2. Exact reductions
@@ -88,9 +111,10 @@ K'=\begin{pmatrix}\oplus_{l\in S}(\alpha_l-\mu)1_4&\big(a_l\chi(D_c-1)\big)_{l\i
 \[
 \mathrm{Re}\,\hat X_K-\mu>0\iff\mathrm{In}\,\mathcal K=(328,4,0)\iff\mathrm{In}\,K'=(4N_S+4,4,0)\qquad(\alpha_l>\mu,\ l\notin S).
 \]
-\(K'\) contains only \(\alpha_l,\beta_l,|q_l|^2,a_l\) and \(\alpha_c,\beta_c\): regular at \(k=0\) by (C.3). Runs: \(N_S=4\), \(S=\{0\}\cup\{3\) aliases \(l\ne0\) of smallest \(\alpha_l\) at the box centre\(\}\) (fixed on each box). Float check (C.7)(b).
+\(K'\) contains only \(\alpha_l,\beta_l,|q_l|^2,a_l\) and \(\alpha_c,\beta_c\): regular at \(k=0\) by (C.3). The repaired program chooses the retained alias set once from the interval box, records it, and passes exactly that same ordered set to the center evaluation and every derivative. Selection may differ between distinct boxes. The previous code selected it again at the center; that implementation did not satisfy the stated fixed-set premise.
 
 (C.5) Box test, box \(Q=\prod_\mu[k_\mu^-,k_\mu^+]\), centre \(k_c\), half-widths \(h_\mu\); required: \(\alpha_l>\mu\) (\(l\notin S\)) on \(Q\) (interval lower bound) and one of
+**Required implementation condition:** the same retained alias set is frozen throughout the interval derivative and center calculations for this box. The repaired program enforces this condition explicitly.
 (i) direct: \([K']\supset K'(Q)\) (interval evaluation of (C.3)–(C.4)); \(V\) eigenvectors of \(\mathrm{mid}[K']\), \(e_V\ge\|V^HV-1\|_\infty\), \(e_V<\frac12\); \([M]\supset V^H[K']V\); discs \(D_i=[m_{ii}-R_i,m_{ii}+R_i]\), \(R_i=\sum_{j\ne i}|m_{ij}|\):
 \[
 0\notin\cup_iD_i,\ \#\{i:D_i\subset(-\infty,0)\}=4\ \Rightarrow\ \mathrm{In}(V^HK'(k)V)=(4N_S+4,4,0)\ \text{(Gershgorin, homotopy }m_{ii}+s\,m_{ij})\ \Rightarrow\ \mathrm{In}\,K'(k)=(4N_S+4,4,0)\ \text{(Sylvester)};
@@ -129,7 +153,7 @@ Rows of [aal] Theorem 2 with every certified input of this note (none of them en
 
 Certified \(\eta_{**}\): none (every row uses float (6.1)).
 
-## 4. Remaining gaps
+## 4. Original numerical-table gaps
 
 (G.1) (6.1), every \(b\): not certified. \(\llbracket k\rrbracket=(\mathcal R\,\mathcal C)^{1/2}\), \(\mathcal R=\sup_x\sum_{z\in\mathbb Z^4}\|k_x(z)\|\) needs [aui 252] (a) an enclosure of \(\hat b\) (and of the symbols of \(c,x_K,w_b,s_b\)) on a strip \(k+i\tau\sigma\), \(|\tau|\le\eta\), and (b) interval torus sums with an aliasing bound. (C.2) and (C.4) use \(H=H^*\), i.e. real \(k\); on the strip \(\mathrm{Re}\,\hat X_K\ne(1+H^2)^{-1}\) and the reduction to \(K'\) is lost; (C.3) stays valid (analytic forms). Float strip data: (G.4).
 (G.2) (2.7), \(b\in\{3,9,27,81,\infty\}\): not certified. (C.3)–(C.5) apply unchanged (\(b\ge3\): \(A=\theta_bF_0\), \(r\ne0\)); point test at \(b=3\): (C.7)(b). Cost per box (\(N_S=4\), `explore/ex11.py`): \(b=1\) 14.6 ms, \(b=3\) 64.8 ms; the \(n\)-sum of (2.1) has \(b^4\) terms per alias point (\(b=9\): 6561, \(b=27\): 531441); the \(b=1\) cover needed \(2.0\times10^5\) boxes at \(\mu/\min\lambda_{\min}=0.69\).
@@ -150,7 +174,7 @@ Certified \(\eta_{**}\): none (every row uses float (6.1)).
 (d) \(\max|\|H_b(sk)\|-\|H_b(k)\||\) over the 384 signed permutations \(s\), 4 random \(k\): \(5.3\times10^{-15}\) (\(b=1\)), \(8.4\times10^{-15}\) (\(b=3\)) ((C.1)).
 `explore/` (float, not used in any bound): `ex4`–`ex10` (development of (C.4)–(C.5); `ex10`: \(N_S\in\{1,4,8\}\)), `log_cert_b1_mu0.15_NS1_aborted.txt` (\(N_S=1\) run, stopped at depth 6).
 
-## 6. Runs
+## 6. Historical runs of the invalidated original program
 
 | run | command (folder `along_certified_constants/`) | time | peak RSS |
 |---|---|---|---|

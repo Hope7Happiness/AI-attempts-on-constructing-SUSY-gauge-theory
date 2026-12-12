@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "complete_normalized_boundary_error": 75,
+    "complete_reflected_history_factorization": 192,
+    "exact_centered_translation_average": 15,
+    "exact_four_dimensional_box_boundary": 12,
+    "explicit_average_decay_bound": 15,
+    "full_complex_history_positive_form": 12,
+    "full_path_probability": 3,
+    "immutable_source_audit": 4,
+    "invariant_weight_selects_whole_reflected_matrix": 192,
+    "joint_orbit_average": 4,
+    "joint_phase_law_stationary": 4,
+    "normalized_invariant_weight": 3,
+    "original_mixture_disintegration": 64,
+    "positive_reversible_transfer": 3,
+    "remote_root_error": 15,
+    "squared_weight_absolute_error": 15,
+    "strict_scalar_normalization": 15,
+    "time_only_component_fails_spatial_invariance": 4
+  },
+  "passed": true,
+  "scope": "Complete rational finite reflected histories and conditional sectors; finite normalization and translation diagnostics only. The original Wilson gauge integral, ergodic disintegration and continuum limits are analytic, not executed by this checker.",
+  "source_hashes": {
+    "GChess.lean": "69d8e6889e919100388ba39dbf2999be4b83be92",
+    "wilson_boundary_operators_dec08.md": "2e270cef2884dc7fbc9e6283ba79316a4139f1ac",
+    "wilson_equation_distributions_dec07.md": "3e30c28545f76b2563ca8681e35fe39fafca7275",
+    "wilson_gauge_history_reconstruction_dec07.md": "655c241ca7959556fbfb745e54698ef8bfd27498"
+  },
+  "total_assertions": 647
+}

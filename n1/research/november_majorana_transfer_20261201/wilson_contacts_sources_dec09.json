@@ -1,0 +1,128 @@
+{
+  "task_id": "november-majorana-source-pressure-20261201",
+  "issue": 270,
+  "coordination_issue": 134,
+  "route": "wilson_majorana",
+  "input_main": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+  "input_tree": "14dfa6e58fc33666ee3cf4602127aa7a3a319d9f",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/wilson_dec09",
+  "candidate_gate": "E13",
+  "candidate_grade": "Default partial only after distinct full-criterion analytic review; no score is awarded by this manifest.",
+  "first_missing_supplier": "Complete original Wilson two-current nonlinear Legendre contact, with its actual signed exponent, normalized scalar body and all original defect/source responses.",
+  "inputs": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_quadratic_amputation_dec07.md",
+      "git_blob": "0fa2e28964fa6c31669f3cb57891e88e66e4af18",
+      "role": "Full original negative-exponent Wilson source, nonnegative mass, quadratic inverse and kernel saturation."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "role": "Original full current, negative Wilson Q-lambda, link variation, all defect terms and graded Ward signs, equations15-22."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/fine/source_module.md",
+      "git_blob": "03ee916de014086ce360bfb059052bba4f720940",
+      "role": "Complete source module and moving block rows; undivided minors and all source degrees."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "role": "Actual ternary blocking, exact Haar fiber, normalized full Majorana kernel, contact and dilation."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/check_full_source_legendre_axial_dec07.py",
+      "git_blob": "394152980e48d91ff013443d881c3150be2de82a",
+      "role": "Frozen rational-complex exterior arithmetic only; no overlap physical hypothesis is transferred."
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2dfa7aa14f60c34d65ca5c51d4eab31b473c1919",
+      "path": "n1/research/overlap_adjoint_20261205/check_double_current_legendre_contacts_dec08.py",
+      "git_blob": "c1423ce284bebe5c62368488d952045f4b442675",
+      "role": "Frozen finite exterior inverse, dual derivative and contact helpers only; negative Wilson fixtures are separate."
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/SU5/Reconstruction/Quanta/Lamplight.lean",
+      "git_blob": "0ae62a3467ce55f848a06db09427304a11500ea4",
+      "declaration": "poly_num",
+      "lines": [
+        26,
+        28
+      ],
+      "role": "Read exact complete marked-reading identity and its grant/branch/alignment/noTies/wears hypotheses. The Wilson proof supplies its own full kernel identity and conditional normalization; no donor reflection positivity or continuum theorem is imported.",
+      "build_performed": false
+    }
+  ],
+  "outputs": [
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_conditional_quadratic_domain_dec09.md",
+      "git_blob": "e705df85605cb52aa8e0f01e0dc986a9f8345e08",
+      "sha256": "978c276ee78b7caff09384e87fbe6a42b6ab2db92cc153d1c958b18f3a68351e",
+      "bytes": 15882
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09.md",
+      "git_blob": "24801e0e91eaf9ad534e7974e87960826b0ad316",
+      "sha256": "8730bea621a5557204ecd0b99e6ff714681aae7bb00f56f6ac1421e75231b9ac",
+      "bytes": 20735
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py",
+      "git_blob": "7f7edcd43c5c2d080c552a7cbcef380478c20ded",
+      "sha256": "0017bb83de838f7649b5062c2bcd035fd6fbc8e620e156361fbda827e748923b",
+      "bytes": 20451
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_contacts_check_dec09.json",
+      "git_blob": "3c1d8dd7b15a83cd0d6c0c695563042d54d2480f",
+      "sha256": "d0d26fc80481df80e2849163007c33f5c570436e28db19e8622b304f466212f7",
+      "bytes": 59415
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_review.md",
+      "git_blob": "17980ee699173312c4d9bab99defef52692d6c42",
+      "sha256": "07171d22efaf16676bea03f73b3191bdc7a21a03709321cf7683ad483765109c",
+      "bytes": 11216
+    },
+    {
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_double_current_contacts_dec09_scope_review.md",
+      "git_blob": "684570234ea64bd52baea43f5bf4ee04614e8151",
+      "sha256": "e0c1f49402492e3de5312030b6408382197b5ff5c8033893bb73f8c2928e57b3",
+      "bytes": 6902
+    }
+  ],
+  "commands_executed": [
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py",
+    "python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_contacts_dec09.py --source-root /workspace/scratch/5aff62b73364/wilson_dec09_input"
+  ],
+  "receipt": "wilson_contacts_check_dec09.json",
+  "source_audit_replay": "Place the exact five source files named in SOURCE_INPUTS in one directory, preserving exact bytes, then pass --source-root DIRECTORY. The optional source audit adds five immutable blob checks; the default replay checks the complete finite polynomial and geometry identities with pinned imported helpers.",
+  "scope": "All original compact gauge fields, full Majorana spinors, source marks, source-saturated strata, block contacts and Wilson defect terms remain. Finite checks are neither physical Haar integrations nor continuum estimates.",
+  "excluded_claims": [
+    "E13 completion",
+    "E15 from generic Berezin consistency",
+    "C15 or C17 from source covariance closure",
+    "uniform physical current amplitudes",
+    "renormalized stress tensor",
+    "interacting critical mass trajectory",
+    "charge-domain or supersymmetry algebra theorem"
+  ],
+  "failed_inference_preserved": "Both the zero-vacuum and strictly zero-free positive Gaussian-mixture diagnostics separate source inverse from Wilsonian kinetic coefficient and higher connected source bounds.",
+  "distinct_review": "ChatGPT GPT-6 Astra Pro /root/scope_audit_dec09; internal AI analytic and full-acceptance review, with independent byte-identical 992-assertion replay; recommends existing default E13 partial only."
+}

@@ -1,0 +1,69 @@
+{
+  "exact_assertions": 1135,
+  "fixtures": [
+    {
+      "coefficient_count": 7,
+      "complete_dimension": 12,
+      "independent_mass_count": 1,
+      "label": "noncommuting_one_site_full_spin_color",
+      "polynomial_sha256": "68179eb3ac9cb0b50646d28230996644d56bd4b10a5e30a6b348381aee316536",
+      "positive_coefficient_count": 7,
+      "top_coefficient": "1",
+      "vacuum_coefficient": "39047447111841856/6972900390625"
+    },
+    {
+      "coefficient_count": 49,
+      "complete_dimension": 24,
+      "independent_mass_count": 2,
+      "label": "noncommuting_two_slice_full_spin_color",
+      "polynomial_sha256": "fc1ca5aa5896b5f1d83655ac68f8762295b57885ad06b9258c7a7d55b8e5fb11",
+      "positive_coefficient_count": 49,
+      "top_coefficient": "1",
+      "vacuum_coefficient": "836519278696713858112/4358062744140625"
+    },
+    {
+      "coefficient_count": 49,
+      "complete_dimension": 24,
+      "independent_mass_count": 2,
+      "label": "thermal_holonomy_zero_with_full_saturation",
+      "polynomial_sha256": "ef7311318783f60c36336be2b26e3ebe3382603d1eddb5370ebb287741ccc662",
+      "positive_coefficient_count": 39,
+      "top_coefficient": "1",
+      "vacuum_coefficient": "0"
+    }
+  ],
+  "input_main": "fc5e916a1e54ce8b706c9bd33968612c6573233f",
+  "passed": true,
+  "scope": "Exact finite Pfaffians, independent determinants, complete scalar-source coefficients and rational budgets; no Haar simulation or continuum test.",
+  "source_checks": [
+    {
+      "git_blob": "2b71a2fc89a1281b6aee9478d196638674e822a6",
+      "path": "n1/research/november_majorana_transfer_20261201/wilson_gaussian_mixture_step_dec09.md"
+    },
+    {
+      "git_blob": "e6b20fe67c6b3eb77cd533cd5a42bbae62d88544",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/bilocal_sources/input/pr93_local_mass_sources.md"
+    },
+    {
+      "git_blob": "fff2a65b9b06e07de6a0fae4e316beab04e764ea",
+      "path": "n1/research/team_20261124/b08/mass_convexity.md"
+    },
+    {
+      "git_blob": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md"
+    },
+    {
+      "git_blob": "77ffe1d1ffd721d7fe5e1aba7c023623b9de831f",
+      "path": "n1/research/stage35_followup_20261124/sources/static_charge_partition_bound.md"
+    },
+    {
+      "git_blob": "990151d2767456c1c24f0e327e3ee56901646f6e",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/interfaces/source_metric_interface.md"
+    },
+    {
+      "git_blob": "d25f1f2cc9cc536bf86dd2686f352d3ff1c07545",
+      "path": "n1/research/november_majorana_transfer_20261201/donor_pressure_source_audit.md"
+    }
+  ],
+  "sympy_version": "1.14.0"
+}

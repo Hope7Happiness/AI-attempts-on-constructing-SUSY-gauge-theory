@@ -1,0 +1,30 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-11",
+  "passed": true,
+  "exact_assertions": 371,
+  "inherited_assertions": 70,
+  "scope": "Analytic review and finite replay; no score award or formal verification.",
+  "files": {
+    "wilson/physical_plaquette_calibration.md": {
+      "bytes": 22487,
+      "sha256": "60cae887b83eb3fa9106ba429eacb16dc6a4e86ef7c1dde6ec1e47e37ffba7fb",
+      "git_blob": "66d12c6a77dca2abe3f9ce6256147b993aeea0fc"
+    },
+    "wilson/check_physical_plaquette_calibration.py": {
+      "bytes": 11110,
+      "sha256": "19d6b6969ee3ab1d830706c317ae58f5bacbfee31400bcb12d436b4b50d4e213",
+      "git_blob": "65eb44fa807614831d2677258a905f361b5475f7"
+    },
+    "wilson/physical_plaquette_calibration_checks.json": {
+      "bytes": 2609,
+      "sha256": "f1e5ee2625192cbf967756fa5ff68e8ce7b298be913c6f269be4c67ef70d6378",
+      "git_blob": "23e9e09b352dd81049901d7db3866ff97c6a29c8"
+    },
+    "reviews/wilson_original_vacuum_inverse_review.md": {
+      "bytes": 8030,
+      "sha256": "1830b059c12e7667df09fa04ce132a65935ade09f3290c7c4be9e0e5e0b69ea9",
+      "git_blob": "c36fd20c25083748501708682d29129cde524049"
+    }
+  }
+}
