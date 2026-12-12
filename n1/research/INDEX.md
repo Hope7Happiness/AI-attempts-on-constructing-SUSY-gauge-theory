@@ -46,7 +46,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 6 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
 | [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
-| [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 26 | D10: Restricted joint source charts and local rescaling contacts |  |
+| [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 29 | D10: Restricted joint source charts and local rescaling contacts |  |
 | [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 140 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |
