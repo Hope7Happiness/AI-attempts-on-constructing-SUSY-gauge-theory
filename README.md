@@ -11,13 +11,13 @@ Milestone map 1.7.0: 75 milestones, 86 atomic gates, 100 points. On each route a
 | Route | Regulator | Status | Score |
 |---|---|---|---:|
 | **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **66.08** |
-| **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **59.90** |
+| **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **68.40** |
 | Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 37.8 |
 | Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 39.8 |
 
 Scores, evidence pins and unchanged acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), and the [canonical coordination snapshot](COORDINATION.md). The full original field and source hierarchies, actual critical trajectory, renormalized supersymmetry currents, four physical supercharges and their common domain remain the target.
 
-The current canonical assessment is [pull request #437](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/437), pinned at `c4256a5006fa93ca993bf1d8027438405bd0b139`. Wilson exceeds 65 by **1.08**. Adjoint overlap needs **5.10** more. See the [review](n1/milestones/joint65_assessment_review_20261212.md) for scope and remaining assumptions.
+The current canonical assessment is [pull request #439](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/439), pinned at `9217804464d110892509c3cbac420bd09fb4d1ec`. Both routes exceed 65 under map 1.7.0. The [new overlap evidence](n1/research/joint65_20261211/graded_1212/README.md) covers the free ultraviolet sector and a restricted infrared estimate on the original measure. For unfiltered fields, weak coupling is taken first at fixed volume. The literal mixed bracket has coefficient 4. The target 2 and the interacting operator limits remain open. [Assessment review](n1/milestones/overlap_uv_assessment_review_20261212.md).
 
 The scores include separately reviewed older pull-request evidence. Fully completed-gate weights remain **40.48** and **36.80**; the remaining credited weight comes from default partial grades. The historical Wilson completed-gate change `40+0.22+0.26=40.48` and [its integration record](coordination/reviews/main_score_integration_20261202/README.md) are preserved.
 
