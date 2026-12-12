@@ -24,3 +24,17 @@ The unrestricted physical D10 hierarchy, a common nonzero interacting limit, ren
 ## Original positive-mass mixed-depth sources
 
 [The mixed-depth bound](positive_mass.md) treats literal noncoisometric path averages on a single shared Gaussian history, including graded auxiliary contacts and tags summing several depths. For original positive bare mass m_a≥μa and every β>0 the row cost is controlled under the original denominator and a bounded gauge spectator. The already-integrated exact checker includes mixed-depth and noncoisometric even-minor checks. The estimate does not permit μ→0 or give a common interacting physical source limit or D10 completion.
+
+- `signed_pressure.md`, `mass_contact.md`, `reflected_mass.md` and `verify_pressure.py`: original #304 proof packet for signed scalar pressure, local mass contacts and reflected-source comparison on the original AP Wilson–Majorana law. The scalar lower bound applies in the stated signed mass window; the coefficientwise lower bound applies only at nonnegative mass. Reflection retains its explicit volume cost. This does not close D10 or establish the critical trajectory.
+
+- `scalar_excess.md`, `reference_contact.md`, and `verify_scalar.py`: #304’s distinct Hessian/equal-slice contact packet, with the state-dependent diagonal subtraction and a reference prescription. The raw Hessian floor uses the signed-window pressure input above. This does not fix a common physical-state renormalization or close D10.
+
+- `reference_temporal.md`: #304’s reviewed comparison at changed temporal period on a fixed spatial transfer. It spells out the required marked occupation bound; the two transfer countermodels separate it from unmarked pressure and a uniform gap. They are not Wilson counterexamples.
+
+- `reference_locality.md`, `ReferenceParametrix.lean`, and `reference_positive_pair.md`: #304’s reviewed positive-mass high-stiffness reference proof. The two-residual estimate works on the original compact law in its stated power-law stiffness families. The full connected pair has a cutoff-first free comparison after a common subtraction. Neither family is the logarithmic signed Ward trajectory.
+
+- `strict_subpole.md`, `SubpolePhysicalProbe.lean`, and `verify_subpole.py`: independently reviewed #304 physical source bound on the strict subpole with the stipulated compatible time-local majorant. At fixed source budget the leading estimate is independent of beta. The critical mass and arbitrary probes without this majorant are not included.
+
+- `reference_flat.md`, `reference_signed_stiffness.md`, and `reference_signed_degrees.md` with exact fixture checkers: #304’s signed high-stiffness scalar reference result at any fixed source degree. For beta=a^-40 and m_a/a tending to a nonzero finite physical mass, the inner cutoff limsup is at fixed rectangular periods, then the periods grow. It evaluates a free reference limit, not the interacting logarithmic Ward family.
+
+- `reference_massless.md`, `reference_massless_pair.md`, `reference_scalar_hierarchy.md`, and `reference_massless_limit.md` with exact finite checkers: #304’s separate m=0 central-saddle route uses a single existential sufficiently high stiffness calendar, preceding the fixed-period cutoff limsup and the outer-volume limit. The renormalized massless scalar values are free. No logarithmic interacting trajectory or D10 completion is obtained.

@@ -638,3 +638,9 @@ attributed reviewer must assess this distinction and the proof.
 [issue]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/144
 [w5]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8014eea95b68db9e201be6f1b2e8929e86e68a15/n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md
 [response]: https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a901387556ac578738baa8c5e0c5360bcc865656/n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md
+
+- The #160 [first averaged gap packet](independent_w2_collar_review/20261129_c15_first_averaged_gap/README.md) uses the pinned native October law and supplied all-field positivity/gap to prove a volume-independent lower bound after one Gaussian block at fixed beta and zero bare mass. The finite-energy constant can deteriorate with beta; this is not a tuned mass or C15 interacting induction.
+
+- The #160 [native tag switch packet](independent_w2_collar_review/20261129_c16_native_tag_switch/README.md) evaluates the regular selector-wall jump on a moving fine history, including simultaneous changes and both endpoint decorations. If the plus side is H>0, the signed factor is the plus-minus jump times the signed H velocity. No volume-uniform integrated surface bound is supplied.
+
+- [#160 interacting body local influence](independent_w2_collar_review/20261129_c15_interacting_body_local_influence/README.md): the common-hybrid rooted log estimate needs a summable gauge-link influence before normalization. The exact extensive-volume counterexample tests fermion-only support, not genuinely gauge-supported W5.
