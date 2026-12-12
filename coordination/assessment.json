@@ -13,7 +13,7 @@
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 28.62,
+    "wilson_majorana": 28.6,
     "adjoint_overlap": 53.9
   },
   "headline_score": 70.4,
@@ -183,8 +183,8 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 1431,
-      "denominator": 50
+      "numerator": 143,
+      "denominator": 5
     },
     "adjoint_overlap": {
       "numerator": 539,
@@ -1877,7 +1877,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": true,
+      "main_only": false,
       "scope_review": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md"
     },
     {
