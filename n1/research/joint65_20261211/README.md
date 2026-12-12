@@ -1,5 +1,8 @@
 # Original-measure calibration and the inherited second-block scalar
 
+**Current continuation, 12 December 2026:** [Connected original-measure responses](connected_response_handoff_20261212.md) records the separately reviewed Wilson pressure-curvature response, complete overlap hard-link gradients, signed hard-field coercivity and joint covariance limit, and exact frame contact. The canonical scores remain Wilson 1752/25 = 70.08 and overlap 352/5 = 70.40; the target75 is still open. Earlier checkpoints below retain their historical scope and scores.
+
+
 ## Reviewed continuation: local scalar coefficients and second-lift responses
 
 This continuation starts from main
