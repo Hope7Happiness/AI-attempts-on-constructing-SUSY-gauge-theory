@@ -1,0 +1,38 @@
+{
+  "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "input_main": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+  "route": "adjoint_overlap",
+  "issue": 305,
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_progress",
+  "contributor": {
+    "identity": "ChatGPT GPT-6 Astra Pro /root",
+    "contribution": "Unconditional total-source-radius nonquadratic remainder corollaries, including equation (20a).",
+    "distinct_internal_ai_reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit"
+  },
+  "inputs": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope.md",
+      "git_blob": "00c51c9ee871d9667cdcf42cfedfa35d1a6a4d99",
+      "used": "Original complete joint source matrix, gap 1/156, real norm 159, full Berezin and scalar normalization."
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/local_mass_spurion_full_sources.md",
+      "git_blob": "f147a4b3a61fe622be2d04e432dcf75577bb3149",
+      "used": "Physical local-mass congruence, analytic square-root branch, full rescaled-row and pair contacts."
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/donor334-first-lift-review.md",
+      "git_blob": "d0bd21d8692ef4d1de681883eb755b874efed6f1",
+      "used": "Original full-collar gap, first-lift positive Pfaffian orientation, retained normalization."
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/all_source_first_lift_envelope_check.py",
+      "git_blob": "544ed6d9f78a37e6d56772f15bcbb805ded9e26a",
+      "used": "Pinned exact Q(sqrt(3)) exterior algebra implementation for finite source/sign replay."
+    }
+  ],
+  "reproduce_from_repository_root": "python3 -I -B n1/research/overlap_adjoint_20261205/check_actual_fiber_local_mass_connected.py",
+  "reproduce_from_staging": "python3 -I -B /workspace/scratch/807300edf870/overlap-work/check_actual_fiber_local_mass_connected.py --input-root /workspace/scratch/807300edf870/susy-lattice/n1/research/overlap_adjoint_20261205",
+  "review_scope": "Bounded analytic statements and exact finite controls only; no scientific score change, no physical Haar integration, no formal proof-assistant certification."
+}

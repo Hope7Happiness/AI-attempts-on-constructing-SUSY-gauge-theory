@@ -1,0 +1,39 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root/gate_audit",
+  "main_commit": "b269cb361075db617fe1ebf15dbb9d66de2fc45b",
+  "ledger_blob": "fd0c8040deacdd6d2a3aec4ee09ef941919d9c8e",
+  "workflow_blob": "5a1f912fd96800db1d5d61526882c886de4fd1f0",
+  "scope": "Read-only exact arithmetic and acceptance audit; no score or scientific status changes",
+  "routes": [
+    {
+      "route": "wilson_majorana",
+      "grade_total": "1752/25",
+      "completed_weight": "1012/25",
+      "partial_credit": "148/5",
+      "status_counts": {
+        "complete": 44,
+        "open": 3,
+        "partial": 39
+      },
+      "deficit_to_75": "123/25",
+      "remaining_B08_credit": "21/50",
+      "remaining_C14_C18_credit": "9/2",
+      "sum_if_B08_C14_C18_complete": "75"
+    },
+    {
+      "route": "adjoint_overlap",
+      "grade_total": "352/5",
+      "completed_weight": "204/5",
+      "partial_credit": "148/5",
+      "status_counts": {
+        "complete": 47,
+        "partial": 39
+      },
+      "deficit_to_75": "23/5",
+      "remaining_B08_credit": "1/10",
+      "remaining_C14_C18_credit": "9/2",
+      "sum_if_B08_C14_C18_complete": "75"
+    }
+  ],
+  "input_verification": "Exact immutable Git blobs were verified before publication."
+}

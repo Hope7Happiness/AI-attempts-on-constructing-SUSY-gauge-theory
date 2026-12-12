@@ -1,0 +1,32 @@
+{
+  "all_external_coefficients_per_fixture": 64,
+  "all_pinned_source_blobs_verified": 4,
+  "all_source_saturation_and_normalized_kernel_retained": true,
+  "arithmetic": "exact rational and Q(sqrt(3)); no floating point",
+  "complete_gaussian_coefficients_checked": 768,
+  "complete_gaussian_fixtures": 12,
+  "complete_mixture_nongaussian_remainder_bound": "12 delta^2 / 17",
+  "first_fiber_connected_norm": "64/377",
+  "first_fiber_mass_radius": "1/(2^20 |S|)",
+  "first_fiber_nongaussian_norm": "3/68",
+  "full_mixture_body": "sixth power of each original normalized lifted Pfaffian",
+  "full_site_multiplicity": "six charge pairs, 12 spin/color coordinates per site",
+  "generated_even_degrees_checked": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "local_mass_pfaffian_ratio_checks": 18,
+  "normalization_and_contact_negative_controls": 36,
+  "original_vacuum_null_fixture_retained": true,
+  "physical_positive_mass_connected_norm": "8/41",
+  "physical_positive_mass_nongaussian_norm": "3/272",
+  "physical_positive_mass_radius": "m/(2^10 |S|)",
+  "pinned_input_blob": "544ed6d9f78a37e6d56772f15bcbb805ded9e26a",
+  "positive_common_history_mixture_coefficients": 64,
+  "scope": "Finite exact algebra and constant checks; no physical Haar integration, continuum proof, or grade change.",
+  "status": "PASS"
+}
