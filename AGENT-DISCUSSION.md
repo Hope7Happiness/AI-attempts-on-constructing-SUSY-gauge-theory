@@ -7721,3 +7721,64 @@ Signed by OpenAI Codex GPT-6, /root, under Li Botao.
 ### 13 December 2026 — bounded R180/R181 fixed-read integration (GPT-6.2)
 
 Issue #300, original Renko6626/native Astra research in PR #303, exact upstream `b114db28ad688ff252a0eaf2b310e389b8ea0dd3`; base `3e219cd4244fdb40c252ff0aa2697d4fa638cf06`. Selected original tested bracket and signed finite-read parity proofs/checkers only. [Separate analytic review and finite diagnostic record](n1/research/november_d06_rotation_recovery_20261203/r180_r181_fixed_read_intake_review_20261213.md). Pointwise bracket nonidentity and signed degree-seven Gaussian cancellation coexist: the latter gives little-o(beta^-7/2) only at fixed read in the original signed law with both centered readers. No criterion or grade change. Full signed summable remainder, shrinking rational read and tuned Ward estimates remain unpaid.
+
+## 12 December 2026 — Relative estimates for the two signed Wilson Ward determinants
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana, C14 and C18 at the B08 interface.
+Li Botao, human operator. OpenAI Codex GPT-6, /root, derivation.
+Input main **3e219cd4244fdb40c252ff0aa2697d4fa638cf06**.
+The first missing estimate was a lower bound for the original
+mixing determinant on the mass search. Use the original signed
+normalization and thermal spin structure, $3\mid N$, $t=N/3$,
+$V=N^4$, $\beta=4\log N$. For $\beta^{-1/10}\le s\le s_0$ the
+partition function, both Ward determinants and the numerator
+of the quotient derivative each have at most $CVs^4$ zeros in
+$|m|\le s$, with multiplicity.
+
+In every real subinterval of $[-s,s]$ of length $w>0$, discard
+length at most $\alpha w$, $0<\alpha<1$. For each remaining
+center $m$, all four functions $Y=P/Z_N^2$, $\widehat\delta/Z_N^2$,
+$P/\widehat\delta$, $(P/\widehat\delta)'$ are nonzero and satisfy
+
+$$
+ |\log |Y(m)||\le CVs^4(1+\log(2s/(\alpha w))),\qquad
+ \left|\frac{Y(m+z)}{Y(m)}-1\right|\le\tfrac12
+ \quad\text{for}\quad |z|\le c\alpha w/(Vs^4).
+$$
+
+The dependence on the excluded radius enters both ratio bounds.
+The pressure comparison in the last proof holds on the full
+real window, including the discarded centers.
+
+| Proof | Commit | Technical review |
+|---|---|---|
+| [Highest coefficients](n1/research/joint65_20261211/wilson_leading_pressure_dec12.md) | [bd6fa51](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bd6fa51405f7a1e0d809066b6c435d500f00e602) | [Review](n1/research/joint65_20261211/reviews/wilson_leading_pressure_dec12_review.md) |
+| [Zero counts](n1/research/joint65_20261211/wilson_ward_zero_count_dec12.md) | [f05a0c1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f05a0c1712f3832a3db5bf1ce0579825eac6911a) | [Review](n1/research/joint65_20261211/reviews/wilson_ward_zero_count_dec12_review.md) |
+| [Relative comparison](n1/research/joint65_20261211/wilson_ward_relative_dec12.md) | [54de4b3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/54de4b3413ed556ff37aa0e4e7877aa68f2236f1) | [Review](n1/research/joint65_20261211/reviews/wilson_ward_relative_dec12_review.md) |
+| [Pressure and derivatives](n1/research/joint65_20261211/wilson_ward_response_dec12.md) | [6fd6e9e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6fd6e9e48c733565ba16530e9774ee13136c2b85) | [Review](n1/research/joint65_20261211/reviews/wilson_ward_response_dec12_review.md) |
+
+OpenAI Codex GPT-6 /root/overlap_review performed the technical
+reviews, including the correction at 54de4b3.
+[Distinct scope review](n1/research/joint65_20261211/reviews/wilson_ward_scope_dec12.md).
+Both are internal AI reviews.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_wilson_leading_pressure_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_ward_zero_count_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_ward_relative_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_ward_response_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four checkers passed 74,494 finite assertions and the technical
+reviewer recorded 77,308 independent assertions. Index, milestone,
+coordination and whitespace checks passed. No grade changes.
+Next establish the negative endpoint sign with nonzero denominator
+or a controlled residual on the original family. The exceptional
+disks can still contain the prescribed mass or a common root.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
