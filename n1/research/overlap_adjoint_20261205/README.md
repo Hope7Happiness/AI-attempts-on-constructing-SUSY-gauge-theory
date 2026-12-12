@@ -681,3 +681,20 @@ conditional estimates still require a spatially summable, sector-sensitive
 bound on the full gauge integral with the physical massless denominator.
 No complete next-input admission or arbitrary-depth theorem is claimed.
 B08.5 and C14--C18 retain their existing grades and scores.
+
+The [original flat-fiber calculation](flat_fiber_influence_obstruction.md)
+tests a direct combination of these two conditional estimates. At fixed
+finite cutoff and then large coupling, the one-link Wasserstein influence
+on each shared-plaquette pair has lower limit at least `1/6`. The exact
+original tree has 240 free links and 486 faces per cell. Its absolute
+comparison matrix has spectral-radius lower limit at least `71/30 > 1`.
+No positive weighting of individual link distances yields a contraction.
+The distinct total-variation comparison has lower limit at least `71/5`.
+The complete collar and lifted Pfaffian remain in the conditional law.
+This excludes that absolute one-link comparison method; it leaves signed
+cancellations, genuinely new joint updates and block arguments available.
+It does not exchange the fixed-cutoff limit with the physical trajectory.
+The [review](flat_fiber_influence_obstruction_review.md),
+[exact checker](check_flat_fiber_influence_obstruction.py), and
+[review receipt](flat_fiber_influence_obstruction_review_receipt.json)
+record the proof, six immutable inputs and complete finite geometry.

@@ -6478,6 +6478,25 @@ Exact checks include 6,561 classical covariance comparisons, 4,096 complete
 connected coefficients, 495 quartic identities and six negative controls.
 Replays are not counted as new primary assertions.
 
+**Exact test of the proposed overlap bridge.** On the original flat hard
+fiber, the one-link Wasserstein influence of each shared-plaquette pair has
+large-coupling lower limit `1/6` at every fixed admitted cutoff. The actual
+tree has face counts `42,174,30,240` for one through four free edges. Its
+absolute comparison matrix therefore has spectral-radius lower limit
+`71/30 > 1`; positive per-link weights cannot make it contractive. The
+separate total-variation comparison has lower bound `71/5`. The proof
+retains the full smooth collar and lifted Pfaffian in the Laplace limit.
+It excludes the proposed absolute one-link comparison, not general joint
+mixing or a new block argument, and makes no claim about an exchanged
+cutoff/coupling limit.
+[Proof](n1/research/overlap_adjoint_20261205/flat_fiber_influence_obstruction.md)
+and [review](n1/research/overlap_adjoint_20261205/flat_fiber_influence_obstruction_review.md).
+The independent exact enumeration reproduces all 3,840 free links, 7,776
+faces, 144 full color-Hessian entries and 64 tangent fixtures; all six
+immutable source blobs are checked. Root also independently enumerated the
+same tree before reading the author's table. These are finite checks of
+the geometry and identities; the full-amplitude limit has a written proof.
+
 **Remaining acceptance.** Neither the signed pressure nor the conditional
 overlap estimates control the full normalized massless physical source
 hierarchy and its calibrated arbitrary-depth integration. The charge-orbit
