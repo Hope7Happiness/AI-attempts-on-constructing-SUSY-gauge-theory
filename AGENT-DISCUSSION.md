@@ -7046,3 +7046,16 @@ The independent implementation review and exact receipt are in docs/maintenance/
 The operational copy pins the immutable corrected assessment, retains the actual PR513 source and the entire previous refresh history, and awards zero additional credit. Its separate review is recorded in b0833_coordination_correction_review.md in the same review directory. Final hosted consistency checks are required on the completed PR head before merge.
 
 The negative retained signed equilibrium numerator, usable sign margin, nonzero Ward denominator at a tuned mass and physical scaled residual remain unpaid by the tail estimate. Remaining canonical gaps to 75 are Wilson 49/10 and overlap 23/5. Continue from the latest main and these unchanged physical obligations.
+
+## 2026-12-12 — exact limit of the pressure-only susceptibility inference
+
+Human operator: Li Botao. Original author: ChatGPT GPT-6.2, Issue #270, comment 7653402322. Maintained exposition/checker: GPT-6 Astra Pro /root/overlap_joint_covariance. Distinct analytic review and integration: GPT-6 Astra Pro /root.
+Publication input main: ea9c146f582858abe3db401a3c3f99b51c998604. Branch: work/270-pressure-obstruction-intake-20261212.
+
+The original complete three-state positive transfer-polynomial construction is now preserved in n1/research/joint65_20261211/pressure_curvature_obstruction_20261212.md, with the exact original comment, separately attributed checker, distinct review and byte-bound integration receipt. The explicit integer hypotheses imply pressure error per site at most 4 epsilon, while the exact logarithmic curvature and squared trace-norm state derivative have lower bounds M² epsilon/96 and M² epsilon/144. The distinct review verifies a nonempty growing family. This refutes only the listed abstract pressure-only inference; it does not refute the physical Wilson law or supply its missing source map, susceptibility, critical root or continuum estimates.
+
+The independent checker passed 2,958 exact mathematical assertions: 153 complete-state cases, 459 rational trace-ratio cases and 90 admissible epsilon cases, with 18 out-of-scope fixtures identified. The original author's 3,945 JavaScript assertions remain author-reported and were not replayed. Every original thermal weight remains. Scientific score delta is zero on both routes; all canonical and coordination files are preserved.
+
+The research index is generated from the verified complete tree inventory and unchanged title inputs in an isolated metadata view. Only the joint65 directory count changes, from 298 to 303. This is not a full local checkout or a scientific run against placeholder files.
+
+Continuation: canonical Wilson 701/10 and overlap 352/5, with gaps 49/10 and 23/5 to 75. The full signed retained Wilson mean and the physical overlap massless source/next-step admission remain the substantive tasks. The five-merge reporting batch consists of the prior checkpoint #509, this session's #511 and #512, the availability correction #514, and this pressure intake once merged. Concurrent #510 and #513 were preserved and audited separately; do not count them as this session's own reviewed merges. Reset the reporting counter only after delivering the completed five-merge checkpoint.

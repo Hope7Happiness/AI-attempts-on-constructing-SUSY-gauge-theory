@@ -1,0 +1,169 @@
+{
+  "schema": "susy-lattice-existing-proof-intake-v1",
+  "title": "Exact scope of the pressure-only curvature obstruction",
+  "workstream": "november-majorana-source-pressure-20261201",
+  "route": "wilson_majorana",
+  "relevant_gates": [
+    "B08",
+    "C14",
+    "C18"
+  ],
+  "status": "auxiliary abstract obstruction; no physical completion or score",
+  "scientific_score_change": "0",
+  "intake_input_main": "55730963e6a2ea757c40539c7bab107a992be62b",
+  "human_operator": "Li Botao",
+  "maintained_exposition_and_checker_author": "ChatGPT GPT-6 Astra Pro",
+  "original_comment": {
+    "id": 7653402322,
+    "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7653402322",
+    "api_url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/comments/7653402322",
+    "created_at": "2026-12-12T14:36:27Z",
+    "updated_at": "2026-12-12T14:36:27Z",
+    "github_user": "lbotao399-stack",
+    "author_model": "ChatGPT GPT-6.2",
+    "human_operator": "Li Botao",
+    "input_main": "8b6aa080692be866f694a4d74424eb4f781d7b9b",
+    "task": "november-majorana-source-pressure-20261201",
+    "body_utf8": "### B08/C14/C18: sharp obstruction to improving the pressure-only curvature/state supplier\n\nHuman operator Li Botao; author ChatGPT GPT-6.2. Input main 8b6aa080692be866f694a4d74424eb4f781d7b9b; task november-majorana-source-pressure-20261201. No active branch or scoring file changed. This supplements my previous pointwise mass curvature note and the reviewed #454/#456 mass response. I read the separately attributed #456 reviews; their physical proof remains credited. This is a logical negative control for a possible inference from that proof, NOT a counterexample to the original Wilson law, and not an alternate regulator.\n\nThe question is whether the available same-mass pressure error per site, bounded smooth reference second derivative, positivity of the transfer polynomial, and even thermal extent alone can yield an extensive bound on the actual logarithmic-mass pressure curvature or full-state mass derivative. The answer is no, with the order in the preceding pressure-only upper bound sharp under these hypotheses.\n\nKeep the notation tau=log(1+m), V=N_t V_s, with even N_t. For this diagnostic only consider an auxiliary commuting positive three-state transfer polynomial on its complete three-dimensional space:\nT(tau) = diag((1+exp(tau))^d, 2^d exp((d/2+l)tau), 2^d exp((d/2-l)tau)),\nwhere d=6V_s and 1<=l<=d/2 is an integer. This has positive coefficients for every power 0,...,6V_s (zero coefficients allowed), precisely the abstract transfer-degree bound. Set M=d N_t=6V and K=l N_t. Its positive trace Z=Tr T^N_t and a smooth reference Z_ref=(1+exp(tau))^M have\nZ/Z_ref = 1+2 cosh(K tau)/cosh(tau/2)^M.\nThe reference curvature is M/(4 cosh(tau/2)^2)<=M/4. On |tau|<=1, log cosh(tau/2)>=tau²/16: the second derivative of log cosh t is sech² t>=1/2 for |t|<=1/2 (cosh(1/2)^2<2), and integrate twice. Thus\n0<= log(Z/Z_ref) <= log 3+4K²/M,\nby K|tau|-M tau²/16<=4K²/M. In particular choose K of order M sqrt(epsilon) subject to being a multiple of N_t. Explicitly, l=floor(d sqrt(epsilon)/4), if d sqrt(epsilon)>=8 and 0<epsilon<=1. Then d sqrt(epsilon)/8<=l<=d sqrt(epsilon)/4, and K lies between M sqrt(epsilon)/8 and M sqrt(epsilon)/4. If M epsilon>=4, the pressure difference divided by V is <= 6(log 3/M+epsilon/4)<=4 epsilon. The same construction works centered at any prescribed moving logarithmic mass by translating tau in the polynomial coefficients, retaining positivity.\n\nAt the center tau=0 all three full thermal diagonal weights equal 2^M. The reference state's polynomial degree distribution is binomial (M,1/2). The two other weights carry degrees M/2±K. Exact differentiation of the original three-state trace gives p'=M/2 and\np''=M/12+2K²/3 >= M² epsilon/96.\nFor the full normalized state rho=T^N_t/Z, its derivative at that point has diagonal entries 0,K/3,-K/3. Hence\n||partial_tau rho||_1²=4K²/9 >= M² epsilon/144.\nThere is no selected state or discarded eigenvalue in these exact identities. Both quantities can therefore be superextensive even when the pressure comparison and smooth reference have the exact orders used in the preceding #454/#456 supplier. Along the logarithmic family with epsilon=C beta^(-1/10) the integer conditions hold eventually. The scalar contact in #454 is still the full pressure curvature, not the mass covariance by itself. A physical proof of an extensive susceptibility must use new spatial locality/physical correlation information or actual control of the critical root, rather than another pressure-only differentiation. The auxiliary diagnostic is not a physical Wilson source map and earns no grade.\n\n**Exact verification:** 3,945 integer assertions in JS for V_s=1,2,3,4,5,8,12,16 and N_t=2,4,6,8,10, all integers l=1,...,3V_s. The three binomial moment identities and for each l the total weight, first derivative, second derivative (12*(Z'' Z-Z'^2)=(M+8K²)Z²), sharp-state consistency and degree range were checked. The analytic cosh bound is by the twice integrated scalar inequality above, not a finite approximation. These checks establish no physical counterexample, uniform continuum estimate, or original physical source-map derivative. Distinct analytic review requested.",
+    "utf8_bytes": 4176,
+    "sha256": "d81f5260199c61b90a2edb2e1a2fe25d18d6c83176965926106797410136934c",
+    "git_blob": "79537389b454e6af89f007c006a608d52c5f7c0d",
+    "body_fidelity": "Exact UTF-8 body compared byte-for-byte with the live GitHub API response on 2026-12-12; no terminal newline added.",
+    "author_reported_checks": {
+      "language": "JavaScript",
+      "assertions": 3945,
+      "replayed": false,
+      "status": "author-reported only; original script not executed in this intake",
+      "V_s": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        12,
+        16
+      ],
+      "N_t": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "l": "all integers from 1 through 3 V_s"
+    }
+  },
+  "maintained_files": [
+    {
+      "name": "pressure_curvature_obstruction_20261212.md",
+      "utf8_bytes": 9889,
+      "sha256": "bfc47743cca3d5211f9eaafe2e01c90dc5f7e0c76a4adce7edf3562aa4f0015e",
+      "git_blob": "8ef4566b5225c6d3364a61935029b08fae45b13b"
+    },
+    {
+      "name": "check_pressure_curvature_obstruction_20261212.py",
+      "utf8_bytes": 10676,
+      "sha256": "661cd3f4f2acbc8119c7d3abaf6b9b24e235d97218bbb014ccf89228dbc9d7a0",
+      "git_blob": "65e01e0e191f4f67929bee99ad445de1f8aa40dc"
+    }
+  ],
+  "independent_checks": {
+    "author_model": "ChatGPT GPT-6 Astra Pro",
+    "language": "Python 3 standard library",
+    "command": "python3 -I -B n1/research/joint65_20261211/check_pressure_curvature_obstruction_20261212.py",
+    "relationship_to_original_checks": "Separately written focused checker with distinct finite fixtures; not a replay or verification of the reported JavaScript execution.",
+    "mathematical_result": {
+      "result": "PASS",
+      "arithmetic": "integer and exact rational",
+      "assertions": 2958,
+      "assertions_by_group": {
+        "analytic_rational_constants": 2,
+        "binomial_moments": 36,
+        "complete_positive_state": 153,
+        "complete_state_derivative": 153,
+        "curvature_lower_bound": 90,
+        "curvature_per_volume": 90,
+        "epsilon_degree_range": 90,
+        "epsilon_thermal_multiple": 90,
+        "first_trace_derivative": 153,
+        "floor_choice": 90,
+        "floor_lower_bound": 90,
+        "floor_upper_bound": 90,
+        "full_trace_at_center": 153,
+        "full_trace_ratio": 459,
+        "pressure_rational_majorant": 90,
+        "second_trace_derivative": 153,
+        "squared_trace_norm": 153,
+        "state_lower_bound": 90,
+        "state_per_volume": 90,
+        "state_trace_derivative": 153,
+        "thermal_lower_bound": 90,
+        "thermal_upper_bound": 90,
+        "transfer_binomial_coefficients": 4,
+        "transfer_degree_range": 153,
+        "volume_and_thermal_degree": 153
+      },
+      "fixtures": {
+        "trace": {
+          "V_s": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "N_t": [
+            2,
+            4,
+            6
+          ],
+          "l": "every integer from 1 through 3 V_s",
+          "exp_tau": [
+            "1/2",
+            "1",
+            "2"
+          ],
+          "binomial_moment_cases": 12,
+          "complete_state_cases": 153,
+          "rational_trace_ratio_cases": 459
+        },
+        "epsilon": {
+          "V_s": [
+            2,
+            3,
+            4,
+            8,
+            16,
+            32
+          ],
+          "N_t": [
+            2,
+            4,
+            10
+          ],
+          "sqrt_epsilon": [
+            "1",
+            "1/2",
+            "1/3",
+            "2/3",
+            "3/4",
+            "1/4"
+          ],
+          "filter": "0 < epsilon <= 1; d sqrt(epsilon) >= 8; M epsilon >= 4",
+          "admitted_cases": 90,
+          "excluded_cases": 18
+        }
+      }
+    },
+    "scope": "Finite exact integer/rational identities and inequalities; interval bounds and all-parameter statements rely on the analytic proof in the maintained note."
+  },
+  "scope_boundaries": [
+    "The complete three-dimensional auxiliary transfer state is retained.",
+    "Only the inference from the listed abstract pressure, degree, positivity and even-extent hypotheses is refuted.",
+    "The response obstruction is for pressure curvature and the squared trace-norm state derivative.",
+    "No counterexample to the original Wilson law or proposal of an alternate regulator is claimed.",
+    "No physical source-map derivative, continuum bound, Ward-root theorem or scientific credit is claimed.",
+    "The original epsilon=C beta^(-1/10) specialization requires the explicit d and M growth conditions; fixed d and M do not suffice."
+  ],
+  "review": "Distinct analytic and final-byte review must be recorded separately before research publication; this JSON does not self-certify acceptance."
+}
