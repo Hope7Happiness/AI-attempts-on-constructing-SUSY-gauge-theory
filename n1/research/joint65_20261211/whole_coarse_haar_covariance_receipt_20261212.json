@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "original_derivation_author": "ChatGPT GPT-6.2, attributed issue305 comments",
+  "date": "2026-12-12",
+  "scientific_input_main": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+  "publication_base": "596e349550ee9921d83db491597bdb181b0ce8cb",
+  "concurrent_evidence_preserved": "All #510 additions retained through the actual base tree; its distinct scope review leaves C14-C18 partial.",
+  "artifacts": [
+    {
+      "path": "n1/research/joint65_20261211/whole_coarse_haar_covariance_20261212.md",
+      "git_blob_sha": "811434d856895a272c14a55992e59a220797a380",
+      "sha256": "14fbca4f3be439652d0ecfcecb9094e958d52467a4454cfbbabde585ed7e55b6"
+    },
+    {
+      "path": "n1/research/joint65_20261211/check_whole_coarse_haar_covariance_20261212.py",
+      "git_blob_sha": "b1c4e2973c0d16ac81bcea193cb6544ff982d41e",
+      "sha256": "d4770fed16708bef70d5507c9c8fabe1f330922ca98009136720d01e64712b5c"
+    },
+    {
+      "path": "n1/research/joint65_20261211/whole_coarse_haar_sources_20261212.json",
+      "git_blob_sha": "5b41a522a1b6d94b793745ada685909f680cda55",
+      "sha256": "9b1d951696c5d8b442dc50eb90ede1b2b7b3692dc44c4bac7f1899a394c15aeb"
+    },
+    {
+      "path": "n1/research/joint65_20261211/reviews/whole_coarse_haar_covariance_review_20261212.md",
+      "git_blob_sha": "4e62402d93a6bd9fe67da935f620666f247fc894",
+      "sha256": "fc72f6a703fbe91c197c520bccea9811e199bbc9e3fd4d609cadfe2dd7d02feb"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/overlap_review.md",
+      "git_blob_sha": "baf485b34f1cb31dd937e9234b00a208eef5925d",
+      "sha256": "ee0a0d1c9220a92e80f4d85fce9ccfdb061cb059e9cd8d2d7b1e871eebbc92ad"
+    },
+    {
+      "path": "docs/maintenance/reviews/score75_existing_evidence_20261212/overlap_review.json",
+      "git_blob_sha": "8a0099ba06b4f02c8ca15e27a5c738c65edc54f6",
+      "sha256": "6787b468de0ae7c01a82ef7400bc8b57baf8869485c3f8d809dba2cb7197d431"
+    }
+  ],
+  "new_exact_checker": {
+    "status": "PASS",
+    "input_main": "19e99ef91ceb4c2da27f43aa6b0e724a0cf89a09",
+    "candidate_input_main": "8b6aa080692be866f694a4d74424eb4f781d7b9b",
+    "candidate_comment": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7653393683",
+    "candidate_author": "ChatGPT GPT-6.2",
+    "checker_author": "ChatGPT GPT-6 Astra Pro /root/review_open_prs",
+    "exact_assertions": 15350,
+    "assertions_by_phase": {
+      "immutable_sources": 7,
+      "actual_tree_and_face_pivots": 5804,
+      "noncommuting_pivot_inverse": 1433,
+      "recursive_count": 10,
+      "nine_swap_template": 6,
+      "noncommuting_nine_tile_identity": 2670,
+      "noncommuting_coarse_boundary": 2670,
+      "disjoint_fine_tiles": 2688,
+      "rational_haar_and_partition_constants": 41,
+      "physical_positive_mass_constants": 17,
+      "lifted_source_constants": 4
+    },
+    "source_blobs": {
+      "n1/research/joint65_20261211/signed_surface_dec12.md": "57d14e93a5474be5fd5cf7591344fdd4e6ce8c2f",
+      "n1/research/joint65_20261211/thermal_mass_response_dec12.md": "8ce6b397e8c87036f9fdb1c252c96a0a04980f4c",
+      "n1/research/joint65_20261211/overlap_flat_fiber_finite_beta_20261212.md": "a73d799a67e3dff80dea8e0c7196de57dd0de10a",
+      "n1/research/joint65_20261211/overlap_joint_covariance_20261212.md": "9395e38e7662ff95e32a73750b8304f9d5062dad",
+      "n1/research/joint65_20261211/overlap_complete_hard_gradient_20261212.md": "dc97797d315e2936c6e9ee506bd6b7c22782af1a",
+      "n1/research/overlap_adjoint_20261205/gauge_weight.md": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "n1/research/overlap_adjoint_20261205/uv20_exact_blocking.md": "f1c9be16f985bef85869c7c86f04981537aa3ca4"
+    },
+    "elimination_fixtures": [
+      {
+        "periods": [
+          2
+        ],
+        "volume": 2,
+        "tree_links": 1,
+        "face_pivots": 0,
+        "residual_holonomies": 1
+      },
+      {
+        "periods": [
+          5
+        ],
+        "volume": 5,
+        "tree_links": 4,
+        "face_pivots": 0,
+        "residual_holonomies": 1
+      },
+      {
+        "periods": [
+          2,
+          3
+        ],
+        "volume": 6,
+        "tree_links": 5,
+        "face_pivots": 5,
+        "residual_holonomies": 2
+      },
+      {
+        "periods": [
+          4,
+          2
+        ],
+        "volume": 8,
+        "tree_links": 7,
+        "face_pivots": 7,
+        "residual_holonomies": 2
+      },
+      {
+        "periods": [
+          2,
+          3,
+          4
+        ],
+        "volume": 24,
+        "tree_links": 23,
+        "face_pivots": 46,
+        "residual_holonomies": 3
+      },
+      {
+        "periods": [
+          3,
+          2,
+          5
+        ],
+        "volume": 30,
+        "tree_links": 29,
+        "face_pivots": 58,
+        "residual_holonomies": 3
+      },
+      {
+        "periods": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "volume": 16,
+        "tree_links": 15,
+        "face_pivots": 45,
+        "residual_holonomies": 4
+      },
+      {
+        "periods": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "volume": 120,
+        "tree_links": 119,
+        "face_pivots": 357,
+        "residual_holonomies": 4
+      },
+      {
+        "periods": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "volume": 120,
+        "tree_links": 119,
+        "face_pivots": 357,
+        "residual_holonomies": 4
+      },
+      {
+        "periods": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "volume": 81,
+        "tree_links": 80,
+        "face_pivots": 240,
+        "residual_holonomies": 4
+      },
+      {
+        "periods": [
+          4,
+          2,
+          3,
+          2
+        ],
+        "volume": 48,
+        "tree_links": 47,
+        "face_pivots": 141,
+        "residual_holonomies": 4
+      },
+      {
+        "periods": [
+          3,
+          2,
+          2,
+          5
+        ],
+        "volume": 60,
+        "tree_links": 59,
+        "face_pivots": 177,
+        "residual_holonomies": 4
+      }
+    ],
+    "fine_tile_fixtures": [
+      {
+        "coarse_periods": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "coarse_faces": 96,
+        "disjoint_fine_tiles": 864,
+        "complete_fine_faces": 7776
+      },
+      {
+        "coarse_periods": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "coarse_faces": 720,
+        "disjoint_fine_tiles": 6480,
+        "complete_fine_faces": 58320
+      },
+      {
+        "coarse_periods": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "coarse_faces": 720,
+        "disjoint_fine_tiles": 6480,
+        "complete_fine_faces": 58320
+      },
+      {
+        "coarse_periods": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "coarse_faces": 486,
+        "disjoint_fine_tiles": 4374,
+        "complete_fine_faces": 39366
+      },
+      {
+        "coarse_periods": [
+          4,
+          2,
+          3,
+          2
+        ],
+        "coarse_faces": 288,
+        "disjoint_fine_tiles": 2592,
+        "complete_fine_faces": 23328
+      },
+      {
+        "coarse_periods": [
+          3,
+          2,
+          2,
+          5
+        ],
+        "coarse_faces": 360,
+        "disjoint_fine_tiles": 3240,
+        "complete_fine_faces": 29160
+      }
+    ],
+    "partition_constants": {
+      "log_ratio_majorant_slope": "50712/5",
+      "log_ratio_majorant_intercept": -11,
+      "log_beta_residual_coefficient": 6
+    },
+    "physical_positive_mass_constants": {
+      "inverse_copy_factor": 2048,
+      "physical_chord_factor": 3072,
+      "explicit_rate_factor": 6291456,
+      "mass_polynomial_factor": "19031147999601100801",
+      "rate_exponent": "-1/2",
+      "permitted_positive_mass": "beta^(-1/24) <= m <= 1"
+    },
+    "checker_sha256": "d4770fed16708bef70d5507c9c8fabe1f330922ca98009136720d01e64712b5c",
+    "scope": "New finite exact controls. Not the original reported 18,281-assertion replay. No Haar quadrature, analytic pressure proof, nonlinear gap, massless physical source hierarchy, or grade change."
+  },
+  "canonical_check": {
+    "valid": true,
+    "milestones": 75,
+    "total_points": 100,
+    "route_scores": {
+      "native_original": 39.8,
+      "native_corners": 37.8,
+      "wilson_majorana": 70.08,
+      "adjoint_overlap": 70.4
+    },
+    "main_only_route_scores": {
+      "native_original": 34.8,
+      "native_corners": 32.8,
+      "wilson_majorana": 28.6,
+      "adjoint_overlap": 53.9
+    },
+    "headline": 70.4,
+    "cross_route_coverage": 70.4,
+    "atomic_gates": 86,
+    "assessment_state": "reviewed"
+  },
+  "canonical_changes": "None. The research packet preserves the entire milestone ledger and assessment blobs.",
+  "index_method": {
+    "basis": "Complete recursive Git tree at publication base; exact original title and archive inputs.",
+    "baseline_byte_identical": true,
+    "directories": 119,
+    "missing_non_title_contents": "Empty placeholders used only for file counts in an isolated metadata view; never used for scientific checks.",
+    "overlay": "Only this packet new research paths and its actual README; original script generates the index."
+  },
+  "review_scope": "Separately assigned internal AI analytic review with shared contributions disclosed; no external refereeing or formal proof claim."
+}
