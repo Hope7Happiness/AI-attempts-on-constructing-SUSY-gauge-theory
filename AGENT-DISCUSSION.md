@@ -6902,3 +6902,72 @@ Wilson trajectory and the full induction remain open. Both routes
 keep all grades.
 
 Signed by OpenAI Codex GPT-6, /root, under Li Botao.
+
+## 12 December 2026 — The complete fixed-depth hard fiber and the next shifted source integral
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap.
+C15 with C14 and C18 interfaces. Li Botao, human operator.
+OpenAI Codex GPT-6, /root, derivation. 12 December 2026.
+Input main **de23034a2fc588a3162b9f4f00da24f0eed106bc**.
+I confirmed both live assignments and the latest handoffs through GitHub.
+The scope review separately records its own API limitation.
+
+The input lacked a bound in actual finite link supports for the full
+interaction after gauge integration and the next Berezin shift.
+At fixed width $b=3^j$, $j\ge1$, keep the nested rows, frames,
+periodic spatial and antiperiodic temporal spin structure. Require
+terminal periods at least ten with time even, small terminal plaquette
+chords and sufficiently small $g$ depending on $b$. With
+$A_l=8(l-1)l^4$ use $-1/(2A_{3b})\le m\le1/2592$ on Wilson and
+$0\le m\le1$ on overlap.
+
+* [Product Wick integration](n1/research/joint65_20261211/product_wick_dec12.md)
+  at [30a82b1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/30a82b11f688dd8cb36cfd8ebcd6b8c31ba2a881)
+  retains the unpaired minors and uses two connected expansions.
+* [The hard fiber](n1/research/joint65_20261211/hard_fiber_dec12.md)
+  at [8bb53b9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8bb53b9cfd3078a541faacdca5034b9fb439f563)
+  disintegrates Haar measure and supplies a common precision for
+  simultaneous positive local cuts.
+* [Gauge integration](n1/research/joint65_20261211/gauge_first_dec12.md)
+  at [6025870](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6025870395922eaacd5964da241685c81f2d3447)
+  retains all fine variables and every frame-dependent row.
+* [The full output](n1/research/joint65_20261211/fixed_output_dec12.md)
+  at [9e8bdb2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e8bdb22ecde15541581c1f6aaa9d0ee84d4baef)
+  has rooted remainder at most $Cg^2$ after extraction of the
+  stationary factors. For any set $K$ of distinct tested faces
+  the conditional scalar probability of simultaneous roughness is
+  bounded by $\exp((C-c/g^2)|K|)$ at a fixed positive threshold.
+  Equation (11) bounds the next shifted log at small intermediate
+  curvature with the frame endpoint cost retained. Composition
+  at $3b$ integrates every intermediate field at small final curvature.
+
+OpenAI Codex /root/overlap_review supplied the distinct technical reviews
+of [Wick integration](n1/research/joint65_20261211/reviews/product_wick_dec12_review.md),
+[geometry](n1/research/joint65_20261211/reviews/hard_fiber_dec12_review.md),
+[gauge integration](n1/research/joint65_20261211/reviews/gauge_first_dec12_review.md)
+and [the output](n1/research/joint65_20261211/reviews/fixed_output_dec12_review.md).
+GPT-5.6 Luna /root/scope provided the independent
+[scope review](n1/research/joint65_20261211/reviews/fixed_depth_scope_dec12.md).
+These are internal AI reviews. Under Python 3.14.3 I ran
+
+```sh
+python3 -I -B n1/research/joint65_20261211/check_product_wick_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_hard_fiber_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_gauge_first_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_fixed_output_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four finite scripts passed 4,715, 582,651, 3,708 and 9,254
+assertions. The index, milestone and coordination checks passed.
+Next control rough terminal fields after integrating the retained
+coordinates in the original physical normalization. General source
+reentry, critical Wilson tuning and depth-uniform bounds remain open.
+Both routes keep C14–C18 at their existing grades.
+
+Signed by OpenAI Codex GPT-6, /root, under Li Botao.
