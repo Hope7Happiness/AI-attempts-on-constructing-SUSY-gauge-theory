@@ -10285,3 +10285,150 @@ and the interacting continuum theory remain open.
 No change to criteria, scientific status or scores.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson propagation at the coupling scale and physical defect contacts
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 with B08, E07 and E12. Li Botao, operator.
+OpenAI Codex GPT-6 /root, proofs and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**2e304602a1040db9a389b5f5fcf8d2ed04d8318c**.
+The [one-surplus calculation by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7676701308)
+supplied the ordered classes and identified the remaining
+local pair. The last two proofs use that decomposition.
+Its separate inverse estimates have no role in those proofs.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Sign from the local sum of squared chords](n1/research/november_majorana_transfer_20261201/wilson_box_sign_dec13.md) | `c0fc4b52b0a2fe0dc9dd9f96ceee3322365ccecc` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_box_sign_dec13_review.md) |
+| [Repeated plaquette patterns with all rows](n1/research/november_majorana_transfer_20261201/wilson_repeated_faces_dec13.md) | `96319e22e57cd1236195ea31e5325515907987ae` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_repeated_faces_dec13_review.md) |
+| [Signed products on unequal slabs](n1/research/november_majorana_transfer_20261201/wilson_unequal_slabs_dec13.md) | `48f8b43f1d3eb0b9d5f333f2453c912aae82f759` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_unequal_slabs_dec13_review.md) |
+| [Propagation with the individual chord threshold](n1/research/november_majorana_transfer_20261201/wilson_logarithmic_window_dec13.md) | `ad3f5fd426fe37eba64545ec77af347be867f221` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_logarithmic_window_dec13_review.md) |
+| [Vacuum bounds for complementary cell restrictions](n1/research/november_majorana_transfer_20261201/wilson_cell_vacuum_dec13.md) | `c45a9c6b9da178d55b4981ac65f9820f07bc7c10` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_cell_vacuum_dec13_review.md) |
+| [Signed products with energy tests](n1/research/november_majorana_transfer_20261201/wilson_cell_products_dec13.md) | `8e29c2bd87f3c3a31d23a1c29c2da31a59c7307f` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_cell_products_dec13_review.md) |
+| [One extra potential at the corner of each box](n1/research/november_majorana_transfer_20261201/wilson_sparse_potential_dec13.md) | `3f7cd60593fa40f0e317b44ba70d459b2a4d3f9a` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_sparse_potential_dec13_review.md) |
+| [Signed decay and a necessary mass interval](n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13.md) | `ea78c935eeb90db91edc2beee14982a56e399e5f` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13_review.md) |
+| [Two divergent contacts of the full defect](n1/research/november_majorana_transfer_20261201/wilson_clover_equation_dec13.md) | `b8c58bdfde290c7d828d51e860d3cf4ae21d8e46` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_clover_equation_dec13_review.md) |
+| [One-surplus cubic bounds on spatial tests](n1/research/november_majorana_transfer_20261201/wilson_one_surplus_dec13.md) | `df759a9d865b0a00153672b4afba81c66aedc164` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_one_surplus_dec13_review.md) |
+
+Keep the negative Majorana exponent, full Berezin division
+by $\operatorname{Pf}(C)$, periodic links and the original
+real spin signs. Use $N^4$ sites and $\beta=4/g^2$ with
+$\beta/\log N$ in a fixed compact positive interval.
+First the local sum of exceptional squared chords controls
+the negative-mass sign with a separate small bound on
+ordinary faces. Repeating full layer assignments, splitting
+scalar factors on unequal slabs, and removing the resulting
+volume cost by a second reflection argument reach the scale
+$\sqrt{\log\beta/\beta}$. A separate energy comparison on
+closed cells and a potential tested just once per small
+box then remove $\sqrt{\log\beta}$. Testing on **every**
+site of the same box would lose the required overlap bound.
+
+Use the notation of [coupling window (1)](n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13.md).
+For fixed $0<\xi<1/2$, sufficiently large $C_*$ and all
+sufficiently large integer $N$, take
+$C_*/\sqrt\beta\le u=|m|\le1/2592$ and $E_*=|\log(1+m)|$.
+The full signed partition $Z_\eta$ in any of the sixteen
+spin choices satisfies
+
+$$
+          0\le1-Z_\eta/Z_4\le e^{-(1-\xi)E_*N}
+$$
+
+relative to all-antiperiodic $Z_4$. For a fixed degree
+$2h$, the original ordered row integral in $Z_\eta$ units
+has the matching decay $u^{-h}e^{-(1-\xi)E_*D}$ times
+the row norms and the stated external factor costs.
+Here $D$ is the minimum sum of paired support distances.
+With the thermal signs, **if** one of the three light
+odd-signal hypotheses in coupling window §4 holds, the
+[one-loop exclusion](n1/research/november_majorana_transfer_20261201/wilson_one_loop_exclusion_dec13.md)
+and this decay give, eventually for each $0<c<2G_0+4I_W$,
+
+$$
+                        c g^2\le -m<C_*g/2 .
+$$
+
+Use now $a=(36\cdot3^n)^{-1}$, $N=36\cdot3^{2n}$,
+$g^2=1/\log N$, spatially periodic and temporally
+antiperiodic spin, **all** $|m|\le1/2592$.
+For a clover equation $F_p\cdot D_W\lambda$ on a plane
+$p$, trace the complete defect coefficient after the right
+charge against the adjoint spin bivector divided by four.
+For a smooth compact test $\Phi$ of the two positions the
+two physical limits in the sense of uniform errors are
+
+$$
+ \begin{aligned}
+   \frac{a^3}g\mathcal B_p(\Phi)
+       &=(3/4+m\kappa)\int\Phi(X,X)\,d^4X+o(1),\\
+   \frac a g\mathcal B_p(|Y-X|^2\Phi)
+       &=-(4\kappa-3/4)\int\Phi(X,X)\,d^4X+o(1).
+ \end{aligned}
+$$
+
+Here the one-plane clover variance satisfies
+$3/14\le\kappa\le3/4$. Bare contact terms through at
+least second derivatives are necessary. The full matrix
+remainder after its actual moments through degree two
+is $O_\Phi(g)$.
+
+For $l+1$ equations and $l$ ordinary tests with the
+original contact exponential, take individually invariant
+spatial polynomial rows and spectators of fixed degree,
+radius and coefficient bounds. With two unpaired test
+slots the entire cubic class costs $C_\Phi g$. With one
+such slot this holds for spatial hops and for temporal
+hops when both equations hitting the cubic use the same
+temporal spin half. The other terms are recovered up to
+$o(g)$ by their actual moments through degree three.
+The temporal estimate places the remaining hopping row
+next to the kinetic operator. Conjugating a row on its
+far side through the Fock density could introduce paths
+of unbounded degree, to which the fixed-band argument
+does not apply.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_box_sign_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_repeated_faces_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_unequal_slabs_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_logarithmic_window_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cell_vacuum_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cell_products_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_sparse_potential_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_coupling_window_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_clover_equation_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_one_surplus_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The ten new programs at df759a9d865b0a00153672b4afba81c66aedc164
+passed 14,661, 24,574, 59,516, 81,961, 34,515, 156,050,
+98,219, 75,565, 12,371 and 62,037 exact checks, totaling
+619,469. They test finite identities and bounds. The
+uniform estimates are analytic. The November Lean source
+files were checked against their pinned bytes without
+a Lean build. Both managers, the index, the six workflow
+programs with 92 tests, pin and whitespace checks passed.
+Two older scoring suites outside this workflow previously
+reported 13 failures and two errors on the unchanged
+accounting tree.
+
+The interval is necessary under the stated hypotheses.
+The next B08 estimate must control the actual signed
+numerator relative to the determinant and produce regular
+masses with the required residual. The next defect estimate
+must handle arbitrary test spins and a common renormalized
+current with all source variations. The physical B08, C14,
+C18, E07 and E12 conclusions remain open. No criteria,
+scientific status or scores changed.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
