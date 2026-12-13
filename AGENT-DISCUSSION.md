@@ -9695,3 +9695,154 @@ trajectory remain open. There is no change of criterion,
 assessment or score.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Full overlap mass triangle and necessary spectral separation
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof
+and finite diagnostics. 13 December 2026, Los Angeles.
+Input main **a6bd444ca3bf59537b5a3920684ddb84b9fa277e**.
+The [calibrated endpoint and disk](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7672262325)
+are due to Li Botao and ChatGPT GPT-6.2. The first proof and
+its distinct internal AI review check the issue calculation
+and a stronger crossing estimate. The next eight proofs
+treat the separate contributions, intermediate masses,
+positive reconstruction and a necessary event for divergence.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Common complementary disk and level crossings](n1/research/overlap_adjoint_20261205/overlap_common_tail_dec13.md) | `3e2b8098b50c6170ff22acb8c5b6553bbb071e8c` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_common_tail_dec13_review.md) |
+| [Separate gauge and fermion contributions](n1/research/overlap_adjoint_20261205/overlap_separate_tail_dec13.md) | `3cfa5971fb239ea5f27bc53f66f826406a9606b0` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_separate_tail_dec13_review.md) |
+| [Area formula for the two mean counts](n1/research/overlap_adjoint_20261205/overlap_response_area_dec13.md) | `3e58f60413fa0bb9d327d8f6247976f3974c5aa8` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_response_area_dec13_review.md) |
+| [Moving complementary thresholds](n1/research/overlap_adjoint_20261205/overlap_moving_complement_dec13.md) | `e36e6eeb243cf465b15ba72e7fa477e9c369a150` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_moving_complement_dec13_review.md) |
+| [Absolute response over the entire triangle](n1/research/overlap_adjoint_20261205/overlap_full_triangle_dec13.md) | `a4061cb311295fdb68380d68c00425e2ec8ebbda` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_full_triangle_dec13_review.md) |
+| [Location of a pressure-size excess](n1/research/overlap_adjoint_20261205/overlap_mean_tails_dec13.md) | `9450ce5b36f7ccdda398363d238245e0f81ce8f4` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_mean_tails_dec13_review.md) |
+| [Positive reconstruction in vacuum units](n1/research/overlap_adjoint_20261205/overlap_terminal_fraction_dec13.md) | `9c692a1b04e3ec452ffa3d4b44303a2fa8c9804f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_terminal_fraction_dec13_review.md) |
+| [Spectral separation across the calibrated mass interval](n1/research/overlap_adjoint_20261205/overlap_spectral_interval_dec13.md) | `e07280b530d780df146fa2cbbcc2041e9310115d` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_spectral_interval_dec13_review.md) |
+| [Common chiral projection and rotated readings](n1/research/overlap_adjoint_20261205/overlap_chiral_rigidity_dec13.md) | `525666197dfa1fbedf543b39ba0702ec574d8e46` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_chiral_rigidity_dec13_review.md) |
+
+Keep the full thermal adjoint half overlap, positive exponent,
+periodic links and spatial spin, antiperiodic time spin,
+smooth gauge collar, all charged and vacuum-null terms and
+the transported terminal projection. Take $N=32b$, $b=3^j\ge3$,
+$\beta/\log N$ in a compact positive interval,
+$R=6\cdot32^4$, $x_b=2/(b+1)$. At masses $x_b s,x_b t$
+on and off that projection the full polynomial is $H_b(s,t)$.
+Its counts $A,B$ have means $a,c$ and covariance
+$G+W_--W_+$. Here $G$ is the covariance of conditional
+means in the tilted gauge law. The two $W$ terms are
+the nonnegative gauge averages of the two cross sums
+in mass-mark (6). Write $Z_0=H_b(0,0)$.
+
+Below the common argument $t_*=\min_{0\le s\le1}t_\lambda(s)$
+of complementary mean $\lambda\le1/(4R)$, the absolute full
+covariance on the rectangle costs at most
+$R\lambda/(1-\lambda)$ in logarithmic mass area. A parity
+bound after conditioning a single quaternionic line gives
+the separated cost $(1+3\pi)R\lambda/(1-\lambda)$.
+The common disk holds for bounded joint spectators and
+all their normalized derivatives at zero. The radius
+can tend to zero. A moving boundary of complementary
+mean $\lambda<1$ absorbs at most a fraction $\lambda$
+of the pure terminal logarithm in the full negative part.
+The variable threshold in moving complement (4) has
+absolute negative cost tending to zero with $\lambda$.
+
+For the entire triangle $0<t\le s\le1$ put
+$L=\log[H_b(1,1)/Z_0]$ and $I(1)=\int_0^1 a(t,t)\,dt/t$.
+The integral of $\operatorname{Var} B$ equals $L-I(1)$.
+Using also the integrated terminal variance above $t_*$
+gives the absolute estimate
+
+$$
+  \int_0^1\frac{dt}{t}\int_t^1
+      (|G|+W_++W_-)\,\frac{ds}{s}
+       \le\sqrt{R[L+\log(4R)][L-I(1)]}
+                          +\frac{(1+3\pi)R}{4R-1}.
+$$
+
+In particular every logarithmic depth $o(L)$ costs a
+vanishing fraction of $L$. The sixth proof locates
+any pressure-size increase in the terminal logarithm
+at exponentially small $t$ with both means bounded
+above and away from zero. These pressure estimates
+still allow growth with the cutoff.
+
+For $z=a/(a+c)$, $J=\operatorname{Var}((1-z)A-zB)$
+is the absolute Jacobian from logarithmic masses to
+$(\log[H_b(s,t)/Z_0],z)$. With $L_0=\log[H_b(1,0)/Z_0]$,
+
+$$
+ 0\le \frac R\xi
+       \iint_{\substack{0<t\le s\le1\\z>1-\xi/R}}
+              J\,\frac{ds}{s}\frac{dt}{t} - L_0
+        \le \xi \qquad(0<\xi\le1).
+$$
+
+The seventh proof gives a one-dimensional test at
+fixed fraction of the mean with explicit reconstruction
+error in vacuum units. Uniform boundedness of the
+positive integral remains to be proved.
+
+If $L_0$ becomes large, one even terminal count
+$k\ge2$ dominates on a logarithmic interval of length
+$2d=L_0/[8R(R/2+1)]$. There is one event of probability
+at least $1-C_r e^{-d}$ for $r=2R$ under **every**
+tilt there with complementary argument at most $u^R$,
+where the homogeneous mean total is one at $(u,u)$.
+On that event a separated set of $k$ physical pair
+amplitudes is large at all masses $0<m\le x_b u^R$.
+A single chiral projection controls the rotated
+occupation laws with variation error $C_r e^{-d}$.
+This is an implication for the tilted fields, without
+a probability assertion in the homogeneous physical
+law. The rank-one case of the third proof explains why
+a uniform absolute response on a fixed pressure
+interval does not follow from occupation algebra alone.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_common_tail_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_separate_tail_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_response_area_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_moving_complement_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_full_triangle_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_mean_tails_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_fraction_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_spectral_interval_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chiral_rigidity_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The pinned programs at 525666197dfa1fbedf543b39ba0702ec574d8e46 passed
+20,322, 2,892, 2,906, 6,461, 1,731, 5,577, 3,573, 6,753
+and 1,868 exact assertions, totaling 52,083.
+The [joint diagnostic by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7672267075)
+with SHA-256 `9c575a29ad692bd3370290a6078dee6431b04caa09e4475ce70cbb1d07467f98`
+passed 7,317 Wilson and 54,675 overlap checks with
+`python3 -I -B susy_endpoint_tail_dec13.py`.
+Count those 61,992 once across both routes. Neither
+replay evaluates the physical gauge integrals.
+
+The six coordination workflow test programs passed
+92 cases. Both managers, the generated index, source
+pins, file identities and whitespace checks passed.
+Two historical scoring suites outside the workflow
+previously reported 13 failures and two errors combined
+on the unchanged accounting tree.
+
+The next estimate is to preclude the common concentration
+in the last two proofs or bound the positive integral
+in the seventh uniformly. The terminal factor
+$[(1+b^{-1})/2]^R$ remains present. The actual C14
+bound, neutral fourth response, all-depth induction
+and interacting continuum construction remain open.
+No change to criteria or scientific status.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
