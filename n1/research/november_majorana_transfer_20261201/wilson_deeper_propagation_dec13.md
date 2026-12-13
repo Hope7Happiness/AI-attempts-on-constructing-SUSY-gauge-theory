@@ -252,6 +252,46 @@ we expand only those hit by the final singleton.
 Keeping a missed occurrence intact is valid since
 all later bands are contained in their parents.
 
+**Entry before gluing.** There is exactly one gluing
+in this reflection, at the singleton. More explicitly,
+fix the list at the beginning of this reflection and
+give each occurrence its own label, also at repeated
+sites. Before a band refinement the uncut integral
+contains the product of three lists, namely waiting
+initial occurrences, tested occurrences set aside
+after a miss, and the current occurrences due for a
+test. For an expansion of the last list write the
+result as a sum with coefficients $a_j$ and products
+$B_j$. If $A$ is the unchanged product of the first
+two lists and the other unexpanded insertions, use
+
+$$
+ \left|I^\eta\!\left[A\sum_{j\ \mathrm{terms}} a_j B_j\right]\right|
+ \le \left(\sum_{j\ \mathrm{terms}}|a_j|\right)
+                           \max_j |I^\eta[A B_j]| .
+$$
+
+This is linearity on the original torus. There is
+no support condition on $A$ at this stage, even if
+it uses the same links as every $B_j$. A maximizer
+leaves every waiting label intact. Enter all newly
+due initial labels at the next band, along with
+the children from this expansion. This proves the
+three-list assertion by induction, with a set-aside
+list that misses every still possible final mirror.
+Waiting labels have deterministic entry sizes fixed
+before the first draw. Hence the entry band for
+each such label has its original uniform marginal,
+without conditioning on any earlier maximizer.
+At size $M$ no waiting labels remain, since all
+initial degrees are at least one. A final miss
+is one-sided and a hit is resolved by the elementary
+expansion at the chosen singleton. Only now apply
+the two-half inequality, maximizing the product
+of the two norms before choosing the fair side.
+After gluing each surviving copy belongs to the
+next reflection's initial list with a fresh schedule.
+
 The first-hit probability is at most $C M^2d/N$,
 by the two cyclic intervals of band starts and the
 uniform marginal at its entry level. At a success
