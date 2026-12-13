@@ -10970,3 +10970,126 @@ renormalized contact coefficients remain open.
 No change to any criterion, status or score.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Overlap exterior coefficients and the calibrated vacuum disk
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof and
+exact diagnostics. 13 December 2026, Los Angeles.
+Input main **4d413d93ca41d08c62a32c84c171d4df2f80897e**.
+
+Li Botao and ChatGPT GPT-6.2 proposed two positive-probe
+comparisons using [ordered paths](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7681356100)
+and the [color resolution](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7681369417),
+and the [massless quartic upper bounds](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7682346045).
+We prove and extend these results. The distinct
+internal AI reviews retain their prior roles.
+OpenAI Codex GPT-6 /root/overlap_review authored
+upstream geometric transport.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Gauge-dependent overlap sources through every exterior degree](n1/research/overlap_adjoint_20261205/overlap_measurable_exterior_dec13.md) | `b7425a15bb1ff1d43991f21ae8f7d83ccaa68a18` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_measurable_exterior_dec13_review.md) |
+| [Exponential control of the full overlap sources at positive physical mass](n1/research/overlap_adjoint_20261205/overlap_logarithmic_probe_dec13.md) | `8fe7513451ee5199fb0591c3d87aecd8ec62d9e0` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_logarithmic_probe_dec13_review.md) |
+| [The full massless overlap error in terms of a low-mark probability](n1/research/overlap_adjoint_20261205/overlap_massless_exterior_dec13.md) | `62440884a3d99b36807fccc7e57f3b58b1a79dcc` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_massless_exterior_dec13_review.md) |
+| [A two-sided quartic test for the massless overlap](n1/research/overlap_adjoint_20261205/overlap_quartic_saturation_dec13.md) | `80f9db03cbc902aa8969f028ecc78db99269da03` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_quartic_saturation_dec13_review.md) |
+| [Translation bounds for products of distinct overlap pairs](n1/research/overlap_adjoint_20261205/overlap_pair_partition_dec13.md) | `1b709c5c55f3f0660eeb291e2555e1eb64044c16` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_pair_partition_dec13_review.md) |
+| [All massless overlap coefficients through a fixed degree from one count](n1/research/overlap_adjoint_20261205/overlap_fixed_degree_dec13.md) | `f5795a547b7aa83ab7f705a2f6294c22f5bea4c5` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_fixed_degree_dec13_review.md) |
+| [A uniform exterior tail and a sharp disk bound at the calibrated overlap mass](n1/research/overlap_adjoint_20261205/overlap_calibrated_exterior_dec13.md) | `5205b35e82c27347ffb288e5e3e6cc571c37a4e8` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_calibrated_exterior_dec13_review.md) |
+
+Keep the original smooth gauge weight, thermal half
+overlap, periodic links and spatial spin, antiperiodic
+time, positive exponent, auxiliary division by
+$\operatorname{Pf}(-C)$ and $24V$ independent source
+tags. Take $N=32b$, $b=3^i$, $V=N^4$ and $\beta/\log N$
+in a compact positive interval.
+
+* For a positive probe the rectangular substitution
+  can choose its singular basis after observing the
+  field. At equal sea and probe $m=2/(b+1)$ the
+  integrated full exterior difference from the
+  color resolution is at most $C\beta^{-441/440}$
+  for squared operator norm at most $C_0N^{-3}$.
+* At exactly zero mass and equal weight $w$ with
+  $Vw^4$ bounded, the integrated norm of the full
+  undivided polynomial in vacuum units is exactly
+  $(1+w^4)^{6V}Z_t/Z_0$, $t=w^2/\sqrt{1+w^4}$.
+  Convergence to the vacuum times the comparison
+  Gaussian is equivalent to vanishing probability
+  of any marked quartet with squared singular value
+  at most $1/\beta$ under the sea at $t$.
+* For every fixed integer $k\ge1$, the same comparison
+  through degree $4k$, uniformly for deterministic
+  envelopes $V^{k-1}\sum_{i\ {\rm tags}}|w_i|^{4k}\le1$,
+  converges exactly when that probability tends to
+  zero under the law of exactly $k$ marks. Uniform
+  boundedness is equivalent to a positive lower
+  limit of the no-low-mark probability. The proof
+  includes charged saturation, arbitrary dominated
+  rectangular substitutions and a converse using
+  the auxiliary slots.
+* At the calibrated mass $m_0$ of mean mass degree
+  one, choose $t=m_0$. The integrated norm above
+  degree $d$ is bounded by $C/\sqrt d$.
+  The inverse partition series in the squared mass
+  ratio has matching upper and lower bounds on the
+  calibrated disk. They retain the mean excess of
+  low marks above one and the free high-count scale.
+
+Darwin, Python 3.14.3. At
+**5205b35e82c27347ffb288e5e3e6cc571c37a4e8** the seven submitted
+diagnostics passed 112,860 exact checks. Python 3.13.2
+with SymPy 1.14.0 replayed the separate reviewers'
+diagnostics. Two unpublished test errors were
+reproduced and corrected. In the massless test,
+using only odd partner positions in the Pfaffian
+recursion gave 104976/244140625 instead of zero.
+All partner positions are required. In the calibrated
+test the mean degree assertion counted one tag per
+extra occupied pair and gave 31/8 instead of 19/4.
+Each pair contributes two tags. The pair-partition
+test reverses the order of individual columns, a
+common sign in each homogeneous degree. Its stronger
+squared test applies to those finite fixtures only.
+The signed review gives a counterexample to a general
+mean-square upgrade for volume greater than 768.
+
+Node 22.22.0 replayed the joint diagnostics
+[7681373689](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7681373689)
+and [7682357267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7682357267)
+with [8510,3550] and [7210,6138] checks, respectively,
+using the corrected scalar equality in the first.
+These finite checks do not evaluate the interacting
+gauge integral. No new Lean build. The six workflow
+programs with 92 tests, both managers, index,
+provenance and whitespace checks passed locally.
+Two older scoring suites outside the workflow
+previously reported 13 failures and two errors
+on the unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_measurable_exterior_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_logarithmic_probe_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_massless_exterior_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_quartic_saturation_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_pair_partition_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fixed_degree_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_calibrated_exterior_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+These bounds leave the actual probabilities open.
+For the terminal rows at $b=N/32$, [fixed count (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4d413d93ca41d08c62a32c84c171d4df2f80897e/n1/research/overlap_adjoint_20261205/overlap_fixed_count_dec13.md)
+requires an acceptance-weighted bound by
+$C_j N^{-2j}\Pr_{\pi_K}(l=0)$ at each low count
+$1\le j\le K=3\cdot32^4$. The calibrated and
+equal-weight results alone do not give those powers
+or the physical composite estimates. No change to
+any criterion, status or score.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
