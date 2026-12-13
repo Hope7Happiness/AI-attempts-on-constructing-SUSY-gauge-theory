@@ -10126,3 +10126,162 @@ The bounds leave the upper susceptibility and the uniform
 terminal comparison open. No scientific grade changes.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 13 December 2026 — Overlap occupations and averaged traces up to every rank exponent below four
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root,
+proof and exact diagnostics. 13 December 2026, Los Angeles.
+Input main **d835acd92f2a99c03047687a6575687e7d0065c0**.
+Integration base **14f398b5529435110fd0b6a6d75d721fa0e943c8** after
+[#562](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/562) and
+[#563](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/563).
+The [factorial test and first auxiliary comparison by
+Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7674189655)
+are checked in the first proof and separate internal
+AI review. The extraction itself also appears in
+[the parallel calculation in #563](n1/research/overlap_adjoint_20261205/overlap_last_terminal_moment_dec13.md).
+Here the four-spin sign is traced through the charge
+orientation. The second comparison uses the actual
+transported frame at every translation, separately
+from the [invertible example in #563](n1/research/overlap_adjoint_20261205/overlap_invertible_terminal_parity_dec13.md).
+The other eight proofs treat the original physical laws.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Factorial extraction and the positive even complementary reading](n1/research/overlap_adjoint_20261205/overlap_factorial_test_dec13.md) | `a9d726b904b47f3d0bef62a213bc6af76c2b4985` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_factorial_test_dec13_review.md) |
+| [All lower occupation orders on the transported frame](n1/research/overlap_adjoint_20261205/overlap_last_occupation_dec13.md) | `19d1ce3a06297a6b099c38316f2b445058e122bc` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_last_occupation_dec13_review.md) |
+| [Uniform trace tests against the full gauge sign distribution](n1/research/overlap_adjoint_20261205/overlap_trace_signs_dec13.md) | `fe0edd3f22da41079474439bf592cbc0f03a870e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_trace_signs_dec13_review.md) |
+| [Growing sums of leading translated eigenvalues](n1/research/overlap_adjoint_20261205/overlap_growing_trace_dec13.md) | `572890e32f736f690c845e03ad71bcab255eef8c` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_growing_trace_dec13_review.md) |
+| [Rectangular words retaining the actual input square](n1/research/overlap_adjoint_20261205/overlap_rectangular_words_dec13.md) | `62781bbed3d4039a8db6b3a723a9a6426ee26f7f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_rectangular_words_dec13_review.md) |
+| [Polynomial rank for the full translated physical frame](n1/research/overlap_adjoint_20261205/overlap_polynomial_rank_dec13.md) | `caaa5162358256050d0d45e311e55cc9068dcd2b` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_polynomial_rank_dec13_review.md) |
+| [A subspace for each longitudinal run of overlap cells](n1/research/overlap_adjoint_20261205/overlap_longitudinal_runs_dec13.md) | `270f069759582fdace899d6dfbb18befbd7fe88d` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_longitudinal_runs_dec13_review.md) |
+| [Leading frame traces at every fixed rank exponent below four](n1/research/overlap_adjoint_20261205/overlap_volume_rank_dec13.md) | `554139b6423449b00b90e1a6571efda02a1e3765` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_volume_rank_dec13_review.md) |
+| [Absolute terminal mark bounds through every fixed subvolume exponent](n1/research/overlap_adjoint_20261205/overlap_absolute_counts_dec13.md) | `4ee6e1d42c851a8ad26b6a65f754e0a16f6b7087` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_absolute_counts_dec13_review.md) |
+| [The simultaneous count and low-spectrum window at positive physical mass](n1/research/overlap_adjoint_20261205/overlap_physical_counts_dec13.md) | `0b08707bf842c2404c00d5ca23c2d0c6a89cef65` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_physical_counts_dec13_review.md) |
+
+Keep the full thermal adjoint half overlap, original
+gauge collar, positive Majorana exponent, periodic
+gauge and spatial spin, antiperiodic time spin,
+$N=32b$, $b=3^i$, $V=N^4$, $\beta/\log N$ in a
+compact positive interval and $\eta=\beta^{-1/220}$.
+Use the transported coisometries $Q_{a,x}$ of ternary
+width $a\le b$ at fine origin $x$. For $n=N/a$ and
+$r_b=\lceil V\eta/b\rceil$, let $\operatorname{Tr}_K$
+add the leading $K$ eigenvalues with complex
+multiplicities. For every fixed $0<\epsilon<4$ and
+$1\le K\le N^{4-\epsilon}$,
+
+$$
+ \left\|\frac{1}{12n^4}
+    \operatorname{Tr}_K\left(
+        \frac1V\sum_{x\ {\rm fine\ origins}}Q_{a,x}^T Q_{a,x}
+                       \right)\right\|_{L^{r_b}}
+        \le C_\epsilon\eta .
+$$
+
+This uses the many-line estimate in the physical
+gauge marginal at $0\le m\le1$, the homogeneous
+coefficient law through the stated free count at
+mass $1/2$ or the zero-mass terminal top in its own
+units. A rectangular matrix bound keeps the input
+trace under the same subspace test at all origins.
+Grouping actual ternary paths in pairs gives every
+rank exponent below three. For the fourth direction
+one common segment occurs in a stack of longitudinal
+shifts. The separate run estimate with four grouped
+steps controls the large directions of its output
+square. All columns are restored.
+
+At the fixed terminal origin, use $A,B$ for the two
+mass degrees on the transported rows and on their
+complement, $S=A+B$, $R=6\cdot32^4$ and $x_b=2/(b+1)$.
+The homogeneous law at mass $x_b t$ has
+
+$$
+       \mathbb E_{t,t}[A\mid S=h]\le C_{\epsilon,R}\eta
+                     \quad(0\le 2h\le N^{4-\epsilon}).
+$$
+
+The new bound is on the absolute number. At $Nm$
+in a fixed compact positive interval, a nonvanishing
+absolute deviation of the ordered terminal algebra
+from its contact requires a common event with $A>0$
+on which both $S$ and the complex rank of the original
+band $|D|\le Hm$ lie in
+
+$$
+     \left(\lfloor N^{4-\epsilon}/2\rfloor,\
+                    C_0 V\beta^{-441/220}\right] .
+$$
+
+Here $H$ can be fixed sufficiently large. A positive
+visibility remains after any one prescribed covariant
+deletion within the rank bound. The event is necessary.
+No assertion that the event occurs is used.
+
+For the homogeneous calibration $\mathbb E_{u,u}S=1$,
+bounded massless terminal normalization is equivalent
+to a uniform $O(u^l)$ bound on
+$\mathbb E_{u,u}[\binom Al\mathbf1_{\{S=l\}}]$
+for every even $2\le l\le R$. Complete auxiliary
+matrices can agree on the entire homogeneous polynomial
+and all readings on up to $R-1$ chiral lines at fixed
+count, but differ in boundedness of the pure terminal
+ratio. These use the original measuring frame without
+realizing the physical Wilson kernel on the links.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_factorial_test_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_last_occupation_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_trace_signs_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_growing_trace_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_rectangular_words_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_polynomial_rank_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_longitudinal_runs_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_volume_rank_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_absolute_counts_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_physical_counts_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The ten pinned programs at 0b08707bf842c2404c00d5ca23c2d0c6a89cef65
+passed 6,099, 11,755, 2,566, 11,433, 8,413, 158,652,
+477,395, 6,986, 3,349 and 9,272 exact checks, totaling
+695,920. The [joint diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7674197512)
+was already counted in #561 and contributes zero to
+this count. No finite program evaluates the full
+interacting integrals.
+
+The four-spin charge sign was clarified before the
+complete product. The rectangular Gaussian penalty
+was corrected to distinguish it from its fair-sign
+coefficient. An initial sign-shell fixture with
+constant 64 failed at the fourth radius and was
+replaced by 96. A draft sign-weight check used
+floating division, now exact. Width tests moved past
+the initial small periods at which the specified
+asymptotic jump need not occur.
+
+The six coordination workflow programs passed 92 tests.
+Both managers, the generated index, pins, file identity
+and whitespace checks passed. Two historical scoring
+suites outside the workflow previously reported 13
+failures and two errors on the unchanged accounting tree.
+
+The next physical estimate is to control the common
+large-count event at positive physical mass and the
+individual factorial probabilities in vacuum units
+at zero mass. The present gain $\eta$ alone is insufficient
+for the powers of $u$. C14 and C18, all-depth iteration
+and the interacting continuum theory remain open.
+No change to criteria, scientific status or scores.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
