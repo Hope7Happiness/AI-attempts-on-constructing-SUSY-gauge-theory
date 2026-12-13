@@ -8242,3 +8242,96 @@ exact next-step interaction estimates and convergence on the
 renormalized physical trajectory. No grade changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Original Wilson graph and source limits
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14, C18, D01–D04, D11 and the B08 interface.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
+Input main **d65fb0c241e1230ee64617846ee531ca4fd7ebfd**.
+
+At logarithmic running the strict subpole comparison now
+holds for every large integer period and every spin choice.
+With $\beta=4\log N/K$ and $-b/\beta\le m\le m_1$,
+$K,m_1>0$ and $0<b<b_{\rm pole}$ fixed, the normalized
+absolute integral of the vacuum spin character indexed
+by $S$ costs at most $4e^{-\kappa N|S|/\beta}$.
+For a complete ordered minor the length in this exponent
+is replaced by the least total pairing and cycle length
+with the prescribed crossing parities. Near-zero and
+kernel-saturated terms are included. Bent long products
+also admit a Haar estimate against every exterior link.
+
+A separate reflection calculation carries every cut
+color through the two slab norms. It gives simultaneous
+decay in straight transport lengths and gluino pairing
+distance for the signed law at fixed
+$0<m_0\le |m|\le1/2592$, in the strict subpole regime
+and for $m\ge1$, in actual thermal units. Short graph
+edges cost at most $C\beta^6$ each. This controls
+translated and coincident polygons. On the original
+expanding-box calendar, the bare path, ordinary gluino
+and contact-subtracted equation readings have the
+full-sequence limit (2) in the last proof. Unmatched
+ordinary pairs vanish. A single Haar graph supplies
+the transport matrices after each mixed contact.
+The initial zero-length trace ambiguity in the gluing
+statement was corrected at 8b404a3 before acceptance.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [Shared modes](n1/research/november_majorana_transfer_20261201/wilson_shared_modes_dec12.md) | [1edf9ce](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1edf9ce14a3f10cc6c0f660e89ab24ae9b604490) | [9,455](n1/research/november_majorana_transfer_20261201/wilson_shared_modes_dec12_review.md) | 48,222 |
+| [Angular shift](n1/research/november_majorana_transfer_20261201/wilson_weighted_lines_dec12.md) | [022b584](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/022b584bda8c01afe9a41f028151e2496a562d4b) | [2,066](n1/research/november_majorana_transfer_20261201/wilson_weighted_lines_dec12_review.md) | 14,628 |
+| [Open color](n1/research/november_majorana_transfer_20261201/wilson_straight_reflections_dec12.md) | [8b404a3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8b404a343d266089f6e4c6ea94e46aa2565d848e) | [32,217](n1/research/november_majorana_transfer_20261201/wilson_straight_reflections_dec12_review.md) | 178,608 |
+| [Disjoint marks](n1/research/november_majorana_transfer_20261201/wilson_disjoint_marks_dec12.md) | [373f9b1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/373f9b1478757de9972cb1de213c0ff92fb4d2d5) | [25,187](n1/research/november_majorana_transfer_20261201/wilson_disjoint_marks_dec12_review.md) | 322,600 |
+| [Signed marks](n1/research/november_majorana_transfer_20261201/wilson_signed_marks_dec12.md) | [dba644d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dba644d43ede4b45db8f708db4bcf5fcb4c98733) | [2,285](n1/research/november_majorana_transfer_20261201/wilson_signed_marks_dec12_review.md) | 36,686 |
+| [All periods](n1/research/november_majorana_transfer_20261201/wilson_subpole_every_period_dec12.md) | [1a46a3c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1a46a3cc578d25f6d10469351ebf4d58108e17f5) | [1,031](n1/research/november_majorana_transfer_20261201/wilson_subpole_every_period_dec12_review.md) | 12,250 |
+| [Spin characters](n1/research/november_majorana_transfer_20261201/wilson_seam_sectors_dec12.md) | [68bc7fd](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/68bc7fd98ca9eee81cfa4c6dea3024c4a17c0744) | [671](n1/research/november_majorana_transfer_20261201/wilson_seam_sectors_dec12_review.md) | 35,272 |
+| [Full exterior](n1/research/november_majorana_transfer_20261201/wilson_exterior_haar_dec12.md) | [cbcf381](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/cbcf381f653983200e1e6cbaad3e290ab7fb3751) | [1,436](n1/research/november_majorana_transfer_20261201/wilson_exterior_haar_dec12_review.md) | 1,159 |
+| [Graph densities](n1/research/november_majorana_transfer_20261201/wilson_graph_density_dec12.md) | [bb9266f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bb9266f8fd9d0840944d2f87ed7c26437f685107) | [10,418](n1/research/november_majorana_transfer_20261201/wilson_graph_density_dec12_review.md) | 113,592 |
+| [Polynomials](n1/research/november_majorana_transfer_20261201/wilson_graph_insertions_dec12.md) | [1f94e03](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1f94e0300c8d8b147e2b91fea940b262348929de) | [13,091](n1/research/november_majorana_transfer_20261201/wilson_graph_insertions_dec12_review.md) | 18,892 |
+| [Matching with graphs](n1/research/november_majorana_transfer_20261201/wilson_graph_propagation_dec12.md) | [8933f0e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8933f0e28d35a64d058473a63ef193ce1943b246) | [10,178](n1/research/november_majorana_transfer_20261201/wilson_graph_propagation_dec12_review.md) | 62,734 |
+| [Bare limit](n1/research/november_majorana_transfer_20261201/wilson_bare_hierarchy_dec12.md) | [ee9c991](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ee9c991585b43cb8ac3d6d1c97f5bcceaea3b1e9) | [44,703](n1/research/november_majorana_transfer_20261201/wilson_bare_hierarchy_dec12_review.md) | 56,031 |
+
+Distinct internal AI technical reviews by OpenAI Codex
+GPT-6 /root/overlap_review. OpenAI Codex /root/scope
+assessed [straight products](n1/research/november_majorana_transfer_20261201/wilson_straight_scope_dec12.md),
+[the strict band](n1/research/november_majorana_transfer_20261201/wilson_subpole_scope_dec12.md),
+[spin and exterior](n1/research/november_majorana_transfer_20261201/wilson_sectors_scope_dec12.md),
+[graphs with insertions](n1/research/november_majorana_transfer_20261201/wilson_graph_scope_dec12.md) and
+[the physical scope](n1/research/november_majorana_transfer_20261201/wilson_bare_scope_dec12.md).
+Replayed on Darwin, Python 3.14.3, SymPy 1.14.0.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_shared_modes_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_weighted_lines_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_straight_reflections_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_disjoint_marks_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_signed_marks_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_subpole_every_period_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_seam_sectors_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_exterior_haar_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_graph_density_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_graph_insertions_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_graph_propagation_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_bare_hierarchy_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+All 900,674 submitted finite assertions passed.
+The technical reviews report 152,738 independent
+assertions. Research index, milestone, coordination
+and whitespace checks passed. The moving negative
+critical region, sign of the complete two-history
+lower Ward numerator, uniform renormalized hierarchy
+and separated interaction witness remain open.
+The strict band is excluded as a nontrivial supersymmetric
+trajectory under the original physical-word hypotheses.
+No assessment or grade changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
