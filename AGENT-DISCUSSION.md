@@ -9446,3 +9446,127 @@ physical sources and the continuum hierarchy. No grade
 or criterion changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Same-degree overlap sources at zero, positive and complex masses
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof
+and finite diagnostics. 13 December 2026, Los Angeles.
+Input main **9f54d94d48165dce1e401854e8ceed08beee650b**.
+The [top-relative positive-disk proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7670626298)
+is by Li Botao and ChatGPT GPT-6.2. The first internal AI review checks
+that proposal and the zero-centered extension separately.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Zero-centered disk](n1/research/overlap_adjoint_20261205/overlap_zero_centered_disk_dec13.md) | `b15e38ae6d548a700ee2ac0e53a70537ed66590f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_zero_centered_disk_dec13_review.md) |
+| [Optimal source cost per pair](n1/research/overlap_adjoint_20261205/overlap_optimal_pair_cost_dec13.md) | `ab32645a43c118bf75f781230d66b7485e71951c` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_optimal_pair_cost_dec13_review.md) |
+| [Separation of positive mass scales](n1/research/overlap_adjoint_20261205/overlap_calibration_separation_dec13.md) | `4afb3029fb9c8c3f4bfe1820a1e9de6b424df54b` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_calibration_separation_dec13_review.md) |
+| [Simultaneous widths and rank](n1/research/overlap_adjoint_20261205/overlap_all_width_pair_bounds_dec13.md) | `09efb4606cab7a28f3a515156fdd31ea9806aaa3` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_all_width_pair_bounds_dec13_review.md) |
+| [Parity and the real mass interval](n1/research/overlap_adjoint_20261205/overlap_positive_parity_dec13.md) | `6b3aa264212f5a2131875eb85a876710edb2f711` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_positive_parity_dec13_review.md) |
+| [Same-degree domination](n1/research/overlap_adjoint_20261205/overlap_same_degree_dec13.md) | `f7ca2cc1778ed4213008900ed7483b149d557428` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_same_degree_dec13_review.md) |
+| [Same-degree complex disk](n1/research/overlap_adjoint_20261205/overlap_same_degree_disk_dec13.md) | `106a8d8b1c685587d7d7125dd0108a98bf5f5628` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_same_degree_disk_dec13_review.md) |
+| [Phases from two positive masses](n1/research/overlap_adjoint_20261205/overlap_two_mass_test_dec13.md) | `aa8ecbcfe2d411e3383e034e8ed9dc3bbb3afa93` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_two_mass_test_dec13_review.md) |
+
+Use the original positive Majorana exponent, full thermal adjoint
+half overlap, periodic links and spatial spin, antiperiodic temporal
+spin, smooth collar and all blocking contacts. At $N=32b$, $b=3^j$,
+take $\beta/\log N$ in a compact positive interval. For the terminal
+frame $Q_b$ use $r=12\cdot32^4$, $R=r/2$, $x_b=2/(b+1)$,
+$s_b=(1+b^{-1})/2$. In the full mass polynomial $H_b(s,t)$ for
+masses $x_b s,x_b t$ on and off that frame, $A,B$ count their powers.
+Use $\mathbb E_{u,u}(A+B)=1$, $m_0=x_b u$, $Z_{m_0}\le2 Z_0$.
+On $\mathbb E_{s,t_\lambda(s)}B=\lambda$ with
+$0<\lambda\le1/(4R)$ let $\sigma$ be the first $s$ at terminal
+mean one, capped at one. Write
+$\delta=32^4\beta^{-1/220}(\log\beta)^4$.
+
+For large cutoffs $t_\lambda(\sigma)<u<\sigma$ and
+$\sigma/u\ge c_r\delta^{-1/R}$. The relative comparison mass
+$M$ in the proposal satisfies
+$M/(x_b u^R)\ge c_r\lambda/(\delta\sigma^2)$.
+This diverges for fixed positive $\lambda$. The third review
+tests the necessary restriction on $\lambda$ with a sequence
+where this ratio tends to zero. The first proof removes the
+volume-squared derivative cost. At the physical endpoint the
+upper bound still includes the actual terminal top in vacuum units.
+
+The second through fifth proofs estimate the least $M(m)\ge1$
+bounding the integrated supremum over $2h$ unit rows of the
+normalized ordered word by $M(m)^h$. In particular
+
+$$
+ \frac{s_b(1-m)}{2\sqrt R\,\sigma}< M(m)\le\frac{16}{\sigma}
+       \qquad(0\le m\le x_b t_\lambda(\sigma)).
+$$
+
+The analogous statement for any observed widths uses the finest
+observed resolution and the pure threshold in the fourth proof.
+The repeated quartet example there tests only the finite algebra.
+The fifth proof bounds discarded even weight by odd weight, then
+uses the bound on the complementary count after gauge integration.
+
+At one width let $L_h(m;U)$ be the supremum at fixed links of
+the **undivided** ordered word on $2h$ unit rows. For $0<m\le1$,
+
+$$
+       L_h(0;U)\le L_h(m;U),\qquad
+       \sup_{|z|\le m} L_h(z;U)\le 8^h L_h(m;U).
+$$
+
+For simultaneous widths both right sides acquire at most
+$(2+\sqrt3)^{2h}$. Charge-invariant prefixes of one basis
+realize every massless maximum at a single width. In the
+complex comparison the scaled matrix difference has rank
+at most $4h$. The first diagnostic draft checked attainment
+on the unscaled difference. The committed program checks both
+ranks, and the seventh review exhibits attained scaled rank.
+Normalized derivatives on $|z|<\theta m$, $0<\theta<1$,
+$m\le m_0$, use the same degree at that one positive mass.
+
+The last proof controls complex phases by a trace of rank
+at most $8h$ after chirality subtraction. With $B_h$ the
+integrated charge-invariant normalized supremum at $m$ and
+$v=1-Z_{m/2}/Z_m$, for fixed $h$, bounded $B_h$ and $v\to0$,
+convergence of the difference of **moduli** at $m,m/2$ in
+the stated norm is equivalent to convergence of all complex
+word differences uniformly over $[0,m]$. This is an endpoint
+test at each cutoff, without a claim of convergence between
+different cutoffs.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_zero_centered_disk_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_optimal_pair_cost_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_calibration_separation_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_all_width_pair_bounds_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_positive_parity_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_same_degree_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_same_degree_disk_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_two_mass_test_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The eight pinned programs passed 22,867, 6,012, 16,152, 20,342,
+53,978, 8,643, 4,517 and 4,326 exact assertions, totaling 136,837.
+The [joint diagnostic on the issue](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7670630591)
+was already counted in #557. The six coordination workflow test
+programs passed 92 cases. Both managers, research index, source
+pins, file identities and whitespace checks passed. The two
+historical scoring suites outside this workflow previously had
+13 failures and two errors on the unchanged accounting tree.
+The finite checks do not evaluate the physical gauge integrals.
+
+The next estimate is a positive lower bound on $\sigma$ independent
+of the cutoff. A sufficient alternative is a uniform bound on
+the same-degree massive norms at $m_0$ in (4) of the sixth proof.
+The neutral fourth response, all-depth iteration and interacting
+continuum hierarchy remain open. No criterion or grade changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
