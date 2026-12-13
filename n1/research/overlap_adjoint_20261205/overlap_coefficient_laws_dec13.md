@@ -126,12 +126,12 @@ for any fixed $B$ by fixing $A$ sufficiently large and
 then increasing $N$. Under every $\mathbb P_m$, $E$ has
 probability at least $3/4$ eventually by (3). Explicitly,
 
-$
+$$
  \mathbb P_m(E^c)\le
    \left(\mathbb E_{\rm g}(Z_{\rm g}p(m1)/Z_m)^2\right)^{1/2}
       \mathbb P_{\rm g}(E^c)^{1/2}
        \le e^{(C V s-BV)/2}.
-$
+$$
 
 This includes $m=0$ with density $p_0/Z_0$ against the
 original gauge weight. Neither the clipping estimate nor
@@ -185,13 +185,13 @@ independent with probabilities $r_{m e^{t/2}}(v_i)$.
 For $|t|\le1$, $m^2 e^t\le e/4<1$. Hence every
 $v_i\in[d,1-d]$ gives
 
-$
+$$
  r_{m e^{t/2}}(v_i)\ge d e^{-1}m^2,\qquad
  1-r_{m e^{t/2}}(v_i)\ge d,\qquad
  L''(t)=\sum_{i\ {\rm quartets}}
    r_{m e^{t/2}}(v_i)(1-r_{m e^{t/2}}(v_i))
                  \ge d^3 e^{-1}V m^2\ge c'j .
-$
+$$
 
 Take $K$ so large that $C_1/\sqrt K<c'$. Then
 $|L'(0)-j|/j\le C_1\sqrt{Vs/j}< c'$.
@@ -210,10 +210,10 @@ in (4) of the exterior note. Write $a_i$ for these
 tilted probabilities. If $a_j<1/2$, one strict side
 has probability at least $1/4$. Since
 
-$
+$$
  \sum_{i<j\ {\rm counts}}(j-i)a_i
       =\sum_{i>j\ {\rm counts}}(i-j)a_i ,
-$
+$$
 
 the opposite side has probability at least $1/(12V)$.
 There are at most $3V$ atoms per side, so there exist
@@ -303,12 +303,12 @@ acts on the eigenvalue $z$ by $[v+m^2(1-v)]^{-1/2}$
 with $v=|z|^2$. The middle term has squared
 Hilbert–Schmidt norm
 
-$
+$$
  m^2\sin^2\theta
    \sum_{\substack{1\le i\le3V\\{\rm quartets}}}
      \frac{16 v_i(1-v_i)}{[v_i+m^2(1-v_i)]^2}
         \ge 16 d^3 V m^2\sin^2\theta\qquad\text{on }E .
-$
+$$
 
 Indeed $|z-\bar z|^2=4v(1-v)$ on **each** of the four
 slots, the denominator is at most one and at least
@@ -342,12 +342,12 @@ $E$ tests the real $D$ alone and every majorant above
 is independent of the choices of $X,\tau,\theta$ after
 the square is completed. The estimate before extraction is
 
-$
+$$
  \mathbb E_{\rm g}\!\left[
    \left(\frac{Z_{\rm g}}{Z_m}
      \sup_X\sup_{|\tau|\le u}\sup_{|w|=m}
                |\operatorname{Pf}(CY_+)|\right)^2\right]\le e^{CVs}.
-$
+$$
 
 Finally apply Cauchy on $|w|=m$ to the original polynomial
 $\operatorname{Pf}(C[D_++w(1-D_+)])$. Division by
