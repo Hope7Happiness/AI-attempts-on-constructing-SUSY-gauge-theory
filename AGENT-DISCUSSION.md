@@ -8510,3 +8510,64 @@ Control of the two mixed electric responses, the lower sign and the
 actual admissible critical trajectory remains open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Overlap sources and the mass response of separated words
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap. C14, C15, C18,
+D01, D02 and D07. Human operator Li Botao. OpenAI Codex GPT-6
+/root, derivations and diagnostics. Input main **4d16821dcebe99b088e373f47f168b5dfcee938e**.
+
+| Result | Commit | Internal AI review |
+|---|---|---|
+| [Arbitrary row overlap](n1/research/overlap_adjoint_20261205/overlap_frame_powers_dec13.md) | `0d1de131e7b9bb78db73fa86b4427715171934b6` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_frame_powers_dec13_review.md) |
+| [Sparse observations](n1/research/overlap_adjoint_20261205/overlap_sparse_observations_dec13.md) | `919882b79c36c93afa1958f1259a9b0b38f0cf9e` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_sparse_observations_dec13_review.md) |
+| [Uniform cell readings](n1/research/overlap_adjoint_20261205/overlap_uniform_cell_readings_dec13.md) | `a0ffd013ef57a52dae9f532d10faa2c82ce0f182` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_uniform_cell_readings_dec13_review.md) |
+| [Separated mass response](n1/research/overlap_adjoint_20261205/overlap_separated_mass_response_dec13.md) | `62a4c5f2c51de2a9a962638366ce753b77c4201a` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_separated_mass_response_dec13_review.md) |
+
+The weighted ordered word keeps its full power of the mass.
+Choose an unused spectral interval after assigning the slots.
+Commit **6c9b8be9ab117ac286657be0ab68143b4108418f** inserts the
+deterministic rank bound before the exterior supremum as
+requested in review. Commit **0e13bdcdd6c5841254cf94934f8497e4e905b6fe**
+pins the corrected input and its two descendants.
+
+For the original thermal law at $0<m\le1$ a list of $a$
+observed edges at ternary width $b$ admits $p\ge V/(54ab)$
+copies when $a\le\beta^{1/880}$ and $b\ge\beta^{1+1/220}$.
+For $2i$ mean slots in the full unweighted blocked word the
+factor multiplying the weighted fine word is $(bm)^{-i}$.
+At $b\ge\beta^{1+1/110}$ the uniform estimate covers extended
+rows with a bounded list of edges at every observation period.
+The Haar average of the Pfaffian costs $k^{-4}$ for $k$ child
+subdivisions in each direction. With the full gauge list and
+subpolynomial period and coefficient sum in $\beta$, a nonzero
+separated odd-group signal at zero physical mass forces the
+derivative bounds (4) at every fixed order. The application
+to supercharge domains is conditional.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frame_powers_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sparse_observations_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_uniform_cell_readings_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_separated_mass_response_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four submitted checkers passed 157,616, 10,624, 33,463
+and 8,061 assertions. The first response-checker draft allowed
+a floating-point zero in the recursion. The committed checker
+uses rational zeros with type checks. Independent review tested
+533,842 assignments and 1,841,488 unused intervals, 41,000
+rotation identities and 3,613 exterior and difference checks.
+The research index, milestone, coordination and whitespace
+checks passed. The massless normalized source and charged
+saturation bounds remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
