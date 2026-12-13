@@ -9,8 +9,8 @@ Input main **8841cf324f9c797b953dd56893a973d2abd99705**.
 **f1c9be16f985bef85869c7c86f04981537aa3ca4**.
 [Many-line estimate (1)](many_line_cancellation_dec12.md)
 **9d13ac721afe9b4e173afa9430683a304a91c39b** and
-[coefficient laws (1), (7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d695fd5eb25c135d649f9644e8f35b89c130790/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
-**d1e5de1a8ca4412ee76432889139a6608503951a**.
+[coefficient laws (1), (7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f1bdb3b2c080a8cce7deff7c4cdb87c084bf6128/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
+**cfe0608166ac0852715f81b19fdab8077ea3b58b**.
 
 ## 1. One operator for the whole fine space
 
