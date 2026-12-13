@@ -724,6 +724,69 @@ def validate(ledger):
     return errors
 
 
+def publication_atoms(ledger, frozen):
+    """Locate republished completions with no change to a scientific status.
+
+    The existing reassessment rows account for all changes of status.
+    Each remaining main-only change must preserve the migration proof bytes.
+    """
+    record = ledger['main_publication']
+    commit = record['commit']
+    sources = {s['id']: s for s in ledger['evidence']}
+    old = {s['id']: s for s in frozen['evidence']}
+    before = {part['id']: part for milestone in frozen['milestones']
+              for part, _ in atomic_entries(milestone)}
+    routes = ('wilson_majorana', 'adjoint_overlap')
+
+    def require(condition, detail):
+        if not condition:
+            raise ValueError('main publication: ' + detail)
+
+    require(commit == '4eef54d95c2534afee3efbff966a9bdc761a4da1'
+            and commit in ledger['main_evidence_commits'], 'unregistered main revision')
+    require(record['previous_ledger_blob'] == '247ea74b8bf2b5a803ebe017fe132760790d4cd4',
+            'unrecognized reviewed input')
+    expected = ('wdep_review', 'ovdep_review', 'bytes_review')
+    folder = 'docs/maintenance/reviews/main_evidence_20261213/'
+    require(record['reviews'] == [commit + ':' + folder + name + '.md' for name in expected],
+            'missing provenance review')
+    for key in record['reviews']:
+        item = sources[key]
+        require(item['kind'] == 'scope_review' and item['availability'] == 'assessed_main'
+                and item['commit'] == commit, key)
+    replaced = set()
+    completed = {route: [] for route in routes}
+    for milestone in ledger['milestones']:
+        for part, _ in atomic_entries(milestone):
+            for route in routes:
+                state = part['routes'][route]
+                prior = before[part['id']]['routes'][route]
+                for ref in state['closure_evidence']:
+                    if 'previous_source' not in ref:
+                        continue
+                    previous, current = sources[ref['previous_source']], sources[ref['source']]
+                    require(previous['availability'] == 'open_pull_request'
+                            and current['availability'] == 'assessed_main'
+                            and current['commit'] == commit
+                            and previous['kind'] == current['kind']
+                            and previous['blob_sha'] == current['blob_sha'], ref['source'])
+                    replaced.add((previous['id'], current['id']))
+                if prior['status'] != 'complete' or on_main(prior, old):
+                    continue
+                require(state['status'] == 'complete' and on_main(state, sources),
+                        route + ':' + part['id'] + ' lost a completion or its main evidence')
+                # Restore the old references, including ordering and every scope field.
+                restored = copy.deepcopy(state['closure_evidence'])
+                for ref in restored:
+                    if 'previous_source' in ref:
+                        ref['source'] = ref.pop('previous_source')
+                require(restored == prior['closure_evidence'], route + ':' + part['id'] + ' changed scope')
+                completed[route].append(part['id'])
+    require(len(replaced) == 193 and len({key for _, key in replaced}) == 191,
+            'incomplete or repeated replacement')
+    return completed
+
+
 def validate_graded(ledger):
     """Map 1.7.0: every map 1.6.0 check on the legacy view, plus graded-credit checks.
 
@@ -897,6 +960,8 @@ def validate_graded(ledger):
                             and bool(state.get('hypothesis_checks')) and bool(state.get('remaining_condition')),
                             atom['id'] + ': changing an incomplete status requires its distinct scope review, '
                             'proof, hypotheses and remaining condition.')
+        if 'main_publication' in ledger:
+            publication_atoms(ledger, frozen)
         old = assess(frozen)
         for kind, frozen_key in (('', 'route_scores'), ('main_only_', 'main_only_route_scores')):
             previous = exact('previous_' + kind + 'route_scores_rational')
@@ -1012,6 +1077,11 @@ def assess_graded(ledger):
                             'main_only': on_main(state, sources),
                             'scope_review': state.get('completion_status_review') or state['partial_status_review']})
         result['graded_status_reassessments'] = changes
+    if 'main_publication' in ledger:
+        audit = ledger['main_publication']
+        frozen = json.loads((HERE / 'history/map_1_6_0/ledger.json').read_bytes(), parse_float=Fraction)
+        result['main_publication'] = dict(commit=audit['commit'], reviews=audit['reviews'],
+                                          completed_atoms=publication_atoms(ledger, frozen))
     return result
 
 
@@ -1234,10 +1304,11 @@ def render_catalog(ledger, result):
             if graded:
                 out[-2:] = ['| Route | Status | Grade | Earned | Closure evidence availability |', '|---|---|---:|---:|---|']
             for route, state in m['routes'].items():
-                earned = route_credit(m, route, sources)
+                include_grades = ('main_publication' in ledger and route in ('wilson_majorana', 'adjoint_overlap'))
+                earned = route_credit(m, route, sources, graded=include_grades)
                 if not earned:
                     availability = 'Not closed'
-                elif route_credit(m, route, sources, main_only=True) == earned:
+                elif route_credit(m, route, sources, main_only=True, graded=include_grades) == earned:
                     availability = 'Assessed main'
                 else:
                     availability = 'Includes open pull-request evidence'
@@ -1295,6 +1366,16 @@ def render_readme(ledger, result):
         and any(sources[ref['source']]['availability'] == 'open_pull_request'
                 for ref in state['closure_evidence'])
     })
+    if 'main_publication' in result:
+        summary = (f'**Strongest coherent route {exact_decimal(result["headline_score"])}/100. '
+                   f'Main-only strongest route {exact_decimal(result["main_only_headline_score"])}/100.**')
+        inventory = (f'The cross-route inventory covers **{exact_decimal(result["cross_route_coverage"])}/100**. '
+                     'It counts the highest grade per gate across distinct constructions. '
+                     'The archived native routes retain their historical PR labels for '
+                     + (', '.join(native_open) or 'no gates') + '.')
+    else:
+        summary = f'**Strongest coherent route: {exact_decimal(result["headline_score"])}/100, including scoped proof evidence in open pull requests. Main-only strongest route: {exact_decimal(result["main_only_headline_score"])}/100.**'
+        inventory = f'The cross-route inventory covers **{exact_decimal(result["cross_route_coverage"])}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.'
     out = ['# N=1 SU(2): a revisable 100-point construction map', '',
            f'**{result["milestone_count"]} concrete milestones · {result["total_points"]} points · version {ledger["map_version"]} · assessed {ledger["assessment_date"]}.**', '',
            '[Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)', '',
@@ -1302,7 +1383,7 @@ def render_readme(ledger, result):
            'The finite regulator is the exact definition of the integral before its lattice spacing is removed. The physical source hierarchy means all the correlation functions generated by the declared local observables. The continuum construction must retain an interaction-sensitive observable, a positive physical state space, and local spacetime dynamics. Current identities then require both separated-point conservation and the collision terms that specify transformations. Finally the spatially integrated currents must exist as operators and obey the supersymmetry algebra on common domains.', '',
            'A mass-gap theorem, confinement, an exact condensate value, and a classification of every vacuum are outside this completion target. They can be added by a justified map revision.', '',
            '## Current score', '',
-           f'**Strongest coherent route: {exact_decimal(result["headline_score"])}/100, including scoped proof evidence in open pull requests. Main-only strongest route: {exact_decimal(result["main_only_headline_score"])}/100.**', '',
+           summary, '',
            '| Area | Milestones | Budget | ' + ' | '.join(names[r] for r in routes) + ' |',
            '|---|---:|---:|' + '---:|' * len(routes)]
     for g in result['categories']:
@@ -1311,7 +1392,7 @@ def render_readme(ledger, result):
             '| Evidence included | ' + ' | '.join(names[r] for r in routes) + ' |', '|---|' + '---:|' * len(routes),
             '| Assessed main only | ' + ' | '.join(exact_decimal(result['main_only_route_scores'][r]) for r in routes) + ' |',
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
-            f'The cross-route inventory covers **{exact_decimal(result["cross_route_coverage"])}/100**; it is not the completion of one theory. Native closures using open pull-request evidence: {", ".join(native_open) or "none"}. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.', '',
+            inventory, '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
             '**No route has completed a D or F milestone.** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.', '',
             '## The next work packets', '',
@@ -1326,8 +1407,9 @@ def render_readme(ledger, result):
             'Complete milestones have a scoped proof and route-specific closure evidence. Partial, open, and blocked milestones receive zero until their full acceptance statements are met. Difficulty labels describe the kind of missing theorem; they are not calendar estimates.', '',
             '## Evidence baseline and maintenance', '',
             f'- Main: [`{ledger["assessed_main"]}`](https://github.com/{ledger["repository"]}/commit/{ledger["assessed_main"]}).']
+    branch_label = 'Historical PR pin' if 'main_publication' in result else 'Open pull request'
     for branch in ledger['evidence_branches']:
-        out.append(f'- Open pull request [#{branch["pull_request"]}](https://github.com/{ledger["repository"]}/pull/{branch["pull_request"]}): [`{branch["commit"]}`](https://github.com/{ledger["repository"]}/commit/{branch["commit"]}).')
+        out.append(f'- {branch_label} [#{branch["pull_request"]}](https://github.com/{ledger["repository"]}/pull/{branch["pull_request"]}): [`{branch["commit"]}`](https://github.com/{ledger["repository"]}/commit/{branch["commit"]}).')
     out += ['', 'Proof notes may remain pinned to an earlier assessed ancestor of main when their contents are unchanged. Each stored blob hash identifies the exact reviewed text.']
     for update in ledger.get('assessment_updates', []):
         out += ['', '**Assessment update:** ' + update['summary']]
@@ -1492,6 +1574,10 @@ def render_readme(ledger, result):
                     exact_decimal(breakdown[route]['graded_incomplete_credit']),
                     exact_decimal(result['route_scores'][route]),
                     exact_decimal(result['main_only_route_scores'][route])))
+            if 'main_publication' in result:
+                banner += ['', 'Each active route’s main-only total now equals its own reviewed score. '
+                           '[Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) '
+                           'covers availability only. All earlier source IDs and scientific grades are retained.']
             banner += ['', '| Route | ' + ' | '.join('grade ' + label for label in result['grade_counts'][routes[0]])
                        + ' |', '|---|' + '---:|' * len(result['grade_counts'][routes[0]])]
             for route in routes:

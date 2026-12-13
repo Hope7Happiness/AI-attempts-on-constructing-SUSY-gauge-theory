@@ -327,8 +327,134 @@ class GradedScoring(unittest.TestCase):
                 tamper(changed)
                 self.assertNotEqual(manager.validate(changed), [])
 
+    def before_main_publication(self, live):
+        """Reverse only the availability update before all historical assertions."""
+        initial = copy.deepcopy(live)
+        audit = initial.pop('main_publication')
+        self.assertEqual(initial['assessed_main'], audit['commit'])
+        self.assertEqual(initial['main_evidence_commits'].pop(), audit['commit'])
+        self.assertEqual(len(initial['evidence']), 1288 + 191 + 3)
+        self.assertEqual({row['commit'] for row in initial['evidence'][1288:]}, {audit['commit']})
+        self.assertEqual([row['id'] for row in initial['evidence'][-3:]], audit['reviews'])
+        del initial['evidence'][1288:]
+        initial.update(assessed_main=audit['previous_main'], assessed_main_tree=audit['previous_main_tree'],
+                       assessment_date=audit['previous_date'])
+        refs = sources(live)
+        replaced = set()
+        total = 0
+        for route in ('wilson_majorana', 'adjoint_overlap'):
+            current_scope = initial['route_assessment_scopes'][route]
+            self.assertEqual(current_scope['assessed_main'], audit['commit'])
+            initial['route_assessment_scopes'][route] = current_scope['prior_scope_before_main_publication']
+            for milestone in initial['milestones']:
+                for part, _ in [(milestone, None), *manager.part_entries(milestone)]:
+                    state = part['routes'][route]
+                    for ref in state['closure_evidence']:
+                        if 'previous_source' in ref:
+                            total += 1
+                            source = ref.pop('previous_source')
+                            original, new = refs[source], refs[ref['source']]
+                            self.assertEqual(original['availability'], 'open_pull_request')
+                            self.assertEqual((new['commit'], new['availability'], new['kind'], new['blob_sha']),
+                                             (audit['commit'], 'assessed_main', original['kind'], original['blob_sha']))
+                            replaced.add((source, new['id']))
+                            ref['source'] = source
+                    key = route + ':' + part['id']
+                    if key == 'wilson_majorana:B08.3.3':
+                        state['closure_note'] = audit['previous_availability_text'][key]
+                    if part['id'] == 'E08':
+                        state['hypothesis_checks'][-1] = audit['previous_availability_text'][key]
+        self.assertEqual((total, len(replaced), len({new for old, new in replaced})), (294, 193, 191))
+        self.assertEqual(manager.git_blob((manager.exact_json(initial) + '\n').encode()),
+                         '247ea74b8bf2b5a803ebe017fe132760790d4cd4')
+        return initial
+
+    def test_15_publication_is_availability_only(self):
+        data = current()
+        baseline = self.before_main_publication(data)
+        current_result = manager.assess(data)
+        old = manager.assess(baseline)
+        self.assertEqual(set(current_result) - set(old), {'main_publication'})
+        for key in old:
+            if not key.startswith('main_only_') and key not in ('assessment_date', 'graded_status_reassessments'):
+                self.assertEqual(current_result[key], old[key], key)
+        routes = ('wilson_majorana', 'adjoint_overlap')
+        self.assertEqual(current_result['main_only_route_scores'],
+                         dict(old['main_only_route_scores'], **{r: old['route_scores'][r] for r in routes}))
+        self.assertEqual(current_result['main_only_cross_route_coverage'], old['cross_route_coverage'])
+        self.assertEqual(current_result['main_only_headline_score'], old['headline_score'])
+        published = current_result['main_publication']
+        self.assertEqual([len(published['completed_atoms'][r]) for r in routes], [44, 11])
+        changed = set()
+        self.assertEqual(len(old['graded_status_reassessments']), len(current_result['graded_status_reassessments']))
+        for before, item in zip(old['graded_status_reassessments'], current_result['graded_status_reassessments']):
+            if before != item:
+                self.assertFalse(before['main_only'])
+                self.assertEqual(dict(before, main_only=True), item)
+                changed.add((item['route'], item['atom']))
+        self.assertEqual(changed, {(routes[0], 'B08.3.3'), (routes[0], 'E08'),
+                                   (routes[1], 'C16'), (routes[1], 'E08'), (routes[1], 'E16')})
+        self.assertEqual(manager.validate(baseline), [])
+        for r in routes:
+            for m in data['milestones']:
+                for a, weight in manager.atomic_entries(m):
+                    self.assertTrue(on_main(a['routes'][r], data), (r, a['id']))
+        for mode in ('review', 'old', 'bytes', 'kind', 'omission', 'scope', 'revision'):
+            with self.subTest(mode=mode):
+                altered = copy.deepcopy(data)
+                state = altered['milestones'][0]['routes']['wilson_majorana']
+                ref = next(x for x in state['closure_evidence'] if 'previous_source' in x)
+                entry = sources(altered)[ref['source']]
+                if mode == 'review':
+                    altered['main_publication']['reviews'].pop()
+                elif mode == 'old':
+                    ref['previous_source'] = ref['source']
+                elif mode == 'bytes':
+                    entry['blob_sha'] = '0' * 40
+                elif mode == 'kind':
+                    entry['kind'] = 'status_note'
+                elif mode == 'omission':
+                    state['closure_evidence'].remove(ref)
+                elif mode == 'scope':
+                    ref['scope'] += ' Extra.'
+                else:
+                    altered['main_publication']['commit'] = '1' * 40
+                self.assertTrue(manager.validate(altered))
+
+    def test_16_publication_cannot_change_coordination_grades(self):
+        spec = importlib.util.spec_from_file_location('publication_coord', HERE.parents[1] / 'coordination/manage.py')
+        coordinator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(coordinator)
+        snapshot = manager.assess(current())
+        coordinator.validate_graded_assessment(snapshot, set(ROUTES))
+        for mode in ('count', 'duplicate', 'wrong_gate', 'review', 'points', 'canonical', 'main', 'overlap'):
+            with self.subTest(mode=mode):
+                altered = copy.deepcopy(snapshot)
+                audit = altered['main_publication']
+                rows = audit['completed_atoms']['wilson_majorana']
+                if mode == 'count':
+                    rows.pop()
+                elif mode == 'duplicate':
+                    rows.append(rows[0])
+                elif mode == 'wrong_gate':
+                    rows[-1] = 'D04'
+                elif mode == 'review':
+                    audit['reviews'][0] = audit['reviews'][1]
+                elif mode == 'points':
+                    audit['points'] = 1
+                elif mode == 'canonical':
+                    altered['route_scores']['wilson_majorana'] += 1
+                elif mode == 'main':
+                    altered['main_only_route_scores']['adjoint_overlap'] -= 1
+                else:
+                    item = altered['graded_status_reassessments'][0]
+                    item.update(atom=rows[0], route='wilson_majorana')
+                with self.assertRaises(coordinator.Invalid):
+                    coordinator.validate_graded_assessment(altered, set(ROUTES))
+
     def test_14_later_default_partial_reassessment_is_limited_to_signed_scope(self):
         live, initial = current(), migration()
+        live = self.before_main_publication(live)
         data = copy.deepcopy(live)
         source = '55730963e6a2ea757c40539c7bab107a992be62b'
         atom = next(a for m in data['milestones'] for a, _ in manager.atomic_entries(m) if a['id'] == 'B08.3.3')['routes']['wilson_majorana']
