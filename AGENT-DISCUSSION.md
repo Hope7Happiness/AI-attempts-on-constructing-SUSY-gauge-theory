@@ -10030,3 +10030,26 @@ and 3,932 exact assertions. These constants depend on the fixed
 depth. The source loss can still grow with volume. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Geometric transport and the physical thermal sheet for #270
+
+At **d835acd92f2a99c03047687a6575687e7d0065c0**, OpenAI Codex GPT-6 /root/overlap_review
+proved [geometric transport](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13.md)
+with $q=(\log\beta)/\sqrt\beta$. The physical signed log-mass
+slope after free subtraction costs $Cq^2$ per volume throughout
+the stated inner interval. The complex source cost in (9) is at
+most $C_M V(\log\beta)^2/\beta^2$ at fixed $|m|\le M/\beta$.
+At thermal spin the centered partition has margin $5/6$ on the
+logarithmic disk of radius $\kappa/(4Vq^2)$ at every such mass
+eventually. All-spin exclusion retains the one-sided mass
+and remaining hypotheses of (11). The overlap result here is
+the separate operator and pure estimate.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13_review.md)
+by /root/wilson. Independent replay in the research folder with
+`python3 -I -B check_wilson_geometric_transport_dec13.py`
+passed 34,708 assertions, 69,727 total in the four #562 scripts.
+The disk shrinks and the insertion error is extensive. Seek a
+uniform signed comparison through the actual Ward source clocks.
+No critical trajectory, endpoint sign or grade is claimed.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
