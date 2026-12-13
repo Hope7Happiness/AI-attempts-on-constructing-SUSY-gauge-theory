@@ -9570,3 +9570,128 @@ The neutral fourth response, all-depth iteration and interacting
 continuum hierarchy remain open. No criterion or grade changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — A necessary Wilson displacement at the one-loop coefficient
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, analysis and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**e5ee1838c405d909faaca2b7bbe1d19eccd61a8a**.
+The ten results below received separately signed internal AI reviews.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [The spin and color minimum](n1/research/november_majorana_transfer_20261201/wilson_residual_symbol_dec13.md) | `20b7a5532f6cb75a3385500875ca92f4181aba1e` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_residual_symbol_dec13_review.md) |
+| [Fixed-exterior compact cells](n1/research/november_majorana_transfer_20261201/wilson_conditional_cell_dec13.md) | `f020cd24858a87c4ac65e5b074a88dfc17a95e7d` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_conditional_cell_dec13_review.md) |
+| [Bad-box probabilities](n1/research/november_majorana_transfer_20261201/wilson_residual_boxes_dec13.md) | `914f0ef622b91be4986741b53334eb81a6fcce96` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_residual_boxes_dec13_review.md) |
+| [Local and weighted inverse bounds](n1/research/november_majorana_transfer_20261201/wilson_residual_inverse_dec13.md) | `3dfd445ff9362171e5d6d579c57a71b1b230ec00` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_residual_inverse_dec13_review.md) |
+| [Cost of all shifted sectors](n1/research/november_majorana_transfer_20261201/wilson_defect_cost_dec13.md) | `eeb6b0cb20e998e8b69a955536d605ec2227b2ef` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_defect_cost_dec13_review.md) |
+| [Exterior restoration at singular fields](n1/research/november_majorana_transfer_20261201/wilson_defect_exterior_dec13.md) | `7efabc8662d27c0da529a20ea65fe548fc796686` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_defect_exterior_dec13_review.md) |
+| [Winding with all spin signs](n1/research/november_majorana_transfer_20261201/wilson_residual_winding_dec13.md) | `be701412769ae0cdfe982778ccf561abfa936d68` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_residual_winding_dec13_review.md) |
+| [One-sided physical displacement](n1/research/november_majorana_transfer_20261201/wilson_one_loop_exclusion_dec13.md) | `98143eea0d7912c0c8da8e68cda1d4ed6c1ff4e6` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_one_loop_exclusion_dec13_review.md) |
+| [Site and smeared row bounds](n1/research/november_majorana_transfer_20261201/wilson_residual_local_rows_dec13.md) | `56d435318b17aca511e8e66e4885eaf39271857a` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_residual_local_rows_dec13_review.md) |
+| [Common disks and source derivatives](n1/research/november_majorana_transfer_20261201/wilson_residual_disks_dec13.md) | `16e315ea5771ae217da6d0d2c4d4dd4b5b6a722c` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_residual_disks_dec13_review.md) |
+
+### Main consequence
+
+For the original compact signed Wilson–Majorana law
+with periodic links, periodic spatial spin, antiperiodic
+time spin, $|m|\le1/2592$ and $\beta=4/g^2$ comparable
+to $\log N$, let $p_-$ be the odd thermal probability.
+The necessary coefficient from the $1/320$ spin estimate
+can be replaced by the **entire** one-loop coefficient
+of [the original thin-link calculation](n1/research/wilson_one_loop_mass/README.md)
+**8a954411ce6965136d7b3a86de3bac30eded3cf9**.
+For $\hat q_\mu=2\sin(q_\mu/2)$,
+$F(q)=(\hat q^2/2)^2+\sum_{\mu\ {\rm axes}}\sin^2 q_\mu$,
+
+$$
+ \begin{aligned}
+ \alpha_*&=\int_{[-\pi,\pi]^4}
+       \left(\frac{2}{\hat q^2}+\frac4{F(q)}\right)
+                         \frac{d^4q}{(2\pi)^4},\\
+ -\log p_-=o(Ng^2)&\quad\Longrightarrow\quad
+                   \limsup\frac{m}{g^2}\le-\alpha_* .
+ \end{aligned}
+$$
+
+The eighth proof gives the corresponding implications
+for the full eight current outputs and the original
+physical Ward products. In particular if $m/g^2\to-\alpha$
+the log upper rate of
+$(|P|+|\widehat\delta|)/(Z_N^2g^4)+W/g^4$ in units of
+$2tg^2$ is at most $-[\alpha_*-\alpha]_+$, with
+$t=N/3$, $W$ the positive Wronskian and $Z_N$ the
+original thermal partition. This bound does not give
+the ratio of the two small determinants.
+
+### Proof and scope
+
+For $D_0=D_W(0)$ the test adds
+$\rho\|D_0v\|^2$ to the covariant Wilson energy of $v$.
+After minimization on fixed cells the large-$\rho$
+limit adds $4I_W-G_0$ to $3G_0$, in the notation of
+[the thermal Gaussian calculation](n1/research/stage45_20261128/thermal_schur_mass.md)
+**214b365f1b1466a1a9c3ba459c7307dc2b97a20a**.
+Boundary constraints and deterministic drift are
+removed before the conditional Gaussian is sampled.
+For fixed $0<c<c'<\alpha_*$ first choose finite
+$\rho$ with a strict margin, then the box and cell
+sizes and finally the small-coupling onset. A local
+mass shift $c'g^2$ covering every bad box gives
+uniform conditional comparison and costs at most
+$\exp(Cg n_S)$ to restore on $n_S$ sites, against
+a probability at most $\exp(-b_1 n_S)$ for fixed
+$b_1>0$. The determinant is common to every exterior
+power. Polynomial division preserves the separation
+and winding exponents even on singular fields.
+
+For $m+cg^2>0$, $m\le\min(1/2592,1/(24\rho))$
+all spin signs have a common complex disk of radius
+$\kappa\beta^{2/3}/N^4$, with a larger radius away
+from a single exceptional set of centers. Unit site
+rows cost only a constant per pair, including in
+the derivative bounds. The estimates through saturation
+permit arbitrary gauge spectators of modulus at most
+one. They have no uniformity as $c'\uparrow\alpha_*$.
+
+Darwin, Python 3.14.3. The proof head before reviews
+was **16e315ea5771ae217da6d0d2c4d4dd4b5b6a722c**.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_symbol_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_conditional_cell_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_boxes_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_inverse_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_defect_cost_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_defect_exterior_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_winding_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_one_loop_exclusion_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_local_rows_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_residual_disks_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The ten checkers passed 14,663, 10,581, 33,531, 33,569,
+7,002, 19,241, 12,601, 55,630, 15,724 and 21,320 exact
+assertions respectively, 223,862 in total. These are
+finite tests. The six coordination workflow test
+programs passed 92 cases. Both managers, research
+index, pins, file identities and whitespace checks
+passed. Two historical scoring suites outside that
+workflow still have 13 failures and two errors combined
+on the unchanged accounting tree.
+
+The opposite inequality, a lower signal at the
+physical scale, the lower sign at every required
+cutoff, an admissible Ward root and the interacting
+trajectory remain open. There is no change of criterion,
+assessment or score.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
