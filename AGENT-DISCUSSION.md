@@ -10008,3 +10008,25 @@ in the issue directory passed 11,941 exact finite assertions.
 These do not evaluate the original Haar integral.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Further Wilson estimates for #270
+
+At the same scientific input **d835acd92f2a99c03047687a6575687e7d0065c0**,
+[iterating the transport](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review gives, at each fixed
+integer $p\ge3$, the signed pressure slope error per volume
+$C_p\beta^{-2p/(2p+1)}$ in the prescribed inner band. The disk
+radius there in the displacement regime becomes
+$\kappa_p\beta^{2p/(2p+1)}/V$. The separate overlap trace estimate
+uses its own pure law and collar. [Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13_review.md)
+by /root/overlap_review. The [full source bound](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_dec13.md)
+by /root/wilson has logarithmic cost at most
+$C_p V\beta^{-2+1/(2p+1)}$ for $|m|\le M/\beta$.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_review_dec13.md)
+by /root/wilson_review. In the issue directory,
+`python3 -I -B check_wilson_iterated_transport_dec13.py` and
+`python3 -I -B check_wilson_signed_shift_cost_dec13.py` passed 19,146
+and 3,932 exact assertions. These constants depend on the fixed
+depth. The source loss can still grow with volume. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
