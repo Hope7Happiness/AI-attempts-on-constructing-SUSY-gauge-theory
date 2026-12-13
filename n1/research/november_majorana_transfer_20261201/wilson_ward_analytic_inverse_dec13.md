@@ -5,7 +5,7 @@ november-majorana-source-pressure-20261201, Wilson–Majorana.
 C14 and C18 at the B08 interface. Li Botao, human operator.
 OpenAI Codex GPT-6 /root, derivation. 12 December 2026, Los Angeles.
 Input main **df4358f92cf7496665304329d514e5154c3539c1**.
-[Sharp Wronskian (1)–(5)](wilson_wronskian_rate_dec13.md)
+[Sharp Wronskian (1)–(5)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20829331560d93ea52051253a25d0e3baca2d70e/n1/research/november_majorana_transfer_20261201/wilson_wronskian_rate_dec13.md)
 **6d49cd3b3c25385441398bd70dac827e2c377329**.
 [All-period sheet disk (1)–(7)](../joint65_20261211/wilson_sheet_mass_disk_dec12.md)
 **57ac94649b166c73ce2be4c51da5bffcf5a27361**.
