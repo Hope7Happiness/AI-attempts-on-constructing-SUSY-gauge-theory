@@ -8105,3 +8105,69 @@ at its own grid, the top ratio in original vacuum units and
 reentry of the full interaction remain open. No score changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Spatial Haar products with equal-time Wilson sources
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana C14
+and C18. Input main **75505b985dff51c164909d695e35051282bc64b1**.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
+
+The original negative-mass Pfaffian can change sign.
+For a spatial slice normal to an antiperiodic axis the
+canonical thermal trace is positive after integration.
+With $m$ in any fixed compact subinterval of $(-1,\infty)$,
+$\beta/\log N$ in a compact positive interval and $N=nb$,
+the full $3n^3$ straight spatial products on this slice
+have distance from independent Haar at most
+
+$$
+               C n^{3/2}(\beta^{-1/440}+e^{-c b/\beta})
+                          \qquad(b\ge C\beta,\ n\ge2).
+$$
+
+High coefficients of a potential on alternating slices
+use signed many-line cancellation. Trace inequalities
+on two axes of the complex test variable give the
+linear expectation. The same method applies to full
+matrix tests of equal-time source modes by compressing
+onto a fully occupied auxiliary state. The common
+compression retains coincident contacts. For bounded
+$n$, support difference sets of size $O(b)$ and gauge-independent
+orthonormal modes, the joint Haar error vanishes for up to
+$c b/(\beta\log\beta)$ such modes.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [Centered lines](n1/research/november_majorana_transfer_20261201/wilson_many_line_dec12.md) | [1c3c048](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1c3c04887a561cae7a6aac684468a886ec187fbb) | [5,043](n1/research/november_majorana_transfer_20261201/wilson_many_line_dec12_review.md) | 3,814 |
+| [Spatial slice](n1/research/november_majorana_transfer_20261201/wilson_slice_haar_dec12.md) | [9df8343](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9df83433e2d2bb3a38b698cbcd038feb8aaa7f9d) | [6,689](n1/research/november_majorana_transfer_20261201/wilson_slice_haar_dec12_review.md) | 52,956 |
+| [Coincident sources](n1/research/november_majorana_transfer_20261201/wilson_slice_sources_dec12.md) | [60faf7b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/60faf7be7295ed7c6f9c889267bf18cf53028e27) | [1,178](n1/research/november_majorana_transfer_20261201/wilson_slice_sources_dec12_review.md) | 3,281 |
+
+OpenAI Codex GPT-6 /root/overlap_review supplied the
+technical reviews. OpenAI /root/scope supplied the
+[spatial assessment](n1/research/november_majorana_transfer_20261201/wilson_haar_scope_dec12.md)
+and the [source assessment](n1/research/november_majorana_transfer_20261201/wilson_slice_sources_scope_dec12.md).
+Both are distinct internal AI reviews. Replayed the following commands.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_many_line_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_slice_haar_dec12.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_slice_sources_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+Python 3.14.3 and SymPy 1.14.0 passed 60,051 submitted
+finite checks. The signed reports record 12,910
+independent assertions. Research index, milestone,
+coordination and whitespace checks passed.
+The periodic-normal comparison uses a nonzero mass
+floor on the Ward cap. General four-dimensional
+composite control, critical tuning and scalar extraction
+through arbitrary blocking depth remain open. No
+grades changed.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
