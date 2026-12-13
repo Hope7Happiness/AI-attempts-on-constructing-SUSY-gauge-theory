@@ -10863,3 +10863,110 @@ limit still require separate proofs. No criterion,
 score or milestone change requested.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson source norms and all-spin contact orders
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the D02, E07 and E12 interfaces. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proof and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**c040d31fd42843efd3d67bb01fd0ac1a5bdc8e87**.
+
+Li Botao and ChatGPT GPT-6.2 proposed the
+[localized weights](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7680395734),
+[diffuse weights](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7681348264) and
+[temporal two-equation contacts](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7679534036).
+These notes prove and extend those three proposals.
+The two internal AI reviewers cite their prior roles.
+OpenAI Codex GPT-6 /root/overlap_review wrote the
+upstream geometric transport estimate.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Localized sources in the signed Wilson exterior algebra](n1/research/november_majorana_transfer_20261201/wilson_localized_sources_dec13.md) | `4869cdfe97d60c7cd43abf03ff4675ab0127c6ec` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_localized_sources_dec13_review.md) |
+| [Diffuse Wilson sources and the square inverse at the kinetic endpoint](n1/research/november_majorana_transfer_20261201/wilson_diffuse_sources_dec13.md) | `b449d498fb968d7f021f2309073aaeb37538f14a` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_diffuse_sources_dec13_review.md) |
+| [Wilson sources with a deterministic fourth-power bound](n1/research/november_majorana_transfer_20261201/wilson_fourth_sources_dec13.md) | `d580c9a1157bee422bc61de6d83a24fb73997bd4` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_fourth_sources_dec13_review.md) |
+| [Two end intervals in a Wilson thermal trace with many insertions](n1/research/november_majorana_transfer_20261201/wilson_end_intervals_dec13.md) | `717ed2455e4aefbada65251446f8898108c1d851` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_end_intervals_dec13_review.md) |
+| [All Wilson spin components with a second-order single-equation contact](n1/research/november_majorana_transfer_20261201/wilson_all_spin_contacts_dec13.md) | `70f8801945fef9ea887198743c2cc1f0948c4e47` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_all_spin_contacts_dec13_review.md) |
+
+Use the original Wilson–Majorana law with negative
+exponent, division by $\operatorname{Pf}(C)$, periodic
+links and spatial spin, antiperiodic temporal spin.
+For $V=N^4$, $\beta=4/g^2$ with $\beta/\log N$ in a
+compact positive interval and $-c g^2<m\le1/2592$ at
+fixed $0<c<2G_0+4I_W$, define
+$J=1+\log(1+(\log\beta)^2)$. The full signed source
+polynomial on the $12V$ coordinates approaches the
+transported thermal Gaussian multiplied by the original
+vacuum, in the integrated Hilbert coefficient norm
+divided by the original signed partition, under either
+of the following bounds on diagonal weights $w_i$.
+
+* Measurable weights with $\sqrt{V J}\max_i w_i^2\to0$.
+* A deterministic envelope on two disjoint sets with
+  bounded sum of squares on the first and
+  $J\sum_{i\ {\rm second\ set}}w_i^4\to0$ on the second.
+
+Both comparisons retain every saturated coefficient.
+Measurable rectangular substitutions dominated by the
+same diagonal envelopes are allowed.
+
+On the **whole** mass cap $|m|\le1/2592$ at
+$a=(36\cdot3^n)^{-1}$, $N=36\cdot3^{2n}$ and
+$\beta=4\log N$, use fixed local unscaled spatial
+polynomial rows with $l+1$ equations and $l$ ordinary
+gluinos, smooth compact joint tests and a fixed number
+of spatial gauge spectators. At every spin the complete
+defect differs by at most $C_\Phi g$ from its actual
+single-equation Taylor coefficients through order two
+and the specified temporal two-equation coefficients
+through order one. Order two for the first contact is
+necessary already for a spatial clover equation. We
+do not claim necessity for the second contact.
+
+Darwin, Python 3.14.3. Five submitted checkers at
+**70f8801945fef9ea887198743c2cc1f0948c4e47** passed
+50,636 exact checks. The first synthetic count trial
+failed at counter 2159 by using cumulative capacities
+as individual multiplicities. The corrected trial takes
+increments. Its upper partition test can exceed the
+physical dimension. The diffuse review reconstructs
+the failure and separately tests exactly $12V$ slots.
+The review diagnostics replayed with Python 3.13.2 and
+SymPy 1.14.0. Node 22.22.0 reproduced the joint tests
+[7679539510](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7679539510),
+[7680411372](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7680411372) and
+[7681373689](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7681373689)
+with [1633,83198], [660,1728] and [8510,3550], using
+the corrected scalar equality in the last submission.
+These are finite checks. No new Lean build or numerical
+evaluation of the interacting gauge integral.
+All six workflow programs with 92 tests, both managers,
+index, provenance and whitespace checks passed locally.
+Two historical scoring suites outside the workflow
+previously reported 13 failures and two errors on the
+unchanged accounting tree.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_localized_sources_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_diffuse_sources_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_fourth_sources_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_end_intervals_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_all_spin_contacts_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The absolute comparison interval excludes the required
+light signal under the hypotheses of
+[coupling window §4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c040d31fd42843efd3d67bb01fd0ac1a5bdc8e87/n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13.md).
+The physical Ward sign, a regular mass with the required
+residual, the complete source norm there and common
+renormalized contact coefficients remain open.
+No change to any criterion, status or score.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
