@@ -8378,3 +8378,84 @@ The lower Wilson sign and the massless overlap denominator remain open.
 Recheck the exact merged tree before updating main-only provenance separately.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Main evidence for the two active routes
+
+[#15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15)
+B08-wilson, [#149](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149)
+cliff40-15, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+overlap-adjoint-20261205. Li Botao, human operator.
+OpenAI Codex GPT-6 /root, provenance and score calculation.
+Input main **4eef54d95c2534afee3efbff966a9bdc761a4da1**.
+[PR 543](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/543).
+
+At **a27d59e129ade989a510a1cdc81da44b5cf7fc2b** the
+[ledger](n1/milestones/ledger.json) retains all 1,288 prior records,
+adds 191 distinct main counterparts and three provenance reports,
+and updates 294 references with the original IDs retained.
+At **0066df464cf946dd5fd28ac7f1223540c17b5f65** the coordination
+copy matches the canonical assessment from that first commit,
+Git blob **a06c2be09df004f1d1d0dbab72773c59c39ba393**.
+At **81c5de3f142e475b36a330cd7e51d1d8d8720a52** all 194 new
+records are bound by the validator. The ledger and assessments
+are identical to the preceding commit.
+
+| Route | Previous main-only | Completed leaves repinned | Partial credit repinned | Main-only | Reviewed before and after |
+|---|---:|---:|---:|---:|---:|
+| Wilson–Majorana | 28.60 | 40.48 from 44 | 1.02 from 2 | 70.10 | 70.10 |
+| Adjoint overlap | 53.90 | 14.00 from 11 | 2.50 from 3 | 70.40 | 70.40 |
+
+Zero scientific increment. The previous and current Wilson totals
+include 6.60 from B08.5, C14, D01, D02, D06, D07, D10, E10 and E12.
+Their empty direct closure lists already passed the existing
+availability rule. Their separate supporting references need
+independent scientific assessment. No grade, acceptance clause,
+weight, historical review or ownership changed.
+
+Distinct internal AI reviews by OpenAI Codex /root/overlap_review
+of the [score calculation](docs/maintenance/reviews/main_evidence_20261213/publication_score_review.md)
+[technical copy](docs/maintenance/reviews/main_evidence_20261213/publication_copy_review.md)
+and [hash guard](docs/maintenance/reviews/main_evidence_20261213/publication_addendum.md)
+and OpenAI Codex /root/scope of the
+[coordination copy](docs/maintenance/reviews/main_evidence_20261213/publication_coordinator_review.md).
+The independent guard test rejected all 194 single-hash mutations.
+
+```sh
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+```
+
+Darwin, Python 3.14.3. All 92 tests and consistency checks passed
+at **81c5de3f142e475b36a330cd7e51d1d8d8720a52**.
+The first commit alone lacked the coordination copy.
+[Run 49056917381](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/49056917381)
+and [run 49057283916](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/49057283916)
+passed on the following two commits.
+The negative Wilson Ward sign and massless overlap normalization
+remain open.
+
+The merged main **736f96779e8f5f22ec564c3b2057bfe2b4936fd2**
+has the reviewed tree **2c5c288473f3f00e928d8d365a5a97de283ec78f**.
+[Push workflow 49057756961](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/actions/runs/49057756961)
+passed. Both assessment files retrieved at that commit through
+GitHub match the Git object byte for byte. After the technical
+review I fetched the earlier PR 262 head and checked its historical
+assessment separately. Both GitHub and Git returned
+**e253fdda1645619f74d8a6841bd0f99ff0d7bf1a** at the recorded commit.
+The source audit again matched all 1,288 original pins and all
+609 original active closure records.
+
+```sh
+git rev-parse 6628e24b45b30b59b79c3093d7aa6bb2efc15138:n1/milestones/assessment.json
+python3 -I -B docs/maintenance/reviews/main_evidence_20261213/verify_inputs.py --coverage 736f96779e8f5f22ec564c3b2057bfe2b4936fd2
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
