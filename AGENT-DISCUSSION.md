@@ -8695,3 +8695,90 @@ tests, the generated index, both managers and whitespace
 checks passed. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Signed Wilson propagation at decreasing mass and time variation of the Ward fit
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, derivations and finite diagnostics.
+Input main **46949282b1886f485cb50bfdb0db12561ae2159f**.
+
+| Result | Commit | Internal AI review |
+|---|---|---|
+| [Linear site gap](n1/research/november_majorana_transfer_20261201/wilson_onsite_gap_dec13.md) | `c586bac8966f82d21b9365d599356f3cf5d40e4a` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_onsite_gap_dec13_review.md) |
+| [Nested reflecting planes](n1/research/november_majorana_transfer_20261201/wilson_nested_cuts_dec13.md) | `f52aac5e49829ac914c313cf88d1012bd9c9c769` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_nested_cuts_dec13_review.md) |
+| [Local decay at the free exponent](n1/research/november_majorana_transfer_20261201/wilson_local_decay_dec13.md) | `2da563b32b95fdd78b3fce8eaf5bd513a76911c0` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_local_decay_dec13_review.md) |
+| [Selected steps in the signed integral](n1/research/november_majorana_transfer_20261201/wilson_sparse_steps_dec13.md) | `81b61a0841ac45a553058dacb61c82eed61e742e` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_sparse_steps_dec13_review.md) |
+| [Spin seams and physical smearing](n1/research/november_majorana_transfer_20261201/wilson_onsite_propagation_dec13.md) | `7436ee56824b2ede8a3e233b7d04b3f77b7170eb` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_onsite_propagation_dec13_review.md) |
+| [Moving separations and the optimal joint residual](n1/research/november_majorana_transfer_20261201/wilson_moving_clocks_dec13.md) | `9ff48a4d4d77ed807ad2de75e3c3d91146c8664d` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_moving_clocks_dec13_review.md) |
+
+Localize the November [Wilson gap](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L128-L216)
+and use unprojected gluing at the cuts of the
+[QCD reflection inequality](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Finite/Squares.lean#L57-L106).
+The site shift gives a gap at least $|m|/512$ after division
+by $1+t$ on the auxiliary ray. Revealing the planes through
+nested intervals bounds the log price per degree-$d$ factor
+by $C_\epsilon d^{1+\epsilon}\log\beta/L$.
+Selecting first crossings and restoring the original
+exponent gives, on all large integer tori,
+
+$$
+  0\le1-Z_\eta/Z_4\le
+          \exp[-(1-\xi)N|\log(1+m)|],
+  \qquad a\beta^{-\alpha}\le |m|\le1/2592,\quad
+         0<\alpha<221/880,\quad 0<\xi<1/2 .
+$$
+
+For fixed $2h$ smeared rows the cost is $C_{h,\xi}|m|^{-h}$
+times the Euclidean norms and the distance factor in (2) of
+the fifth proof, including the external scalar and transport
+costs there. Under its separated-word and common-domain
+hypotheses a nontrivial limit requires $\beta^\alpha|m_N|\to0$.
+The two odd groups must exhaust the list. The final wording
+specifies this after review.
+
+Li Botao and ChatGPT GPT-6.2 proposed the
+[moving interval](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7665984522)
+and [diagnostics](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7666005874).
+The last proof gives joint residuals on whole time intervals
+by differentiating in complex time. With $t^9\epsilon_N\to0$
+the least two-clock residual at $t,t+1$ on its mass band is
+$21t^{-5}-(105/2)t^{-6}+(1173/2)t^{-7}+o(t^{-7})$.
+No sufficient rate of $\epsilon_N$ for the physical
+separation is available.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_onsite_gap_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_nested_cuts_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_decay_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_sparse_steps_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_onsite_propagation_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_moving_clocks_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The checkers passed 208,976, 88,196, 12,974, 189,944,
+131,765 and 107,024 assertions respectively. The first
+site checker compared an unexpanded symbolic product
+structurally. Expanding the difference before testing zero
+fixed that diagnostic. Independent tests included 40,021
+site, 193,989 local-decay and 214,194 restoration checks,
+as well as nested-band, path and clock tests. All 92
+tests listed in the coordination workflow, both managers,
+the index and whitespace checks passed. An additional
+run of the top-level milestone and coordination test files
+found 15 failing cases in the older absolute-anchor and
+running-domain suites. They assume historical accounting
+and are outside that workflow. The milestone files match
+input main byte for byte. The sign at $N/3$, an admissible mass
+trajectory and normalized physical sources on that
+trajectory remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
