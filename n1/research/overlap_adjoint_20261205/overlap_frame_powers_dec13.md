@@ -187,11 +187,14 @@ $$
  C_l B^i\,\mathbb E
    \sup_{\|T\|\le1,\ T^T=-T}\left|
       p^{-1}\sum_{x\ \mathrm{copies}}\xi_x H_x(T)\right|
- &\le C_l B^i\left(\sqrt{(1+r)/p}+d\right)\\
+ &\le C_l B^i\left(\sqrt{1/p+2l/M}+d\right)\\
  &\le C_l B^l(M^{-1/2}+d).
  \end{aligned}                                                       \tag{4}
 $$
 
+The conditional fair-sign bound uses $\sqrt{(1+r)/p}$
+pointwise in the exterior. We used $r\le 2lp/M$ before
+taking the supremum in (2).
 For (2) the one-sign cost is bounded by $C_l/p$
 by the finite pairing expansion. The dependence of $R$
 on all selected links is preserved inside the supremum.
