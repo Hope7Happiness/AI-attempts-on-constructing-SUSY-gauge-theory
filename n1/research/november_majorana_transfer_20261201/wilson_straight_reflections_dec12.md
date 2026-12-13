@@ -21,7 +21,8 @@ is allowed. We first bound the **undivided** numerator
 in units of $Z_4$.
 
 Use a finite list of straight oriented paths on the
-periodic torus. A path may repeat the circle. Its length
+periodic torus. Every path has positive length.
+A path may repeat the circle. Its length
 is the number of bonds with multiplicity. For each path
 $j$ take a matrix entry between norm-one or smaller
 endpoint columns of the spin-$l_j/2$ parallel transport
