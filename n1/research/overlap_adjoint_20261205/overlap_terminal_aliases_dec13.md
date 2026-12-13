@@ -129,7 +129,7 @@ In particular $p_0$ is the vacuum Pfaffian. Prescribe
 arbitrary straight fundamental products $W$ at the terminal
 spacing. On identity links make the
 [thin-line change (1), (4)](thin_terminal_lines.md)
-**4d86bcbcf620442b7eed937caa3d7faf03285e17** with
+**4d86bcbcf620442b7eed937caa3d8faf03285e17** with
 $d=\lceil\sqrt b\rceil$. Namely place the exponential of
 one $d$th of a traceless anti-Hermitian logarithm of each
 target on the last $d$ bonds of that line, using norm at
