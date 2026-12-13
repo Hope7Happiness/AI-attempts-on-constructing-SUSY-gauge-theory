@@ -10554,3 +10554,152 @@ The rescaled two-cutoff limit and all-depth induction
 remain open. No score, criterion or status change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson thermal inverse threshold, absolute source sums and collision orders
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at D02, E07 and E12. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proof and finite diagnostics.
+Input main **b3dac2a6c3e748c02bf2d9060ae0e1ae5aaeeb51**.
+Li Botao and ChatGPT GPT-6.2 proposed the
+[directional density](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7677597815),
+[inverse comparison and two cubic classes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7676701308)
+and [spinor contacts](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7678544729).
+The notes verify and extend those results. The first
+review of the absolute row bound requested explicit
+endpoint support. The reviewed revision below fixes it
+and updates the downstream citation.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Directional density and the cube tail](n1/research/november_majorana_transfer_20261201/wilson_directional_density_dec13.md) | `b6b0c77639455f7a3a5ce1141d7268059066f68d` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_directional_density_dec13_review.md) |
+| [Kinetic tails and growing inverse orders on every torus](n1/research/november_majorana_transfer_20261201/wilson_kinetic_tail_dec13.md) | `cc6a0c2d6a1b118ab811fdc2ea3e4a7a098db09d` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_kinetic_tail_dec13_review.md) |
+| [Exact threshold of the massless inverse and every saturated order](n1/research/november_majorana_transfer_20261201/wilson_massless_threshold_dec13.md) | `cbbeff1afb9fd57d12a1018f504271abe8e341a3` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_massless_threshold_dec13_review.md) |
+| [Inverse errors and signed two-row comparison](n1/research/november_majorana_transfer_20261201/wilson_inverse_moments_dec13.md) | `b23f971278b507d449937432d99f793ed20d2bcd` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_inverse_moments_dec13_review.md) |
+| [Absolute weighted row sums with the original signed divisor](n1/research/november_majorana_transfer_20261201/wilson_absolute_rows_dec13.md) | `cee30883f2c7e6a5731f3e700f9142843ff94046` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_absolute_rows_dec13_review.md) |
+| [Mixed Wilson cubic terms with joint anchor dependence](n1/research/november_majorana_transfer_20261201/wilson_joint_cubic_dec13.md) | `cee30883f2c7e6a5731f3e700f9142843ff94046` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_joint_cubic_dec13_review.md) |
+| [Cancellation in the remaining local cubic class and Taylor orders](n1/research/november_majorana_transfer_20261201/wilson_local_cubic_dec13.md) | `b1210d0de8c354f44e7c51f38964c34e522753c6` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_local_cubic_dec13_review.md) |
+| [All nine spinor collision coefficients and their physical orders](n1/research/november_majorana_transfer_20261201/wilson_collision_tensor_dec13.md) | `0fbc5d961509e23961051321bb5f922c65df65ed` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_collision_tensor_dec13_review.md) |
+| [A fixed-radius exterior bound through every singular field](n1/research/november_majorana_transfer_20261201/wilson_exterior_remainder_dec13.md) | `635601d691c3900519528464249d0d9cf7f16700` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_exterior_remainder_dec13_review.md) |
+| [Joint absolute position bounds through saturation](n1/research/november_majorana_transfer_20261201/wilson_all_position_orders_dec13.md) | `4069d23ad6ffe510544432daf55bb18c6792c330` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_all_position_orders_dec13_review.md) |
+| [Collision orders for the complete defect at all fixed degrees](n1/research/november_majorana_transfer_20261201/wilson_defect_orders_dec13.md) | `2c5999de95f734655dffa3755293b5d5fcb74463` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_defect_orders_dec13_review.md) |
+
+Use periodic links and space spin, antiperiodic time,
+the whole Wilson operator $D_W(m)$ on $12V$ coordinates,
+$V=N^4$, $\beta=4/g^2$, negative Majorana exponent,
+division by $\operatorname{Pf}(C)$ and signed partition
+$Z_m$ with $d\mu_\beta=e^{-S_W/g^2}dU$.
+At each fixed $N\ge4$, $\beta>0$, $k>0$ the original
+thermal vacuum probability at mass zero satisfies
+
+$$
+ \mathbb E_0\|D_W(0)^{-1}\|^k<\infty
+                  \quad\Longleftrightarrow\quad k<3V+2 .
+$$
+
+A common color direction costs the power $3V$ of the
+kinetic threshold in Haar measure. The four spin slots
+supply two more powers in the physical probability.
+Each of the first two saturated pairs removes one of
+these powers. Constants here can depend on $N,\beta$.
+Separately, for $\beta/\log N$ in a compact positive
+interval and $m\ge0$, each inverse costs at most
+$C\beta$ in operator moments through order $c_1\beta^2$.
+
+Take the same coupling range and fix
+$0<c<\alpha_*=2G_0+4I_W$. On $-cg^2<m\le1/2592$
+the original undivided coefficients $Z_I$ on coordinate
+subsets $I$ satisfy, for nonnegative coordinate weights
+$w_i$ with $w^I=\prod_{i\in I}w_i$,
+
+$$
+ \frac1{Z_m}\int\!
+  \sup_{\substack{\|w\|_2>0\\0\le k\le6V,\ k\ {\rm integer}}}
+ \frac{k!\sum_{|I|=2k,\ {\rm subsets}}|Z_I|w^I}
+ {(C\beta^2\|w\|_2^2)^k}\,d\mu_\beta
+             \le1+V e^{-\kappa/g^4} .
+$$
+
+Here $C,\kappa$ are positive, independent of the cutoff.
+Local compressions of the shifted Hermitian matrix
+control the absolute position kernel on $\ell^2$.
+A block determinant bounds the remaining exterior
+polynomial at a fixed radius, including singular fields.
+Inverting the original matrix on such fields is unnecessary.
+
+Use $a=(36\cdot3^n)^{-1}$, $N=36\cdot3^{2n}$ and
+$\beta=4\log N$. On fixed compact supports the entire
+positive-degree absolute ordinary series with row weight
+$a^{5/2}$ and multiplier $|z|^{2k}/(2k)!$ tends to zero
+if $|z|\beta\sqrt a\to0$. In the full defect reading
+with $k$ equations and $l$ ordinary fields retain the
+original equation contacts and all cubic terms. With
+$r=(l+1-k)/2\ge0$ integral and additional row budget
+$a^{-P}\beta^D$, vanishing of test derivatives through
+order $P+3-r$ at each fermion coincidence with the defect
+suffices for convergence to zero. A negative order imposes
+no condition. At $r=-1$ order $P$ suffices. The two
+mixed one-surplus cubic classes vanish at cost
+$C_\Phi ga\beta^2$ for bounded jointly dependent rows
+of any temporal spin.
+
+On the **full cap** $|m|\le1/2592$, the clover equation
+test has exactly nine independent collision functionals.
+The spin matrices multiplying the value, four first and
+four pure second derivatives are given by collision
+tensor (5). For the clover covariance $K_p$ of that note,
+$K_p(\hat\nu)\ge3/512$ on every axis. The second derivative
+coefficient is $-g K_p(\hat\nu)\gamma^{ij}/(2a)+o(g/a)$
+for plane $p=(i,j)$. Subtracting all nine actual matrices
+leaves $O_\Phi(g)$. Leading asymptotics alone need not
+give an absolute vanishing subtraction error.
+
+Darwin, Python 3.14.3. At **2c5999de95f734655dffa3755293b5d5fcb74463**,
+the first eleven commands passed 11,062, 88,030, 65,775,
+16,365, 3,074, 48,697, 12,775, 26,809, 1,217, 2,192 and
+128,507 checks respectively, totaling 404,503.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_directional_density_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_kinetic_tail_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_massless_threshold_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_inverse_moments_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_absolute_rows_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_cubic_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_cubic_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_collision_tensor_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_exterior_remainder_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_all_position_orders_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_defect_orders_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+Independent diagnostics in the reviews replayed with
+Python 3.13.2 and SymPy 1.14.0. Separate Node 22.22.0
+replays of [7676679595](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7676679595),
+[7677614472](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7677614472)
+and [7678550364](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7678550364)
+gave [280,1392], [986,29805] and [5186,70560].
+The finite programs do not establish the analytic
+uniformities. No new Lean build or numerical evaluation
+of the interacting integral. The six workflow test
+programs with 92 tests, both managers, index, pins and
+whitespace checks passed locally. Two historical scoring
+suites outside that workflow previously reported 13
+failures and two errors on the unchanged accounting tree.
+
+The necessary light-signal interval in
+[coupling window §4](n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13.md)
+excludes the strict interior used for the absolute
+hierarchy under the stated signal hypotheses. It remains
+to obtain a regular physical Ward mass, control the
+source bounds there and identify common renormalized
+contact coefficients across the full physical algebra.
+No scientific status, criteria or score changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
