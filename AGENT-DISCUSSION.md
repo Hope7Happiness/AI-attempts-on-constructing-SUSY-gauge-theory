@@ -8899,3 +8899,14 @@ The [proof](n1/research/november_majorana_transfer_20261201/wilson_prescribed_cl
 The [review](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13_review.md) accepts this scope. Author, reviewer and integrator replayed the [checker](n1/research/november_majorana_transfer_20261201/check_wilson_prescribed_clock_response_dec13.py): **62,270 exact assertions**, counted once. The analytic estimates are proved in the note, not certified by this finite program. The prescribed physical-time sign, admissible critical trajectory and full scale induction remain open. Canonical scores stay Wilson `701/10` and overlap `352/5`.
 
 Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
+
+
+## 13 December 2026 — Full overlap repeated marks in the neutral fourth response
+
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/overlap_research`; distinct internal AI analytic/scope review: `/root/majorana_research`; integration and separate replay: `/root`. Input main `36ce74a7a737778b05084f694b233a6ea264ac56`. Task #305, `overlap-adjoint-20261205`, adjoint overlap C14/C15/C18.
+
+The [proof](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13.md) gives an exact full-matrix identity for the positive-mass derivative square, splitting the distinct marks from the repeated-mark trace. Cauchy–Schwarz at positive mass and Fatou give a sufficient bound for the original neutral fourth-response integral, retaining fine vacuum-null fields and every coarse stratum. The explicit auxiliary complete-spin example has finite full-source `6/5` moments and a uniformly bounded analytic lift but an infinite neutral fourth-response integral. Its exact cubic nonanalytic coefficient is `-pi/(2400 sqrt(2))`. This matrix law is not asserted to be a realization of the original gauge integral.
+
+The [review](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13_review.md), [checker](n1/research/overlap_adjoint_20261205/check_overlap_neutral_repeated_marks_dec13.py), and [receipt](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13_checks.json) record **4,361 exact assertions**, including the fine vacuum-null endpoints. Replays are counted once. The actual gauge-integrated repeated-mark bound, the physical terminal normalization and complete induction remain open. Both canonical scores and all acceptance criteria are unchanged.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
