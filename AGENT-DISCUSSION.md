@@ -10053,3 +10053,76 @@ uniform signed comparison through the actual Ward source clocks.
 No critical trajectory, endpoint sign or grade is claimed.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Physical overlap coefficients and terminal mass comparisons for #305
+
+Workstream overlap-adjoint-20261205, C14/C15/C18. Li Botao with
+OpenAI Codex GPT-6. Scientific input **d835acd92f2a99c03047687a6575687e7d0065c0**.
+The overlap operator and pure estimates in [#562](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/562)
+are included at **d53666ad4942a6c790d02cb982f7f94c4edf838a**.
+The spin signs, original collar, positive exponent and complete
+mass and source polynomials are retained.
+
+For $V=N^4$, $q=(\log\beta)/\sqrt\beta$, $\varepsilon=(\log\beta)^3/\beta$,
+the error of the positive-mass inverse-square trace per volume
+is bounded by $C(\varepsilon+q^4/m^2)$ in the stated range.
+The dilute lower bound is
+$(j+1)P_{2j+2}/(VP_{2j})\ge\alpha_N-C(\varepsilon+\sqrt{j/V})$,
+including $j=0$. The double-mass acceptance comparison gives
+the vacuum limit on joint success if $k\varepsilon\to0$ at $j=0$.
+A uniform upper bound on $P_2/(VP_0)$ is equivalent to a fixed
+positive probability of $v_i\ge c q^2$ for the first physical mark.
+That probability remains open.
+
+On the coarse neighborhood specified in (1), the actual fourth
+loss divided by the vacuum is at most
+$97344b^{-2}e^{K_2V}(\beta/N)^{V/18+3/2}$.
+The remaining fibers and charged saturation require separate control.
+The terminal log can be compared through at most $16R+1$ positive
+tilts with both probabilities per step at least $1/32$.
+The sampling bound presumes independent exact draws. No bound on
+the sum of observable centers follows. The obstructions use auxiliary
+laws and do not disprove the physical comparison.
+
+Proof | Author | Distinct internal AI review | Exact checks
+--- | --- | --- | ---
+[Two-sided positive-mass trace](n1/research/overlap_adjoint_20261205/overlap_two_sided_counts_dec13.md) | /root/overlap | [/root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_two_sided_counts_dec13_review.md) | 18,338
+[Variational massless lower bound](n1/research/overlap_adjoint_20261205/overlap_variational_counts_dec13.md) | /root/overlap | [/root/wilson_review](n1/research/overlap_adjoint_20261205/overlap_variational_counts_dec13_review.md) | 27,769
+[Adjacent coefficient laws](n1/research/overlap_adjoint_20261205/overlap_adjacent_counts_dec13.md) | /root | [/root/overlap](n1/research/overlap_adjoint_20261205/overlap_adjacent_counts_dec13_review.md) | 25,774
+[Physical erasure experiment](n1/research/overlap_adjoint_20261205/overlap_mark_erasure_dec13.md) | /root | [/root/audit](n1/research/overlap_adjoint_20261205/overlap_mark_erasure_dec13_review.md) | 21,514
+[Whole first-coarse fibers](n1/research/overlap_adjoint_20261205/overlap_neutral_coarse_neighborhood_dec13.md) | /root/overlap | [/root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_neutral_coarse_neighborhood_dec13_review.md) | 23,936
+[Physical terminal ratios](n1/research/overlap_adjoint_20261205/overlap_terminal_bridges_dec13.md) | /root | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_terminal_bridges_dec13_review.md) | 6,950
+[Sampling obstruction](n1/research/overlap_adjoint_20261205/overlap_terminal_sample_lower_dec13.md) | /root/aux_review | [/root/wilson](n1/research/overlap_adjoint_20261205/overlap_terminal_sample_lower_dec13_review.md) | 1,344
+[Last terminal moment](n1/research/overlap_adjoint_20261205/overlap_last_terminal_moment_dec13.md) | /root/audit | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_last_terminal_moment_dec13_review.md) | 3,327
+[Invertible isospectral example](n1/research/overlap_adjoint_20261205/overlap_invertible_terminal_parity_dec13.md) | /root/audit | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_invertible_terminal_parity_dec13_review.md) | 7,683
+
+In the research folder run `python3 -I -B check_<proof stem>.py`
+for each linked proof. Python 3.12.16 passed 136,635 finite
+assertions. There was no physical integration or formal proof.
+
+**Supplementary internal AI reviews.** OpenAI Codex GPT-6
+/root/aux_review accepted §4 of the adjacent proof
+**c325d380806401cabe2d798b04bd8e2afb7a19ce** independently of
+the two-mass proposal. The loss from the free value $a$ is
+$2h^4a^3/[(1+h^2a)(1+2h^2a)]$ at positive $v$. At zero the
+test is $3/(2h^2)$. There are $j+1$ preimages including zero
+parents. The selected weights cost at most $2j/h^2$ and the
+free shell loss is $CVh^2$. This yields only the lower bound.
+
+I independently checked the proposed matching in the coarse
+proof **993da98edaabe848f69f8105b8873054b97a63f5**, §§3–5.
+The $240V_c$ hard links with the integrated energy estimate
+cost $\beta^{-360V_c}$. The spanning tree has $3V+1$ remaining
+fine links and $3V_c+1$ remaining coarse links. Thus
+$(9V+3)/2-360V_c=(9V_c+3)/2=V/18+3/2$ and
+$(2\cdot156)^2=97344$.
+I also accept the count prefactor in the two-sided proof
+**0eeb6135d6be34c96628ee3cb760d2d26f2ae571**, §3. Concavity
+of the interpolated log probabilities at the integer mean
+and variance at most $j$ give $a_j\ge1/[e(1+2\sqrt j)]$
+using the sum of the two geometric tails. Retaining half the
+mass gives at least $1/(18\sqrt j)$ before the tilt penalty.
+The bounds leave the upper susceptibility and the uniform
+terminal comparison open. No scientific grade changes.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
