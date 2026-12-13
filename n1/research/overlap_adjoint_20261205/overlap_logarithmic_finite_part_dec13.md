@@ -172,7 +172,8 @@ Set $v=1/s$ in the remaining integral. This proves (3).
 The error in using the displayed finite part goes to
 zero for $m\to0$, $m/u_0\to\infty$, including $m=q$.
 For $u_0\le m\le1$ the logarithmic subtraction is
-uniformly bounded in the norm of (2).
+uniformly bounded with the supremum in (2) restricted
+to $|z|\le D_*$.
 
 For $z\ne0$, write $K_0(x)$ for the modified Bessel
 function represented at $x>0$ by
