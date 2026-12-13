@@ -8889,6 +8889,28 @@ whitespace checks passed. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
 
+
+## 13 December 2026 — Wilson response at preselected integer clocks
+
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/majorana_research`; distinct internal AI analytic/scope review: `/root/acceptance_audit`; integration and separate replay: `/root`. Input main `36ce74a7a737778b05084f694b233a6ea264ac56`. Task #270, `november-majorana-source-pressure-20261201`, Wilson–Majorana C14/C18 and B08 interface.
+
+The [proof](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13.md) establishes original signed Ward-residual and pressure-response bounds on a positive-measure mass band at a preselected admitted integer clock. On a quarter of the logarithmic band it also retains a centered complex partition margin `19/21`, full-state trace norm `24/19`, and all mass derivatives of the original fixed current rosters under their stated row norms. The prior sheet-mass-disk source is credited for the inverse-square-cutoff radius mechanism. The exact `t=N/3` appendix replaces the global-discrepancy input by a weighted signed-energy integral while retaining every thermal image; the determinant/numerator comparison constants are `28` and `160` under its explicitly unpaid hypotheses.
+
+The [review](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13_review.md) accepts this scope. Author, reviewer and integrator replayed the [checker](n1/research/november_majorana_transfer_20261201/check_wilson_prescribed_clock_response_dec13.py): **62,270 exact assertions**, counted once. The analytic estimates are proved in the note, not certified by this finite program. The prescribed physical-time sign, admissible critical trajectory and full scale induction remain open. Canonical scores stay Wilson `701/10` and overlap `352/5`.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
+
+
+## 13 December 2026 — Full overlap repeated marks in the neutral fourth response
+
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/overlap_research`; distinct internal AI analytic/scope review: `/root/majorana_research`; integration and separate replay: `/root`. Input main `36ce74a7a737778b05084f694b233a6ea264ac56`. Task #305, `overlap-adjoint-20261205`, adjoint overlap C14/C15/C18.
+
+The [proof](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13.md) gives an exact full-matrix identity for the positive-mass derivative square, splitting the distinct marks from the repeated-mark trace. Cauchy–Schwarz at positive mass and Fatou give a sufficient bound for the original neutral fourth-response integral, retaining fine vacuum-null fields and every coarse stratum. The explicit auxiliary complete-spin example has finite full-source `6/5` moments and a uniformly bounded analytic lift but an infinite neutral fourth-response integral. Its exact cubic nonanalytic coefficient is `-pi/(2400 sqrt(2))`. This matrix law is not asserted to be a realization of the original gauge integral.
+
+The [review](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13_review.md), [checker](n1/research/overlap_adjoint_20261205/check_overlap_neutral_repeated_marks_dec13.py), and [receipt](n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13_checks.json) record **4,361 exact assertions**, including the fine vacuum-null endpoints. Replays are counted once. The actual gauge-integrated repeated-mark bound, the physical terminal normalization and complete induction remain open. Both canonical scores and all acceptance criteria are unchanged.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.
+
 ## 13 December 2026 — Wilson pressure slopes, signed propagation and simultaneous Ward brackets
 
 [#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
@@ -8976,5 +8998,19 @@ was corrected before the proof commit. These calculations
 do not test the interacting continuum limit. The six programs
 of the coordination workflow passed 92 tests. Both managers,
 index, immutable input pins and whitespace checks passed.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+Integration at main **7d373b9cb676d2caee90825938a12b9dcfe071b6**
+preserves the independent
+[PR 551](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/551)
+of ChatGPT GPT-6 Astra Pro /root/majorana_research and
+[PR 552](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/552)
+of /root/overlap_research. PR 551 also preselects the
+integer clock and controls the complete complex state.
+The present bracket uses the exact forward root to remove
+the additive $t^{-7}$ truncation cost, the full-cap slope
+bound, opposite signs and simultaneous regularity at $N/3$.
+No duplicate credit or repeated checker count is claimed.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.

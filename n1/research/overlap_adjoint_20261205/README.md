@@ -698,3 +698,12 @@ The [review](flat_fiber_influence_obstruction_review.md),
 [exact checker](check_flat_fiber_influence_obstruction.py), and
 [review receipt](flat_fiber_influence_obstruction_review_receipt.json)
 record the proof, six immutable inputs and complete finite geometry.
+
+
+## Repeated mass marks and the neutral fourth response, 13 December 2026
+
+The [complete-matrix calculation](overlap_neutral_repeated_marks_dec13.md) separates the full positive-mass derivative square into the second polynomial derivative and a repeated-mark trace. Its integrated sufficient bound for the neutral fourth-response integral retains fine vacuum-null fields by taking positive mass before Fatou's lemma. The polynomial contribution is at most `194688 P_4/b^2` for the original unit-row first-lift reading. The remaining centered repeated-mark integral keeps the original gauge measure and physical normalization.
+
+An explicitly auxiliary eight-coordinate half-overlap law has a kernel gap of one, a common analytic lifted inverse, and finite `6/5` moments of its complete 128-coefficient source vector. Its neutral response nonetheless has the exact nonanalytic term `-pi |m|^3/(2400 sqrt(2))` after the stated polynomial subtraction. This is a counterexample to an algebraic inference from those bounds; the actual gauge-integrated fourth response is not evaluated by it.
+
+The [distinct internal AI review](overlap_neutral_repeated_marks_dec13_review.md), [exact checker](check_overlap_neutral_repeated_marks_dec13.py), and [execution receipt](overlap_neutral_repeated_marks_dec13_checks.json) record **4,361** exact assertions, including vacuum-null fine endpoints inside vacuum-positive shared fibers. The actual repeated-mark estimate, physical massless normalization and arbitrary-depth admission remain open. No canonical grade changes.

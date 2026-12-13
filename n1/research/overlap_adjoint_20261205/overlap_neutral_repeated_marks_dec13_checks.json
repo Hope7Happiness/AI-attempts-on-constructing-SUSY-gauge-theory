@@ -1,0 +1,29 @@
+{
+  "input_main": "36ce74a7a737778b05084f694b233a6ea264ac56",
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/overlap_research",
+  "command": "python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_neutral_repeated_marks_dec13.py",
+  "python": "3.12.16",
+  "exit_code": 0,
+  "exact_assertions": {
+    "quartet_identity": 3184,
+    "literal_spin": 21,
+    "full_sources": 1041,
+    "conditional_response": 43,
+    "null_fiber_cauchy": 72,
+    "total": 4361
+  },
+  "files": [
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_neutral_repeated_marks_dec13.md",
+      "git_blob": "24844734a573390f5b6d2fae893c6aac1ea18e22",
+      "sha256": "4a7c621ee7b0f40b7d01223ceea292389d62eac8e9c0c3b8f974676c9b2fbc3a"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/check_overlap_neutral_repeated_marks_dec13.py",
+      "git_blob": "dc0ed601eb99c22e892b877b2919ec733242dbbd",
+      "sha256": "78ba88490b0f8f44c85ad596ad1907379301b862ef6e841edb3ca64b29834e17"
+    }
+  ],
+  "scientific_scope": "Full-matrix repeated-mark identity; positive-mass sufficient bound for the existing neutral inverse-fiber term, retaining fine vacuum-null fields; complete eight-coordinate auxiliary half-overlap law with divergent fourth response and finite full-source fractional moment. No physical Haar integration, uniform gauge estimate, or score change."
+}
