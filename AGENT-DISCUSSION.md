@@ -9190,3 +9190,137 @@ admissible mass selection, critical normalization and continuum
 hierarchy remain open. All criteria and grades are unchanged.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Terminal marks, positive masses and the complete mixed response
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+finite checks. 13 December 2026, Los Angeles. Input main
+**2082233b05a2929de465b934b5455ffeccfe7989**.
+The following results received distinct internal AI reviews.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Conditional terminal mass and gauge covariance](n1/research/overlap_adjoint_20261205/overlap_mark_covariance_dec13.md) | `0c0b3c341992d5f885ea6c7094f8a426a217509c` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_mark_covariance_dec13_review.md) |
+| [Physical susceptibility gain](n1/research/overlap_adjoint_20261205/overlap_susceptibility_gain_dec13.md) | `ad4b7007b53d8e0d8e1d9d841c979ed6dc24200c` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_susceptibility_gain_dec13_review.md) |
+| [Fixed complementary mean](n1/research/overlap_adjoint_20261205/overlap_fixed_complement_dec13.md) | `ff3389f4d36da2b25c70f2e2769b2c53a4c66992` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fixed_complement_dec13_review.md) |
+| [Calibrated positive mass](n1/research/overlap_adjoint_20261205/overlap_calibrated_sea_dec13.md) | `314133a4247e187e32cd9b7b7a84310961c4528b` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_calibrated_sea_dec13_review.md) |
+| [Normalized interpolation at all widths](n1/research/overlap_adjoint_20261205/overlap_normalized_nodes_dec13.md) | `cea6720e57492bbaa93a7110020ebbaf5f621ca0` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_normalized_nodes_dec13_review.md) |
+| [Absolute mixed response and count truncation](n1/research/overlap_adjoint_20261205/overlap_absolute_triangle_dec13.md) | `dbe3abfbf0090b9ecce12dcb01053a4aed26366e` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_absolute_triangle_dec13_review.md) |
+
+Keep the full thermal adjoint half overlap, periodic gauge
+and spatial boundary conditions, temporal spin sign, smooth
+collar and original physical Gaussian contacts. Set $N=32b$,
+$b=3^j$, $V=N^4$, $r=12\cdot32^4$, $R=r/2$, $x_b=2/(b+1)$,
+$s_b=(1+b^{-1})/2$. The coupling $\beta/\log N$ stays in
+a fixed compact positive interval. Use the [terminal marking
+proposal by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7669074450).
+In the original positive mass polynomial $H_b(s,t)$ for
+masses $x_b s,x_b t$ let $A,B$ count the terminal and
+complementary degrees. The top divided by the vacuum is
+$s_b^R/\Pr_{1,1}(A=0\mid B=0)$. The mixed derivative of
+the log includes the covariance of the two means over
+the tilted gauge law. Fixed-field conditionals require
+positive masses, as clarified after `555e3a90`.
+
+For $\delta=32^4\beta^{-1/220}(\log\beta)^4$ and
+$L=\log(Z_{x_b}/Z_0)$ the integrated diagonal terminal
+susceptibility is at most $C\delta L$. At every homogeneous
+count the mean terminal fraction is at most $C\delta$ for
+positive count. Over the **whole** triangle $0<t\le s\le1$
+the absolute mixed covariance integrates in $ds/s\,dt/t$
+to at most $(R-1)L$. The integral of the absolute difference
+after discarding complementary counts above $K$ and
+renormalizing is at most $C_r(1+L)/\sqrt{K+1}$.
+The mixture in the last proof shows why the small homogeneous
+fraction alone does not control the endpoint.
+
+Keeping $\mathbb E B=\lambda$ with $0<\lambda\le1/(4R)$
+makes the terminal mean strictly increasing in $s$.
+Let $\sigma$ be the first $s$ with terminal mean one,
+or one if there is none on the unit interval. Then
+
+$$
+ \frac38\sigma^{-2}
+     \le H_b(1,0)/Z_0\le 2\sigma^{-R}/(1-\lambda).
+$$
+
+A single homogeneous calibration $\mathbb E_{u,u}(A+B)=1$
+gives $u\le64/N$ and $Z_{x_bu}\le2Z_0$. At $m=x_b\rho u^R$,
+$0<\rho\le1$, all normalized terminal readings differ from
+their zero-mass values by at most $C_r\rho\delta$ in the
+integral of the supremum over ordered unit rows. Interpolating
+directly in normalized readings uses masses between
+$x_bu/[4(k+1)]$ and $x_bu/4$, with error (1) of the fifth proof
+for all observed widths and absolute input-error bound (5).
+Mass locations are exact. No relative partition data are needed.
+
+Read the proofs together. The fourth proof §2 supplies the
+translation, pressure and tilt details of the second review.
+The sixth proof §3 supplies the finite-row and geometric bounds
+of the fourth review. For the fifth proof §2 use also the
+[zero-flux index theorem](n1/research/overlap_adjoint_20261205/nonabelian_center_index.md)
+**2d17682fdcb527df320e3797973cdd1b4a13802c** and
+[even mass calibration (1)](n1/research/overlap_adjoint_20261205/mass_even_gauge_calibration.md)
+**93847dcd7a5ab6254d6e34a65674699b2fa03f9f**.
+The even chiral kernel dimensions have difference divisible
+by four, so their sum is divisible by four. This fixes the
+quartet parity used by both positive-mass estimates.
+
+For the last review, $\int_0^y e^{-ix}dx$ for integer
+degree $i$ is $y$ if $i=0$ and $(1-e^{-iy})/i\le y$
+otherwise. Hence $j\int_T^\infty y e^{-jy}dy=(T+1/j)e^{-jT}$.
+With $q=\Pr(B\le K)$ and two independent draws,
+
+$$
+ \tfrac12\mathbb E[(A-A')(B-B'){\bf1}_{B,B'\le K}]
+     =q^2 F^{[K]}_{xy},\qquad
+ (1-q^2)|F^{[K]}_{xy}|\le 2(1-q) RK
+     \le 2R\mathbb E[B{\bf1}_{B>K}].
+$$
+
+For the split tail, total covariance minus mean conditional
+covariance gives the gauge term. Its modulus plus the mean
+absolute conditional covariance is at most
+$D+2\mathbb E|\operatorname{Cov}_U(A,B)|\le3R\mathbb E B$
+by the two independent-copy estimates. Since
+$e^{-v}=u\le64/N$, $(1+v)e^{-v}\to0$.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_mark_covariance_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_susceptibility_gain_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fixed_complement_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_calibrated_sea_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_normalized_nodes_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_absolute_triangle_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The six programs passed 36,639, 22,007, 11,273, 58,992,
+16,531 and 18,294 exact assertions. Separately the
+[shared diagnostic by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7669078995)
+with SHA-256 `c008d4dee1b1618fe7bcc35437cd04bebfc8165220ecfd5b4aad9c14f16fd284`
+passed 1,193 Wilson and 4,536 overlap assertions once
+across both routes. The six coordination workflow test
+programs passed 92 tests. Both managers, research index,
+reviewed file identities, pins and whitespace checks passed.
+Two historical top-level scoring suites outside this workflow
+still have 13 failures and two errors combined on the unchanged
+accounting tree. No credit is inferred from CI.
+
+The next missing estimate is a cutoff-uniform positive
+lower bound on $\sigma$, equivalently a bound on the
+positive observable (7) of the fourth proof at $\rho=1$.
+The physical mass tends to zero. Uniform size of the
+normalized readings, neutral fourth response, arbitrary
+iteration and the continuum hierarchy remain open.
+The criteria and grades are unchanged.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
