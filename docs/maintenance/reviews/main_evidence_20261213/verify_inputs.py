@@ -121,7 +121,13 @@ def verify_history(manifest):
 
 def source_links(manifest):
     """Resolve inherited relative file links beside byte-identical originals."""
-    revisions = ['437bce05fdfb2d49052d14d78b1ffa0555028145',
+    # Multiple historical siblings exist for these two blobs. Use the accepted
+    # map 1.2.0 and the anchor's own proof tree for their respective citations.
+    preferred = {
+        '47442def32a9b0d5ce287534647073acaca0d75a': '7b23fc1aa85a43824f7657e387c07c9944356122',
+        '78763b28c179c38dea01e473f99fcab8df8c4a31': '5e00d7b396f2292603f10d290053175e56e2f2a2',
+    }
+    revisions = [*preferred.values(), '437bce05fdfb2d49052d14d78b1ffa0555028145',
                  *manifest['pull_heads'].values(), BASE]
     files = manifest['files']
     destinations = {}
@@ -130,6 +136,8 @@ def source_links(manifest):
         tree = {line.split('\t')[1]: line.split()[2]
                 for line in git('ls-tree', '-r', rev).decode().splitlines()}
         for name, digest in tree.items():
+            if (rev in preferred.values() or digest in preferred) and rev != preferred.get(digest):
+                continue
             destinations.setdefault(digest, []).append((rev, name, tree))
     pattern = (r'(?:\]\(|^\[[^\]]+\]:\s*)([^()\s#]+?\.(?:md|json|py|mjs|cjs))'
                r'(?:#\S*?)?(?:\)|\s|$)')
