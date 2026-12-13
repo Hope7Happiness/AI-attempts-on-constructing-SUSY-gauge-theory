@@ -44,8 +44,13 @@ as a spectator. Denote that norm by $\|\cdot\|_2$.
   or its adjoint for any interval $I\subset[-A,A]$,
   $A$ fixed. The norm squared is its full interval mass with
   the displayed orientation of the eigenvalue ratio.
-  Endpoints may be open or closed. We also allow $R(z)^\dagger$
-  in the interval formula to implement the adjoint measure.
+  Endpoints may be open or closed. In the threshold's
+  notation the energy for entry $ij$ is $E_{ji}$. Thus
+  the displayed column with $R(z)$ has mass
+  $\mu_{R(z)}(-I)=\mu_{R(z)^\dagger}(I)$ in signed energy,
+  by exchanging $i,j$ in the second sum. This is the
+  adjoint reading at $I$. We also allow $R(z)^\dagger$
+  in the same formula, giving the direct reading at $I$.
 * For either parity one may also take
   $\Psi=(1\pm\Pi)(\rho')^{1/2}/2$, with $\Pi$ fermion parity.
 
