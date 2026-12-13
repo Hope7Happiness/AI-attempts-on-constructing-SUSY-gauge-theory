@@ -9105,3 +9105,88 @@ to exclude or bound persistent hard zeros in the
 neutral sector. No change to any criterion or grade.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — A necessary Wilson mass shift and the thermal reference obstruction
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, analysis and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**2d52866867a67410928b43a1cee60bc93e99553d**.
+The following results received distinct internal AI reviews.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Angular moment](n1/research/november_majorana_transfer_20261201/wilson_angular_moment_dec13.md) | `94ad49639d54d6a2d0deb5a787c7b785a9ac4022` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_angular_moment_dec13_review.md) |
+| [Covariant kinetic edge](n1/research/november_majorana_transfer_20261201/wilson_covariant_edge_dec13.md) | `3a968abefd65e6506df0d61e4e39910dbf1708f1` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_covariant_edge_dec13_review.md) |
+| [Spin traces at shifted mass](n1/research/november_majorana_transfer_20261201/wilson_shifted_winding_dec13.md) | `92c32109dbac53cd9f26ae89375b65ba4d71eb1f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_shifted_winding_dec13_review.md) |
+| [Adaptive source lists and spectral weight](n1/research/november_majorana_transfer_20261201/wilson_exterior_edge_dec13.md) | `c68eab48b803799c70382522d9c06c698604b898` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_exterior_edge_dec13_review.md) |
+| [Thermal reference and discrepancy](n1/research/november_majorana_transfer_20261201/wilson_thermal_discrepancy_dec13.md) | `4709d787ccafd6a54749943b41435d4f3cd1a361` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_thermal_discrepancy_dec13_review.md) |
+
+Keep the compact signed Wilson law, all sixteen spin structures for
+the seam comparison, and periodic spatial and antiperiodic temporal
+spin for the physical current. Use the canonical mass cap
+$|m|\le1/2592$, $\beta=4/g^2$ with $\beta/\log N$ in a fixed
+compact positive interval. A degree-four single-link test gives
+a limiting lower bound $1/60$ on the truncated angular moment.
+Free boxes, cell transports and the covariant curl give
+$\operatorname{Re}D_W(0)>c g^2$ for each fixed $0<c<1/320$
+except on a set of probability at most $N^4 e^{-b_c/g^4}$ under
+every absolute minor law. The angular checker at
+`eff60933194d9f215e877e6e050a39ab2c395ea3` used the opposite
+Pauli orientation in two entries. The reviewed correction keeps
+the proof unchanged.
+
+On $m+c g^2>0$, use a complex seam in the determinant and
+remove the exceptional fields in the absolute law of the full
+**difference**. The odd thermal probability is bounded by
+$1000N^3(1+m+c g^2)^{-N}$. A polynomial lower bound on that
+probability requires $\limsup m/g^2\le-1/320$ along the same
+sequence. The norm version of the conditional argument controls
+measurably link-dependent unit rows through saturation. It
+gives exponential suppression of the full current spectral
+mass on $|E|\le d g^2$ for $m/g^2\to0$, $0<d<1/320$.
+No statement of an individual transition gap is used.
+
+For the [two-sheet calculation by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7669073767)
+the reference sign and $807.36073040<K<807.36073043$ are verified
+at $t=N/3$ on compact $N^4m$ intervals. For the full vector
+reading the infimum over cumulative offsets of the discrepancy
+in (27) of the [prescribed-clock appendix](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13.md)
+times $N^4$ tends to $69984/\pi^2$. Thus even recentering does
+not permit this transfer. The global cumulative error has
+$\liminf\epsilon_N/g^8\ge3/(128\pi^2\,320^4)$.
+The same-bare-mass comparison fails in relative size also
+for $-d g^2\le m\le1/2592$ with any fixed $0<d<1/640$.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_angular_moment_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_covariant_edge_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_shifted_winding_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_exterior_edge_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_discrepancy_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The reviewed programs passed 15,820, 84,039, 96,722, 122,262
+and 25,403 exact assertions respectively. The six coordination
+workflow test programs passed 92 tests. The two managers, index,
+pins, reviewed file identities and whitespace checks passed.
+The two historical top-level scoring suites outside this workflow
+still have 13 failures and two errors combined on the unchanged
+accounting tree. No scientific credit is inferred from CI.
+
+The next estimate is the relative full electric and magnetic
+response in the additively shifted regime. A small positive trace
+does not order the mixed fractions. The negative physical sign,
+admissible mass selection, critical normalization and continuum
+hierarchy remain open. All criteria and grades are unchanged.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
