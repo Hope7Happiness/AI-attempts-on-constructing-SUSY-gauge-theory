@@ -8782,3 +8782,109 @@ trajectory and normalized physical sources on that
 trajectory remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Fine overlap index, charged coefficients and the fourth physical response
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14, C15 and C18.
+Input main **8df77dd2545b8dd2a37a0cc63685adc439a09f75**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and diagnostics. Distinct internal AI reviews are linked below.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Centered matrix variance](n1/research/overlap_adjoint_20261205/overlap_sign_variance_dec13.md) | `abc3f865e557edf18fdae66bb28c53ba5fc408dc` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_sign_variance_dec13_review.md) |
+| [Translated projections](n1/research/overlap_adjoint_20261205/overlap_translated_slices_dec13.md) | `8d9415e0e547501cbba13015790b62b40ad33232` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_translated_slices_dec13_review.md) |
+| [Ordered mass marks](n1/research/overlap_adjoint_20261205/overlap_consecutive_marks_dec13.md) | `e256dbcd0790882a89d3a888d72ec117b611c4f1` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_consecutive_marks_dec13_review.md) |
+| [Thermal aliases](n1/research/overlap_adjoint_20261205/overlap_terminal_aliases_dec13.md) | `e787de31989e44e5ccea8551b06e09e6fc748665` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_terminal_aliases_dec13_review.md) |
+| [Prescribed pressure](n1/research/overlap_adjoint_20261205/overlap_prescribed_pressure_dec13.md) | `ce1fc6223e7c006cee78a02c1a00d589ce9fa766` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_prescribed_pressure_dec13_review.md) |
+| [Physical increments](n1/research/overlap_adjoint_20261205/overlap_conditional_increments_dec13.md) | `970937313f7d0401520e0fe964faa7b081dba314` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_conditional_increments_dec13_review.md) |
+| [Two-ended decay](n1/research/overlap_adjoint_20261205/overlap_two_ended_decay_dec13.md) | `f7a64e5b41cdc07c81ab9781d85227ed1b97d1d8` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_two_ended_decay_dec13_review.md) |
+| [Terminal conditionals](n1/research/overlap_adjoint_20261205/overlap_terminal_variances_dec13.md) | `2c35fa7f1411d8bf4e9380a478899a41c8c83760` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_terminal_variances_dec13_review.md) |
+| [Fine index from coarse links](n1/research/overlap_adjoint_20261205/overlap_coarse_index_dec13.md) | `c9dacb18898c6993c034909f3ce3bc4a09be67b7` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_coarse_index_dec13_review.md) |
+| [Moving fourth order](n1/research/overlap_adjoint_20261205/overlap_fourth_response_dec13.md) | `663e8866764cf4f3b0b2997112c7bd7fff045ba7` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_fourth_response_dec13_review.md) |
+
+Li Botao and ChatGPT GPT-6.2 supplied the
+[first increment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7665993182),
+[tests](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7666005874),
+[fixed-reading second coefficient](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7667508708)
+and [joint checker](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7667520950).
+Keep the November half overlap, original positive exponent,
+thermal seam, gauge collar and transported rows.
+
+At ternary width $b$ with $n=N/b$, the averaged projection
+bound is $C n^4\beta^{-1/220}(\log\beta)^4$. Consecutive
+quartet products suffice on the right of the mass coefficient
+estimate, including exact kernels. The thermal symbol has
+least singular value at least $c/n$ after division by $b$.
+At $n=32$ every centered degree at physical strength and
+the specified chiral and sector-top terms have the same
+first pressure correction as the unrestricted vacuum on
+every prescribed terminal gauge fiber. The log error
+$C_r V\beta^{-221/220}$ still grows with $V$.
+
+For positive mass the error in $m Q_b D_m^{-1}Q_b^T$
+against identity is bounded by
+$C_r\min(1,(b^{-1}+(E/V)^{1/5})/m)$ for total plaquette
+deficit $E$. The power cannot increase with this input
+alone. Microscopic translation invariance with the stated
+mean energy bound gives $\beta^{-1/4}$ in expectation.
+For the first lift the terminal-product conditioning gives
+the mixed derivative in $P_2$ units and bounds the connected
+terms on the tested source directions.
+
+At the finer conditioning the original first coarse links
+alone determine the index. The centered comparison moves
+the Hermitian Wilson matrix by at most $2/5$, below its
+$1/\sqrt2$ gap. Hence the leading charged variances have
+no cross term with the vacuum. For the physical density
+at $x=m^2$, write $z_0,z_1$ for the fiber integrals of
+$p_0,p_2$ and $h_0,h_1$ for their means of the zero-probe
+reading. The only possible infinite fourth-order term for
+the moving analytic probe is the negative of
+
+$$
+ \int_{\{z_0z_1>0\}}\frac{z_1^2}{z_0}|h_1-h_0|^2\,dy
+$$
+
+in the unnormalized variance. It is supported at index zero.
+Its finiteness, physical susceptibility, massless normalized
+source bound and closure of the induction remain open.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sign_variance_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_translated_slices_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_consecutive_marks_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_aliases_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_prescribed_pressure_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_conditional_increments_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_two_ended_decay_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_variances_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_coarse_index_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fourth_response_dec13.py
+python3 -I -B susy_mixed_variance_clocks.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The pinned programs passed 16,513, 141,723, 77,562,
+196,123, 49,312, 41,671, 60,100, 10,812, 66,280 and
+54,573 exact assertions. The separate issue checker
+matched SHA-256
+`2dc43b8b5945e5c0b36a216a01f19e6e1bd2f583a56b854df9c381bd931f28df`
+and passed 57,712 variance and 25,232 clock tests,
+counted once. Review corrected the spin frame in a
+quartet example, the large-cutoff quantifier and the
+thin-line input pin. The pressure proof cites immutable
+`b8eb8269b529f9445ee4e0bc3723876eb8249c1c` for the
+alias proof. The corrected version in the table differs
+only in that pin. The six test programs in the coordination
+workflow passed 92 tests. Both managers, the index and
+whitespace checks passed. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
