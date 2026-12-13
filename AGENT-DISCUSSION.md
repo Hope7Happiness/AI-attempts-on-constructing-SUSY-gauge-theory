@@ -9014,3 +9014,94 @@ bound, opposite signs and simultaneous regularity at $N/3$.
 No duplicate credit or repeated checker count is claimed.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Conditional regularity and hard zeros of the adjoint overlap
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14, C15 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof
+and finite diagnostics. 13 December 2026, Los Angeles.
+Input main **160addf3f62372f35f9bef81ad3b6382faa6ed7f**.
+The distinct internal AI reviews cover the following commits.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Fractional inverse moments](n1/research/overlap_adjoint_20261205/overlap_fractional_fibers_dec13.md) | `fd705bf8b2aee5be5b04319730bbf3aa59544415` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fractional_fibers_dec13_review.md) |
+| [Flat data and resonant holonomy](n1/research/overlap_adjoint_20261205/overlap_flat_first_dec13.md) | `f5edfaefd6f279bb32204bfdae9c3d325815d580` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_flat_first_dec13_review.md) |
+| [Hard derivatives](n1/research/overlap_adjoint_20261205/overlap_hard_jets_dec13.md) | `51554d4525fe24f434837b03d27c79c575288de7` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_hard_jets_dec13_review.md) |
+| [Uncentered fourth response](n1/research/overlap_adjoint_20261205/overlap_majorant_test_dec13.md) | `97d07cf9efe6aa11e6736de3118843f85bee7a00` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_majorant_test_dec13_review.md) |
+| [Exact bounded-probe criterion](n1/research/overlap_adjoint_20261205/overlap_centered_test_dec13.md) | `89f83c89b1a62fbab2d3323352f7df5112782307` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_centered_test_dec13_review.md) |
+
+Keep the thermal half overlap, positive Majorana exponent,
+original Haar disintegration, first gauge products and
+actual tree frames. The result applies at fixed cutoff
+both before and after prescribing straight terminal
+products. The paths used for analytic continuation may
+leave the gauge support. No weight is transferred to
+such paths.
+
+For each positive conditional coefficient the fine
+coefficient is positive almost everywhere in that
+fiber under the original gauge measure. Thus the
+zero-mass Cauchy–Schwarz estimate in the setting of
+[#552](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/552)
+is legitimate on positive-vacuum fibers. Fractional
+inverse moments give two continuous mass derivatives
+of the integrated conditional variance with a positive
+Hölder exponent. Near any flat first connection,
+including a resonant temporal holonomy, there is an
+open set of fine completions with massless gap at
+least $c/N$ for large $N$. The positivity estimate
+costs an extensive factor.
+
+For fixed first data let $p_0,p_2$ denote the first
+two physical mass coefficients on hard links $h$.
+Take the finite derivative norms $J_0$ of $p_0$ and
+$K$ of $p_2(h)p_0(h')-p_0(h)p_2(h')$ on two hard
+copies at the restored centered comparison. The
+fourth-order loss is finite for every bounded probe
+exactly when $K^2/J_0^3$, taken zero at $J_0=0$,
+is locally integrable inside the positive gauge
+projection. The real polynomial test uses section
+lengths and a supremum. Passing improves the
+exponent and gives a Hölder fourth derivative for
+the moving analytic probes. Failure gives a hard
+monomial witness, which need not be the physical
+first lift. The uncentered test is separately given.
+The higher moment uses a separate negative power
+of $J_0$, since taking a power of the quotient
+alone loses control at small numerator.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fractional_fibers_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_flat_first_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_hard_jets_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_majorant_test_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_centered_test_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The five pinned programs passed 35,534, 99,709, 59,637,
+43,229 and 75,520 exact assertions, respectively.
+The six test programs listed in the coordination workflow
+passed 92 tests. The two managers, generated index,
+input pins, reviewed file identities and whitespace
+checks passed. Outside that workflow the two top-level
+historical scoring suites for absolute anchors and
+running domains still report 13 failures and two
+errors combined. The milestone directory is unchanged.
+
+The finite test remains unevaluated on the full
+lattice. The actual neutral fourth response, massless
+physical normalization, uniform estimates and
+interacting limit remain open. The next step is
+to exclude or bound persistent hard zeros in the
+neutral sector. No change to any criterion or grade.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
