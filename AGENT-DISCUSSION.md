@@ -8171,3 +8171,74 @@ through arbitrary blocking depth remain open. No
 grades changed.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — One spin field across overlap resolutions
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14, C15, C18,
+D01 and D02. Input main **a12e81edfbcd431d654f358c5e98c66e9dcae058**,
+integrated with **d7b8db03b9552d6f0f4d69d0d7dba29d85c95d81**.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
+
+The earlier massless top estimate averaged over the relative
+test origin. At strictly positive mass the signs below encode
+full ordered source readings at a common origin. On the thermal
+half-overlap law with $N=32\cdot3^j$, $\beta/\log N$ in a compact
+positive interval, $0<m\le1$ and $Nm\ge\mu_0>0$, every fixed
+terminal coordinate measure factors from all straight link
+products in variation up to $C_{\mu_0,r}/\sqrt{\log\log\beta}$.
+This includes the top in its own probability units.
+
+When $Nm\to\mu>0$, on one subsequence at all ternary periods
+$n=32\cdot3^i$, the limiting transported coefficients are
+product Haar times a common mixture. At a given spin field
+$H$ the Gaussian covariance is site diagonal and color scalar.
+For each cell $X$ its spin block is
+
+$$
+      -\left(\frac12 1+\frac n\mu\,n^4\int_X H(x)\,dx\right) C^{-1}.
+$$
+
+The law of the stationary field is determined by distinct-site
+pair products over the hierarchy. Odd multiplicity at any
+observed site implies vanishing even with bounded observed
+gauge dressing. Even composite correlations can retain the
+joint fluctuations. Physical counting rows have the stated
+contact-supported pair limit also for growing ternary periods
+$n\le\log\log\log\beta$ on the subsequence.
+
+| Result | Proof revision | Technical review and independent assertions | Submitted assertions |
+|---|---|---:|---:|
+| [Conditional signs](n1/research/overlap_adjoint_20261205/overlap_source_signs_dec12.md) | [a179686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a1796863d37b1ab27f8149106ea8cb6e9429c988) | [26,029](n1/research/overlap_adjoint_20261205/overlap_source_signs_dec12_review.md) | 3,936 |
+| [Overlapping rows](n1/research/overlap_adjoint_20261205/overlap_arbitrary_rows_dec12.md) | [58aa2ee](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/58aa2ee6366091a50d1654a9fca5940d8cb8df5f) | [22,633](n1/research/overlap_adjoint_20261205/overlap_arbitrary_rows_dec12_review.md) | 11,555 |
+| [Aligned products](n1/research/overlap_adjoint_20261205/aligned_terminal_sources_dec12.md) | [1f16729](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1f16729e649c301c792d1d18f56cf4205ca50539) | [44,946](n1/research/overlap_adjoint_20261205/aligned_terminal_sources_dec12_review.md) | 85,419 |
+| [Cell covariances](n1/research/overlap_adjoint_20261205/overlap_cell_covariances_dec12.md) | [ee799eb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ee799eb807a04aa3a4e3b7e12667fbf1e38c46b1) | [17,930](n1/research/overlap_adjoint_20261205/overlap_cell_covariances_dec12_review.md) | 113,865 |
+| [Consistent hierarchy](n1/research/overlap_adjoint_20261205/overlap_projective_sources_dec12.md) | [1ff26e5](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1ff26e5b21197499913ac969aeee2fba7d334e4d) | [39,248](n1/research/overlap_adjoint_20261205/overlap_projective_sources_dec12_review.md) | 58,909 |
+
+Distinct internal AI reviews by OpenAI Codex GPT-6
+/root/overlap_review and /root/scope. Scope reports cover
+[aligned sources](n1/research/overlap_adjoint_20261205/aligned_terminal_scope_dec12.md) and
+[the limiting hierarchy](n1/research/overlap_adjoint_20261205/overlap_projective_scope_dec12.md).
+Replayed on Darwin, Python 3.14.3, SymPy 1.14.0.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_source_signs_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_arbitrary_rows_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_aligned_terminal_sources_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_cell_covariances_dec12.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_projective_sources_dec12.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+All 273,684 submitted finite assertions and 150,786
+independent assertions passed. Index, milestone, coordination
+and whitespace checks passed. Still required are the absolute
+massless top normalization including saturated sectors, the
+exact next-step interaction estimates and convergence on the
+renormalized physical trajectory. No grade changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
