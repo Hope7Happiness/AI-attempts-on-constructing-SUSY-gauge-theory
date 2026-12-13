@@ -9980,3 +9980,31 @@ critical trajectory and physical source induction
 remain open. No scientific status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson pressure near the one-loop displacement
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201.
+Wilson–Majorana B08, C14, C18. Separate pure and spectral statements
+for adjoint overlap [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Input main **d835acd92f2a99c03047687a6575687e7d0065c0** under Li Botao.
+OpenAI Codex GPT-6 /root/wilson, proofs and diagnostics.
+Distinct [internal AI review](n1/research/november_majorana_transfer_20261201/wilson_transport_review_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review.
+
+[Wide rectangles](n1/research/november_majorana_transfer_20261201/wilson_wide_rectangles_dec13.md)
+and [endpoint averaging](n1/research/november_majorana_transfer_20261201/wilson_smoothed_transport_dec13.md)
+give a full singular count at most $C V(t^4+\beta^{-8/5})$
+on the stated high-probability event in each pure law. In the
+[original signed thermal pressure](n1/research/november_majorana_transfer_20261201/wilson_inner_slopes_dec13.md)
+the slope per volume after free subtraction costs at most
+$C\beta^{-4/5}$ for $|m|\le\beta^{-3/5}$. All fixed-order
+normalized source derivatives use the enlarged disk of radius
+$\kappa\beta^{4/5}/V$ on the specified displacement band.
+The physical sign, tuned mass, and critical source control are open.
+No scientific grade or criterion changed.
+
+Python 3.12.16, `python3 -I -B check_wilson_smoothed_transport_dec13.py`
+in the issue directory passed 11,941 exact finite assertions.
+These do not evaluate the original Haar integral.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
