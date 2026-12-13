@@ -10703,3 +10703,163 @@ contact coefficients across the full physical algebra.
 No scientific status, criteria or score changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Overlap spectral estimates and all terminal words at a fixed count
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof and
+exact diagnostics. 13 December 2026, Los Angeles.
+Input main **4bad2d64ec7c281518b6a2f71ac36542a392dacb**.
+Li Botao and ChatGPT GPT-6.2 proposed the
+[repeated scalar estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7678545137),
+[local kernels](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7679534479) and
+[doubled exterior comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7680405250).
+Only [the polar and exterior arguments](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7680395734)
+in the Wilson proposal are used here.
+
+On the original smooth gauge collar keep periodic
+links and spatial spin, antiperiodic time, the positive
+Majorana exponent and the full thermal adjoint half
+overlap $D$. Take $N=32\cdot3^i$, $V=N^4$, $\beta/\log N$
+in a fixed compact positive interval,
+$u_0=\sqrt{\log\beta/\beta}$ and $q=(\log\beta)/\sqrt\beta$.
+A local color resolution $FF^\dagger=1$ with fourth
+moment of the hopping error bounded by $C u_0^4$ gives
+
+$$
+ \left|\frac{\operatorname{rank}\mathbf1_{\{|D|\le t\}}}{Vt^4}
+                         -\frac6{\pi^2}\right|
+      \le C[u_0/t+t^2+(Nt)^{-1}]
+$$
+
+from $u_0$ to a small fixed threshold on the common
+event and in mean absolute error in the stated sea,
+coefficient and terminal laws. The proof controls
+every rank and displacement. At $m>0$ it gives repeated
+inverse estimates with the effective scale $m/\sqrt r$
+at order $r\ge2$, and an all-degree doubled exterior
+bound for the stated diagonal weights. The scalar finite
+term in the hard sum of squared high odds per volume
+is $3B(0)+3(1-\gamma)/\pi^2$ after subtracting
+$6\log(1/q)/\pi^2$ at threshold $q$.
+
+At $m=0$ take the prescribed transported terminal rows
+of width $b=N/32$, $s_b=(1+b^{-1})/2$, $x_b=2/(b+1)$,
+$K=3\cdot32^4$, $R=2K$. In the original law $\pi_K$
+mark exactly $K$ quartets and count those with squared
+singular value at most $1/\beta$ as $l$. With $\alpha_N$
+the free massless odds per volume and $Y_l$ the ratio
+of restricted terminal to homogeneous coefficients
+in the fixed-count note, the actual terminal top
+$T_b$ satisfies
+
+$$
+ \left|\log\frac{\int T_b\,d\mu_\beta}{s_b^R Z_0}
+  -\log\frac{\mathbb E_{\pi_K}
+        [Y_l(V\alpha_N x_b^2)^l(K-l)!/K!]}
+                {\Pr_{\pi_K}(l=0)}\right|\le C_R q^2 .
+$$
+
+This uses no field-dependent sum over higher marks.
+The complementary Pfaffian keeps all ordered words,
+the blocking contact and the exact saturated sectors.
+The fixed-count note also treats growing terminal rank
+with an explicit rank loss.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Rectangle moments under the original overlap laws](n1/research/overlap_adjoint_20261205/overlap_rectangle_moments_dec13.md) | `4ae2ffbfb68773161bde2ef23ecf7c3062090826` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_rectangle_moments_dec13_review.md) |
+| [Signed cancellation in the overlap kinetic estimate](n1/research/overlap_adjoint_20261205/overlap_kinetic_comparison_dec13.md) | `80b1323cda72bcb10f1ac1ca54e6193bc3fc29dd` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_kinetic_comparison_dec13_review.md) |
+| [Localization by successive averages on four axes](n1/research/overlap_adjoint_20261205/overlap_axis_averages_dec13.md) | `1d48e88d4e139c1aa8dfb985153367a05aa2e431` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_axis_averages_dec13_review.md) |
+| [All displacements in the sharper thermal spectral law](n1/research/overlap_adjoint_20261205/overlap_kinetic_spectrum_dec13.md) | `f0369a96e10be5c44872a182e86d656ab51efe74` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_kinetic_spectrum_dec13_review.md) |
+| [All positive repeated inverses on the full thermal grid](n1/research/overlap_adjoint_20261205/overlap_repeated_grid_dec13.md) | `9ea1717f91c8a9520ecd4946ca0a7a27ff977dd5` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_repeated_grid_dec13_review.md) |
+| [Fourier and Gaussian limits at every torus displacement](n1/research/overlap_adjoint_20261205/overlap_repeated_continuum_dec13.md) | `b74843d63990cab79ade6469b438f527a60b6926` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_repeated_continuum_dec13_review.md) |
+| [The finite lattice part of the full logarithmic inverse](n1/research/overlap_adjoint_20261205/overlap_logarithmic_finite_part_dec13.md) | `bd25b3886686281551e401df35f2c2ff13070d0c` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_logarithmic_finite_part_dec13_review.md) |
+| [Fourth moments of a one-hop change in the transported averages](n1/research/overlap_adjoint_20261205/overlap_binary_averages_dec13.md) | `8381867054fa35e044bf55ef9714b4a3f52c1289` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_binary_averages_dec13_review.md) |
+| [Exact local resolution of the color identity](n1/research/overlap_adjoint_20261205/overlap_color_resolution_dec13.md) | `bc75f5ff6f69ff7c1dfb01831c4994148741be84` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_color_resolution_dec13_review.md) |
+| [Second-order trace control at a single thermal momentum](n1/research/overlap_adjoint_20261205/overlap_momentum_trace_dec13.md) | `9647cc9e9750dce12032b70c09b54101a56be60c` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_momentum_trace_dec13_review.md) |
+| [Fourth moments after spatially varying normalization](n1/research/overlap_adjoint_20261205/overlap_resolution_fourth_dec13.md) | `aaf9072e95881a14d4fcecc373c4a749a0cd5b24` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_resolution_fourth_dec13_review.md) |
+| [Inverse comparison on an arbitrary physical subspace](n1/research/overlap_adjoint_20261205/overlap_all_rank_inverse_dec13.md) | `c720f617939ffea9ca4d7cd21dee574395b60ed8` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_all_rank_inverse_dec13_review.md) |
+| [Kernel and trace bounds for any smooth spectral function](n1/research/overlap_adjoint_20261205/overlap_smooth_comparison_dec13.md) | `43cd1c74637ad6304a6805deca8f4ee22ca368a3` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_smooth_comparison_dec13_review.md) |
+| [Sharper full mass response and pressure increments](n1/research/overlap_adjoint_20261205/overlap_sharp_response_dec13.md) | `9072d600858eab7bf25455c6620f4b2095d3eb3e` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_sharp_response_dec13_review.md) |
+| [High-mark erasure at squared threshold one over beta](n1/research/overlap_adjoint_20261205/overlap_threshold_erasure_dec13.md) | `083a362f8c4f933036ea6ee19d6d660ff4b95c06` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_threshold_erasure_dec13_review.md) |
+| [Weighted exterior coefficients with both doubled readouts](n1/research/overlap_adjoint_20261205/overlap_weighted_exterior_dec13.md) | `3cba8fac804a89d54f86506ebad55cdee9aba410` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_weighted_exterior_dec13_review.md) |
+| [The full doubled exterior polynomial for spread coordinate weights](n1/research/overlap_adjoint_20261205/overlap_spread_exterior_dec13.md) | `2a423dea0195bf6c754a4aa046f7cc8fdd11a13a` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_spread_exterior_dec13_review.md) |
+| [The first-mark criterion at smaller thresholds up to powers below four](n1/research/overlap_adjoint_20261205/overlap_narrow_mark_dec13.md) | `b5e01125b5645a10c3d2467060734e1d027a744d` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_narrow_mark_dec13_review.md) |
+| [Sharp projections and fourth inverse above a hard threshold](n1/research/overlap_adjoint_20261205/overlap_hard_spectrum_dec13.md) | `4e2e025ef0f4a82f5367ec16b5f2ff1b345bf6a7` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_hard_spectrum_dec13_review.md) |
+| [The finite hard-cut term and the probability of distinct high quartets](n1/research/overlap_adjoint_20261205/overlap_hard_constant_dec13.md) | `ec5644b2b9ccdcc9c50f6aa1b906c674d021b63f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_hard_constant_dec13_review.md) |
+| [A contractive complementary Pfaffian for every ordered terminal word](n1/research/overlap_adjoint_20261205/overlap_complementary_words_dec13.md) | `691504f420e0dfa3b5d3d2d7897520de0bd07322` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_complementary_words_dec13_review.md) |
+| [The massless terminal algebra in one fixed quartet count](n1/research/overlap_adjoint_20261205/overlap_fixed_count_dec13.md) | `91da568bc57853192b6753cfcf3d9183239ab7aa` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fixed_count_dec13_review.md) |
+
+The first version of the logarithmic finite part at
+`6f68cb3a349ada4106882aa5bf438e59a000e9ab` did not
+make the fixed-distance restriction clear enough.
+The linked revision and review distinguish the full
+kernel from the fixed-distance expansion.
+The reviewers are other OpenAI Codex GPT-6 agents.
+The first reviewer contributed the earlier geometric
+transport input. The reports identify earlier upstream
+reviews. They are internal AI reviews.
+
+On Darwin with Python 3.14.3 the submitted programs
+at `91da568bc57853192b6753cfcf3d9183239ab7aa` passed
+10,453, 10,433, 14,846, 16,479, 12,018, 15,709, 20,874,
+8,670, 6,996, 5,248, 20,344, 7,210, 16,083, 13,223,
+11,595, 2,217, 5,287, 4,662, 7,102, 3,270, 4,424 and
+4,734 exact checks in order, totaling 221,877.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_rectangle_moments_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_kinetic_comparison_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_axis_averages_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_kinetic_spectrum_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_repeated_grid_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_repeated_continuum_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_logarithmic_finite_part_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_binary_averages_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_color_resolution_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_momentum_trace_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_resolution_fourth_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_all_rank_inverse_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_smooth_comparison_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sharp_response_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_threshold_erasure_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_weighted_exterior_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_spread_exterior_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_narrow_mark_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_hard_spectrum_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_hard_constant_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_complementary_words_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fixed_count_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The signed review diagnostics replayed with Python
+3.13.2 and SymPy 1.14.0. Separate Node 22.22.0
+replays of [7678550364](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7678550364),
+[7679539510](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7679539510)
+and [7680411372](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7680411372)
+gave [5186,70560], [1633,83198] and [660,1728].
+The six workflow programs with 92 tests, both managers,
+generated index, source hashes and whitespace checks
+passed locally. Two historical scoring suites outside
+the workflow previously reported 13 failures and two
+errors on the unchanged accounting tree. The uniform
+assertions are analytic. No new Lean build or numerical
+evaluation of the interacting gauge integral.
+
+At this physical resolution it remains to prove
+$\mathbb E_{\pi_K}[Y_j\mathbf1_{l=j}]
+\le C_j N^{-2j}\Pr_{\pi_K}(l=0)$ for each $1\le j\le K$,
+or an equivalent bound on the complete law. Coordinate
+weights and positive probes do not give those estimates.
+Physical renormalization and the interacting low-energy
+limit still require separate proofs. No criterion,
+score or milestone change requested.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
