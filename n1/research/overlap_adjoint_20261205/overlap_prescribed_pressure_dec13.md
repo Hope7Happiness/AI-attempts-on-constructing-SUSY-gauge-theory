@@ -27,7 +27,8 @@ Use the disintegration $d\mu_{\beta,W}$ of
 One last positive fine link on each straight terminal edge
 is solved in the original order. The other links have
 independent Haar probability before restoring the gauge weight.
-All claims hold for every $W$ in these coordinates.
+All estimates are for sufficiently large $N$, uniformly
+over every $W$ in these coordinates.
 
 The following choices of density $B$ are treated separately.
 
