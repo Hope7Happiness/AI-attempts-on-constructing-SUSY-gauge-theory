@@ -36,8 +36,9 @@ $$
 Here the Hilbert–Schmidt norm counts every spin and color
 component. Both the norm and the absolute site sum are
 inside the comparison to the signed partition. In particular
-every pair of bounded rows and any bounded gauge multiplier
-may depend jointly on both sites and on all links. The
+bounded spin-color rows supported at $x$ and $y$ respectively,
+and any bounded gauge multiplier, may depend jointly on
+both sites and on all links. The
 constant depends on the strict margin in $c$.
 
 ## 2. The good fields and a spectral count

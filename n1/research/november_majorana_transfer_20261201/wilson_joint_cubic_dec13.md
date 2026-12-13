@@ -33,7 +33,7 @@ $$
 The mass satisfies $-cg^2<m\le1/2592$ with
 $0<c<\alpha_*=2G_0+4I_W$ fixed as in the
 [absolute row sum (1)](wilson_absolute_rows_dec13.md)
-**a03f66771ef603c8a20273ec8dd570aae4dea954**. Use its signed normalization,
+**60879ca779f9b31475faeae5f4394002fd81481e**. Use its signed normalization,
 negative exponent, full spin and color, thermal seam
 and undivided two-field matrix $J_2$.
 
