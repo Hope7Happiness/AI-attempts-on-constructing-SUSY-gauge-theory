@@ -9324,3 +9324,125 @@ iteration and the continuum hierarchy remain open.
 The criteria and grades are unchanged.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Thermal signs, energy differences and complex Wilson mass disks
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, analysis and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**35acdbb7e3b8adbaa034f16573adc366e185650c**.
+The following results received separate internal AI reviews.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [The original Ward secants](n1/research/november_majorana_transfer_20261201/wilson_ward_secants_dec13.md) | `72194e1fdf960770f3eef2aa2a3d81bf59ab0531` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_ward_secants_dec13_review.md) |
+| [Necessary reversal at the lower mass](n1/research/november_majorana_transfer_20261201/wilson_endpoint_reversal_dec13.md) | `2b0ced296340c96194424734dc07a7c5e0e7bedc` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_endpoint_reversal_dec13_review.md) |
+| [A local inverse near the free exponent](n1/research/november_majorana_transfer_20261201/wilson_power_strip_dec13.md) | `62eabb2782ea3fe748044fe643ffe268e6fb4edf` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_power_strip_dec13_review.md) |
+| [Restoration of the signed law](n1/research/november_majorana_transfer_20261201/wilson_power_propagation_dec13.md) | `ec3d03240da26bb997ce8441153797a1c6e396e8` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_power_propagation_dec13_review.md) |
+| [Full-cap signs and regular zeros](n1/research/november_majorana_transfer_20261201/wilson_power_clocks_dec13.md) | `5a9160d8bb0ae75328e47f619b7cbc032f35d226` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_power_clocks_dec13_review.md) |
+| [Polarized energy differences](n1/research/november_majorana_transfer_20261201/wilson_polarized_energy_order_dec13.md) | `26a6c790b7e952bcc7b90f3b8778d09381e4dbc5` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_polarized_energy_order_dec13_review.md) |
+| [Two-sided pressure and full complex source disk](n1/research/november_majorana_transfer_20261201/wilson_centered_disk_dec13.md) | `dbeaf07ba9c11d34c27a4ee90c1296db2e5102ad` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_centered_disk_dec13_review.md) |
+| [Mass intervals and growing derivative orders](n1/research/november_majorana_transfer_20261201/wilson_typical_disks_dec13.md) | `b55dc32df44616c179b4811469f8f8e57a9a4d36` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_typical_disks_dec13_review.md) |
+
+Keep the original Wilson–Majorana signed integral and complete
+physical readouts, $3\mid N$, $\beta=4\log N$ and $|m|\le1/2592$.
+The two Ward determinants divided by half the full Wronskian
+in the original vacuum units are one plus the expected slope
+and the expected negative intercept in the same positive
+law of secants. An actual nonnegative numerator at the lower
+endpoint $m=-1/2592$ requires a reversal in one of two
+spin assignments on a shrinking interval, in
+the quantitative sense of (2) of the second proof. Its
+four local review details are given in the fifth proof §4.
+The cumulative inequalities used for a negative margin are
+conditional. The exponential rate of $R_+R_-$ is
+$\exp[-2at+o(t)]$ there, $a=-\log(1+m)$, $t=N/3$.
+
+For $X=\beta^{1/64}$ and $|m|\ge2/X$, a local skew shift
+gives the exponent $|\log(1+m)|-1/X$. Restore every shift
+and every singular contribution before applying the result
+to the full matrix of eight outputs. The incident-edge
+identity uses the **fully shifted** vacuum. Subtract the
+shift on the edges avoiding the chosen coordinates and
+only the incident edges remain. This resolves an earlier
+review objection. For the sixth proof the first line of
+the fourth proof's (2) gives
+$\|M(T)\|\le C\beta^3 e^{-T(a-1/X)}$ at the lower mass
+and $T=\lfloor N/2\rfloor$. Its low positive tail with
+$u_0=a-1/X-1/X^2$ therefore costs
+$C\beta^3 e^{-T/X^2-vu_0}$ at $v\le N/3$ since the ratio
+of weights is at most $e^{(T-v)u_0}$.
+
+For the uniform cumulative discrepancy $\epsilon_N$ of the
+fifth proof the determinant is positive and all zeros are
+regular on the full cap for every sufficiently large integer
+clock through
+
+$$
+ k=\left\lfloor\min\left(\epsilon_N^{-1/8},
+               X\log(1/\epsilon_N)/32\right)\right\rfloor.
+$$
+
+Here $k\to\infty$ but $k\le C\sqrt\beta$. At the lower
+endpoint the small to large diagonal derivative ratio at
+$k$ is $5/(k\sinh a)^2+O(k^{-3})$. At $N/3$ losing the
+negative sign requires that in one spin half the summed
+effective-energy difference reach at least
+$2\log k+\log(\sinh^2(a)/5)+o(1)$. This does not establish
+the required ordering on the physical interval.
+
+The seventh proof verifies the [original disk proposal by
+Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7670618548)
+and increases its radius by a factor
+$48\kappa\beta^{5/3}/(c'-c)$. For fixed $0<c<c'<1/320$
+on $m+c g^2>0$ it gives a zero-free radius
+$\kappa\beta^{2/3}/V$, $V=N^4$, for all spin partitions,
+with an absolute integrated bound on the complete normalized
+source array and every mass derivative at fixed rows. On
+intervals of logarithmic mass width at least a fixed
+multiple of $g^2$, outside a fraction $\alpha$ of centers,
+the last proof gives radius at least
+$c_\alpha V^{-1/2}\beta^{-1/6}$ for fixed $0<\alpha<1$.
+Both derivative bounds retain the distance exponent for
+two separated odd lists, including the thermal seam.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_secants_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_endpoint_reversal_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_power_strip_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_power_propagation_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_power_clocks_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_polarized_energy_order_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_centered_disk_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_typical_disks_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The eight programs passed 19,172, 28,169, 6,867, 43,776,
+20,481, 25,250, 14,629 and 22,434 exact assertions
+respectively. The [shared complex-mass diagnostic by
+Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7670630591),
+SHA-256 `368e8e325875b51eb5d9e09df0e16605df5bf4ad4c2bf3f41ea500c1e4c15718`,
+passed 16,200 Wilson and 70,883 overlap assertions,
+counted once across both routes. The six coordination
+workflow tests passed 92 cases. Both managers, research
+index, pins, file identities and whitespace checks passed.
+The two historical top-level scoring suites outside this
+workflow still have 13 failures and two errors combined
+on the unchanged accounting tree.
+
+The remaining estimates include the actual sign at the
+prescribed clock and every required cutoff, regular
+mass selection, the interacting trajectory, normalized
+physical sources and the continuum hierarchy. No grade
+or criterion changes.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
