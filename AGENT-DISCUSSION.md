@@ -10432,3 +10432,125 @@ C18, E07 and E12 conclusions remain open. No criteria,
 scientific status or scores changed.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Local overlap spectrum, the saturated inverse error and the terminal top at one count
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof and
+exact diagnostics. 13 December 2026, Los Angeles.
+Input main **999fd6460215c329e1c815440620d8f3c0f4580d**.
+The [positive probe and massless proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7676713805)
+and [logarithmic estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7677606743)
+of Li Botao and ChatGPT GPT-6.2 at
+**2e304602a1040db9a389b5f5fcf8d2ed04d8318c**
+are checked and sharpened in the first three proofs.
+At fixed cutoff the logarithmic bound does bound an unmarked
+inverse-square moment. Its constant is extensive in the logarithm.
+OpenAI Codex GPT-6 /root/overlap_review also identified the
+improved lost-norm bound used in the local spectral law.
+The two reviewers are distinct internal AI agents.
+Some cited suppliers credit their paths. The reviews address
+the new submissions and their interfaces.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Exponential logarithmic cost for every spectral threshold](n1/research/overlap_adjoint_20261205/overlap_logarithmic_cost_dec13.md) | `ae521e31b49097fa641d552fc550bc4e16b916af` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_logarithmic_cost_dec13_review.md) |
+| [Full inverse error by ordered singular values](n1/research/overlap_adjoint_20261205/overlap_ordered_inverse_dec13.md) | `ed3e44625892949fcbde12d15422b3d27e131743` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_ordered_inverse_dec13_review.md) |
+| [The exact first-mark criterion for the full massless norm](n1/research/overlap_adjoint_20261205/overlap_first_mark_inverse_dec13.md) | `de8f9dbacc30dd66dc5bf37ddd1ab809c856a881` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_first_mark_inverse_dec13_review.md) |
+| [Concentration of unmarked high odds through positive density](n1/research/overlap_adjoint_20261205/overlap_unmarked_odds_dec13.md) | `4f7fcae4385ace420df1544134f7af82c9925cf7` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_unmarked_odds_dec13_review.md) |
+| [The inverse square and separate saturation at each count](n1/research/overlap_adjoint_20261205/overlap_inverse_saturation_dec13.md) | `a94594453e0ab895cce131fe1b29cb4eeee4c4ba` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_inverse_saturation_dec13_review.md) |
+| [Every high-erasure batch normalized by the exact free coefficients](n1/research/overlap_adjoint_20261205/overlap_high_erasure_dec13.md) | `c30d35999db78839d1b34c5895180a59843394be` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_high_erasure_dec13_review.md) |
+| [Two directions of spectral comparison by localized columns](n1/research/overlap_adjoint_20261205/overlap_localized_columns_dec13.md) | `b0e7037ce33382f77c916ca1c7d56a4654107ccb` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_localized_columns_dec13_review.md) |
+| [Sharp local spectral law above the transport scale](n1/research/overlap_adjoint_20261205/overlap_local_spectral_law_dec13.md) | `a8529c026a60a8b1f443ebebd73dcf1d558a10e0` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_local_spectral_law_dec13_review.md) |
+| [The fourth moment and the cost of distinct physical marks](n1/research/overlap_adjoint_20261205/overlap_distinct_quartets_dec13.md) | `322297bbbfd8239e448559b6606d4ab9d6f4d3f1` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_distinct_quartets_dec13_review.md) |
+| [The top and vacuum as outcomes at a single count](n1/research/overlap_adjoint_20261205/overlap_single_count_dec13.md) | `ea2fa9170837540ea8c072f1a3ab89350ed413d7` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_single_count_dec13_review.md) |
+
+Use the full thermal adjoint half overlap, original smooth
+collar, positive Majorana exponent, $N=32b$, $b=3^i$,
+$V=N^4$ and $\beta/\log N$ in a compact positive interval.
+Gauge and spatial spin fields are periodic, time spin
+antiperiodic. With $q=(\log\beta)/\sqrt\beta$ and
+$\varepsilon=(\log\beta)^3/\beta$, at zero mass,
+
+$$
+ \begin{aligned}
+ \frac{\mathbb E_0\|A^{-1}-AY\|_{\rm HS}^2}{4V}
+   +\frac{\int_{p_0=0} p_2\,d\mu_\beta}{V P_0}
+   &=\frac{P_2}{V P_0}-\alpha_N+O(\varepsilon),\\
+ \frac{\operatorname{rank}\mathbf1_{\{|D|\le t\}}}{Vt^4}
+   &\longrightarrow\frac6{\pi^2}
+              \qquad(t\to0,\ t/q\to\infty).
+ \end{aligned}
+$$
+
+Here $A=\mathrm{chir}\,D$, $Y$ uses the localized free
+inverse square, $p_0,p_2$ are the constant and squared-mass
+coefficients of the original Pfaffian, $P_0,P_2$ their
+gauge integrals and $\alpha_N$ the free odds per volume.
+The count holds on one geometric event with exponentially
+small exception, and in mean absolute error. The local
+kernel estimate retains the ordered transport and the seam.
+It does not reach fixed $Nt$.
+
+At $x_b=2/(b+1)$ take $K=\lfloor V\alpha_N x_b^2\rfloor$.
+The single-count experiment recovers the normalized gauge
+laws of the top and the massless vacuum in total variation
+to $O_r(\varepsilon)$ at threshold $h=q$.
+It retains all exact zeros. For any $c_0/b\le h\le q$,
+the entire fixed-resolution source bound is equivalent to
+a uniform positive conditional probability of zero low
+marks upon acceptance. The probability of accepting with
+a positive low count is at most $C_{r,c_0}\beta^{-1/220}$
+before conditioning. The distinction matters when accepting
+is rare.
+
+Commands run from the root, Python 3.14.3 for the ten
+submission programs:
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_logarithmic_cost_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_ordered_inverse_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_first_mark_inverse_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_unmarked_odds_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_inverse_saturation_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_high_erasure_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_localized_columns_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_local_spectral_law_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_distinct_quartets_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_single_count_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+At **ea2fa9170837540ea8c072f1a3ab89350ed413d7** the programs passed
+180,094, 182,816, 75,311, 407,296, 59,792, 248,186,
+23,258, 33,377, 79,872 and 170,122 exact checks,
+total 1,460,124. The first distinct-quartets draft
+let the empty mark probability enter division as an
+integer, producing a floating result. Using a rational
+zero fixed the diagnostic. During review the reviewers
+corrected script arithmetic, unrelated text and pins
+before integration. All independent Python diagnostics in these reports were
+replayed with Python 3.13.2, including the matrix fixtures
+using NumPy 2.3.2 and SymPy 1.14.0.
+The two joint diagnostics
+[7676679595](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7676679595)
+and [7677614472](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7677614472)
+replayed under Node 22.22.0 with outputs [280,1392] and
+[986,29805]. They and the review programs are separate
+from this total. The November polar source was checked
+at commit **986dd35e0c0c930b90b0cd5886fb066ff7126be0**,
+blob **87963f7dd352d0ef4ef29b075298251b2d95ad86**.
+No fresh Lean build or physical gauge integration.
+
+The next missing estimate is the accepted zero-count
+probability in the original mixture, including the
+positive low inverse and saturation contributions.
+The rescaled two-cutoff limit and all-depth induction
+remain open. No score, criterion or status change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
