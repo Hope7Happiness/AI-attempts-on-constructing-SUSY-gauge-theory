@@ -9,8 +9,8 @@ Input main **8841cf324f9c797b953dd56893a973d2abd99705**.
 **f1c9be16f985bef85869c7c86f04981537aa3ca4**.
 [Many-line estimate (1)](many_line_cancellation_dec12.md)
 **9d13ac721afe9b4e173afa9430683a304a91c39b** and
-[coefficient laws (1), (7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8775db817ff24ae0678e9c95527a82df5085ecb/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
-**37a32826380429dd1df0563966696c30135c3b6c**.
+[coefficient laws (1), (7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d695fd5eb25c135d649f9644e8f35b89c130790/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
+**d1e5de1a8ca4412ee76432889139a6608503951a**.
 
 ## 1. One operator for the whole fine space
 
@@ -26,8 +26,9 @@ $$
  \qquad r_b=\left\lceil\frac{V\beta^{-1/220}}b\right\rceil .
 $$
 
-All these projections act on the **same** fine space of
-$12V$ coordinates. Translate the hierarchical paths with
+Each $P_{b,x}$ is an orthogonal projection on the **same**
+fine space of $12V$ coordinates. Their average is a positive
+contraction. Translate the hierarchical paths with
 their cells, putting the thermal sign on crossings of the
 fixed time seam. Equivalently translate the seam with the
 grid and conjugate back by the prescribed site signs.
