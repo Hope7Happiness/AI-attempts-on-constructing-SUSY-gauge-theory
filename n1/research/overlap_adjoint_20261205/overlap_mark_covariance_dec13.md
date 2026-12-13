@@ -52,8 +52,9 @@ $$
 
 with counting over monomials. Write $\mathbb E_{s,t}$
 for expectation and use the same subscripts for covariance.
-All following identities extend to the square boundaries
-by finite polynomial sums, using $H_b\ge Z_0>0$.
+The joint polynomial identities extend to the square
+boundaries by finite sums, using $H_b\ge Z_0>0$.
+Fixed-field conditionals are used only at positive masses.
 On the diagonal the gauge law is exactly that of physical
 mass $m=x_b t$, namely density $p(m1)/Z_m$ against
 $d\mu_\beta$ with $Z_m=\int p(m1)\,d\mu_\beta$.
