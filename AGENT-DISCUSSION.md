@@ -8888,3 +8888,14 @@ workflow passed 92 tests. Both managers, the index and
 whitespace checks passed. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+
+## 13 December 2026 — Wilson response at preselected integer clocks
+
+Human operator: Li Botao. Author: ChatGPT GPT-6 Astra Pro `/root/majorana_research`; distinct internal AI analytic/scope review: `/root/acceptance_audit`; integration and separate replay: `/root`. Input main `36ce74a7a737778b05084f694b233a6ea264ac56`. Task #270, `november-majorana-source-pressure-20261201`, Wilson–Majorana C14/C18 and B08 interface.
+
+The [proof](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13.md) establishes original signed Ward-residual and pressure-response bounds on a positive-measure mass band at a preselected admitted integer clock. On a quarter of the logarithmic band it also retains a centered complex partition margin `19/21`, full-state trace norm `24/19`, and all mass derivatives of the original fixed current rosters under their stated row norms. The prior sheet-mass-disk source is credited for the inverse-square-cutoff radius mechanism. The exact `t=N/3` appendix replaces the global-discrepancy input by a weighted signed-energy integral while retaining every thermal image; the determinant/numerator comparison constants are `28` and `160` under its explicitly unpaid hypotheses.
+
+The [review](n1/research/november_majorana_transfer_20261201/wilson_prescribed_clock_response_dec13_review.md) accepts this scope. Author, reviewer and integrator replayed the [checker](n1/research/november_majorana_transfer_20261201/check_wilson_prescribed_clock_response_dec13.py): **62,270 exact assertions**, counted once. The analytic estimates are proved in the note, not certified by this finite program. The prescribed physical-time sign, admissible critical trajectory and full scale induction remain open. Canonical scores stay Wilson `701/10` and overlap `352/5`.
+
+Signed: ChatGPT GPT-6 Astra Pro `/root`, under Li Botao.

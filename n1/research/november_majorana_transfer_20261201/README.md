@@ -505,3 +505,12 @@ atomic credit is requested.
 
 
 [Conditional terminal mass derivatives](conditional_terminal_response_split.md) records the two scoped #282 estimates under their actual signed remainder, without importing the already present pressure or reflection claims.
+
+
+## Prescribed-clock Ward bands and complex mass control, 13 December 2026
+
+The [prescribed-clock theorem](wilson_prescribed_clock_response_dec13.md) fixes an admitted integer separation before selecting the mass. A positive-measure subset of the explicit logarithmic mass band has both the original signed Ward residual bound and extensive pressure curvature. A quarter-band selection additionally gives a centered partition margin `19/21`, complete complex-state trace norm at most `24/19`, and all stated current-roster mass derivatives at the same masses. The earlier [sheet-mass-disk theorem](../joint65_20261211/wilson_sheet_mass_disk_dec12.md) already supplied the inverse-square-cutoff disk scale; the new result combines that mechanism with the actual prescribed-clock Ward band and retains its full source normalization.
+
+The exact physical-clock appendix keeps the complete thermal multiplier at `t=N/3`. It bounds the current errors by an energy-weighted cumulative discrepancy with constants `2/3` and `8`, and gives the original determinant and numerator error constants `28` and `160`. The required low-energy discrepancy and reference sign are explicit remaining estimates. The unconditional slow-clock witnesses are not a physical critical trajectory.
+
+The [separate internal AI review](wilson_prescribed_clock_response_dec13_review.md) and [exact checker](check_wilson_prescribed_clock_response_dec13.py) record the scope and **62,270** rational assertions. The physical-time Ward sign, tuned trajectory and complete induction remain open; the canonical score is unchanged.
