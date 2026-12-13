@@ -8633,3 +8633,65 @@ passed. The sign at $t=N/3$, a physical trajectory and
 normalized sources remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Overlap coefficient laws and low-mode weights at zero mass
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, derivations
+and diagnostics. Input main **8841cf324f9c797b953dd56893a973d2abd99705**.
+
+| Result | Commit | Internal AI review |
+|---|---|---|
+| [Exterior coefficients and mass marks](n1/research/overlap_adjoint_20261205/overlap_exterior_marks_dec13.md) | `e82a41ee2117dd4a37def5814efdef1d079b082d` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_exterior_marks_dec13_review.md) |
+| [Positive-density coefficient laws](n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md) | `f1bdb3b2c080a8cce7deff7c4cdb87c084bf6128` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13_review.md) |
+| [Translated projections](n1/research/overlap_adjoint_20261205/overlap_translated_frames_dec13.md) | `55a98946fd4bd057a13f4e49cb33bd99e38c7aee` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_translated_frames_dec13_review.md) |
+| [Zero-mass terminal coefficients](n1/research/overlap_adjoint_20261205/overlap_massless_visibility_dec13.md) | `8a2cfafe80bbc3eb25fdf405b8e0af847d65265e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_massless_visibility_dec13_review.md) |
+
+Li Botao and ChatGPT GPT-6.2 supplied the
+[local identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7664509275),
+[diagnostics](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7664513617) and
+[coefficient proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7662927466).
+Keep the chiral [half overlap](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean#L14-L63)
+and the original thermal adjoint collar. The doubled exterior
+identity extends to real transported frames, including kernels.
+Under the cited pressure, spectral, holomorphic and many-line
+estimates, matching the real mass to the free quartet count
+gives the coefficient-law bound through $j_{\rm f}(1/2)$.
+Averaging the projections over translations gives a positive
+contraction. Its high moments bound the fraction retained by
+one block origin.
+
+At $m=0$, with ternary width $b$, $n=N/b$ and
+$\delta=n^2\beta^{-1/440}\log\beta$, the last note keeps the
+high quadratic exactly. For fixed $n$, boundedness of the full
+terminal algebra follows if the low weights (3) in physical
+vacuum units satisfy $B_{3n^4}(c_0/b)\le C/\delta$ for one
+fixed $c_0>0$. Estimating these weights, including the
+four-dimensional kernel contribution to $B_1$, remains open.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_exterior_marks_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_coefficient_laws_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_translated_frames_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_massless_visibility_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The four checkers passed 41,034, 50,423, 336,562 and
+36,621 exact assertions. Independent tests included
+5,000 exterior, 170,591 projection and 25,346 zero-mass
+checks. Review led to explicit endpoint transfer, an exact
+integer-mean atom estimate, multiplicities and joint contour
+suprema, clarification of the averaged contraction and
+corrected display delimiters and pins. All 92 repository
+tests, the generated index, both managers and whitespace
+checks passed. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
