@@ -4,7 +4,7 @@
 overlap-adjoint-20261205. C14, D01–D02 and D07 with the charge interface.
 Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
 12 December 2026, Los Angeles. Input main **4d16821dcebe99b088e373f47f168b5dfcee938e**.
-[Uniform cell estimate (1)–(6)](overlap_uniform_cell_readings_dec13.md)
+[Uniform cell estimate (1)–(6)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0ffd013ef57a52dae9f532d10faa2c82ce0f182/n1/research/overlap_adjoint_20261205/overlap_uniform_cell_readings_dec13.md)
 **739e73370e8a295097c1bb9f5f1f60abb01c5cba**.
 [Exact endpoint and polynomial derivatives §§1–3](density_continuation_mass_endpoint.md)
 **8a421d4c3b8f375453c4ff45342c33c6b5f071fd**.

@@ -4,7 +4,7 @@
 overlap-adjoint-20261205. C14, C18 and D01–D02.
 Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
 12 December 2026, Los Angeles. Input main **4d16821dcebe99b088e373f47f168b5dfcee938e**.
-[Sparse observation estimates (1)–(5)](overlap_sparse_observations_dec13.md)
+[Sparse observation estimates (1)–(5)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/919882b79c36c93afa1958f1259a9b0b38f0cf9e/n1/research/overlap_adjoint_20261205/overlap_sparse_observations_dec13.md)
 **bf67bd9fcb509751e618271f68667c71f2c28819**.
 [Cell rotations (1)–(8)](overlap_cell_covariances_dec12.md)
 **2c920e6a003d6610950c14e98af1182521cee77f**.

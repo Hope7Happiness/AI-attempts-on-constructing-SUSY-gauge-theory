@@ -5,7 +5,7 @@ overlap-adjoint-20261205, C14, C18 and D01–D02.
 Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation.
 12 December 2026, Los Angeles. Input main **4d16821dcebe99b088e373f47f168b5dfcee938e**.
 [Power estimate (1)](overlap_frame_powers_dec13.md)
-**1ce15abf0f2fe696498d93e75aa79517baedb68c**.
+**e8e1c4388e282359341b982100f14e6831e78eb2**.
 [Original aligned law (2)–(5)](aligned_terminal_sources_dec12.md)
 **53862f8fbdf030ed1c15edc498af6c62cd93eeda**.
 [Exact kernel and paths](uv20_exact_blocking.md).
