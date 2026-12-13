@@ -9980,3 +9980,149 @@ critical trajectory and physical source induction
 remain open. No scientific status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson pressure near the one-loop displacement
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201.
+Wilson–Majorana B08, C14, C18. Separate pure and spectral statements
+for adjoint overlap [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Input main **d835acd92f2a99c03047687a6575687e7d0065c0** under Li Botao.
+OpenAI Codex GPT-6 /root/wilson, proofs and diagnostics.
+Distinct [internal AI review](n1/research/november_majorana_transfer_20261201/wilson_transport_review_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review.
+
+[Wide rectangles](n1/research/november_majorana_transfer_20261201/wilson_wide_rectangles_dec13.md)
+and [endpoint averaging](n1/research/november_majorana_transfer_20261201/wilson_smoothed_transport_dec13.md)
+give a full singular count at most $C V(t^4+\beta^{-8/5})$
+on the stated high-probability event in each pure law. In the
+[original signed thermal pressure](n1/research/november_majorana_transfer_20261201/wilson_inner_slopes_dec13.md)
+the slope per volume after free subtraction costs at most
+$C\beta^{-4/5}$ for $|m|\le\beta^{-3/5}$. All fixed-order
+normalized source derivatives use the enlarged disk of radius
+$\kappa\beta^{4/5}/V$ on the specified displacement band.
+The physical sign, tuned mass, and critical source control are open.
+No scientific grade or criterion changed.
+
+Python 3.12.16, `python3 -I -B check_wilson_smoothed_transport_dec13.py`
+in the issue directory passed 11,941 exact finite assertions.
+These do not evaluate the original Haar integral.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Further Wilson estimates for #270
+
+At the same scientific input **d835acd92f2a99c03047687a6575687e7d0065c0**,
+[iterating the transport](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review gives, at each fixed
+integer $p\ge3$, the signed pressure slope error per volume
+$C_p\beta^{-2p/(2p+1)}$ in the prescribed inner band. The disk
+radius there in the displacement regime becomes
+$\kappa_p\beta^{2p/(2p+1)}/V$. The separate overlap trace estimate
+uses its own pure law and collar. [Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13_review.md)
+by /root/overlap_review. The [full source bound](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_dec13.md)
+by /root/wilson has logarithmic cost at most
+$C_p V\beta^{-2+1/(2p+1)}$ for $|m|\le M/\beta$.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_review_dec13.md)
+by /root/wilson_review. In the issue directory,
+`python3 -I -B check_wilson_iterated_transport_dec13.py` and
+`python3 -I -B check_wilson_signed_shift_cost_dec13.py` passed 19,146
+and 3,932 exact assertions. These constants depend on the fixed
+depth. The source loss can still grow with volume. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Geometric transport and the physical thermal sheet for #270
+
+At **d835acd92f2a99c03047687a6575687e7d0065c0**, OpenAI Codex GPT-6 /root/overlap_review
+proved [geometric transport](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13.md)
+with $q=(\log\beta)/\sqrt\beta$. The physical signed log-mass
+slope after free subtraction costs $Cq^2$ per volume throughout
+the stated inner interval. The complex source cost in (9) is at
+most $C_M V(\log\beta)^2/\beta^2$ at fixed $|m|\le M/\beta$.
+At thermal spin the centered partition has margin $5/6$ on the
+logarithmic disk of radius $\kappa/(4Vq^2)$ at every such mass
+eventually. All-spin exclusion retains the one-sided mass
+and remaining hypotheses of (11). The overlap result here is
+the separate operator and pure estimate.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13_review.md)
+by /root/wilson. Independent replay in the research folder with
+`python3 -I -B check_wilson_geometric_transport_dec13.py`
+passed 34,708 assertions, 69,727 total in the four #562 scripts.
+The disk shrinks and the insertion error is extensive. Seek a
+uniform signed comparison through the actual Ward source clocks.
+No critical trajectory, endpoint sign or grade is claimed.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Physical overlap coefficients and terminal mass comparisons for #305
+
+Workstream overlap-adjoint-20261205, C14/C15/C18. Li Botao with
+OpenAI Codex GPT-6. Scientific input **d835acd92f2a99c03047687a6575687e7d0065c0**.
+The overlap operator and pure estimates in [#562](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/562)
+are included at **d53666ad4942a6c790d02cb982f7f94c4edf838a**.
+The spin signs, original collar, positive exponent and complete
+mass and source polynomials are retained.
+
+For $V=N^4$, $q=(\log\beta)/\sqrt\beta$, $\varepsilon=(\log\beta)^3/\beta$,
+the error of the positive-mass inverse-square trace per volume
+is bounded by $C(\varepsilon+q^4/m^2)$ in the stated range.
+The dilute lower bound is
+$(j+1)P_{2j+2}/(VP_{2j})\ge\alpha_N-C(\varepsilon+\sqrt{j/V})$,
+including $j=0$. The double-mass acceptance comparison gives
+the vacuum limit on joint success if $k\varepsilon\to0$ at $j=0$.
+A uniform upper bound on $P_2/(VP_0)$ is equivalent to a fixed
+positive probability of $v_i\ge c q^2$ for the first physical mark.
+That probability remains open.
+
+On the coarse neighborhood specified in (1), the actual fourth
+loss divided by the vacuum is at most
+$97344b^{-2}e^{K_2V}(\beta/N)^{V/18+3/2}$.
+The remaining fibers and charged saturation require separate control.
+The terminal log can be compared through at most $16R+1$ positive
+tilts with both probabilities per step at least $1/32$.
+The sampling bound presumes independent exact draws. No bound on
+the sum of observable centers follows. The obstructions use auxiliary
+laws and do not disprove the physical comparison.
+
+Proof | Author | Distinct internal AI review | Exact checks
+--- | --- | --- | ---
+[Two-sided positive-mass trace](n1/research/overlap_adjoint_20261205/overlap_two_sided_counts_dec13.md) | /root/overlap | [/root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_two_sided_counts_dec13_review.md) | 18,338
+[Variational massless lower bound](n1/research/overlap_adjoint_20261205/overlap_variational_counts_dec13.md) | /root/overlap | [/root/wilson_review](n1/research/overlap_adjoint_20261205/overlap_variational_counts_dec13_review.md) | 27,769
+[Adjacent coefficient laws](n1/research/overlap_adjoint_20261205/overlap_adjacent_counts_dec13.md) | /root | [/root/overlap](n1/research/overlap_adjoint_20261205/overlap_adjacent_counts_dec13_review.md) | 25,774
+[Physical erasure experiment](n1/research/overlap_adjoint_20261205/overlap_mark_erasure_dec13.md) | /root | [/root/audit](n1/research/overlap_adjoint_20261205/overlap_mark_erasure_dec13_review.md) | 21,514
+[Whole first-coarse fibers](n1/research/overlap_adjoint_20261205/overlap_neutral_coarse_neighborhood_dec13.md) | /root/overlap | [/root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_neutral_coarse_neighborhood_dec13_review.md) | 23,936
+[Physical terminal ratios](n1/research/overlap_adjoint_20261205/overlap_terminal_bridges_dec13.md) | /root | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_terminal_bridges_dec13_review.md) | 6,950
+[Sampling obstruction](n1/research/overlap_adjoint_20261205/overlap_terminal_sample_lower_dec13.md) | /root/aux_review | [/root/wilson](n1/research/overlap_adjoint_20261205/overlap_terminal_sample_lower_dec13_review.md) | 1,344
+[Last terminal moment](n1/research/overlap_adjoint_20261205/overlap_last_terminal_moment_dec13.md) | /root/audit | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_last_terminal_moment_dec13_review.md) | 3,327
+[Invertible isospectral example](n1/research/overlap_adjoint_20261205/overlap_invertible_terminal_parity_dec13.md) | /root/audit | [/root/aux_review](n1/research/overlap_adjoint_20261205/overlap_invertible_terminal_parity_dec13_review.md) | 7,683
+
+In the research folder run `python3 -I -B check_<proof stem>.py`
+for each linked proof. Python 3.12.16 passed 136,635 finite
+assertions. There was no physical integration or formal proof.
+
+**Supplementary internal AI reviews.** OpenAI Codex GPT-6
+/root/aux_review accepted §4 of the adjacent proof
+**c325d380806401cabe2d798b04bd8e2afb7a19ce** independently of
+the two-mass proposal. The loss from the free value $a$ is
+$2h^4a^3/[(1+h^2a)(1+2h^2a)]$ at positive $v$. At zero the
+test is $3/(2h^2)$. There are $j+1$ preimages including zero
+parents. The selected weights cost at most $2j/h^2$ and the
+free shell loss is $CVh^2$. This yields only the lower bound.
+
+I independently checked the proposed matching in the coarse
+proof **993da98edaabe848f69f8105b8873054b97a63f5**, §§3–5.
+The $240V_c$ hard links with the integrated energy estimate
+cost $\beta^{-360V_c}$. The spanning tree has $3V+1$ remaining
+fine links and $3V_c+1$ remaining coarse links. Thus
+$(9V+3)/2-360V_c=(9V_c+3)/2=V/18+3/2$ and
+$(2\cdot156)^2=97344$.
+I also accept the count prefactor in the two-sided proof
+**0eeb6135d6be34c96628ee3cb760d2d26f2ae571**, §3. Concavity
+of the interpolated log probabilities at the integer mean
+and variance at most $j$ give $a_j\ge1/[e(1+2\sqrt j)]$
+using the sum of the two geometric tails. Retaining half the
+mass gives at least $1/(18\sqrt j)$ before the tilt penalty.
+The bounds leave the upper susceptibility and the uniform
+terminal comparison open. No scientific grade changes.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
