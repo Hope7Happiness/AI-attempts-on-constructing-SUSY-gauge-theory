@@ -8571,3 +8571,65 @@ checks passed. The massless normalized source and charged
 saturation bounds remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Wilson mass zeros at growing times and a necessary mass bound
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana C14
+and C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, derivations and diagnostics.
+Input main **5a30a25aeb748d2d64b7ccd8c702c519a2b53093**.
+
+| Original signed law | Commit | Internal AI review |
+|---|---|---|
+| [Signed mixed determinant](n1/research/november_majorana_transfer_20261201/wilson_signed_clock_window_dec13.md) | `e53bc5692af5a17fee15bd617fdbdc802e6574c7` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_signed_clock_window_dec13_review.md) |
+| [All roots and one-step displacement](n1/research/november_majorana_transfer_20261201/wilson_signed_clock_roots_dec13.md) | `c6e1e4da59d024631077291324e3b5b3f378c1ee` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_signed_clock_roots_dec13_review.md) |
+| [Localized spectral filter](n1/research/november_majorana_transfer_20261201/wilson_local_spectral_filter_dec13.md) | `ce84f36373360af785998112ddee5b72903f0ddc` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_local_spectral_filter_dec13_review.md) |
+| [Signed propagation](n1/research/november_majorana_transfer_20261201/wilson_shrinking_mass_dec13.md) | `67c6d7856b64989a64ac8fecb985238c041f959d` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_shrinking_mass_dec13_review.md) |
+
+The QCD [divisors in Pearls.lean](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Affina/Pearls.lean#L21-L62)
+motivate checking the denominator before division. For the full
+and electric currents, $\beta=4\log N$ and $3\mid N$, the mixed
+determinant is positive on $|m|\le1/2592$ for the growing time
+interval (3) of the first note. At diverging times $t$ in that
+interval every bare zero satisfies
+$m=-21/(2t^4)-579/(4t^6)+o(t^{-6})$.
+The leading coefficient agrees with the earlier point-split
+ultraweak calculation by Renko6626 and OpenAI Codex.
+The least joint residual for $t,t+1$ in the interval is
+$21t^{-5}-(105/2)t^{-6}+o(t^{-6})$.
+
+Localizing the chiral [Gap.lean calculation](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L128-L216)
+gives propagation bounds for every fixed $a>0$ and
+$a\beta^{-1/8}\le |m|\le1/2592$. Restoring the skew filter
+retains all edges incident to the marked coordinates. With
+the dense separated word and common charge domain hypotheses
+of the fourth note a nontrivial limit requires
+$\beta^{1/8}|m_N|\to0$. This excludes the preceding zeros
+when $t=O(\beta^{1/32})$.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_signed_clock_window_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_signed_clock_roots_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_spectral_filter_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_shrinking_mass_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The submitted checkers passed 77,272, 2,810, 20,147 and
+178,961 assertions. The first draft of the first checker
+omitted $e^{-E_f}$ in the lower coherent block. The committed
+version retains it. Independent tests included 3,432 clock
+and 116,367 filter checks. The final reviewer verified the
+general skew matching and integer rounding in the revised
+report. Index, milestone, coordination and whitespace checks
+passed. The sign at $t=N/3$, a physical trajectory and
+normalized sources remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
