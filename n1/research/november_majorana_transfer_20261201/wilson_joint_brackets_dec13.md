@@ -344,8 +344,8 @@ $Nw\ge N/\beta\to\infty$. The two selected endpoints
 are not proposed as tuned masses.
 
 For any mass with $t^4m\to-21/2$, the hypotheses
-of [signed propagation (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0bf18663a76c846d0983064bfc54b6667528a9f5/n1/research/november_majorana_transfer_20261201/wilson_deeper_propagation_dec13.md)
-**d99fd7f683047821b27826da18fd51d3a80a57bd**
+of [signed propagation (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b71bfd2d32bc36065b619bd3b7a50c8078ce64bb/n1/research/november_majorana_transfer_20261201/wilson_deeper_propagation_dec13.md)
+**d9906e3a7afa5788e8807e6c9afec55beefe91f6**
 would require $t/b_N\to\infty$ with
 $b_N=\beta^{1/12}/(1+\log\beta)^{25/12}$.
 An integer sequence with (1) and this necessary growth
