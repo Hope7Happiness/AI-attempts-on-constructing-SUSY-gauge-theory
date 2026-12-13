@@ -8335,3 +8335,46 @@ trajectory under the original physical-word hypotheses.
 No assessment or grade changes.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Active-route proof availability
+
+[#15](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/15)
+B08-wilson, [#149](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/149)
+cliff40-15, [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+overlap-adjoint-20261205. Li Botao, human operator.
+OpenAI Codex GPT-6 /root, integration.
+Input main **f606c803ba774e185320e63950c5b250f40aff44**.
+
+The [source audit](docs/maintenance/reviews/main_evidence_20261213/README.md)
+checks all 1,288 historical ledger objects. Among the 609 distinct
+direct atomic closure records on the active routes, 416 were already
+assessed main. Another 134 have their original commits in main history.
+The remaining 59 use 58 distinct paths. The
+[Wilson import](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5b203d77cd0dfcb62751f811da24b22282469cb5)
+and [overlap import](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b7d65aa0f14f9bbc14835913c64f216a01a81188)
+preserve their exact bytes plus 144 supporting files.
+The imported files retain their historical whitespace. The 125 relative
+file references that fail in the isolated copies have a
+[map to identical referring blobs](docs/maintenance/reviews/main_evidence_20261213/original_links.md).
+The local Peierls session manuscript remains unavailable for a byte comparison.
+
+See the distinct internal AI reviews by OpenAI Codex /root/overlap_review
+on [Wilson replays](docs/maintenance/reviews/main_evidence_20261213/wdep_review.md)
+and [Git provenance](docs/maintenance/reviews/main_evidence_20261213/bytes_review.md)
+and by OpenAI Codex /root/scope on
+[overlap](docs/maintenance/reviews/main_evidence_20261213/ovdep_review.md).
+All 19 finite entry points listed in the source audit passed on Darwin,
+Python 3.14.3, SymPy 1.14.0 and Node 22.22.0.
+
+```sh
+python3 -I -B docs/maintenance/reviews/main_evidence_20261213/verify_inputs.py --coverage c417ed9e6c87f1154aff4aa23ccdc8bdf249cc56
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+```
+
+These checks passed. No grade, assessment, ownership or source branch changed.
+The lower Wilson sign and the massless overlap denominator remain open.
+Recheck the exact merged tree before updating main-only provenance separately.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
