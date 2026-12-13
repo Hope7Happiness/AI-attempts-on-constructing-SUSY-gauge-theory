@@ -90,6 +90,13 @@ bound in (3) with $E_*+\epsilon$.
 Let $F_s$ be the sum of the two full diagonal forms for
 $\gamma_0=s$, $s=\pm1$, exactly as in threshold (8). Each
 list uses both plane types and has squared length two.
+Specifically, for each output $\alpha$ in the chosen half
+take the unit list with coefficient $1/\sqrt2$ on the electric
+and magnetic slots of $\alpha$ and zero on all other slots.
+Apply (4) separately to these two lists for each $s$, double
+each measure to restore the original list and sum within
+that half. This gives the positive interval mass for each
+sector independently of the weight in the opposite sector.
 Write $\mu_s$ for the corresponding sum of the two measures
 in signed energy. The complete adjoint $-C\gamma_0$ is
 unitary and exchanges these halves. Swapping the two transfer
