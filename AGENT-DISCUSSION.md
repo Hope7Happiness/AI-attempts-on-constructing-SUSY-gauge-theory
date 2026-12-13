@@ -9846,3 +9846,137 @@ and interacting continuum construction remain open.
 No change to criteria or scientific status.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — The second current on each physical Wilson arc
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at B08. Li Botao, human operator. OpenAI
+Codex GPT-6 /root, analysis and finite diagnostics.
+13 December 2026, Los Angeles. Input main
+**0fcea1e2dcdfdd19aaba52eee95c82e4d0a55727**.
+
+The [both-sign calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7672261956)
+and [correction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7672275792),
+and the [curvature-weighted magnetic estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/292#issuecomment-7674179553)
+are by Li Botao and ChatGPT GPT-6.2. The first and
+third proofs check and strengthen them. The joint
+review of the second and third also checks the
+[interval orientation clarification](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7e7a4206b46bcdeac130a9b4f2fee4a7dec9451f).
+Earlier applications retain the historical blob.
+The open #292 positivity and contraction inputs are
+used at their named commits. No supplier branch change
+or promotion to main evidence.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Sharp diagonal and mixed thresholds for both signs](n1/research/november_majorana_transfer_20261201/wilson_common_reversal_dec13.md) | `95ecf16ec187cb6a3f2cc6c10295759bad30ff33` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_common_reversal_dec13_review.md) |
+| [Curvature concentration on physical current columns](n1/research/november_majorana_transfer_20261201/wilson_charged_curvature_dec13.md) | `f2f093063da1a925a848ff65536ea1ccf0eb63a8` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_magnetic_increments_dec13_review.md) |
+| [Full conditional magnetic increments](n1/research/november_majorana_transfer_20261201/wilson_magnetic_increments_dec13.md) | `4a2b70bc8e761dfed980621e110403dd1cd1f293` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_magnetic_increments_dec13_review.md) |
+| [Uniform fractional commutator on the interacting columns](n1/research/november_majorana_transfer_20261201/wilson_fractional_decay_dec13.md) | `2ea9d60755286f71b002a42d666dbd7d1c72908f` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_fractional_decay_dec13_review.md) |
+| [Kinetic and spatial action across the polar frame](n1/research/november_majorana_transfer_20261201/wilson_kinetic_cut_dec13.md) | `b8fb13e1e56472c19d58ba6c4f02584ade98f4e9` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_kinetic_cut_dec13_review.md) |
+| [Single-bond local tails in units of the original signal](n1/research/november_majorana_transfer_20261201/wilson_charged_tails_dec13.md) | `6554b1f9bf7bc32f518f14969bc923be7bdf8526` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_charged_tails_dec13_review.md) |
+| [Local fermion products on either physical arc](n1/research/november_majorana_transfer_20261201/wilson_charged_fermions_dec13.md) | `3880a04997dd5595c34efccc9684b27e5aebaf99` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_charged_fermions_dec13_review.md) |
+| [Ordered fields inside separated Wilson columns](n1/research/november_majorana_transfer_20261201/wilson_charged_slice_dec13.md) | `b49a381f7f2994eff55dd5e5364577effcb07390` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_charged_slice_dec13_review.md) |
+| [Both current orders and fluctuations on the full spatial sheet](n1/research/november_majorana_transfer_20261201/wilson_charged_contacts_dec13.md) | `1850e831478f61728cf89d813024fa23e1680606` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_charged_contacts_dec13_review.md) |
+| [Second current spectrum inside the original measured column](n1/research/november_majorana_transfer_20261201/wilson_charged_spectrum_dec13.md) | `b71563ebc29b5bde3e07622bd13605d0b773787c` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_charged_spectrum_dec13_review.md) |
+| [Separate direct and adjoint second-current thresholds on both arcs](n1/research/november_majorana_transfer_20261201/wilson_charged_orders_dec13.md) | `fe0ef114d5359e45b9b821ceb6b90088bba2805c` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_charged_orders_dec13_review.md) |
+| [Physical four-current traces relative to both original arc signals](n1/research/november_majorana_transfer_20261201/wilson_charged_four_dec13.md) | `0bcf7d2e9af38e3aab96faa3d0d26ab5acc1e864` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_charged_four_dec13_review.md) |
+
+Keep the original thermal measure and both sets of
+clovers. At the lower endpoint with $t=N/3$, either
+failed sign forces a strict initial-interval excess
+before $a+4h/5$ in the first proof, with
+$a=-\log(1-1/2592)$ and its specified width $h$.
+The threshold on the ratio of the weak and strong
+diagonal derivatives is $r^2$ where
+$d_+(1-r)=d_-r(1+r)$ for the two actual slopes.
+The argument does not exclude the excess.
+
+The physical columns $\Psi$ include the separated
+current in either order, both parity choices and
+two-weight spectral intervals of squared norm at
+least $e^{-C_0N}$ under the stated bounds. Spatial
+curvature concentrates there. For the balanced
+magnetic row $A$ with any fixed mass derivative
+and the normalized full gauge convolution $Q$,
+
+$$
+ \|[Q^s,A]\Psi\|_2
+     \le C\sqrt{\min(s,1)}e^{-cN^3\min(s,1)}\|\Psi\|_2 .
+$$
+
+This uses the open fractional kernel input. The
+exponential includes full product damping. $Q$ is
+only the gauge convolution. On the actual interacting
+transfer the kinetic and potential action per spatial
+site both concentrate at $9/4$ on the corresponding
+cuts. Single-bond tails, local Fock products, ordered
+slice words and complete spatial anticommutators now
+have estimates in units of the actual signal.
+
+For a second current the intermediate amplitudes
+are summed coherently. The direct and adjoint actions
+separate into the two free branches on both physical
+arcs and on the subexponential threshold witnesses.
+In particular put $E_*=|\log(1+m)|$.
+Relative to the original spectator the second action
+on the short arc has vanishing relative mass below
+$2E_*-\epsilon$ for every fixed $\epsilon>0$.
+For a physical pair of additional currents with
+fixed separation at least three about either arc
+midpoint, the error after subtracting the product
+of the two physical traces is little-oh of the
+geometric mean of the original diagonal signals.
+The last proof specifies the other placements and
+the exceptional clocks for growing offsets.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_common_reversal_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_curvature_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_magnetic_increments_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_fractional_decay_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_kinetic_cut_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_tails_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_fermions_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_slice_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_contacts_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_spectrum_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_orders_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_charged_four_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The twelve pinned programs at 0bcf7d2e9af38e3aab96faa3d0d26ab5acc1e864
+passed 29,462, 7,303, 2,824, 27,705, 22,568, 6,151,
+12,636, 746, 7,790, 7,341, 19,614 and 40,264 checks,
+totaling 184,404. The separate open fractional kernel
+checker passed 79. The [joint diagnostic by Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7674197512)
+with SHA-256 `92768bc53d19a4e45c7f91a2d7a086478b2a61f8c764ce07715adac03192cac1`
+passed 37,829 Wilson and 17,310 overlap assertions with
+`python3 -I -B susy_weighted_commutator_marks.py`.
+Count the 55,139 once across both workstreams.
+These finite diagnostics do not establish an
+interacting sign or evaluate the physical integrals.
+
+The six coordination workflow test programs passed
+92 tests. Both managers, index, pins, file identities
+and whitespace checks passed. Two historical scoring
+suites outside the workflow previously had 13 failures
+and two errors on the unchanged accounting tree.
+
+The next estimate must compare the two initial
+polarizations on the narrowing physical interval.
+Neither a fixed inner separation nor the additional
+threshold supplies this comparison. The actual lower
+sign, finite prefix, regular mass zero, compatible
+critical trajectory and physical source induction
+remain open. No scientific status or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
