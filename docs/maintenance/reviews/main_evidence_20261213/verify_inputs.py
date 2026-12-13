@@ -62,6 +62,8 @@ def read_ledger(commit):
 
 
 def verify_files(manifest):
+    raw = (json.dumps(manifest, indent=2) + '\n').encode()
+    check(blob(raw) == '322a685bb915ebce431171e2602d4a54ce40dc04', 'Reviewed manifest changed')
     for name, item in manifest['files'].items():
         path = ROOT / name
         check(name.startswith(('n1/research/cliff40_20261126/15/',
@@ -225,6 +227,9 @@ def main():
     verify_files(manifest)
     if args.coverage:
         check(re.fullmatch('[0-9a-f]{40}', args.coverage), 'Full commit ID required')
+        expected = {args.coverage + ':' + path: item['blob']
+                    for path, item in manifest['files'].items()}
+        check(objects(expected) == expected, 'Incomplete import at requested revision')
         verify_coverage(args.coverage)
     if not args.files_only:
         verify_history(manifest)
