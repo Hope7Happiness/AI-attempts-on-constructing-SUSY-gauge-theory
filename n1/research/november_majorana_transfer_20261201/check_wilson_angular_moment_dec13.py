@@ -54,7 +54,7 @@ def chart():
         r = x*x+y*y
         w, a, b = (1-r)/(1+r), 2*x/(1+r), 2*y/(1+r)
         check(w*w+a*a+b*b == 1)
-        axis = (2*b*w, -2*a*w, 1-2*(a*a+b*b))
+        axis = (-2*b*w, 2*a*w, 1-2*(a*a+b*b))
         check(sum(q*q for q in axis) == 1)
         check(2-2*axis[2] == 16*r/(1+r)**2)
         g = F(1, n)
