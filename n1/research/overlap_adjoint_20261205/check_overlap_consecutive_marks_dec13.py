@@ -90,7 +90,7 @@ def frame(n):
 
 for n, l in [(3, 1), (3, 2), (4, 2), (4, 3)]:
     J = sp.diag(*([e]*n))
-    C = sp.diag(J, -J)
+    C = sp.diag(-J, J)
     for zeros in range(n+1):
         U, V = frame(n), frame(n)
         for A in (U, V):

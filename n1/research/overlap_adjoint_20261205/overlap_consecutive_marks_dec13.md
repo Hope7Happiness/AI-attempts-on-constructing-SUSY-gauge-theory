@@ -323,8 +323,9 @@ Suppose $lK\le3V$. In the algebra of circle matrices
 with the stated charge and reality identities, the
 factor $\delta$ cannot in general be raised to the
 $j$th power. To see this, take independent four-spin
-blocks with chirality $\operatorname{diag}(1_2,-1_2)$,
-$\mathrm{spinJ}=\operatorname{diag}(-e,-e)$ for
+blocks with the [November spin frame](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Cliff.lean#L31-L42),
+chirality $\operatorname{diag}(1_2,-1_2)$,
+$\mathrm{spinJ}=\operatorname{diag}(e,e)$ for
 $e=\mathrm i\sigma_2$ and $C=-\mathrm{spinJ}\,\mathrm{chir}$.
 For each ordered $0<v_i\le1$ take
 
