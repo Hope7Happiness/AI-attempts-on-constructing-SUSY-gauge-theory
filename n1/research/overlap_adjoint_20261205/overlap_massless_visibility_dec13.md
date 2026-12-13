@@ -7,10 +7,10 @@ and diagnostics. 12 December 2026, Los Angeles.
 Input main **8841cf324f9c797b953dd56893a973d2abd99705**.
 [Exterior norm and mass marks (1)–(9)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e82a41ee2117dd4a37def5814efdef1d079b082d/n1/research/overlap_adjoint_20261205/overlap_exterior_marks_dec13.md)
 **224600591d631afdbf8ff4699f3f48db438a3905**.
-[Coefficient laws (1)–(7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2d695fd5eb25c135d649f9644e8f35b89c130790/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
-**d1e5de1a8ca4412ee76432889139a6608503951a**.
-[Translated projections (1)–(7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/220252ce1622e7f6d0adc542ef682607199fb840/n1/research/overlap_adjoint_20261205/overlap_translated_frames_dec13.md)
-**f0e3ad5a93c355b11ac600e4e11176a8675717aa**.
+[Coefficient laws (1)–(7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f1bdb3b2c080a8cce7deff7c4cdb87c084bf6128/n1/research/overlap_adjoint_20261205/overlap_coefficient_laws_dec13.md)
+**cfe0608166ac0852715f81b19fdab8077ea3b58b**.
+[Translated projections (1)–(7)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/55a98946fd4bd057a13f4e49cb33bd99e38c7aee/n1/research/overlap_adjoint_20261205/overlap_translated_frames_dec13.md)
+**b148ebff2e2eaeef515ed56939e415a8c227c4b7**.
 
 ## 1. A field-independent gain at zero mass
 
