@@ -8888,3 +8888,93 @@ workflow passed 92 tests. Both managers, the index and
 whitespace checks passed. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson pressure slopes, signed propagation and simultaneous Ward brackets
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at B08. Input main **36ce74a7a737778b05084f694b233a6ea264ac56**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and diagnostics. Distinct internal AI reviews are linked below.
+
+| Result | Reviewed commit | Internal AI review |
+|---|---|---|
+| [Hopping contour at the physical time](n1/research/november_majorana_transfer_20261201/wilson_hopping_arc_dec13.md) | `eb2eca08d77fabf9535edcddf6f995d310f5ecef` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_hopping_arc_dec13_review.md) |
+| [Physical zero count and relative disks](n1/research/november_majorana_transfer_20261201/wilson_physical_zeros_dec13.md) | `989566ca87608fd94b544f00b5bc3540cbbcd8e9` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_physical_zeros_dec13_review.md) |
+| [Opposite Wilson masses](n1/research/november_majorana_transfer_20261201/wilson_opposite_masses_dec13.md) | `51a7570ac633917022f47c6db32f93ea30908246` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_opposite_masses_dec13_review.md) |
+| [Signed propagation and successive cuts](n1/research/november_majorana_transfer_20261201/wilson_deeper_propagation_dec13.md) | `b71bfd2d32bc36065b619bd3b7a50c8078ce64bb` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_deeper_propagation_dec13_review.md) |
+| [Pressure derivatives across the cap](n1/research/november_majorana_transfer_20261201/wilson_cap_slopes_dec13.md) | `de376605897a5095b8678daaaafe5329297200ce` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_cap_slopes_dec13_review.md) |
+| [Integer-time brackets with extensive curvature](n1/research/november_majorana_transfer_20261201/wilson_joint_brackets_dec13.md) | `fa5a2112920921baa8fe399be16c2bd4e76f5c02` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_joint_brackets_dec13_review.md) |
+
+Li Botao and ChatGPT GPT-6.2 proposed
+[the joint pressure and integer-time selection](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7667516743).
+The [shared diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7667520950)
+was counted once in #550. Keep the physical signed law,
+all spin and gauge variables, the negative Majorana exponent
+and division by $\operatorname{Pf}(C)$. No change of criteria
+or grades.
+
+At $3\mid N$, $t=N/3$, $\beta=4\log N$, $V=N^4$, each
+of the four original polynomials $Z_N,P,\widehat\delta$ and
+$P'\widehat\delta-P\widehat\delta'$ has at most $C V s^4$
+zeros on the complex disk of radius $s$ for
+$\beta^{-1/5}\le s\le s_0$ with small fixed $s_0$.
+The hopping contour supplies a complex witness. Neither its
+sign nor a lower real endpoint sign follows.
+
+On all large integer periods with $\beta/\log N$ in a fixed
+compact positive interval, signed propagation uses the
+positive all-antiperiodic law at $+|m|$ with second-moment
+log cost $C V |m|(1+\log\beta)/\beta$. The joint face tail
+and a separate splitting proof with sliding intervals give
+spin and smeared row decay at every
+$a\beta^{-1/3}(1+\log\beta)^{25/3}\le |m|\le1/2592$.
+The first review of `36adaf70b0eda35a0a9e6fc3c603ecab5af3bceb`
+identified reliance on a smaller degree range. Revision
+`0bf18663a76c846d0983064bfc54b6667528a9f5` derives the
+larger range, and the final revision above proves the
+entry order before gluing. The stated nonzero-translation
+and odd-domain hypotheses imply
+$\beta^{1/3}|m_N|/(1+\log\beta)^{25/3}\to0$.
+
+The logarithmic mass slope error against the free thermal
+log is at most $C V\beta^{-2/3}$ on the full cap. For
+$N=32\cdot3^j$ take a prescribed diverging integer $t$
+with $t^7\epsilon_N\to0$ for the actual cumulative spectral
+error and $t^4\beta^{-2/3}\to0$. The signed bracket has
+width bounded by $C(\beta^{-2/3}+t^3\epsilon_N)$,
+with the sharper outer costs in the proof. At selected
+masses on both sides one gets extensive logarithmic
+pressure curvature, complete state derivative of trace
+norm at most $C\sqrt V$, the full sheet bounds and
+generic regularity at $N/3$. The signs concern $t$ only.
+The physical lower sign, an admissible $N/3$ zero or
+$N$-scaled residual, uniform critical normalization
+and the interacting trajectory remain open.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_hopping_arc_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_physical_zeros_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_opposite_masses_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_deeper_propagation_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cap_slopes_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_brackets_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The six pinned scientific programs passed 42,688, 53,590,
+57,668, 100,158, 31,158 and 56,316 exact assertions,
+341,578 total. A preliminary left-secant test used an
+extra direction sign in the primitive difference and
+was corrected before the proof commit. These calculations
+do not test the interacting continuum limit. The six programs
+of the coordination workflow passed 92 tests. Both managers,
+index, immutable input pins and whitespace checks passed.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
