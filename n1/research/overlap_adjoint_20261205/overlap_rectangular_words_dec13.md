@@ -158,7 +158,8 @@ on this Gaussian event.
 
 ## 3. Returning to the original probability
 
-Let $f(z)$ be the supremum inside (1) at input $z$.
+Let $f(z)$ be the supremum inside (1) at input $z$
+with $C_1$ from (5) in place of $C_0$.
 It is convex and nonnegative. In the Hilbert–Schmidt
 product all $T_j$ are orthogonal. For different output
 blocks this is immediate, and for the same block it
