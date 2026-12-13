@@ -98,6 +98,43 @@ def exponents():
             check(4*alpha-100 < 0)
 
 
+def sliding():
+    # Enumerate possible child placements, including a point exactly
+    # on a deterministic subdivision boundary.
+    for M in (2, 4, 8, 16):
+        for W in (M*M, M**3):
+            length = W//M
+            draws = W-length+1
+            for j in (1, W//M**2):
+                for left in range(-3, W+3):
+                    right = left+2*j+3
+                    hits = max(0, min(draws-1, right)-max(0, left-length+1)+1)
+                    if W <= 64:
+                        check(hits == sum(1 for start in range(draws)
+                                          if start <= right and left < start+length))
+                    check(hits <= length+2*j+3)
+                    check(F(M*hits, draws) <= 1+F(12, M))
+            for d in range(1, 1+W//M):
+                check((d+M-1)//M <= W//M**2)
+    # The continuous exponents of ell at the logarithmic endpoint.
+    check(1+4*6-3*F(25, 3) == 0)
+    check(6-F(25, 3) == -F(7, 3))
+    check(F(25, 3)/4 == F(25, 12))
+    check(4*(-F(1, 2)) == -2)
+    check(-1+F(1, 2) < 0)
+    # Marginal uniformity with dependent nested starts.
+    for n in (39, 40, 73, 74):
+        for M in (2, 4):
+            probabilities = [F(1, n)]*n
+            W = M*M
+            while W > 1:
+                draws = W-W//M+1
+                probabilities = [sum(probabilities[(x-i) % n] for i in range(draws))/draws
+                                 for x in range(n)]
+                check(all(v == F(1, n) for v in probabilities))
+                W //= M
+
+
 def passage():
     for S in range(1, 14):
         for levels, n, b in product(range(11), range(1, 11), range(1, 8)):
@@ -115,5 +152,6 @@ if __name__ == "__main__":
     retention()
     terminal()
     exponents()
+    sliding()
     passage()
     print("Wilson deeper propagation:", count, "exact assertions passed")

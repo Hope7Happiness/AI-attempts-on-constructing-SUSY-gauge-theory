@@ -1,10 +1,10 @@
-# Signed Wilson propagation down to every exponent below one third
+# Signed Wilson propagation through an inverse cube root with logarithmic factors
 
 [#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
 november-majorana-source-pressure-20261201, Wilson–Majorana
 C14 and C18 at the B08 interface. Human operator Li Botao.
 OpenAI Codex GPT-6 /root, derivation and finite diagnostics.
-12 December 2026, Los Angeles.
+12–13 December 2026, Los Angeles.
 Input main **36ce74a7a737778b05084f694b233a6ea264ac56**.
 
 ## 1. Statements in the original normalization
@@ -22,6 +22,16 @@ $$
  0<\alpha<1/3,\qquad a\beta^{-\alpha}\le u=|m|\le1/2592,\qquad
  E_*=|\log(1+m)|,\qquad
  0<4\theta<1-3\alpha,\qquad L=\lfloor \beta^\theta/u\rfloor .
+$$
+
+In addition we prove the same result with $\alpha=1/3$
+in the local construction. In this case use the following
+mass and length conditions.
+
+$$
+ \ell=1+\log\beta,\qquad
+       a\beta^{-1/3}\ell^{25/3}\le u\le1/2592,\qquad
+ L=\left\lfloor\frac{\ell^6}{u\sqrt{\log\ell}}\right\rfloor .
 $$
 
 Take any fixed $0<\xi<1/2$, $\delta>0$. Use the
@@ -145,43 +155,210 @@ $$
  w\le S<R\le C u^{-1}\log\beta,\qquad R/S\le C.
 $$
 
-Choose any fixed $\epsilon>0$ with $\alpha\epsilon<\theta$.
-Put $s=u(1+\log\beta)/\beta$. Then $L\le\beta^{1/3}$
-eventually, $uL\to\infty$ and uniformly
+Put $\ell=1+\log\beta$ and $s=u\ell/\beta$. We use
+the following bounds on both parameter ranges,
 
 $$
  \begin{aligned}
-       sL^4&\le a^{-3}\beta^{3\alpha+4\theta-1}(1+\log\beta)
-                                                    \longrightarrow0,\\
- \frac{R^{1+\epsilon}\log\beta}{L}
-      &\le C\beta^{\alpha\epsilon-\theta}(\log\beta)^{2+\epsilon}
-                                                    \longrightarrow0 .
+  L\le\beta^{1/3},\qquad uL&\longrightarrow\infty,\qquad
+       sL^4\longrightarrow0,\qquad
+             \frac{R\ell^5}{L\log\ell}\longrightarrow0 .
  \end{aligned}                                                       \tag{3}
 $$
 
-We reprove the signed product bound (1) of the
-selected-step estimate with these parameters. Use
-[the nested cuts §§2–4](wilson_nested_cuts_dec13.md)
-**05f36235fcc169c28191e916c1b0561a36ad7ef3**.
-The degree restriction $d\le\beta^{221/880}$ in its
-(3) was used for $\log(2+d)\le C\log\beta$ and the
-initial band fitting in less than a quarter period.
-Both hold for $d\le R\le L\le\beta^{1/3}$.
-Retain the maximization in the uncut integral before
-each subdivision. For $k'$ additional inverse steps,
-residuals and potentials divided by their assigned
-bounds in the selected-step table, the same initial
-band expansion applies. The selected and ordinary
-matrix elements each have at most two constituents
-with polynomial absolute coefficient price in $\beta$,
-the divided potential has first-hit extra log cost
-$30A\log\beta$. Thus the expected total log cost from
-the scalar splittings is bounded by
-$C_\epsilon(k+k')R^{1+\epsilon}\log\beta/L$.
-The final list is nonempty with probability at most
-$C(k+k'+h'+p+\Lambda/L)L^4/V$ for $h'$ initial site
-rows. Here $3R\le L$ eventually. The path costs
-$C\Lambda/L$ and the mean row costs are unchanged.
+For $0<\alpha<1/3$ we have $\alpha+\theta<1/3$,
+$sL^4\le a^{-3}\beta^{3\alpha+4\theta-1}\ell$ and the
+last quotient is at most $C\beta^{-\theta}\ell^6/\log\ell$.
+In the additional range of §1 we have
+$L\le a^{-1}\beta^{1/3}\ell^{-7/3}/\sqrt{\log\ell}$,
+$sL^4\le a^{-3}/(\log\ell)^2$ and the last quotient
+is at most $C/\sqrt{\log\ell}$.
+In both cases $3R\le L$ eventually.
+
+### 3.1. Splitting in randomly placed subintervals
+
+The earlier [nested cuts (1)–(5)](wilson_nested_cuts_dec13.md)
+**05f36235fcc169c28191e916c1b0561a36ad7ef3**
+give a theorem with $L\le\beta^{221/880}$.
+Here we prove a separate splitting bound for
+$1\le R\le L\le\beta^{1/3}$, with $3R\le L$ for the
+selected steps. We use the algebra of §2 there,
+with a growing branching number. For one translated
+reflection in one axis the expected log cost of
+expanding any ordinary degree-$d$ factor is at most
+
+$$
+                  \frac{C d\ell^5}{N\log\ell} .                     \tag{3a}
+$$
+
+For an intact inverse or residual element use $R$
+in place of $d$. These are conditional bounds given
+the initial list before that reflection. Constants
+are independent of the degree and list length.
+
+Take $M$ the least power of two at least $\ell$.
+Record the support of each ordinary matrix polynomial
+of degree $d$ by a cube of radius $rd+r_0$ where
+$r,r_0$ are fixed bounds on the hop and link radii.
+For $d>1$, a split gives at most $M$ factors per
+term, each of degree at most $\lceil d/M\rceil$,
+total degree at most $d$, and costs no more than
+$CM\log(2+d)$ in log absolute coefficient sum.
+Indeed expand in the Chebyshev polynomials $T_j$
+of the first kind at total price $2(d+1)$ and use
+
+$$
+       T_{2i}=2T_i^2-1,\qquad
+       T_{2i+1}=2T_i T_{i+1}-T_1\quad (i\ge1)
+$$
+
+down to degree one or through $\log_2 M$ generations.
+At a multiplication sum over the intermediate site
+and fiber, at most $C(1+d)^4$ choices by range.
+Every node increases the absolute sum by a factor
+at most $C'(1+d)^4$ and there are at most $M-1$
+internal nodes. Scalar constant entries cost at
+most one. Each new cube lies inside its parent by
+the bound $rj$ on the displacement through an entry
+of degree $j$. For degree one keep the entry until
+the final test.
+
+Choose the initial band of possible first mirrors
+to be a uniform translate of $W_0$ consecutive
+midpoints, with $W_0$ the least power of $M$ at
+least $MR$. It has size at most $M^2 R=o(N)$.
+The opposite mirror is always $N/2$ farther on the
+continuous circle. Given a band of size $W>M$,
+the next band has size $W/M$ and its start is
+uniform over **all** $W-W/M+1$ starts contained
+in the parent. At $W=M$ choose a uniform singleton
+inside. These proposals are independent of the
+integrand. Each level is translation invariant in
+law, in particular the final plane is uniform.
+
+A degree-$d$ occurrence initially enters at the
+first size $W$ with $Md\le W<M^2d$. Its first test
+succeeds if a possible pair of mirrors in this band
+meets its footprint. At a miss set the entry aside
+for the actual gluing. A hit at $W>M$ expands as
+above, retaining just one child at degree one.
+All children have degree at most $W/M^2$, an integer.
+Choose a term maximizing the uncut integral modulus
+after charging absolute coefficient sums and **before**
+drawing the next band. Then test its children there.
+Other initial factors may enter at that next level.
+At $W=M$ all tested elements have degree one and
+we expand only those hit by the final singleton.
+Keeping a missed occurrence intact is valid since
+all later bands are contained in their parents.
+
+The first-hit probability is at most $C M^2d/N$,
+by the two cyclic intervals of band starts and the
+uniform marginal at its entry level. At a success
+with $W>M$ and given the chosen expansion, a specified
+child can meet the next mirrors for at most
+
+$$
+                  W/M+C_*(1+W/M^2)
+$$
+
+starts. Indeed its projected diameter is at most
+$2rW/M^2+2r_0$. The two mirror families are separated
+by $N/2$, so the current band can encounter at most
+one of the two intervals of possible hits for that
+child. Lift the band to an ordinary interval and
+extend the hit interval by $W/M-1$ to the left.
+Integer rounding uses a fixed additive constant.
+Therefore the mean successful child count per
+success, conditional on the expansion, is at most
+
+$$
+    M\,\frac{W/M+C_*(1+W/M^2)}{W-W/M+1}
+                                   \le 1+C'/M
+$$
+
+since $W\ge M^2$. No independence among the children
+is needed. The number of levels is at most
+$C\ell/\log\ell$ because $R\le\beta^{1/3}$.
+Thus $(1+C'/M)^{C\ell/\log\ell}$ is bounded uniformly.
+Each hit costs at most $C M\ell$ in the logarithm,
+including the final degree-one expansion. Multiplying
+by the first-hit bound and the number of levels
+proves (3a).
+
+For the last expansion, a scalar on a fixed cube
+with a fixed power of $\beta$ as its link degree has
+a product Haar expansion into elementary unitary
+link entries of log cost $C\ell$. Indeed the
+single-link polynomial space of degree $D$ has
+dimension at most $(1+D)^4$, is invariant under
+right translation, and its evaluation norm is the
+square root of the dimension by Haar invariance.
+Use its orthonormal basis on each of the bounded
+number of links and Cauchy–Schwarz on the coefficients.
+Inserting the intermediate coordinate of the same
+representation on a bisected link adds at most
+another dimension factor per link. This is independent
+of $M$. A divided potential adds $30A\log\beta$
+only on its first actual hit. The subsequent
+elementary-entry gluing rule of §2 of nested cuts
+keeps one occurrence per bisected entry after taking
+a supremum in the auxiliary half link. Otherwise
+there are two or zero copies with mean one.
+
+For a still intact divided matrix step of the
+selected-step table use its radius-$3R$ cube and
+enter at $W_0$. Its first-hit probability is bounded
+by $CM^2 R/N$. On a hit expand as in §5 of the local
+decay proof with coefficient sum at most $\beta^{C_A}$
+including division. At most two constituents per
+term result, or four with the fixed-cube external
+columns of §4 of the restoration proof. Their degrees
+are at most $R$ and all cubes lie inside the original
+one. Indeed use the actual range two, the $2w$ shift
+of starts in a block and the fixed cubes at distance
+at most $S+1$ with $w/R\to0$. Split these constituents
+immediately at this same band before the first draw
+of a subinterval. This introduces at most a factor
+four at the **first** generation in the conditional
+count. All further hits are ordinary. This establishes
+(3a) with $R$ for the intact step. At $t>\beta^2$
+the normalized fixed-range entries are ordinary
+degree-one scalars.
+
+### 3.2. Iteration and terminal estimate
+
+During the later independent reflections count ordinary
+factors by degree, divided intact steps by $4R$,
+and elementary entries by the reciprocal of the
+fixed maximum number of links from one degree-one
+expansion. The sum does not increase in conditional
+mean. Splitting never increases it before gluing
+and the fair half gives mean multiplicity one for
+each surviving factor. An elementary entry is bisected
+with probability at most $2/N$, with log cost $C\ell$.
+Hence for $k'$ additional steps and potentials besides
+the external $k$ factors, using $\lceil N/L\rceil$
+steps in each of four directions, the total expected
+log cost of scalar expansions is at most
+
+$$
+                       \frac{C(k+k')R\ell^5}{L\log\ell} .
+$$
+
+Each reflected child projects into its original
+footprint under the fold, including elementary entries
+at crossing midpoints. For $h'$ initial site rows, the
+terminal list is nonempty with probability at most
+$C(k+k'+h'+p+\Lambda/L)L^4/V$. Indeed the final
+mirrors and sides are independent between reflections,
+the mean arc length is at most $8+32L$ per axis and
+the initial footprints have radii $O(L)$. A path is
+covered by $O(1+\text{length}/L)$ such cubes.
+The path expansion log cost $C\Lambda/L$ uses only
+the uniform final mirror and the fair side as in
+§4 of nested cuts. The four basis changes for the
+site rows have total mean log price $C h'$.
 
 For the terminal estimate use the new law of §2.
 At the terminal four-antiperiodic seam, pay
@@ -340,8 +517,9 @@ self-adjoint translation generator. Then
 
 $$
  \boxed{\displaystyle
-           \beta^\alpha|m_N|\longrightarrow0
-                     \quad\text{for every fixed }0<\alpha<1/3 .}     \tag{4}
+ \frac{\beta^{1/3}|m_N|}{(1+\log\beta)^{25/3}}\longrightarrow0,
+ \qquad \beta^\alpha |m_N|\longrightarrow0
+                 \quad(0<\alpha<1/3).}     \tag{4}
 $$
 
 On a violating subsequence (1) applies with fixed
@@ -357,13 +535,12 @@ Consequently for any sequence of
 [the signed integer-clock zeros (1)](wilson_signed_clock_roots_dec13.md)
 **4b2d1a8a98464eb35baac35a75947aeca4881e90**
 with $t_N^4|m_N|\to21/2$, those hypotheses require
-$t_N/\beta^{\alpha/4}\to\infty$ for each $0<\alpha<1/3$.
-At $\alpha=1/3$ the inequalities (3) no longer give
-a choice of $\theta$. The physical sign at $N/3$
-and a nontrivial tuned limit remain open.
+$t_N(1+\log\beta)^{25/12}/\beta^{1/12}\to\infty$.
+The logarithmic loss at $1/3$, the physical sign
+at $N/3$ and a nontrivial tuned limit remain open.
 
 [Finite checks](check_wilson_deeper_propagation_dec13.py)
-test count retention, change of measure, mixed moments,
-the new range and selected path costs.
+test count retention, sliding subintervals, change of
+measure, mixed moments, scales and selected path costs.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
