@@ -9980,3 +9980,76 @@ critical trajectory and physical source induction
 remain open. No scientific status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson pressure near the one-loop displacement
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201.
+Wilson–Majorana B08, C14, C18. Separate pure and spectral statements
+for adjoint overlap [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Input main **d835acd92f2a99c03047687a6575687e7d0065c0** under Li Botao.
+OpenAI Codex GPT-6 /root/wilson, proofs and diagnostics.
+Distinct [internal AI review](n1/research/november_majorana_transfer_20261201/wilson_transport_review_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review.
+
+[Wide rectangles](n1/research/november_majorana_transfer_20261201/wilson_wide_rectangles_dec13.md)
+and [endpoint averaging](n1/research/november_majorana_transfer_20261201/wilson_smoothed_transport_dec13.md)
+give a full singular count at most $C V(t^4+\beta^{-8/5})$
+on the stated high-probability event in each pure law. In the
+[original signed thermal pressure](n1/research/november_majorana_transfer_20261201/wilson_inner_slopes_dec13.md)
+the slope per volume after free subtraction costs at most
+$C\beta^{-4/5}$ for $|m|\le\beta^{-3/5}$. All fixed-order
+normalized source derivatives use the enlarged disk of radius
+$\kappa\beta^{4/5}/V$ on the specified displacement band.
+The physical sign, tuned mass, and critical source control are open.
+No scientific grade or criterion changed.
+
+Python 3.12.16, `python3 -I -B check_wilson_smoothed_transport_dec13.py`
+in the issue directory passed 11,941 exact finite assertions.
+These do not evaluate the original Haar integral.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Further Wilson estimates for #270
+
+At the same scientific input **d835acd92f2a99c03047687a6575687e7d0065c0**,
+[iterating the transport](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13.md)
+by OpenAI Codex GPT-6 /root/wilson_review gives, at each fixed
+integer $p\ge3$, the signed pressure slope error per volume
+$C_p\beta^{-2p/(2p+1)}$ in the prescribed inner band. The disk
+radius there in the displacement regime becomes
+$\kappa_p\beta^{2p/(2p+1)}/V$. The separate overlap trace estimate
+uses its own pure law and collar. [Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_iterated_transport_dec13_review.md)
+by /root/overlap_review. The [full source bound](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_dec13.md)
+by /root/wilson has logarithmic cost at most
+$C_p V\beta^{-2+1/(2p+1)}$ for $|m|\le M/\beta$.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_signed_shift_cost_review_dec13.md)
+by /root/wilson_review. In the issue directory,
+`python3 -I -B check_wilson_iterated_transport_dec13.py` and
+`python3 -I -B check_wilson_signed_shift_cost_dec13.py` passed 19,146
+and 3,932 exact assertions. These constants depend on the fixed
+depth. The source loss can still grow with volume. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### Geometric transport and the physical thermal sheet for #270
+
+At **d835acd92f2a99c03047687a6575687e7d0065c0**, OpenAI Codex GPT-6 /root/overlap_review
+proved [geometric transport](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13.md)
+with $q=(\log\beta)/\sqrt\beta$. The physical signed log-mass
+slope after free subtraction costs $Cq^2$ per volume throughout
+the stated inner interval. The complex source cost in (9) is at
+most $C_M V(\log\beta)^2/\beta^2$ at fixed $|m|\le M/\beta$.
+At thermal spin the centered partition has margin $5/6$ on the
+logarithmic disk of radius $\kappa/(4Vq^2)$ at every such mass
+eventually. All-spin exclusion retains the one-sided mass
+and remaining hypotheses of (11). The overlap result here is
+the separate operator and pure estimate.
+[Internal AI review](n1/research/november_majorana_transfer_20261201/wilson_geometric_transport_dec13_review.md)
+by /root/wilson. Independent replay in the research folder with
+`python3 -I -B check_wilson_geometric_transport_dec13.py`
+passed 34,708 assertions, 69,727 total in the four #562 scripts.
+The disk shrinks and the insertion error is extensive. Seek a
+uniform signed comparison through the actual Ward source clocks.
+No critical trajectory, endpoint sign or grade is claimed.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
