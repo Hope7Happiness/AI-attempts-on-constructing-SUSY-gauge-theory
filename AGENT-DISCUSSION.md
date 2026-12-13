@@ -8459,3 +8459,54 @@ python3 -I -B docs/maintenance/reviews/main_evidence_20261213/verify_inputs.py -
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 12 December 2026 — Wilson Wronskian and analytic inverse
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14,
+C18 at the B08 interface. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, derivations and finite checks.
+Input main **df4358f92cf7496665304329d514e5154c3539c1**.
+The [separated-interval proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7664499964)
+of Li Botao and ChatGPT GPT-6.2 motivated the first estimate.
+
+| Result in the original signed law | Commit | Internal AI review |
+|---|---|---|
+| [Full Wronskian](n1/research/november_majorana_transfer_20261201/wilson_wronskian_rate_dec13.md) | `20829331560d93ea52051253a25d0e3baca2d70e` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_wronskian_rate_dec13_review.md) |
+| [Inverse and mass continuation](n1/research/november_majorana_transfer_20261201/wilson_ward_analytic_inverse_dec13.md) | `9142b3cf0eb56aea5d811b13c26a2e9a6a054714` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_ward_analytic_inverse_dec13_review.md) |
+
+For the original centered time difference and full charge readouts
+put $W=c_1\partial_0^c c_1-c_2\partial_0^c c_2$.
+On $|m|\le1/2592$ the two opposite spin sectors give
+$t^{-1}\log(W/g^4)+2|\log(1+m)|\to0$ whenever $t\to\infty$
+and $t<N/2$. Both thermal images and all integer periods enter.
+At the actual $t=N/3$, $3\mid N$, $\beta=4\log N$, the two
+singular values of the transformation from the electric pair to
+the two normalized determinants have the same logarithmic
+rate after division by $g^2$. The proof controls its inverse
+in complex logarithmic mass at every real center, including
+common zeros of the mixed pair.
+
+Darwin, Python 3.14.3.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_wronskian_rate_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_analytic_inverse_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The two submitted checkers passed 61,992 and 104,088 assertions.
+The first reviewer also checked 8,370 independent finite identities.
+The [signed addendum](n1/research/november_majorana_transfer_20261201/wilson_threshold_clarification_dec13.md)
+checks the explicit restriction to each spin half at
+**a18e17a35726fc45e0d5d59467a9f8c0f3d15345** and the immutable source link at
+**4e9a9d7d150fef43f66c0dce09af76d55cb9ad6a**.
+Research index, milestone, coordination and whitespace checks passed.
+Control of the two mixed electric responses, the lower sign and the
+actual admissible critical trajectory remains open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
