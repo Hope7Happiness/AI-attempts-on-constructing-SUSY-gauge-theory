@@ -61,8 +61,9 @@ $$
  \end{aligned}}                                                       \tag{2}
 $$
 
-In particular any two odd groups at distance at least
-$\rho N$ have $D\ge\rho N$. Odd total degree vanishes.
+In particular if all external rows split into two odd
+groups at distance at least $\rho N$, then $D\ge\rho N$.
+Odd total degree vanishes.
 There is also a bound with no restriction on $h$,
 for site rows, given in §4. Constants may depend on
 the fixed parameters. No constant depends on the
@@ -376,7 +377,7 @@ $$
 Any wavefunction or composite multipliers must be
 included at their actual norms. For bounded sample
 norms, bounded $k,p,\Lambda/L$ and $h>0$ these
-unrescaled readings vanish. For separated odd groups
+unrescaled readings vanish. When the rows split into two odd groups
 at distance $\rho N$ the exponential in (2) absorbs
 any polynomial coefficient budget in $N$, even with
 $\Lambda=O(N)$ and fixed $k,p,h$, because
