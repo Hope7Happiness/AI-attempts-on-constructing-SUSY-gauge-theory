@@ -137,9 +137,13 @@ to one. Every index is zero. The excited nullity is
 $4k$. Each bulk block has squared singular values $1/2$
 and contributes one to
 $\operatorname{Tr}D^\dagger D(1-D^\dagger D)$, giving
-$M\ge12V/128$ eventually. The full Pfaffian factors are
-$1$, $m^2$ and $(1+m^2)/2$ for identity, zero and
-bulk blocks respectively, including their signs.
+$M\ge12V/128$ eventually. By [the charge orientation §2](measure_and_chiral.md)
+**1fd51842e3580d4434ec28a75565c891257b1d13** each
+four-spin charge block has Pfaffian $-1$. The raw
+block Pfaffians are $-1$, $-m^2$ and $-(1+m^2)/2$
+for identity, zero and bulk respectively. Extracting
+the full factor $(-1)^{3V}=1$ gives the positive
+factors $1$, $m^2$ and $(1+m^2)/2$ used below.
 
 Use $0<\delta<1$ as above for sufficiently large $N$.
 The base has probability $w_0=x_b^{2k}\delta^2/(1+x_b^{2k}\delta^2)$.
