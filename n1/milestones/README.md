@@ -17,6 +17,8 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 
 Each active route’s main-only total now equals its own reviewed score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
 
+Wilson–Majorana retains 6.6 points on records without direct closure references (B08.5, C14, D01, D02, D06, D07, D10, E10, E12). The existing main-only rule counts these records. Verification of direct citations does not audit their separate supporting evidence.
+
 | Route | grade 1 | grade 3/4 | grade 1/2 | grade 1/4 | grade 0 |
 |---|---:|---:|---:|---:|---:|
 | Native original | 24 | 0 | 25 | 0 | 37 |

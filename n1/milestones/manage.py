@@ -746,6 +746,11 @@ def publication_atoms(ledger, frozen):
             and commit in ledger['main_evidence_commits'], 'unregistered main revision')
     require(record['previous_ledger_blob'] == '247ea74b8bf2b5a803ebe017fe132760790d4cd4',
             'unrecognized reviewed input')
+    # Bind the 191 replacements and the three review blobs, without fixing
+    # the length of the ledger after this publication.
+    receipt = ledger['evidence'][1288:1482]
+    require(git_blob((exact_json(receipt) + '\n').encode()) == '52d1b27c6bb61441746cb0d1915626fe672001d5',
+            'published source or review metadata changed')
     expected = ('wdep_review', 'ovdep_review', 'bytes_review')
     folder = 'docs/maintenance/reviews/main_evidence_20261213/'
     require(record['reviews'] == [commit + ':' + folder + name + '.md' for name in expected],
@@ -1308,6 +1313,8 @@ def render_catalog(ledger, result):
                 earned = route_credit(m, route, sources, graded=include_grades)
                 if not earned:
                     availability = 'Not closed'
+                elif include_grades and 'credit_parts' not in m and not state['closure_evidence']:
+                    availability = 'No direct closure references'
                 elif route_credit(m, route, sources, main_only=True, graded=include_grades) == earned:
                     availability = 'Assessed main'
                 else:
@@ -1578,6 +1585,16 @@ def render_readme(ledger, result):
                 banner += ['', 'Each active route’s main-only total now equals its own reviewed score. '
                            '[Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) '
                            'covers availability only. All earlier source IDs and scientific grades are retained.']
+                for route in ('wilson_majorana', 'adjoint_overlap'):
+                    empty = {a['id']: w * grade_of(a['routes'][route]) for m in ledger['milestones']
+                             for a, w in atomic_entries(m) if not a['routes'][route]['closure_evidence']
+                             and grade_of(a['routes'][route]) > 0}
+                    if empty:
+                        banner += ['', f'{names[route]} retains {exact_decimal(sum(empty.values()))} '
+                                   'points on records without direct closure references ('
+                                   + ', '.join(empty) + '). The existing main-only rule counts these '
+                                   'records. Verification of direct citations does not audit their '
+                                   'separate supporting evidence.']
             banner += ['', '| Route | ' + ' | '.join('grade ' + label for label in result['grade_counts'][routes[0]])
                        + ' |', '|---|' + '---:|' * len(result['grade_counts'][routes[0]])]
             for route in routes:

@@ -399,6 +399,10 @@ class GradedScoring(unittest.TestCase):
             for m in data['milestones']:
                 for a, weight in manager.atomic_entries(m):
                     self.assertTrue(on_main(a['routes'][r], data), (r, a['id']))
+        for review in published['reviews']:
+            altered = copy.deepcopy(data)
+            sources(altered)[review]['blob_sha'] = '0' * 40
+            self.assertTrue(manager.validate(altered))
         for mode in ('review', 'old', 'bytes', 'kind', 'omission', 'scope', 'revision'):
             with self.subTest(mode=mode):
                 altered = copy.deepcopy(data)

@@ -5504,7 +5504,7 @@ Closure evidence:
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
 
 **Full credit requires:**
@@ -6237,7 +6237,7 @@ Construct a common nontrivial source hierarchy on all Euclidean space and its ph
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
 
 **Full credit requires:**
@@ -6325,7 +6325,7 @@ Next route action: Control the opposite-Weyl propagating block and the other ren
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
 
 **Full credit requires:**
@@ -6661,7 +6661,7 @@ Next route action: Establish a positive cutoff-independent lower margin for the 
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 0.5/1 | Not closed |
 | Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
 
 **Full credit requires:**
@@ -6717,7 +6717,7 @@ Next route action: Control rotated physical readings and anisotropy and source m
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/1 | Not closed |
 | Native four-corner | open | 0 | 0/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
 
 **Full credit requires:**
@@ -6925,7 +6925,7 @@ Next route action: Establish the positive bulk Hamiltonian and transfer the grap
 |---|---|---:|---:|---|
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
 
 **Full credit requires:**
@@ -8131,7 +8131,7 @@ Next route action: Prove a common renormalized current at fixed interacting dist
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 0.5/1 | Not closed |
 | Native four-corner | partial | 1/2 | 0.5/1 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 0.5/1 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 0.5/1 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 0.5/1 | Assessed main |
 
 **Full credit requires:**
@@ -8299,7 +8299,7 @@ Next route action: Bound the full breaking and unfiltered saturation terms unifo
 |---|---|---:|---:|---|
 | Native original | partial | 1/2 | 1/2 | Not closed |
 | Native four-corner | partial | 1/2 | 1/2 | Not closed |
-| Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
+| Wilson–Majorana | partial | 1/2 | 1/2 | No direct closure references |
 | Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
 
 **Full credit requires:**
