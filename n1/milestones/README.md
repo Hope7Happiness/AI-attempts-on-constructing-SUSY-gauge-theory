@@ -1,6 +1,6 @@
 # N=1 SU(2): a revisable 100-point construction map
 
-**75 concrete milestones · 100 points · version 1.7.0 · assessed 2026-12-12.**
+**75 concrete milestones · 100 points · version 1.7.0 · assessed 2026-12-13.**
 
 **Map 1.7.0: graded credit; assessment state: reviewed.**
 
@@ -12,8 +12,12 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 |---|---:|---:|---:|---:|
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
-| Wilson–Majorana | 40.48 | 29.62 | 70.1 | 28.6 |
-| Adjoint overlap | 40.8 | 29.6 | 70.4 | 53.9 |
+| Wilson–Majorana | 40.48 | 29.62 | 70.1 | 70.1 |
+| Adjoint overlap | 40.8 | 29.6 | 70.4 | 70.4 |
+
+Each active route’s main-only total now equals its own reviewed score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
+
+Wilson–Majorana retains 6.6 points on records without direct closure references (B08.5, C14, D01, D02, D06, D07, D10, E10, E12). The existing main-only rule counts these records. Verification of direct citations does not audit their separate supporting evidence.
 
 | Route | grade 1 | grade 3/4 | grade 1/2 | grade 1/4 | grade 0 |
 |---|---:|---:|---:|---:|---:|
@@ -47,7 +51,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route: 70.4/100, including scoped proof evidence in open pull requests. Main-only strongest route: 53.9/100.**
+**Strongest coherent route 70.4/100. Main-only strongest route 70.4/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
@@ -61,10 +65,10 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 28.6 | 53.9 |
+| Assessed main only | 34.8 | 32.8 | 70.1 | 70.4 |
 | Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 70.1 | 70.4 |
 
-The cross-route inventory covers **70.4/100**; it is not the completion of one theory. Native closures using open pull-request evidence: C03, C04, C09, C10, E06. Wilson’s credited interface and its additional blocking/current proofs currently use reviewed open pull-request contributions. Every route-level closure in the catalog identifies its sources.
+The cross-route inventory covers **70.4/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
 
 These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. A score changes through a reviewed status change or an other-family reviewed grade change. The assessment updates below distinguish new proofs from changes of accounting.
 
@@ -97,32 +101,32 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`55730963e6a2ea757c40539c7bab107a992be62b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/55730963e6a2ea757c40539c7bab107a992be62b).
-- Open pull request [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
-- Open pull request [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
-- Open pull request [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
-- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`3d30246247ba571249b5b2658554305c4ca2a701`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3d30246247ba571249b5b2658554305c4ca2a701).
-- Open pull request [#30](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/30): [`b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a).
-- Open pull request [#45](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/45): [`de7fb31bd0afb530be87b4a69d68fddb6c8c5e53`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53).
-- Open pull request [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`724a2c5c7779f23ca1ae4438220ff155008e53eb`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/724a2c5c7779f23ca1ae4438220ff155008e53eb).
-- Open pull request [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`c541e289bbaa8c7c63d74beb61802ea6d5ce7494`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c541e289bbaa8c7c63d74beb61802ea6d5ce7494).
-- Open pull request [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`fd2e772273019d38b7fade7874e8a5e14ffa5e39`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fd2e772273019d38b7fade7874e8a5e14ffa5e39).
-- Open pull request [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`060bbb817a775fdffec43e2393f6dc53f626bba1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/060bbb817a775fdffec43e2393f6dc53f626bba1).
-- Open pull request [#65](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/65): [`31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b).
-- Open pull request [#79](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/79): [`41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a).
-- Open pull request [#87](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/87): [`ca4c1a29a649893923487212a70d5de458fe7ffa`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ca4c1a29a649893923487212a70d5de458fe7ffa).
-- Open pull request [#95](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/95): [`51eed26cea31f52bb42cce5756032b9149c377b2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/51eed26cea31f52bb42cce5756032b9149c377b2).
-- Open pull request [#101](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/101): [`69a7af9016b7a02a9df451631da2b36521117231`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/69a7af9016b7a02a9df451631da2b36521117231).
-- Open pull request [#106](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/106): [`811584c992ce5270a7be4a0ec8f5d5b0670b35f9`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/811584c992ce5270a7be4a0ec8f5d5b0670b35f9).
-- Open pull request [#108](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/108): [`e381edb5441c9ff0dd4d900a9e31cf32453f075a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e381edb5441c9ff0dd4d900a9e31cf32453f075a).
-- Open pull request [#109](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/109): [`38750b16933fdfb1198d8f589f0586d5e6f6af02`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/38750b16933fdfb1198d8f589f0586d5e6f6af02).
-- Open pull request [#75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/75): [`437bce05fdfb2d49052d14d78b1ffa0555028145`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/437bce05fdfb2d49052d14d78b1ffa0555028145).
-- Open pull request [#158](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/158): [`9e1e1902bcf11ccf742f343225146f2ba6a837b8`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e1e1902bcf11ccf742f343225146f2ba6a837b8).
-- Open pull request [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`adc1a824abc067c719c812d7ccc8070c79e58d0a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/adc1a824abc067c719c812d7ccc8070c79e58d0a).
-- Open pull request [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`f93e673a00254e362fda297b2ba8ff8b993837d1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f93e673a00254e362fda297b2ba8ff8b993837d1).
-- Open pull request [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`5e00d7b396f2292603f10d290053175e56e2f2a2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5e00d7b396f2292603f10d290053175e56e2f2a2).
-- Open pull request [#239](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/239): [`9942eea8a4cdf52620a997b54ae41ccb4e47ddd1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1).
-- Open pull request [#268](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268): [`1d383577891aae0fb515c86c5817da9657528b94`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1d383577891aae0fb515c86c5817da9657528b94).
+- Main: [`4eef54d95c2534afee3efbff966a9bdc761a4da1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4eef54d95c2534afee3efbff966a9bdc761a4da1).
+- Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
+- Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
+- Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
+- Historical PR pin [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`3d30246247ba571249b5b2658554305c4ca2a701`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3d30246247ba571249b5b2658554305c4ca2a701).
+- Historical PR pin [#30](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/30): [`b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b1ebb2fb92d7108ac4f4ffd577ae05acd4cd7e9a).
+- Historical PR pin [#45](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/45): [`de7fb31bd0afb530be87b4a69d68fddb6c8c5e53`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/de7fb31bd0afb530be87b4a69d68fddb6c8c5e53).
+- Historical PR pin [#8](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/8): [`724a2c5c7779f23ca1ae4438220ff155008e53eb`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/724a2c5c7779f23ca1ae4438220ff155008e53eb).
+- Historical PR pin [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`c541e289bbaa8c7c63d74beb61802ea6d5ce7494`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c541e289bbaa8c7c63d74beb61802ea6d5ce7494).
+- Historical PR pin [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`fd2e772273019d38b7fade7874e8a5e14ffa5e39`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fd2e772273019d38b7fade7874e8a5e14ffa5e39).
+- Historical PR pin [#35](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/35): [`060bbb817a775fdffec43e2393f6dc53f626bba1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/060bbb817a775fdffec43e2393f6dc53f626bba1).
+- Historical PR pin [#65](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/65): [`31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/31e6cd68a5e8ae0ba497f2b16fdbbd0aa7e2e79b).
+- Historical PR pin [#79](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/79): [`41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/41ca9f2222ed41fe1427d6cc2cf5f1f88b30477a).
+- Historical PR pin [#87](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/87): [`ca4c1a29a649893923487212a70d5de458fe7ffa`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ca4c1a29a649893923487212a70d5de458fe7ffa).
+- Historical PR pin [#95](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/95): [`51eed26cea31f52bb42cce5756032b9149c377b2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/51eed26cea31f52bb42cce5756032b9149c377b2).
+- Historical PR pin [#101](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/101): [`69a7af9016b7a02a9df451631da2b36521117231`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/69a7af9016b7a02a9df451631da2b36521117231).
+- Historical PR pin [#106](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/106): [`811584c992ce5270a7be4a0ec8f5d5b0670b35f9`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/811584c992ce5270a7be4a0ec8f5d5b0670b35f9).
+- Historical PR pin [#108](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/108): [`e381edb5441c9ff0dd4d900a9e31cf32453f075a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e381edb5441c9ff0dd4d900a9e31cf32453f075a).
+- Historical PR pin [#109](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/109): [`38750b16933fdfb1198d8f589f0586d5e6f6af02`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/38750b16933fdfb1198d8f589f0586d5e6f6af02).
+- Historical PR pin [#75](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/75): [`437bce05fdfb2d49052d14d78b1ffa0555028145`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/437bce05fdfb2d49052d14d78b1ffa0555028145).
+- Historical PR pin [#158](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/158): [`9e1e1902bcf11ccf742f343225146f2ba6a837b8`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e1e1902bcf11ccf742f343225146f2ba6a837b8).
+- Historical PR pin [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`adc1a824abc067c719c812d7ccc8070c79e58d0a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/adc1a824abc067c719c812d7ccc8070c79e58d0a).
+- Historical PR pin [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`f93e673a00254e362fda297b2ba8ff8b993837d1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f93e673a00254e362fda297b2ba8ff8b993837d1).
+- Historical PR pin [#166](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/166): [`5e00d7b396f2292603f10d290053175e56e2f2a2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5e00d7b396f2292603f10d290053175e56e2f2a2).
+- Historical PR pin [#239](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/239): [`9942eea8a4cdf52620a997b54ae41ccb4e47ddd1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9942eea8a4cdf52620a997b54ae41ccb4e47ddd1).
+- Historical PR pin [#268](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/268): [`1d383577891aae0fb515c86c5817da9657528b94`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1d383577891aae0fb515c86c5817da9657528b94).
 
 Proof notes may remain pinned to an earlier assessed ancestor of main when their contents are unchanged. Each stored blob hash identifies the exact reviewed text.
 

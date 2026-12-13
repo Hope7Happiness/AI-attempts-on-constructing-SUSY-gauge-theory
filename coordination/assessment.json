@@ -1,6 +1,6 @@
 {
   "map_version": "1.7.0",
-  "assessment_date": "2026-12-12",
+  "assessment_date": "2026-12-13",
   "scoring_rule": "graded_v1",
   "milestone_count": 75,
   "total_points": 100,
@@ -13,13 +13,13 @@
   "main_only_route_scores": {
     "native_original": 34.8,
     "native_corners": 32.8,
-    "wilson_majorana": 28.6,
-    "adjoint_overlap": 53.9
+    "wilson_majorana": 70.1,
+    "adjoint_overlap": 70.4
   },
   "headline_score": 70.4,
-  "main_only_headline_score": 53.9,
+  "main_only_headline_score": 70.4,
   "cross_route_coverage": 70.4,
-  "main_only_cross_route_coverage": 62.9,
+  "main_only_cross_route_coverage": 70.4,
   "categories": [
     {
       "id": "A",
@@ -183,12 +183,12 @@
       "denominator": 5
     },
     "wilson_majorana": {
-      "numerator": 143,
-      "denominator": 5
+      "numerator": 701,
+      "denominator": 10
     },
     "adjoint_overlap": {
-      "numerator": 539,
-      "denominator": 10
+      "numerator": 352,
+      "denominator": 5
     }
   },
   "headline_score_rational": {
@@ -1877,7 +1877,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": false,
+      "main_only": true,
       "scope_review": "55730963e6a2ea757c40539c7bab107a992be62b:docs/maintenance/reviews/score75_existing_evidence_20261212/wilson_b0833_second_review.md"
     },
     {
@@ -1973,7 +1973,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": false,
+      "main_only": true,
       "scope_review": "8ecdee4a745432d4ffd613b54054cffe6682b720:n1/research/joint60_20261211/reviews/joint_c16_acceptance_review.md"
     },
     {
@@ -2273,7 +2273,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": false,
+      "main_only": true,
       "scope_review": "5b45584dced465f89efc72c79c40ca7d910d86f2:n1/research/joint60_20261209/reviews/wilson_e08_review.md"
     },
     {
@@ -2285,7 +2285,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": false,
+      "main_only": true,
       "scope_review": "c055ba327f8e361718258da2a2eb31556144ff98:n1/research/overlap_adjoint_20261205/complete_quantum_defect_dec09b_scope_review.md"
     },
     {
@@ -2453,7 +2453,7 @@
       "previous_grade": 0,
       "grade": 0.5,
       "previous_main_only": true,
-      "main_only": false,
+      "main_only": true,
       "scope_review": "da528642b862ce2608d36c123a77755203a65404:n1/research/joint60_20261210/audit/joint_hierarchy_scope_review.md"
     },
     {
@@ -2696,5 +2696,74 @@
       "main_only": true,
       "scope_review": "3e07755a6fc6960f7637fc49509691963920c5d2:n1/research/joint65_20261211/graded_1212/algebra/review_operators.md"
     }
-  ]
+  ],
+  "main_publication": {
+    "commit": "4eef54d95c2534afee3efbff966a9bdc761a4da1",
+    "reviews": [
+      "4eef54d95c2534afee3efbff966a9bdc761a4da1:docs/maintenance/reviews/main_evidence_20261213/wdep_review.md",
+      "4eef54d95c2534afee3efbff966a9bdc761a4da1:docs/maintenance/reviews/main_evidence_20261213/ovdep_review.md",
+      "4eef54d95c2534afee3efbff966a9bdc761a4da1:docs/maintenance/reviews/main_evidence_20261213/bytes_review.md"
+    ],
+    "completed_atoms": {
+      "wilson_majorana": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08.1",
+        "B08.2.1",
+        "B08.2.2.1",
+        "B08.2.2.2",
+        "B08.3.1",
+        "B08.3.2",
+        "B08.3.4",
+        "B08.3.6",
+        "B10",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "adjoint_overlap": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C07",
+        "C09",
+        "C11",
+        "C12",
+        "C13",
+        "E03",
+        "E05"
+      ]
+    }
+  }
 }

@@ -236,6 +236,51 @@ def pending_pins(source):
     return set(pending)
 
 
+def published_completions(record, seen):
+    """Count only missing availability on already-complete migration leaves.
+
+    Obtain weights, statuses, and original PR dependence independently from
+    the frozen ledger. Do not accept supplied numerical deltas.
+    """
+    fields(record, ("commit", "reviews", "completed_atoms"), "main_publication")
+    require(set(record) == {"commit", "reviews", "completed_atoms"}, "unexpected publication fields")
+    commit = record["commit"]
+    sha(commit, "main_publication.commit")
+    require(commit == "4eef54d95c2534afee3efbff966a9bdc761a4da1",
+            "unreviewed main publication revision")
+    folder = "docs/maintenance/reviews/main_evidence_20261213/"
+    reviews = [commit + ":" + folder + name + ".md"
+               for name in ("wdep_review", "ovdep_review", "bytes_review")]
+    require(record["reviews"] == reviews, "publication review provenance")
+    raw = (ROOT / "n1/milestones/history/map_1_6_0/ledger.json").read_bytes()
+    require(git_blob_sha(raw) == "218e7780453dd525c106a1fb6db2398674290517",
+            "publication baseline ledger changed")
+    original = json.loads(raw, parse_float=Fraction)
+    sources = {source["id"]: source for source in original["evidence"]}
+
+    def atoms(parent, weight):
+        if "credit_parts" not in parent:
+            yield parent, weight
+        else:
+            for child in parent["credit_parts"]:
+                yield from atoms(child, Fraction(child["credit_units"], parent["credit_divisor"]))
+
+    eligible = {route: [] for route in ("wilson_majorana", "adjoint_overlap")}
+    totals = dict.fromkeys(eligible, Fraction(0))
+    for row in original["milestones"]:
+        for atom, weight in atoms(row, Fraction(row["weight"])):
+            for route in eligible:
+                state = atom["routes"][route]
+                if state["status"] == "complete" and any(
+                        sources[ref["source"]]["availability"] == "open_pull_request"
+                        for ref in state["closure_evidence"]):
+                    require((route, atom["id"]) not in seen, "publication overlaps a status change")
+                    eligible[route].append(atom["id"])
+                    totals[route] += weight
+    require(record["completed_atoms"] == eligible, "incorrect set of republished completions")
+    return totals
+
+
 def validate_graded_assessment(assessment, route_ids):
     """Map 1.7.0 (graded_v1): route score = sum of weight x grade over atomic records."""
     require(assessment.get("scoring_rule") == "graded_v1", "map1.7.0 requires the graded_v1 scoring rule")
@@ -290,6 +335,9 @@ def validate_graded_assessment(assessment, route_ids):
             changes[""][route] += sign * weight * grade
             if item[prefix + "main_only"]:
                 changes["main_only_"][route] += sign * weight * grade
+    if "main_publication" in assessment:
+        for route, weight in published_completions(assessment["main_publication"], seen).items():
+            changes["main_only_"][route] += weight
     for kind, key in (("", "route_scores"), ("main_only_", "main_only_route_scores")):
         values = {}
         for name in ("previous_" + kind + "route_scores_rational", "graded_" + kind + "increment_rational",
@@ -699,6 +747,14 @@ def render(project, assessment, task_document):
                     graded_scores("previous_main_only_route_scores_rational"),
                     graded_scores("revised_main_only_route_scores_rational")), "",
             ]
+            if "main_publication" in assessment:
+                publication = assessment["main_publication"]
+                lines += ["**Main availability of earlier evidence**", "",
+                          "All previously reviewed closures on both active routes were checked on "
+                          + file_link(project, "docs/maintenance/reviews/main_evidence_20261213/README.md",
+                                      publication["commit"], "the assessed main revision")
+                          + ". This changes no scientific grade. Earlier completions count once. "
+                          "The following status updates retain their separate review pins.", ""]
             if assessment.get("graded_status_reassessments"):
                 lines += ["**Scientific reassessments relative to the frozen graded migration**", "",
                           "| Route | Gate | Status | Grade | Review |", "|---|---|---|---|---|"]
