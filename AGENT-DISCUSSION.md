@@ -12119,3 +12119,124 @@ Additional scoring replays used the same interpreter flags
 on the four test files under the milestones directory.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Wilson kinetic bounds and the complete spatial current series
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana C14
+and C18 at B08, D01 and E07. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proofs and exact diagnostics.
+Input main **9d74ccd8ed857ceb10cf2a97927e9bdda8ffa3e4**,
+updated before the static comparison to
+**dce5cbed193068201e59df987be8b00d3a56507c** and
+before handoff to **a7e00ea4427c90e33eaa3c53b194677e96f262bc**.
+
+Li Botao and ChatGPT GPT-6.2 proposed
+[kinetic control](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7690729852),
+[magnetic words](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7692040640)
+and the [separated Hilbert matrix calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7693588094).
+The original color square is due to ChatGPT GPT-6 Astra Pro
+/root/transverse_physical_bound under Li Botao in separate
+[open PR 292](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/292)
+at **1d6bffee514273087b97dde167bc66598b41695e**.
+The first kinetic review takes it as a conditional input.
+Joint odd blocks §1 derives the identities used here
+from main. Its reviewer verifies this specific dependency.
+PR 292 remains separate. The two-sided time estimate by
+ChatGPT GPT-6 Astra Pro /root/wilson_supplier2 and the
+sheet-roster and static inputs retain their stated scopes.
+
+Distinct internal AI reviews by OpenAI Codex GPT-6
+/root/scope and /root/overlap_review. The reports record
+prior roles and conditional inputs. The current-series
+review verifies the Hilbert matrix argument. The older
+weighted arithmetic and geometric mean bound alone
+would lose the order-independent close-pair exponent.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [The full magnetic Wilson commutator on arbitrary columns and kinetic form domains](n1/research/november_majorana_transfer_20261201/wilson_kinetic_operator_dec14.md) | `68a8bf2be1ce9b7fb3c4e0a2846ab54d265d903f` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_kinetic_operator_dec14_review.md) |
+| [Sharp profile dependence on the Wilson Gauss space](n1/research/november_majorana_transfer_20261201/wilson_kinetic_lower_dec14.md) | `08e845907fdd0affca9c67d5a40daa40be01b6ae` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_kinetic_lower_dec14_review.md) |
+| [Uniform Wilson static comparison at bounded spin per site](n1/research/november_majorana_transfer_20261201/wilson_static_multiplicity_dec14.md) | `ab6c7aa9d7e9af54a6dfea600fcffc23b73d12e7` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_static_multiplicity_dec14_review.md) |
+| [The complete Wilson current series with all collision orders](n1/research/november_majorana_transfer_20261201/wilson_current_series_dec14.md) | `ec01dc3cf2112d6ea845aab691614cf81a8eabcd` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_current_series_dec14_review.md) |
+| [One vacuum compression for all coincident Wilson rows](n1/research/november_majorana_transfer_20261201/wilson_joint_odd_blocks_dec14.md) | `9876df4961a507eebdad50d4691c632cf7ab93f6` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_joint_odd_blocks_dec14_review.md) |
+| [The complete Wilson series for spatially square-summable currents](n1/research/november_majorana_transfer_20261201/wilson_sheet_series_dec14.md) | `f99a02c9edc1b3ec914263e10d476075f0be7d73` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_sheet_series_dec14_review.md) |
+
+Keep the signed thermal Wilson–Majorana measure,
+negative exponent, periodic gauge and spatial spin,
+antiperiodic time spin, full canonical Fock space and
+all four magnetic outputs. At $N\ge36$, $\beta=4/g^2\ge1$,
+$-3/4\le m\le1/2592$, for the normalized temporal
+convolution $Q$ and real clover profiles $f$, the
+Gauss and operator norms of the magnetic commutator
+$[Q^s,\widehat\chi_f]$ at $0<s\le\beta$ lie between
+fixed positive multiples of
+$s(\|f\|_2/\beta+\mathcal B_f(s))$ of kinetic operator §1.
+Both are comparable to $\|f\|_2$ above that interval.
+The lower test uses invariant input vectors. It does
+not give a thermal lower estimate. The upper estimate
+also controls all common link forms under repeated words.
+
+At $N=32\cdot3^j\ge36$, $\beta\ge4$ with $\beta/\log N$
+in a fixed compact positive interval and real mass in
+any compact subinterval of $(-1,\infty)$, use all
+original supercurrents and clover–gluino probes divided
+by $g$. In sheet series (1), $M_k$ averages the squared
+ordered coefficient over center times with the supremum
+over unit spatial square norms and masses inside.
+Writing $d$ for the least cyclic center distance, for
+every $\delta>0$,
+
+$$
+ \begin{aligned}
+ M_k(d\le2)&\le k! C_\delta^k\beta^{2+\delta}/N,\qquad
+ M_k({\rm all})\le k! C_\delta^k,\\
+ \sum_{\substack{k\ge2\\{\rm current\ orders}}}
+   |z|^k\sqrt{M_k({\rm all})}/k!&\le\sqrt2\,e^{C_\delta |z|^2}.
+ \end{aligned}
+$$
+
+The series tends to zero locally uniformly. The static
+bound uses at most 168 ends per site on each transition.
+One auxiliary vacuum compression represents the joint
+slice word. The cost at tied times cancels in the
+label count, including a circle filled with contacts.
+The physical inverse-spacing factors, actual Ward sign,
+regular critical trajectory and renormalized sources
+remain open. No criterion or score change.
+
+The six proof and checker pairs matched at
+**66a7c969f828b0465937d6863589e9ee4f7f6e7d**.
+On Darwin with Python 3.13.2 and SymPy 1.14.0 their
+replays passed 271,875 submitted and 32,304,803
+independent exact checks. The separate [proposal checker](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7693614786)
+passed 10,280 Wilson and 1,120 overlap assertions.
+These are finite diagnostics. Both managers, index
+validation and 92 local workflow tests passed.
+On the unchanged accounting files two additional
+historical suites passed 14 tests, while absolute
+anchor and running domain had 13 failures and two
+errors together.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_kinetic_operator_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_kinetic_lower_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_multiplicity_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_current_series_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_odd_blocks_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_sheet_series_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
