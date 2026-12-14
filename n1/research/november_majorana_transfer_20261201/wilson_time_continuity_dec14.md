@@ -228,9 +228,18 @@ by domination first in $h$ and then in $k$. For a fixed
 coefficient the coordinate integrals are the usual directional
 fractional seminorms, equivalent together with its square
 norm to the Sobolev norm at fixed $k$ by Fourier transformation.
-At $s=1/2$ any nonzero array already has divergent integral
-at its fixed cutoff since $D_{k,j}^2\ge2|h|M_k({\rm all})$
-for $0<|h|\le1/N$ by the strips and the interpolation identity.
+At $s=1/2$ the integral already diverges for any nonzero
+Wilson coefficient here at its fixed cutoff. Indeed the
+**constant single-time marginal** proved above gives
+$D_{k,j}(1/N)^2\ge2M_k({\rm all})/N$ from just the two
+strips. For $0<h\le1/N$ multiply by $Nh$ to obtain
+$D_{k,j}(h)^2\ge2hM_k({\rm all})$. This quantitative
+bound uses that marginal. For a general nonzero
+zero-extended array only positivity of the one-step
+jump energy is needed for divergence, as pointed out
+by OpenAI Codex GPT-6 /root/scope. If that energy were
+zero, translation by one grid step would preserve the
+array, which contradicts its nonzero finite support.
 
 [Exact checks](check_wilson_time_continuity_dec14.py)
 test cyclic sums, disk margins, layers and grid interpolation.
