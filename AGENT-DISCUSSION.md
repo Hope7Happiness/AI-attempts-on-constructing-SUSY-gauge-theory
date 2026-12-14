@@ -11555,3 +11555,122 @@ overlap estimates remain separate under #305.
 No criterion, grade, status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Restoring high modes in the physical overlap source integral
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+exact diagnostics. Input main **96d601d6f07390f0d1c848af32c4023ecf9e216e**.
+Li Botao and ChatGPT GPT-6.2 proposed the
+[quadratic scalar comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7685283634)
+and the [phase estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7686224884).
+The proofs below extend these results to growing rank and unequal
+weights. Distinct internal AI reviewers OpenAI Codex GPT-6
+/root/overlap_review and /root/scope report their upstream roles
+in the reviews. The former authored an earlier geometric
+transport input. No human refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Exact saturation of the zero modes in each overlap source degree](n1/research/overlap_adjoint_20261205/overlap_saturated_rows_dec13.md) | `4184fc8d8dab3e51dde1201efa76e87450bbc7fc` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_saturated_rows_dec13_review.md) |
+| [Restoring the high overlap modes in the original scalar and all contact errors](n1/research/overlap_adjoint_20261205/overlap_quadratic_restoration_dec13.md) | `3d0c9a7fc37cb5ae55e8211f659baa0de040c0f4` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_quadratic_restoration_dec13_review.md) |
+| [A quadratic estimate for the difference of the complete overlap source polynomials](n1/research/overlap_adjoint_20261205/overlap_complex_high_modes_dec13.md) | `4ddf360bb9818ac302ef5bd71086872edf52b286` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_complex_high_modes_dec13_review.md) |
+| [Restoring an overlap degree at its original low mass argument](n1/research/overlap_adjoint_20261205/overlap_undilated_degrees_dec13.md) | `64f4ce9767286042e7615fd73658cb36eda2b22c` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_undilated_degrees_dec13_review.md) |
+| [High overlap modes and the phase of the full ordinary exterior at unequal weights](n1/research/overlap_adjoint_20261205/overlap_weighted_phase_dec13.md) | `2ff6288984423f8d84a760f33e7499acd6667c48` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_weighted_phase_dec13_review.md) |
+| [The exact supremum of the contact-normalized overlap exterior over all site weights](n1/research/overlap_adjoint_20261205/overlap_all_weight_supremum_dec13.md) | `ffafc9b9f1c1f65c18b2ce1417acd45dfb602ce5` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_all_weight_supremum_dec13_review.md) |
+| [Phase stability in each ordinary overlap degree](n1/research/overlap_adjoint_20261205/overlap_degree_phase_dec13.md) | `8a05ef5e119595288d75be637266d2c619ef0b14` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_degree_phase_dec13_review.md) |
+| [A single absolute scalar difference for restoring every overlap weight profile](n1/research/overlap_adjoint_20261205/overlap_scalar_difference_dec13.md) | `022ed03473978426b2253626ce1ea186118eb62e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_scalar_difference_dec13_review.md) |
+| [Transport across ternary cell boundaries at the overlap pressure precision](n1/research/overlap_adjoint_20261205/overlap_sparse_carry_dec13.md) | `ad534c24702635ef02c30a0d9a925d87614678ca` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_sparse_carry_dec13_review.md) |
+| [A uniform trace bound for the high overlap matrix at growing terminal rank](n1/research/overlap_adjoint_20261205/overlap_high_row_trace_dec13.md) | `301da460d156d94c65baea569ca243dfa3d4b7e7` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_high_row_trace_dec13_review.md) |
+| [Relative restoration in the physical overlap integral at growing terminal rank](n1/research/overlap_adjoint_20261205/overlap_relative_high_restoration_dec13.md) | `156572530fc0d866b7951735cf07677eb0ee716f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_relative_high_restoration_dec13_review.md) |
+| [Restoring the overlap sources from one derivative and a short series](n1/research/overlap_adjoint_20261205/overlap_centered_high_series_dec13.md) | `ca1d4e0c9083a48de768aeb3960eb463111af146` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_centered_high_series_dec13_review.md) |
+
+Keep the thermal adjoint half overlap, smooth gauge collar
+$d\mu_\beta$, original positive Majorana exponent and auxiliary
+division, periodic gauge and spatial spin, antiperiodic time spin.
+Use $N=32\cdot3^i$, $V=N^4$ and $\beta/\log N$ in a fixed compact
+positive interval. At ternary width $\beta^{221/440}\le b\le N/32$
+the full grid has $R=6(N/b)^4$ pairs. For any nonempty subset
+with $R'$ pairs let $x_b=2/(b+1)$, choose singular threshold
+$x_b\le h\le1$ and put
+$\theta=\min(1,R(b^{-1}+\beta^{-441/1100})/(R'h))$.
+
+The supremum over finite nonnegative site weights of the Hilbert
+norm of the ordinary source divided by its contact norm is the
+top mass insertion at $x_b$ on the tested rows. The exact kernel
+image forces the saturated slots. The low polynomial keeps the
+high vacuum factor. In particular, with $Z_0$ the massless integral
+and $T,T_h$ the full and low top integrals in $Z_0$ units, the
+integral of the supremum of the normalized difference is at most
+
+$$
+ (e^{C R'\theta x_b/h}-1)\min(T,T_h)+e^{-V\beta^{-221/220}} .
+$$
+
+The degree proof retains each contact divisor. Multiply the high
+quadratic by $z$ and let $\gamma_a$ be the real log derivative
+of the degree-$2a$ norm at zero, set to zero on the vanishing
+and constant degrees. The first $j$ Taylor terms after removing
+$e^{\gamma_a z}$ and restoring $e^{\gamma_a}$ at one have
+integrated relative error bounded by
+
+$$
+ e^{2D_a}(2e D_a/j)^{j/2}+e^{-V\beta^{-221/220}},
+ \qquad D_a=C a\theta (x_b/h)^2 .
+$$
+
+This includes the whole weighted source with $a=R'$ and the
+top derivative. For fixed $0<h<1$ on the full grid, the
+uncorrected relative estimate tends to zero at widths between
+fixed positive multiples of $N^{4/5}\beta^{-\gamma}$ for
+$\gamma<441/5500$. The single corrected term suffices at
+$N^{2/3}\beta^{-\gamma}$ for $\gamma<441/6600$ in the same sense.
+A bound on the corrected low integral in $Z_0$ units is still
+needed to infer absolute convergence from this relative result.
+No physical low-mode bound or interacting continuum limit follows.
+
+The high-row blob in f5c0797199a59626c4e172aeaecaac0492854eae
+was corrected at 156572530fc0d866b7951735cf07677eb0ee716f
+after review. All twelve proofs and checkers at
+ca1d4e0c9083a48de768aeb3960eb463111af146 match the reviewed
+blobs. On Darwin, Python 3.14.3 with SymPy 1.14.0 reproduced
+283,372 submitted and 362,862 independent exact checks.
+Node 22.22.0 reproduced 1,875 clipped products, 1,875 counts
+and 768 determinant inequalities from
+[7685293660](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7685293660).
+Python reproduced the 216 overlap and 7,569 Wilson checks in
+[7686233613](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7686233613).
+These finite diagnostics do not evaluate the gauge integrals.
+The November source blob was verified. No new Lean build.
+The six workflow suites with 92 tests, both managers, the
+generated index, provenance and whitespace checks passed locally.
+Two earlier non-workflow scoring suites had 13 failures and
+two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_saturated_rows_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_quadratic_restoration_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_complex_high_modes_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_undilated_degrees_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_weighted_phase_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_all_weight_supremum_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_degree_phase_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_scalar_difference_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sparse_carry_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_high_row_trace_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_relative_high_restoration_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_centered_high_series_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The next estimate is the projected low mark at fixed physical
+resolution in the original massless units, including the event
+of exactly the required number of marks. No criterion, status
+or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
