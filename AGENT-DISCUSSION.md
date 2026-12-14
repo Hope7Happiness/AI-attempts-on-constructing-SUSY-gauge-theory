@@ -12617,3 +12617,99 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Wilson thermal derivatives and the first determinant loss
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main
+**1a0a748d3c970f62291a0e917bde8c9b18f16e15**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and exact checks. [Prescribed-clock derivative proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7698241852)
+by Li Botao and ChatGPT GPT-6.2. Distinct internal AI
+reviews by OpenAI Codex GPT-6 /root/scope, conditional on the
+cited inputs. The reports record prior roles.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Parity-conditioned Wilson time differences with the exact thermal weights](n1/research/november_majorana_transfer_20261201/wilson_balanced_derivatives_dec14.md) | `e7bcef36c02bb55157604691d18d1dba734d4368` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_balanced_derivatives_dec14_review.md) |
+| [When the Wilson determinant loses its forward value](n1/research/november_majorana_transfer_20261201/wilson_determinant_comparison_dec14.md) | `41b5e2417fd5434b54aa1e9d21487c227447d46a` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_determinant_comparison_dec14_review.md) |
+
+Keep the full signed Wilson–Majorana law with negative
+exponent, thermal partition $Z_N$, original charge divisor,
+periodic gauge and spatial spin, antiperiodic time spin,
+$3\mid N$, $N\ge36$, $\beta=4/g^2=4\log N$ and
+$|m|\le1/2592$. Both placements, the spatial sink, point
+probe, full clovers and two independent integrations remain.
+
+For parity $\sigma$ with probability $p_\sigma$, the reverse
+transition of the adjoint row has conditional weight ratio
+$\exp[-N(E-a_\sigma)]$ at transfer energy $E$, with
+$a_\sigma=N^{-1}\log(p_\sigma/p_{-\sigma})$. Bounds (5)–(6)
+give each compensated time difference with its actual thermal
+factor. If $p=\min(p_+,p_-)$, $X=\log((1-p)/p)$ and
+$\eta_N(m)$ is the cumulative error of the conditional
+spectra, at $t=N/3$ the physical determinant floor implies
+
+$$
+ \frac{|\widehat\delta|}{Z_N^2g^4}\ge\kappa N^{-9}
+ \quad\Longrightarrow\quad
+ p[N^{-4}+\eta_N(m)]^3\ge c_\kappa N^{-12}(1+X)^{-3/2}.
+$$
+
+Under both earlier diagonal bounds in (9), either this floor
+or $|P|/(Z_N^2 g^4)\ge\kappa N^{-10}$ for the numerator gives
+$p[N^{-4}+\eta_N(m)]\ge c_{\kappa,C_0}N^{-4}$.
+
+For the separate two-weight discrepancy $\epsilon_N(m)$ of
+determinant comparison §1, fix $0<\theta<\alpha_*/2$ using
+the one-loop exclusion coefficient $\alpha_*$. Throughout
+$-\theta g^2\le m\le1/2592$, the first integer $T(m)$ at
+which the absolute determinant is at most half the forward
+reference satisfies
+
+$$
+ \epsilon_N(m)\ge c_\theta g^8,\qquad
+ c_\theta\epsilon_N(m)^{-1/4}\le T(m)
+ \le C_\theta g^{-2}[1+\log(1+\epsilon_N(m)/g^8)].
+$$
+
+For any fixed $B>0$ and $\epsilon_N$ the supremum over
+the mass cap, regular zeros exist in $[-B/t,B/t]$ at each
+integer $t_0\le t\le c_0\epsilon_N^{-1/4}$. The guaranteed
+upper clock is at most $C\beta$. The actual sign, regular
+tuning at $N/3$ and common critical trajectory remain open.
+No criterion or score change.
+
+Both proof and checker pairs matched through
+**41b5e2417fd5434b54aa1e9d21487c227447d46a**.
+Darwin, Python 3.13.2. Replays passed 46,139 submitted
+and 61,785 independent exact checks. In the first review
+request the prior count 20,698 was stale. The rechecked
+derivative script has 28,993 assertions. The separate
+[proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7698279896)
+passed 14,894 Wilson and 55,560 overlap assertions.
+Both managers, generated index and 92 local workflow
+tests passed. Two additional historical suites passed
+14 tests. Absolute anchor and running domain together
+had 13 failures and two errors on unchanged accounting.
+These are finite checks. No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_balanced_derivatives_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_determinant_comparison_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
