@@ -11791,3 +11791,139 @@ git diff --check origin/main
 No criterion, status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Wilson magnetic peak and full current transport
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at B08 and E07. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proofs and finite diagnostics.
+Initial main **f073dbaf3f3caefe03f11efa0e5420c6e93fbf92**,
+updated to **931973c526b68b15ff9ca0e1f7536ecf4df09fd9**
+before the growing orders result.
+
+Li Botao and ChatGPT GPT-6.2 proposed the [plane profiles
+and state estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7687341324).
+The [separate open PR #292](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/292)
+is used at **1d6bffee514273087b97dde167bc66598b41695e**.
+Its inputs include the fractional kernel by ChatGPT GPT-6 Astra
+Pro /root/analytic_bridge with the stated root contribution,
+the color contraction by /root/transverse_physical_bound
+and the two connections by /root/vacuum_margin and
+/root/halo_source_transport. It remains separate.
+
+Distinct internal AI reviews by OpenAI Codex GPT-6
+/root/overlap_review and /root/scope. The first reviewer
+identified the use of the kinetic cut on a balanced
+potential column in bdf181f15f9c6f5a326abd8ba16c724814306ac1
+and contributed the fixed-link deletion argument in revised
+peak (5). The second independently checked that argument.
+The reports disclose prior roles and conditional inputs.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [The Wilson kinetic generator on the complete magnetic row](n1/research/november_majorana_transfer_20261201/wilson_magnetic_generator_dec13.md) | `809bbc5cbbbc1af93c608ebed1fb1e113a9a029f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_magnetic_generator_dec13_review.md) |
+| [Leading magnetic commutator on the actual Wilson current columns](n1/research/november_majorana_transfer_20261201/wilson_magnetic_speed_dec13.md) | `ceb5b247fc857c01f2f3edc3137481602a8cf5cd` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_magnetic_speed_dec13_review.md) |
+| [State-relative Wilson commutator with the full spatial mass frame](n1/research/november_majorana_transfer_20261201/wilson_smeared_frame_dec13.md) | `b6f53d7f70da7745a8c4bfb4b40d2348b3e2b5ad` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_smeared_frame_dec13_review.md) |
+| [Large energy transfers by either complete Wilson current](n1/research/november_majorana_transfer_20261201/wilson_full_energy_tail_dec14.md) | `9e2eb905fc6e7034a3d6cde4e0b64542ce6b5281` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_full_energy_tail_dec14_review.md) |
+| [Differentiated Wilson magnetic profile and a unique maximum](n1/research/november_majorana_transfer_20261201/wilson_magnetic_peak_dec14.md) | `b213eca572d15d192c0cafbcbbb2f2853b18e93f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_magnetic_peak_dec14_review.md) |
+| [Independent check of the balanced potential cut](n1/research/november_majorana_transfer_20261201/wilson_magnetic_peak_dec14.md) | `b213eca572d15d192c0cafbcbbb2f2853b18e93f` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_magnetic_peak_dec14_cut_review.md) |
+| [Full Wilson current transport and the cost of fitting several time shifts](n1/research/november_majorana_transfer_20261201/wilson_full_sheet_transport_dec14.md) | `7d416d7874a94785521a4dcf82b42fc4758d7e62` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_full_sheet_transport_dec14_review.md) |
+| [Wilson time derivatives of growing order and recovery from logarithmically many samples](n1/research/november_majorana_transfer_20261201/wilson_growing_time_orders_dec14.md) | `47c14ce4f49a3e22398aa062b8141d8031c87635` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_growing_time_orders_dec14_review.md) |
+
+Keep the signed thermal Wilson law and negative Majorana
+exponent, periodic links and spatial spin, antiperiodic
+spin time, full Gauss space and all output indices. Use
+$V_s=N^3$, $|m|\le1/2592$ and $\beta=4/g^2$ with
+$\beta/\log N$ in a fixed compact positive interval.
+The smeared frame estimate for arbitrary columns holds
+for $m>-1$ and $\beta\ge1$. On the stated small mass band
+its squared common-profile bound has constant $864$.
+
+For the normalized gauge convolution $Q$, complete magnetic
+row $A=\widehat\chi_f/g$ at combined squared profile norm one
+and balanced potential column $X$, the speed integral (1)
+gives $9/32\le S_m(f)\le21$ and $\tau>0$. Uniformly for
+$u\ge0$,
+
+$$
+ V_s\frac{\|[Q^{u/V_s},A]X\|_2}{\|X\|_2}
+       =u e^{-\tau u}\sqrt{S_m(f)}+o(1).
+$$
+
+The error tends to zero. The vector estimate in peak (1)
+holds for every fixed derivative. The maximizing time is
+eventually unique and satisfies $s V_s\to1/\tau$.
+The covariance, walk summation and complementary spectral
+projection arguments are in the revised proof and both
+peak reports. They use the charged-slice and fractional
+decay inputs with their stated uniformities.
+
+For the full transfer $T'=B^{1/2}KB^{1/2}$ let
+$F(s)=(T')^s A(T')^{-s}\Psi$ for an additional centered
+current and an allowed measured potential column $\Psi$.
+For $0\le s\le D$ the growing orders proof gives
+
+$$
+ \|\partial_s^p F(s)\|_2
+ \le C_D^{p+1}p![1+\log(1+p/\beta)]^p\|\Psi\|_2 .
+$$
+
+Its §§2–3 supply the complex shifts and repeated-link
+moments requested in the full energy review. The bounds
+use the charged estimates on the whole specified family,
+including the interval signal restriction. Section 4
+uses finite compressions, uniform moments and interpolation.
+For every fixed $a>0$ the indicated $\lceil B_a\beta\rceil$
+interior samples recover each fixed derivative to error
+at most $N^{-a}\|\Psi\|_2$ for all sufficiently large $N$.
+In the narrower incoming family of full transport (1),
+fitting all eight coefficients at any fixed number of
+distinct times costs the product of the distances to
+those times up to uniform positive constants.
+
+These are estimates for an additional insertion in
+measured signal units. The first electric and magnetic
+strengths at macroscopic separation, lower Ward sign,
+regular physical mass root and interacting iteration
+remain open.
+
+The seven pairs agree at
+47c14ce4f49a3e22398aa062b8141d8031c87635.
+On Darwin with Python 3.13.2 and SymPy 1.14.0 the submitted
+diagnostics passed 320,045 exact checks. The eight independent
+scripts reproduced 153,628 exact and 300,108 numerical checks.
+The latter cover the growing orders logarithms and loss
+absorption. The [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7687369678)
+passed 747 Wilson and 136 overlap assertions separately.
+All are finite checks. The linked reports include diagnostic
+sources and outputs. The six local workflow suites passed
+92 tests, together with both managers, index, provenance and
+whitespace checks. Two additional scoring suites previously
+had 13 failures and two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_magnetic_generator_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_magnetic_speed_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_smeared_frame_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_full_energy_tail_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_magnetic_peak_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_full_sheet_transport_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_growing_time_orders_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+No criterion, status or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
