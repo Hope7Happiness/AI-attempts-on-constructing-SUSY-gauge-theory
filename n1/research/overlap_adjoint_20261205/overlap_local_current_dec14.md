@@ -432,8 +432,11 @@ $C_1[q+q^2(1+|\log q|)]$ on the good event. Right
 multiplication by chirality and taking the anti-Hermitian
 part do not increase this norm, and $1/(1-m)\le2$.
 Off that event $\|D_m^{-1}\|\le 1/m$, and
-$\|K_m\|_{\rm HS}^2\le C_1 V$ by unitary transport and
-the scalar cutoff. Thus the exceptional cost is at most
+$\|K_m\|_{\rm HS}^2\le C_1 V$ by the scalar cutoff and
+[geometric transport §2](../november_majorana_transfer_20261201/wilson_geometric_transport_dec13.md)
+**fcb2d4b887c2ed7efbdf3dcba47198cfdcbe9497**. Each path
+transport is unitary, so their convex average has norm
+at most one. Thus the exceptional cost is at most
 $C_1(1+q^{-3})e^{-Vq^2/3}$. Consequently
 
 $$
