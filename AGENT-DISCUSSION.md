@@ -11093,3 +11093,155 @@ or the physical composite estimates. No change to
 any criterion, status or score.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Wilson local limits around the thermal circle and complex sources
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the D01 and E07 interfaces. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proof and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**09a22d2ea31b56907b659506461cf7ced2b321fd**.
+
+Li Botao and ChatGPT GPT-6.2 proposed the
+[scaled face comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7682335166)
+and [mixed complex masses](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7683225250).
+We prove both with stronger errors. The distinct
+internal AI reviews test the downstream results
+on the specified inputs. Both reviewers disclose
+their prior roles. OpenAI Codex GPT-6
+/root/overlap_review authored the upstream
+geometric transport argument.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Scaled Wilson face insertions at arbitrary times with the full exterior source](n1/research/november_majorana_transfer_20261201/wilson_scaled_spectators_dec13.md) | `a7fed05d1784fedcc287f92ee3d85f5e4a8c46b1` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_scaled_spectators_dec13_review.md) |
+| [The complete Wilson exterior on sheets and lower-dimensional source sets](n1/research/november_majorana_transfer_20261201/wilson_source_sheets_dec13.md) | `723759d957eb0faaac5f9edb32eb9d3ef3ab7f18` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_source_sheets_dec13_review.md) |
+| [Smoothed fourth powers in the complete Wilson exterior](n1/research/november_majorana_transfer_20261201/wilson_heat_weights_dec13.md) | `8c852722c8fce099363f0943f39807abe2d74d96` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_heat_weights_dec13_review.md) |
+| [Wilson joint local limit on an arc of half the thermal circle](n1/research/november_majorana_transfer_20261201/wilson_short_arc_limit_dec13.md) | `f7b2bb1d41610ce687caaa4438eb962910eb2e4a` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_short_arc_limit_dec13_review.md) |
+| [The joint Wilson local limit around the whole thermal circle](n1/research/november_majorana_transfer_20261201/wilson_cyclic_limit_dec13.md) | `e595255d6d236524ddd645326a11928f2d2de7ea` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_cyclic_limit_dec13_review.md) |
+| [Shortening Wilson words with growing paths on the next spatial slice](n1/research/november_majorana_transfer_20261201/wilson_path_steps_dec13.md) | `8cdd464867dfaef6d22eb25d559da41275728516` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_path_steps_dec13_review.md) |
+| [A uniform power error for the full Wilson mass interval at arbitrary times](n1/research/november_majorana_transfer_20261201/wilson_spacetime_rows_dec13.md) | `11a5a4672a1a071d05cd514922d116f7b1b51c2a` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_spacetime_rows_dec13_review.md) |
+| [A second-order color cancellation for separated Wilson singlets](n1/research/november_majorana_transfer_20261201/wilson_singlet_errors_dec13.md) | `f70367f4e503e4b903f7483ec5e84588519801a0` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_singlet_errors_dec13_review.md) |
+| [Simultaneous complex bulk and local Wilson sources with the full free local response](n1/research/november_majorana_transfer_20261201/wilson_complex_sources_dec13.md) | `6d7bb5c506b6c2067bb4172ba110501e4239eddc` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_complex_sources_dec13_review.md) |
+
+Take $V=N^4$, $\beta=4/g^2$, periodic links and
+spatial spin, antiperiodic gluino time, negative
+Majorana exponent and the original division by
+$\operatorname{Pf}(C)$ for charge matrix $C$.
+Keep all $12V$ tags and the signed thermal divisor.
+
+* On every compact real mass interval in $(-1,\infty)$
+  with $4\le\beta\le B_0\log N$ and $\beta\to\infty$,
+  the error from the ordered thermal Wick rule
+  for a fixed number of bounded local invariant
+  polynomials in canonical gluinos and unscaled
+  links is at most $C\beta^{-1/[2048(q+1)(d+1)]}$.
+  Here $q\ge1$ bounds the sum of the time widths
+  of the individual boxes in slices, and $d$ bounds
+  the number of gluinos. All spacetime placements,
+  coincidences and contacts are included.
+* Allow also scaled elementary faces $\sqrt\beta(U_f-1)$
+  with the free linear-curl rule. In the preceding
+  domain convergence holds for bounded-width groups
+  separated by gaps at least $\delta N$ for fixed
+  $\delta>0$. For the product reading minus the
+  product of group readings, mixed unit differences
+  of fixed total order $j$ still vanish after
+  multiplication by $N^j$.
+
+For the following stronger statements restrict to
+$\beta/\log N$ in a compact positive interval and
+$-cg^2<m\le1/2592$ at fixed $0<c<c'<2G_0+4I_W$.
+
+* The scaled joint local limit now holds at all
+  placements on the whole time circle. With the
+  macroscopic gaps above, group widths $o(N)$ are
+  allowed in the difference estimates.
+* With any fixed number of scaled face spectators,
+  the integrated Hilbert coefficient error of the
+  undivided exterior from its transported Gaussian
+  with the actual vacuum, in signed vacuum units,
+  is at most $C e^{CL^2}(L/\sqrt\beta+V e^{-\kappa/g^4})$.
+  Here the measurable substitution $T$ satisfies
+  $TT^\dagger\le W^2$ for deterministic real
+  diagonal $W$, and $L=\operatorname{Tr}W^2$.
+  On a fixed number of spatial sheets at bounded
+  $\operatorname{Tr} W^4$ the error tends to zero
+  even for $N^{-3/4}$ weights on whole sheets.
+  Heat weights (1) also permits four-dimensional
+  grids of spacing $\lceil\log\beta\rceil$.
+* Write $q=(\log\beta)/\sqrt\beta$ in the mass estimates.
+  For additional site spin bilinears of order $k$
+  with color identity the integrated absolute
+  error for the unscaled invariant insertion
+  is at most $C^{k+1}(1+k)^{k/2+C}q^2$.
+  Take complex site spin sources $B_0+B_1$ with
+  color identity and skew $CB_i$, put
+  $t=\|B_0\|_{\rm op}$ and
+  $L=\sum_{x\ {\rm sites}}\|B_1(x)\|_{\rm op}$.
+  At $Vq^2t+L\le R$ for any fixed $R$, center
+  the bulk by its flat linear log response.
+  Keeping the entire flat local ratio times
+  the actual vacuum gives integrated absolute
+  error at most $C_R(Vq^2t+Lq^2)$ in signed
+  vacuum units. The full odd source also admits
+  the bulk comparison (3). Division needs the
+  stated small budget or a free-response margin.
+
+Darwin, Python 3.14.3. At
+**6d7bb5c506b6c2067bb4172ba110501e4239eddc**
+the nine submitted diagnostics passed 78,946
+exact checks. Python 3.13.2 with SymPy 1.14.0
+reproduced all nine independent review outputs
+with 1,046,092 checks. Node 22.22.0 replayed the
+joint diagnostics [7682357267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7682357267)
+and [7683263856](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7683263856)
+with [7210,6138] and [4096,8784] checks respectively,
+including their separate overlap parts. Finite checks
+do not evaluate the interacting integral or prove
+uniformity. No new Lean build. The six workflow
+test programs with 92 tests, both managers, index,
+provenance and whitespace checks passed locally.
+Two older scoring suites outside the workflow
+previously reported 13 failures and two errors
+on the unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_scaled_spectators_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_source_sheets_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_heat_weights_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_short_arc_limit_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cyclic_limit_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_path_steps_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spacetime_rows_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_singlet_errors_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_complex_sources_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+A static-sector loss $\beta^\epsilon$ alone gives
+no vanishing error. Expanding each intermediate
+color along growing paths would cost exponentially
+in path length. Path steps retains those matrix
+products, and spacetime rows evolves only the
+contracting rows after normal ordering.
+
+The full-interval result does not sum its errors
+over spatial sheets at unit weight. The strict band
+excludes the light odd signals under the hypotheses of
+[coupling window §4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/09a22d2ea31b56907b659506461cf7ced2b321fd/n1/research/november_majorana_transfer_20261201/wilson_coupling_window_dec13.md).
+For the actual Ward clock $t=N/3$, $\beta=4\log N$,
+the next estimate in [Ward secants (4)–(6)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/09a22d2ea31b56907b659506461cf7ced2b321fd/n1/research/november_majorana_transfer_20261201/wilson_ward_secants_dec13.md)
+is a nonzero determinant $\widehat\delta$ with
+$N|P/\widehat\delta|\to0$ for numerator $P$ at
+admissible masses throughout the required sequence.
+The local estimates alone do not imply this or
+the physical source hierarchy. No criterion,
+status or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
