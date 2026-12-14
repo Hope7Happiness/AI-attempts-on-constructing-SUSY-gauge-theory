@@ -180,18 +180,76 @@ $$
           e^{-cV_s\min(r+t,1)}\|X\|_2 .                             \tag{4}
 $$
 
-Indeed split the input by the commuting projection
-$H_{\rm tr}\ge V_s$ of magnetic generator (5).
+The preliminary proof used the cut in magnetic
+generator (5) on the wrong column. That estimate is
+on the kinetic column. For the required **balanced
+potential** column we prove the following replacement
+by an argument suggested by OpenAI Codex GPT-6
+/root/overlap_review during review. Put
+$J=\lceil\sqrt\beta\log\beta\rceil$ and
+$H_{\rm tr}=\sum_{e\ {\rm spatial\ links}}u_{\min(l_e,J)}$.
+For some fixed $\alpha>0$,
+
+$$
+ \|\mathbf1_{\{H_{\rm tr}<\alpha V_s\}}X\|_2
+                       \le Ce^{-cV_s}\|X\|_2 .                        \tag{5}
+$$
+
+To see this, let $S$ be any specified set of at most
+$V_s/64$ links. Use $Q_{S^c}$ equal to the product
+of the normalized one-step convolutions on its
+complement, with identity on $S$. For the sum of
+scaled plaquette deficits of one fixed orientation
+take the event $C$ that this sum is at most $4V_s/5$.
+By [fractional decay (2)–(3)](wilson_fractional_decay_dec13.md)
+**b12525e151e760ae543009a5db7e5d9aacee4606**
+and magnetic generator §2 the relative norm of $X$
+off $C$ is at most $C_0e^{-c_0V_s}$. Its pointwise
+unitary change of frame preserves this cut.
+At least $V_s-2|S|$ faces in this orientation have
+no links in $S$. The one-face bound in fractional
+decay §2 applies to every such face and their
+intersection graph still has degree at most four.
+Keeping only these nonnegative costs in the exponential
+test and using Hölder on five colors gives
+
+$$
+ \sup_U Q_{S^c}(U,C)\le
+       \exp[-(1-2/64-4/5)V_s/5] .
+$$
+
+Cauchy in this kernel and Haar invariance, with
+contractivity on the input complement, give
+$\|Q_{S^c}X\|_2\le C_1 e^{-c_1V_s}\|X\|_2$ uniformly
+in $S$. Choose $0<\alpha<\min(c_1/2,1)$.
+In a spin tuple below the cutoff in (5) take
+$S=\{e:l_e\ge J\}$. By kinetic cut §3,
+$u_J\ge J\log(1+J/\beta)/4\to\infty$.
+Thus $|S|\le d=\lfloor\alpha V_s/u_J\rfloor=o(V_s)$.
+The number of possible sets is at most
+$(d+1)(3eV_s/d)^d=\exp(o(V_s))$ for $d\ge1$,
+by the factorial bound, and one at $d=0$.
+On each such event the energy on the complement
+is at most $\alpha V_s$, so its projected norm
+is at most $e^{\alpha V_s}\|Q_{S^c} X\|_2$.
+Summing proves (5) without conditioning the gauge
+convolution on a randomly selected link set.
+
+Now split the input by the commuting projection
+$H_{\rm tr}\ge\alpha V_s$.
 On its complement the weighted spin moments in
 the norm estimate are exponentially small by (5)
 and Cauchy with twice the powers. On the retained
-input the right damping costs $e^{-tV_s}$.
-For $n\le V_s/8$ the shifts are the same as for $A$,
-since commutation only multiplies existing blocks.
-The output has $H_K\ge V_s/2$ by the individual leaf
-bound in that proof, giving the remaining $e^{-rV_s/2}$
-after summing the short terms. The longer terms cost
-$C_{j,a}\beta^{(1-j)/2}\rho^{V_s/16}$ by §3.
+input the right damping costs $e^{-t\alpha V_s}$.
+For $n\le\alpha V_s/8$ the shifts are the same as for
+$A$, since commutation only multiplies existing blocks.
+Each individual leaf and path changes $H_{\rm tr}$
+by at most $2n+4$, since adjacent increments through
+$J$ are at most $(J+2)/\beta\le1$ eventually.
+The output has $H_K\ge\alpha V_s/2$, giving
+$e^{-r\alpha V_s/2}$ after summing the short terms.
+The longer terms cost
+$C_{j,a}\beta^{(1-j)/2}\rho^{\alpha V_s/16}$ by §3.
 At $j=0$ this argument still works with an additional
 polynomial in $V_s,\beta$ by absolute spatial summation
 and the coefficient norm bound on each walk.

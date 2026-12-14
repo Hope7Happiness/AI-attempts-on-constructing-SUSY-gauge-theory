@@ -55,5 +55,32 @@ check("curvature", simplify(diff(sq, u, 2).subs(u, 1/tau)+2*exp(-2)) == 0)
 # the larger endpoint value on this closed neighborhood.
 for v in (F(3, 4), F(5, 4)):
     check("strict concavity", 2-8*v+4*v*v < 0)
+
+# Deleting a fixed set of links removes at most two plaquettes in
+# one orientation per link, also on a periodic seam.
+for N in range(4, 13):
+    ring = range(N)
+    for seed in range(17):
+        sites = list(product(ring, repeat=3))
+        links = [(p, i) for p in sites for i in range(3)]
+        chosen = {links[(seed+37*i) % len(links)] for i in range(N**3//64)}
+        for a, b in ((0, 1), (0, 2), (1, 2)):
+            excluded = set()
+            for y, i in chosen:
+                if i not in (a, b):
+                    continue
+                excluded.add(y)
+                z = list(y)
+                z[b if i==a else a] -= 1
+                excluded.add(tuple(u % N for u in z))
+            check("fixed orientation", len(excluded) <= 2*len(chosen))
+            check("five colors", 5*(N**3-len(excluded)) > 4*N**3)
+for k in range(1, 15):
+    for spins in product(range(6), repeat=4):
+        removed = {i for i, t in enumerate(spins) if t >= k}
+        total = sum(min(t, k) for t in spins)
+        check("energy split", total == k*len(removed)+sum(
+            t for i, t in enumerate(spins) if i not in removed))
+
 print(dict(counts))
 print("Wilson magnetic peak:", sum(counts.values()), "exact checks passed")
