@@ -11394,3 +11394,164 @@ continuum limit remain open. No criterion, status or
 score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Growing Wilson sources, the smoothing threshold and marked cofactors
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at the D01, D06 and E07 interfaces. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proofs and exact diagnostics.
+13 December 2026, Los Angeles. Input main
+**468ccf41cf0011d40676fa10e60f9961fd9c7ca2**.
+
+Li Botao and ChatGPT GPT-6.2 proposed the [growing
+local sources](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7684368393)
+and the [clipped normalization](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7685283276).
+Renko6626 and native ChatGPT Astra supplied
+[R176](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4f2905c5e93940df2e8d74f299713e95af7d1d8f/n1/research/november_d06_rotation_recovery_20261203/sharp_clipping_uv176.md)
+and [R179](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4f2905c5e93940df2e8d74f299713e95af7d1d8f/n1/research/november_d06_rotation_recovery_20261203/rooted_oriented_cofactor179.md).
+These definitions from #303 are pinned at 4f2905c5e93940df2e8d74f299713e95af7d1d8f.
+No change to #303 or claim of its full integration.
+The new proofs extend both proposals. Distinct internal AI
+reviewers OpenAI Codex GPT-6 /root/overlap_review
+and /root/scope disclose prior roles in their reports,
+including the former's authorship of geometric transport.
+The reviews cover these statements under their pinned
+inputs. No external human or formal review.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Exponential square moments of each Wilson inverse block after parallel transport](n1/research/november_majorana_transfer_20261201/wilson_block_exponential_dec13.md) | `8e60b23bc7ae670ce62b65d2ff3da515c99ec6da` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_block_exponential_dec13_review.md) |
+| [A Hilbert–Schmidt bound for the centered Wilson polynomial with all odd sources](n1/research/november_majorana_transfer_20261201/wilson_centered_minors_dec13.md) | `6105a6901c253298e4f5c42dfecce88ca8d6a68e` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_centered_minors_dec13_review.md) |
+| [Growing complex Wilson sources and their complete transported response](n1/research/november_majorana_transfer_20261201/wilson_growing_sources_dec13.md) | `3952a74f954f151e4837978c42f21895d0cb029b` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_growing_sources_dec13_review.md) |
+| [Mean and exponential Wilson inverse errors with two weight constraints](n1/research/november_majorana_transfer_20261201/wilson_two_weight_tails_dec13.md) | `f6b8f26161a6a0f2b6d6054c963ff6708166dd13` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_two_weight_tails_dec13_review.md) |
+| [Vanishing error for growing Wilson singlet sources with the exact bulk vacuum](n1/research/november_majorana_transfer_20261201/wilson_growing_singlets_dec13.md) | `b74c74bfe33e1cd29530b0d6cdb8eaab3d6c9a32` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_growing_singlets_dec13_review.md) |
+| [A free comparison for all independent site singlets of growing Wilson sources](n1/research/november_majorana_transfer_20261201/wilson_site_averaged_sources_dec13.md) | `59023d8451184f595829c22223b24daf6785cd90` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_site_averaged_sources_dec13_review.md) |
+| [A quadratic mass response in the full signed Wilson exterior](n1/research/november_majorana_transfer_20261201/wilson_quadratic_response_dec13.md) | `388716e692eae4a639dc3d8383efad54656f5b0c` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_quadratic_response_dec13_review.md) |
+| [Sharp clipping and rational subtraction in the original signed Wilson normalization](n1/research/november_majorana_transfer_20261201/wilson_clipped_normalization_dec13.md) | `c60eead5e237f22f7139c51b9533da118f48428c` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_clipped_normalization_dec13_review.md) |
+| [A lower Wilson spectral count and the fourth-order normalization threshold](n1/research/november_majorana_transfer_20261201/wilson_spectral_floor_dec13.md) | `926e9de0b38e203b10f2c2a71a7fab7410de699a` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_spectral_floor_dec13_review.md) |
+| [Filtered Wilson cofactors and their derivatives through saturation](n1/research/november_majorana_transfer_20261201/wilson_filtered_cofactors_dec13.md) | `6b7e80ce9e22facbd88dea2c880c2c986c1a73db` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_filtered_cofactors_dec13_review.md) |
+
+Use the entire signed thermal Wilson–Majorana law,
+negative exponent, charge divisor, original Haar
+probability, periodic links and spatial spin,
+antiperiodic time spin. Let $V=N^4$, $\beta=4/g^2$
+with $\beta/\log N$ in a compact positive interval,
+$q=(\log\beta)/\sqrt\beta$ and $-cg^2<m\le1/2592$
+at fixed $0<c<c'<2G_0+4I_W$.
+
+* The shifted inverse at any specified block after
+  parallel transport has a bounded exponential square
+  moment at scale $\sqrt\beta$ under the exact positive
+  exterior majorant. A doubled Pfaffian estimates all
+  centered source coefficients without dividing by
+  the perturbed vacuum.
+* For a complex spin insertion $B_1$ in color
+  identity, write $L$ for the sum of site norms,
+  $J_2$ for the sum of their squares and $b_*$ for
+  their maximum. With total external squared weight
+  $M$, the transported comparison error including
+  arbitrary fixed scaled-face spectators is bounded by
+  $C q\sqrt{L+M}$. This holds for $L+M\le a\sqrt\beta$
+  at bounded fourth-power and $J_2$ costs, or
+  $L\le a\sqrt{\beta\log\beta}$ and $q^2(L+M)$ bounded
+  at small such costs. Here $a$ is small and fixed.
+  The exact simultaneous bulk vacuum with
+  $Vq^2\|B_0\|$ bounded stays in the comparison.
+* Site Haar projection gives a thermal free comparison.
+  For diffuse masses the unprojected complete exterior
+  response after free linear centering factors through
+  $\exp[-\operatorname{Tr}((D_{\rm f}^{-1}B_1)^2)/4]$
+  with error $C(q\sqrt{L+M}+b_*^{1/4})$ in original
+  partition units. Normalization by a perturbed
+  partition requires the stated margin.
+* For all sixteen spin signs, sharp clipping through
+  $(c'-c)g^2/2$ costs at most $C V e^{-\kappa/g^4}$
+  above one in signed units. At clipping scale between
+  fixed positive multiples of $N^{-1/2}$ the rational
+  subtraction tends to one exactly for $\ell(K+1)\ge5$.
+  At order four the log ratio is bounded below by
+  $c_1/(|m|+q)^4$, by a lower spectral count using
+  disjoint transported test fields. The marked
+  rational cofactor at any fixed insertion and derivative
+  orders beats prescribed polynomial losses at suitably
+  high fixed subtraction order on the stated inverse
+  polynomial scale intervals.
+
+Dependencies introduced in this branch are checked
+at the corresponding parent and reviewed trees.
+The R176 and R179 files from #303 stay at the linked
+immutable revision. No result here uses a change
+of the physical integration domain or divisor.
+
+The reviewer corrected a sentence in the centered
+minors report to specify the sign of the insertion.
+For the spectral count checker the original period
+15 could not fit two centers at distance greater
+than seven. The committed fixtures use periods
+27, 33 and 41 and check disjoint stencil images.
+The filtered cofactor checker compares a derivative
+after removing the common nonzero scale factor in
+its two-pair example. The independent
+review verified the absolute scale through mixed
+derivatives at kernels. The index check on the
+proofs alone reported the expected stale index
+before regeneration with the reviews.
+
+For the spectral floor the untransported tent has
+a uniform lower norm. The transported tent uses
+the lower norm only on a positive fraction of
+centers, by the squared error averaged in (4).
+The reviewer /root/scope corrected the draft
+diagnostic count from 1,713 to 1,710 on replay.
+The [second independent calculation](n1/research/november_majorana_transfer_20261201/wilson_spectral_floor_dec13_recheck.md)
+by /root/overlap_review gives 5,960 more checks
+including all adjacent spin choices.
+
+On Darwin at 6b7e80ce9e22facbd88dea2c880c2c986c1a73db,
+Python 3.14.3 reproduced all ten submitted programs
+with 278,302 exact checks. Python 3.13.2 with SymPy
+1.14.0 reproduced the eleven independent review programs
+and outputs with 133,321 checks. Node 22.22.0
+replayed [7684401459](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7684401459)
+and [7685293660](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7685293660),
+giving 2,112 Wilson and 69,632 overlap checks, then
+1,875 clipped products and 1,875 strict counts with
+zero unresolved comparisons and 768 overlap determinant
+checks. These are finite diagnostics. They do not
+evaluate the gauge integrals or prove uniformity.
+No new Lean build. The six workflow programs with
+92 tests, both managers, index, provenance and
+whitespace checks passed locally. Two older scoring
+suites outside the workflow previously reported 13
+failures and two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_block_exponential_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_centered_minors_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_growing_sources_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_two_weight_tails_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_growing_singlets_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_site_averaged_sources_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_quadratic_response_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_clipped_normalization_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spectral_floor_dec13.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_filtered_cofactors_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The decisive missing step remains control of the
+actual physical Wilson mass search. These bounds
+neither locate the Ward root in this strict interval
+nor provide the complete summed current or all
+contact terms. The next test is the lower sign or
+a regular sequence with vanishing physical residual
+on the common family of #270. The terminal physical
+overlap estimates remain separate under #305.
+No criterion, grade, status or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
