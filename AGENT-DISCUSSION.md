@@ -12240,3 +12240,99 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Wilson time continuity and thermal pairing decay
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana
+C14 and C18 at B08, D01, D03 and E07. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, proofs and exact checks. Input main
+**7a038c7d8093a3654e7c7b6b8106b8771df52725**.
+[Fixed order time proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7695098052)
+by Li Botao and ChatGPT GPT-6.2. Use the earlier two-sided
+time interpolation by ChatGPT GPT-6 Astra Pro /root/wilson_supplier2,
+the fixed-order sheet limit and the all-order sheet series.
+
+Distinct internal AI review by OpenAI Codex GPT-6 /root/scope,
+conditional on the cited input theorems. Earlier roles are
+in the reports. Review of the first proof prompted explicit
+qualification of its endpoint by the thermal marginal
+and the general jump argument. The reviewer retained the
+nonthermal counterexample and accepted the recheck.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Time translations of the complete Wilson current series](n1/research/november_majorana_transfer_20261201/wilson_time_continuity_dec14.md) | `fe7421113103428de0e46707745c3ba322222e63` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_time_continuity_dec14_review.md) |
+| [Pairing decay for the whole signed Wilson current series](n1/research/november_majorana_transfer_20261201/wilson_parity_series_dec14.md) | `7abda9aa2945df2096becb71eeb51ec134489db8` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_parity_series_dec14_review.md) |
+
+Keep the complete signed Wilson–Majorana law, negative
+exponent, periodic gauge and spatial spin, antiperiodic
+time spin, $N=32\cdot3^j\ge36$, $\beta=4/g^2\ge4$ with
+$\beta/\log N$ in a fixed positive compact interval, real
+mass in a compact subinterval of $(-1,\infty)$ and all
+current and probe placements divided by $g$.
+
+The proposed fixed-order limit superior already vanishes
+by sheet rosters (1). At **every cutoff**, for the
+zero-extended coefficient with unit spatial square norms,
+the squared translation norm $D_{k,j}(h)^2$ of time
+continuity §1 satisfies, for $0<\theta\le1/4$, $0<|h|\le1$,
+
+$$
+ D_{k,j}(h)^2\le k! C^k
+     (\theta^{-(k-2)}+\theta^{-3})|h|^{1-2\theta}.
+$$
+
+The factorial series converges to zero locally uniformly
+in every fractional time norm (5) of order below one half.
+At the endpoint the constant single-time marginal already
+forces divergence for a nonzero Wilson array at fixed cutoff.
+
+For the thermal odd probability $p_-\le e^{-aN}$,
+$0<a\le1$, the normalized absolute time sums $B_{2h}$
+on unit space-time profiles of parity series §4 obey
+
+$$
+ \sum_{\substack{h\ge1\\{\rm pair\ counts}}}
+   \frac{|z|^{2h}B_{2h}}{(2h)!}
+ \le e^{-aL}\left(\exp\!\left[
+ C_\delta\beta^{1+\delta}|z|^2
+ \min\{1,2/[N(1-e^{-a})]\}/2\right]-1\right).
+$$
+
+Here $L$ is a separation of two odd groups, zero for
+arbitrary lists. The bound keeps ties and filled circles.
+Section 5 applies both known mass-window rates. This
+does not pay the physical inverse-spacing factors,
+the Ward sign or the interacting trajectory. No score change.
+
+At **7abda9aa2945df2096becb71eeb51ec134489db8**
+the proof and checker pairs matched. Darwin, Python
+3.13.2. Submitted and independent replays passed
+165,277 and 7,373,783 exact checks respectively.
+The separate [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7695109978)
+passed 335,262 Wilson and 7,128 overlap assertions.
+Both managers, generated index and 92 local workflow
+tests passed. Two additional historical suites passed
+14 tests. Absolute anchor and running domain together
+had 13 failures and two errors on unchanged accounting.
+These checks are finite. No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_time_continuity_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_parity_series_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
