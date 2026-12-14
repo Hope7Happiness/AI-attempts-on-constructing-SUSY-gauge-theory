@@ -9,7 +9,7 @@ Input main **96d601d6f07390f0d1c848af32c4023ecf9e216e**.
 ## 1. A bound at the original low argument
 
 Use [high row trace (1)–(2)](overlap_high_row_trace_dec13.md)
-**f3908e5c8912b28f3e2cba70c52d6b438a9e5ba10**, the full thermal adjoint
+**01acb663e0ebae9e9586416a7209c520889d170a**, the full thermal adjoint
 half overlap $D$, periodic gauge and spatial spin,
 antiperiodic time spin, original positive exponent,
 unchanged doubled auxiliary division and smooth
