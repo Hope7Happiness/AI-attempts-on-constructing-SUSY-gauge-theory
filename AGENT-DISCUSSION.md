@@ -11245,3 +11245,152 @@ the physical source hierarchy. No criterion,
 status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 13 December 2026 — Independent overlap sources and the conditioned terminal mass test
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof and
+exact diagnostics. 13 December 2026, Los Angeles.
+Input main **09354408b49420a6b1d13068710a6fbe1dc2d909**.
+
+Li Botao and ChatGPT GPT-6.2 proposed the [local complex
+profile and terminal source estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7683242823)
+and the [full independent fine source estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7684385392).
+The proofs here extend both proposals. Distinct internal
+AI reviewers OpenAI Codex GPT-6 /root/overlap_review and
+/root/scope disclose their prior roles in their reports.
+The former authored upstream geometric transport and
+contributed to the previous local spectral law.
+These are internal AI reviews under the stated inputs.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Complex overlap masses and all terminal exterior degrees at every width](n1/research/overlap_adjoint_20261205/overlap_complex_profiles_dec13.md) | `9f30917a553489bac32e398470c63074301e2176` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_complex_profiles_dec13_review.md) |
+| [The ordinary overlap exterior with its exact blocking contact](n1/research/overlap_adjoint_20261205/overlap_contact_norm_dec13.md) | `91cc13bd33968907a2f582775495bc8efb1e1226` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_contact_norm_dec13_review.md) |
+| [The scalar mass coefficients seen by each ordinary overlap degree](n1/research/overlap_adjoint_20261205/overlap_ordinary_degrees_dec13.md) | `73f1663d80706c426cdded1631036dd4a1d85314` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_ordinary_degrees_dec13_review.md) |
+| [A calibrated low-count test for every ordinary overlap degree](n1/research/overlap_adjoint_20261205/overlap_calibrated_low_counts_dec13.md) | `f8dd948a26d5b5f3d54ac32842f25d98366efd69` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_calibrated_low_counts_dec13_review.md) |
+| [The overlap spectral window at the scale of the mean squared hopping error](n1/research/overlap_adjoint_20261205/overlap_spectral_windows_dec13.md) | `dab382a842775a7eafcc665dd45bedab30ed8600` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_spectral_windows_dec13_review.md) |
+| [Conditioning the overlap sources on a prescribed number of low marks](n1/research/overlap_adjoint_20261205/overlap_conditional_low_marks_dec13.md) | `156959bd14243c2708d8db941b5ba65044bb77d8` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_conditional_low_marks_dec13_review.md) |
+| [Independent fine overlap sources under simultaneous complex mass changes](n1/research/overlap_adjoint_20261205/overlap_independent_fine_tags_dec13.md) | `2e3bb82d6dbe8437a527cc8dc4cd5ffc8147bd71` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_independent_fine_tags_dec13_review.md) |
+
+Keep the smooth gauge collar, thermal adjoint half
+overlap, periodic gauge and spatial spin, antiperiodic
+time spin, positive Majorana exponent and the original
+auxiliary division by $\operatorname{Pf}(-C)$ for charge $C$.
+Use $N=32\cdot3^i$, $V=N^4$ and $\beta/\log N$ in a
+fixed compact positive interval for sufficiently large $N$.
+The common mass $m_0$ has mean homogeneous mass degree one,
+$V m_0^2\le C$ and $1\le Z_{m_0}/Z_0\le2$ in terms of
+the original partition integrals.
+
+* At every ternary width $b\le N/32$, forcing charge pairs
+  gives the exact exterior norm of each mass coefficient.
+  With $n=N/b$, $\eta=\beta^{-1/220}$, the mean number
+  of occupied pairs per terminal site at calibration
+  is at most $C\min(n^{-4},\eta)$ by the last proof.
+  On the full $24V$ independent fine tags of squared
+  weight $m_0/2$, complex terminal mass radii $m_0 R_Y$
+  at sites $Y$ give an integrated exterior change in
+  massless vacuum units at most $C e$ for bounded
+  $e=\min(n^{-4},\eta)[\prod_{Y\ {\rm sites}}(1+2R_Y)^6-1]$.
+  The proof uses the exact shifted argument of the doubled
+  field, including both mixed and pure contacts.
+* For the ordinary blocked field the noise is restored
+  at the original tag radii. For $R$ tested charge pairs
+  and $0\le a\le R$, the squared degree-$2a$ norm in
+  contact units is the convolution of the scalar mass
+  coefficients at $x_b=2/(b+1)$ with the hypergeometric
+  weights $\binom a j/\binom R j$ at summed quartet
+  order $j$. Dropping modes above singular threshold
+  $h$ in the doubled part costs at most $(1+x_b/h)^a$
+  in either direction on the norm.
+* Write $u_0=\sqrt{\log\beta/\beta}$. The rank error
+  against free momentum counting through $t\ge u_0$
+  at small $t$ is at most $CVt^3u_0$ on the common
+  event. It has the same order for either sign of
+  chirality times the half overlap on $(t,t+\Delta]$
+  with $u_0\le\Delta\le t$. The trace norm comparison
+  costs an additional $1+\log(\Delta/u_0)$. The
+  transported kernel result is a site average.
+* Mark each quartet of squared singular value $v$
+  independently given the links at $m_0$, with
+  probability $m_0^2(1-v)/(v+m_0^2(1-v))$. Write $l$
+  for the count through $h$ and $Y_j$ for the fraction
+  of the degree-$2j$ low mass coefficient retained
+  by the tested terminal projection. At period 32
+  the full massless terminal algebra with bounded
+  gauge spectators is bounded exactly when
+  $\mathbb E[Y_j\mathbf1_{\{l=j\}}]\le C_j(m_0/x_b)^{2j}$
+  for $1\le j\le3\cdot32^4$. This includes the
+  threshold $\beta^{-1/2}$ and any sufficiently small
+  fixed positive $h$, retaining exact zeros.
+
+For the zero-mode clarification raised in the sixth
+review, (2) assigns $d^{-2}-1$ to each exact zero at
+clipping scale $d$. All zeros belong to the deleted
+set of at most $j$ marks. Thus their total cost per
+volume is included in $j/(Vd^2)$ and is separately
+bounded by $K(d)/(Vd^2)\le C d^2$ by the quartet count.
+The tested projection has rank $12k$. It is the
+positive contraction $4j A_{j,h}$ of trace at most
+$4j$ which tests the leading $4j$ eigenvalues in (6).
+
+The first manuscript was clarified at
+9f30917a553489bac32e398470c63074301e2176 after
+the creation commit dae532e0d6a7b6aa0b3e44a3f028aa7fb6b47b89
+to make the large-period hypothesis explicit.
+The reviewer corrected a transcribed count for the
+calibrated low counts checker to 15,420 and verified
+the input trees separately from the reviewed trees.
+The contact norm checker returned 8,976. Both were
+reproduced from the submitted blobs. These corrections
+leave the two submitted proofs and checkers unchanged.
+
+On Darwin at 2e3bb82d6dbe8437a527cc8dc4cd5ffc8147bd71,
+Python 3.14.3 reproduced the seven submitted programs
+with 431,607 exact checks. Python 3.13.2 with SymPy
+1.14.0 reproduced all seven independent programs
+and outputs with 1,989,729 checks. Node 22.22.0
+replayed [7683263856](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7683263856)
+and [7684401459](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7684401459),
+giving 4,096 Wilson and 8,784 overlap checks, then
+2,112 Wilson and 69,632 overlap checks. These are
+separate finite diagnostics. They do not evaluate
+the gauge integrals or prove cutoff uniformity.
+No new Lean build. The six workflow test programs
+with 92 tests, both managers, index, provenance and
+whitespace checks passed locally. Two older scoring
+suites outside the workflow previously reported 13
+failures and two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_complex_profiles_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_contact_norm_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_ordinary_degrees_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_calibrated_low_counts_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_spectral_windows_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_conditional_low_marks_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_independent_fine_tags_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+```
+
+The missing estimate is on the original calibrated
+law. For any sufficiently small **fixed** $h>0$ the
+positive low odds force the necessary condition
+$\mathbb E(Y_j\mid l=j)\le C_{h,j}N^{-2j}$ at period
+32. Conditioning now costs no additive error, but the
+proved bound on $k$ tested sites is only
+$C_\epsilon k\beta^{-1/220}/j$ for fixed $0<\epsilon<4$,
+$1\le j\le\min(3k,N^{4-\epsilon}/4)$. No lower bound on
+$m_0$ is assumed. The diffuse independent fine weights
+do not supply physical terminal weights. The physical
+top, susceptibility, composite estimates and interacting
+continuum limit remain open. No criterion, status or
+score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
