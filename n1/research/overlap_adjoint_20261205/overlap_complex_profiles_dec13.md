@@ -17,7 +17,8 @@ their individual Taylor coefficients.
 
 Use the original adjoint half overlap $D$ on $N=32\cdot3^i$,
 $V=N^4$, with $\beta/\log N$ in a fixed compact positive
-interval, periodic links and spatial spin, antiperiodic
+interval, $N$ sufficiently large, periodic links
+and spatial spin, antiperiodic
 time spin and the smooth gauge weight $d\mu_\beta$.
 With charge $C$, retain $\psi=\lambda+\chi$ and the
 [doubled integral (1)](local_mass_spurion_full_sources.md)
