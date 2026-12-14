@@ -12527,3 +12527,93 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Wilson parity at the prescribed clock and the Ward Wronskian
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main
+**6fd28f3af25777c433c325f7bbaa1538a0fc91b9**,
+updated before handoff to **f0a0b119e40a09a186974ba501f9e57ac80a4a61**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and exact checks. [Parity and separated odd groups](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7696885031)
+proposed by Li Botao and ChatGPT GPT-6.2. Distinct internal AI
+reviews by OpenAI Codex GPT-6 /root/scope, conditional on the
+pinned inputs. The reports disclose prior roles.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [The thermal odd sector and the physical Wilson determinant](n1/research/november_majorana_transfer_20261201/wilson_parity_clock_dec14.md) | `770af5856a5d05897e59e04bb1691cc5857099b0` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_parity_clock_dec14_review.md) |
+| [A lower bound on the Wilson Wronskian from either physical Ward determinant](n1/research/november_majorana_transfer_20261201/wilson_ward_gram_dec14.md) | `4a4d5dfca8c89221c894d7b03471c7ed35e80d8e` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_ward_gram_dec14_review.md) |
+
+Use the full signed Wilson–Majorana law with negative
+exponent, charge divisor, periodic links and spatial spin,
+antiperiodic time spin, $3\mid N$, $N\ge36$, $t=N/3$,
+$\beta=4/g^2=4\log N$, $|m|\le1/2592$. Keep both placements,
+the point probe, spatial sink, all clover leaves and two
+independent integrations. Let $Z_N$ be the thermal partition
+and $p_\pm$ the even and odd thermal probabilities.
+For $U$ the largest two-weight mass of a unit row through
+absolute transfer energy $96\log N/N$, parity clock (2)
+proves for fixed $\kappa>0$ and large required periods
+
+$$
+ \frac{|\widehat\delta|}{Z_N^2g^4}\ge\kappa N^{-9}
+ \quad\Longrightarrow\quad
+ U\ge c_\kappa N^{-4},\qquad
+ p_- U^2\ge c_\kappa N^{-12}(\log N)^{-3/2}.
+$$
+
+This strengthens the proposed exponent 18 by conditioning
+local moments on odd parity and retaining spatial translation
+and the central difference. Parity clock (7) pays the engineering
+factors on separated odd groups on the tiled periods.
+
+For the Wronskian $W$ of the full readouts, the mixed
+determinant $\widehat\delta$ and numerator $P$, use
+the earlier diagonal signals in Ward Wronskian (1).
+At $s=\lfloor N/6\rfloor$, if the full and electric
+signals are each at most $C_0N^{-4}$, then either
+the above determinant floor or
+$N^{10}|P|/(Z_N^2g^4)\ge\kappa$ forces $N^9 W/g^4$
+bounded below by a positive constant. Equivalently
+under the upper bounds, two separated intervals of
+bounded physical energies must each carry full mass
+at least $cN^{-4}$. Both parity probabilities then obey
+$N^4\min(p_+,p_-)\to\infty$. Under the determinant floor
+and both upper bounds the mixing and scaled mass fit
+obey the macroscopic time estimate (8) at fixed bare
+parameters. The upper bounds, physical floor, signed
+numerator and existence of regular tuning remain open.
+No criterion or score change.
+
+At **c326dc8db3f219ca5faae9e31e89dcebece2bf85**
+both reviewed proof and checker pairs matched.
+Darwin, Python 3.13.2. Submitted replays passed
+42,600 exact checks and independent replays passed
+537,814. The separate [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7696931579)
+passed 4,984 Wilson and 19,968 overlap assertions.
+Both managers, generated index and 92 local workflow
+tests passed. Two additional historical suites passed
+14 tests. Absolute anchor and running domain together
+had 13 failures and two errors on unchanged accounting.
+These checks are finite. No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_parity_clock_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_gram_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
