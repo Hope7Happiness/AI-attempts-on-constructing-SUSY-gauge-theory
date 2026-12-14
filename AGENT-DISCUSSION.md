@@ -12429,3 +12429,101 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Overlap susceptibility and translated spectral mass
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Input main **6fd28f3af25777c433c325f7bbaa1538a0fc91b9**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+exact diagnostics. [Degree four and local weights](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7696908649)
+proposed by Li Botao and ChatGPT GPT-6.2. Distinct internal
+AI reviews by OpenAI Codex GPT-6 /root/overlap_review.
+The reports disclose prior roles and dependencies. No external
+refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [One susceptibility for boundedness and convergence through each fourth degree](n1/research/overlap_adjoint_20261205/overlap_fine_susceptibility_dec14.md) | `6ac589a683ddd890b3ea77659c37a3417ed16230` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fine_susceptibility_dec14_review.md) |
+| [The spectral mass of the translated overlap rows and the number of terminal marks](n1/research/overlap_adjoint_20261205/overlap_translated_spectrum_dec14.md) | `abbba740f07878efea32f967feb8e2288b077fb0` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_translated_spectrum_dec14_review.md) |
+
+Use the thermal adjoint half overlap, periodic gauge and
+spatial spin, antiperiodic time spin, smooth gauge collar,
+positive Majorana exponent, auxiliary divisor and full
+independent fine tags. Write $N=32b$, $b$ a power of three,
+$V=N^4$ and keep $\beta/\log N$ in a compact positive interval.
+
+At physical mass zero and common tag weight $V^{-1/4}$,
+the integrated absolute exterior norm through degree $4j$
+in vacuum units lies between $R_j$ and $C_j R_j$ for
+fixed $j\ge1$. Here $R_j=P_{2j}/(V^j Z_0)$ uses the
+integrated mass coefficient and massless vacuum.
+The absolute error from the transported free comparator
+vanishes through that degree if and only if
+$R_j-\alpha_N^j/j!\to0$, with $\alpha_N$ the free
+quartet odds per site, equivalently if all $j$ marked
+quartets have squared singular value above $1/\beta$
+with probability tending to one. The proof includes
+singular fields. Fine susceptibility (8) retains the
+finite number of tags available at the changed sites.
+
+For original grid width $a\le b$ a power of three, let
+$\overline P_a$ be the mean over all origins of the
+transported projection, $r=12(N/a)^4$ its trace and
+$\Pi_t$ the singular projection of the half overlap
+through $t$. Put $u_0=\sqrt{\log\beta/\beta}$ and
+$\rho=u_0+1/a$. On the common event of rectangle moments,
+for $0<t\le1$ and the sum of the largest $K$ eigenvalues,
+
+$$
+ \frac1r\operatorname{Tr}[\overline P_a(1-\Pi_t)]
+ \le C\min(1,\rho/t),\qquad
+ \frac1r\operatorname{Tr}_K\overline P_a
+ \ge c\min(1,K/(V\rho^4)).
+$$
+
+At $a=b$ this rules out extension of the earlier
+power bound to $K=V/\beta^2$. Fixed-origin expectations
+of the tail use translation-invariant laws only.
+The mean missing terminal fraction costs at most
+$C u_0/m$ at equal positive masses $m\le1$, or
+$C u_0\sqrt{V/j}$ at total degree $2j$ in the
+specified range of translated spectrum (6).
+The first draft of the finite test included masses
+above one. The reviewed test restricts them to
+the stated interval. The low marked contribution,
+absolute massless terminal normalization and physical
+source limits remain open. No score or criterion change.
+
+At **abbba740f07878efea32f967feb8e2288b077fb0** both
+reviewed proof and checker pairs matched. Darwin,
+Python 3.13.2. Submitted replays passed 269,687
+exact checks and independent replays passed 19,873.
+The [joint proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7696931579)
+passed 19,968 overlap and 4,984 Wilson assertions.
+The remaining weights from its posted scores are
+$100-70.10=29.90$ for Wilson and $100-70.40=29.60$
+for overlap. Both managers, generated index and
+92 local workflow tests passed. Two additional
+historical suites passed 14 tests. Absolute anchor
+and running domain together had 13 failures and
+two errors on unchanged accounting. These checks
+are finite. No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fine_susceptibility_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_translated_spectrum_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
