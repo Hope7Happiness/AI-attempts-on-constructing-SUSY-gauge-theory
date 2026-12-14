@@ -12030,3 +12030,92 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Positive overlap samples and terminal occupation variance
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Input main **dce5cbed193068201e59df987be8b00d3a56507c**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proof
+and exact checks. Fixed relative interval proposed by
+[Li Botao and ChatGPT GPT-6.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7693605366).
+Distinct internal AI review by OpenAI Codex GPT-6
+/root/overlap_review. Prior roles are in the reports.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Positive mass recovery on the full calibrated overlap disk](n1/research/overlap_adjoint_20261205/overlap_calibrated_samples_dec14.md) | `4fbdfe8eb0fd211bc043f1b3a93d528edd063d0f` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_calibrated_samples_dec14_review.md) |
+| [The full overlap contact norm and fluctuations of occupied terminal lines](n1/research/overlap_adjoint_20261205/overlap_contact_variance_dec14.md) | `0820163981ed47b9d822bbc157556993d12e0173` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_contact_variance_dec14_review.md) |
+
+Use the thermal adjoint half overlap, periodic gauge and
+spatial spin, antiperiodic spin time, the original smooth
+collar and positive Majorana exponent. For the untwisted
+measure the parity in samples §2 uses the additional
+[zero-flux index theorem](n1/research/overlap_adjoint_20261205/nonabelian_center_index.md)
+**2d17682fdcb527df320e3797973cdd1b4a13802c**
+as checked in the review.
+
+On the period-32 terminal grid, $m_0$ is the calibrated
+homogeneous mass. For an original $2h$-row word and
+$n\ge2$ masses in $[m_0/16,m_0/8]$, samples (1) gives
+integrated absolute error at most $B_h(3/32)^n$ directly
+and $B_h(5/512)^n$ using the reflected readings through
+positive subwords and contacts. The prices $B_h$ are in
+§1. The weight bounds grow exponentially on the fixed
+interval. On $[m_0/(2n),m_0/2]$ the reflected rule gives
+$B_h(5/32)^n$ and weight sum at most $5\cosh(2)/4$.
+
+At any tested width $b$, set $x=2/(b+1)$ and take
+fine weight $\sqrt s$ with $0<s\le x/8$ at physical
+mass zero. Keep the whole contact. In the positive
+mass comparator $p^*$ of variance §1 let $\sigma^2$
+be the conditional variance of occupied terminal
+lines. For $S$ the supremum of the joint norm ratio
+and $J$ the indicated common test,
+
+$$
+ \exp(-2\log(2)\,\sigma^2)\le J/p^*\le S/p^*
+                            \le\exp(-\sigma^2/4).
+$$
+
+This holds through massless zeros and has no factor
+growing with rank. Variance (5) compares the two orders
+of optimization and gauge integration in these units.
+The interacting positive integral in massless vacuum
+units, the positive sample values and the physical
+hierarchy remain open. No score or criterion change.
+
+At **0820163981ed47b9d822bbc157556993d12e0173** both
+pairs matched their reviewed objects. On Darwin with
+Python 3.13.2 and SymPy 1.14.0, the submitted replays
+passed 32,502 assertions and the two independent scripts
+passed 3,757. The [joint proposal checker](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7693614786)
+separately passed 10,280 Wilson and 1,120 overlap checks.
+All counts are finite. The local workflow passed both
+managers, index validation and 92 tests. Of four additional
+historical suites, refined and tuning refinement passed
+14 tests together. Absolute anchor had seven failures
+and one error, running domain six failures and one error.
+All accounting files are unchanged from input main.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_calibrated_samples_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_contact_variance_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Additional scoring replays used the same interpreter flags
+on the four test files under the milestones directory.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
