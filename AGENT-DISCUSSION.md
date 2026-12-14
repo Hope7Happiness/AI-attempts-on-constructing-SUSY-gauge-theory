@@ -11927,3 +11927,106 @@ git diff --check origin/main
 No criterion, status or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Fine tag tails and the joint overlap normalization
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and exact diagnostics. Input main **931973c526b68b15ff9ca0e1f7536ecf4df09fd9**,
+updated to **9d74ccd8ed857ceb10cf2a97927e9bdda8ffa3e4** before
+the complex contact calculation. Li Botao and ChatGPT GPT-6.2
+proposed the [full increment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7690752824),
+[fixed degrees](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7692057633)
+and [contact comparator](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7688415201).
+
+Distinct internal AI reviews by OpenAI Codex GPT-6
+/root/overlap_review and /root/scope. Prior roles are
+disclosed in the reports, including an earlier geometric
+transport contribution by the first reviewer. The conditional
+degree-tail review retains the earlier calibrated, translated
+and exterior estimates as inputs. The mixed review derives
+the marked probability in degree tail (4) from those inputs.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [A two-sided scalar test for the complete overlap fine-source increment](n1/research/overlap_adjoint_20261205/overlap_fine_increment_dec14.md) | `ef016e430b278165b5e8728e5337ad09b5d41ee4` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fine_increment_dec14_review.md) |
+| [Restoring the pure overlap fine contact on each terminal coefficient](n1/research/overlap_adjoint_20261205/overlap_fine_contact_by_degree_dec14.md) | `5b001933c2d8b148a7710ea98241adc4e6c30eca` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_fine_contact_by_degree_dec14_review.md) |
+| [Absolute tails in the number of independent fine overlap tags](n1/research/overlap_adjoint_20261205/overlap_fine_degree_tail_dec14.md) | `8fdfd58be0fbfba17887df02a8249949cffa7c36` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_fine_degree_tail_dec14_review.md) |
+| [Exact complex mass for the joint overlap exterior at every fine and terminal weight](n1/research/overlap_adjoint_20261205/overlap_joint_complex_contact_dec14.md) | `128ecc580e88922087ada48908bda3bcd23b68c1` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_joint_complex_contact_dec14_review.md) |
+| [Which mixed mass counts can change the joint overlap normalization?](n1/research/overlap_adjoint_20261205/overlap_mixed_normalization_dec14.md) | `32a76aa5222c8cfb0a3c21224f57b6435c8b24a3` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_mixed_normalization_dec14_review.md) |
+
+Keep the thermal adjoint half overlap, periodic gauge
+and spatial spin, antiperiodic spin time, positive Majorana
+exponent, auxiliary division and smooth collar. At physical
+mass zero let $F(s,W_t)$ have independent fine gluino and
+auxiliary lists of weight $\sqrt s$ and arbitrary finite
+terminal charge-pair weights $W_t$. With the entire joint
+contact $G$, complex contact (1) gives the exact Hilbert
+coefficient ratio $\|F\|_1/\|G\|_1=|p(M)|$ at each field,
+including the singular sectors. The complex mass is on
+the untagged side only. The reducing high subspace there
+is invariant under the antiunitary charge map.
+In the fine increment argument it is the real part
+of the cross term that vanishes.
+
+Take $N=32b$, $b=3^i$, $\beta/\log N$ in a fixed positive
+compact interval, $k$ tested terminal sites, $R=6k$,
+$x=2/(b+1)$, $\eta=\beta^{-1/220}$, $P=Q^TQ$ the
+transported projection. Use the homogeneous mean-degree-one
+mass $m_0=xu$, $u\le C/N$, $Z_{m_0}\le2Z_0$. In terminal
+contact units only, let $D(s)$ integrate the supremum
+of the change of norms from zero and $I(s)$ the supremum
+of the norm of the change, both divided by the massless
+partition $Z_0$. The supremum is inside the gauge integral
+in each case. With $T=Z_0^{-1}\int p(xP)\,d\mu_\beta$
+and $0<\rho\le1$,
+
+$$
+ \begin{aligned}
+ I(x\rho u^{2R})&\le C_R\sqrt\rho\,\eta,\\
+ D(x\rho u^R)&\le C_R\rho\eta,\qquad
+ I(x\rho u^R)\le C_R\sqrt{\rho\eta T},\\
+ I(x\rho u^R/T)&\le C_R\sqrt{\rho\eta}.
+ \end{aligned}
+$$
+
+The general fine-degree estimate covers every threshold
+and every total-degree cap. At $s=x\rho u^{R-2}$, assuming
+bounded $T$, one penultimate factorial moment at total
+count $R$ decides boundedness and the vanishing increment
+by mixed normalization §4. Uniform interacting control of
+$T$ and that moment, unweighted physical fine sources
+and iteration remain open. No change to criteria or scores.
+
+All five pairs agree at **32a76aa5222c8cfb0a3c21224f57b6435c8b24a3**.
+On Darwin, Python 3.13.2 with SymPy 1.14.0 reproduced 241,738
+exact submitted checks and 213,632 independent checks in the
+five signed reports. The [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7692065480)
+separately passed 31,253 Wilson and 7,182 overlap assertions.
+These calculations are finite. The local workflow passed
+92 tests across six suites as well as both managers and
+the index check. Two other scoring suites previously had
+13 failures and two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fine_increment_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fine_contact_by_degree_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fine_degree_tail_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_joint_complex_contact_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_mixed_normalization_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
