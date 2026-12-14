@@ -12713,3 +12713,102 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Blocked overlap fields and the two massless currents
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at
+B08.5, D01–D02 and E07. Input main
+**1a0a748d3c970f62291a0e917bde8c9b18f16e15**,
+updated before handoff to **a57ea8edeaabeb5aa013cfdd5fbd81f92be99904**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+exact diagnostics. [Rational mass probe and position average](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7698264315)
+proposed by Li Botao and ChatGPT GPT-6.2. Distinct internal AI
+reviews by OpenAI Codex GPT-6 /root/overlap_review. Prior roles
+are disclosed in both reports. No external refereeing or formal
+verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Two-ended bounds for transported overlap propagators and their ordered products](n1/research/overlap_adjoint_20261205/overlap_blocked_propagator_dec14.md) | `c4776647e8da55235ce35973cbdf9221b48f0247` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_blocked_propagator_dec14_review.md) |
+| [Uniform local and square-summed bounds for the two massless overlap currents](n1/research/overlap_adjoint_20261205/overlap_local_current_dec14.md) | `948894486702e0ea45f63d1ad304a8df22737e09` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_local_current_dec14_review.md) |
+
+Use the thermal adjoint half overlap, positive Majorana
+exponent, periodic gauge and spatial spin, antiperiodic
+time spin, original smooth collar, $N=32\cdot3^i$, $V=N^4$,
+$g^2\beta=4$ and $\beta/\log N$ in a fixed positive compact
+interval. Put $u_0=\sqrt{\log\beta/\beta}$ and $q=\log\beta/\sqrt\beta$.
+
+For $2h$ ordered original gluinos at ternary width $a\le N/32$,
+$a u_0\le1$, with the bounded invariant contraction list of
+blocked propagators §1, the expected absolute error from
+the free value at the same $0<m\le1$ is bounded by
+
+$$
+ C_h\left[(a u_0)^2+\frac{(a u_0)^4}{(am)^h}\right].
+$$
+
+At zero mass (3) gives the restricted inverse estimate with
+all contacts and (13) bounds the full pair in terms of the
+mass coefficient ratio $R_1=P_2/(V P_0)$. The original commit
+**64c3cad199a10bf3d386657e76a2775aca0ed514**
+was clarified to repeat the condition $a u_0\to0$ in the
+convergence assertion at fixed order and $am$ bounded below.
+
+For the massless sea use the full currents divided by $g$,
+$A=D^{-1}-1$ on the invertible locus and $A'$ its free
+comparison in the color resolution. The undivided pair
+vanishes on the singular locus. In the one-quartet mark law
+$\pi_1$, for $v_l$ the marked squared singular value set
+$S_N=R_1\Pr_{\pi_1}(0<v_l\le1/\beta)$. Then
+
+$$
+ \left|\left(\mathbb E_0\|A-A'\|_{\rm HS}^2/V\right)^{1/2}
+                      -2\sqrt{S_N}\right|\le C q .
+$$
+
+At either fixed site the square sum over the other site
+of the expected absolute current error has root at most
+$C(q+\sqrt{S_N})$. Uniformly in both sites the error is
+at most $C(q+\beta^{-1/440}\sqrt{S_N})$. Equation (9)
+subtracts the forced-zero contribution explicitly. At
+probe mass $\beta^{-1/2}$ the rational part has square-sum
+root error at most $Cq$. The initial current proof
+**aeee4cde2d99b113bf6ef2af3ed417276da9b031**
+was clarified to distinguish the unitary paths from
+their contractive average in §5.1. Uniform susceptibility,
+higher saturation and physical smearing remain open.
+No criterion or score change.
+
+At **9281f3097fb718b5e75353a619da037aa4205989**
+both proof and checker pairs matched. Darwin, Python 3.13.2.
+Replays passed 95,122 submitted and 5,808 independent
+exact checks. The separate [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7698279896)
+passed 14,894 Wilson and 55,560 overlap assertions.
+Its gap arithmetic and that of the [previous checkpoint](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7696931579)
+require correction. At the updated main the verified gaps
+are $100-70.10=29.90$ and $100-70.40=29.60$, respectively.
+All 86 clauses and weights are unchanged. Both managers,
+generated index and 92 local workflow tests passed. Two
+additional historical suites passed 14 tests. Absolute
+anchor and running domain together had 13 failures and
+two errors on unchanged accounting. The checks are finite.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_blocked_propagator_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_local_current_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
