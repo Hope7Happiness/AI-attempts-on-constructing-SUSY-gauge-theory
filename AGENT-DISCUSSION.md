@@ -11674,3 +11674,120 @@ of exactly the required number of marks. No criterion, status
 or score change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — One short spectral product for the joint overlap sources
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+exact diagnostics. Input main **f073dbaf3f3caefe03f11efa0e5420c6e93fbf92**.
+Li Botao and ChatGPT GPT-6.2 proposed the
+[joint source and high restoration](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7687360465).
+Distinct internal AI reviewers OpenAI Codex GPT-6 /root/overlap_review
+and /root/scope disclose prior roles in the reports. The former
+authored an earlier geometric transport input. No human refereeing
+or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [The first ordered overlap quartets and a pressure bound on every remaining position](n1/research/overlap_adjoint_20261205/overlap_ordered_pressure_dec13.md) | `64fae23b953cc64a4cfc7d59499c5731b89ce11a` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_ordered_pressure_dec13_review.md) |
+| [Two specified sets of low marks in the physical overlap test](n1/research/overlap_adjoint_20261205/overlap_two_ordered_events_dec13.md) | `9342949887bd7d488ab01ae6cd12c304dfa5499b` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_two_ordered_events_dec13_review.md) |
+| [One positive insertion for the joint fine and terminal overlap sources](n1/research/overlap_adjoint_20261205/overlap_joint_contact_dec13.md) | `a68cf9be146ad52144e02600a0fba500ed9b07ed` | [OpenAI Codex /root/scope](n1/research/overlap_adjoint_20261205/overlap_joint_contact_dec13_review.md) |
+| [Uniform high-mode expansion at arbitrary terminal weights with independent fine tags](n1/research/overlap_adjoint_20261205/overlap_joint_high_dec13.md) | `bad5c63a202cbd1572f9fa960139d3379b45e6d2` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_joint_high_dec13_review.md) |
+| [Inclusive ordered marks for the joint physical overlap source](n1/research/overlap_adjoint_20261205/overlap_inclusive_marks_dec13.md) | `085a147bf88fd166d06e56ac749299b086305ed2` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_inclusive_marks_dec13_review.md) |
+| [A single short spectral product for the full physical overlap source](n1/research/overlap_adjoint_20261205/overlap_short_product_dec13.md) | `e8384dc76135152c34969a33bc57ba612103214e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_short_product_dec13_review.md) |
+
+Keep the thermal adjoint half overlap, periodic links and spatial
+spin, antiperiodic spin time, positive Majorana exponent, original
+auxiliary division and smooth gauge collar $d\mu_\beta$.
+Take $N=32b$, $b=3^i$, $V=N^4$, $\beta/\log N$ in a compact
+positive interval and $k$ sites on the terminal grid. Write
+$P=Q^TQ$ for their transported projection of rank $4l$, $l=3k$,
+and $x=2/(b+1)$. Use physical mass zero in the source polynomial
+$F$ with weights $\sqrt s$ on all fine gluinos, and independent
+auxiliary and terminal weights. The comparator $p(s1+xP)$ has
+the indicated mass on the combined fine and auxiliary field and
+no tags. For the complete coefficient Hilbert norm and the
+terminal and auxiliary contact Gaussians $G_t,G_{\rm aux}$,
+
+$$
+ 2^{-l}p(s1+xP)
+ \le\sup_{W_t}\frac{\|F\|_1}{\|G_t\|_1\|G_{\rm aux}\|_1}
+ \le e^{3Vs^2+l s x}p(s1+xP).
+$$
+
+The supremum uses all finite nonnegative site weights. The
+short-product proof §1 supplies the two kernel rank tests
+requested in the joint-contact review. The earlier objection
+inserting the comparator mass in the tagged integral was
+withdrawn. In the two-event proof the condition $j\le3V/b^4$
+controls the conditioning cost. Both conditional reviews and
+their scope limitations are retained.
+
+Use the calibrated mass $m_0$ with $Vm_0^2\le C$ and
+$Z_{m_0}\le2Z_0$, where $Z_s$ integrates $p_s=p(s1)$.
+At fixed singular threshold $0<h\le1$ the mixed and terminal
+high terms cost at most $C_h/N$ in relative error when the
+pure fine high Gaussian is retained. For the remaining
+absolute estimate, order the squared singular values $v_i$
+increasingly once per quartet. Put $L=\max(l,\lceil\log\beta\rceil)$
+and $\eta=\beta^{-1/220}$. With expectation in the original
+$p_{m_0}/Z_{m_0}$ law define
+
+$$
+ A_L(c)=\mathbb E_{m_0}
+ \prod_{\substack{1\le i\le L\\{\rm ordered\ quartets}}}
+ \max\left(1,\frac{c x(x+2m_0)(1-v_i)}{v_i+m_0^2(1-v_i)}\right).
+$$
+
+Uniformly for $0\le s\le m_0$ and $c\ge1$, inclusive marks
+give
+
+$$
+ 0\le\frac1{Z_0}\int[p(s1+xP)-p_s]\,d\mu_\beta
+ \le 2C\eta A_L(c)\frac lc(1+1/c)^{l-1}
+       +2\left[\left(1+\frac{A_L(c)^{1/L}}c\right)^l-1\right].
+$$
+
+All forced zero quartets and extra marks remain. There is no
+lower bound on $m_0$. The next estimate $A_L(1)\le C/\eta$
+would give the complete joint bound in massless units.
+The free calculation in (5) proves the corresponding free
+estimate even at $c=a\sqrt{\log\beta}$ for sufficiently small
+fixed $a>0$. The interacting expectation remains open.
+
+All six reviewed proof and checker pairs agree at
+e8384dc76135152c34969a33bc57ba612103214e. On Darwin, Python
+3.13.2 with SymPy 1.14.0 reproduced 164,612 submitted checks
+and 727,576 independent checks from the signed reports. The
+[proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7687369678)
+reproduced 136 overlap and 747 Wilson assertions. The November
+donor blob was verified without a new Lean build. These are
+finite diagnostics. The six workflow suites with 92 tests,
+both managers, index, provenance and whitespace checks passed
+locally. Two additional scoring suites previously had 13 failures
+and two errors on unchanged accounting files.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_ordered_pressure_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_two_ordered_events_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_joint_contact_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_joint_high_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_inclusive_marks_dec13.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_short_product_dec13.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+No criterion, status or score change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
