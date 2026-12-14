@@ -53,7 +53,8 @@ of modulus at most one can multiply the difference inside
 the integral. Its own law is left unchanged. In particular
 when $a u_0\to0$, the complete pair has vanishing error
 for $m/(a^3u_0^4)\to\infty$. Every fixed order has vanishing
-error if $am$ is bounded below by a positive constant.
+error if $a u_0\to0$ and $am$ is bounded below by a
+positive constant.
 This concerns blocks much smaller than those of
 [the large cell estimate (2)](overlap_uniform_cell_readings_dec13.md)
 **96cfd4db42cc7933a6e5db7eee43c6b665ab41cf**.
