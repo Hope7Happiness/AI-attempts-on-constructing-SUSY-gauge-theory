@@ -12336,3 +12336,96 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 14 December 2026 — Independent overlap pairs and joint terminal displacement
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap C14 and C18 at D01.
+Input main **7a038c7d8093a3654e7c7b6b8106b8771df52725**,
+updated before handoff to **24b09ec0a21a1b1775dd57cdc3cb8a5342f88762**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and exact checks. [Independent site weights](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7695098966)
+proposed by Li Botao and ChatGPT GPT-6.2. Distinct internal
+AI reviews by OpenAI Codex GPT-6 /root/overlap_review.
+The reports state prior roles and input hypotheses.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Anisotropic weights and exact saturation of independent fine overlap tags](n1/research/overlap_adjoint_20261205/overlap_anisotropic_contact_dec14.md) | `373db60f1a53bc1e80090ac834f814576dc222d0` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_anisotropic_contact_dec14_review.md) |
+| [A square-root rank estimate for the whole overlap contact and a finite terminal test](n1/research/overlap_adjoint_20261205/overlap_joint_displacement_dec14.md) | `7cc49ceac25ca640de589239ec80cf017df7075e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_joint_displacement_dec14_review.md) |
+
+Use the original thermal half overlap, periodic gauge
+and spatial spin, antiperiodic spin time, positive
+Majorana exponent, auxiliary divisor, smooth collar,
+physical mass zero and all independent fine tags.
+
+For the homogeneous calibrated mass $m_0$ of mean
+degree one put $s_0=m_0/\sqrt{1-m_0^2}$, $V=N^4$.
+In any deterministic orthogonal site and color frame
+a specified charge pair is marked with probability
+$1/(6V)$. After removing just the physical contacts
+on a specified set of pairs, the norm of the coefficient
+saturating that set is the full calibrated norm times
+its conditional inclusion probability. The identity
+holds also on deficient fields. For deterministic site
+multipliers $w_x\ge1$ of the common squared weight
+$s_0$, $\prod_x w_x^6\le1+\rho V$, $0\le\rho\le1$,
+the integrated absolute increment of the polynomial
+in massless vacuum units is at most $C\sqrt\rho$.
+Anisotropic contact (1) gives the independent pair
+version. The deterministic share does not extend by
+this argument to transported rows.
+
+At width $b$ use the transported projection $P$ with
+$2R$ tested coordinates, $x=2/(b+1)$ and
+$T=Z_0^{-1}\int p(xP)\,d\mu_\beta$. For $12V\ge384R$
+calibrate the complementary mass $m$ at terminal mass
+$x$ to mean complementary degree $\lambda\in(0,1/2]$.
+Use squared fine weight $s=m/\sqrt{1-m^2}$. The
+integrated change of the full contact norm ratio at
+all terminal weights costs at most
+$C(\lambda+\sqrt\lambda/b)T$. A common finite test
+with terminal contact value $\sqrt{R/\lambda}$ gives
+
+$$
+ e^{-\lambda/2}T\le
+ \frac{1}{Z_0}\int J(s,W_*)\,d\mu_\beta
+ \le\frac{e^{C\lambda/b^2}}{1-\lambda}T .
+$$
+
+Joint displacement (6) controls the original polynomial
+difference with just the terminal contact divisor at
+$R s x\le1$. These estimates leave the interacting
+absolute bound on $T$ and the renormalized hierarchy
+open. No criterion or score change.
+
+At **3518d915a96128a55239a3dd2e4c513cb8fafd2a**
+the reviewed proof and checker pairs matched.
+Darwin, Python 3.13.2, SymPy 1.14.0. The two submitted
+replays passed 76,229 exact checks and the independent
+replays passed 4,265. The separate [proposal diagnostic](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7695109978)
+passed 335,262 Wilson and 7,128 overlap assertions.
+Both managers, the generated index and all 92 local
+workflow tests passed. Two additional historical suites
+passed 14 tests. Absolute anchor and running domain
+together had 13 failures and two errors on unchanged
+accounting. These are finite checks. No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_anisotropic_contact_dec14.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_joint_displacement_dec14.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
