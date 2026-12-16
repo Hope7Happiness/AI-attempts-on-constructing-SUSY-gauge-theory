@@ -112,7 +112,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/team_20261124/c14`](team_20261124/c14) | 158 | C14: canonical sources, signed normalization and finite Ward certificates | #80, #161 |
 | [`n1/research/team_20261124/e07`](team_20261124/e07) | 9 | E07 Wilson: term-by-term inventory of the defect in the finite Ward identity |  |
 | [`n1/research/team_20261124/reproduce`](team_20261124/reproduce) | 1 | Replay receipt: finite Wilson non-Abelian fillings | #24 |
-| [`n1/research/transport_bounds_20261216`](transport_bounds_20261216) | 52 | Overlap contact bounds at every fixed order and Wilson sources at the one-loop edge |  |
+| [`n1/research/transport_bounds_20261216`](transport_bounds_20261216) | 86 | Overlap contact bounds at every fixed order and Wilson sources at the one-loop edge |  |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
 | [`n1/research/wilson_bare_coupling_window`](wilson_bare_coupling_window) | 3 | A thermal Wilson low-band estimate at a fixed multiple of the squared bare coupling | #61, #64, #66, #76, #81, #86, #89, #97, #100, #105 |
