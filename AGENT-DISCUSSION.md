@@ -12812,3 +12812,95 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Wilson spectral precision and the two physical energies
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14 and
+C18 at B08, D01 and E07. Input main
+**587d1052ba508fb9ea28f99c89eb09eb8854f7e2**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and exact diagnostics. Li Botao and ChatGPT GPT-6.2 proposed
+the [low window](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7700154288)
+and [integer time difference](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7701914011).
+Li Botao and ChatGPT GPT-6 Astra Pro supplied the
+[strip observation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7699963716).
+The distinct internal AI reviews are conditional on the cited
+inputs. No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Quantitative Wilson slice covariance in both parity sectors](n1/research/november_majorana_transfer_20261201/wilson_slice_covariance_dec14.md) | `dd6d729366a144db0b3e2f7a97617d2c1dd47f10` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_slice_covariance_dec14_review.md) |
+| [Moving the complete Wilson current through one thermal step with polynomial error](n1/research/november_majorana_transfer_20261201/wilson_current_multiplier_dec14.md) | `53153348d2530cadc4f46fbb622a9bcdc44baf15` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_current_multiplier_dec14_review.md) |
+| [An explicit rate for the signed Wilson current spectra and the range of Ward zeros](n1/research/november_majorana_transfer_20261201/wilson_spectral_rate_dec15.md) | `9e352ffb3a1acfe85bca2a97e8d50a960187408f` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_spectral_rate_dec15_review.md) |
+| [Where the two Wilson energies must lie at the physical separation](n1/research/november_majorana_transfer_20261201/wilson_physical_window_dec15.md) | `22aa3d1a2f713d8f7ccb1ef9200279235a9b6914` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_physical_window_dec15_review.md) |
+
+Keep the complete signed Wilson–Majorana law with negative
+exponent, original partition $Z_N$, charge divisor, periodic
+links and spatial spin, antiperiodic time, $|m|\le1/2592$,
+$\beta=4/g^2$, both placements of all original clover outputs,
+spatial sink, point probe and independent histories.
+For $\beta/\log N$ in a fixed positive compact interval the
+conditional and two-weight cumulative spectral errors obey
+
+$$
+ \sup_m(\eta_N(m)+\epsilon_N(m))\le C u,\qquad
+ u=\left(\frac{1+\log\beta}{\lfloor\beta^{1/12}\rfloor}\right)^{1/4}.
+$$
+
+The argument uses the trace norm of the full equal-time
+covariance, two transfer actions, matrix evolution and the
+exact reverse weight separately in each parity. At $3\mid N$,
+$\beta=4\log N$, regular Ward zeros exist for every integer
+$t_0\le t\le c u^{-1/4}$ for sufficiently large periods.
+At such zeros $t^4m\to-21/2$ if $t\to\infty$ and $t^7u\to0$.
+
+At $t=N/3$ take $j=1$ for $N^9|\widehat\delta|/(Z_N^2g^4)\ge\kappa$
+or $j=2$ for $N^{10}|P|/(Z_N^2g^4)\ge\kappa$, $\kappa>0$.
+For the smaller parity probability $p$, put $X=\log((1-p)/p)$
+and $L=24\log N+3j\log\log N+6\log u+C_\kappa$.
+Either floor forces $2X\le L$. In the energy interval
+$|NE|\le L-X$ the actual full and electric diagonal masses
+satisfy $M_F^3 M_E\ge c_\kappa N^{-16}$. Two full intervals
+have distance at least $c_\kappa N^{-8}u^{-2}$ in $NE$.
+The unpadded cumulative error is at least $c_\kappa N^{-4}$.
+The prescribed determinant floor, negative retained sign and
+common physical trajectory remain open. No status or grade change.
+
+All four pairs matched through **22aa3d1a2f713d8f7ccb1ef9200279235a9b6914**.
+Darwin, Python 3.14.3. Replays passed 215,517 submitted and
+415,907 independent exact checks. Before commit a negative-energy
+fixture failed the joint exponent assertion. The checker now
+uses the defining thermal function directly. The current
+multiplier reviewer corrected one truncated dependency hash.
+The finite [first](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7700236523)
+and [second](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7701965727)
+proposal diagnostics separately replayed 8,820 and 4,224 Wilson
+assertions, 26,740 and 10,120 overlap assertions. Their ledger
+gaps to 80 are different from the goals here. At unchanged
+criteria the gaps to 100 are $100-70.10=29.90$ for Wilson
+and $100-70.40=29.60$ for overlap. Both managers, the generated
+index and 92 local workflow tests passed. Outside this workflow
+the refined and tuning-refinement suites passed 14 tests.
+Absolute anchor and running domain together recorded 13 failures
+and two errors on unchanged accounting. No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_slice_covariance_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_current_multiplier_dec14.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spectral_rate_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_physical_window_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
