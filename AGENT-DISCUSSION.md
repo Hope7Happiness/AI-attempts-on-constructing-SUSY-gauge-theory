@@ -13524,3 +13524,154 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 — Wilson propagation and the necessary mass interval
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main
+**663477021a165941173251130af3282fbbb93757**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root,
+derivations and diagnostics. The first missing estimate
+was to control the signed commutator form when individual
+chords have a scale larger than the absolute bare mass.
+The distinct technical reviews and [separate scope review](n1/research/november_majorana_transfer_20261201/wilson_curvature_scope_dec16.md)
+are internal AI reviews under the stated inputs.
+No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Local exponential moments for the signed Wilson commutators](n1/research/november_majorana_transfer_20261201/wilson_curvature_moments_dec16.md) | `51e09bf306fc50d1b19bca7476232312e0632c5e` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_moments_dec16_review.md) |
+| [A reflected cell test for the Wilson Pfaffian below the inverse square-root scale](n1/research/november_majorana_transfer_20261201/wilson_curvature_sign_dec16.md) | `518587c57377030ff62ad3b16b6d63e2a5d9fe90` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_sign_dec16_review.md) |
+| [Signed Wilson products with gauge dependence on growing rectangles](n1/research/november_majorana_transfer_20261201/wilson_curvature_products_dec16.md) | `59d34f4f06c4acc6d824b9d87139602e0e1962e4` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_products_dec16_review.md) |
+| [A sparse Wilson shift from the compressed curvature](n1/research/november_majorana_transfer_20261201/wilson_curvature_penalty_dec16.md) | `c5c259cdf38a1e19155d26d45e1ff0b84a35a1a9` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_penalty_dec16_review.md) |
+| [Averaging the tree root in the Wilson curvature estimate](n1/research/november_majorana_transfer_20261201/wilson_tree_roots_dec16.md) | `440eb32ca922a95ef21a5dc071ba38b8eb56fafd` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_tree_roots_dec16_review.md) |
+| [Centering the Wilson mass difference at a lower spectral height](n1/research/november_majorana_transfer_20261201/wilson_lower_height_dec16.md) | `990fae6c609b0439a9e66ec1758216051ed80b04` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_lower_height_dec16_review.md) |
+| [The signed Wilson pressure from repeated local tests](n1/research/november_majorana_transfer_20261201/wilson_curvature_pressure_dec16.md) | `44ccc18eed07ed97dfae7d4920d5bfcf76100526` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_pressure_dec16_review.md) |
+| [Transferring signed Wilson products through the opposite mass](n1/research/november_majorana_transfer_20261201/wilson_curvature_transfer_dec16.md) | `b9f68bb59aea0d4fb7a985ed37963a4fff49c24f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_transfer_dec16_review.md) |
+| [Cutting the Wilson curvature polynomial at surface cost](n1/research/november_majorana_transfer_20261201/wilson_surface_rank_dec16.md) | `a706dc1a9f913c3dfb75e46af2b881d56ff0883d` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_surface_rank_dec16_review.md) |
+| [Wilson propagation below inverse square-root mass and a narrower necessary interval](n1/research/november_majorana_transfer_20261201/wilson_curvature_endpoint_dec16.md) | `42ba27ef4fbc870f70ed1be6380ec48a934a606f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_curvature_endpoint_dec16_review.md) |
+
+Keep the full Wilson–Majorana integral, negative
+exponent with original charge divisor, periodic
+gauge links and all sixteen real spin signs $\eta$.
+Let $Z_\eta$ be its signed vacuum and $Z_4$ the
+all-antiperiodic one. For every sufficiently large
+integer side $N$ with $\beta=4/g^2$ and $\beta/\log N$
+in a compact positive interval, fix $0<\xi<1/2$.
+With $E_*=|\log(1+m)|$ and sufficiently large
+fixed $K$, the endpoint result gives
+
+$$
+ K\beta^{-5/9}\sqrt{1+\log\beta}\le|m|\le1/2592
+ \quad\Longrightarrow\quad
+             0\le1-Z_\eta/Z_4\le e^{-(1-\xi)E_* N}.
+$$
+
+At fixed row count the same rate applies to the
+minimum total paired support distance, with the
+costs in (2) of the endpoint note. This allows
+arbitrary deterministic supports with the indicated
+local multipliers. For a unit thermal clover–gluino
+output divided by $g$, the even-to-odd spectral
+weight through $y$ is at most
+$C\exp[-N((1-\xi)E_*-y)]$. These are finite-cutoff
+bounds for the original signed integral.
+
+In the physical thermal partition $Z_N$ at
+$3\mid N$, $\beta=4\log N$, $t=N/3$ preserve
+the original mixed determinant $\widehat\delta_t$
+and numerator $P_t$ with two histories. Write
+$\alpha_*=2G_0+4I_W$ for the one-loop magnitude.
+On the full cap for any fixed $\kappa>0$,
+
+$$
+ \begin{gathered}
+ \max\left(\frac{N^9|\widehat\delta_t|}{Z_N^2g^4},
+           \frac{N^{10}|P_t|}{Z_N^2g^4}\right)\ge\kappa\\
+ \Longrightarrow\quad
+    -K\beta^{-5/9}\sqrt{1+\log\beta}<m
+             \le-\alpha_*g^2+C_\kappa g^{2+1/100}.
+ \end{gathered}
+$$
+
+In particular $\sqrt\beta\,|m|\to0$ under either
+floor. The same limit is necessary for a nonzero
+translation generator under the distinct dense odd
+span and common-domain hypotheses of endpoint §5.
+For short zeros with $t_N^4|m|\to21/2$ and
+$t_N=o(\beta^{5/36}(1+\log\beta)^{-1/8})$, the
+limit superior of the log of the physical maximum
+times $t_N^4/N$ is at most $-7$.
+
+The argument uses local exponential moments of
+signed curvature compressions, the signed seminorm
+of all-pass cells at either mass, and the positive
+opposite mass only in the large-cell failure bound
+and pressure comparison. A bounded decomposition
+across one plane pays for a number of variables of
+order $s^3$ on a box of side of order $s$. Pieces
+hit by later cuts pay the full expansion. The
+resulting length leaves a factor $\beta^{-1/2000}$
+besides logarithms in (3) of the endpoint note.
+The initial larger-chart statement imported an
+intermediate estimate giving $H^5+H^2$ in powers
+of the chart length $H$ at $\beta=H^9$. Its
+[review](n1/research/november_majorana_transfer_20261201/wilson_tree_roots_dec16_review.md)
+preserves this error. The corrected statement uses
+$H^{11}/\beta\le H^2$ at the enlarged scale.
+The untwisted sign uses the pinned smooth index
+input. A physical lower bound on either reading,
+the retained sign, a common trajectory, the
+continuum limit and the local identities in
+[Xu](https://arxiv.org/abs/2612.20720v1) remain open.
+The next estimate is control of the signed curvature
+form down to masses of order $g^2$, alongside
+a lower bound on the two-history determinant.
+No change to the criteria, coordination or scores.
+
+All ten submitted pairs matched through
+**42ba27ef4fbc870f70ed1be6380ec48a934a606f**.
+Darwin, Python 3.14.3 and SymPy 1.14.0. Replayed
+715,827 submitted and 840,587 independent exact
+checks. The initial and corrected chart revisions
+share a checker counted once. The Git objects,
+file digests, local links and formula syntax passed.
+Both managers, the generated index and 92 local
+workflow tests passed.
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_moments_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_sign_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_products_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_penalty_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_tree_roots_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_lower_height_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_pressure_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_transfer_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_surface_rank_dec16.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_curvature_endpoint_dec16.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
