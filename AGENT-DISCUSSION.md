@@ -13675,3 +13675,129 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 — Weighted overlap marks and the restricted thermal limit
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18
+at D01, D02 and E11. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, analysis and exact checks.
+16 December 2026, UTC. Input main
+**9cb19ba623008afe624e87358c7712ce1859dd82**.
+The first missing estimate was the weighted two-label
+position reading including the inverse and all kernels.
+The technical reviews below and the
+[separate scope review](n1/research/overlap_adjoint_20261205/overlap_weighted_marks_scope_dec16.md)
+are internal AI reviews. No external refereeing or
+formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Cubic differences for the weighted overlap pair](n1/research/overlap_adjoint_20261205/overlap_chord_differences_dec16.md) | `cfb8126f38f9b5de255e59db5be34639f26ec690` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_chord_differences_dec16_review.md) |
+| [From the weighted mixed overlap pair to one spectral mark](n1/research/overlap_adjoint_20261205/overlap_screened_pair_dec16.md) | `d1819ed1e56eb9059ad748068fba096aa5dbcc7d` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_screened_pair_dec16_review.md) |
+| [Weighted mixed minors with arbitrary zero spaces](n1/research/overlap_adjoint_20261205/overlap_soft_minors_dec16.md) | `81172d0b2c9c086726552e0c70bc2ec5cf4c4784` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_soft_minors_dec16_review.md) |
+| [Distinct spectral marks for the whole weighted overlap hierarchy](n1/research/overlap_adjoint_20261205/overlap_weighted_marks_dec16.md) | `785c928dcaafd23dbe55e6ac671ba8231698dba1` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_weighted_marks_dec16_review.md) |
+| [Removing high spectral marks in vacuum units at all degrees](n1/research/overlap_adjoint_20261205/overlap_weighted_tail_dec16.md) | `7ad78757416aab1bef61e70e8a5f9e8f73ad4437` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_weighted_tail_dec16_review.md) |
+| [A spatial estimate for deleting smooth bands of the overlap inverse](n1/research/overlap_adjoint_20261205/overlap_smooth_bands_dec16.md) | `aabbb3f9a61c07dfc3855c7f290477ccb0abe1bd` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_smooth_bands_dec16_review.md) |
+| [Two-sided comparison with the low overlap inverse in the original position measures](n1/research/overlap_adjoint_20261205/overlap_coherent_cutoff_dec16.md) | `3e86590436618acd37556908fa28975b6b954e76` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_coherent_cutoff_dec16_review.md) |
+| [A smaller overlap cutoff from the logarithmic spectral cost](n1/research/overlap_adjoint_20261205/overlap_pressure_cutoff_dec16.md) | `3660a8e0c3a21ad977ade3e87923eefdb36f486f` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_pressure_cutoff_dec16_review.md) |
+| [All weighted mass coefficients in the noncommuting holonomy tube](n1/research/overlap_adjoint_20261205/overlap_tube_marks_dec16.md) | `84d119c56e99b4cd1dd36f763ce656d77cce1364` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_tube_marks_dec16_review.md) |
+| [Convergence of the centered fine position readings in the holonomy tube](n1/research/overlap_adjoint_20261205/overlap_tube_positions_dec16.md) | `ec60e23751276a4344bb03ab59cb9acff65373d9` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_tube_positions_dec16_review.md) |
+| [The continuum density of the weighted position hierarchy on the holonomy tube](n1/research/overlap_adjoint_20261205/overlap_tube_density_dec16.md) | `c883f21314f3a956e4eda0f0d36e41689e0f8cf3` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_tube_density_dec16_review.md) |
+
+Keep the original massless thermal adjoint half overlap,
+periodic gauge and spatial spin, antiperiodic time,
+positive Majorana exponent, smooth collar, $N=32b$,
+$b=3^i\ge3$, $\beta/\log N$ in a fixed compact positive
+interval and $x_b=2/(b+1)$. In vacuum units use the
+physical mass coefficients $P_{2j}$ and the law $\pi_j$
+of $j$ distinct marked quartets $S$ with squared
+singular values $v_l$. For $\chi(z)=1$ through one and
+$\chi(z)=z^{-4}(1+\log z)^2$ above one, let
+
+$$
+ M_j=x_b^{2j}\frac{P_{2j}}{P_0}
+      \mathbb E_{\pi_j}\prod_{l\in S}\chi(N\sqrt{v_l}).
+$$
+
+Each zero is forced. Three phase commutators, two
+rational probes and the full augmented quaternionic
+minor give the original ordered tree moment at even
+degree $k$ bounded by $C_k\sum_{0\le j\le k/2,\ {\rm mark\ counts}}M_j$.
+Each positive quartet contributes at most one pole. This would bound
+every fixed-resolution terminal word if the indicated
+mark sums were uniformly bounded.
+
+For the tree of clipped chords with edge weight
+$t^4(1+\log(1/t))^2$ one may compare the full hierarchy
+with a smooth cutoff on the positive inverse at
+$d=L_N N^{-1/3}\beta^{-1/1320}$, $L_N\ge1$,
+$1/N\le d\le N^{-1/4}$. The inverse agrees through
+$d$ and vanishes from $2d$ on. The error parameter
+is bounded by $C L_N^{-3}$ in the two-sided comparison
+of square roots with lower moments. The original
+mass polynomial controls exceptional terms in vacuum
+units. A varying spatial weight permits the smaller
+threshold in pressure cutoff §3. The varying
+weight alone need not give a uniform short-distance tail.
+
+On the noncommuting holonomy tube of links
+$\exp(\mathrm i H_\mu/N)\exp Y_e$ integrate the full
+fixed twelve-dimensional marked ball with
+$\|Y_e\|\le M/N^2$ and the four marked logarithms
+$Y_e=0$. In units of that restricted vacuum the
+weighted mark series converges absolutely coefficient
+by coefficient with every fixed radius, including
+the exact resonances. The weighted ordered step
+densities converge in $L^1$ to the free thermal
+density of tube density (2), at cost at most
+$C_k/\log\log N$. This does not control the
+complementary gauge integral. The unrestricted low
+modes, absolute vacuum normalization at physical
+resolution and common interacting continuum limit
+remain open. No supersymmetry current identity or
+mass gap follows. Keep #305 open. No grade change.
+
+At **c883f21314f3a956e4eda0f0d36e41689e0f8cf3** the
+eleven submitted checkers passed 175,197 exact checks.
+The independent Python blocks in the reviews reproduced
+346,180 checks. These are finite diagnostics.
+The current workflow passed 92 tests.
+
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chord_differences_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_screened_pair_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_soft_minors_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_weighted_marks_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_weighted_tail_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_smooth_bands_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_coherent_cutoff_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_pressure_cutoff_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_tube_marks_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_tube_positions_dec16.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_tube_density_dec16.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
