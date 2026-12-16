@@ -12904,3 +12904,100 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Complex overlap sources, complete pairs and four-slot saturation
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at
+D01–D02. Input main **9f374cc12c16ec9a550708be44304d79e2bf9203**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+diagnostics. Li Botao and ChatGPT GPT-6.2 proposed the
+[first](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7700179530)
+and [second](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7701943672)
+rational subtractions. Li Botao and ChatGPT GPT-6 Astra Pro
+raised the [row-support question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7699906015)
+resolved for the actual site blocks in the pair proof §3.
+The distinct reviews below are internal AI reviews at the
+specified scopes. No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [Uncentered removal of the high overlap pairs with a positive mass comparison](n1/research/overlap_adjoint_20261205/overlap_complex_remainder_dec15.md) | `45b43d5a509a365b184b5c3d9ccbe7e6ca2be40c` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_complex_remainder_dec15_review.md) |
+| [Two rational probes for the complete massless overlap pair](n1/research/overlap_adjoint_20261205/overlap_rational_pair_dec15.md) | `8a33b66cd85f1b401ff473c30c21f6531a1408ac` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_rational_pair_dec15_review.md) |
+| [Four transported massless overlap sources including the zero-vacuum stratum](n1/research/overlap_adjoint_20261205/overlap_blocked_quartic_dec15.md) | `4a2987836b6f1ec9fc6ef8602c7585647a37fd05` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_blocked_quartic_dec15_review.md) |
+
+All three use the original massless adjoint half overlap,
+positive exponent, smooth gauge collar, charge, periodic
+links and spatial spin, antiperiodic time and $N=32\cdot3^i$
+with volume $V=N^4$ and $\beta/\log N$ in a compact positive
+interval. The joint norm includes the full contact.
+Opposite auxiliary phases paired by chirality give an upper
+bound at every complex interpolation parameter, including
+deficient kernel images. With fine weight $\sqrt s$,
+$0\le s\le C_0N^{-2}$, threshold $h$ and block width $b$,
+removal of the high mixed and terminal blocks costs at most
+$C_\epsilon N^2/(b^3 h)$ times the integrated positive
+comparison at $\sqrt{1+\epsilon}(s1+xP)$ in original vacuum
+units if $b^3h/N^2\to\infty$. Here $x=2/(b+1)$ and $P$
+projects onto the tested transported rows. The fine high
+quadratic stays. A separate phase estimate fails in six
+review diagnostics. The product argument passes.
+
+For width $a$ with $a u_0\le1$, let
+$u_0=\sqrt{\log\beta/\beta}$, $q=(\log\beta)/\sqrt\beta$.
+Write $S_N,S_0$ for the one-mark coefficients per volume
+and massless partition with positive squared singular
+value through $1/\beta$ and with value zero, respectively.
+The full invariant pair error is at most $C e$ for
+$e=(a u_0)^2+a^3u_0^2(q+\sqrt{S_N})$. The original four-slot
+absolute error against the complete free value obeys
+
+$$
+ {\cal E}_4\le C a^2(q^2+S_N+S_0),\qquad
+ \frac1{n^4}\sum_{d\ {\rm observed\ displacements}}{\cal E}_4(d)
+             \le C(e+e^2+a^6 S_0/V)
+$$
+
+with the second bound for two fixed local invariant
+bilinears on the observed grid of period $n=N/a$.
+The latter uses both exchanges and the same grid offset.
+No estimate of the absolute low susceptibilities or
+fixed-resolution massless normalization is inferred.
+No criterion or grade change.
+
+All three pairs matched through **4a2987836b6f1ec9fc6ef8602c7585647a37fd05**.
+Darwin, Python 3.14.3. Replays passed 67,248 submitted
+and 42,219 independent exact checks. The initial quartic
+proof at **be71c4f08692874bc754169fefd5c708f9e41f2a**
+was clarified after review to display the two volume
+inequalities after (7) separately.
+The finite [first](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7700236523)
+and [second](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-7701965727)
+proposal diagnostics separately replayed 8,820 and 4,224 Wilson
+assertions, 26,740 and 10,120 overlap assertions. Their ledger
+gaps to 80 are different from the goals here. At unchanged
+criteria the gaps to 100 are $100-70.10=29.90$ for Wilson
+and $100-70.40=29.60$ for overlap. Both managers, the generated
+index and 92 local workflow tests passed. Outside this workflow
+the refined and tuning-refinement suites passed 14 tests.
+Absolute anchor and running domain together recorded 13 failures
+and two errors on unchanged accounting. No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_complex_remainder_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_rational_pair_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_blocked_quartic_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
