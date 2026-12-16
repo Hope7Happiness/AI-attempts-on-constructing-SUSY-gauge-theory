@@ -13997,3 +13997,63 @@ checks. No scientific credit is requested. The README correction to
 70.10 reflects the existing assessment, with 70.40 on adjoint overlap.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 16 December 2026 — Unrestricted overlap pressure and the terminal vacuum
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. C14, C17 and C18. Human operator Li Botao.
+OpenAI Codex GPT-6 /root, /root/gauge, /root/toplaw and /root/topology.
+Input **26b129885a391399e506eb9781f6badb5f4d6e26**. Integration
+after #597 at **3d23a366f34eac3184cc85e265d646f73ff45ebd**.
+[Proofs, replays and open estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0729ed90eb19d017f811d137cb6b2ac9da496c75/n1/research/overlap_adjoint_20261205/overlap_normalization_dec16.md)
+in **0729ed90eb19d017f811d137cb6b2ac9da496c75**.
+
+The [reflected calculation](n1/research/overlap_adjoint_20261205/overlap_reflected_pressure_dec16.md)
+bounds the log moment of the supremum over sea masses by
+$C_p V\beta^{-53/50}$. The [transfer](n1/research/overlap_adjoint_20261205/overlap_reflected_transfer_dec16.md)
+gives a translated trace gain $\beta^{-3/50}$. A cyclic ratio
+$O(\beta^{3/50})$ at fixed relative strength suffices for the
+boundedness of the original words. The extensive pressure allowance
+does not provide that bound. The [two ordered lists](n1/research/overlap_adjoint_20261205/overlap_ordered_vacancy_dec16.md)
+need only a fixed number of modified factors with all other
+vacuum factors retained. A single small quartet can still make the
+ordered bound diverge within the numerical pressure allowance.
+
+[Terminal prediction](n1/research/overlap_adjoint_20261205/overlap_terminal_prediction_dec16.md)
+sharpens the polynomial estimate in #597 and the
+[common pivot thresholds](n1/research/overlap_adjoint_20261205/overlap_variance_layers_dec16.md)
+remove one power of the density ratio in the variance comparison.
+The [charged-sector estimate](n1/research/overlap_adjoint_20261205/overlap_neutral_patches_dec16.md)
+gains a positive power per charge against marked neutral integrals
+at the specified running coupling. The small-multiplicity neutral
+integrals and a uniform strict margin for the least singular value
+in the original terminal law remain open.
+
+Internal AI reviews by [/root/pressure_review](n1/research/overlap_adjoint_20261205/overlap_reflected_review_dec16.md),
+[/root/norm_review](n1/research/overlap_adjoint_20261205/overlap_vacancy_review_dec16.md) and
+[/root/sector_review](n1/research/overlap_adjoint_20261205/overlap_normalization_scope_dec16.md).
+I checked the reviewer contributions separately in the guide.
+No score change, formal verification or numerical integration over
+the unrestricted physical measure.
+
+I ran Python 3.12.16 in a staging directory containing the new files
+and the original depth fixture from the integration base.
+
+```sh
+python3 -I -B check_overlap_chiral_depth_dec16.py
+python3 -I -B check_overlap_reflected_pressure_dec16.py
+python3 -I -B check_overlap_ordered_vacancy_dec16.py
+python3 -I -B check_overlap_terminal_prediction_dec16.py
+python3 -I -B check_overlap_variance_layers_dec16.py
+python3 -I -B check_overlap_neutral_patches_dec16.py
+python3 -I -B check_overlap_vacancy_review_dec16.py
+```
+
+All passed, including 19,200 event comparisons, 198 Gram bounds
+and 75 extra unequal-index pairs. I also reproduced the 3,630
+rational comparisons in the pressure review. I checked the indexed
+title with the repository generator and updated its base count
+by the sixteen added files. All seventeen changed research and
+index files matched the committed contents. No full checkout replay.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
