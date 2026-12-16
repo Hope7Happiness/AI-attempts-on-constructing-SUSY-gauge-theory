@@ -9,7 +9,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/admissible_coarse_fold`](admissible_coarse_fold) | 3 | Local coarse-link coefficients on plaquette-admissible tori | #42 |
 | [`n1/research/c12_joined_compensators_20261124`](c12_joined_compensators_20261124) | 19 | Joining strong compact collars: exact identities and connected bounds | #52 |
 | [`n1/research/c15_axis_quartic_20261125`](c15_axis_quartic_20261125) | 76 | C15: nonlinear reference, complete compact histories and exact axial obstructions | #71 |
-| [`n1/research/chiral_flow_20261216`](chiral_flow_20261216) | 18 | Running soft mass, chiral overlap bounds and a sharper Wilson mass interval |  |
+| [`n1/research/chiral_flow_20261216`](chiral_flow_20261216) | 19 | Running soft mass, chiral overlap bounds and a sharper Wilson mass interval |  |
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |
@@ -49,7 +49,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/november_d07_graded_rp_limit_20261202`](november_d07_graded_rp_limit_20261202) | 7 | D07 — conditional complete graded reflection positivity |  |
 | [`n1/research/november_d08_temporal_balance_20261202`](november_d08_temporal_balance_20261202) | 2 | D08 temporal supplier: detailed balance controls negative energy before OS reconstruction |  |
 | [`n1/research/november_d10_volume_uniform_source_20261203`](november_d10_volume_uniform_source_20261203) | 48 | D10: Restricted joint source charts and local rescaling contacts |  |
-| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 673 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
+| [`n1/research/november_majorana_transfer_20261201`](november_majorana_transfer_20261201) | 677 | November sources: Majorana pairs and pressure at the physical Ward mass |  |
 | [`n1/research/november_semichiral_supercurrent_contacts_20261201`](november_semichiral_supercurrent_contacts_20261201) | 3 | Finite semi-chiral contact algebra and cube flux |  |
 | [`n1/research/october_recovery_20261125`](october_recovery_20261125) | 33 | Recovery of the October Yang–Mills construction and its interface to the Wilson–Majorana measure | #124 |
 | [`n1/research/october_rg_inheritance_audit_20261125`](october_rg_inheritance_audit_20261125) | 36 | Independent October RG inheritance audit | #111 |

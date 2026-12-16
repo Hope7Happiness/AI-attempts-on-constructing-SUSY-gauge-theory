@@ -27,8 +27,8 @@ adjoint overlap prescription are unchanged. There is no transfer of scores.
   and kernel saturation. Division takes place at a common field.
   [Thermal logarithm](thermal/README.md), by /root/thermal, determines the
   exact $6/\pi^2$ coefficient and the finite part for this comparison on
-  the noncommuting tube of #593. On that tube a fixed positive strength
-  grows logarithmically in log partition, while the strength from the
+  the noncommuting tube of #593. On that tube the log of the ratio
+  grows logarithmically at fixed positive strength, while the strength from the
   conditional running law yields a ratio tending to one.
 * [Cyclic mass lists](chiral/mass_quotient.md), by /root/chiral. The
   original terminal normalization admits an independent positive bound
@@ -50,6 +50,16 @@ adjoint overlap prescription are unchanged. There is no transfer of scores.
   requires $m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$ on the Wilson
   benchmark. The earlier exponent in the remainder was $2+1/100$.
   Neither floor is assumed in the underlying odd-parity suppression.
+  Under the same floor [#594, §3](../november_majorana_transfer_20261201/wilson_centered_endpoint_dec16.md)
+  also gives $\beta^{251/450}|m|\to0$ at input
+  `c0d83829769b0c0a7853dd58631e898b2bb2fcef`.
+* [Noncontact test](noncontact.md). The cyclic quotient can grow as
+  $\beta^{1/220}$ for bounded terminal words at fixed $s/x_b$.
+  A uniformly bounded quotient forces convergence to pure contact in the
+  indicated absolute norm. See also the complementary fixed physical
+  window and soft transport in [#595](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/595).
+  Our separated estimate uses a different heat construction and applies
+  to the hierarchy of centered minors.
 
 ## The unresolved integral
 
@@ -75,10 +85,13 @@ For the **original** terminal words, use the separate response (7)
 of that note at $s=\epsilon x_b$ with fixed $\epsilon>0$. The quadratic
 running test alone loses a logarithm per insertion in those units.
 
-A direct next estimate is to bound the cyclic response over the
-complement of the holonomy tube in the same tilted probability.
-It suffices to control the part below the logarithmic spectral window,
-with a strict margin after adding the tube contribution. On that
+The next test is the integral of the cyclic response in log strength
+up to $\epsilon x_b$. By the fundamental theorem and $Z_k(0)=Z_0$
+this equals $\log (Z_k(\epsilon x_b)/Z_0)$.
+An upper bound $(\log\beta)/220+C$ suffices for boundedness, while
+a positive lower limit for the noncontact norm requires a lower bound
+$(\log\beta)/220-C'$ at the same strength. The uncontrolled part
+comes from outside the tube in the common probability. On that
 complement a count at fixed lattice scale does not control the shrinking
 physical window. The [overall review](review.md), [overlap review](chiral/review.md)
 [Wilson review](wilson/review.md) and [dual test review](wilson/dual_review.md) state their technical scope and

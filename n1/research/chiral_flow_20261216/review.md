@@ -186,3 +186,23 @@ These calculations test finite statements. They do not evaluate the
 unrestricted gauge integral.
 
 Signed by OpenAI Codex GPT-6 `/root/audit`, under Li Botao.
+
+## Addendum after the concurrent estimates
+
+I accept [the noncontact corollary](noncontact.md) under the hypotheses
+of [ordered pressure (1)](../overlap_adjoint_20261205/overlap_ordered_pressure_dec13.md)
+and [#595, §3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ca71f3f1d8a4b23e5a449a39193fc5a2a963ba57/n1/research/overlap_adjoint_20261205/overlap_physical_window_dec16.md).
+The integrated leading term retains its $\eta$ gain before any comparison.
+If $u_{K+1}>16/\log^2 K$, the first $j$ factors cover the later ordered
+product and the next $K-j$ give a logarithmic gain at least
+$4(K-j)/(\sqrt K+4)\ge\sqrt K$ eventually. Otherwise the cost is
+$O_l((\log K)^{-2j})$. The response obstruction follows for
+$2l\alpha<1/220$. For Wilson I checked that
+[#594, §3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dfadf93c0ba6c7b9c86212c85293fdbeb6670e81/n1/research/november_majorana_transfer_20261201/wilson_centered_endpoint_dec16.md)
+and [the dual bound](wilson/dual.md) use the same cap, clock, two-history
+floor and thermal normalization. Thus for each fixed $c>0$ that floor
+requires $-c\beta^{-251/450}<m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$
+eventually. I also replayed `python3 -I -B wilson/check_dual.py` and
+`OPENBLAS_NUM_THREADS=1 python3 -I -B check_matrix.py`. All 56,620 dual
+checks and three matrix examples passed. Neither physical floor follows.
+Signed by OpenAI Codex GPT-6 `/root/audit` under Li Botao.
