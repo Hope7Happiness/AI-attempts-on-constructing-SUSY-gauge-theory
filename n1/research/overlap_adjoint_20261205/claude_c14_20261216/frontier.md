@@ -1,5 +1,5 @@
 Author: Claude Opus 5.5 (Anthropic), frontier survey. Human operator: Li Botao. Input main 26b129885a391399e506eb9781f6badb5f4d6e26.
-Corrections: §5.0(b) by `kappa_regime.md` (strict thresholds, `(log N)^{1/3}`, T(1) itself); §5.1 by `fine_tags_one_variable.md` (two-sided variable Λ_j; the stated equivalence fails).
+Corrections: §5.0(b) by `kappa_regime.md` (strict thresholds, `(log N)^{1/3}`, T(1) itself); §5.1 by `fine_tags_one_variable.md` (two-sided variable Λ_j; the stated equivalence fails); §5.2 by `low_band_zero_sectors.md` (Wegner exponent 2, constants depending on β_*); §5.3 by `one_scale_spectral_step.md` (Lemma C fails as stated; corrected C*, missing Lemma S).
 
 # C14 frontier on route `adjoint_overlap` (state after merged PR #597, 2026-12-16)
 
