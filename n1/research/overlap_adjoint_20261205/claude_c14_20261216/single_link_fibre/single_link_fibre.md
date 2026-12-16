@@ -158,6 +158,8 @@ Comparison with `(I_p)` (I6): `(B_p)` uses only `U*` and the complex discs; `B_e
 Status: `(B_p)` not proved for any `p > 1`. Proved: pointwise (3.1) with constants; `B_e ≥ 2k log κ_0` at `4k`-fold kernels (§4). Open inputs: (i) exponential `μ_0`-moment of `B_e` (by §4 `(B_p)` contains an exponential moment of the number `k` of quartets vanishing at one fibre point; [N] §7: at J5 `B_e` is `V`-independent although the zero modes are delocalised, coupling `∝ V^{−1}`); (ii) moments of `log s^w_F` and `a_1(s^w_F)` (thin fibres, `FM@P:136`(ii)). Proposition E reduces (i) to exponential moments of `𝒢_j(U*)`, which fail `V`-uniformity at J5 (§5.1); not usable.
 
 ### 8.2 ζ_1 (replacement of Lemma 6.1, `AR@P:146-148`)
+
+> Correction (`zeta1_logmoment/zeta1_logmoment.md`): the step `E_{π_S}p_m ≤ E_{π_S}[p_0e^{m²V(Y+A)}]` ignores the `h ≥ 1` part of the fibre, where `A_S` lies. Valid only on `{Φ^{(m)}_Sπ_S(h≥1) ≤ ½}`, at the cost of a factor 2. A fibre carrying an index change has `M > 85273` links, and the factor `e^{Mβ/4800}` then cancels the `[J4]` gain.
 `U ∈ F̄_S`, `h(U) = 1`, `Ȳ_S := sup_{F_S}(Y+A)`, `m² := (VȲ_S)^{−1}`, `Φ^{(m)}_S := sup_{F_S}p_m/E_{π_S}p_m`:
 `p_red(U) ≤ m^{−2}p_m(U) ≤ m^{−2}Φ^{(m)}_SE_{π_S}p_m ≤ m^{−2}Φ^{(m)}_SE_{π_S}[p_0e^{m²V(Y+A)}] ≤ eVȲ_SΦ^{(m)}_SE_{π_S}p_0` (`p_m ≥ m²p_red`, `p_m = p_0∏(1+m²w_l)`, `AR@P:148`).
 `π_S` = conditional law of `U_S` given `env` under `μ_β` ⇒ for `A` with `h=1` on `A`:
