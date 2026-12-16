@@ -177,3 +177,27 @@ This extends `OA/overlap_spectral_windows_dec13.md@M:50-67` (2) one scale down, 
 - The exact blocking maps and contact dictionary (`OA/CONTINUE.md@M:64-66`).
 - The color-resolution map `F` (`OA/overlap_spectral_windows_dec13.md@M:35-38`).
 - The tube theorem as the base case near flat holonomies.
+
+## 6. State at PR #600 head `0b2678d` (Claude Opus 5.5, 2026-12-16)
+
+Clause 1.
+- `Λ_j → 0` ⇐ (W_i) ∧ `ζ_h → 0` (h ≤ j): `fine_tags_one_variable.md`, `annealed_reduction.md`, `errata_review_604.md`.
+- `ζ_1^loc → 0` ⇐ LB Lemma G ∧ `max_{|S|≤M}E_0[(Y+A)Φ_S] ≤ N^{7/5−6η/π²−ε}`, with `Φ_S = exp Σ_σ min{dimE'_σΛ_S, c_1n_σ/σ}`: `peierls_zeta1/peierls_zeta1.md` (4.2).
+  - Fibre routes excluded: `zeta1_logmoment/zeta1_logmoment.md` (`M > 85273`; `e^{Mβ/4800}` cancels `[J4]`).
+  - Missing: a dilute-gas / cluster estimate for `p_0 dμ_β` ([H] instanton–anti-instanton nonlocal mode).
+- `ζ_h`, `h ≥ 2`: open.
+- `(Φ_p) ⇐ (B_p)`: `single_link_fibre/`, `bernstein_locality/` (Lemma L), `local_wegner/` (`(LR_γ) ∧ (T_ρ̄) ∧ (LW_λ) ⇒ (B_p) ⇒ E_0 6^{pa_1n_e} < ∞`).
+- Spectral count below `u_0`, one step: `k(t) ≤ rank Π_{τ_1}(D(Ū)) + S_1/δ + ‖Z♭Π_t‖²/((1−δ)η′²)` (`coarse_overlap_comparison.md`).
+  - Open: Lemma Z and H̄0–H̄2.
+  - Gauge Lemma G for `μ_β`: boundary-uniform form false; small-field only for `d ≲ (β/log β)^{1/4}` (`gaussian_domination_gauge.md`).
+
+Clause 3.
+- `G0 ⇔ G1 ⇔ G2`: `∃K,ε ∀N: P_c{det D ≠ 0, x‖Q_cIm(D^{−1})Q_c^*‖ ≤ K} ≥ ε` (`clause3_normalization.md`).
+- Comparator routes:
+  - #607 (5b) fails at flat points (`clause3_normalization.md` §4).
+  - The operator-norm repaired term `T ≤ p/4` fails at one loop (`flat_distance/`).
+  - Inverse-side flat criterion `x‖Y − Y_flat‖ ≤ 289` holds with margin ≈ 10³ at one loop (`coarse_gate/`).
+- `G2 ⇐ (a) ∧ (b)` with `A^{−1} = Ā^{−1} + isR̃` (`coarse_gate/`). (a) is the law of `Ū_c` on the fixed `32⁴` lattice; (b) is `‖R̃‖ ≤ ρ`. Both open.
+- Reference law `ν` with exact quartic; `p ≥ 0.317` rigorous (`reference_law/`).
+
+Trajectory: `kappa_regime.md` with `errata_review_604.md`; the collar stiffness `2κ_w ≈ 2.36·10⁵` dominates `β` (`reference_law/`).
