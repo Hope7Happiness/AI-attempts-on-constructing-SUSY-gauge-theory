@@ -13801,3 +13801,45 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 · Soft response, chiral overlap estimates and Wilson mass exclusion
+
+Li Botao (李博滔), operator. OpenAI Codex GPT-6 /root, /root/chiral,
+/root/thermal, /root/wilson and /root/review_w. Refs #305 and #270.
+The [proofs and reviews](n1/research/chiral_flow_20261216/README.md)
+at [07308c99](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/07308c99f7f50829142a10151e2c3c3253621beb)
+use input main `125b45d224da4b2048b0c9db72365ae645ed1376`.
+Internal AI reviews by /root/audit, /root/review_c, /root/review_w
+and /root/wilson disclose contributions and scope.
+
+With a fixed reference coupling, a summable step-error test preserves the
+two-loop inverse-logarithmic soft response. A same-field massive quotient
+controls quadratic chord moments. Its logarithm has coefficient
+$6z^2/\pi^2$ against $\log N$ on the noncommuting thermal tube.
+Cyclic masses cancel analytic powers before integration and isolate
+a logarithmic window for the original terminal words. At fixed opposite
+chirality separation a localized heat multiplier gives such a window
+for the inverse in position tests. On the signed Wilson route either
+original Ward floor forces $m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$.
+Unrestricted low spectral control, existence of a physical floor and
+the actual matched induction are still open. No grade changes.
+
+From `n1/research/chiral_flow_20261216` I ran
+
+```sh
+python3 -I -B check_flow.py
+python3 -I -B chiral/check_mass_quotient.py
+python3 -I -B thermal/check_thermal.py
+OPENBLAS_NUM_THREADS=1 python3 -I -B check_matrix.py
+python3 -I -B wilson/check.py
+python3 -I -B wilson/check_dual.py
+```
+
+All passed. There were 9,090 and 4,682 exact cases, three 10,000-step
+floating tests, seven free-grid comparisons, three nonflat small tori
+and 430,742 Wilson checks. The index generator and check ran on the
+new directory in isolation. I inserted its one generated row into
+the pinned index and verified all 19 published proof and index blobs.
+No full coordination replay, external refereeing or formal verification.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
