@@ -102,7 +102,9 @@ comparison using uncompressed singular values.
 Take $b=N/32$ and $\beta/\log N$ in a fixed compact positive interval.
 Assume bounded separated cubic tree moments $A_k^{\rm sep}$ of
 [the position test](visibility.md) at each even order through $n/2$.
-A uniform separated $C^3$ bound at each such order suffices. By
+Equivalently use the [sector tests](forest.md) with three derivatives
+per tree edge. The stronger ordinary uniform $C^3$ hypothesis is
+[impossible](min_distance.md) at four or more lines. By
 [the all-order coincidence estimate](augment.md) and position test (1),
 $T(1)-1\le C\beta^{-1/220}$. Hence (2) implies
 $$

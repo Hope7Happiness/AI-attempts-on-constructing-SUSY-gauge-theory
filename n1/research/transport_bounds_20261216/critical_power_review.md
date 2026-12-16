@@ -39,7 +39,7 @@ $$
      E_0\sum_{\mu=1}^4\|[X_\mu,K_m]\|_{\rm HS}^2,                     \tag{2}
 $$
 where $E_0$ uses $p_0d\mu_\beta/Z_0$. Indeed
-$[X,K_m]=(1+mK)^{-1}[X,K](1+mK)^{-1}$ and both outside factors are
+$[X,K_m]=(1+mK)^{-1}[X,K]\,(1+mK)^{-1}$ and both outside factors are
 contractions since $K$ is skew-adjoint. Kernel contributions above
 were bounded below by zero without any massless inverse there.
 

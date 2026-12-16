@@ -185,8 +185,10 @@ One uniform quadratic-tree bound at the highest fixed even order
 then bounds every lower even order by (1). A uniform separated
 $C^2$ test bound at that highest order suffices for the same reason.
 The [critical power estimate](critical_power.md) now rules out both
-uniform quadratic tests on the stated sequence. The cubic and
-logarithmically weighted alternatives remain open. A full terminal
+uniform quadratic tests on the stated sequence. The cubic tree and
+logarithmically weighted tree alternatives remain open. In contrast
+the later [minimum-distance bound](min_distance.md) excludes the
+ordinary separated $C^3$ test from four lines onwards. A full terminal
 norm statement requires the fixed grid's entire degree range. No
 uniformity in the grid size or completion of C14 follows here.
 

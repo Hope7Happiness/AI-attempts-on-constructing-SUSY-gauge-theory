@@ -70,7 +70,7 @@ $$
 Here the site count uses one fundamental torus cell.
 Since $X_\mu$ commutes with $Q$,
 $$
- \|Q[X_\mu,K_m](1-Q)\|_{\rm HS}
+ \|Q[X_\mu,K_m]\,(1-Q)\|_{\rm HS}
  \le 2\|QK_m(1-Q)\|_{\rm HS}
  \le 2\|[Q,K_m]\|_{\rm HS}\le C N^{3/2}/m^2 .
 $$

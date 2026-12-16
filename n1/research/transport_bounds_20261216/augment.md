@@ -208,8 +208,9 @@ by induction from $A_0=1$. The constants can grow rapidly with $k$.
 In particular no infinite-degree sum with a cutoff-dependent
 terminal rank follows from (5).
 
-Thus the separated $C^3$ hypothesis in the position estimate at
+Thus bounded separated cubic tree moments in the position estimate at
 all required orders implies its pure-contact conclusion on any fixed
 terminal grid. A lower bound for a noncontact signal there would
 require growth of separated moments at some order. The actual
-separated estimates at physical resolution remain open.
+tree estimates at physical resolution remain open. The stronger
+ordinary test fails by [the shortest-distance result](min_distance.md).

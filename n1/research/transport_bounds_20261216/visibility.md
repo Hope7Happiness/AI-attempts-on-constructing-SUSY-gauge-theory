@@ -329,6 +329,11 @@ walk estimate. No sharpness claim is made.
 
 ## 6. Consequences for separated distributions and the full source norm
 
+The first implication below uses a stronger hypothesis than needed.
+The [later obstruction](min_distance.md) excludes that ordinary
+hypothesis for four or more lines. The [tree-coordinate test](forest.md)
+retains the conclusion with three derivatives per edge.
+
 Let $\Delta$ be the union of pair diagonals. Suppose for every even
 $2\le j\le k\le228$ that the **unweighted** ordered measures at strength
 $x_b$ in §1 admit a uniform bound $C_j\|F\|_{C^3}$ on smooth tests

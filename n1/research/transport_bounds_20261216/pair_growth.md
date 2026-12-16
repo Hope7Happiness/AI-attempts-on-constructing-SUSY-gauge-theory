@@ -74,7 +74,7 @@ $B_m=B(1+mB)^{-1}$, $L_m=L(1+mL)^{-1}$.
 All three untransformed matrices $K,B,L$ are skew-adjoint.
 Their transforms have operator norm at most $1/m$, and
 $$
- [X,L_m]=(1+mL)^{-1}[X,L](1+mL)^{-1},\qquad
+ [X,L_m]=(1+mL)^{-1}[X,L]\,(1+mL)^{-1},\qquad
  L_m-B_m=(1+mL)^{-1}(L-B)(1+mB)^{-1}.
 $$
 Hence $\mathcal D(L)\ge\mathcal D(L_m)$ and
@@ -154,7 +154,7 @@ Integrating just this portion of the full positive sum and retaining
 the original $Z_0$ gives (1). Other fields, including those with
 saturated kernels, can only increase this lower bound.
 
-No claim of an upper bound, divergence of the cubic test, or failure
+No claim of an upper bound, divergence of the cubic tree test, or failure
 of a renormalized physical hierarchy is made.
 
 I ran `python3 -I -B check_pair_growth.py` here with Python 3.14.3.

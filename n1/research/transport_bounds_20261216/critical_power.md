@@ -28,7 +28,7 @@ arbitrarily small support gaps is impossible at **each** such order.
 Indeed the [order criterion (1)](../overlap_adjoint_20261205/overlap_contact_order_dec15.md)
 would bound the shortest squared chord moment off all diagonals, which
 dominates the quadratic tree weight there. The obstruction does not
-exclude the separated cubic test or prove divergence of any transported
+exclude the separated cubic tree test or prove divergence of any transported
 word. It concerns the positive physical position readings themselves,
 independently of the quotient comparison in [the smooth split](overlap/README.md).
 
