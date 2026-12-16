@@ -70,11 +70,14 @@ of maximum radius $3s$ at $x(B)$. Each site belongs
 to at most $7^4$ such enlarged cubes by the spacing
 of the initial sites. For large $\beta$ each includes
 all faces needed within graph distance four of $B$
-and all faces of the radius-four cubes at its sites.
+and all faces of the radius-five cubes at its sites.
 This applies also to intervals at the periodic seam.
 
-Write $\mathcal F_x$ for the faces in the radius-four
-cube at $x$, $E_f=1-\operatorname{tr}_{\mathbf2}U_f/2$.
+Write $\mathcal F_x$ for the faces contained in the cube
+of maximum radius five at $x$. A face with one vertex
+at graph distance at most four from $x$ has every
+vertex within maximum distance five. Four would miss
+an outward face reaching distance five. Write $E_f=1-\operatorname{tr}_{\mathbf2}U_f/2$.
 Use $a=40A$, $D_{\rm cut}=100(a+100)$ and take
 $T$ large enough for logarithmic boxes (1) and at
 least $100(D_{\rm cut}+1)$. The radius bound there

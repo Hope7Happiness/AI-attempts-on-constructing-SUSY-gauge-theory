@@ -1,7 +1,7 @@
 """Finite rational tests for the block Wilson penalty."""
 from collections import Counter
 from fractions import Fraction as F
-from itertools import product
+from itertools import combinations, product
 from math import ceil, comb, prod
 
 counts = Counter()
@@ -11,6 +11,23 @@ def test(name, ok):
     if not ok:
         raise AssertionError(name)
     counts[name] += 1
+
+
+def neighborhoods():
+    # A face may extend one step outward from a vertex at distance four.
+    outward = 0
+    for v in product(range(-4, 5), repeat=4):
+        if sum(map(abs, v)) > 4:
+            continue
+        for i, j in combinations(range(4), 2):
+            for a, b in product((-1, 1), repeat=2):
+                corners = [tuple(y+int(k == i)*di+int(k == j)*dj
+                                 for k, y in enumerate(v))
+                           for di in (0, a) for dj in (0, b)]
+                radius = max(abs(y) for z in corners for y in z)
+                test("face_in_cube", radius <= 5)
+                outward += int(radius > 4)
+    test("radius_four_misses", outward == 8*3*2)
 
 
 def geometry():
@@ -106,6 +123,7 @@ def coercivity():
 
 
 if __name__ == "__main__":
+    neighborhoods()
     geometry()
     tails()
     gradient()
