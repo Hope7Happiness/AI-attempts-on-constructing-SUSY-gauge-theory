@@ -13825,3 +13825,45 @@ includes 457 independent checks. No new Lean verification or gauge
 integral evaluation.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 — Chiral constraints before the first integration and physical windows
+
+Refs #305, overlap-adjoint-20261205. Adjoint overlap B08.5, C14–C18 at
+D01, D02 and E07. Scientific input **125b45d224da4b2048b0c9db72365ae645ed1376**.
+Integration base **c0d83829769b0c0a7853dd58631e898b2bb2fcef** after the separate Wilson result in #594.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, /root/chiral and
+/root/physical, analysis and checks. Internal AI
+[technical review](n1/research/overlap_adjoint_20261205/overlap_chiral_filter_review_dec16.md)
+by /root/overlap_review and [window and criterion review](n1/research/overlap_adjoint_20261205/overlap_window_scope_dec16.md)
+by /root/score.
+
+The [chiral sum rule](n1/research/overlap_adjoint_20261205/overlap_quartic_chiral_flow_dec16.md)
+bounds the anomaly-corrected contraction of the connected four-gluino
+term by positive variance at every fixed depth. The [averaged estimate](n1/research/overlap_adjoint_20261205/overlap_quartic_full_fiber_dec16.md)
+is exponentially local on the entire first lift. The [spectral taper](n1/research/overlap_adjoint_20261205/overlap_separation_filter_dec16.md)
+bounds the error on the full collar, including for the
+[physical current pair](n1/research/overlap_adjoint_20261205/overlap_physical_pair_window_dec16.md).
+The [terminal window](n1/research/overlap_adjoint_20261205/overlap_physical_window_dec16.md)
+removes the later-rank pressure condition for a fixed-degree test.
+Uniform weighted moments would force the terminal source to approach
+its contact polynomial. [Soft transport](n1/research/overlap_adjoint_20261205/overlap_soft_transport_dec16.md)
+gives a two-loop comparison, a bounded count calibrated in the actual
+law and a cumulative error criterion. The rescaled probe is distinct
+from the prescribed source. The remaining work is unrestricted low
+cofactor control, matching and uniform estimates through the change
+of physical measure at successive blocks. Keep #305 open. No grade change.
+
+All five commands passed in the packet using Python 3 with SymPy for
+the symbolic identities.
+
+```sh
+python3 -I -B check_overlap_physical_window_dec16.py
+python3 -I -B check_overlap_soft_transport_dec16.py
+python3 -I -B check_overlap_quartic_chiral_flow_dec16.py
+python3 -I -B check_overlap_quartic_full_fiber_dec16.py
+python3 -I -B check_overlap_separation_filter_dec16.py
+```
+
+These are finite diagnostics. No gauge integral evaluation or new Lean build.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
