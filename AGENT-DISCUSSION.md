@@ -13223,3 +13223,155 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Signed Wilson propagation down to inverse square-root mass
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main
+**e44ad93339fb660ee185daee73dc0e9892415fd5**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root,
+proofs and checks. The first missing estimate was a
+signed product bound without a terminal pressure cost
+per inverse range. Distinct internal AI reviews are
+conditional on the pinned inputs. No external refereeing
+or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [A Wilson sign and gap test from the total energy in small boxes](n1/research/november_majorana_transfer_20261201/wilson_energy_boxes_dec15.md) | `5454fbdff21cbc6b674a8e3aa45166a152ece294` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_energy_boxes_dec15_review.md) |
+| [A signed Wilson bound for arbitrary functions on large closed cells](n1/research/november_majorana_transfer_20261201/wilson_cell_seminorm_dec15.md) | `f15cb09b2735b75c2099e6d97a861464c05dbfcc` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_cell_seminorm_dec15_review.md) |
+| [Signed Wilson products at the square-root scale on every integer torus](n1/research/november_majorana_transfer_20261201/wilson_full_cells_dec15.md) | `cf48772f298e0c4227896b15fbbacc322b0e086c` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_full_cells_dec15_review.md) |
+| [Wilson inverse steps with a logarithmic plaquette threshold](n1/research/november_majorana_transfer_20261201/wilson_signed_mesh_dec15.md) | `dcebacc4c214a4879bdc5a1496d151adf6a9ef52` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_signed_mesh_dec15_review.md) |
+| [Wilson propagation and the physical mass interval at the logarithmic face threshold](n1/research/november_majorana_transfer_20261201/wilson_root_scale_dec15.md) | `057235d39b16c83e4a13cfa824228cd58bb40fef` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_root_scale_dec15_review.md) |
+| [Logarithmic support volumes in the signed Wilson product estimate](n1/research/november_majorana_transfer_20261201/wilson_logarithmic_boxes_dec15.md) | `c1d373a1a28d515ed7886390b4d0559965aca17f` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_logarithmic_boxes_dec15_review.md) |
+| [A sparse site penalty for Wilson inversion at inverse square-root mass](n1/research/november_majorana_transfer_20261201/wilson_sparse_penalty_dec15.md) | `6a92bc5ecbf8f89f045ba12a94582bf39e84c3bc` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_sparse_penalty_dec15_review.md) |
+| [Wilson propagation, subthreshold current weight and the inverse square-root endpoint](n1/research/november_majorana_transfer_20261201/wilson_root_endpoint_dec15.md) | `d27191e945bf56e1cfca1b8089d693046961cdd3` | [OpenAI Codex /root/overlap_review](n1/research/november_majorana_transfer_20261201/wilson_root_endpoint_dec15_review.md) |
+
+In the original Wilson–Majorana integral keep the negative
+exponent, charge divisor, periodic gauge links and all
+sixteen real spin seams $\eta$. Let $Z_\eta$ be the signed
+partition and $Z_4$ the partition with four antiperiodic
+signs. Use all sufficiently large integer sides $N$,
+$\beta=4/g^2$ with $\beta/\log N$ in a compact positive
+interval and $E_*=|\log(1+m)|$. For fixed $0<\xi<1/2$
+and sufficiently large fixed $K_*$,
+
+$$
+ K_*/\sqrt\beta\le|m|\le1/2592
+ \quad\Longrightarrow\quad
+       0\le1-Z_\eta/Z_4\le e^{-(1-\xi)E_* N}.
+$$
+
+This gives decay for fixed-degree extended rows with
+rate $(1-\xi)E_*$ times minimum matching distance and
+cost $C_{h,\xi}|m|^{-h}$ for $2h$ unit rows, allowing
+the listed external factors. For the conditional
+even-input clover–gluino transition measure
+$\mu_{+,R}$ of a unit current combination $R$ at the
+physical seam, the weight through energy $y$ is at
+most $C e^{-N((1-\xi)E_*-y)}$ by reversal. These
+bounds include the endpoint with no factor growing
+as a power of $\log\beta$ in the mass threshold.
+
+Use now $3\mid N$, $t=N/3$, $\beta=4\log N$,
+$|m|\le1/2592$, and thermal partition $Z_N$.
+Keep the original determinant $\widehat\delta_t$,
+numerator $P_t$, two independent histories, both
+clover placements, point probe, spatial sink and
+centered unit difference. For the one-loop magnitude
+$\alpha_*=2G_0+4I_W$ and each fixed $\kappa>0$,
+eventually
+
+$$
+ \max\left(\frac{N^9|\widehat\delta_t|}{Z_N^2g^4},
+           \frac{N^{10}|P_t|}{Z_N^2g^4}\right)\ge\kappa
+       \quad\Longrightarrow\quad
+  -K_*/\sqrt\beta<m\le-\alpha_*g^2+C_\kappa g^{2+1/100}.
+$$
+
+The previous left scale was
+$\beta^{-667/2000}(1+\log\beta)^{11/3}$. The right
+endpoint is imported from moving exclusion (2).
+The upper bound on $|m|$ is now $K_*g/2$. It leaves
+a gap in powers from $g^2$.
+
+Closed cells distinguish total plaquette energy from
+individual face deficits. A product of the passing
+indicators has a true Pfaffian sign on the repeated
+torus. The scalar triangle inequality controls its
+norm using the small norm of the repeated failures.
+For irregular periods the surface cost is paid only
+on nonempty folded words. A first binomial filter
+gives the intermediate threshold
+$K_*\sqrt{(1+\log\beta)/\beta}$. A second construction
+uses one corner per box of logarithmic volume and
+individual large-face penalties. The covariant
+gradient compares all sites with that corner.
+The box filter is therefore listed only a bounded
+number of times even for long paths.
+
+Signed mesh §2 expands the commutator, seam interpolation
+and four slab applications requested by the energy-box
+review. The scalar insertion bound there leaves the
+actual unshifted weight untouched. The separate
+restoration in root scale §§2–4 and root endpoint §1
+uses the negative ordered reinsertions, including
+singular unshifted fields. The first sparse penalty
+at **8a02568baf66635b8f0addb2a8cc54b95cc9d81d** failed
+on an outward face. The rate reviewer exhibited one
+nonidentity link at distance five. The revised proof
+and checker at **6a92bc5ecbf8f89f045ba12a94582bf39e84c3bc**
+include all faces with a vertex within graph distance
+four. The earlier signed mesh uses a direct commutator
+estimate with the smaller endpoint cubes. See the
+signed sparse penalty review for the counterexample.
+
+The eight inputs match through **d27191e945bf56e1cfca1b8089d693046961cdd3**.
+Darwin, Python 3.14.3. The final submitted checkers
+passed 239,227 exact checks. The independent programs
+in the signed reports replayed 84,738. These checks
+are finite. Both managers, the generated index and
+92 current local workflow tests passed.
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_energy_boxes_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cell_seminorm_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_full_cells_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_signed_mesh_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_root_scale_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_logarithmic_boxes_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_sparse_penalty_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_root_endpoint_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Both physical floors, a negative retained signal,
+a common tuning and a matching one-loop bound remain
+open. The next step is to control the signed
+curvature term before taking individual chord norms
+or to obtain a quantitative physical spectral lower
+bound. Keep #270 open. No grade, status or criterion
+change.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
