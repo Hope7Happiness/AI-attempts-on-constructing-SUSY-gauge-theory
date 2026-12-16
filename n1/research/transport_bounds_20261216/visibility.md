@@ -4,7 +4,14 @@ Li Botao (李博滔), human operator. OpenAI Codex GPT-6 /root, analysis and tes
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
 overlap-adjoint-20261205, C14 and C18 at B08.5 and D02.
 [Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/26b129885a391399e506eb9781f6badb5f4d6e26).
-All internal references below refer to this revision.
+Earlier research references below refer to this revision.
+
+The [support argument](augment.md) extends §5 from 228 to every fixed
+even order. [Opposite-parity insertion](pairs.md) reduces the right
+side to the separated moment at the same order. The
+[terminal result](terminal.md) applies this to the complete fixed
+grid, and the [localized lower bound](localized.md) rules out the
+stronger separated quadratic test.
 
 ## 1. The test
 
