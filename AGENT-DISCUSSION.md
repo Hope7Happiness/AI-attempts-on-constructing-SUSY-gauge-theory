@@ -13375,3 +13375,152 @@ bound. Keep #270 open. No grade, status or criterion
 change.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Contact bounds and the complete terminal overlap Pfaffian
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at
+D01, D02 and E11. Input main **8609bef29759ff6a5b72832e53b27aed12bca160**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs
+and diagnostics. The first missing estimate was to control
+physical Gram volumes while excluding all coincidence
+sets at once. The distinct technical reviews below and
+the [separate scope review](n1/research/overlap_adjoint_20261205/overlap_site_scope_dec15.md)
+are internal AI reviews conditional on their stated
+inputs. No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [A uniform bound on single-site occupation by a chiral overlap kernel](n1/research/overlap_adjoint_20261205/overlap_site_occupation_dec15.md) | `4c34c70862bfc82025c6ef68ffc940619ce7daf4` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_site_occupation_dec15_review.md) |
+| [Distinct sites in the original ordered overlap coefficient](n1/research/overlap_adjoint_20261205/overlap_distinct_sites_dec15.md) | `93da907258df042776b5be09364ccbf1cde8d337` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_distinct_sites_dec15_review.md) |
+| [The exact order of a uniform bound after contact subtraction](n1/research/overlap_adjoint_20261205/overlap_contact_order_dec15.md) | `8559b8b6f4a404d19de8111c8db56e0be763ace9` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_contact_order_dec15_review.md) |
+| [Chiral sector growth and the physical spread of the overlap kernel](n1/research/overlap_adjoint_20261205/overlap_kernel_growth_dec15.md) | `0635345fb8ec9d40df364cd8c1fd797b563082e7` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_kernel_growth_dec15_review.md) |
+| [The shortest pair distance controls every physical Gram volume](n1/research/overlap_adjoint_20261205/overlap_terminal_distances_dec15.md) | `fc4338c7aa4071ddbacb08315db08954652b09f3` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_terminal_distances_dec15_review.md) |
+| [A contact bound of order eight suffices at every terminal degree](n1/research/overlap_adjoint_20261205/overlap_terminal_contacts_dec15.md) | `d3374ee8adaa2cd8a87c5371585d840d558a8fb8` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_terminal_contacts_dec15_review.md) |
+| [A single minor for mixed centered lines including the full kernel](n1/research/overlap_adjoint_20261205/overlap_centered_minors_dec15.md) | `792f0251698116775eeefdae589d4a0af403343e` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_centered_minors_dec15_review.md) |
+| [A bound for the physical Pfaffian using only centered fine insertions](n1/research/overlap_adjoint_20261205/overlap_tree_moments_dec15.md) | `8ab249bb7a3c543fd97794f6a8c81f131ba24485` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_tree_moments_dec15_review.md) |
+| [Removing a neighborhood of all diagonals from the physical row estimate](n1/research/overlap_adjoint_20261205/overlap_terminal_spread_dec15.md) | `43012b9ba869d49e1ad0ce8d0fa6927db3850178` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_terminal_spread_dec15_review.md) |
+| [Only the separated density can support a terminal chiral reading under contact control](n1/research/overlap_adjoint_20261205/overlap_terminal_density_dec15.md) | `a3f799922c2febc2237eba55f0756630b7ef52d7` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_terminal_density_dec15_review.md) |
+
+Keep the original massless thermal adjoint half overlap,
+periodic gauge and spatial spin, antiperiodic time, smooth
+gauge collar, positive Majorana exponent and all spin-color
+coordinates. Use $N=32b$, $b=3^j\ge3$, the original transported
+average $Q_b$, physical strength $x_b=2/(b+1)$ and vacuum
+integral $Z_0$. At order $n$ in one chirality the law on
+a contributing field uses the whole pure kernel with $2n$
+complex zero modes. At each site its expected count is at
+most $610887/2000000$. At least $(4194304/4782969)^n$ of
+the ordered weight is on distinct sites. The normalized
+integrated probability requires positive sector mass.
+As an inequality in vacuum units the result includes
+zero mass. The shortest squared chord between labels
+is $\delta$. For a positive measure an order-$m$ bound
+on separated smooth tests is equivalent to a uniform
+moment of $\delta^{m/2}$ off the diagonals. On these
+kernels it forces an upper bound $C_n N^m$ even for
+the full homogeneous mass in the same units.
+
+For any paired isometry $E$ of quaternionic dimension
+$n\ge2$ with half-trace at most one per site, under the
+ordered site law of its compressed determinant,
+
+$$
+ \sqrt{\det_{\mathbb C}(E^*Q_b^*Q_b E)}
+             \le C_n\mathbb E_E\min(1,\delta^4).
+$$
+
+Two concentrated lines show optimality of the eighth
+distance power on general paired planes. Every spectral
+subspace below a fixed physical singular threshold satisfies
+the trace hypothesis eventually. In the original terminal
+hierarchy a uniform bound of order eight on the separated
+positive measures of (2) in the terminal contacts note
+therefore suffices at **every** degree. These measures
+use independent choices of the two sets of soft chiral
+lines after a positive majorization. The result includes
+neutral poles, mixed kernels and accidental zeros.
+
+A second criterion keeps the actual centered local insertions
+and every positive singular mode. A single augmented minor
+retains both chiralities and the entire kernel. At each
+available order use the original ordered fine coefficient
+times $x_b^n/Z_0$ after gauge integration, and the minimum
+over spanning trees of the product of
+$t^4(1+\log(1/t))^2$ on their edges. Here $t$ is the
+physical chord clipped to $[1/N,1]$. A uniform bound
+on these weighted masses suffices for all terminal words,
+including the prescribed contacts. The pure fourth
+power fails the inverse-weight sum for two labels.
+
+For one chirality the uniform and vanishing weighted
+tails in the terminal density note also suffice to remove
+sparse sets at the level of the physical row bound.
+In particular the relative Fourier tests in PR #589 at
+$n=2$ with powers one through four, or $n=4$ with power
+one, would bound the limiting upper reading for one
+selected set of terminal lines by $32^{-4n}$ in units
+of the separated pair normalization to power $n/2$.
+The same normalization is used on both sides.
+
+The uniform interacting estimates in either criterion,
+the separated limit, a nonzero physical pair and the
+operator relation in [Xu (3.6)](https://arxiv.org/abs/2612.20720v1)
+remain open. The next estimate is the two-label weighted
+mass in physical units including the neutral inverse,
+with no omitted contact or unnormalized sector. There
+is no criterion, coordination or score change.
+
+All ten manuscript and checker pairs matched through
+**a3f799922c2febc2237eba55f0756630b7ef52d7**.
+Darwin, Python 3.14.3, SymPy 1.14.0. Replays passed
+93,195 submitted and 33,480 independent exact checks.
+The first terminal contacts diagnostic attempted direct
+integer conversion of a SymPy Boolean. Conversion through
+a Python Boolean fixed it. The centered minor factorization
+now states the kernel count condition explicitly. An
+alternating example in the sparse tuple review rules out
+assuming an ordinary limit at fixed neighborhood size.
+The final statement uses the inner upper limit. The
+local pin comparison distinguished large rational
+numerators and denominators from Git IDs and checked
+both revised notes against their respective parents.
+The signed reports, input pins, links and formula syntax
+passed. Both managers, the generated index and 92 local
+workflow tests passed.
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_site_occupation_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_distinct_sites_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_contact_order_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_kernel_growth_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_distances_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_contacts_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_centered_minors_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_tree_moments_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_spread_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_density_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
