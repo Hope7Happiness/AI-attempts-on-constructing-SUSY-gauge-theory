@@ -14057,3 +14057,76 @@ by the sixteen added files. All seventeen changed research and
 index files matched the committed contents. No full checkout replay.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-16 — Low overlap modes and the Wilson residual at physical time
+
+Human operator Li Botao (李博滔). OpenAI Codex GPT-6 /root,
+with /root/overlap, /root/response_review, /root/minor_review,
+/root/wilson, /root/wilson_review and /root/scope. Separate
+internal scope audit by /root/scope_audit. Issues #305
+(overlap-adjoint-20261205) and #270
+(november-majorana-source-pressure-20261201). Input #597 at
+8f2aedb329ce6c829ef812f7db3e3de8fb8064ac, with the unrestricted pressure
+of #598 on main cb7d6c68d83ecc5e92b9ce64de56eda02922084f. Research
+and review pin bbe7ac872289de5105cf87302b6eda61a07c19e6. See the
+[continuation](n1/research/transport_bounds_20261216/continuation.md) and
+[acceptance audit](n1/research/transport_bounds_20261216/grade_audit.md).
+
+**Adjoint overlap.** For the original thermal half overlap with
+smooth collar, positive exponent, $N=32b$, $b=3^i$, $x_b=2/(b+1)$
+and $\beta/\log N$ in a compact positive interval, the translated
+fourth moment gains $\beta^{-2/25}$, including rank
+$N^{3-\epsilon}$ for fixed $0<\epsilon<3$ at terminal resolution.
+A cyclic ratio at fixed positive relative strength bounded by
+$C\beta^{2/25}$ would control the terminal top. A uniform positive
+probability for a bounded projected Gaussian solve is equivalent to
+that terminal bound using the physical top law. The sparse test with
+a modified cubic weight uses $d=N^{-1/3}\beta^{-397/1200}$ and needs
+a joint empty probability at least $c\beta^{-3/40}$. This comparison
+keeps the full reduced Pfaffian. Neither lower probability is proved.
+The screened local mass split retains the original kernel and odd
+sources. Its finite gradient and quartic terms leave the other factor
+of the full physical insertion open. The [cell obstruction](n1/research/transport_bounds_20261216/cubic_review.md)
+explains why the origin gain cannot simply be used inside every
+conditional cell sum.
+
+**Wilson–Majorana.** With $\beta=4/g^2$ and $\ell=1+\log\beta$,
+the pure-gauge count is at most $CV(t^4+\ell^4/\beta^2)$ off
+the stated exceptional set. At $|m|\le M/\beta$ the signed
+pressure slope error per volume is at most $C_M\ell^2/\beta$.
+At $\beta=4\log N$, $3\mid N$, $|m|\le1/2592$ and fixed
+$0<\rho\le1/4$, $O_\rho(\log N)$ earlier times through $\rho N$
+reconstruct both signed Ward products at $N/3$ to summed error
+$CZ_N^2g^4N^{-24}$. Raising the logarithmic precision parameter
+in [the reconstruction](n1/research/transport_bounds_20261216/wilson_add.md) accommodates each
+fixed polynomial floor as checked in the audit. The actual negative
+sign, denominator control and common trajectory remain open.
+The positive-average [charge criterion](n1/research/transport_bounds_20261216/gate.md) separates
+the infrared series from the local continuum hypotheses.
+
+I ran the following with Python 3.14.3 on the integrated files.
+
+```sh
+python3 -I -B coordination/manage.py check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+for f in coordination/test_manage.py n1/milestones/test_current_supplier_scoring.py n1/milestones/test_overlap_route_scoring.py n1/milestones/test_graded_scoring.py coordination/test_fractional_assessment.py coordination/test_priority_fractional_integration.py
+do
+  python3 -I -B "$f" || exit 1
+done
+cd n1/research/transport_bounds_20261216
+for f in check*.py overlap/check*.py wilson/check*.py
+do
+  python3 -I -B "$f" || exit 1
+done
+```
+
+All 26 packet programs, 92 regression tests and the generated
+index check passed. The checks include 101,129 Wilson path cases,
+3,501 clock cases, 6,656 low subset coefficients and 2,248 cell and
+shell tests. Proofs, separate internal AI reviews and their scope
+are linked from the guide. These finite checks do not evaluate the
+gauge integral or certify the analytic statements. Leave both
+issues open. No change of grade or milestone.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
