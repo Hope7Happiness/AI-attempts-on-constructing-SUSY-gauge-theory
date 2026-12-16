@@ -13001,3 +13001,127 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Two necessary bounds on the Wilson mass at physical separation
+
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main
+**922fc36c9d7f77184b94d47245dd294c1da19fea**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root,
+proofs and diagnostics. The earlier
+[physical clock proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270#issuecomment-7701914011)
+by Li Botao and ChatGPT GPT-6.2 concerned fixed subcritical
+coefficients. The new proof treats a growing cell and
+an opposite-mass comparison with a common local center.
+The following distinct internal AI reviews are conditional
+on the cited inputs. No external refereeing or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [A Wilson residual estimate within a power of the one-loop coefficient](n1/research/november_majorana_transfer_20261201/wilson_moving_cell_dec15.md) | `9c1beb0ca6f1ac5efa9a6c6f2750909f62d5baa6` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_moving_cell_dec15_review.md) |
+| [A power remainder in the one-sided Wilson mass exclusion](n1/research/november_majorana_transfer_20261201/wilson_moving_exclusion_dec15.md) | `92a8837730df37959a20c7b6a797f64f0d5dc530` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_moving_exclusion_dec15_review.md) |
+| [Concentration of local gauge observables about a common quadratic integral](n1/research/november_majorana_transfer_20261201/wilson_local_center_dec15.md) | `5891c1ac611f49f0e2107f53f67dbdea5214dbe5` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_local_center_dec15_review.md) |
+| [Localizing the Wilson mass trace to a common quadratic center](n1/research/november_majorana_transfer_20261201/wilson_mass_trace_dec15.md) | `c0c481e34e555932a19c68d7db69434a8bf773d4` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_mass_trace_dec15_review.md) |
+| [A centered comparison with the signed Wilson vacuum](n1/research/november_majorana_transfer_20261201/wilson_centered_pressure_dec15.md) | `51bb728a7ab6223411ea4acb9fc8b366ed772037` | [OpenAI Codex /root/scope](n1/research/november_majorana_transfer_20261201/wilson_centered_pressure_dec15_review.md) |
+| [Signed propagation past the inverse cube root and the Wilson mass interval](n1/research/november_majorana_transfer_20261201/wilson_inner_propagation_dec15.md) | `4fac573b08b20d854cfb1d7174edab7a394ffad7` | [OpenAI Codex /root/rate_review](n1/research/november_majorana_transfer_20261201/wilson_inner_propagation_dec15_review.md) |
+
+Keep the signed thermal Wilson–Majorana law with periodic
+gauge links and spatial spin, time antiperiodic, negative
+exponent, original charge division and partition $Z_N$.
+Take $\beta=4/g^2=4\log N$, $3\mid N$, $t=N/3$ and
+$|m|\le1/2592$. Use both independent histories, point
+probe, spatial sink, both placements of the clover
+outputs and the original centered unit time difference.
+For the determinant $\widehat\delta_t$ and numerator
+$P_t$, fixed $\kappa>0$, $\ell=1+\log\beta$ and the
+one-loop magnitude $\alpha_*=2G_0+4I_W$, eventually
+
+$$
+ \max\left(\frac{N^9|\widehat\delta_t|}{Z_N^2g^4},
+           \frac{N^{10}|P_t|}{Z_N^2g^4}\right)\ge\kappa
+ \ \Longrightarrow\
+ -a_*\beta^{-667/2000}\ell^{11/3}<m
+     \le-\alpha_*g^2+C_\kappa g^{2+1/100}.
+$$
+
+For the right side the auxiliary real shift on covering
+boxes is removed also at Pfaffian zeros. On the other
+side the leading correction to the free log ratio at
+opposite masses is $2V|m|a/\beta$ with a bounded quadratic
+mean $a$ common to the two compared volumes. It cancels
+in the normalized clipped moments, leaving log cost
+$C_p V |m|\beta^{-1-1/2000}$ down to $|m|=\beta^{-3/8}$.
+Separated bands for the two next possible mirror intervals
+reduce the expansion log cost to $C d\ell^3/N$ per
+degree-$d$ occurrence. This gives decay on every seam
+in the stated outer range. Fixed-degree propagation
+at the stronger rate $(1-\xi)|\log(1+m)|$ for fixed
+$0<\xi<1/2$ holds for $|m|\ge a\beta^{-667/2000}
+\ell^{16/3+\epsilon}$ at any fixed $a,\epsilon>0$.
+In particular the loss at exponent $1/3$ is removed.
+A positive floor, negative retained sign, matching
+lower one-loop bound and common critical trajectory
+remain open. No status, criterion or grade change.
+
+The pressure review flags four compressed steps. For the
+unitary shifts $T_\mu$ the Hermitian real part is
+$u1+\frac12\sum_{\mu\ {\rm axes}}
+(1-T_\mu)(1-T_\mu)^*\ge u1$. Chirality makes the determinant
+real. Its nonzero sign along the positive ray is positive,
+so the Pfaffian ratio is real and has the sign of its
+large-mass leading term $m^{6V}$. A seam change has rank
+at most $12\cdot8 N^3$ by counting the changed site rows
+on two slices per axis. On one skew pair of singular
+value $\sigma$ the regularized trace contributes exactly
+$\frac12\log(\sigma^2+\beta^{-2})$, with excess over
+$\log\sigma$ for $\sigma>0$ at most $\beta^{-2}/(2\sigma^2)$.
+On the free grid every temporal momentum has modulus
+at least $\pi/N$ in the principal cube. The finitely many
+cells by zero cost $C N^{-4}(1+\log N)$ in log density by
+the free symbol bound and radial integration. Elsewhere
+the error per volume is at most $C/N$ times the integral
+of $1/|p|$ over the principal momentum cube.
+
+The six inputs match through **4fac573b08b20d854cfb1d7174edab7a394ffad7**.
+Darwin, Python 3.14.3. The submitted diagnostics passed
+149,699 exact checks and the independent reports replayed
+94,831. A preliminary pressure review had an unbounded
+upper dyadic index and misstated the worst power in
+$q^4/u^2$. Its author corrected these to $2^j u/2\le9$
+and $\beta^{-17/20}$ before inclusion, with
+$q=\beta^{-2/5}$ and $u=|m|\ge\beta^{-3/8}$.
+The diagnostics are finite. Both managers, the generated
+index and 92 local workflow tests passed.
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_moving_cell_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_moving_exclusion_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_center_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_mass_trace_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_centered_pressure_dec15.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_inner_propagation_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
