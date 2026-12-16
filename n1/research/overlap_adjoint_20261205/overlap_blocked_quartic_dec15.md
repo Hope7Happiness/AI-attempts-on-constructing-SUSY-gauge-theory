@@ -233,7 +233,9 @@ down to its gap, giving the same bound with $S_N$ omitted.
 Thus the two exchanges together cost at most the right
 side of (7) with enlarged constant in the absolute
 comparison, retaining all terms. When $a u_0\le1$ this
-is at most $C_1(e+e^2)$ since $V u_0^4\ge1$ eventually.
+is at most $C_1(e+e^2)$. Indeed $a^4\le u_0^{-4}$ and
+$V u_0^6\ge1$ eventually give $a^6/V\le (a u_0)^2$,
+while $V u_0^4\ge1$ gives $a^6 S_N/V\le e^2$.
 
 ## 5. Product of the two local readings
 
