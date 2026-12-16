@@ -19,8 +19,11 @@ $Z_{\rm g}$ and $\ell=1+\log\beta$.
 Here take $H$ to be the largest power of two at
 most $\beta^{1/9}$. We prove both statements below.
 
-* Local moments (1)–(4) hold with this $H$ for
-  $2H\mid N$, $32s\mid H$. In particular for any
+* Local moments (1), (2) and (4) hold with this $H$
+  for $2H\mid N$, $32s\mid H$. Its (3) retains the
+  linear decomposition and final remainder bound,
+  with the intermediate estimate replaced by (4)
+  below. In particular for any
   deterministic list of $j$ rectangles $Q$ with
   bounded site overlap and $s$ through $8s$ sites
   per axis, keeping their own smaller tree frames,
