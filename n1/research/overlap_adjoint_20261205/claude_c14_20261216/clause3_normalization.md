@@ -177,6 +177,8 @@ $$
 | 27 | 0 | $2.21\cdot10^{-4}$ | $3.50\cdot10^{-3}$ | $2.09\cdot10^{-2}$ |
 | 27 | $\pi/8$ | $2.21\cdot10^{-4}$ | $1.80\cdot10^{-3}$ | $8.69\cdot10^{-3}$ |
 
+(Lower bounds from the $k$ smallest values only. Full sorted list, $c=3,\theta_0=0$: $\vartheta=10^{-3}$: $1.25\cdot10^{-4}$; $\vartheta=0.1$: $0.206$ — `review_codex_601_607/review.md`.)
+
 $$
 \frac{pg_h^2}{16}<\frac{1}{16\cdot97^2}=6.64\cdot10^{-6}<2.1\cdot10^{-4}\le\delta_f
 \qquad(\forall\,0<h<H<\pi,\ \forall K_0).
