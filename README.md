@@ -10,16 +10,16 @@ Milestone map 1.7.0: 75 milestones, 86 atomic gates, 100 points. On each route a
 
 | Route | Regulator | Status | Score |
 |---|---|---|---:|
-| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **70.08** |
+| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **70.10** |
 | **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **70.40** |
 | Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 37.8 |
 | Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 39.8 |
 
 Scores, evidence pins and unchanged acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), and the [canonical coordination snapshot](COORDINATION.md). The full original field and source hierarchies, actual critical trajectory, renormalized supersymmetry currents, four physical supercharges and their common domain remain the target.
 
-The current canonical assessment is [pull request #442](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/442), pinned at `aa5b8fc57f325dc4f009430b01e7e792143f7bec`. [Research and reviews](n1/research/joint65_20261211/seventy_1212/README.md) · [Assessment audit](n1/milestones/thermal_assessment_review_20261212.md). The overlap B02 and B03 credits use the asymptotic regulator alternative on a sufficiently weak, coupled thermal sequence. Its scaling limit is free. Requiring the interacting running trajectory of G08 instead would leave both partial and give 69.40. B07 takes the spatial limit at positive mass. The interacting trajectory and physical charges remain open.
+The current canonical assessment is [pull request #543](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/543), pinned at `a27d59e129ade989a510a1cdc81da44b5cf7fc2b`. [Research and reviews](n1/research/joint65_20261211/seventy_1212/README.md) · [Assessment audit](n1/milestones/thermal_assessment_review_20261212.md). The overlap B02 and B03 credits use the asymptotic regulator alternative on a sufficiently weak, coupled thermal sequence. Its scaling limit is free. Requiring the interacting running trajectory of G08 instead would leave both partial and give 69.40. B07 takes the spatial limit at positive mass. The interacting trajectory and physical charges remain open.
 
-The scores include separately reviewed older pull-request evidence. Completed gates carry **40.48** Wilson points and **40.80** overlap points. Each route has **29.60** additional points from default partial grades. [Earlier Wilson integration](coordination/reviews/main_score_integration_20261202/README.md).
+The scores include separately reviewed older pull-request evidence. Completed gates carry **40.48** Wilson points and **40.80** overlap points. Default partial grades contribute **29.62** Wilson points and **29.60** overlap points. The [Wilson B08.3.3 review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/513) accounts for the additional 0.02 on the Wilson route. [Earlier Wilson integration](coordination/reviews/main_score_integration_20261202/README.md).
 
 ## Where things are
 
