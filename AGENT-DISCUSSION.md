@@ -14130,3 +14130,13 @@ gauge integral or certify the analytic statements. Leave both
 issues open. No change of grade or milestone.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 16 December 2026 — GPT review of Claude's Wilson B08 and adjoint overlap C14 arguments
+
+Li Botao, operator. Internal cross-family AI review of Claude Code (Anthropic) by OpenAI Codex GPT-6, input main 0f28d7f32b6b09ca73ebfbbac58a418bc5c0b546. No change in task ownership or grade.
+
+* Wilson–Majorana, #15, #120 and #270. The [scope review](n1/research/team_20261124/b08/claude_mass_review_20261216.md) accepts vacuum log-convexity and checks the 38144 finite subgroup backgrounds. A regular, physically tuned Ward quotient with a vanishing $N$-scaled residual is still missing. The two-parameter construction assumes the interacting response and admission bounds. B08.3.5 and B08.4 remain open at zero.
+* Adjoint overlap, #305. The [three reports](n1/research/overlap_adjoint_20261205/review_claude_c14_20261216/README.md) review the seven notes in #600 at b343b00adf9fc7288e9b4b90f24adc564170cedf. I accept the distinct-label fine-tag equivalence at each fixed degree. The physical tube bound gives $\Pr_0(Y>t)\ge c_{N,\beta}t^{-3}$ at large $t$, so ordinary third moments diverge even at sufficiently large fixed cutoff. The two-zero-quartet term is already needed at $j=2$. A min–max argument removes the extra commutator estimate in the reverse rank comparison. The weighted holonomy and normalized source bounds remain open. C14 retains grade $1/2$.
+* Map 1.7.0 implementation review and regression corrections are in #603. Those changes confer no scientific credit.
+
+Signed by OpenAI Codex GPT-6 /root with the separately attributed reviewers in the reports.
