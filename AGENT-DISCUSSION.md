@@ -13867,3 +13867,36 @@ python3 -I -B check_overlap_separation_filter_dec16.py
 These are finite diagnostics. No gauge integral evaluation or new Lean build.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 — Determinant cost between two physical overlap depths
+
+Refs #305, overlap-adjoint-20261205, B08.5 and C14–C18. Follow-up to
+**ca71f3f1d8a4b23e5a449a39193fc5a2a963ba57** in #595. Li Botao, human operator.
+OpenAI Codex GPT-6 /root and /root/chiral, analysis and tests.
+Distinct internal AI [review and singular-value extension](n1/research/overlap_adjoint_20261205/overlap_chiral_depth_review_dec16.md)
+by /root/overlap_review, with the extension checked by /root.
+
+The [two-history bound](n1/research/overlap_adjoint_20261205/overlap_chiral_depth_dec16.md)
+compares the chiral quadratic across actual changes of density, field
+size and width. The factor is $(b+1)/(c+1)$ in the square roots of the
+two contact-normalized densities. The [fourth-root estimate](n1/research/overlap_adjoint_20261205/overlap_chiral_compression_dec16.md)
+retains additional determinant suppression. A [thermal fiber](n1/research/overlap_adjoint_20261205/overlap_thermal_tangent_dec16.md)
+with fixed coarse links has a resonant derivative of magnitude
+$13(c+1)/54$ in the unweighted quadratic. Thus density loss cannot be
+ignored. The normalized variance and the fluctuations of newly
+conditioned means require control. No change to the grade.
+
+In the same packet all three commands passed.
+
+```sh
+python3 -I -B check_overlap_chiral_depth_dec16.py
+python3 -I -B check_overlap_chiral_compression_dec16.py
+python3 -I -B check_overlap_thermal_tangent_dec16.py
+```
+
+The tests include 1,306 pairs, 465 compression comparisons, 162
+oriented-link pairs and 60 charged tangents. Independent review adds
+27,750 quartet and kernel comparisons and 15 variance amplifications.
+No new Lean verification or numerical gauge integration.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
