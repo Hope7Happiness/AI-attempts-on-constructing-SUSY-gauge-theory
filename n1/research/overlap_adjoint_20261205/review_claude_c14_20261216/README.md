@@ -73,4 +73,31 @@ Both runs reproduced all three printed tables apart from elapsed time. The full 
 
 I ran `python3 -I -B s4d.py 4x4x2x4 11 0,0.0004,0.0007,0.002,0.006,0.02` in the same NumPy 2.2.6 environment as an independent seed check. The example in the manuscript does not specify the seed for this script. With seed 11 the number of modes at $t=0.4$ was 24 in all six cases. The largest printed pair-decomposition residual was $1.2\cdot10^{-14}$. Only the first three configurations satisfy the fundamental chord limit $1/120$. This does not establish a measure estimate.
 
+The spectral reviewer used the analytic proof. I separately ran the two-dimensional checks from the directory containing the pinned scripts with numerical thread counts set to one. The following uses seed 11 in each fresh process.
+
+```sh
+for l in 3 9
+do
+  python3 -I -B toy2d_u1.py 36 "$l" 11 free 0
+  for model in perim area
+  do
+    for val in 0.1 0.2 0.3
+    do
+      if [ "$l" = 9 ] && [ "$val" = 0.3 ]
+      then
+        continue
+      fi
+      python3 -I -B toy2d_u1.py 36 "$l" 11 "$model" "$val"
+    done
+  done
+done
+python3 -B toy2d_grad.py 36 3 11
+python3 -I -B s2d.py 24 11 op free:0,perim:0.005,perim:0.01,area:0.01,area:0.02,flux:2,perim:0.05
+python3 -I -B s2d.py 36 11 trace free:0,flux:1
+```
+
+For the last two commands I tested the operator identity and a free/flux trace comparison. Across the seven $24^2$ draws the largest printed operator-identity residual was $4.1\cdot10^{-14}$. At $36^2$ with one unit of flux, $t=0.03$ selects one mode. Its printed gradient offset is $0.004845$, compared with $0.00484$ from the spin term. These are finite checks on specified examples.
+
+All $49+35=84$ spectral threshold rows passed the interlacing check. The two output files matched the pinned text after removal of the elapsed-time lines. The largest printed absolute rank-identity residual was $1.1\cdot10^{-14}$. The gradient output matched Git blob `d0bef063c8f79644a40dfba3a2c6b0a5681b4530` byte for byte. All 25 reported rows satisfied the block Poincaré bound. I did not use these finite rows to assert uniformity of any interacting estimate.
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao on 16 December 2026.
