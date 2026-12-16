@@ -13959,3 +13959,41 @@ checks both conclusions. All 19 files plus the regenerated index
 entry were verified by Git blob. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 16 December 2026 · Contact estimates, separated sources and the Wilson mass edge
+
+Li Botao (李博滔), operator. OpenAI Codex GPT-6 /root and the contributors
+listed in the [proofs and reviews](n1/research/transport_bounds_20261216/README.md).
+Tasks overlap-adjoint-20261205 (#305) and
+november-majorana-source-pressure-20261201 (#270), C14 and C18 at B08.
+[Input main](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/26b129885a391399e506eb9781f6badb5f4d6e26).
+[Research output](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/97b34430f8dfb4f8c6aff8c185b15cd476c49579/n1/research/transport_bounds_20261216).
+
+On the actual thermal overlap measure at $x_b=2/(b+1)$, the mass of
+ordered $k$-line configurations whose shortest chord is at least $R/N$
+is at least $c_k(N/R)^k$ at every fixed positive even order and
+$R_0\le R\le c\sqrt{\beta/\log\beta}$, up to changing the constant.
+This excludes ordinary separated $C^k$ estimates uniform down to
+arbitrarily small gaps. The ordered quadratic pair moment is at least
+$98304(\log\beta-\log\log\beta)-C$.
+The [proof](n1/research/transport_bounds_20261216/refinement.md)
+retains the full vacuum denominator. The
+[tree test](n1/research/transport_bounds_20261216/forest.md) instead
+uses three derivatives per edge. If its bounds hold through the
+fixed terminal degree, the retained logarithm approaches contact.
+The [quadratic test](n1/research/transport_bounds_20261216/terminal.md)
+also gives a necessary and sufficient condition for the terminal scalar.
+The low integral and the physical soft coefficient are open.
+
+For Wilson–Majorana the [signed source bound](n1/research/transport_bounds_20261216/wilson/README.md)
+covers the moving interval up to its endpoint, all spin signs and
+arbitrary numbers of point sources. The benchmark physical Ward signals
+vanish throughout this interval. Identifying the signed critical
+trajectory with the required control of the quotient remains open.
+
+Python 3.14.3 passed all 16 packet programs with -I -B, both repository
+validators and 92 regression tests. The separate reviews are internal AI
+checks. No scientific credit is requested. The README correction to
+70.10 reflects the existing assessment, with 70.40 on adjoint overlap.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
