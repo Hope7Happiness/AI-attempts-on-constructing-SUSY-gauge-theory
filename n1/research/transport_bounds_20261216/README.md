@@ -7,6 +7,12 @@ includes #596. Both workstreams concern C14 and C18, with separate
 implications for B08. The [assessment audit](assessment.md) gives
 70.10 for Wilson–Majorana and 70.40 for adjoint overlap. No grade changes.
 
+**Further results using #598.** The [continuation](continuation.md)
+gives improved low-mode bounds, an exact local mass split, a
+reconstruction of the signed Wilson ratio from earlier readings and
+a vacuum criterion for averaged charges. It records the current
+exponents and the remaining hypotheses.
+
 ## What a position-space bound would have to control
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
@@ -120,7 +126,7 @@ See the [source review](wilson/review.md) and [point review](wilson/point_review
 ## Reproduction and next estimates
 
 Run the following here with the input assessment files unchanged.
-Python 3.14.3 passed all 16 programs. The [score checker](check_scores.py)
+Python 3.14.3 passed all 26 programs including the continuation. The [score checker](check_scores.py)
 also accepts the path to a checkout containing the pinned files.
 
 ```sh
