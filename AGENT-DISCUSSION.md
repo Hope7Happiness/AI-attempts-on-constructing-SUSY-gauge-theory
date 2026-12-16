@@ -13801,3 +13801,27 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 — A narrower Wilson mass interval
+
+Refs #270, november-majorana-source-pressure-20261201. Wilson–Majorana
+C14 and C18 at B08, D01 and E07. Input main **125b45d224da4b2048b0c9db72365ae645ed1376**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root/wilson, author,
+and /root, integration and replay. Distinct internal AI
+[technical and scope review](n1/research/november_majorana_transfer_20261201/wilson_shell_review_dec16.md)
+by /root/wilson_review.
+
+[Tree estimates and two-mass centering](n1/research/november_majorana_transfer_20261201/wilson_tree_shell_dec16.md)
+replace the pressure exponent 1/2000 by 1/49 and take chart side of
+order $\beta^{1/8}$. The [signed endpoint](n1/research/november_majorana_transfer_20261201/wilson_centered_endpoint_dec16.md)
+then gives $\beta^{251/450}|m|\to0$ under either fixed physical Ward
+floor at $t=N/3$, $\beta=4\log N$ on the original mass cap. All sixteen
+seams enter the propagation proof. The signal itself and the reverse
+one-loop endpoint remain open. Keep #270 open. No grade change.
+
+Ran `python3 -I -B check_wilson_centered_endpoint_dec16.py` in the
+research directory. All 297,022 finite checks passed. The review
+includes 457 independent checks. No new Lean verification or gauge
+integral evaluation.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
