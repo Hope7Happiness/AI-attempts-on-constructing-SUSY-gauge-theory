@@ -94,6 +94,8 @@ Finiteness: `𝒢̃_1` bounded near `u=0`; near a fibre zero set `Z_0` of codime
 Hence (Markov) for every `r>0`: `E_{π_e}f_e ≤ (√2 sin r)^{2k}+π_e(|z|>r)sup_{F_e}f_e` ⇒ `Φ_e ≥ [(√2sin r)^{2k}/sup_{F_e}f_e + π_e(|z|>r)]^{-1}`.
 
 ### 4.2 J5 environments: zero curves in the fibre (Proposition 6, proved)
+
+> Correction (`single_link_fibre/single_link_fibre.md`, Prop 6'): at `α = 0` the zero set of `f_e` on a spatial-link fibre contains the whole plane `z ⊥ e_1` (constant zero modes in colour `z/|z|`); codimension 1, transverse order 4 [N]; the right side of (3.1) and the (I_p) integrand are `+∞` there. The two-curve statement below is withdrawn at `α = 0`; at `α = 2·10^{−4}` the plane is near-zero and exact zeros remain only on the `e_3` axis [N].
 `env` = J5(α) restricted off `e`, any link `e`, `U_e^0` its J5 value. For `t` with `exp(itσ_3)U_e^0∈F_e`: **`f_e(exp(itσ_3)U_e^0)=0`**.
 Proof. `Ad(exp(itσ_3))` fixes `e_3`; `Ad(U_e^0)e_3=±e_3` with the J5 sign; every transport of the `σ_3` colour line unchanged ⇒ argument of `TZ@P:11` verbatim ⇒ four constant zero modes. ∎
 `α=0`: same with `σ_2` (`Ad(iσ_1)e_2=−e_2`, other links `1`) ⇒ `f_e=0` on two curves through `U_e^0`.
