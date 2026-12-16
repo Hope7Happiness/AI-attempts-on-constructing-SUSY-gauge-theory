@@ -221,10 +221,10 @@ $$
                                                                          \tag{7}
 $$
 
-Apply (1) in the indicated parameter order. This also
-works in the iterated limit for the sets
-$\sqrt\delta\le\epsilon$ with $\epsilon\downarrow0$
-after $N\to\infty$. Their grid fractions are bounded
+Apply (1) in the indicated parameter order. For the sets
+$\sqrt\delta\le\epsilon$ the left side of (7) tends
+to zero under $\lim_{\epsilon\downarrow0}\limsup_{N\to\infty}$.
+An ordinary limit at fixed $\epsilon$ is not needed. Their grid fractions are bounded
 by $\binom n2 (N^{-1}+\epsilon/2)^4$ by counting
 coordinate displacements. One may replace $\Psi_n$
 in (6) throughout by the larger $\delta^4$.
