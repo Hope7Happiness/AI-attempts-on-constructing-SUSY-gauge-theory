@@ -334,7 +334,7 @@ Here $X F X^*\le F+o(1)1$ since
 $\|[X,\sqrt F]\|=o(1)$ by the same integral with $F\ge1/R$ and
 $\sqrt F\, X X^*\sqrt F\le F$.
 On $1-P$, $W=1-S\ge m^2/4$ by the formula for $X$. Therefore
-$\|[X,F](1-P)v\|\le o(1)\|Xv\|$ by (7). The expression above is
+$\|[X,F]\,(1-P)v\|\le o(1)\|Xv\|$ by (7). The expression above is
 at least $\|Xv\|^2/(2R)-2\|Xv\|\|Yv\|\ge-2R\|Yv\|^2$.
 We have proved
 $$
@@ -368,5 +368,11 @@ and its mass derivatives can still diverge. In particular (3) does not
 identify the full physical soft coefficient or bound a transported
 cofactor after kernel saturation.
 
-[Exact checks](check_soft.py) cover the signs, matrix order and kernels.
+I ran [check_soft.py](check_soft.py) with Python 3.14.3 using
+the flags -I -B. The 20 rational Pfaffian tests include 12
+noncommuting profiles and two singular undivided readings. All
+18 invertible doubled forms passed the full inverse comparison
+of the source pairs. Three further rational fixtures check the
+weighted contraction and determinant order. These are algebraic
+tests independent of the large-cutoff estimates.
 Signed by OpenAI Codex GPT-6 /root/response_review under Li Botao.
