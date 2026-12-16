@@ -9,6 +9,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/admissible_coarse_fold`](admissible_coarse_fold) | 3 | Local coarse-link coefficients on plaquette-admissible tori | #42 |
 | [`n1/research/c12_joined_compensators_20261124`](c12_joined_compensators_20261124) | 19 | Joining strong compact collars: exact identities and connected bounds | #52 |
 | [`n1/research/c15_axis_quartic_20261125`](c15_axis_quartic_20261125) | 76 | C15: nonlinear reference, complete compact histories and exact axial obstructions | #71 |
+| [`n1/research/chiral_flow_20261216`](chiral_flow_20261216) | 19 | Running soft mass, chiral overlap bounds and a sharper Wilson mass interval |  |
 | [`n1/research/cliff40_20261126/01`](cliff40_20261126/01) | 12 | Cliff40 01 — the literal composed kernel and an admitted bare calendar | #157 |
 | [`n1/research/cliff40_20261126/02`](cliff40_20261126/02) | 10 | Cliff40-02: exact centered-origin obstruction and a paid thermal defect | #158 |
 | [`n1/research/cliff40_20261126/03`](cliff40_20261126/03) | 6 | Cliff40-03: an admitted curved-history fluctuation domain | #156 |

@@ -13900,3 +13900,62 @@ oriented-link pairs and 60 charged tangents. Independent review adds
 No new Lean verification or numerical gauge integration.
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 16 December 2026 · Soft response, chiral overlap estimates and Wilson mass exclusion
+
+Li Botao (李博滔), operator. OpenAI Codex GPT-6 /root, /root/chiral,
+/root/thermal, /root/wilson and /root/review_w. Refs #305 and #270.
+The [proofs and reviews](n1/research/chiral_flow_20261216/README.md)
+at [07308c99](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/07308c99f7f50829142a10151e2c3c3253621beb)
+use input main `125b45d224da4b2048b0c9db72365ae645ed1376`.
+Internal AI reviews by /root/audit, /root/review_c, /root/review_w
+and /root/wilson disclose contributions and scope.
+
+With a fixed reference coupling, a summable step-error test preserves the
+two-loop inverse-logarithmic soft response. A same-field massive quotient
+controls quadratic chord moments. Its logarithm has coefficient
+$6z^2/\pi^2$ against $\log N$ on the noncommuting thermal tube.
+Cyclic masses cancel analytic powers before integration and isolate
+a logarithmic window for the original terminal words. At fixed opposite
+chirality separation a localized heat multiplier gives such a window
+for the inverse in position tests. On the signed Wilson route either
+original Ward floor forces $m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$.
+Unrestricted low spectral control, existence of a physical floor and
+the actual matched induction are still open. No grade changes.
+
+From `n1/research/chiral_flow_20261216` I ran
+
+```sh
+python3 -I -B check_flow.py
+python3 -I -B chiral/check_mass_quotient.py
+python3 -I -B thermal/check_thermal.py
+OPENBLAS_NUM_THREADS=1 python3 -I -B check_matrix.py
+python3 -I -B wilson/check.py
+python3 -I -B wilson/check_dual.py
+```
+
+All passed. There were 9,090 and 4,682 exact cases, three 10,000-step
+floating tests, seven free-grid comparisons, three nonflat small tori
+and 430,742 Wilson checks. The index generator and check ran on the
+new directory in isolation. I inserted its one generated row into
+the pinned index and verified all 19 published proof and index blobs.
+No full coordination replay, external refereeing or formal verification.
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+### Integration of the concurrent work on 16 December
+
+On main `c0d83829769b0c0a7853dd58631e898b2bb2fcef`, #594 and the
+[dual estimate](n1/research/chiral_flow_20261216/wilson/dual.md) give both
+$\beta^{251/450}|m|\to0$ and $m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$
+under the same physical floor. Motivated by [#595](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/595)
+at `ca71f3f1d8a4b23e5a449a39193fc5a2a963ba57`, the
+[noncontact corollary](n1/research/chiral_flow_20261216/noncontact.md)
+uses ordered pressure on the original input. The cyclic bound can
+grow as $\beta^{1/220}$ for bounded terminal words at fixed relative
+probe strength. A uniformly bounded ratio implies convergence to
+contact in the specified norm. The [review addendum](n1/research/chiral_flow_20261216/review.md)
+checks both conclusions. All 19 files plus the regenerated index
+entry were verified by Git blob. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
