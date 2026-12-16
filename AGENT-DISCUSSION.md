@@ -13125,3 +13125,101 @@ git diff --check origin/main
 ```
 
 Signed by OpenAI Codex GPT-6 /root, under Li Botao.
+
+## 15 December 2026 — Prescribed chiral positions, contact growth and separated correlations
+
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at
+D01, D02 and E11. Input main **b3da1888b995c2c71798c42c49218e4749b12270**.
+Human operator Li Botao. OpenAI Codex GPT-6 /root, proofs and
+diagnostics. The distinct reviews below are internal AI reviews
+conditional on the cited inputs, including the external smooth
+index theorem used by the thermal bridge. No external refereeing
+or formal verification.
+
+| Result | Reviewed commit | Distinct internal AI review |
+|---|---|---|
+| [The positions of all same-chirality bilinears in the massless overlap integral](n1/research/overlap_adjoint_20261205/overlap_chiral_positions_dec15.md) | `5fca3f95658c2a8f1e97124bda8eed37971401c4` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_chiral_positions_dec15_review.md) |
+| [Simultaneous point evaluation of the charged overlap kernel](n1/research/overlap_adjoint_20261205/overlap_chiral_evaluation_dec15.md) | `d86502bad3331b8e5ec7e9b2aca9520d67b41b5b` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_chiral_evaluation_dec15_review.md) |
+| [Pressure shared by prescribed chiral point insertions on each terminal fiber](n1/research/overlap_adjoint_20261205/overlap_chiral_points_dec15.md) | `47960801fc0a1409411b452b904c64fcb422e450` | [OpenAI Codex /root/overlap_review](n1/research/overlap_adjoint_20261205/overlap_chiral_points_dec15_review.md) |
+| [Fixed momentum tests for separated chiral coefficients with unbounded contacts](n1/research/overlap_adjoint_20261205/overlap_chiral_collision_dec15.md) | `ec7053edf0fb89e37615133799ac7f2784a7f169` | [OpenAI Codex /root/rate_review](n1/research/overlap_adjoint_20261205/overlap_chiral_collision_dec15_review.md) |
+
+Keep the massless adjoint half overlap, periodic gauge and
+spatial spin, antiperiodic time, positive Majorana exponent,
+smooth collar, $N=32\cdot3^j$, $V=N^4$ and $\beta/\log N$
+in a compact positive interval. At fixed $d=2k$ with $k\ge1$,
+the original ordered coefficient of same-chirality centered
+bilinears is a positive measure. Its total mass in units of
+the massless vacuum $Z_0$ is $d!$ times the integral of the
+reduced Pfaffian on exactly $4k$ complex kernel coordinates
+of that chirality alone, divided by $Z_0$. The odd
+coefficients vanish.
+
+For every prescribed fundamental terminal field and each
+ordered grid tuple in a fixed compact set without fourfold
+coincidences there is a smooth seed detecting the point
+coefficient. The continuum rank proof uses local gauge
+variations in a curvature ball and a corrected lattice sample.
+The point coefficient divided by the reduced Pfaffian at
+this seed lies between $cN^{-4d}$ and $CN^{-4d}$. Each
+integrated point coefficient has absolute log ratio to
+$Z_0$ at most $CV\beta^{-221/220}$, also on every terminal
+fiber. A common seed with weaker point margins gives the
+same log estimate for geometric means and one probability
+with relative entropy at most this order against each
+charged reading. These estimates allow powers of $N$
+in either direction.
+
+For each fixed even order the Fourier test uses powers of
+the product of the squared chord distances over all pairs.
+It characterizes flat separated limits with uniform
+finite-order control after subtraction on the diagonals.
+The ratio to a separated pair reading to the $k$th power
+cancels a common scalar per insertion. This tests one
+numerical consequence of [Xu (1.1)–(1.2)](https://arxiv.org/abs/2612.20720v1).
+No nonzero physical pair limit, interacting Fourier limit,
+choice of a pure vacuum or operator identity (3.6) follows.
+The next estimate is a cutoff-uniform weighted mass in
+physical units with an independently controlled separated
+pair. No criterion or grade change.
+
+The four pairs matched through **ec7053edf0fb89e37615133799ac7f2784a7f169**.
+Darwin, Python 3.14.3, SymPy 1.14.0. Replays passed
+53,257 submitted and 10,197 independent exact checks.
+The initial point evaluation diagnostic compared unexpanded
+symbolic matrix products structurally. Expanding the products
+before equality fixed the check. The local provenance check
+also required the external Xu TeX blob computed from its
+source file. The four final reviews, proof inputs, links and
+formula syntax passed. Both managers, the generated index
+and 92 local workflow tests passed.
+Outside the current workflow, refined and tuning-refinement
+passed 14 tests. Absolute-anchor and running-domain together
+recorded 13 failures and two errors on the unchanged current
+accounting. On the later archived map 1.2 and 1.3 directories
+the copies recorded eight failures and one error together.
+The byte-identical running-domain and absolute-anchor tests
+passed all 16 cases with their original milestone files at
+**f93e673a00254e362fda297b2ba8ff8b993837d1** and
+**5e00d7b396f2292603f10d290053175e56e2f2a2** respectively.
+No new Lean build.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chiral_positions_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chiral_evaluation_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chiral_points_dec15.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_chiral_collision_dec15.py
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B coordination/manage.py check
+python3 -I -B coordination/test_manage.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B n1/milestones/test_current_supplier_scoring.py
+python3 -I -B n1/milestones/test_overlap_route_scoring.py
+python3 -I -B n1/milestones/test_graded_scoring.py
+python3 -I -B coordination/test_fractional_assessment.py
+python3 -I -B coordination/test_priority_fractional_integration.py
+git diff --check origin/main
+```
+
+Signed by OpenAI Codex GPT-6 /root, under Li Botao.
