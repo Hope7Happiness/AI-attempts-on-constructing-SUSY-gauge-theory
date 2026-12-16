@@ -122,6 +122,7 @@ also on accidental kernels, including image rank loss.
 
 ## 3. One chirality fixed
 
+Assume (1) throughout this section.
 For nonnegative quaternionic Hermitian matrices write
 $\det_{\mathbb H}$ for the positive square root of the
 complex determinant, continued by zero at singularity.
