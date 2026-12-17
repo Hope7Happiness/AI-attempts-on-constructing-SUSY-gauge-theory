@@ -91,6 +91,8 @@ Proof. `F_y := ‖1−g_b(y)‖²`; (2.6) and `WH:114-116`: `F_y ≤ λ_M + (2G_
 `μ_0` translation invariant (`WH:103`), (I6) per fixed rectangle position: `E_0T_M ≤ ℓ^{-d}·dV·n_M·[C(e^{−ca}+ℓ²σ) + 4βe^{−Vσ}]`; `a = a_σ`, `1+ℓ² ≤ 2ℓ²`, `G_M ≤ 268.6ℓ²`, `n_M ≤ 12j`, `d = 4`. Prop L corollary. ∎
 Use in (Z_mean): `λ_1 ≤ (ε/8)(1−δ)η²τ²` ⟺ `t ≥ 1486·S·u_0/(η(cε(1−δ))^{1/2})`. Constant-free structure: `λ_1 ∝ ℓ²u_0²` vs `η²ℓ²t²` ⇒ `t ≳ u_0/(η√ε)` for any locality constant. No window below `u_0`.
 
+Correction (`perimeter_lasso/perimeter_lasso.md` §3): event floor `A_1` of Theorem Z1 in (Z_mean): `(ε/4)(1−δ)η²ℓ²t⁶ ≥ 1.58·10⁸jS²Cσ/β` ⇒ `t ≥ 3.9·10³(jC/(εη²ℓ²))^{1/6}β^{−1/3−1/2640} > u_0` for every `ℓ`; the perimeter lines of §3.2 require floor-free mean tails (`G_0[ℓ]` or (GI) of `perimeter_lasso.md`).
+
 ### 3.2 Origin of each factor
 - `ℓ²` in `G_M`: area-type tails (I6) applied to `ℓ × y_ν` rectangles; same as `δ_2` of (S-b) (`WH:126`).
 - `log β` in `a_σ`: layer cake against the floor `dlσ` of (I6) (no decorrelation used; `ρ̄ ≤ 12` only).
