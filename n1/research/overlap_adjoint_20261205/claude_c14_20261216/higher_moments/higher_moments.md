@@ -122,6 +122,8 @@ Middle factor, `n_s := ⌈s/(4a_2t)⌉`, Hölder on `{N^*=n}`, Theorem M:
 `E_0(1+½c'_Br^*)^{4a_2tN^*} ≤ Σ_{n<n_s}(1+½c'_B√2K_s|B|)^{4a_2tn}μ_0(N^*=n)^{1−4a_2tn/s} + E_0[(1+½c'_B𝒢'_B)^{4a_2tN^*}1_{N^*≥n_s}]`.
 **Proved part: the `{N^*_B ≤ n}` part of the middle factor is uniformly bounded if `4a_2tn < s < 4`, i.e. `p−1 < 1/(a_2·n·a_1^{(M)}(S̄))`** (`a_2=3`: `p−1 < 1/(3na_1^{(M)})`; `n=1`, single-link value `a_1(1)=7.786`: `p < 1.0428`). Replaces the toy exponent `a≈3.4` of `BFW@P:126` by the proved `s<4` (under `(W_1)`); the toy condition `12t<a` becomes `12t<4`.
 
+Scope (`g0_transfer/g0_transfer.md` §2.2): `a_1(1) = 7.786` is the single-link (`κ_0 = 6`) constant, valid for `|B| = 1`. `M`-link form (`κ_0 < 2.54`): `a_1^{(M)} > 8.407 + (log 48M + 5.556·10^{−4}M)/0.932`, `a_1^{(1)} > 12.56` ⇒ `p < 1.0265` (`a_2 = 3`), `p < 1.080` (any `a_2`).
+
 ### 3.2 Remaining
 (R1) `(LR)` for `N^*_B` at the field point: superexponential tail (first factor; `n≥n_s` part of the middle factor). Proved: only `μ_0(#𝒮_B≥n) ≤ (√2K_s|B|/(ρn))^s`, `s<4` (2.1).
 (R2) `(LW_λ)`, `λ = a_3c''_Bt`: `E_0e^{λR^*} < ∞`. `R^* ≤ 12√2|B|/σ_1 + Σ_{σ<σ_1, r_σ<ρ}r_σ`: the deterministic part is free; the low invisible part needs local (DL)-type input: Theorem M gives only `s<4` moments of `R^*`, and a cap by counts reintroduces the global count `#{σ<σ_1} ≍ Vσ_1⁴`.
