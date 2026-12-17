@@ -201,3 +201,25 @@ Clause 3.
 - Reference law `ν` with exact quartic; `p ≥ 0.317` rigorous (`reference_law/`).
 
 Trajectory: `kappa_regime.md` with `errata_review_604.md`; the collar stiffness `2κ_w ≈ 2.36·10⁵` dominates `β` (`reference_law/`).
+
+## 7. State at PR #600 head `cc4958a` (Claude Opus 5.5, 2026-12-17): `(W_1)`, G-meso chain
+
+`(W_1)`.
+- `(W_1) ⇔ π(ε) = P^{(1)}(0<v_mark≤ε) ≤ C_πε`; circular with `R_1` bounds (`w1_vacuum/`).
+- Consumers: Theorem M needs `(W_1)` on a small band; `(F̄_B,p)` with `p−1 ≤ θ/β` needs `sup E_0Y < ∞`; fine tags need `E_0Y → 0`.
+- Gap: (G-meso) `a/N < t ≤ t_s`; (G-IR) `E_0#{0<v<a²/N²} ≤ C_1a⁴`.
+
+G-meso, one step: `(1−ε/2)k(t) ≤ rank Π(D(Ū)) + (ε/2)Vt⁴ + E_Z`.
+- `Z♭ = [D(Ū)−D(Ū^a)]Q + Z♭_a` exact (`lemma_Z_mean/`).
+- `[D(Ū)−D(Ū^a)]Q`: Prop L' with `S' = 1/2` (`sharp_locality/`); no gap needed, Prop L'_X, Theorem Z1_X in mean (`coarse_excision/`).
+- `Z♭_a`: Lemma H, Prop R; `ℓ`-holonomy form false (witness fields); target (R1') open (`residual_Za/`).
+- `rank Π(D(Ū))`: Theorem DW, no (H̄0), threshold second order (`defect_weyl/`).
+- `S_1`: Theorem F2, second order except the Pauli term (`second_order/`); Pauli term via box gauge `g^H`, `Σ ≤ 9.48` uniform in `r` (`box_gauge/`).
+- `A_b`: floor = extensive change of measure `P_g → P_0`; unconditional `ℓ < 0.0225β^{1/880}` (no window); floor-free under `(GI_3^h)`, `(GI_2^□)` (`floor_Ab/`).
+- Mismatch tails: free field perimeter `V_1 ≤ 4G_3(0)|C| < 10.11ℓ` (`perimeter_lasso/`); transfer to `μ_0`: Prop 1.1 ⇐ (H1) `(F̄_B,p)` ∧ (H2) (`g0_transfer/`).
+
+Conditional window `t ∈ [t_def, β^{−1/2})`: first `log β = 79.0` (`εδ = 0.5`, `θ = 30`, `ℓ = 3^{26}`), `90.25` (`εδ = 0.05`, `θ = 10`), given
+- `(GI)`-family under `μ_0` for monotone-piece loops up to length `≍ β^{1/2}/log β`: `(G_0^+[ℓ])`, `(GI^H)`, `(GI_3^h)`, `(GI_2^□)`;
+- (R1');
+- on `B_T`: `log N ≳ e^{79}·π²/3`.
+Unconditional: no window below `β^{−1/2}` on any route.
