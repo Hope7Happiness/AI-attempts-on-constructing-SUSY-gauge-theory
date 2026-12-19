@@ -8,7 +8,7 @@ from fractions import Fraction as Q
 from itertools import product
 from math import comb, factorial
 
-from sympy import (I, Matrix, Poly, Rational, cancel, diag, eye, simplify,
+from sympy import (I, Matrix, Poly, Rational, cancel, diag, eye, kronecker_product, simplify,
                    symbols, zeros)
 
 hits = Counter()
@@ -160,6 +160,46 @@ def flat_geometry():
               comb(2*n, n)*eye(3))
 
 
+def shell_compression():
+    # Four interior samples, unrestricted shell bit, two Fock components.
+    # The interior restriction does not respect the reflection projection.
+    tensor = kronecker_product
+    v, w = Matrix([1, 1, 1, 1]), Matrix([-3, -1, 1, 3])
+    low = v*v.T/4+w*w.T/20
+    region = diag(1, 1, 0, 0)
+    c = Rational(1, 20)
+    gram = Matrix.hstack(v, w)
+    check("interior Gram", (gram.T*(region-c*eye(4))*gram).is_positive_definite)
+    flip = Matrix([[0, 1], [1, 0]])
+    reflection = tensor(eye(4)[:, ::-1], flip, diag(1, -1))
+    physical = (eye(16)+reflection)/2
+    compression = physical*tensor(low, eye(4))
+    cut = tensor(region, eye(4))
+    check("projection", compression.T == compression == compression**2)
+    check("projection", physical*compression == compression)
+    check("no middle projection", physical*cut != cut*physical)
+    # Positive kinetic square root and detached Fock square root.
+    k = tensor(eye(4)+v*v.T/4+w*w.T/5, eye(2)+flip/2, eye(2))
+    f0 = tensor(eye(4), diag(Matrix([[3, 1], [1, 2]]), Matrix([[3, -1], [-1, 2]])))
+    g0 = f0*k
+    # Work in a nonorthonormal basis of the entire compression.
+    basis = Matrix.hstack(*compression.columnspace())
+    check("interior range", tensor(low, eye(4))*g0*basis == g0*basis)
+    check("Gram with shell", (basis.T*g0.T*(cut-c*eye(16))*g0*basis).is_positive_definite)
+    for j in range(1, 5):
+        shell = diag(*[1+((i+j) % 4) for i in range(4) for _ in range(2)])
+        shell = diag(shell, shell[::-1, ::-1])
+        # A nondiagonal Fock perturbation preserving simultaneous reflection.
+        row = eye(16)+tensor(diag(1, 2, -2, -1), eye(2), flip)
+        f = (f0*f0+row.T*row)/2
+        b = shell*f
+        check("invariant", physical*b == b*physical)
+        check("noncommuting", b*compression != compression*b)
+        check("Fock order", f*f0 != f0*f)
+        check("shell before kinetic", (basis.T*k*(2*b-f0*cut*f0)*k*basis).is_positive_definite)
+        check("physical congruence", (basis.T*(2*k*b*k-c*g0.T*g0)*basis).is_positive_definite)
+
+
 def matrix_clip():
     for j in range(1, 8):
         for a in (Matrix([[1, j, 0], [0, 1, 2], [0, 0, j-1]]),
@@ -179,6 +219,7 @@ if __name__ == "__main__":
     transfer()
     flat_geometry()
     matrix_clip()
+    shell_compression()
     for name, count in sorted(hits.items()):
         print(f"{name}: {count}")
     print(f"Static energy limit: {sum(hits.values())} exact assertions")

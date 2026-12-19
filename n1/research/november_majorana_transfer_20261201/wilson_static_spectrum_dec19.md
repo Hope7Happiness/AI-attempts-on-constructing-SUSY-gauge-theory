@@ -194,6 +194,63 @@ $C_{A,m}h$ and the same tail estimate on its own fixed bands.
 For $V(A)$ itself use the same approximation with reversed
 exponent and no outer $V$.
 
+Here is the order of limits for density. All approximation is
+strong on individual columns. Fix one equivariant output and
+denote the closed two-mark span in the limiting space by
+$\mathcal L_2$. For each fixed two-mark word $A$ and fixed $m$,
+remove the terms with explicit $h$ from $A_m$ above, giving an
+equivariant finite two-mark polynomial $A_m^{(0)}$. Use the
+ordered commutator expansion before simplifying any slots. Each
+leading derivative of a marked $b$ is accompanied by a new $p$,
+so there are still at least two marks. If desired project the
+coefficients to the equivariant part by compact group averaging,
+which preserves the marks. The error bound just proved reads
+$$
+ \limsup_{n\to\infty}
+ \left\|\frac{(V(A_m^{(0)})-A)\Psi_n}{\sqrt{h_n}}\right\|
+                  \le C_A'\epsilon_m ,
+ \qquad \Psi_n=(\sqrt{w_j}\psi_j)_{j\ {\rm states}}
+$$
+on the fixed Gram subsequence. In this formula the column
+notation includes application to every member of the family.
+The same type of estimate approximates a fixed $V(A)$ or $W(A)$
+by ordinary two-mark words. Therefore those columns belong to
+$\mathcal L_2$: the approximants are Cauchy there by taking
+the upper limit in the triangle inequality for each two fixed
+approximants. Pairings with a clipped multiplier converge as
+well, by its contraction bound on the original arrays.
+
+Explicitly for any $u\in\mathcal L_2$ and integer $k\ge1$ choose
+a finite combination $[A^{(k)}]$ of two-mark words at distance
+below $2^{-k}$ from $u$. If $u$ is obtained by removing $\Pi$
+from a one-mark word, one can make this choice by first fixing
+a finite bond set, next a finite time, last a polynomial for the
+exponential in §1, each error below $2^{-k}/3$. For this fixed
+combination choose the degrees for the inverse approximation
+term by term so the sum of the bounds $C_A'\epsilon_m$ times
+the absolute coefficients is below $2^{-k}$. Call the resulting
+finite two-mark combination $D_k$. Then
+$$
+ \begin{aligned}
+ \limsup_n\left\|\frac{(V(D_k)-A^{(k)})\Psi_n}{\sqrt{h_n}}\right\|
+        &\le 2^{-k},\\
+ \|[V(D_k)]-u\|&\le 2^{1-k}.
+ \end{aligned}
+$$
+For a single diagonal of representatives choose $n_k>n_{k-1}$
+after these choices so that the first error is below $2^{1-k}$
+for all $n\ge n_k$, all supports chosen so far fit, and the
+finite Gram and clipped pairings through $k$ of these combinations
+and the first $k$ test columns differ from their limits by less
+than $2^{-k}$. Use the $k$th choices on $n_k\le n<n_{k+1}$.
+Existence follows from the fixed-degree tails and the just proved
+convergence, even if the constants grow with $k$. Equivalently
+one can work throughout in the completed space with the second
+bound. Thus the $[V(D)]$ with two marks are dense there. The
+same proof with one mark gives density in the full space. No
+uniform approximation of the unit ball by a single finite
+support or polynomial degree is used.
+
 For precise notation in the remaining formulas, use $H$ for the
 real symmetric part of the spatial coefficient array
 $$
@@ -272,9 +329,15 @@ $C_A t^2(s/t)^M/h$ by the kinetic adjoint bound. This vanishes
 because $M/\log\beta\to\infty$. On the remaining entries clipping $r$ at
 $s$ costs at most $t-s$ times the bounded kinetic norm for $V(A)$.
 Send $t$ down to $s$. This proves (5) by pairing with every column.
-By the two-mark density in §2 the corresponding closed subspace
-is invariant under $r$. Self-adjointness makes its orthogonal
-complement invariant too. Thus the compression in (1) commutes
+For $u\in\mathcal L_2$ take the $D_k$ from §2. At fixed $k$ the
+right side of (5) with $D_k$ belongs to $\mathcal L_2$, since
+replacing $p$ by $p-b$ retains two marks in every ordered word.
+Consequently
+$$
+ \operatorname{dist}(ru,\mathcal L_2)
+ \le \|r(u-[V(D_k)])\|\le s\,2^{1-k}\longrightarrow0 .
+$$
+Self-adjointness makes the orthogonal complement invariant too. Thus the compression in (1) commutes
 with $r$ in each equivariant space.
 
 Equations (4)–(5) imply

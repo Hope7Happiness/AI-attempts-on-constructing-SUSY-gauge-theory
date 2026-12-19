@@ -111,15 +111,51 @@ $$
              \sum_{k\ {\rm basis}}u_k\otimes\xi_k\right\|^2
  \ge c_{L_0}\sum_{k\ {\rm basis}}\|\xi_k\|^2 .
 $$
-There is no projection onto the old internal labels in this
-inequality. The Gram matrix uses no shell coordinates. Combining
-the bound for the hops, the pointwise face estimate and the last
-inequality on $G_0P_*$ gives
+Here are the positive forms and the projection order. On the
+unrestricted Hilbert space let $P_R$ be the Gauss projector.
+Then $P_RP_*=P_*P_R=P_*$, since $P_*$ includes the singlets.
+The uncompressed $K^{1/2},B,B_0$ commute with $P_R$ by gauge
+invariance. No commutator with $P_*$ is required. At fixed
+links write $B_0=v_0 F_0$ where $F_0$ omits the indicated hops.
+The actual multiplication is $B=e^{-\beta E} v_0 F$. Integrate
+the relative form derivative of static iteration (3) on a
+**fixed** Fock vector, tensored with the static identities, to get
 $$
- P_*T_RP_*\ \ge\
- c_{L_0}e^{-C|I|-C\beta L_0^2-\beta} P_*T_0P_* .
+ F\ge e^{-C|I|} F_0,\qquad
+ B\ge e^{-C|I|}B_0^{1/2} e^{-\beta E} B_0^{1/2}.
 $$
-Only the two ends of this form are restricted to physical vectors.
+The second identity of scalar factors uses only that $v_0,E$
+are scalar. It does not compare the Fock square roots.
+For an arbitrary vector $\eta$ put $\zeta=K^{1/2}P_*\eta$.
+Using at most $C L_0^2$ shell and crossing faces of deficit at
+most two, $e^{-\beta E}\ge e^{-C\beta L_0^2-\beta}\mathbf1_{\mathcal O}$
+on the unrestricted link space. Thus
+$$
+ \begin{aligned}
+ \langle\eta,P_*T_RP_*\eta\rangle
+ &=\langle\eta,P_*P_R K^{1/2} B K^{1/2}P_RP_*\eta\rangle\\
+ &=\langle\zeta,B\zeta\rangle\\
+ &\ge e^{-C|I|}\langle G_0P_*\eta,e^{-\beta E}G_0P_*\eta\rangle\\
+ &\ge e^{-C|I|-C\beta L_0^2-\beta}\,
+                      \|\mathbf1_{\mathcal O}G_0P_*\eta\|^2\\
+ &\ge c_{L_0}e^{-C|I|-C\beta L_0^2-\beta}\|G_0P_*\eta\|^2\\
+ &=c_{L_0}e^{-C|I|-C\beta L_0^2-\beta}
+                  \langle\eta,P_*T_0P_*\eta\rangle .
+ \end{aligned}
+$$
+In particular $\mathbf1_{\mathcal O}$ need not preserve Gauss
+invariance. The entire superposition $G_0P_*\eta$ enters the Gram
+inequality. Its cross terms are those of the full Gram matrix
+tensored with the identity, including the exterior and shell. No
+old internal label projection or intermediate Gauss projection
+is inserted. For the $k$th decreasing eigenvalue of the positive
+compact operators, min–max first restricting trial subspaces,
+then applying the last inequality, gives
+$$
+ \lambda_k(T_R)\ge\lambda_k(P_*T_RP_*)\ge
+ c_{L_0}e^{-C|I|-C\beta L_0^2-\beta}\lambda_k(P_*T_0P_*).
+$$
+Only these scalar eigenvalues are raised to the power $M$.
 
 To compare with the **old** labels, use the separate detached
 trace formula (25). Write $Z_{\rm rest}(\boldsymbol q)$ for
