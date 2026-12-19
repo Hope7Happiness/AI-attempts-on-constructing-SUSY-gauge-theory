@@ -133,7 +133,25 @@ before summing.
 To prove this use [free kernels (3)](../joint65_20261211/transported_resolvent_dec12.md)
 and the Riesz derivatives of
 [overlap pressure (2)–(3)](../joint65_20261211/overlap_pressure_integral_dec12.md).
-A first derivative of $A$ at $e$ has kernel bounded by
+We give estimates on the actual finite grids. On the
+rectangle of [corner frames §4](overlap_corner_frames_dec19.md)
+the free Wilson Riesz resolvent $R_\zeta$ has norm at most
+two. Conjugation by the exponential of $c$ times distance
+from any site changes the Wilson matrix by $C(e^c-1)$ in
+operator norm by the eight hops. Take this below $1/4$.
+The conjugated inverse has norm at most four and therefore
+$\|R_\zeta(x,x')\|\le4e^{-c\operatorname{dist}(x,x')}$.
+For the Wilson kernel derivatives $H_e,H_{ef}$ the first
+has only the two endpoints of $e$ and the second vanishes
+unless the links agree. Both have uniformly bounded norm.
+The two Riesz integrands, besides the factor $1-m$, are
+$$
+ R_\zeta H_e R_\zeta,\qquad
+ R_\zeta H_{ef}R_\zeta+
+ R_\zeta H_e R_\zeta H_f R_\zeta+
+ R_\zeta H_f R_\zeta H_e R_\zeta .
+$$
+Thus a first derivative of $A$ at $e$ has kernel bounded by
 $C e^{-c(\operatorname{dist}(x,e)+\operatorname{dist}(e,x'))}$
 between $x,x'$. A mixed derivative has the additional visit
 to $f$ in either order, with exponential weight in the sum
@@ -141,6 +159,32 @@ of the three distances. This follows from the fixed contour,
 two or three exponentially decaying resolvents and a stencil
 derivative on the named link. The same-link second derivative
 is included.
+
+For the remaining free resolvents at $t\le s\le1$, the
+thermal symbol at momentum $p$ has inverse norm at most
+$C/(|p|+s)$ after the shift by $\pm{\rm i}s$ by the thermal
+grid bound. All unshifted symbol derivatives are bounded
+at each fixed order by the same fixed Wilson contour.
+On a smooth dyadic momentum shell of radius $h$ down to $s$,
+including one ball at that last scale, the order $j$ derivative
+of the localized inverse costs $C_j h^{-1-j}$ by differentiating
+the inverse. Use one smooth periodic outer piece. There are at
+most $C V h^4$ samples per piece since $Ns\ge Nt\to\infty$,
+including the final thermal ball. The $j$th forward difference
+in momentum is bounded by $C_j N^{-j}h^{-1-j}$ and is supported
+on at most $j+1$ translates of this support. Summing by parts
+in a largest centered displacement coordinate supplies the
+divisor $|1-e^{2\pi{\rm i}(x-x')_\mu/N}|^j\ge
+(c\,\operatorname{dist}(x,x')/N)^j$. The shift by $\pi/N$
+in spin time is unchanged under the grid translation. Together
+with direct summation the cost of this shell at
+$r=1+\operatorname{dist}(x,x')$ is $C_j h^3(1+hr)^{-j}$.
+For $sr\le1$ sum $h^3$ through $1/r$ and
+$h^{3-j}r^{-j}$ above it. For $sr>1$ the sum starts at $s$
+and costs $C_j r^{-3}(sr)^{3-j}$. Thus for every fixed $k$
+one has $C_k r^{-3}(1+sr)^{-k}$ by taking $j>3+k$.
+Above $s=1$ the undivided momentum grid and the same difference
+argument give $C_j s^{-1}r^{-j}$.
 
 Twice differentiating the free resolvent under the logarithm
 gives the two orders of three free resolvents with two first
@@ -159,7 +203,16 @@ exponential and the same estimate after adjusting constants.
 For $s>1$ use arbitrary spatial power and $s^{-2}$.
 Integration gives a further factor at most
 $C_k R^{-1}(1+tR)^{-k}$, retaining any prescribed decay in
-$t r_f$ by starting with a larger exponent. Finally
+$t r_f$ by starting with a larger exponent. Explicitly, for
+$M=\max(r_e,R,r_f)$ and nonnegative integers $k,l$,
+$$
+ \int_t^1(1+s M)^{-k-l-2}\,ds
+ \le \frac{(1+tM)^{-k-l-1}}{(k+l+1)M}
+ \le R^{-1}(1+tR)^{-k}(1+t r_f)^{-l}.
+$$
+In the mixed derivative term $R\le r_e+r_f$ and
+$e^{-cR}\le C_b R^{-b}$ at every fixed $b$, so the same
+bound applies to its two resolvents. Finally
 $$
  \sum_{\substack{y\\\mathrm{sites}}}r_e^{-3}r_f^{-3+j}
                          \le C R^{-2+j}.
@@ -216,8 +269,15 @@ $$
  |T^\phi_{ef}-\phi(x_f) T^1_{ef}|
         \le C_k H^{-1}R^{-5}(1+tR)^{-k}.
 $$
-Its first moment costs at most
-$C(1+\log(1/t))/H$ by dyadic summation. This proves (4).
+For each shell of radius $R=2^j$ the first moment therefore
+costs at most $C_k H^{-1}(1+tR)^{-k}$. Summing through $1/t$
+costs $C(1+\log(1/t))/H$ and the remaining geometric tail
+costs $C/H$. The earlier seam and tie terms have at most
+$C N^4$ summands of modulus $C_k N^{1-6}(1+c tN)^{-k}$,
+whose sum is at most $C_k N^{-1-k/2}$. Moving a thermal seam
+amounts to multiplying every spin fiber between its two
+positions by $-1$. The two signs at each diagonal trace
+cancel before either link derivative. This proves (4).
 
 ## 3. Inverting the free curl energy
 
