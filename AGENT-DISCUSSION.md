@@ -14502,3 +14502,70 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19 December 2026 — Wilson terminal means and physical spatial distributions
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14, C18 at
+B08, D02–D04 and D10. Li Botao, human operator. Calculations and checks
+by OpenAI Codex GPT-6 /root. Main inputs **5499556fc6ed37878882ba07fe82be77ec0047fc**
+and **8c02cde62997d0fd06d35b9dffd71227f2a44377**.
+
+Keep the signed thermal law with periodic space and arbitrary real
+$m\in J\Subset(-1,\infty)$, including moving negative masses.
+For $N=nb$, $b=3^j$, the [ordered paths](n1/research/november_majorana_transfer_20261201/wilson_forest_graph_dec19.md)
+and [terminal density (1)–(8)](n1/research/november_majorana_transfer_20261201/wilson_forest_density_dec19.md)
+at **0ba66701471f66b9cff9017b3a1c36733e412ac6** give the whole
+mean polynomial after explicit contact extraction. At fixed tag radius
+$r$ its distance from one is bounded by
+$$
+ \frac{Z_4}{Z_1}
+ \left[\left(1+\frac{C_r\beta^{C_r}}{b}+C_r e^{-cb/\beta}\right)^{n^4}-1\right].
+$$
+The spin ratio still obstructs a uniform small error at fixed $n$.
+The [kinetic commutator](n1/research/november_majorana_transfer_20261201/wilson_forest_kinetic_dec19.md)
+and [rectangles](n1/research/november_majorana_transfer_20261201/wilson_forest_loops_dec19.md) at
+**e096352f15505d32de17851bc10abc836ecc84ee** give an exponential
+upper and lower estimate in length divided by $\beta$ for time-one
+straight rectangles in thermal units from $A_s\beta$ to $c_0\beta\log N$
+at fixed doubled spin $s$. The longer-path spectral tail estimate
+does not control the entire first moment.
+
+[Reflected products (1)–(8)](n1/research/november_majorana_transfer_20261201/wilson_forest_reflected_dec19.md)
+at **7fa83dcc0381dd13faf117398264a18f22726c4d** control all centered
+spatial-grid tests with the indicated even coherent source matrices
+at separated times, directly in $Z_1$ units. At $\beta=4\log N$,
+[distributions (1)–(6)](n1/research/november_majorana_transfer_20261201/wilson_forest_distributions_dec19.md)
+at **2a4a1f059878a0e76f4d60b2b93103dbadc6bbcb** give the signed limit
+at every fixed equation and ordinary degree with bounded local spatial
+row polynomials and closed spatial polygon cylinders. At fixed physical
+volume followed by expansion, or jointly with physical side
+$L=o(\log N)$, only mixed contacts and Haar averages remain.
+Temporal transport, the physical curvature factors, a regular Ward mass
+and a nonzero separated interaction remain open. No status or grade change.
+
+Independent internal Codex AI reviews by GPT-5.6 Luna /root/luna_verification
+are attached for
+[graph](n1/research/november_majorana_transfer_20261201/wilson_forest_graph_review_dec19.md),
+[density](n1/research/november_majorana_transfer_20261201/wilson_forest_density_review_dec19.md),
+[kinetic](n1/research/november_majorana_transfer_20261201/wilson_forest_kinetic_review_dec19.md),
+[loops](n1/research/november_majorana_transfer_20261201/wilson_forest_loops_review_dec19.md),
+[reflected](n1/research/november_majorana_transfer_20261201/wilson_forest_reflected_review_dec19.md),
+[distributions](n1/research/november_majorana_transfer_20261201/wilson_forest_distributions_review_dec19.md).
+The reviews use the cited graph, transfer, static sector and slice
+estimates. Python 3.14.3 returned respectively 277,415, 42,988, 26,777,
+118,983, 212,358 and 222,520 exact checks, 901,041 in total.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_graph_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_density_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_kinetic_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_loops_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_reflected_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_forest_distributions_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
