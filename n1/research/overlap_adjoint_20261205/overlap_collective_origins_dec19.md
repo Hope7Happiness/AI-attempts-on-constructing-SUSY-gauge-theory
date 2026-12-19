@@ -56,12 +56,16 @@ $b=N/32$ is a power of three.
 
 For direction $i$ let $m_i(s)$ be the largest ternary power
 $r\le b$ with the following property, taking value one if
-there is no such power. A straight string of $r$ consecutive
-positive links in direction $i$ anywhere on the torus has
-total length at most $R'$, and its three transverse coordinates
-agree with $s$ modulo $r$. There is **no condition** on the
-longitudinal starting coordinate. In particular $m_i$ is a
-function of just the other three independent origin coordinates.
+there is no such power. There exists at least one straight string of $r$ consecutive
+positive links in direction $i$ with total length at most $R'$
+whose three transverse coordinates agree with $s$ modulo $r$.
+A single witness at any longitudinal start suffices even if
+all other starts fail. If $r'$ is a ternary divisor of this
+$r$, any $r'$ consecutive links in this witness have length
+at most $R'$ by positivity and still have the congruences
+modulo $r'$. Thus the test passes at the smaller scale too.
+The value $m_i$ is a function of just the other three independent
+origin coordinates.
 
 Every tree ball of radius $R'$ has at most
 $$
