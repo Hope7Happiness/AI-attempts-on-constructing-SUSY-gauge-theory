@@ -14277,3 +14277,59 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — Static charges and one-bond loops in the signed Wilson trace
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`.
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14 and
+C18 at B08. Input main `d67c9d61d225e4e3da6c3a14dd72f6ab0e855c2a`.
+
+[Transport](n1/research/november_majorana_transfer_20261201/wilson_static_transport_dec19.md) and
+[the one-step estimate](n1/research/november_majorana_transfer_20261201/wilson_static_bound_dec19.md)
+at `f3dafa893edb35a5bd9081bb523b291e188d4c04` keep the physical
+Gauss and Fock factors. For $S$ of bounded doubled spin per
+site, $S+x$ with one more adjoint and $\tau_S=Z_S^{1/M}$ at
+period $M$, [the threshold](n1/research/november_majorana_transfer_20261201/wilson_static_threshold_dec19.md),
+[spectrum](n1/research/november_majorana_transfer_20261201/wilson_static_spectrum_dec19.md) and
+[spatial test](n1/research/november_majorana_transfer_20261201/wilson_static_limit_dec19.md)
+at `bc61922c6dc4d10b50f916a3a6abb32bd3e88500` give
+$$
+ \log(\tau_{S+x}/\tau_S)\longrightarrow0
+ \quad(N,\beta\to\infty,\ M/\log\beta\to\infty)
+$$
+uniformly at real mass in compact subsets of $(-1,\infty)$.
+[The pair calculation](n1/research/november_majorana_transfer_20261201/wilson_static_pairs_dec19.md)
+at `1905ed950036c2bfd340026045ba70ef193b6871` proves the same
+limit for one fundamental pair across a bond. For the signed
+one-bond loop $W_s(d)$ in spin $s/2$ and duration $0\le d\le M$,
+$$
+ W_s(d)\ge\exp[-d s(s+3)/(2\beta)] .
+$$
+The latter bound is independent of the limit theorem. The upper
+price per time step still need not give a bounded product at
+physical separation. The regular Ward quotient and normalized
+critical source estimates remain open. No grade change.
+
+Independent internal AI review by OpenAI Codex GPT-5.6 Luna
+`/root/static_review` is recorded for
+[transport](n1/research/november_majorana_transfer_20261201/wilson_static_transport_dec19_review.md),
+the [first](n1/research/november_majorana_transfer_20261201/wilson_static_limit_first_review_dec19.md),
+[second](n1/research/november_majorana_transfer_20261201/wilson_static_limit_second_review_dec19.md) and
+[third](n1/research/november_majorana_transfer_20261201/wilson_static_limit_third_review_dec19.md)
+objections, the [corrected limit](n1/research/november_majorana_transfer_20261201/wilson_static_limit_fourth_review_dec19.md)
+and [the pair estimate](n1/research/november_majorana_transfer_20261201/wilson_static_pairs_review_dec19.md).
+The limit uses the cited sector tails, relative Fock estimates and
+fixed-cutoff trace inputs. Python 3.14.3 with SymPy 1.14.0 gave
+156,550, 775 and 30,990 passing finite assertions respectively.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_transport_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_limit_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_pairs_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
