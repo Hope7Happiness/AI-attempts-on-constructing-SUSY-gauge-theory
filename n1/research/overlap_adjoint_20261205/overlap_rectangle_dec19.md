@@ -127,12 +127,30 @@ The term of order $k$ before its coefficient has range $2k$,
 operator norm at most $(127/128)^k$ and hence $1\to1$ norm
 at most $C(1+k)^2(127/128)^k$ by column Cauchy–Schwarz.
 The same estimate holds for the powers with $S$ or $X$.
+Indeed on a column supported at one site the number of output
+sites is at most $(4k+1)^4$, also when distinct lifts coincide.
+Use the Hilbert–Schmidt bound on this column and sum the estimates
+for the separate input sites. One may take the coefficient
+$(4k+1)^2$ before the geometric factor for each power.
 
 For the second bound write $V_{\rm pol}^*=S^{-1}A^*$.
 The stencil differences $A-A_{\rm f},A^*-A_{\rm f}^*$ have
 Hilbert–Schmidt to site-sum bound $C\sqrt V\,d$ by the bond
-formula for $d$ and Cauchy–Schwarz. The same holds for
-$S^2-S_{\rm f}^2$ by the product rule and bounded stencil norms.
+formula for $d$ and Cauchy–Schwarz. Explicitly, at a site $x$ the eight hopping matrices in
+$A-A_{\rm f}$ are color differences times spin projections of
+norm one. For a positive bond $e$ write $a_e=\|1-U_i(x)\|_{\rm HS}$
+and use the same value for the reverse. The sum of site norms is
+bounded by
+$$
+ \sum_{(x,y)\ {\rm directed\ bonds}}a_{(x,y)}\|Y(y)\|_{\rm HS}
+ \le \left(2\sum_{e\ {\rm positive\ bonds}} a_e^2\right)^{1/2}
+          \sqrt8\,\|Y\|_{\rm HS}
+ = \sqrt{8V}\,d\,\|Y\|_{\rm HS} .
+$$
+This also works for the adjoint. For
+$S^2-S_{\rm f}^2=A^*(A-A_{\rm f})+(A^*-A_{\rm f}^*)A_{\rm f}$
+the cost is at most $18\sqrt{8V}\,d\,\|Y\|_{\rm HS}$ since
+$\|A^*\|_{1\to1}\le3+8$ and $\|A_{\rm f}\|\le7$.
 Use the inverse square-root series with coefficients
 $\binom{2k}{k}/4^k\le1$, and telescope the two powers.
 For a difference in position $l+1$ from the left among $k$
@@ -140,7 +158,16 @@ factors, apply the site-sum bound on the left $l$ powers and
 the Hilbert–Schmidt bound on the right $k-1-l$ powers.
 The factor besides $C\sqrt V\,d$ is at most
 $C(1+l)^2(127/128)^{k-1}$. The sum over $k,l$ converges,
-proving (4). All these estimates act on the original periodic
+proving (4). For example a valid constant in its second bound is
+$$
+ \frac{\sqrt8}{8}\left(
+ \sum_{k\ge0\ {\rm series}}(4k+1)^2(127/128)^k
+ +\frac{18\cdot7}{64}
+ \sum_{k\ge1\ {\rm series}}k(4k+1)^2(127/128)^{k-1}\right)
+$$
+by first comparing the rightmost stencils, then the inverse
+square roots acting on $A_{\rm f}^*Y$.
+All these estimates act on the original periodic
 arrays even if the indicated range crosses a seam.
 
 Since $A^* V_{\rm pol}=V_{\rm pol}^* A$, exactly
@@ -175,7 +202,16 @@ $$
  U_j(y+\hat\imath)-U_j(y+\hat\imath-\hat\jmath)^*
         -U_j(y-\hat\imath)+U_j(y-\hat\imath-\hat\jmath)^* ,
 $$
-and subtract the expression with $i,j$ exchanged. Write
+and subtract the expression with $i,j$ exchanged.
+All entries are matrices in the **same chosen trivialization**
+of the site fibers. More explicitly a link to the fiber at $z$
+from $z+\hat k$ uses the chosen frame at $z$ on the left and
+the inverse chosen frame at $z+\hat k$ on the right, with the
+scalar temporal factor. The free difference in (7) identifies
+these coordinate spaces by the identity. The individual sums of
+matrices need not transform covariantly. In the ordered product,
+each intermediate pair of frame changes cancels and only
+conjugation at $x$ remains. Write
 $B_l$, $1\le l\le8$, for the eight **ordered** oriented factors
 along $P_{ij}(x)$, starting along $i$. This expression differs from
 $\sum_{l=1,\ldots,8\ {\rm steps}}(B_l-1)$ in norm by at most
