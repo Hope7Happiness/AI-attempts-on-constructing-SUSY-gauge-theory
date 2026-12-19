@@ -26,6 +26,9 @@ that each moved link satisfies
 $$
                          N^2\|B_eJ\|_{\rm HS}^2\le C_1 A .           \tag{1}
 $$
+The constants are uniform in $L,A$ after the displayed factors
+of $M$ are retained. They may depend on $C_1$, the fixed ranks,
+the windows, spatial margins, contour, decay rates and order.
 There is **no condition on $\|B_eP\|_{\rm HS}$ on these links**.
 Use superscript $(k)$ for $k$ derivatives in this one real
 parameter. Put $M=\sqrt{LA}$.
@@ -62,7 +65,8 @@ $$
  v_i=V\|B_iP\|_{\rm HS}^2 .
  \end{aligned}                                                       \tag{3}
 $$
-Give $K$ zero site columns. By $\sum_{i\ \mathrm{labels}} B_i^2\le C1$
+Complete $K$ to a square matrix indexed on both sides by the
+disjoint union of sites and positive links, with zero site columns. By $\sum_{i\ \mathrm{labels}} B_i^2\le C1$
 and $|R_\zeta|\le C J$, choose $C_2$ fixed so each column
 sum of $K$ is at most $1/4$. The uniform remainder $N^{-10}$
 costs at most $5VN^{-10}$ in a column. Put
@@ -84,6 +88,12 @@ $$
 $$
 Indeed the circle as a function of angle extends into a fixed
 complex strip with distance to the spectrum still bounded below.
+Explicitly let $s<r<g'$ be the relaxed upper low height, the
+circle radius and the relaxed lower high height. Choose $\eta>0$
+with $s<r e^{-\eta}<r e^\eta<g'$. For $|\operatorname{Im}\alpha|
+\le\eta$ the distance from $r e^{\mathrm i\alpha}$ to the spectrum
+is at least $\min(r e^{-\eta}-s,g'-r e^\eta)$ by the reverse triangle
+inequality. This varies only the resolvent parameter.
 The Hilbert–Schmidt norm there is at most $C N$, since
 $\|B_i\|_{\rm HS}\le C$. Translating the Fourier contour gives
 coefficient bounds $C N e^{-c'|n|}$. Truncate at $C_3 T$ with
@@ -124,7 +134,12 @@ by the product rule. The same Riesz integral with numerator
 $\zeta$ gives $\|(GP)^{(k)}\|\le C_k M^k$. Both finite-rank
 bounds hold in Hilbert–Schmidt norm as well, since the rank of
 a derivative of order $k$ is at most $k+1$ times the original rank
-by finite differences.
+by finite differences. Indeed for either matrix family $F$
+of rank at most $4q+2h$, the forward difference of order $k$
+divided by the step to power $k$ is a linear combination of
+$k+1$ such matrices. All minors of size greater than
+$(k+1)(4q+2h)$ vanish and still vanish in the limit by continuity.
+This is a fixed-order rank bound.
 
 More precisely, for $k\ge0$,
 $$
@@ -152,7 +167,8 @@ resolvent including both exterior ones. Squaring the sum costs
 at most $L^l$ by Cauchy–Schwarz. Replace each squared factor
 by $C_2 D_f K_{\cdot f}$ with $f$ its second label. The terminal
 $D_e$ cancels and each other $D_f\le(1+C_1)A$. Enlarge the
-nonnegative path sum to all links. Thus the bound is
+nonnegative path sum to all links. No additional constant depending on $L$ or $A$ occurs in this
+count. Thus the bound is
 $C_k (LA)^l T^{l+1}(K^{l+1})_{ie}$, enough since $1\le l\le k$.
 
 For the second estimate first put $P$ on the right of the
