@@ -1,10 +1,10 @@
 # Independent review: Wilson current rows at Schatten exponent twice the period
 
-Model/agent: OpenAI GPT-5.6 Luna, `/root/luna_verification`  
-Operator: Li Botao  
-Review date: 19 December 2026 UTC  
-Audited immutable commit: `ed690135f5306bac68c7bc6bb7f6728e9d0c3408`  
-Input/base pin: `d0ad57bc81ae08dee18dc65fa3ef16c35a99e497`  
+Model/agent: OpenAI GPT-5.6 Luna, `/root/luna_verification`
+Operator: Li Botao
+Review date: 19 December 2026 UTC
+Audited immutable commit: `ed690135f5306bac68c7bc6bb7f6728e9d0c3408`
+Input/base pin: `d0ad57bc81ae08dee18dc65fa3ef16c35a99e497`
 Reviewed file: `n1/research/november_majorana_transfer_20261201/wilson_spread_rows_dec19.md`
 
 ## Disposition

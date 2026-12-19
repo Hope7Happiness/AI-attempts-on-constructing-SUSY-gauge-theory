@@ -1,9 +1,9 @@
 # Independent review: ordered Wilson contact expansion and mixed cuts
 
-Model/agent: OpenAI GPT-5.6 Luna, `/root/luna_verification`  
-Operator: Li Botao  
-Review date: 19 December 2026 UTC  
-Audited immutable commit: `dcafe41075ace36334db577cd3debce914c80721`  
+Model/agent: OpenAI GPT-5.6 Luna, `/root/luna_verification`
+Operator: Li Botao
+Review date: 19 December 2026 UTC
+Audited immutable commit: `dcafe41075ace36334db577cd3debce914c80721`
 Reviewed files: `wilson_spread_contacts_dec19.md` and the appended paragraph of `wilson_spread_rows_dec19.md`
 
 ## Disposition
