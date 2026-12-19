@@ -14714,3 +14714,72 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19 December 2026 — Signed Wilson current products at arbitrary times
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14 and C18
+at B08 and D02. Li Botao, operator. OpenAI Codex GPT-6 /root,
+19 December 2026 UTC. Input main **d0ad57bc81ae08dee18dc65fa3ef16c35a99e497**.
+
+Use the original signed Majorana law on $N^4$, $N\ge36$,
+$\beta=4/g^2\ge4$ with $\beta/\log N$ in a compact positive
+interval and real $m\in J\Subset(-1,\infty)$. Keep periodic
+links and spatial spin, thermal temporal spin, all clover leaves,
+the original charge divisor and the physical trace $Z_1$.
+For $S_\mu/g,\chi/g,T_0/g$, take a separate spatial profile per
+row with counting norm at most one and maximum modulus at most
+$1/N$. The Ward profile $N^{-3/2}$ qualifies.
+
+The weighted [pressure](n1/research/november_majorana_transfer_20261201/wilson_spread_pressure_dec19.md) and [rows](n1/research/november_majorana_transfer_20261201/wilson_spread_rows_dec19.md) control both cuts.
+The ordered inversion of shared [contacts](n1/research/november_majorana_transfer_20261201/wilson_spread_contacts_dec19.md) keeps freely
+summed rows even at collisions. The [series](n1/research/november_majorana_transfer_20261201/wilson_spread_series_dec19.md) estimate (2)
+removes the power $\beta^{h-1}$ from the $2h$-row pairing bound.
+The graded [algebra](n1/research/november_majorana_transfer_20261201/wilson_spread_algebra_dec19.md) and [slice](n1/research/november_majorana_transfer_20261201/wilson_spread_slice_dec19.md) calculations preserve
+the order of each factor and the endpoint powers. On every
+bounded [interval](n1/research/november_majorana_transfer_20261201/wilson_spread_interval_dec19.md) the difference from the free bilinear
+rule tends to zero even without the maximum-modulus condition.
+With that condition the [all-time limit (1) and (5)](n1/research/november_majorana_transfer_20261201/wilson_spread_limit_dec19.md)
+at **c284c9e02193d058546db9dbec868c35b9c89ed5** gives a summable
+additive error on every compact source disk, uniformly in the
+time tuples, and gap-weighted translation differences for
+separated groups. The analytic comparisons use the cited signed
+pressure, static screening, local moments, kinetic transport
+and patch limits under their stated hypotheses. The result
+does not supply physical $N^4$ control of the Ward pair, a
+denominator floor, mass tuning or the complete renormalized
+source hierarchy. No status or grade change.
+
+Independent internal AI reviews by OpenAI GPT-5.6 Luna
+/root/luna_verification cover
+[pressure](n1/research/november_majorana_transfer_20261201/wilson_spread_pressure_review_dec19.md),
+[rows](n1/research/november_majorana_transfer_20261201/wilson_spread_rows_review_dec19.md),
+[contacts](n1/research/november_majorana_transfer_20261201/wilson_spread_contacts_review_dec19.md),
+[series](n1/research/november_majorana_transfer_20261201/wilson_spread_series_review_dec19.md),
+[algebra first](n1/research/november_majorana_transfer_20261201/wilson_spread_algebra_first_review_dec19.md),
+[algebra second](n1/research/november_majorana_transfer_20261201/wilson_spread_algebra_second_review_dec19.md),
+[slice](n1/research/november_majorana_transfer_20261201/wilson_spread_slice_review_dec19.md),
+[interval](n1/research/november_majorana_transfer_20261201/wilson_spread_interval_review_dec19.md),
+[limit](n1/research/november_majorana_transfer_20261201/wilson_spread_limit_review_dec19.md),
+[checks](n1/research/november_majorana_transfer_20261201/wilson_spread_checks_review_dec19.md).
+Both algebra reports are retained. The displayed ordered
+telescoping identity resolves the concern about an intervening
+inverse kinetic power. The [new checker](n1/research/november_majorana_transfer_20261201/check_wilson_spread_dec19.py)
+was reviewed at **e4edc94e14a85d308d6e458d420d86499b59a78b**.
+After deleting a trailing blank line, Python 3.14.3 returned
+103,679, 387,263, 30,990, 2,665 and 2,274 exact checks in
+the following order, 526,871 in total. These test finite
+identities. Uniformity uses the written proofs.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_spread_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_contacts_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_pairs_dec19.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_sheet_limit_dec12.py
+python3 -I -B n1/research/joint65_20261211/check_wilson_patch_limit_dec12.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
