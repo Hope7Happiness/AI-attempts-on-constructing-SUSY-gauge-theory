@@ -14446,3 +14446,59 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — overlap pressure and physical source transfer
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at B08.5,
+D01, D02 and E11. Li Botao, operator. Proofs and finite checks by
+OpenAI Codex GPT-6 /root. Input main **fcf3f2d092f3446d3b4547941baa4109aa82f4bf**.
+
+On the original smooth collar with thermal spin and $N=32\cdot3^i$,
+write $V=N^4$, $\ell=1+\log\beta$, $s=\ell^{33}\beta^{-3/2}$ and
+$\eta=\beta s$ with $\beta/\log N$ in a compact positive interval.
+[Corner frames](n1/research/overlap_adjoint_20261205/overlap_corner_frames_dec19.md)
+give a simultaneous real unclipping event. Subtraction at
+[opposite heights](n1/research/overlap_adjoint_20261205/overlap_vertical_trace_dec19.md),
+the [localized Hessian](n1/research/overlap_adjoint_20261205/overlap_local_quadratic_dec19.md)
+and [Haar variation](n1/research/overlap_adjoint_20261205/overlap_pressure_variation_dec19.md)
+give the original [pressure](n1/research/overlap_adjoint_20261205/overlap_corner_pressure_dec19.md)
+at **2308b625ea94d9812a908e29ab7cac40c6e59246**. The absolute error
+after subtracting the free log and $V a(m)/\beta$ is at most $CVs$
+simultaneously for $0\le m\le1$. The same log cost covers the shifted
+second moments of the matched homogeneous coefficients and terminal
+strengths. The [physical transfer](n1/research/overlap_adjoint_20261205/overlap_corner_transfer_dec19.md)
+at **896473bd6dbc58d2a1b20a999f54b7cb7bfa4abd** gives at most
+$C_B Vs/\beta$ complex slots through $N^{-1/6}$ outside a contribution
+of at most $e^{-BVs}$ in massless vacuum units, retaining all fixed
+terminal coefficients and their kernel saturations. A cyclic integral
+bounded by $C\beta^{2/3}/\ell^{44}$ in those units at fixed relative
+strength would suffice for bounded terminal words. That bound and
+the full interacting terminal normalization remain open. No grading change.
+
+Distinct internal AI review by GPT-5.6 Luna /root/luna_verification
+covered [corners](n1/research/overlap_adjoint_20261205/overlap_corner_first_review_dec19.md),
+[corrected corners and heights](n1/research/overlap_adjoint_20261205/overlap_vertical_review_dec19.md),
+[Hessian](n1/research/overlap_adjoint_20261205/overlap_local_first_review_dec19.md),
+[variation](n1/research/overlap_adjoint_20261205/overlap_variation_review_dec19.md)
+with [count correction](n1/research/overlap_adjoint_20261205/overlap_variation_erratum_dec19.md),
+[corrected pressure](n1/research/overlap_adjoint_20261205/overlap_pressure_review_dec19.md)
+and [transfer](n1/research/overlap_adjoint_20261205/overlap_transfer_review_dec19.md)
+with [terminology correction](n1/research/overlap_adjoint_20261205/overlap_transfer_erratum_dec19.md).
+The results use the cited rectangle, thermal-grid, contour, quartet and
+translation theorems. Python 3.14.3 returned 90,678, 49,345, 2,710,
+9,248, 21,332 and 60,223 finite checks, 233,536 in total.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_corner_frames_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_vertical_trace_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_local_quadratic_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_pressure_variation_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_corner_pressure_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_corner_transfer_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
