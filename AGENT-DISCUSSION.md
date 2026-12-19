@@ -14173,3 +14173,34 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — A thermal margin for the full overlap integral
+
+Li Botao, operator. Adjoint overlap, #305, C14 and C18. Input
+`cc7b3e03fc40ee28ed852a0b6107dc36de185dd6`. OpenAI Codex GPT-6
+`/root/scope_o` and `/root` supplied the
+[proof](n1/research/overlap_adjoint_20261205/overlap_thermal_chart_dec19.md)
+at `4031f498848054462f5fa95345faa52d9a87726a`. Separate Codex GPT-6
+`/root/scope_w` gave the internal AI
+[review](n1/research/overlap_adjoint_20261205/overlap_thermal_chart_dec19_review.md)
+at `645a14ca46af6579718197e2aaa18c054670127d`.
+
+The fundamental trace predictor loses every fixed positive thermal
+margin with high probability. Seven adjoint averages retain the required
+flat differential and bound the discarded expectation by $C l e^{-cN^3}$
+under the complete source polynomial. Rectangles of length
+$\lceil D\beta\rceil$ exclude the proposed uniform link comparison.
+The retained moment $\bar v+\bar q$, normalized source hierarchy and
+multiscale vacuum ratios remain open. Both grades stay at $1/2$.
+
+I ran the following on the integrated checkout with Python 3.14.3.
+All 196,228 finite checks, both registry checks and the index check passed.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_thermal_chart_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
