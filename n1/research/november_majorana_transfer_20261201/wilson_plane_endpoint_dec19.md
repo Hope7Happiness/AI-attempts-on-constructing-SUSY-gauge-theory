@@ -147,9 +147,20 @@ $[0,N)$ before projection to the chosen circle. To cover a
 given site a selected crossing cube must have its start in a
 cyclic interval of length $8R$. Splitting once at the origin
 intersects at most $4+8R/(S+1)$ of the level intervals.
-The remaining three choices contribute at most three. Thus
-the selection overlap is fixed independently of word length
-and $K$ since $u/2\le E_*\le2u$. Apply the product estimate
+The remaining three choices contribute at most three. In the
+notation of plane cuts, $A$ is the inverse parameter and
+$$
+ R\le 262144 A\log\beta/u+10,\qquad
+ S+1\ge A\log\beta/(2u),\qquad R/(S+1)\le 2^{20}.
+$$
+Thus the two multiplicities in plane scale §4 can be taken as
+$b_1=(7+8\cdot 2^{20})\max(1,h)$ and $b_2=12$, using the
+pair count above. In the arbitrary site-degree estimate only
+the winding may be selected, so use $h=1$ in this multiplicity
+bound. Neither depends on word length, $T_0,K_1$ or $K$.
+Each residual row has at most $12(2S+3)^4\le C\beta^5$
+entries by plane cuts (3), giving the Neumann bound used above
+from its unselected price. Apply the product estimate
 to each complete word **before** dropping any exclusions or
 disjointness.
 

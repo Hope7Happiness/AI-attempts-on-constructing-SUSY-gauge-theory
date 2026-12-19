@@ -96,10 +96,10 @@ sufficiently large for the error fraction $\sigma$ in plane cuts.
 In [plane form](wilson_plane_form_dec19.md) take
 $$
  r=\lceil u^{-1/2}\rceil,\qquad
- s=2^{\lceil\log_2(K_1\sqrt{T_0}\ell/(u\sqrt\beta))\rceil},
- \qquad A=2\sqrt{T_0}\ell/\sqrt\beta .
+ s=2^{\lceil\log_2(K_1\sqrt{T_0}\ell/(u\sqrt\beta))\rceil}.
 $$
-Here $A$ refers only to the curvature threshold. For the scalar
+Substitute $2\sqrt{T_0}\ell/\sqrt\beta$ for the curvature
+threshold of plane form throughout this section. For the scalar
 filters in (5) there use
 $$
  Q_{Y_I}(h)=\Pr\{\operatorname{Bin}(\lceil2\beta\rceil,Y_I/4)
@@ -124,17 +124,18 @@ Both tend to zero, so $16s\mid L_a$ eventually and all loops
 fit [the rectangle theorem §1](wilson_plane_rectangles_dec19.md).
 For the stopping and merging in plane form §§1–2 check
 $$
- \frac A s\le\frac{2u}{K_1},\qquad
- A s\ell^3\le\frac{4K_1 T_0\ell^5}{\beta u}\longrightarrow0,
+ \frac{2\sqrt{T_0}\ell}{s\sqrt\beta}\le\frac{2u}{K_1},\qquad
+ \frac{2\sqrt{T_0}s\ell^4}{\sqrt\beta}
+      \le\frac{4K_1 T_0\ell^5}{\beta u}\longrightarrow0,
  \qquad
- \frac{A^2\ell^4}{u}\le\frac{4T_0}{K}.                              \tag{3}
+ \frac{4T_0\ell^6}{\beta u}\le\frac{4T_0}{K}.                              \tag{3}
 $$
 In particular the accumulated energy errors
-$C(A s\ell^3+A^2s^2\ell^6)$ tend to zero. After choosing the
+$C(2\sqrt{T_0}s\ell^4/\sqrt\beta+4T_0s^2\ell^8/\beta)$ tend to zero. After choosing the
 Young inequality constants and $K_1$ for the prescribed form
 fraction, take $K$ large enough to absorb the **bounded** last
-term of (3) with its fixed constants. All terms of order $A^2$
-also satisfy this bound. The cost $C A d$ at an anchor of a
+term of (3) with its fixed constants. All terms of order $4T_0\ell^2/\beta$
+also satisfy this bound. The cost $2C\sqrt{T_0}\ell d/\sqrt\beta$ at an anchor of a
 failed descendant is still summable with the stated $C\ell$
 overlap. This gives both versions of (6) there and its
 regular-cell projection estimate (7) with
@@ -144,7 +145,8 @@ $$
                       h_B=\lfloor C_1\ell^2 W(B)\rfloor .
 $$
 Indeed the squared weights of each charged passing child still
-sum to at most $C A^2$ and the paying failed node has $Y_I>A^2$.
+sum to at most $4C T_0\ell^2/\beta$ and the paying failed node
+has $Y_I>4T_0\ell^2/\beta$.
 The closed-cell inverse square bound uses only $L_a\ge16r$.
 Fixed marking and reference-field constants are independent of $K$.
 
