@@ -14569,3 +14569,82 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19 December 2026 — Separated thermal clusters in the original massless vacuum
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, C14 and C18 at B08.5, D01, D02 and E11.
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation
+and checks. Input main **10e9360503826775fbeb999443673ab4233d4023**.
+Proof and exact replay through **4659f3c0dba7503ba87f94a6be572e6dc7f51c1c**.
+
+Use the original thermal half overlap at $N=32b$, $b=3^j$, $V=N^4$,
+$\beta=3\log N/\pi^2$ and $Z_0$ the unsquared massless integral.
+The [weighted divergence](n1/research/overlap_adjoint_20261205/overlap_quartet_divergence_dec19.md)
+and [two-link opening](n1/research/overlap_adjoint_20261205/overlap_quartet_masks_dec19.md) treat a neutral
+quartet even at stationary fields. The [real prefix flow](n1/research/overlap_adjoint_20261205/overlap_quartet_rotations_dec19.md)
+and [full tree count](n1/research/overlap_adjoint_20261205/overlap_quartet_tree_dec19.md) average the actual
+row transports with one common cutoff. For fixed $q$ paired quartets
+and index magnitude $4k$, separated from the hard spectrum in
+$2N$ units, use the [simultaneous opening](n1/research/overlap_adjoint_20261205/overlap_cluster_opening_dec19.md)
+and [cluster tree](n1/research/overlap_adjoint_20261205/overlap_cluster_tree_dec19.md). Internal spacings
+can vanish. The [finite charge template](n1/research/overlap_adjoint_20261205/overlap_charge_template_dec19.md)
+has two independent quaternionic far fields and action less than
+$A_*<2\pi^2$. Counting the
+[possible insertion centers](n1/research/overlap_adjoint_20261205/overlap_charge_multiplicity_dec19.md)
+on one neutral image gains $V^k$ in the integral.
+The [charged comparison (2)](n1/research/overlap_adjoint_20261205/overlap_charge_vacuum_dec19.md)
+costs $C N^{(10-\delta)k}$ in units of $Z_0$ for the hard
+density times the product of $\sigma_j^2+V^{-2}$ once per
+paired quartet. Take $0<\delta<6-3A_*/\pi^2$.
+
+For $L=\lceil N^\theta\rceil$ with $0<\theta<\min(1/4,\delta/8)$,
+the [physical estimate (1)](n1/research/overlap_adjoint_20261205/overlap_charge_terminal_dec19.md)
+at **5e90a59327875eec223120422d694314ef7ddfb4** bounds every
+fixed bounded terminal word with its original contacts on
+the tested charged event by $C\beta^C N^{-(\delta-8\theta)k}$
+in absolute integral divided by $Z_0$. In the neutral sector
+the contact-subtracted bound is $C\beta^C N^{-1+4\theta}$.
+The hypotheses include the trace and deficit bounds, joint
+site tests for the chiral profiles, the two-plane test in
+the charged sector and a regular fraction on the indicated
+paths. The charged tests hold on full-dimensional noisy
+families, including the specified fast gauge dressings.
+There is no bound here for all remaining source histories,
+growing low rank, or the unrestricted physical normalization.
+No grade or status change.
+
+Signed independent Codex AI reviews by OpenAI GPT-5.6 Luna
+/root/luna_verification cover
+[divergence](n1/research/overlap_adjoint_20261205/overlap_sparse_divergence_review_dec19.md),
+[divergence second](n1/research/overlap_adjoint_20261205/overlap_sparse_divergence_second_review_dec19.md),
+[masks](n1/research/overlap_adjoint_20261205/overlap_sparse_masks_review_dec19.md),
+[masks second](n1/research/overlap_adjoint_20261205/overlap_sparse_masks_second_review_dec19.md),
+[rotations](n1/research/overlap_adjoint_20261205/overlap_sparse_rotations_review_dec19.md),
+[tree](n1/research/overlap_adjoint_20261205/overlap_sparse_tree_review_dec19.md),
+[cluster](n1/research/overlap_adjoint_20261205/overlap_sparse_cluster_review_dec19.md),
+[cluster tree](n1/research/overlap_adjoint_20261205/overlap_sparse_cluster_tree_review_dec19.md),
+[checks](n1/research/overlap_adjoint_20261205/overlap_sparse_checks_review_dec19.md),
+[template](n1/research/overlap_adjoint_20261205/overlap_sparse_template_review_dec19.md),
+[charge](n1/research/overlap_adjoint_20261205/overlap_sparse_charge_review_dec19.md),
+[terminal](n1/research/overlap_adjoint_20261205/overlap_sparse_terminal_review_dec19.md).
+The initial objections and later corrections are retained.
+The divergence bound uses the corrected factor eight.
+The two-link opening uses a six-coordinate fiber.
+The compressed sign has exact zeros, while the physical
+neutral image can be invertible. Python 3.14.3 returned
+28,323, 175,011, 39,303 and 3,184 finite checks, 245,821 in
+all. They test finite algebra and counting, with the analytic
+inputs and uniformity supplied separately in the proofs.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_quartet_divergence_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_quartet_tree_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_cluster_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_charge_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
