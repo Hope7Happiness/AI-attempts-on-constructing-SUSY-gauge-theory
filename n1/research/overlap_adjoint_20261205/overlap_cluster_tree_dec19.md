@@ -54,7 +54,18 @@ and the list of all length-$L$ subpaths as in
 For the total deficit the derivatives of its ratio to $V/\beta$
 are bounded by $C_k\beta L M^{k-1}/V$ at flow order $k\ge1$,
 where $M=\sqrt L$ as in that proof. The trace cutoff uses §5
-of the terminal tree.
+of the terminal tree. For more than one quartet impose the
+upper height test on the largest low height. In detail, take
+$s_0<s_*<s_1$ below the relaxed complementary threshold and
+a smooth cutoff of
+$\operatorname{Tr}[(GP/s_*)^{2p}]$, one below one and zero
+above two. At heights at most $s_0$ the trace is at most
+$(4q+2h)(s_0/s_*)^{2p}<1$, and at any low height at least
+$s_1$ it is at least $(s_1/s_*)^{2p}>2$ for a fixed sufficiently
+large integer $p$. The bounded-rank Riesz derivatives with
+numerator $\zeta$ give the same flow bounds as for the single
+quartet. Use the high-space trace power there for the lower
+height on the complementary spectrum.
 
 We construct a smooth minorant of the **relaxed** co-presence
 condition equal to one on the original event. Omit it for $q=0$.
