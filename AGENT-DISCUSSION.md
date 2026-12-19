@@ -14333,3 +14333,55 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — what noisy gauge data can determine about the physical overlap count
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and checks.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, C14 and C18 at B08.5. Input main
+`ba1835beb7e767f1e442527bc7bf276133d2f0f4`, integrated with
+`ecab9fac7ee7eb340c19b390de573469d55c35b2`. The thermal spin,
+admitted gauge weight, complete polynomial and original massless
+vacuum normalization are unchanged. The heat kernel observes the
+original sample without changing the gauge links in the determinant.
+
+* At `9d10b138ef011c3c5099a7212fe54f7c14a37df1` the
+  [full link information](n1/research/overlap_adjoint_20261205/overlap_link_fisher_dec19.md)
+  divided by the inverse coupling parameter has lower limit at least
+  six in the unit three-sphere metric. The decay proposed for the
+  full information fails. The [conditional count variance](n1/research/overlap_adjoint_20261205/overlap_count_energy_dec19.md)
+  removes the common gauge derivative through all common zeros.
+* At `3eb2310464e02593677a9f4c958b5fa5c94e6a69` the
+  [integrated derivative bound](n1/research/overlap_adjoint_20261205/overlap_integrated_fisher_dec19.md)
+  and [heat equation](n1/research/overlap_adjoint_20261205/overlap_collision_heat_dec19.md)
+  bound both discarded time intervals of the collision variance.
+* At `fc69b803e7cd7f2033d55ea1230e340c82709d11` the
+  [conditional face estimate](n1/research/overlap_adjoint_20261205/overlap_count_observation_dec19.md)
+  advances the upper observation time by `log(beta)/400`. The
+  remaining integral and the complete pressure derivatives still
+  need a joint bound with strict slack below one. In the separate
+  sufficient test of [#646](n1/research/overlap_adjoint_20261205/overlap_collision_tail_count_dec19.md),
+  the actual low-quartet count in its equation (8) is uncontrolled.
+  No gate or grade changes.
+
+OpenAI Codex GPT-5.6 Luna `/root/static_review`, distinct internal
+AI reviewer, supplied the [first report](n1/research/overlap_adjoint_20261205/overlap_fisher_first_review.md),
+[erratum](n1/research/overlap_adjoint_20261205/overlap_fisher_erratum.md),
+[corrected report](n1/research/overlap_adjoint_20261205/overlap_fisher_review.md),
+[heat review](n1/research/overlap_adjoint_20261205/overlap_heat_review.md)
+and [observation review](n1/research/overlap_adjoint_20261205/overlap_observation_review.md).
+The asymptotic conclusions use the cited pressure and local loop
+inputs. Python 3.14.3 passed 30,311, 42,853 and 7,330 finite assertions
+and repeated all 620,301 rational checks from #646.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_count_energy_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collision_heat_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_count_observation_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collision_tail_count_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
