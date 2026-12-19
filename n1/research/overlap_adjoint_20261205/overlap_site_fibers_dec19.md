@@ -1,6 +1,6 @@
 # A uniform terminal estimate after Haar integration of the thermal holonomy
 
-Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14 and C18. Li Botao, operator. OpenAI Codex GPT-6, proof. Use the [fluctuating-layer estimates (1)–(4)](overlap_site_layers_dec19.md) at **019d3a088713c3258d5d821028d4d5e470760f7c** for the original $N=32b$, $b=3^j\ge3$, and the [smooth fundamental plaquette weight](gauge_weight.md). Denote the product of this weight with link Haar measure by $d\mu_\beta$. Denote the massless physical vacuum density by $p$ and the actual terminal top density by $T_b$.
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14 and C18. Li Botao, operator. OpenAI Codex GPT-6, proof. Use the [fluctuating-layer estimates (1)–(4)](overlap_site_layers_dec19.md) at **fae700d1e00ae562c0f83fec1984d75ae8d22295** for the original $N=32b$, $b=3^j\ge3$, and the [smooth fundamental plaquette weight](gauge_weight.md). Denote the product of this weight with link Haar measure by $d\mu_\beta$. Denote the massless physical vacuum density by $p$ and the actual terminal top density by $T_b$.
 
 ## 1. Restriction in the link integral
 
