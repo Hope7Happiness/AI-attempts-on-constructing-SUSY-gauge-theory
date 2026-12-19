@@ -388,11 +388,11 @@ the constant in $\|A_i\|_{\rm HS}\le C h_i$. For $\alpha=2^m t$,
 $m=1,2,\ldots$, split the others into
 $\alpha/2<h_i/d_i\le\alpha$. Define $W_\alpha$ to be the integrand
 sum in (4) over **all** eligible axes up to $\alpha$. On the band,
-$\alpha^2d_i^3\le4 h_i^3/\alpha$. Hölder over all the remaining
+$\alpha^2d_i^3<(2h_i)^3/\alpha=8 h_i^3/\alpha$. Hölder over all the remaining
 axes gives
 $$
  (r_*/2)^4
-   \le 4\left(\sum_{\substack{i\\\mathrm{link\ axes}}}h_i\right)^3
+   \le 8\left(\sum_{\substack{i\\\mathrm{link\ axes}}}h_i\right)^3
          \sum_{\substack{m\ge1\\\mathrm{dyadic\ bands}}}
              \frac{W_{2^mt}}{2^m t}.
 $$
