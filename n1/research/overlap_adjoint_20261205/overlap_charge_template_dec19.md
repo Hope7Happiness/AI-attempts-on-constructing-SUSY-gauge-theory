@@ -314,14 +314,18 @@ and denote this bounded finite-row map on the whole space by
 $L$. The real analytic operator $K^*K+L^*L$ differs from
 identity by a compact operator and is invertible exactly when
 $L$ is injective on $\ker K$. It is invertible at the smooth
-sample by §3. The invertible set is dense in the component.
+sample by §3. The invertible set is dense in this strict **collar** component
+containing the smooth seed. We do not require the path from
+the seed to lie in the strict action sublevel.
 Indeed, near each parameter choose a finite-dimensional
 projection so that the complementary compression of the
 operator is invertible by a Neumann series. Its finite Schur
 determinant is real analytic and detects invertibility.
 If singularity held on an open set it would propagate along
 overlapping connected coordinate balls by the real analytic
-identity theorem, contradicting the smooth sample.
+identity theorem, contradicting the smooth sample. Each ball
+can use its own projection and determinant. On the open
+overlap their zero sets agree by the same operator test.
 
 Therefore there is an injective pattern inside the strict
 energy sublevel (1). For completeness, injectivity by itself
