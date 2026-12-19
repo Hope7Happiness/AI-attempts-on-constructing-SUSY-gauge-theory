@@ -8,9 +8,16 @@ D01 and E07. Earlier project results are cited at main
 
 ## 1. Site lists
 
-Use the [line estimate (1)–(9)](wilson_line_sign_dec19.md) with its
-$u,s,r,L_a,\beta,\ell,C_*,c_0$ and $K_1$. In this note $N$ is any
-sufficiently large integer. Keep the original negative-exponent
+Use the definitions of $u,s,r,L_a,\beta,\ell,C_*,c_0,K_1$ in
+[the line calculation (8)](wilson_line_sign_dec19.md). Here $N$
+is any sufficiently large integer. Equations (5)–(7) there are
+deterministic identities and form bounds on individual lifted
+intervals, and (9) is arithmetic. These are the only line bounds
+used here. In particular the pure probability estimate (1) and
+the regular-cell passage test (11) there are **not** used on
+an arbitrary period. [Signed cuts §§2–6](wilson_line_cuts_dec19.md)
+use probability estimates on auxiliary regular tori only,
+with the original lists passed through the cuts. Keep the original negative-exponent
 Wilson–Majorana law with charge divisor, periodic links, real spin
 seams $\eta$ and $m=\pm u$. All shifts below are auxiliary.
 

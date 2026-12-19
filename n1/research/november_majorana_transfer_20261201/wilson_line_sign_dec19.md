@@ -142,6 +142,54 @@ Empty cells cost zero. This proves (1)–(2), including arbitrary
 positions, reversals and multiplicities. In particular no power of
 the number of parallel strips through a cell enters the tilt.
 
+### The four slab inequalities
+
+Here is the factorization used above. In one axis write $n=N/D$.
+The two boundary variables of a slab are the tangential links
+on its end slices. Integrate all other slab links against Haar,
+with the full plaquette weights for faces outside the end slices
+and the square root of each end-slice weight. Multiply by the
+product of **all** assigned cell functions before this integration.
+Call the resulting kernel of slab $i$ between successive boundary
+variables $A_i$. It is bounded on the compact product at fixed
+cutoff, hence Hilbert–Schmidt. Adjacent square roots reassemble
+the original weight. Reversing the slab in its normal coordinate
+swaps the two boundary variables, inverts normal links, preserves
+Haar and every unoriented plaquette weight, and reflects the
+test paths in order. Thus the conjugate-reflected slab has
+kernel $A_i^*$. For even $n$,
+$
+ \frac{|\operatorname{Tr}(A_1\cdots A_n)|}{Z_{\rm g}}
+ \le
+ \prod_{\substack{1\le i\le n\\{\rm slabs}}}
+ \left(\frac{\operatorname{Tr}[(A_i^* A_i)^{n/2}]}
+                 {Z_{\rm g}}\right)^{1/n},
+$
+where $Z_{\rm g}$ denotes the unmarked integral with the same
+weights. The numerator inside each root is exactly the
+alternating reflected torus for that slab. The other three
+coordinates of every mark keep their cell assignments since
+the support is strictly interior in all axes. Repeat on each
+new torus in the other axes. The exponent of a repeated cell
+is $n^{-4}=D^4/V$. This argument uses one kernel per slab,
+regardless of the number of strips assigned to it.
+
+In a reflected cell the edge from which the strip is followed
+and the first face both reflect. For each signed ordered pair
+of directions orient the slice coordinate forward along its
+first direction, using the inverse transverse link if the
+second direction is reversed. Temporal gauge on the open
+gaps then gives exactly $Y X^*$ for the based face. The
+common frame of the prefixes retains their order, including
+when the new first corner is the far end in the old coordinates.
+Choose the omitted gap abutting one of the grid planes. No
+strictly interior strip uses it. At most $4\cdot3\cdot4$ signed
+ordered pairs occur, so grouping costs at most this fixed
+factor in the exponent. Because reflection is bijective within
+each cell and no marks meet its walls, a geometric face occurs
+at most $b$ times. This proves the claimed repetition rule for
+both pure weights.
+
 ## 2. The signed Wilson remainder on a line
 
 From here on use only the original Wilson–Majorana regulator with
@@ -172,6 +220,44 @@ $\operatorname{Ad}U_f-1$ or its inverse version inside the
 pairing. Indeed the two paths followed in opposite order give
 the translated oriented face, and moving the base around the
 boundary conjugates the loop. The spin seam cancels in it.
+
+More explicitly, write $i,j$ in the next table for positive
+steps from the current site and $-i,-j$ for the inverse steps.
+In each row the two paths start at the displayed displacement
+from $x_f$, with the signed $i$ step first on the first path
+and last on the second. The middle column gives a path from
+$x_f$ to their start. Follow that path, the first leg pair,
+the inverse second pair, and the inverse middle column.
+
+| Start | Path to start | Loop after cancellation |
+|---|---|---|
+| $0$ | empty | $U_f$ |
+| $j$ | $j$ | $U_f^{-1}$ |
+| $i$ | $i$ | $U_f^{-1}$ |
+| $i+j$ | $i,j$ | $U_f$ |
+
+For example the last word is
+$(i,j,-i,-j,i,j,-j,-i)$, reducing to $(i,j,-i,-j)$.
+Swapping the two leg pairs inverts the loop. These are all
+terms of the cited (3) since $\mathrm{lap}$ and $\mathrm{diff}$
+expand into the two signed shifts plus a commuting scalar.
+In the half sum containing $S_i=1-T_i$ the extra identity
+or shift sits on the other column of the pairing, or the
+whole term is its adjoint. Transport the first column along
+the middle path and the second along that path followed by
+the second leg pair. The difference acting between them is
+then exactly the loop minus identity. The optional shift
+acts before this column transport. For each axis the number
+of forward seam crossings less the number of reverse crossings
+on the closed word is zero since it has zero displacement on
+the lift. Its phase is therefore
+$\prod_{\mu\ {\rm axes}}\eta_\mu^0=1$ for every one of the
+sixteen choices and for unitary phases. The separate column
+transports still contain their phases. At the common anchor
+the two replaced columns have the same phase, which cancels
+in the pairing. This proves constancy of the linear spin
+factor and of its orientation sign at fixed term type.
+
 Both transported spinors differ from $z(x_f)$ by sums of a
 bounded number of transported edge differences. The other factor
 in each error can be kept at the original endpoint or the anchor

@@ -92,6 +92,31 @@ def crossing():
             test("reversal", rotate(inv(U), k) == sub(formula, scale(2*U[0], linear)))
 
 
+def based_faces():
+    # The four starts of a face with arbitrary wrap in either direction.
+    # Every spin sign on the torus is independent of the color transports.
+    for i in range(4):
+        for j in range(i+1, 4):
+            for wrap_i, wrap_j in product(range(2), repeat=2):
+                a, b, c, d = [units[h] for h in (27, 28, 29, i+3*j)]
+                face = mul(mul(a, b), inv(mul(d, c)))
+                for signs in product((-1, 1), repeat=4):
+                    x, y = signs[i]**wrap_i, signs[j]**wrap_j
+                    A, B, C, D = scale(x, a), scale(y, b), scale(x, c), scale(y, d)
+                    rows = [(identity, mul(A, B), mul(D, C), face),
+                            (D, mul(C, inv(B)), mul(inv(D), A), inv(face)),
+                            (A, mul(inv(A), D), mul(B, inv(C)), inv(face)),
+                            (mul(A, B), mul(inv(C), inv(D)), mul(inv(B), inv(A)), face)]
+                    for anchor, first, second, expected in rows:
+                        for left, right, holonomy in ((first, second, expected),
+                                                       (second, first, inv(expected))):
+                            v = mul(anchor, left)
+                            w = mul(anchor, right)
+                            test("anchored seam", mul(v, inv(w)) == holonomy)
+                            test("difference at anchor", sub(v, w) ==
+                                 mul(sub(holonomy, identity), w))
+
+
 def prefixes(line):
     out = []
     q = identity
@@ -315,7 +340,21 @@ def budgets():
     test("spectral remainder", 4*q == 1+q*F(7, 4) > 1+alpha)
     test("clip pressure", 2*q < 1 and F(4, 3)-F(221, 220) < 1)
     test("new threshold", alpha-F(251, 450) == F(49, 450))
-    test("two mass signs", F(21, 2)/F(1, 2) == 21 and 4*F(1, 6) == alpha)
+    # For m=-u the lower gap follows by comparing the two affine
+    # bounds on the squared length.  At m=+u the real part costs u.
+    for den in (2592, 8192, 65536, 10**8):
+        u = F(1, den)
+        for sign in (-1, 1):
+            m = sign*u
+            test("mass interpolation", u*u == u+(1-u)*0-u*(1-u)
+                 and 2*(1+m) >= 1)
+            if sign == -1:
+                v = F(3, 4)*u/129
+                test("affine gap", 1-F(1, 2000)*(2*u+v)-121*v > 1-u+7*v)
+                test("global weight", v/2 >= u/512)
+            else:
+                test("positive mass floor", (1+m)**2-1 >= 2*u > u/512)
+    test("early separation", (4*F(1, 6), 4*(-2)) == (alpha, -8))
 
     # Track powers (beta, ell) lexicographically on both edges of the
     # whole mass interval.  Every exponent below is affine along it.
@@ -335,7 +374,6 @@ def budgets():
     for i in range(1, 501):
         sigma = F(i, 10001)
         A = max(10**8, 1000/sigma)
-        test("global weight", F(3, 4)/129 > F(2, 512))
         test("tilt reserve", (1-sigma/2)*(1-sigma/50)-(1-sigma)**2 > sigma)
         test("residual tail", A*(F(1, 40000)-F(1, 50000)) > 4)
         test("residual sum", min(5*sigma*A, 3*A/F(200000)) > 103)
@@ -347,6 +385,7 @@ def budgets():
 
 if __name__ == "__main__":
     crossing()
+    based_faces()
     line_forms()
     adaptive()
     interpolation()
