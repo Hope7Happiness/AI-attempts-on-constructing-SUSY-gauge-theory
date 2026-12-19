@@ -41,6 +41,14 @@ using the countably many coordinate words on the infinite spatial
 lattice. Retain the limits of all finite linear combinations, identify
 zero-norm vectors, and complete in the resulting Hilbert norm. Below
 $[A]$ denotes the resulting vector, including the division by $\sqrt h$.
+Concretely a generating string uses integer bond displacements,
+link entries and conjugates, the three derivatives and the forces.
+At member $n$ of the sequence evaluate it with the given
+$h_n,v_n,\psi_j$ once its support fits, taking zero before that.
+For fixed coefficients $z$ the squared norm is the limit of the
+finite Gram forms $z^\dagger G_n z$, positive semidefinite by
+construction. No identification of the growing Fock or spectator
+spaces is needed. An open triplet uses three separate components.
 We also take limits of inner products involving the bounded entry
 multipliers $\min(r,s)$ on equivariant columns, separately for
 each fixed output with threshold (3), namely $s=q^{-1}$ for the
@@ -67,6 +75,20 @@ approximate the exponential with negative time parameter. Sending
 the magnitude of that parameter to infinity and then exhausting
 the lattice gives $\Pi$ strongly. Subtracting from the identity
 gives the asserted two-mark approximation with equivariance preserved.
+Indeed, with $L_I=\sum_{e\in I\ {\rm bonds}}(b_e\cdot b_e-p_e\cdot p_e)$
+on the limiting space and spectral resolution $E_{L_I}$, for any $u$,
+$$
+ \|(e^{-tL_I}-\mathbf1_{\{0\}}(L_I))u\|^2
+       =\int_{(0,\|L_I\|]}e^{-2t z}\,d\langle u,E_{L_I}(z)u\rangle
+       \longrightarrow0 .
+$$
+The zero projections decrease and their ranges intersect in the
+common kernel by the sum of squares. Their applied vectors are
+Cauchy since squared distances are differences of squared norms.
+At fixed $I,t$ use polynomials with constant term one for the
+exponential. The difference from one applied to a one-mark word
+has a second mark on every term. No spectral gap at zero or
+cutoff-uniform choice of $t$ enters here.
 
 For any finite list of link directions let $C$ be a polynomial tensor
 of coefficients acting on the static triplet as appropriate to the
@@ -145,6 +167,33 @@ also for $K^\alpha A K^{-\alpha}$ at any fixed real $\alpha$.
    step 2 still holds and $V(W(A))=A$. All commutators and Casimirs
    respect gauge covariance.
 
+Explicitly, take a word $A$ with fixed band set $\mathcal D$
+and its polynomial approximant $A_m$ for $W(A)$ before dropping
+the $h$ terms. Its block with shift $\delta\in\mathcal D$ is a
+scalar multiplier of that block of $A$. Input Casimirs multiply
+on the right and commutators multiply by the corresponding
+difference of Casimirs. Thus $\mathcal D$ stays fixed even as
+the approximating degrees grow. At input maximum label $u$ the
+low blocks of $V(A_m)-A$ are bounded by
+$C_A(h+\epsilon_m h(1+u))$, $\epsilon_m\to0$, by (2) and the
+bounded reciprocal ratio. The high blocks are bounded by
+$C_{A,m}(1+hu)^{k_m}$ with finite $k_m$ by the recurrence.
+The squared error after division by $\sqrt h$ is at most
+$$
+ C_A h\big[1+\epsilon_m^2\,\mathbb E_{R,k}(1+u)^2\big]
+ +\frac{C_{A,m}}{h}
+    \sum_{\substack{u>A_0/h\\{\rm maximum\ labels}}}
+                   (1+hu)^{2k_m}e^{-cu}.
+$$
+The constants include the finite band count. The first term has
+upper limit at most $C_A'\epsilon_m^2$ by threshold (4). The
+second tends to zero first at fixed $m$. Each term of $A_m$
+with an explicit $h$ that was dropped in counting marks has
+vanishing rescaled $V$ norm: at fixed $m$ use the low block bound
+$C_{A,m}h$ and the same tail estimate on its own fixed bands.
+For $V(A)$ itself use the same approximation with reversed
+exponent and no outer $V$.
+
 For precise notation in the remaining formulas, use $H$ for the
 real symmetric part of the spatial coefficient array
 $$
@@ -209,7 +258,18 @@ intermediate color.
 Multiplication by $\sqrt r$ in the finite entry identity now gives
 (5) with a vanishing error after division. Indeed (3) of the
 threshold calculation controls $r>t>s$ to arbitrary fixed power
-by the adjoint bounds. On the remaining entries clipping $r$ at
+by the adjoint bounds. More explicitly, if $D$ denotes the displayed
+spatial difference before rescaling, then
+$$
+ \frac1h\|\sqrt r\, D\|^2
+       \le C_A t h + C_A t h (s/t)^M .
+$$
+For the adjoint bound reverse the word, use $p^\dagger=-p$
+and commute the derivatives to the right with the same relative
+estimates on $F$. For $V(A)$ the squared tail norm of
+$r V(A)/\sqrt h$ is at most
+$C_A t^2(s/t)^M/h$ by the kinetic adjoint bound. This vanishes
+because $M/\log\beta\to\infty$. On the remaining entries clipping $r$ at
 $s$ costs at most $t-s$ times the bounded kinetic norm for $V(A)$.
 Send $t$ down to $s$. This proves (5) by pairing with every column.
 By the two-mark density in §2 the corresponding closed subspace

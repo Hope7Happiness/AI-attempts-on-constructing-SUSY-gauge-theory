@@ -65,31 +65,77 @@ multiplicities of all old assignments in a block are bounded in
 product by $(C\beta)^{3|I|}$ by the dimension factors of screening
 (25). Exterior multiplicities belong to the common exterior trace.
 
-To return to the original multiplication, first pay at most $C|I|$
-again for the fermion hops. All faces incident to boundary tiles
-and all crossing faces together cost at most $C\beta L_0^2$ in
-the exponent. On the other internal links restrict the gauge
-integral to a fixed neighborhood of identity so small that the
-sum of the remaining face deficits is at most one. This restriction
-in a lower bound for a positive quadratic form costs at most a
-factor $c_{L_0}^{-1}<\infty$ independent of $\beta$.
-Indeed all relevant internal links have bounded harmonic degrees
-on the replacement space. The Haar norm on any open product
-neighborhood is positive definite on this finite-dimensional
-space of real-analytic functions, and has a positive least
-eigenvalue relative to the full Haar norm. Tensor with all
-remaining factors. The detached exterior multiplication is
-positive and independent of the restricted links, so its square
-root commutes with that harmonic restriction. This argument
-holds on the whole direct sum of replacement spaces, even for
-superpositions of exterior spins. The restriction is used only
-in the quadratic form on invariant vectors.
+Here is the form comparison including every boundary harmonic.
+Call a tile a boundary tile when it has a vertex on the cube surface.
+Let $I_{\rm in}$ consist **only** of the bonds whose two endpoints
+are both outside all boundary tiles. Set $I_{\rm shell}=I\setminus
+I_{\rm in}$. There are at most $C L_0^2$ shell bonds. Pay the
+pointwise lower bound $\exp(-2\beta)$ on every deleted face
+containing even one shell bond, and also on every deleted face
+which is not internal. This costs at most $\exp(C\beta L_0^2)$
+in the comparison. Every remaining deleted face consists entirely
+of $I_{\rm in}$ bonds. Let $\mathcal O$ be a sufficiently small
+open product neighborhood of identity on $I_{\rm in}$ alone
+that the sum of those remaining deficits is at most one.
 
-Positive min–max on that subspace now compares with the old detached
-trace. In each exterior block the replacement keeps at least one
-copy of the same exterior transfer and the old kinetic product was
-at most the product of trivial multipliers. Taking the $M$th root
-gives
+Let $P_*$ project onto the sum over exterior spin blocks of the
+one replacement assignment in each block, with its singlets.
+The blocks of this sum are mutually orthogonal by exterior spin,
+including across identical new label assignments. For the
+detached multiplication $B_0$ put $G_0=B_0^{1/2}K^{1/2}$.
+In the unrestricted Hilbert space we have exactly
+$$
+ \operatorname{Ran}G_0P_*
+ \ \subset\
+ \left(\bigotimes_{e\in I_{\rm in}\ {\rm bonds}}
+       \ \bigoplus_{0\le l\le L_*\ {\rm labels}}\mathcal H_l\right)
+      \otimes\mathcal H_{\rm rest} .
+$$
+Here $\mathcal H_l$ is the space of one-link matrix coefficients of
+doubled spin $l$, $L_*=10+D_0$ suffices, and $\mathcal H_{\rm rest}$
+contains **every** harmonic of every shell link and exterior link
+as well as the whole Fock and static spaces. In fact on an interior
+tile the exterior spin is at most $2+(D_0+2)/2$. Between tiles
+the replacement label is at most one. Neither $K^{1/2}$ nor
+$B_0^{1/2}$ creates harmonics on $I_{\rm in}$: the former is
+diagonal there and the latter independent of all $I$ bonds.
+
+On the finite first tensor factor take a Haar-orthonormal basis of
+functions $u_k$. Its Gram matrix on $\mathcal O$ has positive least
+eigenvalue $c_{L_0}$, since a nonzero real-analytic function on
+the connected group product cannot vanish on an open set. For
+arbitrary $\xi_k$ in the second factor, including correlated
+boundary spins of any size,
+$$
+ \left\|\mathbf1_{\mathcal O}
+             \sum_{k\ {\rm basis}}u_k\otimes\xi_k\right\|^2
+ \ge c_{L_0}\sum_{k\ {\rm basis}}\|\xi_k\|^2 .
+$$
+There is no projection onto the old internal labels in this
+inequality. The Gram matrix uses no shell coordinates. Combining
+the bound for the hops, the pointwise face estimate and the last
+inequality on $G_0P_*$ gives
+$$
+ P_*T_RP_*\ \ge\
+ c_{L_0}e^{-C|I|-C\beta L_0^2-\beta} P_*T_0P_* .
+$$
+Only the two ends of this form are restricted to physical vectors.
+
+To compare with the **old** labels, use the separate detached
+trace formula (25). Write $Z_{\rm rest}(\boldsymbol q)$ for
+its exterior multiplicity trace in an included block and
+$\lambda_0$ for the one-bond trivial multiplier. The old cut
+trace in this block is at most
+$(C\beta)^{3|I|}\lambda_0^{M|I|}Z_{\rm rest}(\boldsymbol q)$.
+The corresponding term of $\operatorname{Tr}(P_*T_0P_*)^M$ is
+at least
+$$
+       e^{-M(C\beta L_0^2+C L_0^3)}
+                \lambda_0^{M|I|}Z_{\rm rest}(\boldsymbol q).
+$$
+Sum these inequalities over the same blocks, use positive min–max
+on the compression and take the $M$th root. Absorbing $\beta$
+in the surface term gives
 $$
  \log(\tau_0/\tau_R)
  \le \log 2+C\beta L_0^2+C L_0^3+|\log c_{L_0}|
