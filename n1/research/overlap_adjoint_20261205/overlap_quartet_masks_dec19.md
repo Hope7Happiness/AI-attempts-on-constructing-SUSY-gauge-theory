@@ -159,7 +159,16 @@ the second test. This implication uses no global supremum on
 the low profiles or on the hard columns.
 
 In fact $\operatorname{Tr}|D_h^{-1}|^2\le C N^2\operatorname{Tr}J^2
-\le C V$. Use the [pointed limit with average column and profile
+\le C V$. Also the separated window itself gives
+$$
+ \|Q_b D_h^{-1} Q_b^*\|\le \|D_h^{-1}\|
+             =1/\sigma_5\le 2N/g
+$$
+by the original coisometry. We use only the local-limit argument
+from the next citation. Its sublevel result, terminal block
+determinant and 72-link chart do not enter (3). The six raw
+coordinates above cost $h^6/h^{6+4}=\beta^4$.
+Use the [pointed limit with average column and profile
 bounds](neutral_ultrasmall_quartet_source.md) at the sites in (6).
 For clarity, the weight $(1+\mathrm{dist}(x,y))^{-6}$ has bounded
 sum. The mean over centers of its convolution with
