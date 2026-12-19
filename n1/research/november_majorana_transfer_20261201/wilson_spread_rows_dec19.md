@@ -177,4 +177,16 @@ with a constant depending on $C_0$. The surface term of (2)
 is unchanged. Thus if $r,v\le12N^3$ the order cost in (5) is
 then at most a constant per label.
 
+In (5) the same base $C$ works for every finite $r,u,v,p,N$
+with the stated incidence caps. Indeed the exponent $2s$ in
+the high-spin proof is $2(12+D')$ independent of these counts.
+Each one-row or fixed-angular-operator inequality has the same
+constant, the maximum principle contributes no further constant,
+and each factor in the elementary maximum contributes
+$(2e\delta)^{-1/2}$ besides its displayed order price.
+In (2) the counting and maximum-weight costs for the two
+exponents are at most $C\delta(r+v)$, using **two** ends per
+bond in the kinetic maximum. This is uniformity of the base,
+with explicit order dependence in (5).
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
