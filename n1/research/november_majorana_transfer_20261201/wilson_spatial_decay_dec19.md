@@ -120,11 +120,48 @@ row at every good $x$ and by the global dilation row of
 Let $D_*(t)=1-Q_*(t) B^\eta(t)$ using this new matrix.
 For larger $t$ keep the old large-$t$ rule everywhere.
 The decision per row is the same in all spin seams.
-All entries have range and recorded support at most $R_1$
-eventually, since
-$C L_a\beta\ell+C(S+L_a)\le R_1$. Increase constants
-in the global polynomial for residual at most $\beta^{-101}$.
-There is no matrix inversion in the scalar factors.
+Use the following support calculation also on **bad rows**.
+The $R=\lceil\beta^2\rceil$ of spatial cuts §3 was a
+convenient outer cube for charging the cut cost. Here we
+record the smaller radius $R_1$ for both row types. In
+particular take the bad-row polynomial of spatial cuts §2
+with global index $n_{\rm g}=\lceil C_\epsilon\beta\log\beta\rceil$
+chosen for residual at most $\beta^{-101}$. Its precise
+definition in a dilation variable $z$ is
+$$
+ \frac{1}{1+t}\frac{1}{z}\left[
+ 1-\frac{T_{n_{\rm g}}\big((\Lambda^2+c^2/\beta^2-2z^2)/
+                                  (\Lambda^2-c^2/\beta^2)\big)}
+         {T_{n_{\rm g}}\big((\Lambda^2+c^2/\beta^2)/
+                                  (\Lambda^2-c^2/\beta^2)\big)}
+                         \right].
+$$
+The numerator after subtraction vanishes at $z=0$.
+Consequently the global row has degree at most $2n_{\rm g}-1$
+in the dilation of $B^\eta(t)/(1+t)$, and the residual
+has at most $2n_{\rm g}$ stencil factors. Each factor moves
+at most $C L_a$ sites since it uses either a nearest-neighbor
+Wilson link or one projection joining two entries in a
+single enlarged $B$. All labels determining that entry
+are within $C L_a$ of its start, by locality of the
+whole projection basis. Starting with the first site,
+induction on the number of factors puts every reached
+site and every link used in these words within
+$C(2n_{\rm g}+1)L_a$. Adding the label test deciding
+which row to use requires only $C(S+L_a)$ more radius.
+The good-row polynomial uses just the compressed cube
+and its fixed stencil extension. Thus on both row types
+the ratio of a common sufficient radius to $R_1$ is at most
+$$
+ \frac{C(2n_{\rm g}+1)L_a+C(S+L_a)}{\beta^{8/5}}
+ \le C_{\epsilon,\sigma,A}
+          (\beta^{-1/10}\ell+\beta^{-3/5}\ell)\longrightarrow0 .
+$$
+This bounds the actual range and the required support
+independently of the larger bookkeeping cube. The upper
+estimate $C R^4\ell$ for expanding a hit in §4 below
+continues to hold for this smaller record. There is no
+matrix inversion in the scalar factors.
 
 For a step from $x$ to $y$ take any $0\le l\le d(x,y)$.
 On a good row in the first height range,

@@ -61,7 +61,15 @@ def tilt():
 
 
 def scales():
-    check(1+Q(1, 2) < Q(8, 5))
+    check(1+Q(1, 2)-Q(8, 5) == -Q(1, 10))
+    # beta=2^(10*k) tests a common loose radius for both kinds of row.
+    for k in range(72, 128):
+        beta = 2**(10*k)
+        ell_upper = 1+10*k
+        side = 32*2**(5*k)
+        index = 10**6*beta*ell_upper+1
+        required = 20*(2*index+1)*side+20*(index+side)
+        check(required < 2**(16*k) < beta**2)
     check(Q(8, 5)-Q(9, 10) == Q(7, 10) < Q(3, 4) < 1)
     check(4*Q(8, 5) < 8)
     check(8-100 < -90)
