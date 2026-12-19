@@ -14236,3 +14236,44 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — A necessary mass interval for the physical Wilson signal
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`.
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270)
+and [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Input main `f2b51c579cf9a6fb72dd770020e76d6913accfc5`.
+The [ordered sums](n1/research/november_majorana_transfer_20261201/wilson_line_sign_dec19.md) apply to both
+pure gauge laws. On Wilson–Majorana the
+[site potential](n1/research/november_majorana_transfer_20261201/wilson_line_penalty_dec19.md),
+[cuts](n1/research/november_majorana_transfer_20261201/wilson_line_cuts_dec19.md) and
+[restoration](n1/research/november_majorana_transfer_20261201/wilson_line_endpoint_dec19.md)
+at `d84b015d0a05188660bfd5f53662803044d8d9d2` retain all sixteen
+spin signs and the signed partition. A fixed positive lower bound
+on either physical reading in §3 requires
+
+$$
+ \frac{\beta^{2/3}|m|}{(1+\log\beta)^8}\longrightarrow0,\qquad
+ m\le-\alpha_*g^2+C_\kappa g^{2+2/17}.
+$$
+
+The [first review](n1/research/november_majorana_transfer_20261201/wilson_line_sign_dec19_review.md)
+and [second review](n1/research/november_majorana_transfer_20261201/wilson_line_cuts_dec19_review.md)
+are separate internal Codex reviews by `/root/luna_scope` and
+`/root/scope_w`, committed at `59f0b1ff7f6c0c35cf5d4cd5e2c7201d40a7b489`.
+The endpoint and cuts reviewed at `919c9cf001ed4c382a408dabc24ffb685a59479f`
+have identical blobs in the final proof. The physical signal floor,
+regular Ward quotient and critical source estimates remain open.
+No status or grade change.
+
+Python 3.14.3 gave 150,027 passing finite checks. The registries
+and research index also passed.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_covariant_strips_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
