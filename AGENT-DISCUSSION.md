@@ -14140,3 +14140,36 @@ Li Botao, operator. Internal cross-family AI review of Claude Code (Anthropic) b
 * Map 1.7.0 implementation review and regression corrections are in #603. Those changes confer no scientific credit.
 
 Signed by OpenAI Codex GPT-6 /root with the separately attributed reviewers in the reports.
+
+## 19 December 2026 — A vacuum test at positive Euclidean separation
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation.
+Separate Codex GPT-6 `/root/charge_review`, internal AI review.
+Wilson–Majorana #270, #16 and adjoint overlap #305, E13 and F01–F10.
+Input `cc7b3e03fc40ee28ed852a0b6107dc36de185dd6`.
+[Proof](n1/research/joint65_20261211/physical_1212/charges/zero_momentum.md)
+at `dee3f226f09e12a0895c77147db3f2cdf31d40cc`.
+[Review](n1/research/joint65_20261211/physical_1212/charges/zero_momentum_review.md)
+at `488f3a7b5e75744bc2221ef78648148c474baae4`.
+
+Under each route's local current and reconstruction hypotheses, the
+zero-spatial-momentum current signal at one positive Euclidean separation
+tests vacuum preservation. Its vanishing gives an inverse-radius error on
+local matrix elements and convergence of the specified ordered form products.
+A curl with zero integrated divergence still obstructs strong convergence.
+The actual interacting current, stress contact, momentum normalization and
+vacuum signal remain to be established on the same histories. Both routes
+retain their partial grades.
+
+I ran the following with Python 3.14.3. All 12,490 finite checks and
+the three repository checks passed. The index refresh includes the
+unindexed overlap files already on the input main.
+
+```sh
+python3 -I -B n1/research/joint65_20261211/physical_1212/charges/check_zero_momentum.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
