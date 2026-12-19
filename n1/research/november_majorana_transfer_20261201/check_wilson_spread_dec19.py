@@ -265,4 +265,3 @@ if __name__ == "__main__":
     for name, number in sorted(hits.items()):
         print(name, number)
     print(sum(hits.values()), "exact checks passed")
-

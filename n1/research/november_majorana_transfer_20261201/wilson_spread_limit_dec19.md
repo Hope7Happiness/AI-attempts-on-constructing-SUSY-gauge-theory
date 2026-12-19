@@ -248,4 +248,8 @@ separation supplies no $N^{-4}$ control of the pair error
 at zero spatial momentum. In particular this procedure does
 not divide the physical Ward signals or identify a mass root.
 
+The [finite checks](check_wilson_spread_dec19.py) test the ordered
+identities, signs, counts and exponents on explicit inputs. See the
+[separate review](wilson_spread_checks_review_dec19.md) for their scope.
+
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
