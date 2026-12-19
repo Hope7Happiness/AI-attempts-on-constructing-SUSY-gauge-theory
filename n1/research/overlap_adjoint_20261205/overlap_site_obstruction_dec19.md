@@ -16,7 +16,7 @@ $$
                   \mathcal I_{T_b}(f)\ge e^{cN^3}\mathcal I_p(f)>0 . \tag{1}
 $$
 
-The tests in the two assertions are different and can depend on cutoff and coupling. In (1) the denominator contains the same half weights as the numerator. The unrestricted physical criterion has $f=1$.
+The tests and all neighborhoods in the two assertions are chosen separately for each finite cutoff and each finite coupling. No common neighborhood size or positive lower bound on their gauge mass is claimed. In (1) the denominator contains the same half weights as the numerator. The unrestricted physical criterion has $f=1$.
 
 ## 1. An extensive strict inequality
 
@@ -24,7 +24,7 @@ In the notation of the mixed derivative, let $p(s,t)$ have the two fundamental d
 $$
                  \frac1{N^3}\log\frac{p(s,t)}{p(0,0)}
 $$
-has an analytic branch vanishing at the origin, bounded independently of $N$. Indeed take the inverse links in the backward hops and use the separated sign contours. Complex matrix exponentials change the hop norms by at most $C\delta$, and the resolvent bound by perturbation and exponential time weights in [layers §2](overlap_site_layers_dec19.md) gives
+has an analytic branch vanishing at the origin, bounded independently of $N$. Indeed take the inverse links in the backward hops and use the separated sign contours. For the two disjoint pulse times the change in $H$ has norm at most $2(e^\delta-1)$ by the two direction-one hops. Use the two free rectangular contours of [flat §2](overlap_site_twist_dec19.md), at distance at least $1/4$ from the spectrum. After conjugation by the exponential of $\alpha$ times cyclic distance to any chosen time, the additional change is at most $2(e^\alpha-1)$ by the temporal hops. Take $\delta,\alpha>0$ with $2(e^\delta-1)+2(e^\alpha-1)<1/8$. The resolvent norm of the conjugated operator is then at most eight, by the geometric series. The resolvent identity with one pulse difference and two exponential tails as in [layers §2](overlap_site_layers_dec19.md) gives
 $\sum_{i,j\ {\rm times}}\|E_{ij}\|\le C\delta$ for the change $E$ of the half overlap. The free inverse $J_{\rm th}$ has bounded blocks by [flat (2)](overlap_site_twist_dec19.md). Thus $J_{\rm th} E$ has norm below $1/2$ in the time supremum of spatial Hilbert norms for small $\delta$. Expanding the trace by choosing the two time ends of each $E$ independently gives
 $$
  |\operatorname{Tr}(J_{\rm th}E)^k|
