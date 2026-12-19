@@ -118,9 +118,19 @@ $$
        (1+C e^{-c_3 b/\beta})^{3n^3}-1\le e^{-c_4 b/\beta}.
 $$
 This uses $b\ge A\beta\log N$ at sufficiently large $A$.
-The absolutely convergent density expansion permits Borel
-tests. The row cost is absorbed by the small constant in the
-bound on $q$. Finally
+For clarity, graph densities (3) is used on all the nontrivial
+entries of the selected copies at once with total length
+$\Lambda=b\sum_{j\ {\rm copies}}a_j$ where $a_j$ counts that
+copy's nontrivial labels. There are no short edges and its
+constants are independent of the number of segments, repetitions
+of row sites, and the number of rows. The numerator has the
+physical spin. Its units at this step are $Z_4$. For every
+retained site list the resulting Fourier series is absolutely
+summable by the displayed product bound. It represents the
+density as a measure since matrix polynomials are dense among
+continuous functions on this finite compact group. Pairing
+with bounded Borel tests costs their sup norms. The row cost
+is absorbed by the small constant in the bound on $q$. Finally
 $\log(Z_4/Z_1)\le72N^3/(1+m)$ by the
 [physical seam estimate (1)](wilson_signed_pressure_dec12.md).
 This proves (2) with a single spin charge for the whole array.
@@ -148,11 +158,35 @@ $$
             \prod_{\substack{x\\\mathrm{translations}}}
                        (1+zG_x\otimes\bar G_x).
 $$
-This is a commuting product of positive factors, using the
-stacked representation before any compression. The tensor
-product with the conjugate uses two independent sets of
-link arguments at this stage. By Jensen on their joint
-spectral measure in any compressed unit vector $U$,
+Here are the two-copy details. Let $\pi$ be the stacked
+representation by the enlarged annihilators and their
+adjoints of spatial source §2, acting by multiplication
+at each spatial link array. Let $J_*$ include the Gauss
+space into the whole spatial space and tensor with the
+filled auxiliary vector. This is a fixed isometry and
+$M_S=J_*^\dagger\pi(\prod_{x\in S}G_x)J_*$. On taking the
+conjugate Hilbert space the second copy uses the conjugate
+isometry and representation. On Hilbert–Schmidt operators
+the resulting isometry sends $U$ to $J_* U J_*^\dagger$.
+Thus, by expansion before compression,
+$$
+ \begin{aligned}
+ &(J_*\otimes\bar J_*)^\dagger
+     \prod_{\substack{x\\\mathrm{translations}}}
+           (1+z\,\pi(G_x)\otimes\overline{\pi(G_x)})
+                               (J_*\otimes\bar J_*)\\
+ &\hspace{10mm}=
+  \sum_{\substack{S\\\mathrm{subsets}}}
+        z^{|S|}M_S\otimes\bar M_S=\mathcal Y .
+ \end{aligned}
+$$
+This uses independent link arguments in the two factors.
+No commutation of the Gauss projection with an individual
+factor is needed. Each represented $G_x$ is a Hermitian
+contraction and they commute prior to compression, so the
+product is positive. Jensen on their joint spectral measure,
+in the isometric image of any Hilbert–Schmidt unit vector $U$,
+gives
 $$
  \log\langle U,\mathcal Y U\rangle
  \ge z\sum_{\substack{x\\\mathrm{translations}}}
@@ -209,10 +243,28 @@ $$
           \sqrt{Z_\Pi}(b')^{-N/2}\Phi,\qquad
           \sqrt{Z_\Pi}(b')^{r-N/2}\Phi .
 $$
-This follows on each eigenvalue. By positive-matrix preservation
-we may retain matching intervals only in $Q$. First use any
-finite collection, then increase it. By Hilbert-space positivity
-and scalar Jensen for the power $h$,
+This follows on each eigenvalue. For a finite collection denote
+the two indicated partial sums by $A_0$ and $A_r$. Since
+$\mathcal L^h$ maps positive bounded matrices to positive trace
+class matrices, one has
+$$
+ \begin{aligned}
+ Z_1Q(z)
+ &\ge\operatorname{Tr}[(T')^r\mathcal L^h(A_0)]\\
+ &\ge\operatorname{Tr}[A_r\,\mathcal L^h(A_0)]\\
+ &\ge\sum_{\substack{\Pi\\\mathrm{chosen\ intervals}}}
+     Z_\Pi(b')^{-2h}\operatorname{Tr}[\Phi\,\mathcal L^h(\Phi)] .
+ \end{aligned}
+$$
+The first two differences are traces of products of two
+positive operators. Each omitted term in the last inequality
+is a nonnegative scalar times
+$\operatorname{Tr}[\Phi_i\mathcal L^h(\Phi_j)]\ge0$ for
+positive matrices of two different intervals. The trace class
+claim follows termwise from the outside transfer halves
+and bounded interior multipliers. Increase the finite set,
+then use Hilbert-space positivity and scalar Jensen for
+the power $h$ to obtain
 $$
  Q(z)\ge\sum_{\substack{\Pi\\\mathrm{intervals}}}
        {Z_\Pi\over Z_1}(b')^{-2h}
@@ -221,7 +273,10 @@ $$
 This comparison uses both forms of positivity. In particular
 the incoming identity need not be a normalizable eigenvector.
 
-Now $a\le\|\mathcal H\Phi\|_2\le b'$ and
+Since $\Phi$ is a spectral function of $T'$, we have
+$\mathcal H\Phi=(T')^{1/2}\Phi(T')^{1/2}=T'\Phi$, with
+$a\Phi\le T'\Phi\le b'\Phi$ and
+$a\le\|\mathcal H\Phi\|_2\le b'$. Consequently
 $U=\mathcal H\Phi/\|\mathcal H\Phi\|_2\ge(a/b')\Phi$ as matrices.
 For positive $U,V$ the trace $\operatorname{Tr} U M_x V M_x^\dagger$
 is nonnegative. Thus (3) implies
