@@ -15,6 +15,14 @@ order with complex multiplicity. Fix $0<s_0<g$ and restrict to
 $$
                   2N\sigma_1\le s_0,\qquad 2N\sigma_5\ge g .          \tag{1}
 $$
+The four slots are one **exact quartet**,
+$\sigma_1=\sigma_2=\sigma_3=\sigma_4$, with one quaternionic
+line of each chirality. Indeed below one the nonzero singular
+spaces split into antiunitary pairs in each chirality matched by
+the off-diagonal Cayley block, as in
+[paired visibility](terminal_paired_visibility.md). At zero
+neutrality gives equal dimensions and the antiunitary pairs are
+still present. Thus (1) forces one such quartet for large $N$.
 The projection $P$ onto these four low slots commutes with chirality
 and reduces $G$. Let $p_{\rm hard}$ be the product of the square
 roots of the remaining singular values of $D$. With $d\mu_\beta$
@@ -25,7 +33,8 @@ $$
  \int_{(1)}\tfrac14\|PGP\|_{\rm HS}^2\,d\nu
  =\frac1{Z_0}\int_{(1)}p_0\,d\mu_\beta\le1 .                          \tag{2}
 $$
-Here $p_0=p_{\rm hard}\sigma_1^2$, including accidental zeros.
+Indeed $\|PGP\|_{\rm HS}^2=4(2N\sigma_1)^2$ and
+$p_0=p_{\rm hard}\sigma_1^2$, including accidental zeros.
 The same bound holds on any relaxed separated window. By
 [ordered minors (1)–(2)](ordered_source_minors.md), on (1) the
 absolute value of every fixed terminal reading in vacuum units
@@ -66,9 +75,17 @@ $$
                   \nu\big((1)\cap\mathcal E\big)
                        \le C D_* r_*^{-5}.                            \tag{5}
 $$
-Taking $d_e\le C_0\beta/N^2$ on the responding links and $r_*$
-fixed costs at most $C N^2\beta$ even if each response is only of
-order $1/V$. No hard-column condition on other links is used.
+For example require at least $\theta V$ eligible links with
+$d_e\le C_0\beta/N^2$ and individual link response at least
+$\kappa/V$. There are $4V$ positive links. Use their qualifying
+subset in (5) with
+$$
+ r_*=\theta V\kappa/V=\theta\kappa,\qquad
+ D_*=4V C_0\beta/N^2=4 C_0N^2\beta .
+$$
+The $\nu$ mass of this event within (1) is at most
+$4C C_0(\theta\kappa)^{-5}N^2\beta$. No hard-column condition
+on other links is used.
 
 ## 2. Local estimates for the moving plane
 
@@ -76,8 +93,10 @@ Put $B_i=w_i^{1/2}$ and $J=(1+G^2)^{-1/2}$, using the underlying
 link for $w_i$. We have $h_i\le C d_i$, $d_i\le C$ and
 $\sum_{i\ {\rm link\ axes}}h_i\le C$, since the sum of all $w_i$
 at any site is bounded. Enlarge the window with strict margins
-to $s_0<s_1<g_1<g$. All estimates in this section hold on the
-enlarged window. There are symmetric nonnegative numbers $k_{ij}$
+to $s_1=s_0+(g-s_0)/3$, $g_1=g-(g-s_0)/3$ in (1). Thus the
+circle of radius $(s_0+g)/2$ stays at distance at least
+$(g-s_0)/6$ from the real spectrum on the enlarged window,
+independently of $N$. All estimates here hold on this window. There are symmetric nonnegative numbers $k_{ij}$
 with
 $$
  \begin{aligned}
@@ -92,7 +111,16 @@ $$
 Quantities here are calculated in a fixed ambient fine basis.
 We give the details to keep the dependence on $d_i$ local.
 
-The gapped Wilson resolvent has site blocks bounded by
+Use the original [nearest-neighbor Wilson stencil and sign gap](plaquette_low_mode_count.md).
+In the positive and reverse hops the link-dependent factors are
+$\operatorname{Ad}U_e$ and $\operatorname{Ad}U_e^{-1}$,
+respectively, with fixed spin factors and the seam signs. Their
+scaled derivatives act by left and negative right multiplication
+by $\operatorname{ad}_{\mathrm i\sigma_k}/N$ respectively.
+A second differentiation contributes one more such factor on
+the same link. The bound $H^2\ge1/2$ and the uniform stencil
+norm allow one fixed contour around the positive spectrum of $H$.
+Its resolvent has site blocks bounded by
 $C e^{-c\,\mathrm{dist}(x,y)}$ on its fixed contour. Indeed
 conjugation by an exponential distance weight changes its stencil
 by at most $C(e^c-1)$ in operator norm, and Neumann inversion
@@ -200,7 +228,18 @@ to the relevant signed eigenspaces, also at a tie by finite
 Hermitian perturbation theory. Each such compression is bounded
 by $C\|JG'\|_{\rm HS}$ because the height is bounded. Choose the
 one-variable cutoffs with derivative only at bounded heights.
-This proves (10) by (9) and duality. The index is locally constant
+This proves (10) by (9) and duality. More explicitly, at a fixed field let $\Pi$
+be the eigenprojection of $G$ at a signed value $\lambda$. At
+that fixed cutoff, solution of the complementary eigenvector
+equation for $G+tG'+O(t^2)$ gives an orthogonal component of
+norm $O(|t|)$ and the projected equation on $\Pi$ has matrix
+$\lambda\Pi+t\Pi G'\Pi+O(t^2)$. The remainder may depend on the
+next spacing. Taking the directional limit first leaves slopes
+bounded by $\|\Pi G'\Pi\|\le\sqrt{1+\lambda^2}\|JG'\|_{\rm HS}$,
+independently of that spacing. Absolute values and ordering at
+ties preserve the largest slope bound. At differentiability
+points of the composite Lipschitz cutoff apply this to every
+velocity and use the weighted Euclidean dual norm. The index is locally constant
 throughout the closed gauge support by the Wilson gap.
 
 ## 4. Weighted divergence
@@ -252,10 +291,33 @@ cutoff. Use the cutoff on $F$ and extend the hard potential smoothly
 from its support inside the enlarged window. The resulting volume
 density is smooth and positive everywhere. On the active link
 components all incident factors have a fixed positive margin,
-including in the drift and the Hessian. At fixed cutoff the new
-cutoff derivatives off the original support have vanishing integral
-as $\epsilon\downarrow0$. Dominated convergence therefore yields
-(11) for (12). Lipschitz cutoffs follow by local smooth approximation
+including in the drift and the Hessian. Here are bounds for this
+limit. Fix $N,\alpha$ first. On the compact extended window the
+positive spectral distances just used bound $G,P$ and their first
+derivatives. The floor $d_i\ge\beta/N^2$ bounds the denominators
+and their first derivatives in (12) by finite constants at this
+cutoff. The cutoff Lipschitz norms and the first two derivatives
+of the extended hard potential are bounded there, independently
+of $\epsilon$. For $0<\epsilon\le1$ all volume densities are
+bounded by a finite constant at this cutoff. Wherever $F_i$ is
+nonzero each incident $w$ is at least some fixed $c>0$. The
+absolute first and second derivatives of $\log(w+\epsilon)$
+there cost at most
+$\|\partial w\|_\infty/c$ and
+$\|\partial^2w\|_\infty/c+\|\partial w\|_\infty^2/c^2$ in a fixed
+smooth frame, with the bounded frame connection added. Other
+plaquettes have zero derivative along that component. Thus the
+drift contracted with $F$ and the Hessian contracted with $F,F$
+are bounded independently of $\epsilon$ everywhere. No collar
+logarithm multiplies a differentiated $F$ in the right side of
+(11). The whole integrands against Haar admit a constant
+majorant depending on $N,\alpha$ only, with the fixed window and
+collar understood. Wherever an original collar vanishes the
+volume factor tends to zero. Elsewhere the auxiliary cutoff is
+identically one in a neighborhood. Dominated convergence on the
+compact manifold therefore gives (11) exactly, without boundary
+flux. Uniform estimates in $N,\alpha$ are used only after this
+limit. Lipschitz cutoffs follow by local smooth approximation
 in first Sobolev norm before the limit, or by (11) for the
 approximants at fixed $\epsilon$. Use the same extension in the
 first-order integration by parts below.
