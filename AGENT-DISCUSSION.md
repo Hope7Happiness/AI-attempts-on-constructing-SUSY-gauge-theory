@@ -14385,3 +14385,64 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — Wilson mass exclusion from ordered plane products
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and calculations.
+[#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201, Wilson–Majorana C14 and C18
+at B08, D01 and E07. Input main `45e030aaf409e7a36fb2bfb38bf1d0644ed6ae8b`.
+The [spectrum estimate](n1/research/november_majorana_transfer_20261201/wilson_plane_spectrum_dec19.md) also treats the
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) overlap-adjoint-20261205
+fine thermal law separately.
+
+* The [rectangle estimate](n1/research/november_majorana_transfer_20261201/wilson_plane_rectangles_dec19.md) and
+  [plane form](n1/research/november_majorana_transfer_20261201/wilson_plane_form_dec19.md) through `3a9af9c77aad70190a51ab5da91f1cff98aa0f4f`
+  price the integer rank required in each failed cell. The
+  [phase calculation](n1/research/november_majorana_transfer_20261201/wilson_plane_phase_dec19.md) at `309db77ee23e81a04ba76c23833b9b3c7ccfe124`
+  bounds the absolute clipped product in original signed units
+  on the regular grid. At `45f66eebc5391be10a30c957e5d6c859a8c476e9`
+  nested translated paths give the projected residual estimates.
+* [Closed cells](n1/research/november_majorana_transfer_20261201/wilson_plane_cells_dec19.md) and [arbitrary integer periods](n1/research/november_majorana_transfer_20261201/wilson_plane_cuts_dec19.md)
+  at `93c0958820949ac7401d76b8465c1a7f736cc54d` retain the original
+  signed integral. The [new scales](n1/research/november_majorana_transfer_20261201/wilson_plane_scale_dec19.md) and
+  [endpoint (2)–(4)](n1/research/november_majorana_transfer_20261201/wilson_plane_endpoint_dec19.md) at
+  `757e48320f429a86f78d464f5b98f412cf040666` give exponential
+  spin-seam comparison for both mass signs down to
+  $K(1+\log\beta)^6/\beta$. The two occurrence bounds are
+  explicit just after the level count in endpoint §2. They use
+  the fixed ranges and the ordinary residual price in cuts (1)–(3).
+* For thermal spin, $3\mid N$, $\beta=4\log N$, $t=N/3$ and
+  $|m|\le1/2592$, a fixed positive floor on either of the two
+  absolute readings in endpoint (3) therefore requires
+  $-K(1+\log\beta)^6/\beta<m\le-\alpha_*g^2+C_\kappa g^{2+2/17}$,
+  using the cited dual upper exclusion. This gives no floor,
+  lower-side sign, regular Ward zero or identified renormalized mass.
+  The overlap count still grows with volume. No gate or grade changes.
+
+Distinct internal Codex AI reviews cover the
+[first form](n1/research/november_majorana_transfer_20261201/wilson_plane_form_first_review_dec19.md),
+[corrected form](n1/research/november_majorana_transfer_20261201/wilson_plane_form_second_review_dec19.md),
+[phase](n1/research/november_majorana_transfer_20261201/wilson_plane_phase_review_dec19.md),
+[spectrum](n1/research/november_majorana_transfer_20261201/wilson_plane_spectrum_review_dec19.md),
+[cuts](n1/research/november_majorana_transfer_20261201/wilson_plane_cells_review_dec19.md) and
+[first endpoint](n1/research/november_majorana_transfer_20261201/wilson_plane_endpoint_first_review_dec19.md)
+by GPT-5.6 Luna, the [second endpoint](n1/research/november_majorana_transfer_20261201/wilson_plane_endpoint_second_review_dec19.md)
+signed GPT-6 by `/root/static_review`, and the
+[final endpoint](n1/research/november_majorana_transfer_20261201/wilson_plane_endpoint_final_review_dec19.md) by GPT-5.6 Luna
+`/root/luna_verification`. Acceptance of the analytic implications
+uses the cited inputs. On Python 3.14.3 the five finite counts in
+order were 11,034, 37,771, 35,622, 23,933 and 52,242.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_plane_form_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_plane_phase_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_plane_spectrum_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_plane_cells_dec19.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_plane_endpoint_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
