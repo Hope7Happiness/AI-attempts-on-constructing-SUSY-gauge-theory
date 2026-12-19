@@ -270,6 +270,40 @@ with $c$ independent of $j$, including arbitrary links on those
 paths. All polynomials at fixed $j$ have finite propagation, so
 the same argument applies on sufficiently large finite tori.
 
+For completeness the first **two** link derivatives of $F_j$
+are bounded uniformly in $j$, in the volume and at every
+background. Here we use the actual smooth Chebyshev expansion,
+beyond uniform approximation of the scalar function. Put $A=H/L$
+in this paragraph, and write $T_d,U_d$ for the first and second
+kind Chebyshev polynomials. Then
+$\|T_d(A)\|\le1,\ \|U_d(A)\|\le d+1$ by the spectral theorem.
+For a single invariant derivative $D$ the differentiated
+three-term recurrence with initial data $0,DA$ gives for $d\ge1$
+$$
+ D T_d(A)=U_{d-1}(A)(DA)+
+   2\sum_{\substack{1\le k<d\\\mathrm{recurrence\ steps}}}
+               U_{d-1-k}(A)(DA)T_k(A).
+$$
+All first and second derivatives of $A$ have bounded row and
+column sums by the plaquette formula. Thus
+$\|D T_d(A)\|\le C d^2$. For a further derivative $D'$ apply
+the recurrence again with initial data $0,D'DA$ and forcing
+$$
+ 2(D'DA)T_k(A)+2(DA)D'T_k(A)+2(D'A)DT_k(A).
+$$
+The resulting bound is $C(1+d)^4$, including repeated or
+noncommuting derivatives in the indicated order. A selected
+row of each differentiated polynomial is supported in a ball
+of radius $2d+2$, by the same range before differentiation.
+The Euclidean norm of $b,Db,D'Db$ there is bounded by
+$C(1+d)^{3/2}$, also on a torus by counting possible lifts.
+The selected rows after applying the polynomial to $b$ thus
+cost at most $C(1+d)^{11/2}$ through two derivatives. The
+transports in each test are fixed. The coefficients of the
+Chebyshev series decay faster than $(1+d)^{-8}$ by spectrum
+§5, so the row bounds sum absolutely, uniformly in the
+truncation $j$.
+
 ## 3. The small singular value test
 
 Take the finite list of cubes from §1 for this tolerance and size.
@@ -304,11 +338,13 @@ normal direction and leaving the other rows fixed, by the inverse
 Jacobian in the chosen nine invariant derivatives. Multiply by
 a smooth cutoff of the Jacobian equal to one through the good
 region and supported where its least singular value exceeds $c/2$.
-Such a cutoff follows by smooth separation of the two closed
-sets, using the fixed-degree compact range. The vector coefficients
-are bounded by $2/c$. Its Haar divergence is bounded by $C_j$
-independent of $h$: derivatives hitting a smooth normal depending
-only on the other two rows contribute zero by the lift identity.
+Use a common smooth cutoff on the bounded Jacobian range
+from §2 by separating the two closed sets. The vector coefficients
+are bounded by $2/c$. The derivative of an inverse Jacobian
+$J^{-1}$ is $-J^{-1}(DJ)J^{-1}$ on its support. Thus the Haar
+divergence is bounded by a constant $C_2$ independent of $j,h$,
+since derivatives hitting a smooth normal depending only on the
+other two rows contribute zero by the lift identity.
 For a measurable unit normal use smooth bounded approximations
 in the pushforward measure of those rows, of norm at most one.
 For these approximations the lifted derivative of $z$ is the
@@ -316,13 +352,18 @@ cutoff times the squared normal length. Thus integration of the
 divergence with density $w$ and $z$ clipped at
 $\pm\sqrt3\,t\sqrt h$ gives the upper bound
 $$
-          \sqrt3\,t\sqrt h\left(C_j+C'_0/(c\sqrt h)\right)
+          \sqrt3\,t\sqrt h\left(C_2+C'_0/(c\sqrt h)\right)
 $$
 on the good-region probability for this row. One may smooth the
 clip first with derivative one on any smaller open interval,
 pass to the measurable normal at fixed cutoff by bounded
 convergence on a subsequence, then exhaust the open interval.
-Use (5) and sum the three bounds. This proves (6).
+Use (5) and sum the three bounds. The upper limit at fixed
+$j$ is at most $3\sqrt3\,t C'_0/c$. In fact even a fixed-$j$
+divergence bound would suffice at this step since its prefactor
+is $\sqrt h$ and we take the cutoff limit first. The uniform
+derivative estimate in §2 also controls the error directly.
+This proves (6).
 
 By §2 and a union bound choose a fixed sufficiently small $t>0$
 so that for all large fixed $j$ the limiting lower probability of
