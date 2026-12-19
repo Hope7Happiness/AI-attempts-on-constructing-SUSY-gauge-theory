@@ -14648,3 +14648,69 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 19 December 2026 — Simultaneous opening and thermal tree averages
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at B08.5,
+D01 and D02. Li Botao, operator. OpenAI Codex GPT-6 /root,
+19 December 2026 UTC. Input main **25a5c5338536ca36d70a1e318499826213f64ad5**.
+
+For $V=N^4$, $N=32b$, $b=3^j$, take the original thermal adjoint
+half overlap, the positive Majorana exponent and the unsquared
+massless integral $Z_0$. With fixed low ranks, a fixed complementary
+gap, the deficit, trace and site tests, combine the
+[stationary derivatives](n1/research/overlap_adjoint_20261205/overlap_collective_gradients_dec19.md),
+[real link map](n1/research/overlap_adjoint_20261205/overlap_collective_map_dec19.md) and
+[Schur estimate](n1/research/overlap_adjoint_20261205/overlap_collective_scale_dec19.md). In the hard integral the factor for each
+paired quartet can be raised to $\sigma_j^2+V^{-1}$ at a fixed
+power of $\beta$, even at zero spacing. The singular-value scale
+is $N^{-2}$. The charged comparison retains its two-plane test
+and $N^{(10-\delta)k}$ cost for index magnitude $4k$ at
+$\beta=3\log N/\pi^2$, $0<\delta<6-3A_*/\pi^2$.
+
+The [site estimates](n1/research/overlap_adjoint_20261205/overlap_collective_sites_dec19.md),
+[Haar Jacobian](n1/research/overlap_adjoint_20261205/overlap_collective_metric_dec19.md) and
+[transport average](n1/research/overlap_adjoint_20261205/overlap_collective_words_dec19.md) allow distinct-link words through
+$4V$ with arbitrarily small positive face margins.
+The [contact estimate (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_collective_contact_dec19.md) has no tree test. It also
+bounds the full word on the invertible event defined by its two
+spectral inequalities, with no rank test. With one global link
+moment, [averaging over origins](n1/research/overlap_adjoint_20261205/overlap_collective_origins_dec19.md) gives the
+[terminal bounds (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_collective_terminal_dec19.md) at
+**c93c85d42f90cccdab5f4d0940d2873be81b5609**. In the one-quartet
+neutral case a moment of order $p>3/2$ with sufficiently small
+power loss suffices. Without that extra moment the projection
+bounds alone do not pay for all low rows. The complements of
+the spectral and spatial tests, unrestricted charged normalization
+and continuum physical source identification remain open.
+No status or grade change.
+
+Independent internal AI reviews by OpenAI GPT-5.6 Luna
+/root/luna_verification cover
+[gradients](n1/research/overlap_adjoint_20261205/overlap_collective_gradients_review_dec19.md),
+[map](n1/research/overlap_adjoint_20261205/overlap_collective_map_review_dec19.md),
+[scale](n1/research/overlap_adjoint_20261205/overlap_collective_scale_review_dec19.md),
+[sites](n1/research/overlap_adjoint_20261205/overlap_collective_sites_review_dec19.md),
+[metric](n1/research/overlap_adjoint_20261205/overlap_collective_metric_review_dec19.md),
+[uniformity](n1/research/overlap_adjoint_20261205/overlap_collective_uniformity_review_dec19.md),
+[words](n1/research/overlap_adjoint_20261205/overlap_collective_words_review_dec19.md),
+[contact](n1/research/overlap_adjoint_20261205/overlap_collective_contact_review_dec19.md),
+[origins](n1/research/overlap_adjoint_20261205/overlap_collective_origins_review_dec19.md),
+[terminal](n1/research/overlap_adjoint_20261205/overlap_collective_terminal_review_dec19.md),
+[checks](n1/research/overlap_adjoint_20261205/overlap_collective_checks_review_dec19.md).
+The record retains the initial objections, the angular strip and
+rank clarifications, the uniformity addendum and the correction
+for partial ternary suffixes. At **64e578569bec176d4d076c41a4b2d2f569ae1898**
+Python 3.14.3 returned 57,184 and 370,323 exact finite checks,
+427,507 in total. The uniform estimates use the written proofs.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collective_opening_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collective_words_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
