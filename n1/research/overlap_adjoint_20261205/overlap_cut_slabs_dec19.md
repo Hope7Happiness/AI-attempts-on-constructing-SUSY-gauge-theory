@@ -105,20 +105,45 @@ $$
                                       frequency\ indices}}}
                                       e^{-8j^2}\right)^3.
 $$
-Expand in paths as in [the four-axis estimate](plaquette_low_mode_count.md).
-Each closed adjoint trace has absolute value at most three.
-For the scalar periodic heat trace use
-$1-\cos(2\pi j/N)\ge8j^2/N^2$ on centered labels.
+In detail, on slice $j$ write $L_j=3-K_j$, with
+$K_j$ half the sum of all six covariant shifts. In
+$e^{-3N^2}\sum_{n\ge0\ \mathrm{series}}N^{2n}K_j^n/n!$
+every closed path contributes its adjoint trace times a
+nonnegative weight. The absolute trace is at most three.
+Replacing all transports by identity thus bounds the trace
+by three times the scalar periodic trace. The latter is
+$$
+    \left(\sum_{\substack{-N/2<k\le N/2\\
+                        \mathrm{spatial\ frequencies}}}
+              e^{-N^2(1-\cos(2\pi k/N))}\right)^3.
+$$
+Use $1-\cos(2\pi k/N)\ge8k^2/N^2$ on these labels.
+This is the three-axis version of
+[the four-axis estimate](plaquette_low_mode_count.md).
 Each eigenvalue below threshold contributes at least $e^{-1}$.
 Include the two spin components of $\Pi_+$ in the constant.
 
-In (5) of the link calculation with $M=l$, impose on the
-input $v$ the homogeneous linear conditions that $u_{k,j}$
-have zero projection on those small spatial eigenspaces
-for every slice and $0\le k\le2l$. The codimension is at
-most $C l^2$. On this subspace the first line of (5) costs
-at most $C N^2$ at every step, by projection off the small
-subspaces. Thus
+In (5) of the link calculation with $M=l$, write $E_j$
+for the small spatial projection on $\Pi_+$ and $R_j$ for
+restriction to slice $j$. Work on the single subspace
+$$
+ \bigcap_{\substack{1\le j\le l,\ 0\le k\le2l\\
+                 \mathrm{slices,\ Wilson\ powers}}}
+          \ker(E_j\Pi_+ R_j H_X^k).
+$$
+Each map is linear on the original half, with rank at most
+$\operatorname{rank} E_j\le C$. The codimension of the
+intersection is the rank of the vertically stacked maps,
+at most $Cl(2l+1)$ without any independence requirement.
+For $v$ there, $E_j u_{k,j}=0$ simultaneously. In the first
+line of link (5) apply the inverse of $L_j$ on $1-E_j$,
+extended by zero on $E_j$, to the **entire** right hand side.
+This recovers $u_{k,j}$ exactly at cost at most $N^2$
+on the range of powers used. The second line recovers the
+true $v_{k,j+1}$ at the indicated powers, without a projection.
+At the next slice the already imposed condition applies to
+$u_{k,j+1}$. No invariance of the subspace under $H_X$ is
+needed. Thus
 $$
           \langle v,F_Xv\rangle\ge
                           e^{-C l\log N}\|v\|^2 .
