@@ -9,7 +9,7 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, proof and checks.
 Use [the compensated Hessian (1)–(9)](overlap_compensated_hessian_dec19.md)
 of #663, blob **e4233bc23a23e2b3a6f793a620af0810eac2ae84**,
 and the [rectangle bound (1)](overlap_rectangle_dec19.md)
-at **86fc0a9c3425216ed9ef8248515ef21e68d6adf2**.
+at **9ad7198e175f36911aab5cbbc2811edb84a980b4**.
 We test the sufficient expectation proposed immediately before
 (9) of #663. The identity (6) and the implication in (9) stand.
 
@@ -99,7 +99,18 @@ In the upper bound drop the collar factors, which are at most
 one, and keep just the shifted temporal face factors away from
 the seam. At fixed temporal links and spatial links of slice
 zero these $q=3(V-N^3)$ faces use one new spatial Haar variable
-each as the slices are generated forwards.
+each as the slices are generated forwards. More precisely the
+face at $(x,t)$ in the $(4,i)$ plane uses, in cyclic order,
+$$
+ U_4(x,t)\,U_i(x,t+1)\,U_4(x+\hat i,t)^{-1}\,U_i(x,t)^{-1}
+ \qquad(0\le t\le N-2).
+$$
+For fixed spatial top link $U_i(x,t+1)$ this is the only
+retained face ending there. Its occurrence as a bottom link
+is on the next slice, which has already been integrated in
+the backward order. Neither another direction nor the omitted
+seam contributes. The shifted factor
+$\exp[-\beta(1-\operatorname{Tr}U_p/2)]$ lies in $[0,1]$.
 
 For a **prescribed** subset of $m$ marks integrate backwards.
 At time $t+2$ each prescribed square based at $t$ has a top side
@@ -117,7 +128,10 @@ $$
                    \sin^2\theta\,d\theta
        \le C\epsilon^3(1+\beta)^{-3/2}
 $$
-for $\beta\ge1$, $0<\epsilon\le1$. The two neighborhoods of
+for $\beta\ge1$, $0<\epsilon\le1$. Indeed their radii are
+$\arcsin(\epsilon/(2\sqrt\beta))\le\pi\epsilon/(4\sqrt\beta)$,
+so the integral is at most $\pi^2\epsilon^3/(48\beta^{3/2})$.
+The two neighborhoods of
 the center are both included. Every other new variable costs
 at most $12(1+\beta)^{-3/2}$ using its own temporal face.
 There is no independence assertion for the squares in the
@@ -183,7 +197,10 @@ flat eigenbasis. Its trace against $H_0$ costs at most $C(1+\log N)$.
 Indeed $-vF_s'(v)\le C s^2/(s+v)^2$. For each weight at radius
 $k\le |n+\alpha|< k+1$ in the shifted momentum labels of #660
 there are at most $C(1+k)^3$ labels by enclosing the disjoint unit
-cubes in the enlarged shell. The free symbol has
+cubes in the enlarged shell. In four dimensions each point in
+such a cube lies between radii $(k-1)_+$ and $k+2$, giving
+at most $\pi^2[(k+2)^4-(k-1)_+^4]/2$ labels independently of
+the common shift, with centered representatives. The free symbol has
 $v\ge c |n+\alpha|^2/N^2$ in the centered zone. This follows near
 zero from its exact formula with $a<0$, and away by compactness
 since all other corners have $a>0$. Thus the sum is bounded by
