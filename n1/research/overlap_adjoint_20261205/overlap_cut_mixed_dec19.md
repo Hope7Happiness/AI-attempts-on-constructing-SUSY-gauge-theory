@@ -70,6 +70,25 @@ Insert $1=W_AW_A^\dagger+JW_A(-t)W_A(-t)^\dagger J^\dagger$
 after $W_B^\dagger$. The first projection gives the self
 correction and the last factor in the second part is
 $d_A(-t)L^\dagger R_A=U_A(-t)^\dagger$.
+In particular the subtracted term is
+$$
+ (R_{AA})_{11}=R_A-R_A L(1+X^\dagger X)^{-1}X^\dagger L^\dagger R_A .
+$$
+It is the upper diagonal of the **full reflected inverse**.
+In the scalar test $H_A=H_B=0,L=1,t=1$ one has
+$R_A=\mathrm i$ but $(R_{AA})_{11}=(R_{AB})_{11}=\mathrm i/2$,
+so both sides of the second equation of (1) vanish.
+For $H_A=0,H_B=1,L=1,t=1$ the mixed entry is
+$(1+\mathrm i)/(2-\mathrm i)$ with determinant $-2+\mathrm i$.
+Thus both the difference from the self entry and
+$$
+ -\tfrac14(\mathrm i\ \ 1)
+      \frac1{2-\mathrm i}
+      \begin{pmatrix}1-\mathrm i&-\mathrm i\\
+                      1+\mathrm i&1\end{pmatrix}
+                J\binom{\mathrm i}1
+$$
+equal $(2+\mathrm i)/10$.
 This proves (1) away from zero, and the identities written
 with full resolvents extend to zero by continuity.
 Interchanging the halves gives
