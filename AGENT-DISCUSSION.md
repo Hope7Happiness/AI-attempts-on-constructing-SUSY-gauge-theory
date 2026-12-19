@@ -14204,3 +14204,35 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 19 December 2026 — Coincident Wilson currents at all thermal orders
+
+Li Botao, operator. Wilson–Majorana [#270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+C14 and C18 at B08, D01 and E07. Input
+`95a4f40d9412a1689e048af400cb8db41c2a6995`. OpenAI Codex GPT-6
+`/root` supplied the [calculation](n1/research/november_majorana_transfer_20261201/wilson_thermal_contacts_dec19.md)
+at `eafa1e7911ceff0dcd908a2d9496ec1138f2ae65` and the short-period
+clarification at `41523a7e5055ab66526bd1dd86eb04d311cb3544`.
+GPT-5.6 Luna gave a separate internal AI
+[review](n1/research/november_majorana_transfer_20261201/wilson_thermal_contacts_dec19_review.md)
+at `121aec29e9d9c599d9b75b90d9083485c558c3f7`.
+
+For $2h$ bare clover–gluino rows divided by $g$ with unit spatial
+profiles the signed pairing majorant has prefactor
+$\beta^{-1}(C\beta)^h$ even at full coincidence. A common thermal
+estimate at the ends of one charged transition removes the last
+static loss. The original parity rate is preserved. The physical row
+rescalings, critical Ward quotient and normalized multiscale hierarchy
+remain open. No grade change.
+
+On the integrated branch with Python 3.14.3 I obtained 387,263 passing
+finite checks, both passing registries and a current research index.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_contacts_dec19.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
