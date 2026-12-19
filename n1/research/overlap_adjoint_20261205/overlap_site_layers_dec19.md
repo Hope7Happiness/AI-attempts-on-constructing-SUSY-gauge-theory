@@ -1,6 +1,6 @@
 # A comparison of the physical top word with a change of thermal holonomy
 
-Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14 and C18. Li Botao, operator. OpenAI Codex GPT-6, derivation. Use [the flat comparisons (1)–(4)](overlap_site_twist_dec19.md) at **0a7d30a126707d801a4b8d1fc243f6c8ba38f1a6**, with its original thermal spin, $N=32b$, $b=3^j\ge3$ and terminal rank $r=12\cdot32^4$. The seam can be any time bond layer between consecutive terminal cells.
+Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14 and C18. Li Botao, operator. OpenAI Codex GPT-6, derivation. Use [the flat comparisons (1)–(4)](overlap_site_twist_dec19.md) at **fec3b2487b50b2ce03e25a7a839530db626e286b**, with its original thermal spin, $N=32b$, $b=3^j\ge3$ and terminal rank $r=12\cdot32^4$. The seam can be any time bond layer between consecutive terminal cells.
 
 ## 1. Fields and conclusion
 
@@ -50,6 +50,25 @@ A separate use of the operator norm on the two determinants would cost the spati
 
 Expand the real part of the log determinant in powers of $JE$. Inside each $E$, expand the contour resolvent in the local Wilson changes at its successive visits. Thus a term with $k$ visits is a trace of a cyclic product of $k$ local matrices and $k$ free propagators, integrated over contours. A local matrix uses one time of origin, and its two time ends belong to that slice or the next. Sum over these ends and over the choices of positive or reverse hops within the matrix. Its norm is at most $C e_j$, its Hilbert–Schmidt norm at most $C h_j$, by bounded incidence of the stencil. Between successive visits within one resolvent the propagator is the free resolvent. At the end of an $E$ it is the last free resolvent times $J$ with the chirality and scalar factors from the overlap definition, times the next first resolvent. These are exactly the products covered by the flat bounds (2)–(3). All contours have bounded length and the ordered positive compositions of $k$ have count $2^{k-1}$. Thus all choices and constants cost at most $C^k$. The series is absolutely convergent even with a full $12N^3$ per trace by (1) for small $c$.
 
+For clarity, let $V_{j_i}$ be the $i$-th sliced Wilson change at origin time $j_i$ in this expansion, and $G_i$ its following free block as in [the product calculation](overlap_site_twist_dec19.md). Write $\|\cdot\|_2$ for Hilbert–Schmidt norm. By the link exponential and bounded stencil choose $K$ dominating $\|V_j\|/e_j,\|V_j\|_2/h_j$ whenever the denominators are nonzero, and $\|G_i\|$ uniformly. The zero-denominator matrices vanish. Summing over the time origins of a fixed pattern,
+$$
+ \sum_{\substack{j_1,\ldots,j_k\\\mathrm{times}}}
+ \left|\operatorname{Tr}(V_{j_1}G_1\cdots V_{j_k}G_k)\right|
+ \le 12N^3 K^{2k}\left(\sum_{j\ {\rm times}} e_j\right)^k .
+$$
+There are at most $8^k$ oriented hop choices and $2^{k-1}$ compositions. If the number of log factors is $l\le k$, their scalar contour cost is at most $\max(1,L/(4\pi))^k$, where $L$ is the sum of the two boundary lengths, by the overlap factor $1/2$ and the logarithm coefficient $1/l$. Thus the expansion is absolutely summable at each $N$ for small $c$.
+
+For two specified near positions $i\ne l$ write the cyclic trace as $\operatorname{Tr}(V_{j_i} A V_{j_l}B)$ in cyclic order. Cauchy–Schwarz on the matrix entries gives
+$$
+ |\operatorname{Tr}(V_{j_i} A V_{j_l}B)|
+ \le \|V_{j_i}A\|_2\|V_{j_l}B\|_2
+ \le K^{2k}h_{j_i}h_{j_l}
+       \prod_{\substack{u\ne i,l\\\mathrm{visits}}}e_{j_u}.
+$$
+The sum of the last factors including the two $h$'s over the origins with $j_i,j_l$ near is exactly
+$(\sum_{j\ {\rm near}}h_j)^2(\sum_{j\ {\rm times}}e_j)^{k-2}$,
+allowing equal origins. Alternatively if one propagator or its difference has trace norm at most $C_\eta$, then $|\operatorname{Tr}(Y A)|\le\|Y\|_1\|A\|$ with that propagator $Y$ gives total at most $C_\eta K^{2k-1}(\sum_{j\ {\rm times}} e_j)^k$ on any set of time tuples satisfying this bound. Neither estimate carries a spatial volume factor.
+
 For $k\ge2$ separate the terms as follows.
 
 * With at least two near visits put any two such local matrices in Hilbert–Schmidt norm and every other factor in operator norm, independently in each determinant. The total bound at degree $k$ is $C^k k^2 H_*^2 c^{k-2}$.
@@ -62,7 +81,7 @@ At every time except for a temporal seam change the propagator difference argume
 $$
                    \operatorname{Tr} J_R\,\delta D_R
 $$
-and its reference analogue for the linear seam change. Translation invariance in space replaces the fundamental generator by its spatial mean. Work in the eigenframe of the flat temporal twist. Only diagonal color entries contribute by the free resolvent expansion, so the variation in each contributing entry is a phase variation of bounded speed. This argument still applies at a repeated eigenvalue by using the chosen frame. For a phase change, differentiate the temporal Fourier diagonalization. The derivative of the frame gives a commutator, whose trace after multiplication by $J_R$ is zero since $J_R$ commutes with $D_R$.
+and its reference analogue for the linear seam change. Translation invariance in space replaces the fundamental generator by its spatial mean. Work in the eigenframe of the flat temporal twist. Only diagonal color entries contribute by the free resolvent expansion, so the variation in each contributing entry is a phase variation of bounded speed. More explicitly, if the twist is $U=-\operatorname{Ad}R$ and the averaged infinitesimal change is $Z U$ with $Z^*=-Z$, let $\Pi_\theta$ denote the color eigenspace projection for $e^{\mathrm i\theta}$. The reversed hop has differential $-U^*Z$. All unvaried factors, including $J_R$, are the identity on each such color eigenspace tensored with its own spin-space-time factor. In fact the entire eigenspace uses the same representative $\theta$ and changed label. Cyclically tracing the single variation therefore replaces $Z$ by its diagonal blocks, and each block enters only via $\operatorname{tr}_{\rm color}(\Pi_\theta Z\Pi_\theta)$. Its coefficient is the one-color phase differential divided by $\mathrm i$. This is invariant under any unitary basis change in a degenerate eigenspace. There is no need to differentiate the spectral frame of a split color eigenvalue. For a scalar phase change, use a local real lift through the chosen representative and differentiate the temporal Fourier diagonalization of $D_R$ alone, holding the comparison inverse fixed. The derivative of the frame gives a commutator, whose trace after multiplication by $J_R$ is zero since $J_R$ commutes with $D_R$.
 
 At nonzero spatial momentum $k$ the remaining contribution per unit phase speed is
 $$
@@ -78,6 +97,6 @@ $$
  C^{-1}\le
      \frac{|\det(D_R^\#+E_R)|^{1/2}}{p(D_1(X))}\le C .
 $$
-Replacing $D_R^\#+E_R$ by $D_R(X)+\tau P_R(X)$ changes rank by at most $12+r$ and norm by at most $C/N$. The inverse of the former has norm at most $CN$ by §2. The determinant lemma bounds the new ratio above by $(1+C)^{(12+r)/2}$, also if the physical determinant vanishes. For the reverse bound start with (4) of the flat calculation for $D_R+\tau P_R$. Its inverse has uniformly bounded time blocks. Add $E_R$ by (3) to retain this property. The remaining perturbation $\tau(P_R(X)-P_R)$ has norm at most $C c/N$ under the additional condition of (2), so the physical lifted inverse has norm at most $CN$ after decreasing $c$. Interchange the two matrices in the rank comparison. Restoring the bounded fixed-rank factor $c_b^{r/2}$ proves (2). No inverse of $D_R(X)$ was assumed.
+Replacing $D_R^\#+E_R$ by $D_R(X)+\tau P_R(X)$ changes rank by at most $12+r$ and norm by at most $C/N$. Indeed the changed flat labels have $\|D_R\|=|\sin(\theta/(2N))|\le\pi/(2N)$ there and the replacement is $1/N$. Also $\tau=32/(Nc_b)\le96/N$ since $c_b\ge1/3$, and the projection has norm one. The inverse of the former has norm at most $CN$ by §2. The determinant lemma bounds the new ratio above by $(1+C)^{(12+r)/2}$, also if the physical determinant vanishes. For the reverse bound start with (4) of the flat calculation for $D_R+\tau P_R$. Its inverse has uniformly bounded time blocks. Add $E_R$ by (3) to retain this property. The remaining perturbation $\tau(P_R(X)-P_R)$ has norm at most $96c/N$ under the additional condition of (2), so the physical lifted inverse has norm at most $CN$ after decreasing $c$. Interchange the two matrices in the rank comparison. Restoring the bounded fixed-rank factor $c_b^{r/2}$ proves (2). No inverse of $D_R(X)$ was assumed.
 
 Signed by OpenAI Codex GPT-6.
