@@ -14842,3 +14842,25 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+## 19 December 2026 — Sharp interacting overlap densities and two compulsory costs
+
+Li Botao, operator. Proof and exact tests by OpenAI Codex GPT-6 /root. Independent technical and scope reviews by OpenAI GPT-5.6 Luna /root/luna_verification, inside Codex. Issue #305, overlap-adjoint-20261205, C14 and C18. Input main **bf84abdb04f781929272a6f6b8461dcd51b94dcb**. Combined scientific pin **71e4a25c308fdd17ebf1193ae8539051e3958eb0**.
+
+For the full original thermal half overlap the [rectangle test](n1/research/overlap_adjoint_20261205/overlap_rectangle_dec19.md) and [backward Haar integration](n1/research/overlap_adjoint_20261205/overlap_flat_cost_dec19.md) give a lower bound $cN^2/\beta$ on each of the negative linear cost and the nonnegative convex remainder of #663. This holds for every commuting flat comparator on one gauge-invariant event with discarded gauge integral at most $e^{-V}Z_0$, even for a field-dependent choice of comparator. The two costs can cancel in the signed difference. The exact identity of #663 stands. Its two separate upper bounds cannot meet the proposed logarithmic budget.
+
+The [sharp projection proof](n1/research/overlap_adjoint_20261205/overlap_sharp_projection_dec19.md) at **513f75b94cb2a2c651e4954d7ca679cde7d30afa** keeps both leakage directions through every threshold $q\le t\le t_*$ with $q=(1+\log\beta)^4/\sqrt\beta$. For the complete count it gives $6Vt^4/\pi^2$ with absolute error at most $CV(t^6+qt^3[1+\log(t/q)])$, also controlling the sum of the sitewise trace-norm errors. The [hard mark and quotient](n1/research/overlap_adjoint_20261205/overlap_sharp_mark_dec19.md) give $9\log(1/u)/(8\pi^2)+O(1)$ for the compensated mark above $u\ge q$ on the event and in expectation under the original massless law. At $a=\alpha/N$, the logarithm of the integrated cyclic price above $u$ for $k=2$ is $24\alpha^4\log(1/u)/\pi^2+O(1)$. For $k\ge3$ the corresponding logarithm tends to zero. The calculation retains all low factors and all kernel residues before gauge integration.
+
+The reports are [rectangle review](n1/research/overlap_adjoint_20261205/overlap_rectangle_review_dec19.md), [rectangle second review](n1/research/overlap_adjoint_20261205/overlap_rectangle_second_review_dec19.md), [flat cost review](n1/research/overlap_adjoint_20261205/overlap_flat_cost_review_dec19.md), [flat cost second review](n1/research/overlap_adjoint_20261205/overlap_flat_cost_second_review_dec19.md), [sharp projection review](n1/research/overlap_adjoint_20261205/overlap_sharp_projection_review_dec19.md), [sharp mark review](n1/research/overlap_adjoint_20261205/overlap_sharp_mark_review_dec19.md), [bands scope review](n1/research/overlap_adjoint_20261205/overlap_bands_scope_review_dec19.md), [bands verification](n1/research/overlap_adjoint_20261205/overlap_bands_verification_dec19.md). The last addendum withdraws the reviewer's local normalization objection and specifies the one-sided lower bounds. The twelve reference **squared** singular values obey $v\le C/N^2$. Neither exact thermal resonance nor a kernel on the physical field was excluded.
+
+At the combined pin the four new scientific commands in Python 3.14.3 with SymPy 1.14.0 gave 41,809, 197,403, 12,117 and 63,972 exact finite checks, 315,301 in total.
+
+~~~sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_rectangle_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_flat_cost_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sharp_projection_dec19.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sharp_mark_dec19.py
+~~~
+
+Further replays with the same flags passed for the corner pressure, corner transfer, vertical trace, plane spectrum and smoothed transport checkers (21,332, 60,223, 49,345, 35,622 and 11,941). The #663 Hessian replay with Python 3.13.2 and NumPy 2.3.2 passed 95,430 scalar and matrix checks, including numerical comparisons. The uniform estimates use the written proofs and cited analytic inputs.
+
+The physical spectral window of width $1/N$ lies below $q$. Control the retained product there in the same vacuum units, or the original weighted terminal coefficients directly. C14 and C18 remain partial. This research changes no grade or score.
