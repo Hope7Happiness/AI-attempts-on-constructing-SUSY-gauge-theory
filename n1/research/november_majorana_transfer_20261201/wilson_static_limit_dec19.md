@@ -1,0 +1,317 @@
+# Spatial fluctuations exclude a fixed static energy difference
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270).
+Wilson–Majorana C14 and C18. Li Botao, operator. OpenAI Codex GPT-6
+/root, 19 December 2026 UTC. We finish [the threshold theorem (1)](wilson_static_threshold_dec19.md),
+keeping both alternatives, the same input pin, and the columns and
+projection of [the spectrum calculation](wilson_static_spectrum_dec19.md).
+
+## 1. Spatial boxes in the charged thermal law
+
+For a spatial face $f$ let $E_f=1-\operatorname{tr}_{\mathbf 2}U_f/2$.
+For any fixed even $L_0\ge8$ take a spatial cube of $L_0^3$ sites
+at fixed displacement from $x$. We claim
+$$
+ \limsup\sum_{f\ {\rm internal\ faces}}\langle E_f\rangle_{R,k}
+                      \le C L_0^2 .                                 \tag{1}
+$$
+The constant is independent of the size and location. We prove this
+first on the spatial cut without assuming (4) of the threshold proof.
+
+Let $I$ be the internal bonds and delete every spatial plaquette
+meeting $I$, with total deleted deficit $E$. On the spatial cut
+replace $B$ by $B\exp(t\beta E)$, $0\le t\le1$. The logarithm of
+the Schatten norm of the resulting transfer is convex in $t$.
+Indeed it equals $2\log\|\exp(t\beta E/2)G_R\|_{2M}$ and the
+imaginary boundary factors are unitary in the three-lines inequality.
+Its derivative at zero is $\beta\langle E\rangle_{R,s}$ by differentiating
+the trace. At $t=1$ also remove the spatial fermion hops on $I$.
+Write $T_0$ for the latter transfer and $\tau_0$ for its Schatten
+$M$-norm. The removed hops cost at most $C|I|$ in log norm by
+[static iteration (3)](../joint65_20261211/wilson_static_iteration_dec12.md).
+Consequently
+$$
+          \beta\langle E\rangle_{R,s}
+                     \le \log(\tau_0/\tau_R)+C|I|.                  \tag{2}
+$$
+
+In the detached problem use [screening (25)](../wilson_physical_flux_current/screening.md)
+with all static and Fock spaces in the exterior. The local cap and
+half-integral spins are treated in [static multiplicity §2](wilson_static_multiplicity_dec14.md).
+We can restrict all labels on $I$ to $l_e\le A_0\beta$ at cost a
+factor two in $\tau_0$ for sufficiently large $\beta$ at fixed
+$L_0$. Indeed the proof of its (2) applies also with spatial face
+couplings in $[0,\beta]$: detaching further regions costs at most
+the same $8\beta$ per bond, while the kinetic multipliers and the
+replacement of labels do not change. Here the projections even
+commute with $T_0$. A union on the fixed list suffices.
+
+For every contributing exterior spin block keep one permitted
+parity pattern on $I$. Tile the cube by cubes of side two.
+As in screening, replace inter-tile labels by their parities and
+intra-tile labels by parity plus the smallest even integer at
+least two above the maximum exterior spin on the tile.
+The polygon and parity conditions give a singlet at every vertex.
+Each strictly interior tile has bounded new labels since the only
+exterior factors at its sites are Fock and static. Each boundary
+tile has labels at most $C\beta$ by the original cut on incident
+bonds. The logarithmic kinetic cost relative to trivial labels is
+at most
+$$
+                            C\beta L_0^2+C L_0^3
+$$
+by the adjacent ratios of static transport §2. The number and
+multiplicities of all old assignments in a block are bounded in
+product by $(C\beta)^{3|I|}$ by the dimension factors of screening
+(25). Exterior multiplicities belong to the common exterior trace.
+
+To return to the original multiplication, first pay at most $C|I|$
+again for the fermion hops. All faces incident to boundary tiles
+and all crossing faces together cost at most $C\beta L_0^2$ in
+the exponent. On the other internal links restrict the gauge
+integral to a fixed neighborhood of identity so small that the
+sum of the remaining face deficits is at most one. This restriction
+in a lower bound for a positive quadratic form costs at most a
+factor $c_{L_0}^{-1}<\infty$ independent of $\beta$.
+Indeed all relevant internal links have bounded harmonic degrees
+on the replacement space. The Haar norm on any open product
+neighborhood is positive definite on this finite-dimensional
+space of real-analytic functions, and has a positive least
+eigenvalue relative to the full Haar norm. Tensor with all
+remaining factors. The detached exterior multiplication is
+positive and independent of the restricted links, so its square
+root commutes with that harmonic restriction. This argument
+holds on the whole direct sum of replacement spaces, even for
+superpositions of exterior spins. The restriction is used only
+in the quadratic form on invariant vectors.
+
+Positive min–max on that subspace now compares with the old detached
+trace. In each exterior block the replacement keeps at least one
+copy of the same exterior transfer and the old kinetic product was
+at most the product of trivial multipliers. Taking the $M$th root
+gives
+$$
+ \log(\tau_0/\tau_R)
+ \le \log 2+C\beta L_0^2+C L_0^3+|\log c_{L_0}|
+                           +3|I|\log(C\beta)/M .
+$$
+Let $\beta$ tend to infinity first in (2). This proves the spatial
+bound. For a fixed face the diagonal identity in threshold (2) gives
+$\langle E_f\rangle_{R,s}=\langle W(E_f)\rangle_{R,k}$.
+By static transport (3) and threshold (4) this differs from
+$\langle E_f\rangle_{R,k}$ by a quantity tending to zero, proving (1).
+
+In particular for any prescribed finite cube size and any tolerance
+$\epsilon>0$ there is a finite list of disjoint cubes at fixed
+locations such that with limiting lower probability at least $3/4$
+one cube has **every** internal face deficit below $\epsilon$.
+Pack them inside a sufficiently large fixed $L_0$ cube. If all fail,
+the internal deficit is at least $\epsilon$ times their number,
+which grows cubically. Apply (1) and Markov's inequality.
+This is a statement about a single kinetic cut.
+
+## 2. Variations of the low spatial modes
+
+Choose the nonnegative $f$ of spectrum §5 nonzero, with
+$\operatorname{supp} f$ compactly contained in $(0,\min(1,(1-s)^2/s))$. The symmetric $H$
+in spectrum (3) is the spatial Wilson Hessian with factor four.
+At identity links a variation by the real Lie-algebra coordinates
+of the generators $-i\sigma_i/2$ gives the quadratic term
+$|\operatorname{curl} A|^2/8$ in the sum of deficits, with $A$
+the link variation. Hence there
+$$
+                         H=\operatorname{curl}^*\operatorname{curl}.
+$$
+For momentum $k$ in the spatial Brillouin zone put
+$d_i(k)=e^{ik_i}-1$ for $i=1,2,3$. The Fourier symbol has eigenvalue
+zero longitudinally and $|d(k)|^2$ on the transverse plane,
+separately for each color. The diagonal entry on a bond of
+direction one of $H f(H)$ is the positive number
+$$
+       \int_{[-\pi,\pi]^3}
+       (|d(k)|^2-|d_1(k)|^2) f(|d(k)|^2)\frac{d^3 k}{(2\pi)^3}>0 .    \tag{3}
+$$
+The integrand is positive on an open set. The off-diagonal entries
+for parallel bonds tend to zero with their distance by Fourier
+integration. Fix three such bonds so far apart that the principal
+nine-coordinate matrix of $H f(H)$ has least eigenvalue at least
+half (3). For example it suffices that both off-diagonal entries
+in each scalar row have modulus below one quarter of (3).
+Colors are diagonal. The same lower bound holds up to independent
+orthogonal changes of frames on a pure gauge background.
+
+For $P_j$ of spectrum §5, select the three output bonds of
+$P_j(H)b$. This means matrix multiplication on all bond directions
+using the actual links and the actual vector $b$. Transport each
+selected color vector to $x$ along a fixed path. Form the real
+matrix $F_j$ with these three vectors as rows in the orthonormal
+adjoint frame at $x$. This symbol denotes only the three rows,
+distinct from the Fock multiplication $F$. In the excess case
+these are precisely charge-removing multipliers. In the deficit
+case each row, transposed, adds the triplet. The coefficient
+tensors are $P_j(H)C$ with $C$ given by selection and transport,
+since $H$ and its polynomials are symmetric in the bond and
+generator metric. Spectrum (10) therefore gives
+$$
+ \lim_{j\to\infty}\|\Pi[F_j]\|=0                                     \tag{4}
+$$
+in the following sense. In the excess case $F_j$ acts on the
+triplet, with three scalar outputs. In the deficit case take its
+three triplet outputs on the scalar input. In both cases include
+the division by $\sqrt h$ in the brackets and use all spectators.
+
+Use the nine derivatives on the three selected bonds as independent
+variations of the nine entries. There exist a fixed surrounding
+cube, a fixed face tolerance and $c>0$ such that for all large
+fixed $j$ the least singular value of this Jacobian is at least
+$c$ on the good cube event apart from probability tending to
+zero. To see this, the derivative hitting $b$ gives $-P_j(H)H/4$
+before the row transports, up to the same-bond antisymmetric
+part in spectrum (3). That part tends to zero in probability
+on any fixed set by threshold (11). All other terms differentiate
+the fixed polynomial or the transports and multiply a component
+of $b$ on a fixed finite set, so tend to zero in the same way
+for each $j$. For the displayed main term choose first a fixed
+polynomial approximating $z f(z)$ on $[-L,L]$ to less than
+one sixteenth of (3). Use a cube containing the propagation
+of that polynomial around all three bonds. On exactly flat
+links in this cube it gives the corresponding flat principal
+matrix up to endpoint rotations, by trivializing along a tree
+and using the plaquette relations. By compactness and continuity
+this estimate persists with an additional error below one
+sixteenth of (3) for all sufficiently small face deficits.
+All the later $zP_j(z)$ differ uniformly from $z f(z)$ by less
+than one sixteenth of (3). The spectral theorem gives the same
+operator errors for every background including outside the cube.
+The final row transports are orthogonal. This proves the assertion
+with $c$ independent of $j$, including arbitrary links on those
+paths. All polynomials at fixed $j$ have finite propagation, so
+the same argument applies on sufficiently large finite tori.
+
+## 3. The small singular value test
+
+Take the finite list of cubes from §1 for this tolerance and size.
+For each one use its own three bonds and paths. The kinetic
+density $w$ relative to product Haar is the squared norm of the
+family $\Psi=(\sqrt{w_j}\psi_j)_{j\ {\rm states}}$ with all color
+and spectator components. Here $j$ in $w_j$ labels states, independent
+of the polynomial degree. On every one of the finitely many
+variation directions,
+$$
+              \int |D w|\le 2\|D\Psi\|_2\le C_0/\sqrt h               \tag{5}
+$$
+by threshold (4). The constant depends on the selected finite
+locations but is common to all polynomial degrees.
+
+In a given cube restrict to least Jacobian singular value at
+least $c$. For any fixed $t>0$ the probability on this event
+that the least singular value of $F_j$ is below $t\sqrt h$ is
+at most
+$$
+                           C_1 t+o(1) ,                               \tag{6}
+$$
+with $C_1$ independent of $j$ and the error for fixed $j$.
+Indeed each row has a measurable unit normal to the other two.
+If every row has distance at least $\sqrt3\,t\sqrt h$ from the
+span of the other two, the column norms of the inverse are at
+most $1/(\sqrt3\,t\sqrt h)$ and the claim on singular values
+follows. For a failing row its scalar product $z$ with the normal
+has magnitude below that distance threshold. On the invertible
+Jacobian region lift the vector translating this row in the
+normal direction and leaving the other rows fixed, by the inverse
+Jacobian in the chosen nine invariant derivatives. Multiply by
+a smooth cutoff of the Jacobian equal to one through the good
+region and supported where its least singular value exceeds $c/2$.
+Such a cutoff follows by smooth separation of the two closed
+sets, using the fixed-degree compact range. The vector coefficients
+are bounded by $2/c$. Its Haar divergence is bounded by $C_j$
+independent of $h$: derivatives hitting a smooth normal depending
+only on the other two rows contribute zero by the lift identity.
+For a measurable unit normal use smooth bounded approximations
+in the pushforward measure of those rows, of norm at most one.
+For these approximations the lifted derivative of $z$ is the
+cutoff times the squared normal length. Thus integration of the
+divergence with density $w$ and $z$ clipped at
+$\pm\sqrt3\,t\sqrt h$ gives the upper bound
+$$
+          \sqrt3\,t\sqrt h\left(C_j+C'_0/(c\sqrt h)\right)
+$$
+on the good-region probability for this row. One may smooth the
+clip first with derivative one on any smaller open interval,
+pass to the measurable normal at fixed cutoff by bounded
+convergence on a subsequence, then exhaust the open interval.
+Use (5) and sum the three bounds. This proves (6).
+
+By §2 and a union bound choose a fixed sufficiently small $t>0$
+so that for all large fixed $j$ the limiting lower probability of
+at least one cube with $\sigma_{\min}(F_j)\ge t\sqrt h$ is at
+least $1/2$. On this event that cube's matrix divided by $\sqrt h$
+acts on every triplet with least singular value at least $t$.
+In the deficit case the three triplet outputs on a scalar have
+at least the same bound by the Frobenius norm.
+
+## 4. Testing the projected columns on the original density
+
+For each cube denote by $A$ the map in (4) divided by $\sqrt h$,
+using the indicated input and output dimensions. Define its
+bounded multiplier
+$$
+                        U=A(1+A^\dagger A)^{-1}.
+$$
+It has norm at most one. Its first derivative on any fixed bond
+has norm at most $C_j/\sqrt h$. Indeed differentiation gives
+$$
+ DU=(1-UA^\dagger)(DA)(1+A^\dagger A)^{-1}
+                                      -U(DA)^\dagger U ,
+$$
+and $1-UA^\dagger=(1+AA^\dagger)^{-1}$. Derivatives of the
+unscaled fixed polynomials are bounded.
+
+The column $U\Psi$ is asymptotically orthogonal to every two-mark
+vector of spectrum §1. Commute one mark to the left, at a cost
+$O(\sqrt h)$ after division, and use its adjoint on $U\Psi$.
+For $b$ this costs $O_j(\sqrt h)$ by threshold (11), and for
+$p$ it costs the same by (5)'s derivative estimate on $\Psi$
+and the bound on $DU$. A bounded polynomial coefficient on the
+left costs only its own bounded derivative as well. The remaining
+word has at least one mark and has bounded norm after division.
+Approximate the complementary projection of the column in (4)
+by finite two-mark combinations and take the limit at fixed $j$.
+Cauchy–Schwarz gives for this cube
+$$
+ \limsup\langle\Psi,
+       A^\dagger A(1+A^\dagger A)^{-1}\Psi\rangle\le\|\Pi[F_j]\| .    \tag{7}
+$$
+This is where retaining the possible concentration at high spin
+in the spectrum proof matters.
+
+Sum over the fixed finite list. By §3 the limiting lower bound on
+the left is $t^2/(2(1+t^2))$. By (4) the sum of the right sides
+tends to zero as $j$ tends to infinity. This contradiction excludes
+both alternatives of threshold §1 and proves (1) there.
+
+## 5. Scope of the limit
+
+Returning to $Z_S=\operatorname{Tr}T_S^M$, the proved statement gives
+$$
+             \log(Z_{S+x}/Z_S)=o(M)
+$$
+uniformly in the asserted regime, also for the maximum over the
+site. For a sequence of $p$ added adjoints respecting the fixed
+per-site cap at every stage the corresponding logarithm is
+$o(pM)$, by telescoping. Sending $M$ to infinity first at each
+finite spatial cutoff also gives the corresponding weak-coupling
+limit of the operator-norm ratio: if it failed choose integer
+$M$ sufficiently large on each member of a violating sequence
+using Schatten convergence there.
+
+For the ordered interval $W(d)$ of
+[Clifford static (4)](../joint65_20261211/wilson_clifford_static_dec12.md),
+$0\le d\le M$, the upper estimate becomes $W(d)\le\exp(o(1)d)$.
+The lower bound for this particular pair of ends remains
+$C(m)^{-d}$. No uniform bound on the full partition ratio follows
+from the sublinear logarithm. The critical Wilson Ward quotient,
+complete physical-resolution source bounds and normalization
+through the interacting induction remain open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
