@@ -2,7 +2,7 @@
 
 Issue [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap C14, C18. Li Botao, operator. OpenAI Codex GPT-6, calculation. Input main **d2096f3822bf942bbb0654e51d04a78d1d9066fe**. Keep the [November operator](overlap_site_flux_dec19.md), [original orientation](measure_and_chiral.md), $N=32b$, $b=3^j\ge3$, and all temporal seam signs. The gauge links and spatial spin are periodic.
 
-Take an arbitrary common fundamental temporal transport $R$ on the bond layer from time $N-1$ to zero with all other links identity. In this note the origin of integer time can be translated with that layer. Let $D_R$ be the free thermal half overlap for these links. The subscript denotes the gauge holonomy in this calculation. In particular $D_1$ here is the **massless** operator with identity links. The effective temporal twist in each color is an eigenvalue $e^{\mathrm i\theta}$ of $-\operatorname{Ad}R$, with $-\pi\le\theta\le\pi$ and ties chosen once. Use phases $p=(2\pi l+\theta)/N$ and spatial grid momenta $k$.
+Take an arbitrary common fundamental temporal transport $R$ on the bond layer from time $N-1$ to zero with all other links identity. In this note the origin of integer time can be translated with that layer. Let $D_R$ be the free thermal half overlap for these links. The subscript denotes the gauge holonomy in this calculation. In particular $D_1$ here is the **massless** operator with identity links. The effective temporal twist in each color is an eigenvalue $e^{\mathrm i\theta}$ of $-\operatorname{Ad}R$, with $-\pi<\theta\le\pi$, using $\pi$ for the entire eigenspace of $-1$. Use phases $p=(2\pi l+\theta)/N$ and spatial grid momenta $k$.
 
 Only in a comparison determinant, replace $D_R$ on the four spin components at $k=0,l=0$ of each color by $N^{-1}$ times identity, and call the resulting matrix $D_R^\#$. This handles every exact thermal zero and has rank of change at most twelve. Its determinant below is used in modulus. No orientation is assigned to a modified physical measure.
 
@@ -57,6 +57,33 @@ $$
  \le C'_\eta ,
 $$
 since the nonzero three-dimensional inverse fourth powers are summable. The identity-holonomy symbol is scalar in color, so the diagonalizing color frame can be chosen the same on both sides.
+
+### Products needed in the contour expansion
+
+Here are details of the uniformity in (2)–(3). Let $L_z(k,p)=(z-H(k,p))^{-1}$ on either of the two free contours at fixed distance $d>0$ from the bands. For example use rectangular boundaries of distance $1/4$ around each real interval $[1,7]$ and $[-7,-1]$. The only products needed between local hops are $L_z$ itself and
+$$
+                   L_z\,S\,J\,S'\,L_{z'}
+$$
+in the temporal Fourier representation. The spin matrices $S,S'$ here are constant in position and frequency, color scalar and of norm at most one. The overlap insertion uses chirality and identity, with scalar constants outside. Site-dependent color and hop matrices are kept at the ends in physical space. A further constant spin factor at either end leaves all bounds intact by $\|A Y B\|_1\le\|A\|\|Y\|_1\|B\|$ and the same inequality in operator norm.
+
+For $l\ge1$ differentiate $(z-H)L_z=1$. Since $\|\partial_p^l H\|\le2$ from the temporal hops, take $M_0=1/d$ and
+$$
+ M_l=(2/d)\sum_{\substack{1\le j\le l\\\mathrm{Leibniz\ terms}}}
+                  {l\choose j}M_{l-j},\qquad
+             \|\partial_p^l L_z\|\le M_l .
+$$
+At $k\ne0$ take $A_j$ such that $\|\partial_p^j J\|\le A_j(|k|+|p|)^{-1-j}$ for $0\le j\le4$ as above, extending across the compact regular region by increasing $A_j$. The integral of the fourth derivative norm of the product is bounded by
+$$
+ \sum_{\substack{i+j+l=4\\\mathrm{Leibniz\ terms}}}
+ \frac{4!}{i!j!l!} M_i A_j M_l
+ \int_{-\pi}^{\pi} (|k|+|p|)^{-1-j}\,dp
+ \le C |k|^{-4}.
+$$
+Indeed the integral is at most $2\log(1+\pi/|k|)$ for $j=0$ and $2|k|^{-j}/j$ otherwise. For $L_z$ alone use $2\pi M_4$. In the sampled product the coefficient at time difference $i-j$ carries twist factor one and each alias of shift $sN$ carries $e^{\pm\mathrm i s\theta}$. For $|i-j|\le(1-\eta)N$, $|i-j+sN|\ge\eta N|s|$ at $s\ne0$. Hence the surviving nonzero aliases after subtraction cost at most
+$4C(\eta N|k|)^{-4}\sum_{s\ge1,\ {\rm series}}s^{-4}$.
+At macroscopic cyclic distance the central coefficient costs another $C(\eta N|k|)^{-4}$. Each fixed spatial frequency contributes at most twelve times the operator norm to trace norm.
+
+For the remaining $k=0$ block, and for (2) at any $k$, use the time convolution instead. Conjugating the free Wilson matrix by the exponential of $\alpha$ times cyclic distance to a fixed slice changes norm by at most $2(e^\alpha-1)$. Choose $\alpha>0$ with this bound below $d/2$. Then the absolute operator norm sum of any block row or column of $L_z$ is at most $2(1+2/(e^\alpha-1))/d$. Multiplying the uniform block bound for $J$ by the two such sums proves (2) for the product. At $k=0$ multiplication by twelve gives the trace-norm assertion, with a further factor two for a difference. These arguments include different contour parameters at the two ends.
 
 ## 3. The original terminal lift
 
