@@ -464,10 +464,9 @@ $D_*\le3h$. This proves the required bound for (6).
 For the remaining terms if $16k^2>\beta$, use the same parity
 argument with (5) and the operator bound $(C\sqrt\beta)^s$
 for the middle. The missing $\beta$ costs at most
-$16k^2\le C^k$. Otherwise $16k^2\le\beta$. Take $N\ge24k$,
-which holds for all sufficiently large $N$ by the logarithmic
-upper bound. The remaining bounded periods use the same crude
-argument since $\beta$ there is bounded.
+$16k^2\le C^k$. Otherwise $16k^2\le\beta$. If $N<24k$ then
+$\beta\le B_0\log N\le B_0\log(24k)\le C^k$, so the same crude
+argument suffices. We may now take $N\ge24k$.
 
 For either parity assignment, if the even gaps total at least
 $N/4$, select one such gap of length at least $N/(2k)$.
