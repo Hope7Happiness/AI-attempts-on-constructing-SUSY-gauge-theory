@@ -12,6 +12,13 @@ to move. In particular the local bound (1) there is dropped.
 Keep the [original gauge weight](gauge_weight.md), the unsquared
 $p_{\rm hard}$, real Haar links and thermal seam.
 
+All bounds below, including the allowed time intervals, are
+uniform for arbitrary word length up to $4V$ and arbitrarily
+small positive face margins. The word has distinct links.
+The orders of differentiation, spectral separation, low ranks
+and the relaxations of the spatial tests stay fixed. No log
+density on a boundary face of zero gauge weight is used.
+
 ## 1. A variable link weight
 
 Write $\theta_*=2\arcsin(1/480)$ for the radius of the original
@@ -232,7 +239,12 @@ of $v$ and then to the corresponding linear combination of the
 slot fields at the input. This follows by commutativity of (4).
 The rectangular determinant identity $\det(1+AB)=\det(1+BA)$
 gives (7), positive for small fixed $|t|$ by (6). No derivatives
-of a changing prefix have been omitted.
+of a changing prefix have been omitted. In particular the only
+dimension-sensitive linear trace in this determinant is kept
+in $b$ below. In (6), the sum of row bounds costs exactly
+$C\omega/(1+\omega)$ for the squared norm, independently of the
+number of word links. No common lower bound on the $s_f$ occurs
+in the derivative, injectivity or coverage estimates.
 
 ## 5. Multiplicity and coverage
 
