@@ -267,8 +267,31 @@ This proves the local hypothesis of §1 uniformly in the
 truncation. The same argument includes products of the
 adjoints on the unrestricted space.
 
-Telescope the two ordered products of transforms, legitimate
-on finite harmonic sums. Each difference has a factor (4).
+For the [first review's objection](wilson_spread_algebra_first_review_dec19.md),
+on finite harmonic sums the two separate identities are
+$$
+ \begin{aligned}
+ (L^{-1}X_1 L)(L^{-1}X_2 L)&=L^{-1} X_1(LL^{-1})X_2 L
+                                      =L^{-1}X_1 X_2 L,\\
+ (L\mathcal P(X_1)L^{-1})(L\mathcal P(X_2)L^{-1})
+       &=L\mathcal P(X_1)(L^{-1}L)\mathcal P(X_2)L^{-1}
+                                      =L\mathcal P(X_1)\mathcal P(X_2)L^{-1}.
+ \end{aligned}
+$$
+All factors here preserve finite harmonic sums after walk
+truncation. The two pure products therefore agree with the
+two endpoints of (5) by induction. In their difference the
+exact ordered sum is
+$$
+ \sum_{\substack{1\le i\le j\\\mathrm{factor\ positions}}}
+ \left(\prod_{h<i} L^{-1}X_h L\right)
+ E(X_i)\left(\prod_{h>i}L\mathcal P(X_h)L^{-1}\right).
+$$
+Indeed the negative part at position $i$ cancels the positive
+part at $i-1$ for $i>1$. Keep each **mixed** product as
+displayed for the estimates, with no cancellation of the
+two factors of $L$ or of $L^{-1}$ at a change of orientation.
+Each summand has a factor (4).
 Apply §§1 and 3 to the normalized pieces, using ordinary
 graded commutativity on disjoint supports. Undoing the
 normalizations costs at most $\beta^{(j-1)b-M}$ for the
