@@ -191,10 +191,15 @@ one is $\ell^8\beta^{-49/450}\to0$.
 If also $t_N^4|m|\to21/2$ at a growing earlier separation
 $t_N$, then $t_N\ell^2/\beta^{1/6}\to\infty$.
 For separated odd groups with distance at least $cN$, fixed
-degrees, $\Lambda=O(N)$ and polynomial total coefficients
+$h,k,p$, $\Lambda=O(N)$ and polynomial total absolute coefficients
 including row norms, the first conclusion of (3) follows from
 a nonzero lower limit in modulus alone. Each pairing crosses
 and $1/(uL)\to0$, so (2) tends to zero uniformly on (1).
+More generally for fixed $h$ this holds if $k\le C_1 uN$,
+$p+\Lambda/L=o(uN)$ and the total absolute coefficient times
+row-norm products is at most $\exp(o(uN))$ along the portion
+in (1). Choose $\epsilon$ with $\epsilon C_1<(1-\xi)c/4$,
+then use $E_*\ge u/2$ and $\log(1/u)=o(uN)$ there.
 
 Finally for [the signed thermal series (9)–(11)](wilson_thermal_contacts_dec19.md),
 on (1) we may take $a=3E_*/4$ in (9)–(10), using $\xi=1/4$.
