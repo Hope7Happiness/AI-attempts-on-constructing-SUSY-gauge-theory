@@ -291,7 +291,63 @@ def gaps():
               factorial(2*h))
     check("mass exponents", F(5, 9) < 1+F(1, 17))
     check("source disk coefficients", 2*F(1, 8) == F(1, 4) and
-          F(1, 2)-F(1, 4) == F(1, 4) and 1-F(1, 4) == F(3, 4))
+          1-F(1, 4) == F(3, 4) and F(1, 2)-F(1, 4) == F(1, 4))
+
+
+def single_transition():
+    # (7b) with a rectangular A, kinetic factors on different spaces,
+    # and a B that does not commute with the neutral kinetic operator.
+    def dot(a, b):
+        return [[sum(i*j for i, j in zip(x, y)) for y in zip(*b)]
+                for x in a]
+
+    def diag(h):
+        return [[x if i == j else 0 for j in range(len(h))]
+                for i, x in enumerate(h)]
+
+    for i in range(1, 8):
+        for j in range(1, 9):
+            l = diag([F(1, i), F(1, i+1)])
+            il = diag([i, i+1])
+            r = diag([F(1, j+s) for s in range(3)])
+            b = [[3, 1], [1, 2]]
+            a = [[i, j, -1], [2, -j, 1]]
+            y = [[0, 1, i], [-1, 0, j], [-i, -j, 0]]
+            check("single transition",
+                  dot(dot(l, b), dot(a, dot(r, y))) ==
+                  dot(dot(l, dot(b, l)), dot(il, dot(a, dot(r, y)))))
+    for r in range(2, 49):
+        for b in range(1, r):
+            check("static debit", 192*(r-b)-b >=
+                  (144 if r-b == 1 else 192))
+    for k in range(2, 54, 2):
+        for beta in (16*k*k, 16*k*k+1, 256*k*k*k):
+            q = 16*k
+            check("two singleton groups", F(q, beta)**2 <= F(16*k*k, beta)**2)
+            for s in range(1, k+1):
+                # Squared saving of one group times beta^(1/2).
+                check("one accessible end", F(s*q, beta)**s <= F(16*k*k, beta))
+                if s >= 2:
+                    check("two labels", F(s*q, beta)**s <= F(16*k*k, beta)**2)
+        for n in (36, 37, 38, 39, 81, 96):
+            for t in range(k+1):
+                times = [0]*t+[1]*(k-t)
+                ds = [v-u for u, v in zip(times, times[1:]+[times[0]+n])]
+                check("one transition parity", min(sum(ds[::2]), sum(ds[1::2])) <= 1)
+    for n in range(36, 301):
+        z = 2*(n//8)
+        long = n-4*z
+        check("all thermal periods", 0 <= long < z and 4*(z-long)+5*long == n)
+        check("exterior power", 2*(F(1, 2)-F(1, n))+2*F(1, n) == 1)
+    for j in range(1, 31):
+        # Each consecutive factor differs from one by at most a,
+        # so the telescoped matrix costs at most (1+a)^j.
+        for a in (F(1, 16), F(1, 4), F(5, 8)):
+            check("shift product", (1+a)**j ==
+                  1+sum(a*(1+a)**i for i in range(j)))
+        for u in range(11):
+            check("two shift bands", set(range(abs(u-1), u+2, 2)) <=
+                  {u-1, u+1})
 
 
 if __name__ == "__main__":
@@ -299,5 +355,6 @@ if __name__ == "__main__":
     sorting()
     spins()
     gaps()
+    single_transition()
     print(dict(hits))
     print("total", sum(hits.values()))

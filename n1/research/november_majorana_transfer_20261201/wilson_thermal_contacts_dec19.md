@@ -9,7 +9,7 @@ All local source links below are at that revision.
 
 ## 1. Uniform bound in the order
 
-Use [parity series §§1–4](wilson_parity_series_dec14.md)
+Keep the order and profiles of [parity series §§1–4](wilson_parity_series_dec14.md)
 **4a58eaede9ee3e4a698146e3a3b8de7578235ed4**, now for **all**
 integers $N\ge36$, $4\le\beta=4/g^2\le B_0\log N$,
 $m\in J\Subset(-1,\infty)$ real. Keep the signed integral on
@@ -25,21 +25,24 @@ such components at times $t_i$ with arbitrary unit or smaller
 spatial counting $\ell^2$ profiles. Odd products vanish.
 Keep $p_-$ the odd probability in the physical thermal trace and
 take $0\le a\le1$ with $p_-\le e^{-aN}$. Write $d(t,u)$ for
-the shorter cyclic time distance. For every $0<\delta<1$,
+the shorter cyclic time distance. Then
 
 $$
  \boxed{\displaystyle
- |A|\le \beta^{-1+\delta}(C_\delta\beta)^h
+ |A|\le \beta^{-1}(C\beta)^h
        \sum_{\mathcal M\ {\rm perfect\ pairings}}
        \prod_{\{i,j\}\in\mathcal M}e^{-a d(t_i,t_j)} .}             \tag{1}
 $$
 
 The exponent of $\beta$ in the earlier parity bound was
-$(1+\delta)h$. Here the constant depends on $J,B_0,\delta$
+$(1+\delta)h$ for fixed $\delta>0$ on the geometric periods.
+Here the constant depends on $J,B_0$
 and the readout bound, independently of $h,N,a$. The absolute
 value is taken after the complete signed integration. In particular
 one can take the spatial profile $N^{-3/2}$ at every insertion.
-The gain in (1) is once per nonempty word.
+For $k=2$ this gives
+$|A|\le C e^{-a d(t_1,t_2)}$, including a shared temporal
+bond or complete coincidence, with no positive power of $\beta$.
 
 Write $K$ for the temporal convolution, $B=vF$ for the spatial
 Wilson weight times the canonical Fock density, $G=B^{1/2}K^{1/2}$
@@ -49,6 +52,33 @@ $\rho=T_1^N/\operatorname{Tr}T_1^N$, and $\rho'$ for the other
 centering with $G_1G_1^\dagger$. Each half in the trace is divided
 by $\|G_1\|_{2N}$, with subscripts on norms denoting Schatten
 exponents, so their product divides by the physical partition.
+
+**Period dependence.** We prove (1) on the original torus at each
+integer $N$. Neither the theorem of parity series nor the final
+estimate of sheet series is used as a bound at a new period.
+The independent uniform inputs are as follows.
+
+* [Signed pressure §2](wilson_signed_pressure_dec12.md) gives the
+  positive trace for all integer periods at least three.
+  [Sheet contacts §§1–3](../joint65_20261211/wilson_sheet_contacts_dec12.md)
+  treats the actual square-summed kinetic rows for every $N\ge36$.
+  The [joint coherent map](wilson_joint_odd_blocks_dec14.md) uses
+  only the spatial one-body bound $1+m\le B_m\le7+m$ at $N\ge3$.
+* [Static multiplicity §§1–2](wilson_static_multiplicity_dec14.md)
+  and [screening (24)–(29)](../wilson_physical_flux_current/screening.md)
+  allow any spatial side at least eight and any thermal period at
+  least three. We give the passage to joint moments in §4.
+* The needed one-time neutral tails are exactly
+  [all periods (1)](../joint65_20261211/wilson_all_periods_dec12.md)
+  at $N\ge36$, $4\le\beta\le B_0\log N$. Its reflection proof uses
+  $2\lfloor N/8\rfloor$ slabs, with widths four and five summing
+  to $N$ on each axis. Its additional pressure error $C/N$ is
+  absorbed for the one-face tail through $\beta E_f\le2\beta$
+  and the electric tail through $l\le A\beta$ by this same upper
+  bound on $\beta$. The larger spins use screening.
+* The remaining graph, parity and trace arguments below use
+  cyclic distance and the number of labels. We include their
+  bounds for arbitrary $N$.
 
 ## 2. Differentiating a shared transition
 
@@ -249,6 +279,19 @@ overlapping canonical variables. All profiles remain in their
 actual word positions and the sign for fixed row types is
 independent of the restricted positions.
 
+In particular the support assertion used in this sorting is inductive.
+A derivative acts on a single incident bond. A hit on an exponent
+produces a summand on that hop or on one face containing the bond.
+A hit on a coefficient differentiates its existing ordered entries
+without adding a link. A bracket of generators is on their common
+bond. Consequently all new coefficients belonging to one private
+center still lie within two spatial steps of it. Even when another
+label supplies a temporal matrix at the neighboring time, its
+spatial endpoint lies within two steps of its own center. The
+distance-ten exclusion separates these sets. No spatial inverse
+has been differentiated to infer this support statement. The
+coherent compression is performed only after these product rules.
+
 ## 4. Kinetic norms, including the unpaired colors
 
 At a stopped site let all residual derivative colors pass
@@ -330,16 +373,18 @@ cutoff in position space.
 
 Each corrected bond costs at most 48 pairs on two halves.
 Each stopped site costs at most 24 on one half. Static
-multiplicity (1) with $\epsilon=\delta/48$ therefore costs at
-most $C_\delta^k\beta^{\delta(b_1+b_2)}$ in the product of
+multiplicity (1) with $\epsilon=1/192$ therefore costs at
+most $C^k\beta^{(b_1+b_2)/4}$ in the product of
 normalized half norms, since $\|G_R\|_{2N}=\|T_R\|_N^{1/2}$.
 Call a term a correction if either count is positive or if
-any of the extra savings in §3 occurs. From (4)–(5) the cost
-of **all corrections** before the blank steps and the spatial
-count is at most
+any of the extra savings in §3 occurs. Count $r-b$ units on
+a corrected bond, one on a stopped site and at least one per
+additional saving of §3, using one per affected block or hit
+on an original entry. For $j$ such units the cost before the
+blank steps and the spatial count is at most
 
 $$
-                         C_\delta^k\beta^{k/2-1+\delta} .           \tag{6}
+                         C^k\beta^{k/2-j+(b_1+b_2)/4} .           \tag{6}
 $$
 
 Every half uses reciprocal Schatten exponent $1/(2N)$.
@@ -348,7 +393,7 @@ spin-three sector to the neutral partition.
 
 ## 5. Two ends of a long gap
 
-Consider the terms left after (6). All their cuts are neutral.
+Consider first $j=0$. All these cuts are neutral.
 At a slice the marked part, in normalized transfer units, is
 
 $$
@@ -383,9 +428,22 @@ $2\le p\le\beta$ by [all periods (1)](../joint65_20261211/wilson_all_periods_dec
 as in [sheet rosters (2)–(5)](../joint65_20261211/wilson_sheet_rosters_dec12.md).
 For $s$ factors use scalar Hölder at $p=sq$, with no independence
 assumption. This bounds both thermal moduli to power $q$.
-The [two-sided Schatten inequality (8)](../joint65_20261211/wilson_two_sided_time_dec12_second.md)
-of ChatGPT GPT-6 Astra Pro /root/wilson_supplier2 gives (7)
-also for the unbounded endpoint products by spectral truncation.
+For example $l\log(1+l/\beta)$ dominates a fixed multiple of
+$l^2/\beta$ up to $\beta$ and of $l$ thereafter. Integration of
+the two tails gives $\|R_e\|_{L^p}\le C(\sqrt p+p/\sqrt\beta)$.
+For the operator step of
+[two-sided time (8)](../joint65_20261211/wilson_two_sided_time_dec12_second.md)
+by ChatGPT GPT-6 Astra Pro /root/wilson_supplier2, the Araki–Lieb–Thirring
+inequality at exponent $q/2\ge1$ gives
+$
+ \|X\rho^{1/q}\|_q^q
+ =\operatorname{Tr}(\rho^{1/q}X^\dagger X\rho^{1/q})^{q/2}
+ \le\operatorname{Tr}\rho (X^\dagger X)^{q/2}.
+$
+Use the adjoint for the other side. The same estimate holds for
+a rectangular operator with a neutral density on just the indicated
+side. Truncating its modulus then taking limits uses the finite
+moments above. This proof of (7) needs no divisibility hypothesis.
 
 Order the $k$ labels cyclically, with forward gaps $d_i$ totaling
 $N$. Use zeros at ties and last gap $N$ at total coincidence.
@@ -405,7 +463,7 @@ $D_*\le3h$. This proves the required bound for (6).
 
 For the remaining terms if $16k^2>\beta$, use the same parity
 argument with (5) and the operator bound $(C\sqrt\beta)^s$
-for the middle. The missing $\beta^{1-\delta}$ costs at most
+for the middle. The missing $\beta$ costs at most
 $16k^2\le C^k$. Otherwise $16k^2\le\beta$. Take $N\ge24k$,
 which holds for all sufficiently large $N$ by the logarithmic
 upper bound. The remaining bounded periods use the same crude
@@ -437,14 +495,184 @@ half powers in (5), and all other middle groups use their
 operator bounds. Indeed an intervening empty group has no
 half requirement, and a selected endpoint uses none of its
 own half. Every power is spent exactly once. The selected
-groups together contain at least two labels. Since
-$\sqrt{sq/\beta}\le4k/\sqrt\beta\le1$, their cost compared
-with $(C\sqrt\beta)^s$ gains at least the bound
-$16k^2/\beta$. Absorb $16k^2$ into $C^k$. With (6) the
-bound before summing the positions is therefore
+groups together contain at least two labels. For selected sizes
+$s_i$ their cost relative to the crude powers is bounded by
+$$
+ \prod_{i\ {\rm selected\ groups}}(s_iq/\beta)^{s_i/2}
+       \le (16k^2/\beta)^{(\sum_{i\ {\rm selected\ groups}}s_i)/2}
+       \le16k^2/\beta .
+$$
+For two singletons the first product is exactly $16k/\beta$.
+In the uniform upper bound absorb $16k^2$ into $C^k$.
+
+### Removing the remaining single loss in (6)
+
+For $j\ge2$, or $j=1$ with $b_1+b_2=0$, (6) already supplies
+the power $\beta^{k/2-1}$. If $16k^2>\beta$ absorb even the
+whole missing $\beta$ into $C^k$ as above. It remains to handle
+$j=b_1+b_2=1$ at $16k^2\le\beta$ with $N\ge24k$. Select a long
+gap for each parity assignment as before. Here a gain on just
+**one** group suffices, since
+$$
+ \beta^{1/4}(sq/\beta)^{s/2}\le
+              4k\beta^{-1/4}\le C^k,\qquad 1\le s\le k .
+$$
+
+If exactly one site stopped, the only extra static indices occur
+between its left derivative group and its middle multiplication.
+Approach that slice from its left through the selected gap, in
+the order of the operator product. Use (7) on the first nonempty
+ordinary group encountered, or on this left derivative group
+itself if it comes first. In the latter case it contains at
+least one derivative, since the bracket replaced two by one.
+The neutral modulus is bounded by the identical tuple estimate
+of §4 with all its unpaired colors retained. The charged half
+still has its $1/(2N)$ power. This exhausts the stopped case.
+
+For one corrected bond the only static transition is between
+two consecutive slices. The two middle multiplications there
+include the fixed entries and the at most 48 coherent rows
+of that bond, with (4) already taken outside. Approach this
+transition from both ends of the selected gap. If either
+approach encounters an ordinary nonempty group before the
+first affected middle multiplication, spend $1/q$ on it as
+above. If either affected multiplication itself has $s\ge1$
+ordinary labels, use (7) there from its exterior neutral side,
+in the spatial centering. Its scalar moment bound is unchanged
+apart from the constant for the fixed rows, by the same
+joint compression and the finite static index dimensions.
+The other half costs (6). No reserved power passes a charged
+transition.
+
+In the only outstanding case the two middle multiplications
+carry just their fixed factors. Any additional labels are
+matched derivatives on the **inside** of the two slices.
+All centers are at these two times, hence $D_*\le1$ by pairing
+the labels within each time and, if needed, using a single
+edge of length one. We can use the whole $N-2$ outside steps
+without a parity split at cost at most $e$ in (8).
+
+### A single interior transition in neutral units
+
+For this calculation only, write $L=K^{1/2}$,
+$\tau=\|T_1\|_N$, $R$ for the at most 48 static pairs on the
+one corrected bond. At either end, taking the adjoint if needed,
+let $C_*$ be the joint multiplication from the charged to
+the neutral sector, $H=B^{-1/2} C_* B^{-1/2}$ and $Y$ the
+inside product of $r$ matched endpoint rows at that end.
+Thus $\|H\|\le C$ and $0\le r\le k$. We claim
+$$
+ \left\|\rho^{1/2-1/N}\frac{G_1^\dagger H G_R}{\tau}Y\right\|_2
+                    \le C^{r+1}\beta^{r/2}.                         \tag{7a}
+$$
+Multiplying the two such factors by Hilbert–Schmidt
+Cauchy–Schwarz uses exactly the outside $N-2$ steps. Together
+with (4), which here has $r_{\rm bond}-b=1$, this gives
+the desired power without a static ratio.
+
+Put $A_*=B^{-1}C_*$. In each fixed entry the left annihilator
+list of $C_*$ now consists of $F^{-1}c F$, where $F$ is the
+canonical density, and the right creator list is unchanged.
+The adjoint case again has annihilators on the left.
+The [source metric (1)–(6)](../team_20261124/c14/canonical_source_metric_20261125/proof.md)
+and [joint odd blocks §1](wilson_joint_odd_blocks_dec14.md)
+give a sum of path products with exponentially summable lengths.
+Indeed with $T_i$ the adjoint shifts and $B_m$ the one-body
+matrix of joint odd blocks §1, the only inverse in a full
+one-body conjugation, up to transpose, is
+$$
+ B_m^{-1}=\frac1{4+m}\sum_{n\ge0\ {\rm walk\ lengths}}
+       \left[\frac{\sum_{i\ {\rm spatial\ axes}}(T_i+T_i^\dagger)}
+                         {2(4+m)}\right]^n .
+$$
+The sum of absolute weights at length $n$ is at most
+$(3/(4+\min J))^n/(4+\min J)$. Other one-body factors are
+fixed stencils. Keep each path as a product of unitary matrices
+with its intermediate color spaces intact. A bounded number of
+paths, rows and fixed entries occurs. Thus after cutting at total
+length $H_0=\lceil D_0\log\beta\rceil$ the tail in
+$B^{1/2} A_* B^{-1/2}$ is at most $C e^{-cH_0}$. In fact each
+canonical endpoint has bounded half similarity, with the same
+constant for every walk. The paths intertwine at both ends.
+Alternatively insert the two invariant projections around each
+summand, since they commute with $B,K$ and the label projections.
+The tail in (7a) is therefore bounded by
+$Ce^{-cH_0}\beta^{1/4}(C\sqrt\beta)^r$ by (5), (6) and
+Hölder with the outer thermal power. Fix $D_0$ large enough.
+
+For one retained path product $A$ with its scalar coefficient
+taken out, on finite input harmonics the factor in (7a) is
+$$
+ \rho^{1/2-1/N}\tau^{-1} L B A L Y
+         =\rho^{1/2} L^{-1} A L Y .                                  \tag{7b}
+$$
+Indeed $T_1=L B L$ in the neutral space. Only output and
+input projections are used. There is no estimate here of the
+unweighted inverse. By the block modulus bound before (5) it
+suffices after squaring the Hilbert–Schmidt norm to replace $Y$
+by $\prod_e R_e^{r_e}$, summing with weights of total mass
+at most $C^r$. The empty product is one. Let $u$ be the
+maximum **output** doubled label among the path bonds and
+the selected bonds of this product. There are at most
+$d+r$ of them, where $d\le C(1+H_0)$ bounds the sum of
+fundamental degrees of the path product. A vacuum list can
+use the identity projection at $u=0$.
+
+For output labels at most $u$, each intermediate input label
+is at most $u+d$. Conjugation of a single fundamental matrix
+by $L^{-1}$ and $L$ changes each of its two shift bands
+by the square root of a neighboring eigenvalue ratio. Its
+difference from the unmodified matrix has norm bounded by
+$C(1+u+d)/\beta$ on these bands, using
+$$
+  1\le I_{l+1}(\beta)/I_{l+2}(\beta)\le1+2(l+2)/\beta
+$$
+from [screening](../wilson_physical_flux_current/screening.md).
+In each fixed shift the input and output label blocks
+are orthogonal, so the two errors add. The original matrix
+acting with its color index has norm one. An adjoint matrix
+uses two fundamental factors and an isometry. Inserting the
+intermediate enlarged cutoffs and telescoping the kinetic
+conjugations gives the following operator bound on the output
+restriction of the rightmost factors of (7b),
+$$
+ C^{r+1}\beta^{r/2}
+       \exp\!\left[C(d+r)(1+u+d)/\beta\right].                      \tag{7c}
+$$
+Here each scalar $R_e$ on the input costs at most
+$\sqrt\beta(1+(1+u+d)/\beta)$. Only the fixed number of
+endpoint maps and fixed coefficient tensors have constant costs
+besides those displayed. No exponential in the path length
+is paid for contracting its intermediate colors.
+
+Use (7c) on the whole projection $u\le\beta^{2/3}$. The
+exponential is at most $C^{r+1}$ since $d\le C(1+\log\beta)$.
+For the rest use the portions above this threshold of the
+shells $j\sqrt\beta<u\le(j+1)\sqrt\beta$ with integer
+$j\ge\lfloor\beta^{1/6}\rfloor$. If $P_j$ denotes such a
+projection, the all-period tail gives by a union bound
+$$
+ \|\rho^{1/2}P_j\|_2\le
+ C\sqrt{d+r}\exp[-c j\sqrt\beta\log(1+j/\sqrt\beta)] .
+$$
+The exponential of (7c) on such a shell is at most
+$C e^{Cj}$ since $r\le k\le\sqrt\beta/4$. For
+$j\le\sqrt\beta$ the two exponentials together are bounded
+by $C e^{-c'j^2}$ using $\log(1+t)\ge t/2$ on $[0,1]$.
+For larger $j$ they are bounded by $e^{-c'j\sqrt\beta}$
+for sufficiently large $\beta$. Their sums absorb
+$\sqrt{d+r}$ by the lower threshold on $j$.
+Bounded $\beta$ uses (5) directly. This proves (7a)
+by the triangle inequality and exponential summability of
+the original walk weights. Finite harmonic truncations give
+the stated identities first on a dense domain, then in
+Hilbert–Schmidt norm by these estimates.
+
+In all cases the bound before summing the positions is
+therefore
 
 $$
-                C_\delta^k \beta^{k/2-1+\delta} e^{-aD_*}.          \tag{8}
+                C^k \beta^{k/2-1} e^{-aD_*}.                        \tag{8}
 $$
 
 The assignments used in (8) only select norms. Cyclic
@@ -453,15 +681,38 @@ seam keep their actual signs.
 
 ## 6. Spatial sums and time profiles
 
-At each time $t$ let $n_t$ be the total count. Apply sheet
-series (5) to the fixed positions and (6) there to the
-independently restricted profiles. These estimates use
-Cauchy–Schwarz for matched neighbors and the exact probability
-of retaining a mutually nonadjacent tuple of distinct vertices,
-respectively. Their graph has the same bounded degree at
-all $N\ge36$. The two factorials combine to at most
-$\sqrt{n_t!}$ per time. The split into the two lists costs
-at most $2^k$. Thus (8) acquires $\prod_t\sqrt{n_t!}$.
+Apply the counting argument of sheet series (5)–(6) to **all**
+labels, including isolated times. At $t$ let $c_t,r_t$ be the
+fixed and remaining counts and $n_t=c_t+r_t$. In the fixed
+list take a maximal neighbor matching. There are at most
+$3^k$ choices of left, right and unmatched sets. With
+$D_t=\sum_{u:\,d(t,u)\le2\ {\rm times}}c_u$, bound the number
+of matched assignments by the geometric mean of the products
+of $D_t$ on the two endpoint sets. Sum unmatched positions
+first. Each is adjacent to a matched endpoint, giving at most
+$CD_t$ choices and cost $C\sqrt{D_t}$ by Cauchy–Schwarz.
+Each matched spatial pair costs at most $C$ by the finite
+spatial neighborhood. Since $\sum_{t\ {\rm times}}D_t
+=5\sum_{t\ {\rm times}}c_t$, weighted arithmetic and geometric
+means and $c^c\le e^c c!$ give
+$\prod_{t:c_t>0}D_t^{c_t/2}\le C^k\prod_t\sqrt{c_t!}$.
+
+For the remaining profiles delete neighbors of the fixed
+positions. Orient every edge of the graph on distinct spacetime
+vertices independently with equal probabilities and retain
+only sinks. Its degree $\Delta_0$ is constant over vertices and
+uniformly bounded for $N\ge36$. A nonadjacent set has disjoint
+incident edge lists, so its vertices survive independently
+with probability $p=2^{-\Delta_0}$. Color each retained vertex
+at time $t$ uniformly by one of the $r_t$ labels if any.
+Each admissible tuple survives with probability
+$P=\prod_{t:r_t>0}(p/r_t)^{r_t}$ and no other tuple survives.
+Undo this factor by multilinearity. Expanding the product of
+the squared restricted norms shows its expectation is at most
+$P$ by the same survival rule. Thus the cost by Cauchy–Schwarz
+is at most $P^{-1/2}\le C^k\prod_t\sqrt{r_t!}$. There are at
+most $2^k$ choices of the split and $c_t! r_t!\le n_t!$.
+Hence (8) acquires at most $C^k\prod_t\sqrt{n_t!}$.
 
 The shorter alternating class supplies an adjacent perfect
 matching whose product of shorter-arc exponentials is at
@@ -469,7 +720,12 @@ least $e^{-aD_*}$. Permuting labels independently at ties
 gives at least $2^{-h}\prod_t\sqrt{n_t!}$ distinct matchings
 with this same product by [parity series (5)](wilson_parity_series_dec14.md).
 Indeed an occupied time block has at most two external edges,
-and its $b$ internal pairs satisfy $(b!)^2\le n_t!$.
+so parallel external edges have multiplicity at most two.
+Internal pairs at $t$ have $2^{b_t}b_t!$ permutations and flips
+in the stabilizer, with $(b_t!)^2\le n_t!$. External pairs
+with the same endpoints can only be permuted jointly and
+cost at most two per pair. Dividing $\prod_t n_t!$ by this
+stabilizer gives the stated bound.
 This proves (1), including full coincidence.
 
 Now let each spatial profile depend on time, with
@@ -483,11 +739,11 @@ set $q=1$, as in parity series (6). For complex $z$,
 $$
  \boxed{\begin{aligned}
  B_{2h}
- &\le e^{-aL}\beta^{-1+\delta}
-            \frac{(2h)!}{2^h h!}(C_\delta\beta q)^h,\\
+ &\le e^{-aL}\beta^{-1}
+            \frac{(2h)!}{2^h h!}(C\beta q)^h,\\
  \sum_{h\ge1\ {\rm pair\ counts}}\frac{|z|^{2h}}{(2h)!}B_{2h}
- &\le e^{-aL}\beta^{-1+\delta}
-                 \big[\exp(C_\delta\beta q|z|^2/2)-1\big] .
+ &\le e^{-aL}\beta^{-1}
+                 \big[\exp(C\beta q|z|^2/2)-1\big] .
  \end{aligned}}                                                       \tag{9}
 $$
 
@@ -498,17 +754,24 @@ bound and the two geometric series. Apply Cauchy–Schwarz
 with those weights. Between odd groups at least one edge
 is restricted, proving (9).
 
-For $\beta\to\infty$ and $0<a\le1$, $q\le4/(Na)$. Fix
-$\delta=1/2$ and choose $c>0$ with $2 C_{1/2} c^2\le1/4$.
-For the nonconstant sum in (9),
+For $\beta\to\infty$ and $0<a\le1$, $q\le4/(Na)$. Choose
+$c>0$ with $2 C c^2\le1/4$ for the constant of (9). At
+$|z|^2\le c^2Na(w+\log\beta)/\beta$,
+$
+ C\beta q |z|^2/2\le (w+\log\beta)/4,\qquad
+ e^{-aL}\beta^{-1}[\exp(C\beta q |z|^2/2)-1]
+           \le e^{-aL+w/4}\beta^{-3/4}.
+$
+Taking $w=0,aL$ gives the following bounds on the nonconstant
+sum in (9),
 
 $$
  \begin{array}{c|c}
  \text{disk}&\text{upper bound}\\ \hline
  |z|\le c\sqrt{Na\log\beta/\beta}
-       & e^{-aL}\beta^{-1/4}\\
+       & e^{-aL}\beta^{-3/4}\\
  |z|\le c\sqrt{Na(aL+\log\beta)/\beta}
-       & e^{-3aL/4}\beta^{-1/4}.
+       & e^{-3aL/4}\beta^{-3/4}.
  \end{array}                                                         \tag{10}
 $$
 
@@ -551,15 +814,16 @@ $\exp[-o(Ng^{2+2/17})]$ on the nonconstant sum in (9) at
 $|z|\le c\sqrt\rho\,Ng^{2+2/17}/(4\sqrt\beta)$ forces (11)
 eventually. Here $c$ in the disk is the constant of (10).
 This follows since the upper bound on any subsequence outside
-(11) is $\beta^{-1/4}\exp[-3\rho N g^{2+2/17}/16]$.
+(11) is $\beta^{-3/4}\exp[-3\rho N g^{2+2/17}/16]$.
 The same implication holds for a signed series bounded in
 modulus by that majorant. This does not supply such a lower
 bound.
 
 The [exact checks](check_wilson_thermal_contacts_dec19.py)
 test kernel derivatives, the ordered sorting, the spin
-embeddings, the power budget and the two alternating gap
-classes. The estimates leave the physical current rescaling
+embeddings, the power budget, the two alternating gap
+classes, the rectangular kinetic factorization and the band
+arithmetic. The estimates leave the physical current rescaling
 and subtraction of overlapping local products, the sign and
 regularity of the mixed Ward quotient, and the normalized
 source ratios through interacting blocking open.
