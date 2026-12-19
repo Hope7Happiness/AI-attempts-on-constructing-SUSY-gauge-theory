@@ -168,9 +168,43 @@ $$
 
 For any prescribed $j$ cubes in this tiling, on joint failure
 choose a violating rectangle in each of them. Their face sets
-are disjoint. Thus by
-[rectangles (1)](../november_majorana_transfer_20261201/wilson_plane_rectangles_dec19.md),
-with auxiliary grid $9H$, the joint probability is bounded by
+are disjoint. We use the following joint statement of
+[rectangles (1), §§1–3](../november_majorana_transfer_20261201/wilson_plane_rectangles_dec19.md)
+at **fcf3f2d092f3446d3b4547941baa4109aa82f4bf**. For any
+deterministic list $\mathcal L$ of face-disjoint axis rectangles
+of lengths at most $H$ anywhere on the torus, the full pure
+expectation satisfies
+$$
+ \mathbb E_{\rm g}
+  \exp\left(c\sum_{I\in\mathcal L\ {\rm rectangles}}
+                 \beta |1-U_I|^2/a_I\right)\le e^{C|\mathcal L|}.
+$$
+To specify the grid application, use $D=9H$ **bonds** for that
+theorem. This auxiliary grid is independent of the tiling of
+$H$ **sites** used for the velocities. In each axis the two
+plane sets at offsets zero and $\lfloor D/2\rfloor$ are
+separated by more than $H$ bonds. Assign each rectangle to
+one of the sixteen choices on which its closed support is
+strictly internal. Split by these choices with Hölder, reducing
+$c$ by sixteen. For one choice put all exponentials assigned
+to a cell in its one kernel multiplier of
+[corner frames §1](overlap_corner_frames_dec19.md). The four
+trace inequalities give powers $D^4/V$ of alternating
+repetitions. There is no face on a reflection wall in the
+repeated list, and shared links between tests in the same copy
+are allowed. For a cell with $j_0\ge1$ tests, the open-list
+moment following (2) of the rectangle theorem on this full
+repetition costs $C N^3\ell+C j_0 V/D^4$ in log. The omitted
+gap is next to a wall. The fixed grouping by orientation is
+as in its §3. The root costs $C D^4\ell/N+C j_0\le C' j_0$,
+and an empty multiplier costs exactly one. Thus the quoted
+joint estimate applies also to every selected list of unit
+faces, including faces on a wall of the original tiling.
+There is no reflection of a tilted fermionic law.
+
+Now for each fixed witness list take the exponential Markov
+bound at threshold $\ell^2$ per rectangle, then sum over the
+possible witnesses. The joint probability is bounded by
 $$
                (C H^8)^j e^{Cj-c\ell^2 j}\le e^{-c'\ell^2 j}.
 $$
@@ -196,8 +230,7 @@ $1+(e^{c_0\ell^2}-1)J_Q$. For the second use the upper
 factors $1+\exp(c_0\beta E_Q-c_0 A_0 H^4)$ and expand.
 The binomial sums give (6) with no independence assumption.
 
-Write $\sum_Q$ in the next display for the sum over these
-disjoint cubes. Since $\beta J_Q E_Q\le A_0 H^4 J_Q+B_Q$,
+For these disjoint cubes, since $\beta J_Q E_Q\le A_0 H^4 J_Q+B_Q$,
 (5)–(6) imply
 $$
  \begin{aligned}
@@ -317,6 +350,39 @@ thermal grid. Sum the remaining $|p|^{-3}$, or first
 change variables to $p'$ for the reversed term. The third
 inverse moments are uniformly finite by the four-dimensional
 counts, including at the lowest nonzero frequency.
+
+Here are the finite-grid details including the grid error at
+zero height. The free thermal distance to zero is at least
+$\pi/N$. On the nonzero periodic grid it is at least $2\pi/N$.
+In a ball of radius $r$ at zero the number of samples is
+bounded by $(1+Nr/\pi)^4$ and is zero below the corresponding
+minimum. Thus the normalized mass of that ball is at most
+$Cr^4$ in both cases. In particular its inverse third moment
+is at most $C r$ by summing shells of radii $2^{-j}r$.
+The bounds also hold for the corresponding integrals. The
+first vertex and both parts of the second vertex in
+[overlap pressure (3)](../joint65_20261211/overlap_pressure_integral_dec12.md)
+are uniformly bounded with their first momentum derivatives
+because every Wilson contour factor is uniformly separated
+from its spectrum and the hopping derivatives are bounded.
+For the Riemann comparison at zero the absolute integrand
+is bounded by
+$C|q|^{-2}(|p|^{-1}+|p|^{-1}|p'|^{-1})$.
+Cut out the three regions where one distance is below
+$2\delta$, $\delta=N^{-1/20}$. The $q$ region costs
+$C\delta^2$ by its second inverse moment on the ball and
+Cauchy–Schwarz in $p$. For fixed $q$ the $p$ region costs,
+before $|q|^{-2}$, at most $C\delta$ by Cauchy–Schwarz,
+since the truncated second inverse moment is at most
+$C\delta^2$. The $p'$ region has the same bound by translation.
+These estimates apply to both sums and integrals, as the
+thermal grid is permuted by the periodic shift. Use linear
+ramps between $\delta$ and $2\delta$. The cut integrand
+has Lipschitz constant at most $C\delta^{-5}$ by one inverse
+derivative or one ramp derivative. Take zero as the periodic
+zero-cell sample of this cut function. The thermal shift stays
+in the cell comparison. Integrating the pointwise error
+over each product cell and summing gives $C N^{-1}\delta^{-5}$.
 Consequently
 $$
  |a_N(m,t)-a(m)|\le C(t^2+N^{-1/20})
