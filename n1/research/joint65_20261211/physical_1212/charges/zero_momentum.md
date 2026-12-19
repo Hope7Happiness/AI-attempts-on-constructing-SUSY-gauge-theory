@@ -10,7 +10,7 @@ E13 and F01–F10, separately on each route.
 Use [the local current assumptions and the flux in (2)](README.md)
 at blob `8b980845bf1378be4503bea0c4970991795dd360`.
 We derive a necessary and sufficient test for **vacuum-preserving implementation
-of the local current action**. The spatial integrals themselves converge
+of the local current action**. When the test vanishes the spatial integrals converge
 in matrix elements on local words with error bounded by $C/b$.
 The proof also controls their boundary flux in norm.
 Strong convergence of the individual integrals is a distinct question, as
@@ -329,8 +329,9 @@ each commutator in turn. For graph bounds expand those same
 commutators with the implementations, using the half-energy
 estimate and [the patch bound (3)](README.md#1-inputs-and-localized-operators).
 Thus the cost of each varied factor remains $C b_i^3$, with
-a fixed increase of the required input graph index. In slot $j$,
-(10) holds against the smaller factors by their support. The test
+a fixed increase of the required input graph index. Move implementations left of the difference toward the bra, using
+their adjoints, and those to its right toward the ket. None crosses
+the difference. In slot $j$, (10) holds against the smaller factors by their support. The test
 word on its right has support radius $L\le C_d\max(1,b_{j-1})$
 (use $1$ for the first slot), and both its and its adjoint's vacuum
 norms are at most $C_d\prod_{i<j} b_i^3$. Its anticommutator vanishes
@@ -354,7 +355,7 @@ Use the [conserved spinor curl](../../../transport_bounds_20261216/gate.md#5-a-s
 with mass measure $(\log(1/M))^\alpha dM$ on $0<M<e^{-1}$,
 $\alpha>1$. The temporal component is a spatial divergence, so
 (1) vanishes after integration, for each odd compact word, by
-locality. Nevertheless, in the sum of vacuum norms for a spin basis,
+locality. Nevertheless, in the sum of squared vacuum norms for a spin basis,
 the exact spatial spin trace in that example is $2|p|^2$. With
 $\int\chi\ne0$, restrict to
 $d/(2b)\le |p|\le d/b$, $d/(2b)\le M\le d/b$ for sufficiently
