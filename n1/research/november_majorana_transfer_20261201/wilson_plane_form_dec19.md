@@ -338,9 +338,20 @@ $$
  \sigma_{\min}(D_W^\eta(-b))\ge b/2,\qquad
         \operatorname{Pf}(-CD_W^\eta(-b))/\operatorname{Pf}(C)>0 .   \tag{10}
 $$
-Indeed for a unit column of output norm at most $b/2$ its real
-pairing with $D_W^\eta(-b)$ implies $\langle K\rangle\le3b/2$.
-Then $1-b/4\le\|H_{-1}z\|^2\le(1-b/2)^2\le1-3b/4$.
+Take any unit column $z$ and let $t=\|H_{-b}z\|$. The real part
+of the $D_W^\eta(-b)$ pairing gives $\langle z,Kz\rangle\le b+t$.
+The signed remainder $\mathcal K$ need not be positive. Apply
+**(7)** with $Q=0$, and use
+$H_{-1}=H_{-b}-(1-b)\mathrm{chir}$, to obtain for this actual $t$
+$$
+ 0\le\|H_{-1}z\|^2-1+\tfrac1{10}(b+t+u)
+   \le (1-b+t)^2-1+\tfrac1{10}(b+t+u).
+$$
+The right side is increasing for $t\ge0$. Its value at $t=b/2$
+is at most $-b+b^2/4+b/4\le-b/2<0$ because $u\le b\le1$.
+Therefore $t>b/2$ for every unit column. In particular no column
+of the small norm assumed in the [first review](wilson_plane_form_first_review_dec19.md)
+can exist.
 The form with $Q=0$ also holds for unitary spin phases by the
 same proof, or by the open-cell conjugations removing the phases
 in $D$ and $P_B$. Take $\delta<1/960$. The untwisted adjoint
