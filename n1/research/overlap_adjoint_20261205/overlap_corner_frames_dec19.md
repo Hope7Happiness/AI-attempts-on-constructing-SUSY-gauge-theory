@@ -89,8 +89,32 @@ normalized units. In each subsequent direction retain the old
 assignments of the closed faces, including those on the walls.
 The two requirements are invariant under the cube reflections.
 Repeated indicators on shared links are ordinary products.
-This proves (2) even though the second requirement is gauge
-dependent. There is no fermion in this reflection.
+Explicitly for a direction with $n=N/r$ slabs, write $X,Y$
+for tangential configurations on the two end slices and $\xi$
+for the other links of the slab. Let $w_{\rm end}$ be the whole
+tangential slice weight, $w_{\rm int}$ the product on all
+remaining slab faces, and $F_i$ the entire assigned multiplier.
+The kernel is
+$$
+ A_i(X,Y)=\sqrt{w_{\rm end}(X)w_{\rm end}(Y)}
+    \int F_i(X,\xi,Y)w_{\rm int}(X,\xi,Y)\,d\xi .
+$$
+All kernels are Hilbert–Schmidt by boundedness and finite Haar
+mass. Fubini, reflection as above and trace Hölder give
+$$
+ \frac{|\operatorname{Tr}(A_1\cdots A_n)|}{Z_{\rm g}}
+ \le\prod_{i=1}^n
+   \left(\frac{\operatorname{Tr}[(A_i^*A_i)^{n/2}]}
+                    {Z_{\rm g}}\right)^{1/n}.
+$$
+The trace in each factor is exactly the integral with the
+assigned multiplier and its reflections alternating throughout
+this direction. In an empty slab the numerator is $Z_{\rm g}$.
+With one initially occupied cube, after each step the copies
+occupy just one slab of each unused direction. Hence after four
+steps the exponent is $n^{-4}$, proving (2) even for the gauge
+dependent second requirement. The proof needs only this kernel
+identity, with no fermion transfer or gauge projection.
 
 ## 2. One frame on the full periodic grid
 
@@ -181,12 +205,32 @@ The middle factor and its derivative in $X_e$ are bounded
 by $C|1-z|$ by integration in $z$. Thus the displacement
 has Lipschitz constant $Cr\beta^{-6}<1/2$ even between
 different components of $\mathcal G$. This gives injectivity
-on $\mathcal G$. In the right translated tangent bases the
-differential differs from identity by at most $Cr\beta^{-6}$
-in maximum norm, including the change of base point. Its
-eigenvalue displacements obey the same bound up to an absolute
-constant. The Haar log Jacobian in $12V$ dimensions therefore
-costs at most $C V r\beta^{-6}$. By (4) all face arguments stay
+on $\mathcal G$ since
+$$
+ \|U(z)-U'(z)\|_\infty\ge
+                (1-Cr\beta^{-6})\|U-U'\|_\infty .
+$$
+Here $U'$ is a second input. For derivatives use the open set
+where every $|v_x|>2/3$ and every framed link has chord below
+$1/2$ to identity. It contains $\mathcal G$ eventually. On this
+whole open set radial projection and the log have uniformly
+bounded first derivatives. For a tangent $\dot U$ of maximum
+norm one, the product rule gives $\|\dot v\|_\infty\le Cr$,
+then $\|\dot g\|_\infty+\|\dot X\|_\infty\le C'r$, whence
+$\|\dot U(z)-\dot U\|_\infty\le Cr\beta^{-6}$. Thus
+$$
+ \|\dot U(z)U(z)^{-1}-\dot U U^{-1}\|_\infty
+ \le \|\dot U(z)-\dot U\|_\infty+
+               \|U(z)^{-1}-U^{-1}\|_\infty\le C'r\beta^{-6}.
+$$
+The right translated bases have equal product Haar elements.
+Writing the real differential in them as $1+B$ gives
+$|\log|\det(1+B)||\le 12V\sum_{j\ge1\ {\rm log\ series}}
+ \|B\|_\infty^j/j\le C V r\beta^{-6}$ by the trace series.
+For the local area formula one can subdivide $\mathcal G$ into
+disjoint measurable pieces in countably many inverse-function
+neighborhoods. The images at fixed $z$ are disjoint by the first
+inequality. By (4) all face arguments stay
 in a fixed neighborhood of one with positive collar of bounded
 logarithmic derivative. The log change in the gauge weight
 is at most $C V\beta^{-5}$. Thus for a measurable set $\mathcal B$,
@@ -210,7 +254,21 @@ give, uniformly in this disk,
 $$
        \|A(z)-A(0)\|\le D_0=C_*\ell^4/\sqrt\beta                         \tag{6}
 $$
-with fixed $C_*$ large enough. On the real interval the singular
+with fixed $C_*$ large enough. In fact the free Hermitian
+Wilson kernel has absolute spectrum in $[1,13]$ by the free
+symbol at mass $-1$ and the hopping bound. A fixed rectangle
+with real endpoints $1/2,14$ and imaginary endpoints $-1,1$
+surrounds its positive spectrum at distance at least $1/2$.
+Each analytically continued adjoint hop changes by at most
+$C\ell^4/\sqrt\beta$ on the disk, and there are only eight
+hops per row and column. The free contour inverse times this
+perturbation has norm below $1/2$ eventually, so the Neumann
+series converges uniformly. The contour projection changes
+by at most $C\ell^4/\sqrt\beta$ by the resolvent identity.
+The polarity is twice that projection minus one and the
+factor two cancels against the half in $D$. This proves (6)
+on an open neighborhood of the closed disk.
+On the real interval the singular
 values are the original ones at $U(z)$ by periodic covariance.
 
 Let $P$ be the free projection through absolute spectral height
