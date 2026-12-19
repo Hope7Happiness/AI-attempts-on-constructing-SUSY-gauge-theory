@@ -301,4 +301,3 @@ if __name__ == "__main__":
     gaps()
     print(dict(hits))
     print("total", sum(hits.values()))
-
