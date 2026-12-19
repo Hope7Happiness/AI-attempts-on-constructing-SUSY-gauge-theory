@@ -85,26 +85,73 @@ $1-\mathrm i q_x\lambda_1\lambda_2$ each. Hence at most twelve
 explicit $q_x$ occur per site. The polynomial and ordering
 identities make no division by an unshifted fixed-field factor.
 
+### Ordered length bound at every word length
+
+For each oriented inverse edge with $t\le\beta^2$ the product
+is in the order
+$$
+ B^\eta(t)^{-1}
+  =\sum_{\substack{k\ge0\\\mathrm{Neumann\ series}}}
+                        [1-Q_S B^\eta(t)]^k Q_S .
+$$
+Indeed left multiplication of $B^\eta(t)^{-1}$ by the residual
+subtracts $Q_S$ from that inverse. The absolute row sums of the
+residual are bounded by $C\beta^5\beta^{-A/50000}<1$ by the
+ordinary bounds. A path of $j\ge1$ inverse edges has $j$ such
+words in sequence, with onsite pair joins between them. In the
+Wick expansion choose orientations first, using skewness of the
+**inverse** with its sign when reversing an edge. The series is
+then taken in that orientation. Never reverse the internal
+factors of the inverse polynomial. The only operation below
+on this ordered list is to specify which scalar bound to use
+after the intermediate coordinates have been assigned.
+
 Select one winding path, or at most $h$ open paths, and no
-open paths for the arbitrary site-degree estimate. In the
-direction of a lift reaching the required distance, take the
-residuals first reaching successive levels $S+1$ apart,
-up to two further residuals and the final inverse as in
-restoration §3. For a winding use distance $N$. Charge $S+1$
-on the selected residuals and all earlier inverses, actual
-distance on the final one. Indeed among the first crossings
-there are at most as many inverse crossings as inverses in
-the path. If some residual is still unselected the two extras
-and the earlier inverses give at least one more full step than
-the integer part of the displacement divided by $S+1$.
-If all are selected, use the triangle inequality.
-Each first crossing starts in the interval of length $S+1$
-preceding its level. The level intervals have disjoint interiors
-in a lift of length at most $N$. The selected cubes therefore
-have multiplicity at most $C(1+R/(S+1))$ per path, bounded
-independently of $K$ since $u/2\le E_*\le2u$. Apply the product
-estimate to each complete word **before** dropping any exclusions
-or disjointness.
+open paths for the arbitrary site-degree estimate. A residual
+step has cyclic range at most $S+1$ and an inverse polynomial
+step has range at most $S$. Lift the steps in order by their
+unique short displacements. Their internal stencil paths of
+length at most $R+1<N/2$ have exactly these same lifts.
+For a winding choose a signed coordinate with net displacement
+at least $d_*=N$. For point ends take $d_*$ the maximum shortest
+cyclic distance and choose the sign of the lifted displacement
+in a maximizing coordinate. Its final value from zero is at least
+$d_*$ even if the path wraps several times. For $d_*=0$ there
+are no levels.
+
+For each $1\le i\le H=\lfloor d_* /(S+1)\rfloor$ let the first
+crossing be the **first endpoint** at or above $i(S+1)$.
+Its start lies in $[(i-1)(S+1),i(S+1))$. A step has increment
+at most $S+1$, so these crossings exist and have strictly
+increasing step numbers. Landing exactly on a level counts
+once, and returning below it changes no assignment. Backtracks
+and onsite joins therefore cause no extra crossing. Choose the
+residual crossings and then the first two remaining residuals
+in list order, or all remaining ones if fewer. Choose also the
+last $Q_S$. Assign length $S+1$ to each chosen residual and
+each of the $j-1$ earlier $Q_S$ steps, and the actual distance
+to the last $Q_S$. If all residuals are chosen, the sum dominates
+$d_*$ by the triangle inequality. Otherwise there are exactly
+two extras and at most $j$ crossings on $Q_S$ steps. The number
+of full charges is therefore at least
+$$
+                       (H-j)+2+(j-1)=H+1.
+$$
+This suffices also for $H<j$. Direct endpoint block elements
+with no residual or join use just the set distance. All other
+block elements are expanded into points, whose distance bounds
+the required set distance from above.
+
+The disjoint half-open intervals of crossing starts fit in
+$[0,N)$ before projection to the chosen circle. To cover a
+given site a selected crossing cube must have its start in a
+cyclic interval of length $8R$. Splitting once at the origin
+intersects at most $4+8R/(S+1)$ of the level intervals.
+The remaining three choices contribute at most three. Thus
+the selection overlap is fixed independently of word length
+and $K$ since $u/2\le E_*\le2u$. Apply the product estimate
+to each complete word **before** dropping any exclusions or
+disjointness.
 
 For $t\le\beta^2$ assign rate $\tau E_*$, $\tau=1-8\sigma$,
 on the charged lengths, and $E_*/200000$ per actual unit
@@ -123,10 +170,22 @@ $$
                 2\beta^{-30A}(1+2C^2\beta^{1-30A})
                                 \le4\beta^{-30A}.
 $$
-A coordinate after an internal inverse fixes the next start.
-Thus for a sequence of $j$ inverses the fixed-end cost is
-at most $(C_\sigma/u)(C\beta^{-28A})^{j-1}$, with an extra
-$C\beta^{-100}$ at $j=1$ when a residual is required.
+For each residual permit both choices of its bound in the
+numerical sum, even if only one choice is compatible with the
+first-crossing rule. At each starting coordinate this sums
+over at most $C(S+1)^4$ ends, already included in the factor
+$C\beta^5$. The sum over word lengths at each inverse is at
+most $(1-\beta^{-100})^{-1}$ before its last $Q_S$. An internal
+end fixes the next start by the prescribed charge pair.
+Consequently for $j$ inverses the cost at fixed ends is at most
+$$
+  \frac{C_\sigma}{u(1-\beta^{-100})}
+    \left(\frac{4\beta^{-30A}\beta^{2A}}{1-\beta^{-100}}\right)^{j-1}.
+$$
+At $j=1$ a required residual multiplies this by $\beta^{-100}$.
+For a trace or a cycle use the summed last bound as well if
+needed. No step of the argument assumes independent choices
+of levels or a maximal path length.
 This pays the coordinate loss $Cw^4\le\beta^5$ on normalized
 endpoint boxes whenever a residual or internal pair occurs.
 Otherwise use the entire matrix element. For $t>\beta^2$
@@ -144,8 +203,52 @@ $$
  |Z_\eta/Z_4-1|\le C V\beta^{3A}e^{-\tau E_* N}
               \exp(C V\beta^{3A}e^{-E_*N/200000}).
 $$
-Now $E_*N/\log N\to\infty$ uniformly. Use reality and the empty
-reflection bound $|Z_\eta|\le Z_4$ to get the first line of (2).
+
+### Orientation and removal of the seam comparison
+
+The ratio just bounded contains only the original real seam
+matrices. To check the sign convention let $H=\mathrm{chir}\,
+D_W^\eta(m)$ for any of the sixteen choices. Reality of the
+adjoint links and seams gives $H^*=H$ and $H^T J=JH$ by
+[charge congruence §3](wilson_restricted_sign_dec12.md).
+In a unitary eigenbasis of $H$, $J$ under congruence has
+zero entries between distinct eigenvalues. Its diagonal blocks
+are invertible skew matrices. Each eigenvalue has even
+multiplicity $d_\lambda$ and, dividing by the same expression
+at $H=\mathrm{chir}$, we obtain
+$$
+ P_m^\eta=(-1)^{6V}(-1)^{3V}
+              \prod_{\substack{\lambda\\\mathrm{distinct\ eigenvalues}}}
+                                    \lambda^{d_\lambda/2}\in\mathbb R .
+$$
+The first sign is from the negative exponent and the second
+from $6V$ negative chirality slots. Zero eigenvalues give zero.
+This reality argument has no smooth-field or even-period
+hypothesis and it allows both signs at fixed links.
+
+For a periodic axis use the
+[canonical transfer](wilson_signed_pressure_dec12.md) and
+[coherent parity trace](wilson_random_reflections_dec12.md)
+in that direction with the three other signs held fixed.
+A coordinate exchange acts by simultaneous spin congruence on
+both Pfaffians and a permutation of site blocks of size twelve.
+There is no orientation change. The transfer $T$ is the
+positive operator on the full Gauss-invariant space for the
+three tangential signs, including all Fock modes, and commutes
+with the parity involution $\Pi$. Since $m>-1$ the spatial
+one-body matrix is at least $1+m$ and the trace with no
+parity insertion is strictly positive. In its eigenbasis
+$$
+ |Z_{\rm periodic\ in\ that\ axis}|=|\operatorname{Tr}\Pi T^N|
+       \le\operatorname{Tr} T^N= Z_{\rm antiperiodic\ in\ that\ axis}.
+$$
+Iterate over every periodic sign, including the case of four,
+to obtain $|Z_\eta|\le Z_4$ and $Z_4>0$. This calculation
+does not use the auxiliary potential. Finally
+$E_*N/\log N\to\infty$ uniformly, so the winding estimate
+bounds the absolute difference by $e^{-(1-\xi)E_*N}<1$.
+Reality and the upper bound one give the first line of (2)
+and strict positivity of every integrated denominator.
 
 Partition each circle into $w$- and $(w+1)$-site intervals
 using $w^2<N$. On two boxes at maximum cyclic index distance $j$
@@ -162,6 +265,11 @@ $$
  C u^{-1}\sum_{\substack{j\ge0\\\mathrm{site\ shells}}}
  (1+j)^3 e^{-(1/40000-1/200000)E_*j}\le C'u^{-5}.
 $$
+Indeed, for every fixed preceding word one sums the last
+ordinary $Q_S$ from its actual start, keeping the difference
+between its ordinary rate and the rate already extracted on
+the path. The $j$ here is the distance from that last start.
+The residual sums were uniform at every starting point.
 Iteration proves the stated bound without a matching factorial.
 
 ## 3. Two physical readings at the same coupling
@@ -186,9 +294,27 @@ $$
             -(\partial_0^c c_2)(\partial_0^c e_1).
  \end{aligned}
 $$
-Since $N^{-1}\log(p_+/p_-)\ge(1-\xi)E_*$, the argument of
-[curvature endpoint (5)](wilson_curvature_endpoint_dec16.md)
-gives
+Here $3\mid N$, $\beta/\log N=4$, $|m|\le1/2592$,
+$Z_N=Z_1$, and $2j+4\le t=N/3\le N/2$ for $j=0,1$ eventually.
+Use [balanced derivatives (6)](wilson_balanced_derivatives_dec14.md)
+and [spectral rate (1)](wilson_spectral_rate_dec15.md) in these
+domains. Their eight centered clover rows are divided by $g$,
+with spatial coefficient $N^{-3/2}$ per site. Translation of
+the probe and summation over its $N^3$ translates remove
+the two spatial factors exactly. The two-row matrix therefore
+bounds each indicated reading divided by $g^2$, with fixed
+spin coefficients. At difference order $j$ the bound is
+$$
+ C(a+1/t)^j e^{-at}
+ \left(t^{-4}+
+       (\ell/\lfloor\beta^{1/12}\rfloor)^{1/4}\right),
+ \qquad a=N^{-1}\log(p_+/p_-)\ge(1-\xi)E_* .
+$$
+This uses both parity laws and both placements. The function
+$(a+1/t)^j e^{-at}$ decreases for $a\ge0$ at these two orders.
+Thus the two independent products, with total orders one and
+two respectively, give [curvature endpoint (5)](wilson_curvature_endpoint_dec16.md)
+on the present range,
 $$
  \frac{|\widehat\delta_t|/(E_*+1/t)+|P_t|/(E_*+1/t)^2}{Z_N^2g^4}
  \le C e^{-2(1-\xi)E_*t}
@@ -206,7 +332,15 @@ Combining with the separate
 [dual upper endpoint](../chiral_flow_20261216/wilson/dual.md),
 where $\alpha_*=2G_0+4I_W$ is the positive coefficient in
 [one-loop exclusion §1](wilson_one_loop_exclusion_dec13.md),
-gives on the whole mass cap $|m|\le1/2592$ for fixed $\kappa>0$
+uses its original thermal spin and **the same** $3\mid N$,
+$\beta=4/g^2=4\log N$, $t=N/3$, $|m|\le1/2592$ and fixed
+floor $\kappa>0$ on either normalized reading. For $m\le0$
+the dual estimate bounds $p_-$ by $C_1N^3(1+b)^{-N}$ when
+$b=m+(\alpha_*-C_0g^{2/17})g^2>0$. At $b\ge g^{2+2/17}$
+this is at most $e^{-N g^{2+2/17}/4}$ eventually. Positive
+mass uses the positive branch of one-loop exclusion §2 as
+in the full-cap conclusion of the dual estimate. Its upper
+bound on $m$ and (3) therefore give
 $$
  \boxed{\displaystyle F_N\ge\kappa\quad\Longrightarrow\quad
     -K\frac{(1+\log\beta)^6}{\beta}<m

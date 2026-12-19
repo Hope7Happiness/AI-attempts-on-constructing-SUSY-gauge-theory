@@ -38,12 +38,56 @@ $$
  \ell^3\ell(v+q_0)\le2\ell^4v,\qquad
  T^{-2}=\ell^8/\beta\le\ell^4v/\sqrt\beta .
 $$
-Thus (5) holds. For the rank $Vv^4$ of the spectral projection
-through height $t$, either $v<q$ or $v^2\le Ctv+C_B q v$.
-In the low part of the resolvent trace use
-$\ell^8 q^2/\beta=q^4$. The upper bands each cost at most
-$C_B V\ell^8 v/\beta$ as before. The probability transfer
-in §5 depends only on $q_0$, so it applies unchanged.
+In detail the two bounds above sum the error terms on dyadic
+shells and the cutoff commutator respectively. In the first
+bound the cutoff for each shell with $vR<1$ can still be taken
+as $h=1+C\log(1/(vR))$ since $q\ge q_0$ and the rectangle
+event is simultaneous for every $h$. The entry sum for the
+column $K_{\pm t}$ and the first trace
+$\operatorname{Tr}\Gamma K_{-t}^*L_t$ do not involve $q$.
+Thus for the projection $P$ through absolute spectral height
+$t\ge0$ of $A=\mathrm{chir}\,D_m$ at rank $Vv^4$, if $v\ge q$,
+$$
+ \sqrt V v^2=\|P\|_{\rm HS}
+  \le t\|P K_0\|_{\rm HS}+\|P L_0\|_{\rm HS}
+  \le \sqrt V(Ctv+C_B qv).
+$$
+If $v<q$ the count is at most $Vq^4$. This proves the count at
+all $t$, including zero. For the resolvent trace at $0<t\le1$
+use $K_t-K_{-t}^*L_t+L_{-t}^*G_tL_t$. By the count just proved,
+the band through $q$ has rank at most $C_B Vq^4$. Apply the
+projected bound with parameter $C'_B q$ to both residuals.
+For higher bands of lower edge $v\ge q$ use parameter $C'_B v$,
+or the full space at parameter four when smaller. Hence
+$$
+ \frac1V|\operatorname{Tr}\Gamma L_{-t}^*G_tL_t|
+ \le C_B\frac{\ell^8}{\beta}
+      \left(\frac{q^2}{t}+
+       \sum_{\substack{v=2^j q\le\|A\|,\ j\ge0\\\mathrm{bands}}}v
+      \right)
+ \le C'_B\left(\frac{\ell^{16}}{\beta^2 t}+\frac{\ell^8}{\beta}\right).
+$$
+The omitted first trace costs $C_B\ell^8/\beta$ per site.
+At height zero on invertible matrices the identical argument
+uses the actual lower gap in the first divisor.
+
+For overlap the pure event at allowance $2B+2$ uses the **same**
+$q_0^2=\ell^4/\beta$ even though the deterministic rank threshold
+has decreased. For the complete normalized density $p$ at any
+origin and strength in [thermal chart §1](../overlap_adjoint_20261205/overlap_thermal_chart_dec19.md),
+the real-contour second moment gives
+$$
+ E_{\rm g}[p\,\mathbf1_{\mathcal A^c}]
+ \le (E_{\rm g}p^2)^{1/2}\Pr_{\rm g}(\mathcal A^c)^{1/2}
+ \le e^{C V\beta^{-53/50}-(B+1)V\ell^4/\beta}
+ \le e^{-BVq_0^2}.
+$$
+There is no restriction on $q$ in this density calculation.
+On $\mathcal A$ the new deterministic count holds simultaneously
+for the original thermal operators and masses $0\le m\le1$.
+Outside it $12V e^{-BVq_0^2}\le V\ell^{16}/\beta^2$ bounds
+the contribution to its expectation. This proves the transfer
+with the original kernels and every source origin retained.
 
 ## 2. Lower thresholds and the plane energy
 
@@ -143,26 +187,120 @@ by a fixed power and (7) of plane form, now already verified.
 In particular the absolute estimate (3) of plane phase holds
 with the new failure exponent even at original singular fields.
 
-For the two Wilson pressures take
+### Direct calculation of the two Wilson pressures
+
+Use $P_m^\eta,C_m^\eta(1/\beta),Z_i,f$ as in plane spectrum
+§4, with $i=1,4$. For the two Wilson pressures take
 $$
                   \rho=u\ell^8/\beta+\ell^{17}/\beta^2 .
 $$
-The proof of (6) in plane spectrum §4 now uses (2) here.
-The vertical cost $q^4\log(\beta u)$ is bounded by $\ell^{17}/\beta^2$.
-At gap $u/2$ the inverse square sum per volume need no longer
-be bounded by a constant. The actual cost per volume of deleting
-the height $1/\beta$ is at most
+Apply §1 at $B=2$ on the pure event $\mathcal A$. Set
+$F_m(t)=\tfrac14\operatorname{Tr}\log(H_m^2+t^2)$ on the
+thermal seam, $H_m=\mathrm{chir}\,D_W(m)$.
+Taking half the real trace against chirality and half the
+imaginary trace against identity in §1 gives
+$$
+ V^{-1}|(\partial_m,\partial_t)(F_m(t)-F_{m,\mathrm f}(t))|
+ \le C\left(\frac{\ell^8}{\beta}+\frac{\ell^{16}}{\beta^2 t}\right),
+ \quad |m|\le u,\quad 1/\beta\le t\le u .
+$$
+All three segments of the mass comparison have height at most
+one. On the horizontal one at $t=u$, the integrated cost per
+volume is $2C(u\ell^8/\beta+\ell^{16}/\beta^2)$. On the two
+vertical ones together it is at most
+$2C(u\ell^8/\beta+\ell^{16}\log(\beta u)/\beta^2)$.
+The free vertical continuations to zero cost $C/\beta^2$
+by [thermal mass response §2](../joint65_20261211/thermal_mass_response_dec12.md).
+Since $\log(\beta u)\le\ell$, this proves
+$$
+ V^{-1}|F_{-u}(1/\beta)-F_{+u}(1/\beta)-f(-u)+f(+u)|\le C\rho .
+$$
+
+A seam change affects at most $C N^3$ rows, giving the same
+additive bound on every singular count by rank interlacing.
+The regularized log changes by at most $C N^3\ell$, since its
+summand is monotone with range $O(\ell)$.
+On a seam with gap at least $u/2$, bands $v\le \sigma_j<2v$
+starting at $v=2^i u/2$ therefore give
+$$
+ \begin{aligned}
+ V^{-1}\sum_{\substack{j\\\mathrm{complex\ slots}}}\sigma_j^{-2}
+ &\le C\sum_{\substack{v=2^i u/2\le9,\ i\ge0\\\mathrm{bands}}}
+                  (v^4+q^4+N^{-1})/v^2\\
+ &\le C'\left(1+\frac{\ell^{16}}{(\beta u)^2}+\frac1{N u^2}\right).
+ \end{aligned}
+$$
+Here $u/2>1/\beta$ eventually, so the clipped product is the
+absolute Pfaffian. The cost per volume of deleting the height
+$1/\beta$ is bounded, by $\log(1+y)\le y$ at
+$y=\beta^{-2}/\sigma_j^2$, by
 $$
  \frac C{\beta^2}\left(1+\frac{\ell^{16}}{(\beta u)^2}
                        +\frac1{N u^2}\right)
         \le \frac{C'(1+\ell^4)}{\beta^2}\le C''\rho .
 $$
-In particular this step holds at $+u$ on the pure event.
-The exceptional-event comparison uses unchanged $q_0$.
-For the lower pressure use (4)–(5), so that the loss
-per passing cell is at most $e^{-c\beta/\ell^3}$.
-All density comparisons of order $1/N$ are still $o(\rho)$.
-This proves the two statements of plane spectrum (6) and
+At $+u$ the gap condition holds on every field.
+For an arbitrary numerator the clipped log is bounded above
+by the regularized log, even at zero. Thus for
+$X=e^{f(+u)-f(m)} C_m^\eta(1/\beta)/P_{+u}^{(4)}$,
+on $\mathcal A$ we have $\log X\le C V\rho$.
+The converse $\log X\ge-C V\rho$ holds there when the numerator
+has gap $u/2$ or greater.
+
+For the pure expectation, [centered pressure §3](wilson_centered_pressure_dec15.md)
+gives on every field the majorant
+$$
+ |\log C_m^\eta(1/\beta)-f(m)|
+ \le C[(1+E)\ell^2+V\beta^{-4}+N^3\ell]
+$$
+with $E$ the total Wilson energy. Its exponential at any fixed
+multiple has log moment at most $C_p V\ell^2/\beta$, since
+$\log E_{\rm g}e^{\beta E/2}\le9V\log 2$ and the ratio
+$C_p\ell^2/\beta$ tends to zero. The positive anchor divided by
+$Z_{\rm g}e^{f(+u)}$ has the same two-sided log bound by using
+the first and inverse moments. Writing $E_{+u}^{(4)}$ in pure
+units uses powers $p,1-p$ of the two free-normalized products.
+Cauchy–Schwarz against the exceptional event gives
+$$
+ E_{+u}^{(4)}[\mathbf1_{\mathcal A^c}X^p]
+      \le e^{-Vq_0^2+C_p V\ell^2/\beta}\le e^{-Vq_0^2/2},
+                    \qquad p\ge0\ \text{fixed}.
+$$
+Consequently $\log E_{+u}^{(4)}X^p\le C'_p V\rho$. For $p=1$
+this bounds the partition from above using $P_m^\eta\le C_m^\eta$.
+
+On the regular grid let $M=V/L_a^4$, $d=e^{-c\beta/\ell^3}$
+and $G$ indicate zero cell budget. By (4)–(5) and the clipped
+second moment applied to the repeated failures,
+$\|1-G\|_{\square,\pm u}\le d$. Hence
+$1-d\le\|G\|_{\square,\pm u}\le1+d$.
+The positive mass probability of joint passage and $\mathcal A$
+is at least $(1-d)^M-e^{-Vq_0^2/2}\ge(1-d)^M/2$.
+Both orientations are positive on passage by §3. With $m=-u$
+and $\eta=(4)$ integrate the lower estimate on $X$ on this
+intersection, then use the upper bound on the entire passing
+integral at $-u$. This gives
+$$
+ (1+d)^M Z_4(-u)\ge \tfrac12(1-d)^M
+             Z_4(+u)e^{f(-u)-f(+u)-CV\rho}.
+$$
+Here $Md=o(V\rho)$. Comparing to $2L_a\lceil N/(2L_a)\rceil$
+for arbitrary $N$ at the same bare parameters costs $C/N$
+per site by [signed surface (1)](../joint65_20261211/signed_surface_dec12.md),
+[signed pressure (1)](wilson_signed_pressure_dec12.md) and the
+[free comparison §4](wilson_opposite_masses_dec13.md).
+This includes $i=1,4$ and $1/N=o(\rho)$.
+Thus for either mass and every real seam,
+$$
+ \left|\log\frac{Z_i(m)}{Z_4(+u)}-f(m)+f(+u)\right|\le CV\rho,
+ \qquad
+ \log E_{+u}^{(4)}
+ \left(\frac{Z_4(+u) C_m^\eta(1/\beta)}
+             {Z_i(m)P_{+u}^{(4)}}\right)^p\le C_p V\rho .
+$$
+The latter follows by inserting the partition estimate into the
+moment of $X$. In particular $p=2$ is available. Direct substitution
+of $s\le2K_1\sqrt{T_0}\ell/(u\sqrt\beta)$ now gives
 $$
  (16s)^4\rho\le C_{T_0,K_1}\left(
          \frac{\ell^{12}}{(\beta u)^3}+\frac{\ell^{21}}{(\beta u)^4}
@@ -177,34 +315,67 @@ into $C_2\ell$ face-disjoint classes. Arbitrary lists of face
 multiplicity $C_0\ell$ there may require more classes. We
 verify the stronger property for the products of plane cuts.
 
-On the original torus give the node occurrences one class per
-orientation and depth and a bounded additional label for the
-number of times a node is assigned. At a given depth, within
-each plane the rectangles form a disjoint family of faces,
-even when the last top lengths differ. Different parallel
-planes have disjoint faces. The extra label is bounded because
-an assigned node lies in the radius-$4R$ cube of its selected
-factor or is attached at the center of an explicit potential.
-For the extra radius-five singleton lists use the bounded
-relative position, face orientation and the same multiplicity
-rule. There are at most $C\ell$ depths and the constants are
-independent of $T_0,K_1,K$ once $s\le\sqrt\beta$ and $s/R$
-is sufficiently small.
+Write $b_1$ for the prescribed maximal number of selected
+radius-$4R$ cubes containing a site and $b_2$ for the prescribed
+maximal number of explicit potentials at a site. Both count
+repetitions. Use the order of the factors of the original word.
+A **list entry** before assignment is a node of a plane tree
+at its lower corner, or a singleton face in the radius-five
+list at a specified site. Give each entry the following label.
 
-On preliminary folds delete hits and keep these labels on both
-copies of a retained interior. The interiors have disjoint face
-sets. At the final grid discard the expanded factors and keep
-all remaining labels. On alternating repetition of a chosen
-cell, add its four binary position parities to the labels.
-Since the repeat counts are even, two different cells of the
-same parities cannot share a face of their closures. Within
-one cell the same bijective reflection acts on all labels.
-Each subdivision of rectangles preserves the disjointness of
-the pieces' face sets. There are only a fixed number of these
-repetition stages, including repetition at $L,L_a,16s$.
-The same argument holds for arbitrary sublists. Thus $C_2$
-can be fixed independently of $T_0,K_1,K$ for every list on
-which a probability estimate is made.
+* For a node take its type, oriented coordinate plane and depth.
+  At the same depth the face sets are disjoint within a tree,
+  and tops tile each plane. Parallel planes at distinct transverse
+  positions have no common face. This includes the last uneven tops.
+* For a singleton take its other type, plane orientation and
+  the displacement of its lower corner from the specified site.
+  A face and such a label determine its site uniquely modulo $N$.
+  Thus different sites with the same label have disjoint faces.
+
+In each case append the ordinal of the assignment of **this
+entry** in the word. To count assignments, take its attached
+site. For a node included through a top meeting a radius-$3R$
+cube the attached site is at most $3R+2s\le4R$ from the
+selection center. For all other selected entries it is at most
+$3R$ away. Each such selection includes the entry only once
+even if it is found by both rules. Hence at most $b_1$ selections
+use it. Only the $b_2$ explicit potentials at its attached site
+can assign it again. Ordinary matrix factors, including all
+internal appearances of $q$ in any polynomial stencil, contribute
+**no** majorant slots. The ordinal is at most $b_1+b_2$.
+Thus each class has disjoint faces and the total number of labels
+is at most
+$$
+ C (b_1+b_2)(11^4+2+\lceil\log_2(2s)\rceil)\le C'\ell .
+$$
+
+The map on later occurrences is inductive.
+
+1. Remove every full expansion at a hit, including its entire
+   attached list. On a preliminary fold the surviving entries
+   of the chosen half have supports strictly inside it. Use the
+   same label on the retained and reflected copy. Within either
+   half the map on faces is injective. Across halves no assigned
+   face lies on a mirror, even when the second plane passes through
+   sites. This proves preservation at **each** fold, so the
+   number of preliminary folds does not enter the class count.
+2. At the final cut remove hit lists, restrict to a given cell,
+   and on alternating repetition append the four coordinates of
+   the copy index modulo two. Two distinct copies with these
+   four bits equal have disjoint closed supports in at least
+   one coordinate since the number of repeats is even. This also
+   holds across the periodic wall. In one copy apply the same
+   invertible reflection to all faces.
+3. Give every piece of a subdivided rectangle its parent's label.
+   The faces of a rectangle are partitioned by the integer cuts,
+   and a piece on a transverse wall is assigned to exactly one
+   cell. Pieces can share links without sharing faces. Every
+   subsequent restriction to a sublist preserves the property.
+   At the intermediate and small repetition apply step 2 afresh.
+
+The total multiplier on the number of classes is at most $16^3$.
+This proves the required bound with $C_2$ independent of
+$T_0,K_1,K$ once $s\le\sqrt\beta$ and $2s\le R$.
 
 In (3) of plane cells use indicators of $X_J>T_0\ell^2/4$.
 For $j'$ of these tests use the largest disjoint class,
@@ -219,12 +390,38 @@ root, comparison and cell root the bound is
 $$
                    \exp(C(16s)^4\rho-c'T_0\ell j_0/(2C_2)).
 $$
-Use (6) and take $T_0$ sufficiently large for the fixed power
-$D_1$ of plane cells (4). The pure fourth moment and the signed
-triangle then give (5)–(6) there by the same subset expansion
-and (4)–(5) here. This proves its large-cell estimate for
-the specified lists, hence (2) of plane cuts on every integer
-period. In its selected tests replace $2\ell^6$ by $2T_0\ell^2$,
+Here the first exponent is obtained by applying the $p=2$
+bound just proved to the **whole** repeated indicator product
+against the positive mass law. There is one comparison per
+occupied small cell after taking the $M'$th root, and none for
+an empty cell. Use (6), $j_0\ge1$ and choose $T_0$ so that
+$c'T_0/(2C_2)>D_1+1$. Multiplication over the small cells gives
+$\beta^{-D_1 j'}$ for each sublist of $j'$ indicators.
+This derives the smaller cell cost directly, without using
+the earlier pressure error in plane cells §3.
+
+In a repeated intermediate cell the majorant $U_{B'}$ of
+plane cells §4 has at most $C L_a^4\ell$ slots per copy.
+The signed triangle after subset expansion uses the preceding
+bound for **each** sublist. The pure fourth moment instead uses
+the pure probability estimate for each sublist and
+$(1+\beta^a H)^4\le1+15\beta^{4a}H$ for an indicator $H$.
+Thus the divided log costs in the two estimates are at most
+$$
+ C L_a^4\ell(\beta^{a-D_0}+\beta^{4a-D_1})\le\beta^{-D_2}.
+$$
+No opposite-mass pressure is used in the fourth moment.
+On repeated nonzero budget the remaining exponent per cell
+is bounded by $C L_a^4\beta^{-221/220}+\beta^{-D_2}/4-
+c\beta/\ell^3$, strictly below $-c\beta/(2\ell^3)$ by (5).
+The scalar triangle now gives
+$\|G_{B'}U_{B'}\|_\square\le e^{2\beta^{-D_2}}$.
+The rank sum in plane phase (3) with (4)–(5) costs at most
+$3\beta^{-D_2}$ in log per intermediate cell. This proves (6)
+of plane cells with the new thresholds. The repeated large-cell
+root therefore costs at most $3(L/L_a)^4\beta^{-D_2}$ in log,
+besides the same row factors. This gives (2) of plane cuts on
+every integer period. In its selected tests replace $2\ell^6$ by $2T_0\ell^2$,
 the chord bound by $C\sqrt{T_0}\ell/\sqrt\beta$, and use
 $s/R\le C_{T_0,K_1}/\sqrt\beta$. The polynomial degrees and
 supremum, the volume bound (3) there and the two folding costs
