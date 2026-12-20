@@ -143,7 +143,40 @@ def ranks():
         check("volume", all(n*2**j <= V for j, n in bins.items()))
 
 
+def domain():
+    positive = 0
+    for n in range(1, 6):
+        for weights in product((F(0), F(1, 3), F(1)), repeat=n):
+            gauge = prod(weights)
+            for k in range(3):
+                # One square-root pair per number in the ordered list.
+                singular = [F(0)]*k+[F(1, 5), F(2, 3)]
+                for r in range(len(singular)+1):
+                    x = gauge*prod(singular[r:])
+                    check("domain", 0 <= x <= gauge)
+                    if not gauge:
+                        check("no boundary", x == 0)
+                    elif k and r >= k:
+                        check("interior zero", prod(singular) == 0 and x > 0)
+                        positive += 1
+    check("nonempty", positive > 0)
+    for m in range(2, 52):
+        # Non-coordinate real orthogonal eigenframe via rank-one reflection.
+        u = list(range(1, m+1))
+        norm = sum(x*x for x in u)
+        for j in range(m):
+            coeff = [(norm*int(j == i)-2*u[j]*u[i])**2 for i in range(m)]
+            cells = [sum(coeff[start::3]) for start in range(3)]
+            check("trace log coefficient", sum(cells) == norm**2)
+        for l in range(1, 11):
+            n = 2*m*l
+            per = 6*n**3*l-3*n**3
+            crossing = 6*m*n**3
+            check("shift extraction", 2*m*per+crossing == 6*n**4)
+
+
 if __name__ == "__main__":
+    domain()
     exponents()
     split()
     mass()

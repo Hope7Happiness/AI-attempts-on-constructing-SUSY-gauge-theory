@@ -24,7 +24,27 @@ this measure.
 
 For each positive face let $s_f$ denote the margin
 $\operatorname{Tr}(U_f)/2-\cos(4\arcsin(1/480))$ on the
-support interior. For every
+interior of the **gauge** support. Explicitly let
+$\mathcal U$ consist of the histories with $w(U_f)>0$ for
+every face, with $w$ the convolution of [gauge weight §1](gauge_weight.md).
+Two open balls of radius $\theta_*=2\arcsin(1/480)$ in
+the unit three-sphere overlap in a set of positive Haar
+measure exactly when their center distance is below
+$2\theta_*$. Thus $\mathcal U=\{s_f>0\text{ for all }f\}$.
+All readings, including tilted densities, are extended by
+zero off $\mathcal U$ before integration. Indeed on
+$\mathcal U$ the circle gives all singular values of $D_m$
+in $[0,1]$, so for any measurable set $A$,
+$$
+   0\le\int_{A\cap\mathcal U}p_m^{[r]}\,d\mu_\beta
+                  \le \mu_\beta(A\cap\mathcal U)=\mu_\beta(A).
+$$
+Deleting slots changes only the fermion factor. A history
+in $\mathcal U$ with $p_m=0$ has every $s_f>0$ and can
+contribute with $p_m^{[r]}>0$. No absolute continuity with
+respect to $\mathbb P_m$ is used for $r>0$.
+
+For every
 $$
                      1<p<\frac4{6-\sqrt5}
 $$
@@ -109,10 +129,78 @@ blob **ee734eca47bbc40c51723d3ca4cfd209b6e4eb4a**.
   The two comparisons therefore use the same extraction
   with all missing faces included.
 
-The remaining slab bounds concern the support, spin signs
-and Wilson gap only. Thus the recursion (2) of cut rank
-holds with the same form and uniform constants. Its descending
-induction and the mass expansion of cut vacuum §1 give (4).
+Here is the exceptional probability with the normalization
+kept throughout. For a spatial slice of side $n$ let
+$Y=\log^+(1/\lambda)$, where $\lambda$ is the least spatial
+adjoint Laplacian eigenvalue. Under product Haar, observation
+§4 gives $\Pr(Y>u)\le(Cn^3e^{-u})^{c n^3}$ at $u\ge10\log n$.
+Its proof uses disjoint pairs of spatial plaquettes, the
+sphere net and the spatial quadratic form, all independent
+of $\beta$. Integrating at $c' n^3$ with $0<c'<c/4$ and
+using independence of slices gives
+$$
+ \mathbb E_{\rm Haar}\exp\left(c'n^3
+      \sum_{\substack{j\\\mathrm{time\ slices}}}Y_j\right)
+                           \le e^{C n^4 T_n}.
+$$
+Write $V_n=n^4$ and $\widehat Z_0=e^{-6\beta V_n}Z_0(n,\beta)$.
+The tree-ball bound in cut vacuum (1) gives
+$\widehat Z_0^{-1}\le\exp(C V_n T_n)$ on $\beta\le n$.
+The shifted density, including any deleted product, is at
+most one. The exceptional integral divided by $\widehat Z_0$
+is consequently at most
+$\exp[(C+C'-c'C_2)V_n T_n]$ for a threshold $C_2 n T_n$
+on the sum of $Y_j$. This gives the asserted price on
+choosing $C_2$ once.
+
+For an allowed slab length $l=n/(2s)$, take
+$C_5 T_n\le j\le\lceil C_4 n T_n\rceil$ as in
+[slabs (3)](overlap_cut_slabs_dec19.md), and a deletion
+increment $1\le h\le12V_n-r$. Outside that exception, on
+$n_D(e^{-cj})\le r+h$, slabs (3) bounds $p_0^{[r]}$
+by the product of the square roots of the reflected
+Pfaffians times
+$\exp(C[V_n j/l+r+h+n^3T_n+r l T_n])$.
+This is a fixed-link statement about the support, the two
+spin frames and the observation threshold. In particular
+it has no Boltzmann coefficient. The slab counts $h_X$
+there sum to at most $r+h$. For a specified list of these
+counts, the lower integral in circle §3 with the shifted
+matching factors above gives, separately for each slab,
+$$
+ \int_{\mathcal D(h_X)}
+   e^{-\beta\,\#\{\mathrm{internal\ faces\ in}\ X\}}
+                w_X\sqrt{p_{XX}}\,dX
+   \le \widehat Z_0^{1/(2s)}
+                  \exp[C(n^3j+h_X)T_n].
+$$
+Indeed the graph expectation and its exterior projections
+in circle (1)–(3) apply to **any** one-bin probability.
+Using the shifted weights in that probability leaves it
+unchanged. Only the matching links outside the slab factors
+use the new lower bound. Multiply over the $2s$ independent
+variables after dropping the shifted crossing factors in
+the upper bound. This uses one $\widehat Z_0$. Sum over at
+most $(12V_n+1)^{2s}$ lists. On the remaining high-count
+event the next $h$ slots each give a factor at most
+$e^{-cj/2}$. Thus, for
+$A_r=\log(\int p_0^{[r]}d\mu_\beta/Z_0(n,\beta))$ on this torus,
+$$
+ e^{A_r}\le e^{-V_n T_n}+
+   \exp\{C T_n[V_n j/l+rl+h+n^3]\}
+                          +e^{A_{r+h}-cjh/2}.
+$$
+This is the unchanged numerical recursion of cut rank (2)
+with the initial condition above. Its descending induction
+is independent of $\beta$ and gives
+$A_r\le C[n^{4-a}T_n^2+V_n^a r^{1-a}T_n^{1+a}]$.
+The expansion in cut vacuum §1 now bounds the finite mass
+ratio by the sum of
+$\binom{12V_n}{r}\exp(A_r-tr/2)$ over all $r$.
+Use the stated lower threshold on $t$ and maximize
+$C T_n^{1+a}y^{1-a}-ty/4$ at
+$y=[4C(1-a)T_n^{1+a}/t]^{1/a}$, with $y$ the continuous
+relaxation of $r/V_n$. This gives (4).
 
 To get (3) take the least allowed auxiliary side
 $n\ge C_0(2+\beta+t)^{2+a}$, so $n<3C_0(2+\beta+t)^{2+a}$
@@ -157,7 +245,43 @@ $C L^3(1+t)^2$ under any admitted change of the extension,
 by (1) there. This includes a comparison with the actual
 thermal torus, with the seam first moved to a cell boundary.
 The sum of the actual compressed logs over a partition is
-exactly $\log p_{m'}$, by trace additivity.
+exactly $\log p_{m'}$. In detail with
+$X=D_{m'}^\dagger D_{m'}$, and $P_\Lambda$ the orthogonal
+site projections including all spin and color slots,
+$$
+ \begin{aligned}
+ \log p_{m'}&=\tfrac14\operatorname{Tr}\log X
+  =\tfrac14\sum_{\substack{\Lambda\\\mathrm{cells}}}
+        \operatorname{Tr}(P_\Lambda\log X P_\Lambda)
+  =\sum_{\substack{\Lambda\\\mathrm{cells}}}\Phi_{m',\Lambda}.
+ \end{aligned}
+$$
+The log is taken **before** compression. To verify the error
+compare the torus and the infinite reflected extension in
+a direct sum. Swap their two copies of $\Lambda$. This
+commutes with chirality. Only $C L^3$ boundary rows and
+columns of the Wilson stencil can change. The common Wilson
+square bounds $[1/2,49]$ and polynomial telescoping as in
+box pressure §2 give singular values at most
+$C e^{-c(j-1)/L^3}$ in decreasing order for the change of
+the direct-sum $X$. For the difference of the resolvents
+at $-u$, $u\ge0$, each singular value is at most
+$$
+     \min\{2/v,\ C e^{-c(j-1)/L^3}/v^2\},
+                   \qquad v=(m')^2+u ,
+$$
+by the resolvent identity. For $v\le1$ split after
+$\lceil C' L^3(1+|\log v|)\rceil$ slots, giving trace
+norm $C L^3(1+|\log v|)/v$. Above one use $C L^3/v^2$.
+Integrating these bounds in the log difference gives
+$C L^3(1+t)^2$. Compression to the first copy proves the
+asserted error for each cell. In the reflected extension
+all new joins are identity links and all other bonds are
+images of **that cell's internal variables alone**.
+Thus the replacement uses no crossing variables. After
+bounding the original crossings the internal factors are
+independent under product Haar. No additivity of determinants
+of compressed matrices is used.
 
 Write $Q_L$ for the internal integral with weight
 $w_\Lambda e^{F_{m'}}$ in massive pressure §2, where
@@ -276,9 +400,25 @@ $$
        \sum_{\substack{f\\\mathrm{faces}}}(\beta E_f+s_f^{-1})
                                                \le C(V+z)             \tag{11}
 $$
-at additional cost $e^{-z} Z_m/2$ by the full-torus estimate
-following local gauge (4), using $p_m^{[r]}\le1$ and
-$Z_m\ge Z_0$.
+at additional cost $e^{-z} Z_m/2$. Explicitly (3) of
+local gauge on all faces, then $p_m^{[r]}\le1$ and the
+backwards Haar integration, give
+$$
+ \begin{aligned}
+ \int_{\mathcal U} p_m^{[r]}\exp\left[
+      c\sum_{\substack{f\\\mathrm{faces}}}
+                    (\beta E_f+s_f^{-1})\right]d\mu_\beta
+ &\le e^{6\beta V+C V}(1+\beta)^{-9(V-N^3)/2}\\
+ &\le e^{C' V} Z_0\le e^{C' V} Z_m .
+ \end{aligned}
+$$
+The first line keeps $3(N-1)N^3$ temporal faces after
+dropping the seam, and integrates their shifted upper
+bounds. The incomplete Haar power in the second line costs
+$C(N^3+1)\log(1+\beta)\le C' V$ by cut vacuum (1).
+Exponential Markov gives (11). This estimate on the
+original gauge integral applies directly to the deleted
+product even if the vacuum factor vanishes.
 
 For $z>V$ the $p$-th power of the right side of (11)
 suffices for (2). Otherwise a face with
