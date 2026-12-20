@@ -73,6 +73,46 @@ It therefore holds for **any** fixed polynomial multiplication
 on the links and static slots, even one changing the parities,
 also with fixed right words in $\sqrt h D_i$.
 
+There is also an independent output-tail estimate for
+every fundamental trial used in §4. For clarity, let $R'$
+be its **entire** output before the final spin decomposition,
+including the unchanged exterior. It has bounded cap and
+differs in parity exactly at $x,y$. For a simple path of
+fixed length $d$ joining these sites, use
+[static distance (3)](wilson_static_distance_dec20.md)
+on $R'$ itself. Appending two more fundamentals restores
+the input parities. If $R'$ is nonzero,
+$$
+   e^{-Cdh}\tau_{R'}
+       \le \tau_{R'\otimes{\bf2}_x\otimes{\bf2}_y}
+       \le C_3^{1/N}e^{B_0h}\tau_l .
+$$
+Indeed after fusion at the two endpoints every summand is
+a competitor in (1), and the number counted with multiplicity
+is bounded by the cap. A zero output satisfies the resulting
+upper bound trivially. This argument takes no lower comparison
+from the potential theorem. Static distance (3) at the input
+main uses the previously proved path estimate with bounded
+spectators and the two-adjoint $o(1)$ comparison.
+Consequently for the spatial entries of any fixed trial
+$B_1$ into $R'$ and fixed $a\ge0$,
+$$
+ \begin{aligned}
+ \sum_{\substack{i,j\ {\rm states}\\r>\exp((B_0+Cd+1)h)}}
+    w_j r^a |(B_1)_{ij}|^2
+   &\le e^{(a-N)(B_0+Cd+1)h}
+        (\tau_{R'}/\tau_l)^N\|B_1\|^2\\
+   &\le C_{B_1,a,d} e^{-Nh}.
+ \end{aligned}
+$$
+Use $w_jr^N=\lambda_i^N/Z_l^{\rm stat}$ and the row
+square bound. This applies also to each projected channel.
+The threshold here belongs to the two-end comparison.
+It is **not** the same-parity threshold $t_N$ above.
+In particular even after division by $h$ an upper tail
+can be discarded with this larger threshold. In the
+calculation below the full two-end form keeps all ratios.
+
 For the two columns in [reality (1)–(4)](wilson_static_reality_dec20.md)
 retain the center restriction. On $r\le t_N$ the cost in
 the recurrences of replacing $r$ by $\min(r,1)$ is $O(h)$
@@ -250,7 +290,9 @@ for large $N$. Since $u\to1$ and $1/N=o(h)$, taking
 the logarithm gives the asserted lower comparison for
 the trial, with no requirement on the rate at which
 $u\to1$. The infimum of the gradient cost gives (5).
-No analogue of (1) between different parities was used.
+No comparison between different parities is assumed.
+The direct bound of §2 at the larger threshold would
+also suffice to remove the upper tail from this form.
 
 Here are the three comparisons used in
 [the parity traces](wilson_static_parities_dec20.md).
