@@ -15386,3 +15386,60 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #305 · Overlap normalization at the two physical cuts
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap C14 and C18 at B08.5, D01 and D02. Input main
+87320ba54574b4c4839029e4572e9a985be551aa. Keep the original gauge
+measure, positive adjoint Majorana exponent, periodic space and
+antiperiodic time on $N=32b$, $b=3^i\ge3$, $1\le\beta\le N$.
+
+[Singular bands](n1/research/overlap_adjoint_20261205/overlap_terminal_bands_dec20.md)
+at f4c187c5f0b53e98f926975ac0f354e361addddb and
+[two ends](n1/research/overlap_adjoint_20261205/overlap_terminal_ends_dec20.md)
+at 2a3551dab8fedf7b498fdadf14bc790f44def3c8 give squared costs
+$C N^3\beta^{-3/8}$ for the response and $C N^3/\beta$ for the
+projection symbols on halves retaining at least half the joined mass.
+[Complementary minors](n1/research/overlap_adjoint_20261205/overlap_terminal_minors_dec20.md)
+at 8807982c005cd4413fd25a67b4359af70b539e70 and
+[the moving denominator](n1/research/overlap_adjoint_20261205/overlap_terminal_relative_dec20.md)
+at fb7bfa29768e9f4945a74abc3f9f39e34085e837 permit exact mixed zeros.
+For the original [terminal top density](n1/research/overlap_adjoint_20261205/overlap_terminal_vacuum_dec20.md)
+at 348eb380416b5e5cfc88eaa69bb606190c6a1483 with fixed rank
+$r=12\cdot32^4$ and original massless partition $Z_0$,
+$$
+ -\tfrac r2\log 2\le\log\frac{\int T_b\,d\mu_\beta}{Z_0}
+                    \le C_r N^3\beta^{-3/8}(1+\log\beta).
+$$
+The upper bound holds for the integrated supremum of absolute
+ordered unit-row readings with all contacts, saturations and bounded
+gauge spectators. On the logarithmic coupling family equation (3)
+also controls the empirical singular logarithm raised to $4/3$
+with the additional factor $(1+\log(1+|\log\sigma|))^q$ for
+$0\le q<1/2$ and singular value $\sigma$.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed the five calculations
+at 88f02fc48d3a43f0c89d7abe1c6b30902d98d9d0 and the
+[full scope](n1/research/overlap_adjoint_20261205/overlap_terminal_vacuum_scope_review_dec20.md).
+A fixed lower probability for a fixed positive least singular
+threshold of the terminal Schur matrix remains open. No grade change.
+Python 3.14.3 passed 6,138, 5,465, 678, 2,687 and 8,488 finite tests.
+The analytic bounds use the proofs.
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_bands_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_ends_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_minors_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_relative_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_vacuum_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
