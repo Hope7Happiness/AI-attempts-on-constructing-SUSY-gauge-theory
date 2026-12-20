@@ -144,8 +144,22 @@ Summing codimensions over $N/l$ slabs proves the assertion.
 
 To delete $r$ singular slots of $M$ add $Y_1Y_2^\dagger$
 in its singular frames to set those values to two, with
-$r$ columns, $\|Y_1\|\le2,\ \|Y_2\|\le1$. Its modified
-absolute determinant equals $2^{12V}(p^{[r]})^2$.
+$r$ columns, $\|Y_1\|\le2,\ \|Y_2\|\le1$. The deleted product uses $D$, whereas the update acts on
+$M=2\Gamma D$. Thus **every retained slot** also carries a
+factor of two by unitarity of $\Gamma$. With increasing slots,
+$$
+ \begin{aligned}
+ |\det(M+Y_1Y_2^\dagger)|
+ &=2^r\prod_{\substack{r<i\le12V\\\mathrm{retained\ slots}}}
+                                                    \sigma_i(M)\\
+ &=2^r\,2^{12V-r}
+       \prod_{\substack{r<i\le12V\\\mathrm{retained\ slots}}}
+                                                    \sigma_i(D)
+   =2^{12V}(p^{[r]})^2 .
+ \end{aligned}
+$$
+For example at $r=0$ this must still include $2^{12V}$.
+No factor is absorbed into an error term in this equality.
 After division by $\det\mathcal B$ and finite cycling as
 in [graph (3)](overlap_cut_graphs_dec19.md), the determinant
 is that of identity plus

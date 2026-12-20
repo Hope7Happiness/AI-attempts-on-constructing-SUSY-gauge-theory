@@ -3,6 +3,7 @@ No test replaces the uniform operator estimates or the gauge integral.
 """
 from collections import Counter
 from fractions import Fraction as F
+from math import prod
 from sympy import I, QQ_I, Matrix, diag, eye, zeros, Rational as R
 
 hits = Counter()
@@ -101,5 +102,12 @@ def intervals():
 if __name__ == '__main__':
     matrices()
     intervals()
+    for v in (1, 2, 3, 7, 12):
+        for t in (0, 1, 2, 4):
+            slots = [F(max(0, i-t+1), 12*v) for i in range(12*v)]
+            for r in range(12*v+1):
+                modified = [2 if i < r else 2*x for i, x in enumerate(slots)]
+                test('retained half-overlap slots', prod(modified) ==
+                     2**(12*v)*prod(slots[r:]))
     print(*sorted(hits.items()), sep='\n')
     print(sum(hits.values()), 'exact checks')
