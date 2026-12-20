@@ -31,8 +31,9 @@ Two open balls of radius $\theta_*=2\arcsin(1/480)$ in
 the unit three-sphere overlap in a set of positive Haar
 measure exactly when their center distance is below
 $2\theta_*$. Thus $\mathcal U=\{s_f>0\text{ for all }f\}$.
-All readings, including tilted densities, are extended by
-zero off $\mathcal U$ before integration. Indeed on
+Extend all readings, including the tilted densities and
+each inverse power $s_f^{-p}$ in the events below, by zero
+off $\mathcal U$ before integration. Indeed on
 $\mathcal U$ the circle gives all singular values of $D_m$
 in $[0,1]$, so for any measurable set $A$,
 $$
@@ -56,7 +57,7 @@ $$
 More precisely, for $z\ge0$,
 $$
  \boxed{\displaystyle
- \int_{\{\sum_{f\ {\rm faces}}s_f^{-p}>C_p(V+z^p)\}}
+ \int_{\{U\in\mathcal U:\,\sum_{f\ {\rm faces}}s_f^{-p}>C_p(V+z^p)\}}
                      p_m^{[r]}\,d\mu_\beta\le e^{-z}Z_m .}           \tag{2}
 $$
 Constants can also depend on $B,r$. This includes $m=0$.
@@ -256,15 +257,52 @@ $$
   =\sum_{\substack{\Lambda\\\mathrm{cells}}}\Phi_{m',\Lambda}.
  \end{aligned}
 $$
-The log is taken **before** compression. To verify the error
-compare the torus and the infinite reflected extension in
-a direct sum. Swap their two copies of $\Lambda$. This
-commutes with chirality. Only $C L^3$ boundary rows and
-columns of the Wilson stencil can change. The common Wilson
-square bounds $[1/2,49]$ and polynomial telescoping as in
-box pressure §2 give singular values at most
-$C e^{-c(j-1)/L^3}$ in decreasing order for the change of
-the direct-sum $X$. For the difference of the resolvents
+The log is taken **before** compression. For every original
+history in $\mathcal U$ and **every** partition of §4,
+all internal plaquettes of every cell belong to the open
+gauge support. Reflect across the end link planes, assigning
+identity links at the new joins. A plaquette crossing one
+plane has two identical tangential bonds in opposite
+traversal. One crossing two planes has four identity bonds.
+All others give an internal holonomy up to conjugation
+and possible inversion. This holds for the cells of any
+depth, including those abutting the seam. The flat spin
+signs cancel around plaquettes, and a finite tilt on the
+open collar leaves its support unchanged. Hence all the
+original and reflected operators simultaneously satisfy
+$1/2\le H^2\le49$ for the Hermitian Wilson stencil $H$ by
+[the local bound (2)–(3)](plaquette_low_mode_count.md).
+On an infinite extension apply that quadratic form estimate
+first on finitely supported columns and then by density.
+
+In the direct sum of the torus and the extension swap the
+two copies of $\Lambda$, commuting with chirality. Write
+$H'$ for the conjugated stencil. Only the boundary slices
+and their nearest neighbors occur in the range of $H-H'$,
+so $\operatorname{rank}(H-H')\le R=C_0 L^3$. For $n\ge0$,
+$$
+ P_n(H)=\frac H7
+  \sum_{\substack{k=0,\ldots,n\\\mathrm{binomial\ series}}}
+       \binom{2k}{k}4^{-k}(1-H^2/49)^k,\qquad
+ \|\mathrm{sign}(H)-P_n(H)\|\le98(97/98)^{n+1}.
+$$
+Indeed the coefficients are at most one and
+$0\le1-H^2/49\le97/98$. The same holds for $H'$.
+By telescoping powers, the range of $P_n(H)-P_n(H')$
+lies in the span of $H^k\operatorname{ran}(H-H')$ for
+$0\le k\le2n$. Thus the massive overlap difference has
+an approximation of rank $(2n+1)R$ or smaller with error
+$98(97/98)^{n+1}$, because its prefactor is $(1-m')/2$
+times a unitary. For the two positive squares subtract
+products in two terms using the **exact** contractions on
+the outside. This gives rank at most $2(2n+1)R$ with error
+$196(97/98)^{n+1}$, and proves compactness. For $j-1\ge2R$
+take $n=\lfloor(j-1-2R)/(4R)\rfloor$. The rank is below
+$j$, so the $j$-th singular value of the square difference
+in decreasing order is at most $C e^{-c(j-1)/L^3}$.
+For $j-1<2R$ use the norm bound two. The constants are
+independent of the cell, extension, mass, coupling, depth
+and torus size. For the difference of the resolvents
 at $-u$, $u\ge0$, each singular value is at most
 $$
      \min\{2/v,\ C e^{-c(j-1)/L^3}/v^2\},
@@ -444,7 +482,8 @@ unitary site sign. The six nonnegative orientation sums
 are each bounded by the whole sum, proving (1).
 
 [Exact checks](check_overlap_collar_moment_dec20.py) cover
-the scales, independent boxes, crossing-factor counts,
+the binomial tail, reflected faces, rank choices, scales,
+independent boxes, crossing-factor counts,
 sorted ranks, kernel slots and pressure powers. This result
 improves the first margin moment of collective contact (4).
 It does not give the eighth moment of collective terminal (4)

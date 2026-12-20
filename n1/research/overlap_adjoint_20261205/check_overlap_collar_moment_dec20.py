@@ -175,7 +175,44 @@ def domain():
             check("shift extraction", 2*m*per+crossing == 6*n**4)
 
 
+def locality():
+    q = F(97, 98)
+    for k in range(160):
+        check("binomial coefficient", 0 < F(comb(2*k, k), 4**k) <= 1)
+        check("tail", q**(k+1)/(1-q) == 98*q**(k+1))
+    for h in (F(5, 7), F(1), F(11, 4), F(7)):
+        v = 1-h*h/49
+        partial = F(0)
+        for n in range(100):
+            partial += h/7*F(comb(2*n, n), 4**n)*v**n
+            check("sign remainder", 0 <= 1-partial <= 98*q**(n+1))
+    for R in (1, 2, 7, 29, 103):
+        for j in range(2*R+1, 101*R+1):
+            n = (j-1-2*R)//(4*R)
+            check("slot cut", 2*(2*n+1)*R < j <= 2*(2*n+3)*R)
+    for L in (4, 9, 27):
+        # A face in any coordinate plane, with all positions relative to the joins.
+        def fold(x):
+            y = x % (2*L)
+            return min(y, 2*L-1-y)
+        for i, j in product(range(2*L), repeat=2):
+            vertices = ((i, j), (i+1, j), (i+1, j+1), (i, j+1), (i, j))
+            proj = [(fold(x), fold(y)) for x, y in vertices]
+            bonds = [(a, b) for a, b in zip(proj, proj[1:]) if a != b]
+            check("fold", len(bonds) in (0, 2, 4))
+            if len(bonds) == 2:
+                check("inverse", bonds[0] == bonds[1][::-1])
+            if len(bonds) == 4:
+                check("internal", len(set(proj)) == 4 and all(
+                    abs(a[0]-b[0])+abs(a[1]-b[1]) == 1 for a, b in bonds))
+            for axis in (0, 1):
+                crossings = sum(abs(a[axis] % (2*L)-b[axis] % (2*L)) > 1
+                                for a, b in zip(vertices, vertices[1:]))
+                check("flat spin", crossings % 2 == 0)
+
+
 if __name__ == "__main__":
+    locality()
     domain()
     exponents()
     split()
