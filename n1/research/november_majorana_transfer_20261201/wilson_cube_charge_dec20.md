@@ -11,7 +11,10 @@ $S,F,S(U),S_0,\Psi$ and $R$ of
 [occupation (1)–(4)](wilson_cube_occupation_dec20.md) at
 **139749b7feffccb2b77d2f6c84d82f4980908e18**. The local cap on
 doubled spectator spin is fixed. The positions and number of
-occupied sites may depend arbitrarily on $N$.
+sites carrying **static spectator spins** may depend arbitrarily
+on $N$. Independently, the number $b$ of inserted fermion
+coordinates below is fixed. Only those coordinates enter the
+selection of the tree cubes.
 
 ## 1. Fixed ordered products on a slice
 
