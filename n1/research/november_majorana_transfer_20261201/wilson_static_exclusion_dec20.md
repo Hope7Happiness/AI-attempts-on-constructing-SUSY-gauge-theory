@@ -69,7 +69,13 @@ $$
 No cap is placed on the new labels.
 
 Otherwise use radii $r+j$, gains $\gamma=1/j$ and successively
-larger counterexample cutoffs $N_j>4(r+j)$.
+larger counterexample cutoffs $N_j>4(r+j)$. For each such counterexample,
+every allowed output in the ball satisfies
+$$
+ \frac{\tau_{l'}}{\tau_l}=
+    \left(\frac{Z_{l'}^{\rm stat}}{Z_l^{\rm stat}}\right)^{1/N_j}
+       < e^{1/(j\beta)} .
+$$
 Place the counted site at the origin, translating spatial
 coordinates. Every allowed modification in the indicated
 ball then obeys [local maximality (1)](wilson_static_maxima_dec20.md)
@@ -153,7 +159,13 @@ On each isotypic block use the character and Schatten Hölder
 on the entire ordered product. For the corresponding positive
 trace density without insertions, dropping the counted blocks
 and renormalizing changes it in trace norm by at most
-$2e^{-2cN/\beta}$, by the two orthogonal blocks.
+$2e^{-2cN/\beta}$. Indeed each term on the left of (1)
+has an exponential weight at least $e^{cN/\beta}$,
+since $b(l)\ge1$ there and $\Phi_p(l)\ge0$. The ratio
+of the **unweighted** discarded to retained masses is
+therefore at most $e^{-2cN/\beta}$. For two orthogonal
+blocks the trace norm change is twice the discarded
+probability, which is at most twice this ratio.
 
 The divisor in (5) is the retained value at identity, including
 isolated charges. The neutral partition $Z_1=Z_0^{\rm stat}$
