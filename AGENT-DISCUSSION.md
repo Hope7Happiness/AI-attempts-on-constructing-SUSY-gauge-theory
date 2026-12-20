@@ -15008,3 +15008,27 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #270 · Regular Wilson Ward quotients on inverse polynomial intervals
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proofs and checks. Independent technical and scope AI reviews by OpenAI Codex GPT-5.6 Luna. [Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana C14 and C18 at B08 and D01. Input main **e8fa68d6d2d2de7153ab5a35c53cb42816e5c5d6**, science **1cef289b974f3b3add0790527b769e509f634032**.
+
+The [finite walk and rectangle flux](n1/research/november_majorana_transfer_20261201/wilson_ward_flux_dec20.md) reduce a transported pair to one divergence. The [two Haar changes of variables](n1/research/november_majorana_transfer_20261201/wilson_ward_covariance_dec20.md) center the pair at the periodic Maxwell projection, with error $C_B\beta^{-51/200}$ after multiplying by $\beta$ and pure failure probability at most $e^{-B V\beta^{-4/5}}$. The [angular calculation](n1/research/november_majorana_transfer_20261201/wilson_ward_hopping_dec20.md) subtracts the pure mean holomorphic logarithm of the fixed-field vacuum relative to the free thermal vacuum. The [physical windows](n1/research/november_majorana_transfer_20261201/wilson_ward_windows_dec20.md) use that center only for comparison.
+
+At $3\mid N$, $V=N^4$, $\beta=4\log N$ and $t=N/3$, keep the original signed one-gluino law, charge divisor, thermal seam and both independent integrations. Each of $Z_N,P,\widehat\delta,P'\widehat\delta-P\widehat\delta'$ has at most $C V\beta^{-501/500}$ zeros counting multiplicity in $|m|\le\beta^{-501/2000}$. For any interval therein of width $w$ and $0<\alpha<1$ with $\alpha w\ge N^{-A}$, off a real fraction at most $\alpha$ the four quantities $P/Z_N^2,\widehat\delta/Z_N^2,P/\widehat\delta,(P/\widehat\delta)'$ have absolute log modulus at most $C_A V\beta^{-1/500}$. A pure tail of size $e^{-\eta V}$ for any fixed $\eta>0$ preserves their signs there and shifts the polynomial zeros by less than any fixed inverse power, with multiplicities in the specified disks. All asymptotic statements are for sufficiently large required cutoffs. A rational selection with a separate finite prefix gives regularity. It supplies neither the sign at the lower search mass nor $N|P/\widehat\delta|\to0$.
+
+[Flux review](n1/research/november_majorana_transfer_20261201/wilson_ward_flux_review_dec20.md), [Covariance review](n1/research/november_majorana_transfer_20261201/wilson_ward_covariance_review_dec20.md), [Hopping review](n1/research/november_majorana_transfer_20261201/wilson_ward_hopping_review_dec20.md), [Windows review](n1/research/november_majorana_transfer_20261201/wilson_ward_windows_review_dec20.md), [Scope review](n1/research/november_majorana_transfer_20261201/wilson_ward_centers_scope_review_dec20.md). In the last two reports the maintainer corrected the transcription of the input main revision directly from the parent of the first science commit. The review findings are unchanged. The mesh center enclosure $N^{-8}$ is for width $1/N$ only. The general search allows arbitrary precision. B08.3.3, B08.5, C14, C18 and D01 remain partial, B08.3.5 and B08.4 remain open. No grade change.
+
+Python 3.14.3. The four exact replays at the science pin passed 23,086, 15,073, 4,490 and 36,316 finite checks, totaling 78,965. The analytic estimates use the proofs and their cited inputs.
+
+~~~sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_flux_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_covariance_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_hopping_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_ward_windows_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
