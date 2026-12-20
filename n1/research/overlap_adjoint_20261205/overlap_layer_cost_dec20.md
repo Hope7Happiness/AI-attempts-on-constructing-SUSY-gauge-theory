@@ -111,9 +111,9 @@ large $N$ for fixed $s\ne0$, including the join with zero vacuum.
 
 ## 2. The probability of matching the two adjacent arrays
 
-Apply tails (1) with $z=A(1+u)$. On the retained set its
-maxima satisfy $H+B+R\le C A(1+u)$. The site energy
-estimate then gives $F\le C A(1+u)/\beta$ at every cut,
+For the auxiliary tail parameter $v\ge0$ apply tails (1) with $z=A(1+v)$. On the retained set its
+maxima satisfy $H+B+R\le C A(1+v)$. The site energy
+estimate then gives $F\le C A(1+v)/\beta$ at every cut,
 which proves the upper bound of (1).
 
 For the lower bound take the short interval $Y$ consisting
@@ -152,18 +152,27 @@ factors at $1$, the $3A$ at zero, the spatial factors on
 $-1$ and the crossing powers are exactly those of tails (5).
 Its pressure cancellation proves (4).
 
-On the retained set $G\ge-C A(1+u)$. Hence $\rho=e^{-C_2(1+u)}$
+On the retained set $G\ge-C A(1+v)$. Hence $\rho=e^{-C_2(1+v)}$
 with fixed large $C_2$ puts the small-array integral below
-$e^{-2A(1+u)}Z_m$ per cut by (4). Take a union over the
+$e^{-2A(1+v)}Z_m$ per cut by (4). Take a union over the
 $N$ translations. Outside these sets and the first exception,
 (2) gives
 $$
        \min_j d_j\ge
            c\,\frac{A}{\beta}\,
-              e^{-11 C_2(1+u)}(1+u)^{-9/2}.
+              e^{-11 C_2(1+v)}(1+v)^{-9/2}.
 $$
-Replace $u$ in the proof by $u/(11 C_2+5)$ and decrease the
-final absolute $c$. This proves (1).
+For the parameter $u$ in the statement (1) take
+$v=u/(11 C_2+5)$. Since $\log(1+v)\le v$,
+$$
+ e^{-11 C_2(1+v)}(1+v)^{-9/2}
+  \ge e^{-11 C_2}e^{-(11 C_2+9/2)v}
+  \ge e^{-11 C_2}e^{-u}.
+$$
+Also $1+v\ge(1+u)/(11 C_2+5)$ and $1+v\le1+u$.
+The exceptional integral costs at most
+$(e^{-A(1+v)}+N e^{-2A(1+v)})Z_m$.
+Absorb the fixed factor and decrease $c$ to prove (1).
 
 ## 3. Terminal coefficients
 
@@ -181,8 +190,12 @@ $$
              \le \exp[-c A(1+\log(L/\beta))]}                       \tag{5}
 $$
 along $\beta\to\infty$ for all sufficiently large $N$.
-Use (1) with $u=\tfrac12\log(L/\beta)$ on the exception.
-Else the scalar is at most $\exp[-c A\sqrt{L/\beta}]$.
+Use (1) with $u=\tfrac12\log(L/\beta)$, which uses
+$v=\log(L/\beta)/(22C_2+10)$ in the array test (4).
+Off the exception,
+$$
+ L d_j\ge c A (L/\beta)e^{-u}=c A\sqrt{L/\beta}.
+$$
 The integral without the scalar costs $e^{o(A)}Z_0$ by
 [endpoint (2)](overlap_frequency_endpoint_dec20.md) on
 this sequence. This proves (5) since

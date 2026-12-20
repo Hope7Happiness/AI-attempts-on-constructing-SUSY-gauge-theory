@@ -75,5 +75,13 @@ for n in range(5, 81):
         tick('weighted energy', (1+v)**9 <= 2**(10*v))
         tick('frequency power', Q(1, n**9)-Q(1, (2*n)**9) == Q(511, 512*n**9))
         tick('uniform cut union', n <= a*(1+v))
+for c2 in [1, 11, 333, 10**6]:
+    for log_ratio in range(122):
+        u = Q(log_ratio, 2)
+        v = u/(11*c2+5)
+        tick('tail parameter', (11*c2+Q(9, 2))*v <= u)
+        tick('excess power', log_ratio-(11*c2+Q(9, 2))*v >= u)
+        tick('exception', 1+v >= (1+u)/(11*c2+5))
+
 print(dict(hits))
 print('PASS', sum(hits.values()))
