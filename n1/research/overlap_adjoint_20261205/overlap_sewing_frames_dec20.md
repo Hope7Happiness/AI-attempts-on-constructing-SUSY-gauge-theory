@@ -10,8 +10,10 @@ at **a3cee61544f702b9dea73aaba31f8ab2b84550cf**, including
 the original full thermal expectation $\mathbb E_{N,m}$
 and the independent translation of the color rows.
 Keep $A=N^3$, $\tau=(\log\beta/\beta)^{1/4}$, $u_0=\tau^2$,
-$d=\lceil\tau^{-5}\rceil$ and $0\le m\le1$. Fix an interval $I$
-of length $d$. For $\mathcal B,\mathcal T$ of that note use
+$d=\lceil\tau^{-5}\rceil$ and $0\le m\le1$. Take $\beta/\log N$ in a fixed
+compact positive interval as there, so $d\le N$ for
+all sufficiently large $N$. Fix an interval $I$ of
+length $d$. For $\mathcal B,\mathcal T$ of that note use
 $$
              \mathcal T^\dagger f_\tau(\mathcal B)\mathcal T,
    \qquad f_\tau(x)=\frac{x}{x^2+\tau^2}
@@ -261,9 +263,9 @@ outer link difference sum in (6) is at most $L A u_0^2$.
 Use minimizing rows in (6) with enlarged $L$. From
 §3, the two regular terms at the common outer end
 differ in squared Hilbert–Schmidt norm by at most
-$C_L A\tau^3$. Replacing them by the corresponding blocks
+$C L A\tau^3$. Replacing them by the corresponding blocks
 of $\mathcal T^\dagger\mathcal B^{-1}\mathcal T$ adds
-terms of rank plus trace cost at most $C_L A\tau^3$.
+terms of rank plus trace cost at most $C L A\tau^3$.
 Discard the singular slots above one of each trace error,
 charging rank at most its trace norm. The rest costs
 at most that norm in squared Hilbert–Schmidt norm.
@@ -274,7 +276,7 @@ rank interlacing therefore gives
 $$
  \boxed{\displaystyle
    \|P_{\rm out}(W_{I,m}-W_{I',m})P_{\rm out}\|_{\rm HS}^2
-                                                 \le C_L A\tau^3 .} \tag{7}
+                                                 \le C L A\tau^3 .} \tag{7}
 $$
 Each discarded slot costs at most four in this last square.
 The original joint law enters only the expectations for
