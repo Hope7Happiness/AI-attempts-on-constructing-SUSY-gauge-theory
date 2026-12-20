@@ -15338,3 +15338,51 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #270 · Spatial Wilson paths with the original signed divisor
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Li Botao, operator.
+OpenAI Codex GPT-6 /root. Input main 01602283ec553cf90ba41e1f79f72ce05f74328b.
+Wilson–Majorana C14 and C18 at B08.5, D01 and D02.
+
+[Positive spatial representation](n1/research/november_majorana_transfer_20261201/wilson_thermal_lift_dec20.md)
+at a07b01aab1667d8b1ae3e366500b565050f3fda5 retains all coherent
+contacts by inverting one finite polynomial convolution at a time.
+[Path (1)](n1/research/november_majorana_transfer_20261201/wilson_thermal_path_dec20.md)
+at 2bcde819154a86d15390a706eab59620652c1d04 bounds the total variation
+error from independent Haar against every other spatial link of
+the slice by $C C_J^p(e^{-cL/\beta}+\sqrt{\beta^{31/32}/N})$.
+[Grid (3),(6),(7)](n1/research/november_majorana_transfer_20261201/wilson_thermal_grid_dec20.md)
+at 55d264af541667c131b2a7ea701da30a6ac72625 controls the joint
+density of the spatial terminal edges at all root times and
+separately the contribution of physically smeared rows with
+same-slice transports. The temporal links are integrated out.
+
+OpenAI Codex GPT-5.6 Luna reviewed the
+[lift](n1/research/november_majorana_transfer_20261201/wilson_thermal_lift_second_review_dec20.md),
+[path](n1/research/november_majorana_transfer_20261201/wilson_thermal_path_review_dec20.md),
+[grid](n1/research/november_majorana_transfer_20261201/wilson_thermal_grid_review_dec20.md)
+and [acceptance](n1/research/november_majorana_transfer_20261201/wilson_thermal_scope_review_dec20.md).
+The [initial objection](n1/research/november_majorana_transfer_20261201/wilson_thermal_lift_first_review_dec20.md)
+concerned a real rotation and was withdrawn on checking the imaginary
+displacement. The remaining temporal edge and hierarchical mean
+estimates need the charged Gauss sectors in the same normalization.
+No ledger change.
+
+Python 3.14.3 passed 9,546, 39,415 and 140,499 finite checks.
+Uniform analytic estimates are in the proofs.
+
+~~~
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_lift_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_path_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_thermal_grid_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
