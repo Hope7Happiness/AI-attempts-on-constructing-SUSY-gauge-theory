@@ -58,22 +58,48 @@ $$
    \mathbb E_{N,m}\|(1-P_{J_l})W_{X,m}\|_1\le C A/l,\qquad
         J_l=\lceil C_2 l(1+\log l)\rceil .                         \tag{3}
 $$
-Indeed [trim §§2–3](overlap_frequency_trim_dec20.md) at
-**54eb24a634723895a4a538b2627bd74d5a8ca714** proves that
-on each end piece at depth $l$ the inverse norm is at most
-$e^{C l(1+\log l)}$ outside rank $C A/l$ for $l\le N$.
-This includes the one-piece case $|X|\le2l+1$.
-Use this bound directly in trim (5). The retained output
-trace norm of an end is at most
-$C A\exp[C l(1+\log l)-c J_l]$. The middle still contributes
-$C e^{-c l}\|W_{\rm middle,m}\|_1$ if present. After allowing
-$e^{\epsilon l}$ for the inverse join with fixed $\epsilon<c/2$,
-the additional discarded rank is bounded by
-$L(X,l)/(\epsilon l)$, with $L(X,l)$ the log loss in trim §1.
-Take $C_2$ sufficiently large. Contractivity and rank
-interlacing as in trim §3 prove (3), since pressure §3 and
-offsets give
-$\mathbb E_{N,m}[L(X,l)+\|W_{\rm middle,m}\|_1]\le C A$.
+Here is the sharper cutoff argument. For each end $I$ in
+the depth-$l$ partition, including the one-piece case
+$|X|\le2l+1$, [trim §2](overlap_frequency_trim_dec20.md)
+at **54eb24a634723895a4a538b2627bd74d5a8ca714** removes
+codimension at most $C l^2(1+A/l^6)\le C A/l$ since
+$l\le N$. Before the relaxation to $l^4$ the imaginary
+part there on the surviving subspace gives by min–max
+$$
+       b_{I,m}^{-1}=B_I+D_I,\qquad
+       \|B_I\|\le e^{C_4 l(1+\log l)},\qquad
+       \operatorname{rank}D_I\le C A/l .
+$$
+In the notation of trim (2)–(5), with $i_I$ the physical
+inclusion of this piece, write
+$$
+ (1-P_j)R_I W_{I,m}=(1-P_j)T_{X,m}^\dagger i_I
+                   B_I T_{I,m}
+           +(1-P_j)T_{X,m}^\dagger i_I D_I T_{I,m}.
+$$
+The second rank is at most $C A/l$ and the first trace
+norm is at most $C A e^{C_4 l(1+\log l)-c_4 j}$ by the two
+Hilbert–Schmidt bounds in trim §3. The middle, if present,
+contributes $C e^{-c l}\|W_{\rm middle,m}\|_1$.
+Retain the part of the inverse join of norm at most
+$e^{\epsilon l}$ with $0<\epsilon<c/2$, paying additional
+rank $L(X,l)/(\epsilon l)$ for the log loss of trim §1.
+By trim (3) and contraction of the full projected response,
+rank interlacing gives the deterministic inequality
+$$
+ \begin{aligned}
+ \|(1-P_j)W_{X,m}\|_1
+ &\le C A/l+L(X,l)/(\epsilon l)\\
+ &\quad+C e^{\epsilon l}
+      (A e^{C_4l(1+\log l)-c_4j}
+             +e^{-c l}\|W_{\rm middle,m}\|_1).
+ \end{aligned}
+$$
+Omit the middle if absent. Choose $c_4 C_2\ge C_4+2\epsilon+1$
+and set $j=J_l$. The last line is at most
+$C e^{-\min(1,c/2)l}(A+\|W_{\rm middle,m}\|_1)$.
+Taking expectations gives (3), since pressure §3 and
+offsets give $\mathbb E_{N,m}[L(X,l)+\|W_{\rm middle,m}\|_1]\le C A$.
 These estimates include zero by the same finite-period Fatou
 argument as pressure §4, or by (3) of trim at finite slice
 costs and passage to the limit in the nonnegative loss.
@@ -112,6 +138,7 @@ from the outer slice of that end. With sufficiently small
 fixed $c>0$, require
 $$
  \begin{aligned}
+ S_X&\le L_0 N(1+\log N),\\
  \|\Lambda W_{X,m}\|_1+
      L(X,d)+\sum_{I\ {\rm pieces}}\|W_{I,m}\|_1
          +\beta\sum_{e\ {\rm outer\ spatial\ links}}\|U_e-y_e\|^2
