@@ -267,8 +267,16 @@ $$
       =2N\sqrt{1+(2N\sigma)^{-2}}\le2N\sqrt{1+g^{-2}}.
 $$
 Thus $|D_h^{-1}|\le2N\sqrt{1+g^{-2}}\,J$ also on the
-whole space. The norm bounds after the actual two mean
-rows, using $Q_b Q_b^*=1$, are
+whole space. Independently the unweighted bound follows
+directly from the hard spectral edge,
+$$
+     \|D_h^{-1}\|=\max_{\sigma\ {\rm hard}}\frac1\sigma
+          \le\frac{2N}{g},
+$$
+using zero norm on an empty complement. This uses
+$\sigma\ge g/(2N)$, without estimating $J$ by one in the
+weighted inequality. The norm bounds after the actual two
+mean rows, using $Q_b Q_b^*=1$, are
 $$
  \begin{aligned}
  (1):\quad Y&\le b^{-1}\|D_h^{-1}\|
