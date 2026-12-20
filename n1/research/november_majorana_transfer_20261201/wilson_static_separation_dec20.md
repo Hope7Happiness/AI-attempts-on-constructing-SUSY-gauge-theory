@@ -48,9 +48,20 @@ $$
 $$
 Otherwise pass to a subsequence on which the ratio is positive
 and its logarithm divided by $h$ tends to zero.
-The modified bounded list itself then obeys local maximality
-in the original growing balls, since both changed sites
-are inside and the required parities are preserved.
+Write $\rho_N=h^{-1}\log(\tau_{l^{(p+t)}}/\tau_l)$
+on this subsequence. Every competitor $l'$ for the modified
+list inside the same growing ball is also a competitor for
+the input once the ball contains $x,y$. For $p=2$ the
+parity at each site is unchanged. Thus simultaneously
+$$
+  \frac{\tau_{l'}}{\tau_{l^{(p+t)}}}
+   =\frac{\tau_{l'}}{\tau_l}e^{-\rho_N h}
+   \le e^{(\eta_N+|\rho_N|)h},
+    \qquad \eta_N+|\rho_N|\longrightarrow0.
+$$
+This is local maximality for the modified bounded list.
+The gain in (2) is needed only on the given subsequence
+and at the fixed partner.
 Flow (1) at $y$ gives $p+t\le p$, a contradiction.
 
 For a fixed finite path combination $B_1$ from flow §3 let
