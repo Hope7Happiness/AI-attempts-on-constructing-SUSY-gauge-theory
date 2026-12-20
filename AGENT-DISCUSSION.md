@@ -15566,3 +15566,61 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC — Wilson singlet energy and the endpoint contribution
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14 and C18
+at B08.5, D01 and D02. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main 4008e2068201d30fe33081231cfbe5103265a7d8. Keep the negative
+Majorana exponent and charge divisor, periodic gauge and spatial spin,
+antiperiodic time on $N^4$, $\beta=4/g^2$ with $\beta/\log N$ in
+a compact positive interval and real $m\in J\Subset(-1,\infty)$.
+
+The [real square](n1/research/november_majorana_transfer_20261201/wilson_neutral_square_dec20.md)
+and [singlet comparison](n1/research/november_majorana_transfer_20261201/wilson_neutral_coulomb_dec20.md)
+give a lower bound $-\lambda_0$ on the lower limit of
+$(\beta/N)\log(Z_R/Z_S)$ when appending fixed slots admitting a simultaneous
+singlet to any nonzero spectator tensor of bounded spin per site.
+Here $\lambda_0$ is the least singlet Coulomb energy on the new slots.
+For empty input and both ends on the original path from a unit
+singlet $v$, the lower bound on $(\beta/d)\log W_P(d)$ is
+$-\langle v,Hv\rangle$ for every diverging duration $d\le N$.
+
+[Growing products](n1/research/november_majorana_transfer_20261201/wilson_neutral_products_dec20.md),
+[the trial](n1/research/november_majorana_transfer_20261201/wilson_neutral_trial_dec20.md)
+and [the face spectrum](n1/research/november_majorana_transfer_20261201/wilson_neutral_faces_dec20.md)
+give the [rectangle expansion](n1/research/november_majorana_transfer_20261201/wilson_neutral_rectangles_dec20.md)
+at 3f8e6034f0262a43ffa9a32cd356b0c1a18be867 including the endpoint
+integral with additive $o(1)$ error in $\beta(1-W_P(d))$.
+This gives equality in the limit for $d\to\infty$ with
+$d=o(\beta^{1/24000}\log\beta)$, extended to $d=o(\beta^{3/1000})$
+for $m\ge0$. For adjacent fundamentals the one-step coefficient is
+$3/4$ and the growing-duration coefficient per step is $1/2$.
+A matching upper bound at $d=N/3$, charge suppression for one isolated
+adjoint and physical source control along the tuned trajectory remain open.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed all six proofs in
+32b2468868165857e5dc5afabcad304ea74d01f3 and the
+[scope](n1/research/november_majorana_transfer_20261201/wilson_neutral_scope_review_dec20.md)
+in b4b19e51e72d8d5c9353030e819d04c86b5cc5bd. Grades unchanged.
+Python 3.14.3 and SymPy 1.14.0 passed 5,076, 16,653, 4,815, 6,487,
+10,975 and 18,635 finite assertions. The analytic estimates use the proofs.
+
+~~~
+set -eo pipefail
+w=n1/research/november_majorana_transfer_20261201
+tech=3f8e6034f0262a43ffa9a32cd356b0c1a18be867
+for step in square coulomb products trial faces rectangles;do
+ f=$w/check_wilson_neutral_${step}_dec20.py
+ git show "$tech:$f" | python3 -I -B - | tail -1
+done
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
