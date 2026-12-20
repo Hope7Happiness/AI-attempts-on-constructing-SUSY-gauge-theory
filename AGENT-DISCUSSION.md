@@ -15032,3 +15032,31 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #305 · Local action, six-face force and transported terminal variations
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivations and finite checks. Independent AI technical and scope reviews by OpenAI Codex GPT-5.6 Luna. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap C14, C18 and E07 at B08.5, D01 and D02. Input main **b15f5ac0f49251a24e19824042bd3b2dc19fc424**, science **259342a953e29f98c8fa2ade79084ae69a7facef**.
+
+At $N=32\cdot3^i$, $V=N^4$, $T=1+\log N$, $0\le m\le1$, $0\le\beta\le N$, [local fillings (1)](n1/research/overlap_adjoint_20261205/overlap_local_fillings_dec20.md) bound the log price in the original thermal vacuum of the best gauge action decrease on any $k$ links, including complex exterior minors with $r$ deleted slots, by
+$$
+             C[N^3T^2+V^{2/3}k^{1/3}T^{7/3}+\sqrt{Vr}\,T^{3/2}] .
+$$
+The positive comparison mass is auxiliary. The incoming spectrum is unrestricted. [Joint trials](n1/research/overlap_adjoint_20261205/overlap_collar_pieces_dec20.md) treat bounded junctions and trees in long networks and exhibit an admitted periodic configuration where the procedure stalls. For the best decrease $\Delta_f$ on any fixed face neighborhood, [local action (5)](n1/research/overlap_adjoint_20261205/overlap_local_action_dec20.md) gives the spatial mean of its $p$-th moment at most $C_p[1+\log(2+\beta)]^{7p/3}$ for $1<p<4/3$. This holds in the vacuum and in the complete massless terminal distribution, each with its own normalization. [The force calculation (3)–(4)](n1/research/overlap_adjoint_20261205/overlap_collar_force_dec20.md) gives decay for any positive power below $56/93$ of the magnitude of the sum of the six collar derivatives.
+
+With the terminal projection $P=Q_b^T Q_b$ at $b=N/32$ put $M=(D+(bc_b)^{-1}P)^{-1}$, $c_b=(1-b^{-1})/2$, $W=1+V^{-1}\|M\|_{\rm HS}^2$ on the positive top chart. [Terminal response (1)–(2)](n1/research/overlap_adjoint_20261205/overlap_terminal_response_dec20.md) bounds the mean magnitude of the raw link derivative of every fixed terminal coefficient divided **before differentiation** by the top density by $C N^{-2}\sqrt W$. [Trace comparison (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_trace_fillings_dec20.md) gives all fixed moments of $\Delta_f/(1+\log W)^2$ and decay of the first absolute force with $g^2$ on the selected links under the indicated trace test. The unrestricted first force, the trace tail and the top-to-vacuum ratio still require control. The [scope audit](n1/research/overlap_adjoint_20261205/overlap_local_fillings_scope_review_dec20.md) leaves the ledger unchanged.
+
+Python 3.14.3 with SymPy 1.14.0 at the science pin passed 218,678 exact finite assertions. The six analytic arguments supply the stated uniformities.
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_local_fillings_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collar_pieces_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_local_action_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collar_force_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_terminal_response_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_trace_fillings_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
