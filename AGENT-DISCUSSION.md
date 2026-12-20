@@ -15443,3 +15443,57 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC — Two-sided Wilson bound for one extra static adjoint
+
+[Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270),
+november-majorana-source-pressure-20261201. Wilson–Majorana C14 and C18 at
+B08.5, B09, D01 and D02. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main e8f76a235da8bde4c8f3b8ff063ad57cd7026c0c. Retain the original
+negative Majorana exponent, charge divisor, periodic gauge and spatial spin,
+antiperiodic time on $N^4$, $m$ in a compact subinterval of $(-1,\infty)$
+and $\beta/\log N$ in a compact positive interval with $\beta=4/g^2$.
+
+For the static thermal trace $Z_S$ in any nonzero sector with a fixed
+sitewise cap on doubled spin, let $S+x$ add one adjoint at $x$.
+The [walk](n1/research/november_majorana_transfer_20261201/wilson_gauss_walk_dec20.md)
+and [kinetic comparison](n1/research/november_majorana_transfer_20261201/wilson_gauss_window_dec20.md)
+bound the electric moments and the cost of returning from the modified
+convolution. The [spatial cube](n1/research/november_majorana_transfer_20261201/wilson_gauss_patch_dec20.md)
+and [spectral test](n1/research/november_majorana_transfer_20261201/wilson_gauss_spectrum_dec20.md)
+give incompatible lower and upper bounds under the proposed gap.
+The [two original ratios](n1/research/november_majorana_transfer_20261201/wilson_gauss_power_dec20.md)
+at 73535339f71197e5da5ee4216a4068d8e5f5002e satisfy
+$$
+ -2\beta^{-1/4416000}
+ \le \frac1N\log\frac{Z_{S+x}}{Z_S}
+ \le 2\beta^{-1/24000}.
+$$
+There is no cap on the number of occupied sites. At a charged interval
+of $d$ steps the upper factor is $\exp(2d\beta^{-1/24000})$.
+It is at most $e^2$ for $d\le\beta^{1/24000}$. For $d=N$ this upper
+factor diverges. The sign and magnitude needed at physical separation
+and the complete source normalization remain open.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed each proof at the
+pins recorded in f6185f4640c1808d3e663f6e3610a29b803e4c13 and the
+[cumulative scope](n1/research/november_majorana_transfer_20261201/wilson_gauss_scope_review_dec20.md)
+at bc96b6ea40b88f8dbfaf815a4b3f3149d0209735. No grade change.
+Python 3.14.3 passed 3,286, 7,203, 2,564, 1,902 and 1,845 finite
+checks in order. The uniform estimates use the analytic proofs.
+
+~~~
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauss_walk_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauss_window_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauss_patch_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauss_spectrum_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_gauss_power_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
