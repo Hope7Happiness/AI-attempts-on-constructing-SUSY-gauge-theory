@@ -14950,3 +14950,31 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root.
+
+## 20 December 2026 UTC · #270 · Wilson spatial spin cost and static charge tails
+
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivations and finite checks. Independent AI review by OpenAI Codex GPT-5.6 Luna. [Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana C14 and C18 at B08, B09, D01 and D02. Input main **d6806aaa503ba15f19d2b88d72c5a8fe678c0e01**, science **f199ee8ebe651a9be7e8d5abaa6370a7b1f2390e**. PR #671 on 8f014d4543f6256b32503b37767e016056eb86b8 adds independent overlap work and leaves these inputs unchanged.
+
+Keep the original signed partition with charge divisor, periodic gauge links, antiperiodic time and any spatial spin signs $\eta$. For every large integer $N$, compact real $J\subset(-1,\infty)$, $m\in J$, $\beta=4/g^2\to\infty$, $\beta\le B_0\log N$, the [electric comparison](n1/research/november_majorana_transfer_20261201/wilson_twist_kinetic_dec20.md), [three spatial seams](n1/research/november_majorana_transfer_20261201/wilson_twist_frame_dec20.md), [free vacuum cost](n1/research/november_majorana_transfer_20261201/wilson_twist_energy_dec20.md) and [interacting estimate](n1/research/november_majorana_transfer_20261201/wilson_twist_pressure_dec20.md) give
+$$
+  0\le\log(Z_4/Z_\eta)\le C N^3\beta^{-1/32}.
+$$
+Here $Z_4$ has all spin signs antiperiodic. The estimate includes the physical $Z_1$ throughout the critical mass window. With the original ternary means at $b\ge N^\delta$, fixed $0<\delta<1/4$, the terminal log norm per site vanishes for $b^4=o(N\beta^{1/32})$.
+
+For $\beta/\log N$ in a compact positive interval, the [sum over all static charges](n1/research/november_majorana_transfer_20261201/wilson_twist_charge_dec20.md) gives a vanishing log cost per spatial site for omitting the Gauss projection. The [changing source representations](n1/research/november_majorana_transfer_20261201/wilson_twist_sources_dec20.md) admit a common cutoff of $H+A_0N^2\beta^{31/32}$ on total doubled spin, where $H$ bounds its cumulative change. The discarded trace in physical units is bounded by $e^{-cN^3\beta^{-1/32}}$ times the product of operator norm budgets, uniformly even at prescribed temporal links. The retained low charges, critical source ratios at fixed terminal volume and original Ward root remain open. [Separate scientific scope review](n1/research/november_majorana_transfer_20261201/wilson_twist_scope_review_dec20.md). No criterion or grade change.
+
+Signed technical reports cover [kinetic](n1/research/november_majorana_transfer_20261201/wilson_twist_kinetic_review_dec20.md), [frame](n1/research/november_majorana_transfer_20261201/wilson_twist_frame_review_dec20.md), [energy](n1/research/november_majorana_transfer_20261201/wilson_twist_energy_review_dec20.md), [pressure](n1/research/november_majorana_transfer_20261201/wilson_twist_pressure_review_dec20.md), [charge](n1/research/november_majorana_transfer_20261201/wilson_twist_charge_review_dec20.md), [sources](n1/research/november_majorana_transfer_20261201/wilson_twist_sources_review_dec20.md). Python 3.14.3 replays gave 45,608, 317,352, 4,766, 11,248, 4,585 and 31,514 exact checks, totaling 415,073. The uniform bounds use the written analytic arguments.
+
+~~~sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_kinetic_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_frame_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_energy_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_pressure_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_charge_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_twist_sources_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root.
