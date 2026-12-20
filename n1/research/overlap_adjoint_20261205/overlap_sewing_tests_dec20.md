@@ -60,8 +60,19 @@ $$
  \mathbb E_\rho\|W_{X,m}\|_1&\le C A .                              \tag{2}
  \end{aligned}
 $$
-The first line uses the exponential moment in offsets §1
-and (1). The bound there for the log moment of $c A S_{\rm full}$
+The first line uses (1) with the combined exponent on
+its left. Indeed cancellation of $p_m$ on its positive
+set, offsets (2) and the shifted lower bound immediately
+before it give
+$$
+ \log\mathbb E_m \exp\!\left[\log(1/p_m)+\tfrac12\beta
+                     \sum_{f\ {\rm faces}}E_f\right]
+ \le C V+\tfrac32(2N^2+2)\log(1+\beta)\le C' V .
+$$
+The two powers of $1+\beta$ in the upper numerator and
+lower denominator bounds are $-3(3V-2N^2-1)/2$ and
+$-3(3V+1)/2$, respectively. The separate bound in
+offsets §1 for the log moment of $c A S_{\rm full}$
 under Haar, the bound one on the shifted density before
 normalizing and the vacuum lower bound there give
 $C V(1+\log N)$ for that log moment under $\mathbb P_m$.
@@ -183,6 +194,13 @@ $$
       \beta\sum_{e\ {\rm outer\ spatial\ links}}\|U_e-y_e\|^2\le L A .
 $$
 Here $y_e$ is the shared Gaussian coordinate of the split.
+At a change of endpoint gauges by $g,h$ use the joint
+action $q\mapsto g q h^{-1}$ on the two fundamental links,
+the shared group variable and $y_e$ as a real quaternion.
+This orthogonal action preserves the Gaussian distances
+and Lebesgue measure, and the bump factors are central.
+The two sides have the same endpoint gauges in frames
+with identity crossings.
 * For each end interval $I$ require
 $$
  \beta\sum_{\substack{0\le j\le d-2\\{\rm depths}}}
