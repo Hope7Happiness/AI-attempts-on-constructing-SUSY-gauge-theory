@@ -80,8 +80,11 @@ $C_L A j^{-1/8}$ before taking the square root.
 Sum the product up to the first dyadic cutoff at least
 $\tau^{-8}$. Its cost is
 $C_L A\tau^{9/2}(\tau^{-8})^{7/16}=C_L A\tau$.
-Above it use the trace norm of the entire tail and
-$\|D\|\le2$, again costing $C_L A\tau$.
+For the remaining projection $P_{\rm tail}$ on
+$|v|\ge\tau^{-8}$ beyond these shells, use
+$\|P_{\rm tail}\Delta_X\|_1\le
+\|P_{\rm tail}\Lambda^{-1}\|\|\Lambda\Delta_X\|_1\le2LA\tau$
+and $\|D\|\le2$.
 The inverse identity therefore gives
 $$
  \begin{aligned}
@@ -183,11 +186,37 @@ The diagonal determinant modulus in the second
 factor is at least $e^{-C_L A\tau^3}$ by (4) and unitarity
 of $B_{XX}$. Take the budgets in frequency minors §1 large
 enough that $A\tau\le H\le C_L A\tau$, using $A\tau\ge1$.
-Its proof gives the lower bound $\exp[-C_L(1+p)H]$ here.
-Indeed $p$ enters only the subset bound $e^{pa+qB}$ there
-with $a=C_2 H+q$. The discarded-weight threshold and
-the constants in the projection and strong-limit arguments
-are independent of $p$. The first factor of (4) costs
+Here is the parameter dependence explicitly. In frequency
+minors (2)–(3) no estimate involves $p$. Write $C_3$ for a
+common upper constant on the exponent multiplying $H$ in
+the discarded diagonal estimate before the negative threshold
+term, also covering the loss from halving the input diagonal.
+It depends only on the holomorphic inverse bound, the
+diagonal exponent and $q=2$. Choose $C_2$ large enough that
+$2\exp(C_3 H-C_2 H/q)\le\frac12 e^{-2C_1 H/q}$, with $C_1$
+the diagonal constant including that halving. This choice is
+independent of $p$. For the normalized list projection of
+frequency minors §3 the retained tuple count is at most
+$e^{C_4 H}$ independently of $p$. Each component uses two
+subsets of weight at most $C_2 H+q$, so its rank budget
+including all components satisfies
+$$
+ R\le 1+q\exp\left[C_4 H+2p(C_2 H+q)+2qB\right]
+                         \le e^{C_5(1+p)H}.
+$$
+Here $B=\operatorname{Tr}(\Lambda')^{-p}\le H$ or any
+upper budget up to $H$. The diagonal evaluation inequality
+gives the squared norm at least $2^{-q} e^{-2 C_1 H} R^{-q}$.
+Passing to independent draws and then the square-root power
+loses at most the factor $e^{3 q C_0 K/2}$ in the denominator,
+with $C_0\le2$ and $K\le H$. For each fixed lattice take
+the Fourier projections to identity at this same $p$.
+The ranges lie in the domain by frequency gauge §1, and
+the full diagonal has the bound just proved via (4).
+Restricting to the halved diagonal costs probability tending
+to one as in frequency minors §3. All constants $C_3,C_4,C_5$
+are independent of $p$. This proves the lower bound
+$\exp[-C_L(1+p)H]$ for the second factor. The first costs
 $e^{-C_L A\tau^3}$ or better after taking the square root.
 
 Apply this to the probability conditioned on each class
