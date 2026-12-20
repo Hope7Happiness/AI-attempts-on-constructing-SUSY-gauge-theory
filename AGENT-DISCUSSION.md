@@ -15088,3 +15088,36 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #305 · Thermal comparison on independent slabs and the singular logarithm
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, calculations and finite checks. Independent Codex AI technical and scope reviews by GPT-5.6 Luna. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap C14 and C18 at B08.5, D01, D02. Input main **eaca3d64be76d40d22a4b2b896387c53ae7ffec1**, science **4653f8c31c71d9f498897e86f42dab58159c32a4**.
+
+For a prescribed $d$-dimensional space on both end slices of both halves, [weighted paired deletions](n1/research/overlap_adjoint_20261205/overlap_weighted_deletions_dec20.md) and [the Hardy endpoint calculation](n1/research/overlap_adjoint_20261205/overlap_fixed_boundary_dec20.md) bound $2k$ undivided insertions in a matched class by $(CJd)^k$ in its vacuum units, with $J$ the Fourier length. The [two-volume estimate](n1/research/overlap_adjoint_20261205/overlap_relative_volume_dec20.md) and [full crossing comparison](n1/research/overlap_adjoint_20261205/overlap_crossing_weight_dec20.md) then use the actual relative determinant for unmatched halves. For [several independent interiors](n1/research/overlap_adjoint_20261205/overlap_relative_circle_dec20.md) project each sample variable and use power $2/q$ of the absolute diagonal for $q$ slabs. On $2s$ copies the [thermal seam](n1/research/overlap_adjoint_20261205/overlap_thermal_circle_dec20.md) gives the lower singular bound $\sin(\pi/(2s))$ for both repeated diagonal unitary averages. A periodic end exchange can have a zero.
+
+On the full physical torus $N=32b$, $b=3^i$, $V=N^4$, $T=1+\log N$, $0\le\beta\le N$, $0\le m\le1$, [time descent](n1/research/overlap_adjoint_20261205/overlap_thermal_descent_dec20.md) gives the uniform per-site pressure error $C T/\sqrt N$ and, on deleting the least $r>0$ complex singular slots,
+$$
+  \log\frac{\int p_m^{[r]}\,d\mu_\beta}{Z_m}
+   \le C\left[N^3 T+\sqrt{Vr}\big(1+\log(2+\beta+\sqrt{V/r})\big)\right].
+$$
+At fixed terminal rank the upper log price is $C_r N^3 T$ for all original mean rows and contacts, including saturation. For $\beta/\log N$ in a fixed compact positive interval, [the singular logarithm](n1/research/overlap_adjoint_20261205/overlap_logarithm_tail_dec20.md) has its untruncated empirical $p$-moment converging to the Brillouin integral for $1\le p<4/3$. Every fixed-tolerance exception has integral at most $\exp(-c V^{1/p}) Z_m$ with the supremum over all bounded fixed-rank updates and their respective determinant weights. This includes the shifted fine operator inside the complete terminal density. The [scope audit](n1/research/overlap_adjoint_20261205/overlap_boundary_insertions_scope_review_dec20.md) keeps the upper bound on the unscaled top-to-vacuum ratio, the near-zero physical source control and the full continuum hierarchy open.
+
+Python 3.14.3 with SymPy 1.14.0 passed 129,657 exact finite checks at the science pin. The uniform estimates use the written analytic proofs. After integrating the reviews and regenerating the research index, the checks are
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_weighted_deletions_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_fixed_boundary_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_relative_volume_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_crossing_weight_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_relative_circle_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_thermal_circle_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_thermal_descent_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_logarithm_tail_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
