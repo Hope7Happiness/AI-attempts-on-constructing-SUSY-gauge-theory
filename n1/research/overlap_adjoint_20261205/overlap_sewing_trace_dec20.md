@@ -92,9 +92,20 @@ with exactly the same diagonal weights and hence the same
 rank and sample estimates of §§2–3 there. On increasing
 coordinate projections at a fixed finite sample list,
 $U_X M$ is trace class and its compressions converge in
-trace norm at all sample pairs. Both factors in (3) converge,
-the diagonal lower bound holds eventually with an enlarged
-constant and the weighted squared norm is inherited. This
+trace norm at all sample pairs. Explicitly, for trace class
+$L$ and increasing coordinate projections $P_j$ with strong
+limit one, approximate $L$ in trace norm by a finite sum
+of rank-one products. On each product both projected vectors
+converge in norm. Since two-sided compression contracts
+trace norm, $\|P_j L P_j-L\|_1\to0$. The determinant series
+in exterior powers converges uniformly on bounded trace
+norm balls by the bound $\|L\|_1^k/k!$ on degree $k$,
+from the elementary symmetric sums of singular values.
+Every fixed term is continuous by telescoping tensor powers.
+Thus both factors in (3) converge even at mixed zeros.
+For each finite list the diagonal lower bound holds eventually
+with an enlarged constant, and the weighted squared norm is
+inherited since the weights commute with these projections. This
 proves the assertion also at $P=1$.
 
 ## 2. Estimates on a fixed frequency interval
@@ -102,7 +113,13 @@ proves the assertion also at $P=1$.
 In what follows use $P=P_J$ on $E_+\mathcal H$ and suppress
 the mass. Normality of $W_X$ gives the same left trace
 bounds on $W_X^\dagger$ as on $W_X$, by a unitary multiplier
-on the right. Thus
+on the right. In detail $1-2\mathrm i W_X$ is unitary,
+so $W_X$ has an orthonormal eigenbasis on its finite
+nonzero range. Multiply by the ratios of conjugate to
+original eigenvalues there and by identity on the kernel.
+The resulting right unitary gives $W_X^\dagger$ from
+$W_X$ without changing its image in the domain of
+$\Lambda$. Thus
 $$
  \|\Delta_X-P\Delta_XP\|_1\le C H,\qquad
  \|\Delta_X-\Delta_Y\|_{\rm HS}^2\le C H,\qquad

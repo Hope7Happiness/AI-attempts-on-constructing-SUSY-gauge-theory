@@ -38,9 +38,18 @@ by the fourth moment. Off it every row still has norm one
 and the failure probability is at most
 $\exp(-V\beta^{-1-1/440})$. To get (1) translate the
 construction by an independent uniform site, including this
-choice in the expectation. The law is translation invariant
-since the thermal seam moves by a spin sign. Equivalently
-average over origins before choosing a translation.
+choice in the expectation. Explicitly translate all four
+link arrays by the same site, apply the row construction
+and translate its site labels back. This permutation
+preserves product Haar and the product of face factors.
+On spinors the unit translation on the covering lattice,
+with the sign $(-1)^l$ for $l$ time wraps on descent, is
+unitary. It conjugates each gauge shift to the corresponding
+shift of the translated field and commutes with spin.
+It therefore conjugates $H$, its sign and $D_m$. Thus
+the normalized density is preserved. At a fixed bond the
+expectation averaged over translations is the expectation
+of the site mean for its direction.
 After any gauge change multiply the rows on the left by
 the corresponding adjoint rotation. The errors on their
 respective bonds keep exactly the same norms.
@@ -126,8 +135,21 @@ This is the contour and hop proof of
 at **9647cc9e9750dce12032b70c09b54101a56be60c** in the
 original unreflected spin coordinates of the double.
 The contour constants are uniform by the closed Wilson
-gap and the nearest-neighbor stencil. The distance can
-be the periodic graph distance of this rectangle, whose
+gap and the nearest-neighbor stencil. More explicitly
+the spectrum is in $[-7,-1/\sqrt2]\cup[1/\sqrt2,7]$
+by the [Wilson gap (2)–(3)](plaquette_low_mode_count.md).
+The boundary of $[1/4,8]+\mathrm i[-1,1]$ stays at
+distance at least $1/4$ from the spectrum. Conjugating
+the stencil by $e^{a\,\mathrm{dist}(x,\cdot)}$ changes
+it by norm at most $8(e^a-1)$ since phases on wrap
+bonds have modulus one. Choose $a$ with this change
+below $1/8$ and apply the inverse identity to get
+resolvent block bounds $8e^{-a\,\mathrm{dist}(x,y)}$
+using either sign of $a$. Integrating the resolvent
+difference on this contour gives the indicated convolution
+with two exponentially decreasing factors and one hopping
+error, uniformly on both doubled and shorter rectangles.
+The distance is the periodic graph distance, whose
 exponential row and column sums are uniformly bounded.
 By Cauchy–Schwarz the fourth mean of the parenthesized
 square root is at most $Cw^4$. Use the centered displacements
@@ -161,7 +183,23 @@ If $l=k$ use (2) with
 $\|\mathcal T^\dagger z\|^2\le\|z\|\|\mathcal B z\|$
 from singular bands (2), and $kv\le C_0+1$.
 Otherwise the squared localization error on each end
-is at most $C A e^{-2cl}$. The expected cost on the
+is at most $C A e^{-2cl}$. To check uniformity,
+the depth weight used in that proof changes only two
+time shifts, by at most $2(e^a-1)$ in total. Their
+reflected crossings join equal depths. The closed gap
+then bounds both weighted Wilson inverses at $\mathrm i t$
+by $2(1/2+t^2)^{-1/2}$, for small fixed $a$.
+The stencil difference across the inner end of the
+inclusion acts on its last slice, costing $e^{-a(l-1)}$
+after inserting the inverse depth weight. The two
+resolvent factors integrate against $dt/\pi$ for the
+sign, and the end input has squared row norm $C A$
+after integration. Telescoping the polynomial powers
+as in singular bands (3) costs at most
+$C_2^{n+1}\sqrt A e^{-a l}$ in norm, where the odd
+degree parameter $n\le1/v$ and $l=\lceil C_0/v\rceil$.
+Taking $a C_0>4\log C_2$ suffices after increasing $C_2$.
+The expected cost on the
 short interval below $v$ is at most
 $C v A l(v^4+u_0^4)$, by (2) on that interval.
 On $2^{h-1}v<|\lambda|\le2^h v$ it is at most
@@ -183,7 +221,18 @@ $$
                   +\frac{\tau^2 x}{(x^2+\tau^2)^2}.
 $$
 In particular $\tau^4=\log\beta/\beta$ and $1/d\le u_0$.
-At finite slice costs, which have probability one,
+The [slice argument §§3–4](overlap_cut_observation_dec19.md)
+at **10cbb0a4d5c80efa2aa88251fac3fe802d8468e7** applies.
+Indeed each spatial slice has positive least adjoint
+Laplacian eigenvalue almost surely by its Haar bound,
+and the full thermal law is absolutely continuous with
+respect to product Haar at every fixed cutoff. The slice
+recursion (4)–(5) there uses at most $2d$ powers on
+$d$ slices. At positive least eigenvalues it gives
+$F_I>0$ by the same propagation of a zero end row,
+with no uniform lower bound needed here. Hence $b$
+has positive imaginary part for $m<1$ and equals
+$2\Gamma$ for $m=1$. On this full-measure set,
 $$
  \boxed{\begin{aligned}
  \mathcal T^\dagger[\mathcal B^{-1}-f_\tau(\mathcal B)]\mathcal T
