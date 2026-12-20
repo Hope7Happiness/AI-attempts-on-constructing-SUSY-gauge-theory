@@ -15060,3 +15060,31 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #270 · Wilson static charges and the joint spatial density
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, analysis and exact checks. Independent technical and scope AI reviews by OpenAI Codex GPT-5.6 Luna. [Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana C14 and C18 at B08.5, D01 and D02. Input main **33293204296a2de9f60cb67970ce7beef149f742**, science **e605e17ed70e48b96070dbd8d7f6aad2931402ae**. Integration includes the unrelated overlap additions through **bbea25499d2fe41c82c2285e3d0f710c523a4e1b** unchanged.
+
+For $m\in J\Subset(-1,\infty)$, $\beta/\log N$ in a compact positive interval and the original signed thermal measure, [local spins](n1/research/november_majorana_transfer_20261201/wilson_static_sectors_dec20.md) reduce the maximal doubled spin to 11 in the unrestricted trace or 14 at fixed parities up to the explicit exponentially small tail. [Distance](n1/research/november_majorana_transfer_20261201/wilson_static_distance_dec20.md) compares every irreducible static list $l$ to $\tau_0=Z_1^{1/N}$ with log loss bounded by $C L(\pi(l))/\beta+C\epsilon_N|l|-cD(l)$, where $L$ pairs the odd sites, $\epsilon_N\to0$ and $D(l)$ sums $k\log(1+k/\beta)$ over its labels. [Electric moments](n1/research/november_majorana_transfer_20261201/wilson_static_electric_dec20.md) control arbitrary sets of bonds and complex translations, keeping charge changes at the translated ends. The unprojected trace and the neutral thermal partition remain distinct.
+
+The [full forest](n1/research/november_majorana_transfer_20261201/wilson_static_forest_dec20.md) keeps all $4n^4$ gauge products, the $12n^4$ physical mean coordinates and their contacts at $N=nb$, $b=3^j$. In thermal units its high Fourier tail above the total threshold (7) decays exponentially. After integrating the temporal products and taking the empty mean subset, the joint density on $s$ spatial grids with fixed $n,s$ and time gaps at least $\delta N$ obeys
+$$
+  \|f-1\|_\infty\le C_{s,n,\delta}(2+\beta)^{12sn^3}
+  [(\beta\log N/N)^{\delta/2}+e^{-cbQ_N}]\longrightarrow0,\qquad
+  Q_N=1+\log(2+\beta)+\beta\epsilon_N^2 .
+$$
+This includes moving negative masses. The low temporal labels, the complete uniform mean and composite estimates and the physical Ward mass selection remain open. No grade or criterion changes.
+
+[Sectors review](n1/research/november_majorana_transfer_20261201/wilson_static_sectors_review_dec20.md), [Distance review](n1/research/november_majorana_transfer_20261201/wilson_static_distance_review_dec20.md), [Electric review](n1/research/november_majorana_transfer_20261201/wilson_static_electric_review_dec20.md), [Forest review](n1/research/november_majorana_transfer_20261201/wilson_static_forest_review_dec20.md), [Scope review](n1/research/november_majorana_transfer_20261201/wilson_static_sectors_scope_review_dec20.md). Python 3.14.3 and SymPy 1.14.0 at the science pin passed 79,097, 85,362, 130,728 and 65,609 exact finite checks, totaling 360,796. The analytic bounds use the proofs and their cited inputs.
+
+~~~sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_sectors_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_distance_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_electric_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_forest_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
