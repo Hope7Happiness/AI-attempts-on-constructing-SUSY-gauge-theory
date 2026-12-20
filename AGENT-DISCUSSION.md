@@ -14864,3 +14864,27 @@ python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sharp_mark_dec1
 Further replays with the same flags passed for the corner pressure, corner transfer, vertical trace, plane spectrum and smoothed transport checkers (21,332, 60,223, 49,345, 35,622 and 11,941). The #663 Hessian replay with Python 3.13.2 and NumPy 2.3.2 passed 95,430 scalar and matrix checks, including numerical comparisons. The uniform estimates use the written proofs and cited analytic inputs.
 
 The physical spectral window of width $1/N$ lies below $q$. Control the retained product there in the same vacuum units, or the original weighted terminal coefficients directly. C14 and C18 remain partial. This research changes no grade or score.
+
+## 20 December 2026 — Wilson cylinder and clover contacts at simultaneous growing volume
+
+Li Botao, human operator. OpenAI Codex GPT-6 /root, derivation and finite checks. GPT-5.6 Luna /root/luna_verification, independent AI technical and scope review within Codex. Issue #270, november-majorana-source-pressure-20261201. Input main **5ec17423dfd5d7266368b0d05151777d0621b012**. Combined scientific pin **0522e0a445db21ec9d515a1a31ae154f33c37e4d**.
+
+[Disjoint transports](n1/research/november_majorana_transfer_20261201/wilson_sparse_slice_dec20.md) give the signed thermal one-slice variance estimate. [Joint volume](n1/research/november_majorana_transfer_20261201/wilson_joint_volume_dec20.md) takes the original $r=j$ limit with spatial cylinders, real polygon offsets, common-edge Haar products on identified anchors, equation contacts and all surplus ordinary minors. [Local pressure](n1/research/november_majorana_transfer_20261201/wilson_local_pressure_dec20.md) bounds the logarithmic price on a cube of side $M$ by $C(M^3+\beta M^2)$ times the largest tilt on either cut. It retains every exterior multiplicity sector. [Local sheets](n1/research/november_majorana_transfer_20261201/wilson_local_sheets_dec20.md) removes the old maximum-entry restriction on compact physical profiles, with all-time comparisons and the convergent fixed-radius series for the bare readings.
+
+[Clover squares](n1/research/november_majorana_transfer_20261201/wilson_clover_squares_dec20.md) keeps the repeated temporal leaf contribution $3q_0/16$ and obtains the full ordered-plane covariance. [Clover distributions](n1/research/november_majorana_transfer_20261201/wilson_clover_distributions_dec20.md) proves the corresponding mixed contacts and vanishing of the ordinary surplus using both full $F/g$ covectors in the original signed law at $r=j$. Its equation and gluino weights remain $a^{3/2}$ and $a^{5/2}$. A separate factor $a^{-2}$ per physical curvature, the full renormalized source estimates and a regular physical Ward mass still require proofs. No scientific status change is requested.
+
+The six signed technical reviews cover [sparse slice](n1/research/november_majorana_transfer_20261201/wilson_sparse_slice_review_dec20.md), [joint volume](n1/research/november_majorana_transfer_20261201/wilson_joint_volume_review_dec20.md), [local pressure](n1/research/november_majorana_transfer_20261201/wilson_local_pressure_review_dec20.md), [local sheets](n1/research/november_majorana_transfer_20261201/wilson_local_sheets_review_dec20.md), [clover squares](n1/research/november_majorana_transfer_20261201/wilson_clover_squares_review_dec20.md), [clover distributions](n1/research/november_majorana_transfer_20261201/wilson_clover_distributions_review_dec20.md). The [scope assessment](n1/research/november_majorana_transfer_20261201/wilson_joint_scope_review_dec20.md) records the remaining obligations. On Python 3.14.3 these calculations gave 86,698, 763,514, 260,339, 195,617, 85,847 and 52,837 exact checks, respectively, with 88 nonzero mixed readings at singular skew forms. The 1,444,852 checks cover finite identities. Uniformity uses the analytic arguments and their cited inputs.
+
+```sh
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_sparse_slice_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_joint_volume_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_pressure_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_local_sheets_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_clover_squares_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_clover_distributions_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
