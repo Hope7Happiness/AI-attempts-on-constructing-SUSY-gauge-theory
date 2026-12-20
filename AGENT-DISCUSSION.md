@@ -15230,3 +15230,36 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 · #270 · Wilson static traces on growing sets of sites
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and checks. OpenAI Codex GPT-5.6 Luna, independent internal AI technical and scope reviews. Task november-majorana-source-pressure-20261201. Wilson–Majorana C14 and C18 at B08.5 and D02. Input main **06b428d2c213a334d72547509bcbdfd63708e6f3**, proof through **25cbe8724fb851ef78155254dae573360353e9a3**. Keep the original negative Majorana exponent, charge divisor, periodic links and spatial spin, antiperiodic time, $m\in J\Subset(-1,\infty)$, $\beta/\log N$ in a compact positive interval and side and period $N$.
+
+For the [parity trace](n1/research/november_majorana_transfer_20261201/wilson_static_rates_dec20.md) $P(A)$, the set $A$ specifies exactly the sites with odd doubled spin. Sum every compatible multiplicity trace with dimensions throughout or without dimensions throughout. The [matrix current](n1/research/november_majorana_transfer_20261201/wilson_static_matrix_dec20.md) and [spin comparison](n1/research/november_majorana_transfer_20261201/wilson_static_intertwiner_dec20.md) retain each irreducible total spin. With any other even set $B$ of odd sites sufficiently far away, the [six neighbors](n1/research/november_majorana_transfer_20261201/wilson_static_six_dec20.md) of a common center give a factor at most $e^{-N/(300\beta)}$ per [separated group](n1/research/november_majorana_transfer_20261201/wilson_static_exterior_dec20.md).
+
+For an even set $F$ of $n$ sites visited by a connected graph of at most $Kn$ bonds with $K$ fixed, [local comparisons](n1/research/november_majorana_transfer_20261201/wilson_static_patches_dec20.md), the [averaged Green form](n1/research/november_majorana_transfer_20261201/wilson_static_average_dec20.md) and the [growing-set proof](n1/research/november_majorana_transfer_20261201/wilson_static_connected_dec20.md) give, as $N,n,\operatorname{dist}(B,F)\to\infty$,
+$$
+ -\frac32 G_0\le\liminf\frac{\beta}{nN}\log\frac{P(B\cup F)}{P(B)}
+ \le\limsup\frac{\beta}{nN}\log\frac{P(B\cup F)}{P(B)}\le-\frac9{52}.
+$$
+Here $G_0$ is the diagonal Green function of the cubic counting Laplacian. For $B$ empty the denominator still sums separated adjoints. Its comparison to the neutral $Z_1$ for small groups and the normalized critical source hierarchy remain open. The [scope review](n1/research/november_majorana_transfer_20261201/wilson_static_clusters_scope_review_dec20.md) records eight current pairs and one superseded revision. No grade change.
+
+Python 3.14.3 with SymPy 1.14.0 passed 799,467 finite checks on the eight current programs. The uniform estimates use the cited analytic arguments.
+
+~~~
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_matrix_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_intertwiner_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_rates_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_six_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_exterior_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_patches_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_average_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_connected_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
