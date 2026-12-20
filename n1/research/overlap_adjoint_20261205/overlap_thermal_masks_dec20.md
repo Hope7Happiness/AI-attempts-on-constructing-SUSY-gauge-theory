@@ -62,8 +62,21 @@ $[m^2+(1-m^2)v^2]^{1/4}$ at mass $m$ by the circle identity.
 In the upper bound integrate spatial links backwards using the
 $3(n-1)A$ distinct new links in the temporal plaquettes away
 from the seam, with the factor $\beta/2$ in the shifted bound.
-The incomplete Haar power costs $C(A+1)\log(1+\beta)\le CV$.
-The first two bounds also hold without the lower bound on $n$.
+To see the uniformity, denote the first two volume constants
+by $C_a,C_b$. Those first two estimates hold without the
+restriction on $n$. Subtracting them gives
+$$
+ \begin{aligned}
+ \log\frac{\int d\widehat\mu_\beta(F)}{\widehat Z_0}
+ &\le (C_a+C_b)V+(\tfrac92 A+\tfrac32)\log(1+\beta)\\
+ &\le (C_a+C_b)V+6AT
+ \le (C_a+C_b+6/C_1)V=:C_0 V .
+ \end{aligned}
+$$
+Here $\log(1+\beta)\le T\le n/C_1$ and $A\ge1$.
+On the two-copy circle of §2 below the temporal extent
+$2l$ is at least $n/9$, so $C_a+C_b+54/C_1$ suffices for
+both. Increase $C_0$ to that common value.
 
 ## 2. A common restriction for all temporal sewings
 
@@ -139,7 +152,17 @@ $$
 $$
 In fact restrict to the complement of (2)'s exception and to
 $p_m\ge e^{-C_4 V}$, with at least half of the integral retained
-by (1). The translated trace bound (4) and determinant bound (2)
+by (1). Explicitly take $C_4=C_0+2$. At every mass, including
+zero, the omitted integral from the determinant restriction is
+$$
+ \int_{\{p_m<e^{-C_4 V}\}}p_m\,d\widehat\mu_\beta(F)
+ \le e^{-C_4 V}\int d\widehat\mu_\beta(F)
+ \le e^{-2V}\widehat Z_0\le e^{-2V}\widehat Z_m(F).
+$$
+The slice exception loses at most $e^{-VT}\widehat Z_m(F)$
+by $p_m\le1$ and (2). The sum of these two fractions is
+below $1/2$. Replace $V$ throughout by $2l A$ for the
+two-copy case. The translated trace bound (4) and determinant bound (2)
 of [the same calculation](overlap_surface_trace_dec20.md) give
 an offset with $\sum_X\|W_{X,m}\|_1\le Cq A$ and
 $p_m\le e^{Cq A}\prod_X\sqrt{p_{XX,m}}$. At $m=0$ apply the
