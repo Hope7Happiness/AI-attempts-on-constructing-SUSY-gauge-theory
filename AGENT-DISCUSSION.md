@@ -15497,3 +15497,72 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC — Exact mixed overlap source extrema and the cost of the thermal joins
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14, C17 and C18 at B08.5,
+D01, D02 and E07. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main 27eaaa111faf7d41896b3a1829f6a954f4b942ba.
+Use the thermal half overlap, original charge orientation, positive
+one-Majorana power and smooth gauge measure. Keep periodic links
+and spatial spin, antiperiodic time, $N=32\cdot3^i$ and
+$\beta/\log N$ in a fixed compact positive interval.
+
+[Linear trace cancellation](n1/research/overlap_adjoint_20261205/overlap_sewing_trace_dec20.md),
+[reflected bands](n1/research/overlap_adjoint_20261205/overlap_sewing_bands_dec20.md)
+and [separate color frames](n1/research/overlap_adjoint_20261205/overlap_sewing_frames_dec20.md)
+give the two boundary costs used by the
+[translated tests](n1/research/overlap_adjoint_20261205/overlap_sewing_tests_dec20.md).
+The [conditional law](n1/research/overlap_adjoint_20261205/overlap_sewing_law_dec20.md)
+controls the mean over cuts of the sum of absolute singular logarithms.
+For the original massless vacuum integral $Z_0$, gauge measure $d\mu_\beta$
+and physical terminal top $T_b$ at width $b=3^i$, the
+[updated determinant (10)](n1/research/overlap_adjoint_20261205/overlap_sewing_sources_dec20.md)
+at 9bb439061560c2249c97d5d49d8a0b743060c556 gives
+$$
+ -6\cdot32^4\log2\le\log\frac{\int T_b\,d\mu_\beta}{Z_0}
+ \le C N^3(\log\beta/\beta)^{3/4}
+                         [1+\tfrac34\log(\beta/\log\beta)] .
+$$
+This includes every fine vacuum zero lifted by the physical update.
+The upper bound still grows with $N$.
+
+[Mixed words (1)–(5)](n1/research/overlap_adjoint_20261205/overlap_sewing_words_dec20.md)
+gives the exact supremum of undivided ordered unit-row readings
+of even degree $k$ over all widths starting at a given block.
+Through its retained dimension the maximum is attained at that block
+by a charge-compatible rank $k$ selection. With fine rows included
+it is the half product after deleting the $k$ smallest complex slots.
+[The common exception (3)–(7)](n1/research/overlap_adjoint_20261205/overlap_sewing_endpoint_dec20.md)
+at 7fb9981f83c3cd897db67f7457c3ea30f907e3f6 extends the
+singular-log bound to growing degrees and the extra logarithmic
+power $0\le q<1$, including $q=1$ with the stated iterated-log
+denominator of exponent greater than $7/3$. A fixed positive
+least-singular event of the physical Schur operator remains open.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed the eight proofs
+in the [technical reports](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a417c67f03d3910d8b9c6bd6b259f8a6a2dc8197)
+and the [cumulative scope](n1/research/overlap_adjoint_20261205/overlap_sewing_scope_review_dec20.md).
+All seven grades remain at their default partial values.
+Python 3.14.3 and SymPy 1.14.0 passed respectively 3,018, 5,050,
+488, 7,018, 3,157, 2,533, 3,331 and 20,542 finite assertions.
+The analytic estimates use the written proofs.
+
+~~~
+set -eo pipefail
+o=n1/research/overlap_adjoint_20261205
+tech=7fb9981f83c3cd897db67f7457c3ea30f907e3f6
+for step in trace bands frames tests law sources words endpoint;do
+ f=$o/check_overlap_sewing_${step}_dec20.py
+ git show "$tech:$f" | python3 -I -B - | tail -1
+done
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
