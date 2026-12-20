@@ -86,10 +86,11 @@ To see this smear the current with a real compact smooth spacetime
 test of integral one. The vacuum anticommutator with the adjoint
 of a spatial translate is compactly supported and smooth by graded
 locality and the energy bounds. Explicitly, for $A=J^0_\xi(g)$ with
-this test $g$ and spatial translates $A(\mathbf x)$, the function
-$
+this test $g$, spatial translates $A(\mathbf x)$ and vacuum
+expectation $\omega$, the function
+$$
  \omega(A(\mathbf x)^\dagger A)+\omega(A A(\mathbf x)^\dagger)
-$
+$$
 has two spatial spectral measures. In the first term the vector
 is $A\Omega$, in the second $A^\dagger\Omega$ with reversed
 momentum. Both are positive by the spectral theorem. Their sum
@@ -145,7 +146,8 @@ $$
  \tag{8}
 $$
 This defines $Q_\xi$ on $\mathcal D$ even on null relations by
-taking the limit of the same operators on each ket. By the stated input each fixed smeared field is continuous on
+taking the limit of the same operators on each ket. By the stated
+input each fixed smeared field is continuous on
 $\bigcap_{s\ge0}\operatorname{Dom}(1+H)^s$. Composing these
 bounds gives $\|A\psi\|_s\le C_{s,A}\|\psi\|_{\ell_{s,A}}$
 there for a finite index $\ell_{s,A}$, in particular for every
@@ -180,7 +182,7 @@ $$
 $$
 For sufficiency use $K_{R\bar\xi}=K_\xi$ and the positive-form
 inequality (2) there. Thus $\omega(\delta_\xi B)=0$ on all
-local words $B$, for $\omega$ the vacuum functional. The product
+local words $B$, where $\omega$ is as in §2. The product
 rule on $B^\dagger A$ gives
 $$
  \langle B\Omega,Q_\xi A\Omega\rangle
