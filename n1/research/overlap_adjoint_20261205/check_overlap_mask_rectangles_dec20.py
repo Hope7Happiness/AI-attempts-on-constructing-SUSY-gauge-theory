@@ -1,7 +1,7 @@
 """Rectangular thermal masks. Issue #305, Li Botao, OpenAI Codex GPT-6 /root."""
 from collections import Counter
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations, product
 from random import Random
 
 hits = Counter()
@@ -46,10 +46,15 @@ def intervals():
                                      and 2*ell-1-b-off in mirror
                                      and 2*ell-1-b in mirror for b in child))
                     test("mean splits", nsplit == u-1)
-                good = [k for k in counts if ell*k <= 2*u*len(starts)]
-                test("half offsets", 2*len(good) >= ell)
-                test("trace intersection", len(good) > ell//4)
-                for k in good:
+                # X is exactly the split-good set. For every possible
+                # maximal trace-bad set the retained indicator sum is >= 1.
+                X = {x for x,k in enumerate(counts) if ell*k <= 2*u*len(starts)}
+                test("half offsets", 2*len(X) >= ell)
+                for bad in combinations(range(ell), ell//4):
+                    n = sum(x not in bad for x in X)
+                    test("joint selection", n >= 1 and 4*n >= ell)
+                for x in X:
+                    k = counts[x]
                     test("child charge", 2*(k+len(starts))*ell
                          <= 2*(ell+2*u)*len(starts))
 

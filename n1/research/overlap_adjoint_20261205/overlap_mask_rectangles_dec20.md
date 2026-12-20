@@ -58,9 +58,22 @@ most $C q A$, where $q$ is the slab count and $A$ the
 spatial volume. At zero mass this follows by the same
 finite-offset limit there. At least three quarters of
 offsets have cost at most $4C q A$. This set intersects
-the prescribed half. Use the union over that half for the
-upper integral, increasing the common trace threshold in
-both comparisons. For a spatial cut the mean bound is
+the prescribed half. More explicitly, let $X$ be the
+prescribed set and $G(U)$ the offsets with this trace bound
+on a retained field $U$. For that field
+$$
+ |X\cap G(U)|\ge |X|+|G(U)|-l\ge l/4>0,\qquad
+ 1\le\sum_{\substack{x\in X\\\mathrm{offsets}}}
+                             \mathbf1_{\{x\in G(U)\}} .
+$$
+Insert the sum into the retained integral. Each summand
+is bounded by the product of the intrinsically restricted
+slab integrals at its own offset, times the original crossing
+price with the increased trace constant. The sum costs at
+most $l$ times the largest such product over $X$. This uses
+one good summand per field and never applies a second
+selection to $X\cap G(U)$. Increase the common trace
+threshold in both comparisons. For a spatial cut the mean bound is
 $C q B$ by descent §2 with $B$ the transverse volume and
 the positive comparison mass. The same argument applies.
 The lower comparisons hold for every fixed increased
@@ -83,7 +96,11 @@ mean number split over the offsets is at most $k a_j/l$.
 An interval of $u\le l$ sites is split exactly at the
 $u-1$ residues of its internal edges. The assertion holds
 across the seam as well. Require at most $2 k a_j/l$ splits,
-which keeps at least half the offsets. For each resulting
+which keeps at least half the offsets. **Take $X$ of §2 to
+be exactly this set**. There is no other prescribed set.
+The list of covering rectangles depends only on masks and
+earlier offsets. Thus this choice precedes all current
+field integrations. For each resulting
 piece take its two images in the doubled slab. Each image
 covers the corresponding internal faces, including the
 change of base under reversal. Each has half the original
