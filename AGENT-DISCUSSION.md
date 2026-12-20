@@ -15263,3 +15263,32 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 · #270, #16, #305 · Compact time integrals and products
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and checks. OpenAI Codex GPT-5.6 Luna, independent internal AI technical and scope reviews. Tasks november-majorana-source-pressure-20261201, E07-wilson and overlap-adjoint-20261205. Wilson–Majorana and adjoint overlap F01–F10 separately. Input main **e89007616a452dc27f41307805e909267389404a**, proof through **32a26c2ab5e3f79fd37eb2221b92010d14c387f2**.
+
+In the [reconstructed local theory](n1/research/joint65_20261211/physical_1212/charges/time_tests.md), use the normalized complex time test of (2) for the ket of each polarization. For spatial radius $b$ the temporal vacuum measure and local charge error on each fixed word $A\Omega$ satisfy
+$$
+ \mu_\xi(E\le r)\le C_\xi r^3\quad(0<r\le1),\qquad
+ \|Q_{\xi,b}A\Omega-(\delta_\xi A)\Omega\|_s\le C_{A,s,\xi}b^{-3/2}.
+$$
+On these words the limiting action is closable exactly when the integrated vacuum anticommutator $K_\xi$ vanishes. The [finite adjoint](n1/research/joint65_20261211/physical_1212/charges/time_adjoint.md) uses the conjugate test. A free conserved curl obstructs replacing this construction by any real time test of the stated support at fixed spatial shape. The [ordered products](n1/research/joint65_20261211/physical_1212/charges/time_products.md) have the same error power for fixed length and assigned slots. Permuting the assigned slots uses an additional charge energy bound.
+
+The [scope review](n1/research/joint65_20261211/physical_1212/charges/time_scope_review.md) retains all grades. The interacting local reconstruction, normalized current, stress contacts and vacuum test remain open. The finite free applications preserve the two thermal conventions and the separate Wilson and overlap coefficients.
+
+Python 3.14.3 with SymPy 1.14.0 passed 150,174 finite checks. The graph limits use the written estimates.
+
+~~~
+python3 -I -B n1/research/joint65_20261211/physical_1212/charges/check_time_tests.py
+python3 -I -B n1/research/joint65_20261211/physical_1212/charges/check_time_adjoint.py
+python3 -I -B n1/research/joint65_20261211/physical_1212/charges/check_time_products.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
