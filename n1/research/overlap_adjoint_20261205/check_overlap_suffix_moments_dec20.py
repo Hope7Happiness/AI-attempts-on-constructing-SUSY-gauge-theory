@@ -142,7 +142,24 @@ def exponents():
                 check("hard lower", g >= F(14, 79) > F(1, 9))
 
 
+def normalization():
+    for j in range(18):
+        b = 3**j
+        n = 32*b
+        for g in (F(1, 64), F(1, 2), F(1), F(10), F(30)):
+            for m in range(1, 51):
+                sigma = min(F(1), g*m/(2*n))
+                check("two mean rows", 1/(b*sigma) <= 64/g)
+                check("physical inverse", 1/(b*sigma) == 64/(2*n*sigma))
+                check("masked", (1+4*n*n*sigma**2)/sigma**2 <= 4*n*n*(1+1/g**2))
+                s0 = g/2
+                low = s0*m/(100*n)
+                check("low shift", low*low+F(1, n**4) <= s0*s0/(4*n*n)+F(1, n**4) <= 1)
+                check("hard edge unshifted", F(1)+F(1, n**4) > 1)
+
+
 if __name__ == "__main__":
+    normalization()
     paths()
     fractions()
     splitting()

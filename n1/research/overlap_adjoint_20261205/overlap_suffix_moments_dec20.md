@@ -253,8 +253,33 @@ on its domain and range, are bounded by $C N T^{1/2}$
 by normality and the hard separation for (1), with
 equality at $2N T^{1/2}$ for the full inverse in (2).
 Here and below changing the charge position by the real
-transports and scalar masks preserves the norm. In both
-cases $Y\le C N^\kappa$ on $\mathcal E$.
+transports and scalar masks preserves the norm.
+
+In detail each of the two mean rows is $Q_b/\sqrt b$
+by [the physical block §1](uv20_exact_blocking.md).
+In (1) keep both factors also on the hard part. Write
+$D_h^{-1}$ for this hard inverse, extended by zero,
+and $g>0$ for the lower bound of $2N\sigma$ on the hard
+complement from [the separated event §1](overlap_collective_gradients_dec19.md).
+By spectral calculus on that complement,
+$$
+ \frac{\sigma^{-1}}{(1+4N^2\sigma^2)^{-1/2}}
+      =2N\sqrt{1+(2N\sigma)^{-2}}\le2N\sqrt{1+g^{-2}}.
+$$
+Thus $|D_h^{-1}|\le2N\sqrt{1+g^{-2}}\,J$ also on the
+whole space. The norm bounds after the actual two mean
+rows, using $Q_b Q_b^*=1$, are
+$$
+ \begin{aligned}
+ (1):\quad Y&\le b^{-1}\|D_h^{-1}\|
+                           \le 2N/(bg)=64/g,\\
+ (2):\quad Y&\le b^{-1}\|D^{-1}\|
+                           =64\|G^{-1}\|\le64 C_0 N^\kappa .
+ \end{aligned}
+$$
+This gives $\kappa=0$ in (1). The same $b^{-1}$ multiplies
+every masked contraction below. There is no extra division
+by a vacuum factor.
 
 Expand both arguments in the masks through $L_*$.
 Group the terms by the **smaller** of their two lengths,
@@ -349,8 +374,18 @@ $$
 Indeed the original trace test implies the count restriction,
 and the lifted product in $B\,d\lambda$ on this event is at
 most $p^{[4q+2h]}$ against $d\mu_\beta$, since the lifted
-quartet factors $\sigma_i^2+V^{-1}$ are at most one for
-large $N$. Here $4q+2h$ is the original fixed low rank.
+quartet factors use **only the low** paired singular values.
+Explicitly, for upper height $s_0$ of the separated event,
+$$
+   B\,d\lambda=p_{\rm hard}
+         \prod_{\substack{i=1,\ldots,q\\\mathrm{low\ quartets}}}
+                     (\sigma_i^2+V^{-1})\,d\mu_\beta,\qquad
+   \sigma_i^2+V^{-1}\le s_0^2/(4N^2)+N^{-4}\le1
+$$
+for $N\ge\max(2,s_0)$. The $2h$ forced zeros are omitted
+in this lifted product. The hard spectrum, including any
+values equal to one, is **unshifted** in $p_{\rm hard}
+=p^{[4q+2h]}$. Here $4q+2h$ is the original fixed low rank.
 Thus sparse (2) gives (3) with exceptional integral at most
 $e^{-(1+\log N)^2} Z_0$ in these units. Use $X_P\le4q+2h$
 on that exception. Apply [origin (2)–(3)](overlap_collective_origins_dec19.md)
