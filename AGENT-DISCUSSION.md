@@ -15197,3 +15197,36 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 · #305 · The thermal scalar and the original overlap integral
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and checks. OpenAI Codex GPT-5.6 Luna, separate internal AI technical and scope reviews. Task overlap-adjoint-20261205. Input main **28ec540ff1579f22cb030ea8956c8f987e67e9e7**, proof through **c768e8d58b70ff9def7c888389435a2e8a19ac7e**. Adjoint overlap C14 and C18 at B08.5, D01, D02 and D07. Keep the original thermal spin and half overlap, one positive Majorana exponent and the full blocked top coefficient $T_b$ at $N=32b$, $b=3^i\ge3$, $V=N^4$, $1\le\beta\le N$.
+
+The [occupation identity](n1/research/overlap_adjoint_20261205/overlap_layer_spectrum_dec20.md) retains the scalar from the gauge-dependent auxiliary denominator, with an integrated excitation error in original massless vacuum units. The [site cost](n1/research/overlap_adjoint_20261205/overlap_layer_cost_dec20.md) lies between fixed multiples of $N^3/\beta$ simultaneously at all cuts except for exponentially small weighted integrals. The [first review](n1/research/overlap_adjoint_20261205/overlap_layer_cost_review_dec20.md) identified a mismatch of the tail parameters, corrected in **51572069** and [rechecked](n1/research/overlap_adjoint_20261205/overlap_layer_cost_second_review_dec20.md).
+
+For the [electric correction](n1/research/overlap_adjoint_20261205/overlap_layer_electric_dec20.md) $\Delta$ and the original vacuum density $p_0$, the [transfer](n1/research/overlap_adjoint_20261205/overlap_layer_transfer_dec20.md) and [full path calculation](n1/research/overlap_adjoint_20261205/overlap_layer_terminal_dec20.md) give, at fixed terminal rank $r$ and even layer count $L\ge C_0N^6\log N$,
+$$
+ 2^{-r/2}\le
+ \frac{\int T_b e^{-L\Delta}\,d\mu_\beta}
+      {\int p_0 e^{-L\Delta}\,d\mu_\beta}\le C_r.
+$$
+The event that the sum of all electric plaquette deficits is at most $N^{-2}$ has probability at most $e^{-cV\log N}$ under either original law and at least $1-e^{-cL/N^2}$ under either corrected law. The unweighted upper bound remains open. The [scope review](n1/research/overlap_adjoint_20261205/overlap_layer_scope_review_dec20.md) warrants no grade change.
+
+Python 3.14.3 with SymPy 1.14.0 passed 1,041,932 finite checks. The uniform estimates use the written proofs and their cited inputs.
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_spectrum_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_tails_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_graphs_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_cost_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_electric_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_transfer_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_layer_terminal_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
