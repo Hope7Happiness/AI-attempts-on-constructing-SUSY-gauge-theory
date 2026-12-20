@@ -85,10 +85,20 @@ $$
 To see this smear the current with a real compact smooth spacetime
 test of integral one. The vacuum anticommutator with the adjoint
 of a spatial translate is compactly supported and smooth by graded
-locality and the energy bounds. Its spatial Fourier density is
-bounded and dominates the projected smeared vacuum measure since
-the other term is a positive measure with reversed momentum. This
-uses positivity on arbitrary linear combinations, the hypothesis
+locality and the energy bounds. Explicitly, for $A=J^0_\xi(g)$ with
+this test $g$ and spatial translates $A(\mathbf x)$, the function
+$
+ \omega(A(\mathbf x)^\dagger A)+\omega(A A(\mathbf x)^\dagger)
+$
+has two spatial spectral measures. In the first term the vector
+is $A\Omega$, in the second $A^\dagger\Omega$ with reversed
+momentum. Both are positive by the spectral theorem. Their sum
+has a bounded density by Fourier inversion of the compact smooth
+function. The first measure alone is therefore bounded by that
+density, and it is the spatial projection of
+$|\widehat g(-E,p)|^2 d\mu_\xi$ in the convention of (4) there.
+This proves the domination within the positive reconstruction.
+It uses positivity on arbitrary linear combinations, the hypothesis
 of November [coreSchwarz, lines 24–33](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/SU5/Reconstruction/AllGrades/GChess.lean#L24-L33),
 blob `69d8e6889e919100388ba39dbf2999be4b83be92`, as verified
 in [the positive form (1)–(2)](zero_momentum.md#1-the-local-positive-form).
@@ -135,9 +145,11 @@ $$
  \tag{8}
 $$
 This defines $Q_\xi$ on $\mathcal D$ even on null relations by
-taking the limit of the same operators on each ket. Products of
-fields are continuous on the smooth energy space, with a finite
-loss of graph index for each word. Invariance, $Q_\xi\Omega=0$
+taking the limit of the same operators on each ket. By the stated input each fixed smeared field is continuous on
+$\bigcap_{s\ge0}\operatorname{Dom}(1+H)^s$. Composing these
+bounds gives $\|A\psi\|_s\le C_{s,A}\|\psi\|_{\ell_{s,A}}$
+there for a finite index $\ell_{s,A}$, in particular for every
+$\psi=Q_{\xi,b}\Omega$ with the same constant. Invariance, $Q_\xi\Omega=0$
 and the graded action on products follow from (7)–(8).
 The conclusion holds for any normalized smooth tests with these
 supports obeying (3), with constants independent of $b$.
@@ -157,7 +169,7 @@ without any change of spinor basis.
 
 ## 3. The exact obstruction to closability
 
-For the same temporal smear $J^0_\xi(g)$ of integral one as in
+For the same spacetime smear of the temporal component $J^0_\xi(g)$ of integral one as in
 [the local positive form](zero_momentum.md#1-the-local-positive-form),
 let $K_\xi$ be its spatially integrated vacuum anticommutator with
 its adjoint. Then
