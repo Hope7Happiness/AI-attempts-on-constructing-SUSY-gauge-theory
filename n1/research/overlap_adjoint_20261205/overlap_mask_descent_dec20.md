@@ -6,7 +6,7 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, 20 December 2026 UTC.
 Input main **83483ea3ca07b499f83b1ec59b0d5e41b7857a74**.
 
 Use [thermal masks (1)–(6)](overlap_thermal_masks_dec20.md)
-at **80087eabe54ad18080182a748acfb401d5426e11**. In particular
+at **c24b503708da6f1dbda8d17421688c864af40b99**. In particular
 $n$ is time length, $A$ is spatial volume, $V=nA$,
 $N_*=2+\beta+\max_i n_i$, $T=1+\log N_*$. All periods are
 even and at least four. Take the same small positive tilt
@@ -107,8 +107,8 @@ can use the parent $T$. The factor $2l$ in converting the
 sum to a maximum costs at most $C T$ in the log.
 
 For a spatial cut take the set $p_v\ge e^{-C_2 V}$,
-carrying at least half the tilted integral by thermal masks
-(1). The same holds on two copies with the volume changed.
+carrying at least half the tilted integral by the discarded
+integral in thermal masks §2, with $C_2=C_0+2$ there. The same holds on two copies with the volume changed.
 Use [trace (4)](overlap_surface_trace_dec20.md) as in
 [pressure §1](overlap_surface_pressure_dec20.md), with
 period $d$ or $2l$. For a fixed uniform offset average, the
