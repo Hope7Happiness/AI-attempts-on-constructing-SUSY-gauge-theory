@@ -18,7 +18,9 @@ where $M=N/2$. There is no spatial restriction on those slices.
 The following extension also applies without matching. Assume
 only finite $S_A$ on a half with positive internal weight. This
 omits a Haar-null set by link §4. We use two possible Fourier
-lengths, with $T=1+\log N$ as in the matched estimate:
+lengths. Here $J$ denotes the positive integer in the Fourier
+projection $P_J$ throughout, and $T=1+\log N$ as in the
+matched estimate.
 $$
  \begin{array}{c|c|c}
    \text{condition}&J&D_*\\ \hline
@@ -181,8 +183,20 @@ Pad the rest by ones.
 Multiply the last $r$ rows and columns by $J^{-1/2}$.
 The new matrix has bounded norm. The volume of its last
 $r$ columns is at most $C^r$. For the first $D_*$ columns
-the Gram matrix is $X_{AB}^\dagger X_{AB}$ plus a positive
-matrix of rank at most $r$. In decreasing order its first
+write $B_{21}$ for the lower-left block in (3) after the
+unitary change of frame and padding, before scaling.
+Those columns, stacked in the two summands, and their Gram
+matrix are exactly
+$$
+ \binom{X_{AB}}{J^{-1/2}B_{21}},\qquad
+ \begin{pmatrix}X_{AB}^\dagger&J^{-1/2}B_{21}^\dagger\end{pmatrix}
+ \binom{X_{AB}}{J^{-1/2}B_{21}}
+       =X_{AB}^\dagger X_{AB}+J^{-1}B_{21}^\dagger B_{21}.
+$$
+The added term is positive of rank at most $r$ because
+$B_{21}$ has $r$ rows. The upper-right block does not occur
+in these columns. No Hermiticity of the update is used.
+In decreasing order of the eigenvalues of the Gram matrix its first
 $r$ eigenvalues are at most $C^2$. Each subsequent one is
 at most the eigenvalue $r$ places earlier in the unperturbed
 list by min–max on the kernel of the addition. The volume

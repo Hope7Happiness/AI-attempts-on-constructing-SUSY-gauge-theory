@@ -4,7 +4,7 @@ Li Botao, operator. OpenAI Codex GPT-6. No Haar quadrature.
 from collections import Counter
 from itertools import combinations
 from sympy import (I, Rational as R, Matrix, diag, eye, zeros, cancel,
-                   sqrt, simplify, symbols, expand, Poly)
+                   sqrt, simplify, symbols, expand, Poly, QQ_I)
 hits = Counter()
 
 
@@ -78,6 +78,14 @@ def spins():
             eq("rotated F", z*f.inv()*z.H, f.inv())
 
 
+def gaussian(x):
+    return x.applyfunc(expand).to_DM().convert_to(QQ_I).to_sparse()
+
+
+def adjoint(x):
+    return gaussian(x.to_Matrix().H)
+
+
 def augmented():
     for n in (1, 2, 3):
         for s in range(4):
@@ -86,25 +94,34 @@ def augmented():
             a = f+f.H
             b = a+I*t*t.H
             c = 2*eye(n)-a+I*t.H*t
-            base = diag(b, -c)
-            tr = diag(t, t.H)
+            base = gaussian(diag(b, -c))
+            tr = gaussian(diag(t, t.H))
             vp = diag(*[((1+I*(i+s))/(1-I*(i+s))) for i in range(n)])
             vm = eye(n)
-            cp = (vp+vm)/2
-            l = eye(n).col_join(I*vm)
-            p = cp.inv()*(-I*vp).row_join(eye(n))
+            cp = gaussian((vp+vm)/2)
+            l = gaussian(eye(n).col_join(I*vm))
+            p = cp.inv()*gaussian((-I*vp).row_join(eye(n)))
+            left, right, bi = tr*l, p*adjoint(tr), base.inv()
+            x = gaussian(eye(n))+right*bi*left
             for r in range(1, 2*n+1):
-                y = Matrix(2*n, r, lambda i, j: ((i+2*j+s) % 3)-1+I*(j-i))
-                u = eye(2*n)[:, :r]
-                big = base+tr*l*p*tr.H+y*u.H
-                z = eye(n+r)+p.col_join(u.H*tr.H.inv())*tr.H*base.inv()*(tr*l).row_join(y)
-                w = block(eye(n)+p*tr.H*base.inv()*tr*l,
-                          p*tr.H*base.inv()*y, u.H*base.inv()*tr*l,
-                          eye(r)+u.H*base.inv()*y)
-                eq("block order", z, w)
-                eq("complete update", big.det(), base.det()*w.det())
-                rescale = diag(eye(n), eye(r)/3)
-                eq("row restoration", 9**r*(rescale*w*rescale).det(), w.det())
+                y = gaussian(Matrix(2*n, r, lambda i, j:
+                             ((i+2*j+s) % 3)-1+I*(j-i)))
+                ut = gaussian(eye(2*n)[:r, :])
+                big = base+left*right+y*ut
+                z = gaussian(eye(n+r))+right.vstack(ut)*bi*left.hstack(y)
+                w = x.hstack(right*bi*y).vstack(
+                    (ut*bi*left).hstack(gaussian(eye(r))+ut*bi*y))
+                eq("block order", (z-w).to_Matrix(), zeros(n+r))
+                test("complete update", big.det() == base.det()*w.det())
+                rescale = gaussian(diag(eye(n), eye(r)/3))
+                scaled = rescale*w*rescale
+                test("row restoration", 9**r*scaled.det() == w.det())
+                cols = scaled[:, :n]
+                lower = ut*bi*left
+                diff = adjoint(cols)*cols-adjoint(x)*x
+                eq("first-column Gram", (9*diff-adjoint(lower)*lower).to_Matrix(),
+                   zeros(n))
+                test("Gram addition rank", diff.rank() <= r)
 
 
 def pfaffian(a):
