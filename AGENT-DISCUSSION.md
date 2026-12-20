@@ -14978,3 +14978,33 @@ python3 -I -B docs/maintenance/research_index.py --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root.
+## 20 December 2026 UTC · #305 · Uniform overlap face costs and rare small margins
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and checks. Independent AI technical reviews and separate scope audits by OpenAI Codex GPT-5.6 Luna. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap C14, C18 and E07 with B08.5, D01 and D02. Input main **83483ea3ca07b499f83b1ec59b0d5e41b7857a74**, final science **00a471b1109ae9bcd1735879385ffe8bd883deda**.
+
+On $N=32\cdot3^i$, $V=N^4$, $0\le\beta\le N$, $0\le m\le1$, use the original thermal, spatially periodic, one-Majorana measure. The [unequal thermal masks](n1/research/overlap_adjoint_20261205/overlap_thermal_masks_dec20.md) and [normalized descent](n1/research/overlap_adjoint_20261205/overlap_mask_descent_dec20.md) compare normalized tori at the physical spin signs on each child. The spatial lower bound uses a positive mass and its own unmarked comparison. For $M$ distinct faces let $D_*=\max(1,(V/M)^{1/7})$, $T_u=1+\log(2+\beta+u)$ and $S(F)$ be the sum of the original deficits times $\beta$ plus inverse cosine margins. The [unrestricted mask bound](n1/research/overlap_adjoint_20261205/overlap_unrestricted_masks_dec20.md) and [inverse margin tail](n1/research/overlap_adjoint_20261205/overlap_unrestricted_collar_dec20.md) give
+$$
+ \log\mathbb E_m e^{cS(F)}\le C V T_{D_*}^2/D_*,
+ \qquad
+ \sup_f\mathbb E_m[\mathbf1_{s_f<s_*/2}s_f^{-p}]
+ \le C_p(1+\beta)^{p-7/6}(1+\log(2+\beta))^{7/3}
+ \quad(0<p<7/6).
+$$
+Here $s_*$ is the identity margin. No small-mode count is imposed. The [translated rectangles](n1/research/overlap_adjoint_20261205/overlap_mask_rectangles_dec20.md) of time width $r_4$ cost $C[|\mathcal Q|+N^3 T_N^3+r_4N^{5/2}T_N^2+\sqrt{Vr}\,T_N^{3/2}]$ in log vacuum units, including deletion of the least $r$ complex singular slots. The total mass of the deleted product relative to the vacuum still needs a uniform bound for the physical source application.
+
+Reviews retained in order of their subject include [initial thermal review](n1/research/overlap_adjoint_20261205/overlap_thermal_masks_review_dec20.md), [thermal clarification](n1/research/overlap_adjoint_20261205/overlap_thermal_masks_second_review_dec20.md), [descent](n1/research/overlap_adjoint_20261205/overlap_mask_descent_review_dec20.md), [sparse cost](n1/research/overlap_adjoint_20261205/overlap_unrestricted_masks_review_dec20.md), [inverse margin](n1/research/overlap_adjoint_20261205/overlap_unrestricted_collar_review_dec20.md), [initial rectangle review](n1/research/overlap_adjoint_20261205/overlap_mask_rectangles_review_dec20.md), [initial scope audit](n1/research/overlap_adjoint_20261205/overlap_thermal_rectangles_scope_review_dec20.md), [offset clarification](n1/research/overlap_adjoint_20261205/overlap_mask_rectangles_second_review_dec20.md), [final scope audit](n1/research/overlap_adjoint_20261205/overlap_thermal_rectangles_scope_second_review_dec20.md). The revised proof exhibits the two-volume determinant-tail estimate and takes the prescribed offsets to be exactly the geometric set before the fieldwise trace selection. The trace bound used here is fieldwise by [surface trace (4)](n1/research/overlap_adjoint_20261205/overlap_surface_trace_dec20.md). The scope reports cover five proof pairs and six ledger clauses. Their original local review names acquire the suffix _dec20 in the links above. No grade or status change. Physical source ratios, the full induction and the complete source-weighted force remain open.
+
+Python 3.14.3. The five exact replays at the final science pin gave 32,688, 356,170, 24,489, 12,630 and 198,253 checks, totaling 624,230. Uniform integral estimates use the analytic proofs.
+
+~~~sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_thermal_masks_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_mask_descent_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_unrestricted_masks_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_unrestricted_collar_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_mask_rectangles_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
