@@ -212,12 +212,25 @@ $$
  \sum_{F\ {\rm indicated\ sets}}\frac{P(B\cup F)}{P(B)}
                         \le e^{-c'n_*Nh}                             \tag{6}
 $$
-for large $N$, by the geometric sum with ratio
-$N^3e^{-cNh}$. The same estimate with a smaller $c'$ holds
-for a collection of separated components each satisfying
-the size and graph conditions, with total size at least
-$n_*$. Delete the components successively with the others
-in the exterior, counting each union once. No statistical
+for large $N$. Indeed for total size $j$ there are at most
+$\binom{N^3}{j}\le (N^3)^j$ sets, including all disconnected
+sets. A witnessing graph is never part of the summand.
+Thus the left side is at most
+$$
+ \sum_{\substack{j\ge n_*\\{\rm total\ sizes}}}
+       (N^3e^{-cNh})^j
+ =\frac{(N^3e^{-cNh})^{n_*}}{1-N^3e^{-cNh}}
+ \le e^{-c'n_*Nh},
+$$
+since $3\log N+\log 2\le(c-c')Nh$ eventually and the
+denominator is at least $1/2$. The same bound applies
+to distinct unions of separated components each satisfying
+the size, graph, evenness and separation conditions, with
+total size at least $n_*$. For each union choose one such
+decomposition. Delete its components successively with the
+others in the exterior to get $e^{-cjNh}$ for total size $j$.
+The same count applies regardless of how many decompositions
+exist. No statistical
 independence is used.
 
 For $a_l=d_l$ this bounds the uniform absolute error upon

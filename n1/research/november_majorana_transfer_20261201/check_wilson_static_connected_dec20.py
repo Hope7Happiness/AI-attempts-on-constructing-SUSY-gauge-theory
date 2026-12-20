@@ -2,7 +2,7 @@
 from collections import Counter
 from fractions import Fraction as Q
 from itertools import combinations, product
-
+from math import comb
 from sympy import Matrix
 
 counts = Counter()
@@ -91,6 +91,19 @@ def spin_energy():
         check("doubled", k*k <= 4*Q(k*(k+2), 4))
 
 
+def unions():
+    for N in range(2, 5):
+        size = N**3
+        for j in range(size+1):
+            check("all supports", comb(size, j) <= size**j)
+    sites = range(8)
+    parts = [frozenset(x) for j in (2, 4) for x in combinations(sites, j)]
+    decompositions = Counter(a | b for a, b in combinations(parts, 2) if not a & b)
+    check("multiple witnesses", max(decompositions.values()) > 1)
+    for j in (4, 6, 8):
+        check("one per union", sum(len(a) == j for a in decompositions) == comb(8, j))
+
+
 def comparison():
     for d in range(1, 128):
         for m in range(1, 30):
@@ -108,6 +121,7 @@ def comparison():
 
 if __name__ == "__main__":
     paths()
+    unions()
     spin_energy()
     comparison()
     print(dict(counts))
