@@ -15624,3 +15624,64 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC — Perimeter tails and the original overlap spectrum
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap C14 and C18 at B08.5, D01
+and D02. Li Botao, operator. OpenAI Codex GPT-6 /root. Input main
+3b406b13ce754b73f3da17b249a471f61a8f1258. Keep periodic links and
+spatial spin, antiperiodic time, original smooth collar and positive
+Majorana exponent, $N=32\cdot3^i$, $V=N^4$, $\beta=4/g^2$ with
+$\beta/\log N$ in a compact positive interval and $\ell=1+\log\beta$.
+
+The [path tilt](n1/research/overlap_adjoint_20261205/overlap_path_tilt_dec20.md) and
+[perimeter proof](n1/research/overlap_adjoint_20261205/overlap_path_perimeter_dec20.md) give a bounded
+exponential moment for $\beta|1-U_I|^2/L$ up to a constant in the
+exponent, with $U_I$ the fundamental rectangle of longer side $L$.
+The pure Wilson and pure overlap applications and the all-antiperiodic
+Wilson application at $\beta^{-1}\le m\le1/2592$ have separate laws.
+The [periodic frame](n1/research/overlap_adjoint_20261205/overlap_path_frames_dec20.md),
+[relative form](n1/research/overlap_adjoint_20261205/overlap_path_form_dec20.md) and
+[singular floor](n1/research/overlap_adjoint_20261205/overlap_path_floor_dec20.md) use a restricted
+event. The [Wilson sign application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270)
+at $1/r\le |m|\le1/2592$ holds only on that event at frame length $r$.
+
+Independently, [translated tails](n1/research/overlap_adjoint_20261205/overlap_path_law_dec20.md)
+under the actual overlap vacuum, mass coefficients and terminal top
+give [color rows](n1/research/overlap_adjoint_20261205/overlap_path_rows_dec20.md) and a
+[Hermitian extension](n1/research/overlap_adjoint_20261205/overlap_path_lift_dec20.md). With
+$\rho=\ell^{53/4}\beta^{-5/8}$, the [physical spectrum](n1/research/overlap_adjoint_20261205/overlap_path_spectrum_dec20.md)
+has at most $CV(t+\rho)^4$ complex slots through singular height $t$,
+including zeros, outside the stated exceptional sets. The count
+divided by $Vt^4$ tends to $6/\pi^2$ when $t\to0$ and $\rho/t\to0$.
+The [response](n1/research/overlap_adjoint_20261205/overlap_path_response_dec20.md)
+at a4457c8c815d3437b3d3fb05a54c02c55f1a3146 gives vanishing absolute
+first-response error at $m=\beta^{-6/5}$ and vanishing one-mark
+erasure error at $j=\lceil V\beta^{-12/5}\rceil$.
+The first mark, resolution $1/N$ and uniform massless terminal
+normalization remain open.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed the ten proofs in
+a8dfde97236b2be98768b22ac64cd72aa873936e and the
+[scope](n1/research/overlap_adjoint_20261205/overlap_path_scope_review_dec20.md)
+in 08e73e5d0fd92b1938a6948049ebf493ae426925. Grades unchanged.
+Python 3.14.3 passed 10,034, 28,262, 285,008, 11,268, 18,471, 36,935,
+3,156, 497, 7,758 and 19,968 finite assertions. The proofs supply
+the analytic estimates.
+
+~~~
+set -eo pipefail
+o=n1/research/overlap_adjoint_20261205
+for step in tilt perimeter frames form floor law rows lift spectrum response;do
+ python3 -I -B "$o/check_overlap_path_${step}_dec20.py" | tail -1
+done
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
