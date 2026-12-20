@@ -132,6 +132,31 @@ def finite_convolution():
             check(k*(inv*mark) == f*mark)
 
 
+def imaginary_marks():
+    # The countertest with a real rotation has a genuine linear cost.
+    a, b = Rational(3, 5), Rational(4, 5)
+    h = Matrix.diag(a+I*b, a-I*b)
+    x = Matrix.diag(I, -I)
+    check(x.H == -x and (h.H*h).expand() == Matrix.eye(2))
+    check((x*h).trace().expand()/2 == -b)
+    check((I*x*h).trace().expand()/2 == -I*b)
+    check(((I*x)**2*h).trace().expand()/2 == a)
+    # The real part of the exponent is log modulus of the exponential.
+    y = Matrix([[0, 1], [-1, 0]])
+    z = Matrix([[0, I], [I, 0]])
+    factors = [h, a*Matrix.eye(2)+b*y, a*Matrix.eye(2)+b*z, h.H]
+    for axes in product((x, y, z), repeat=4):
+        for signs in product((-1, 1), repeat=4):
+            f, df = Matrix.eye(2), zeros(2)
+            for j, (u, gen, sign) in enumerate(zip(factors, axes, signs)):
+                g, dg = (u, gen*u) if sign == 1 else (u.H, -u.H*gen)
+                df = df*g+(j+1)*f*dg
+                f = f*g
+            derivative = df.trace().expand()
+            check(derivative.as_real_imag()[1] == 0)
+            check((I*derivative).as_real_imag()[0] == 0)
+
+
 def contacts():
     c = Matrix([[0, 1], [0, 0]])
     for b in (Rational(1, 5), Rational(7, 4), 4):
@@ -164,5 +189,6 @@ def contacts():
 if __name__ == "__main__":
     sign_tests()
     finite_convolution()
+    imaginary_marks()
     contacts()
     print("PASS", checks)

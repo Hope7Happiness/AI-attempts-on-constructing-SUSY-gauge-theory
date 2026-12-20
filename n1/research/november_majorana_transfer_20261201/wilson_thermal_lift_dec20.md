@@ -201,9 +201,25 @@ $$
  \left|\log\frac{|v(U')w(U',Y)|}{v(U)w(U,Y)}\right|
                        \le C_J\beta\sum_{e\ {\rm bonds}}u_e^2 .}    \tag{5}
 $$
-Indeed multiply all displacements by the same parameter in
-$[0,1]$. Every half trace is real along the corresponding
-real rotations so the first derivative has zero real part.
+For a face or kernel write $f(z)$ for the half trace obtained
+by replacing the links by $e^{z u_e X_e}U_e$ at fixed directions,
+using inverses on backward links. Then $f(t)$ is real for real
+$t$, hence $f'(0)$ is real. It is the **imaginary** argument
+$z=\mathrm i t$ that occurs in (5). For either coefficient
+$\alpha=\beta,r$,
+$$
+ \left.\frac{d}{dt}\log|\exp(\alpha f(\mathrm i t))|
+                     \right|_{t=0}
+              =\alpha\operatorname{Re}(\mathrm i f'(0))=0 .
+$$
+For example $X=\mathrm i\sigma_3$ and $H=e^{\mathrm i\theta\sigma_3}$
+give
+$\operatorname{tr}_{\mathbf2}(e^{\mathrm i t u X}H)/2=
+\cosh(tu)\cos\theta-\mathrm i\sinh(tu)\sin\theta$.
+The [first review](wilson_thermal_lift_first_review_dec20.md)
+instead took $X=\sigma_3$, Hermitian, and the logarithm of the
+modulus of a trace in place of its exponential. Real rotations
+can indeed have a linear cost.
 On a face the second derivative is bounded by
 $4e^4\sum_{e\in f}u_e^2$ by the product rule, using inverses on
 backward links. For a single auxiliary kernel the bound is
@@ -218,6 +234,6 @@ rotations still has the original trace. No pointwise sign of the
 spacetime Pfaffian follows.
 
 [Exact checks](check_wilson_thermal_lift_dec20.py) test the exterior
-signs, sign averages, inversion, positive shifts and contacts.
+signs, sign averages, inversion, real and imaginary derivatives, positive shifts and contacts.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
