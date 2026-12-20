@@ -15121,3 +15121,42 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #270 · Low static spins and the two-site parity test
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, calculations and exact finite checks. Independent AI technical and separate scope reviews by OpenAI Codex GPT-5.6 Luna. [Issue #270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/270), november-majorana-source-pressure-20261201, Wilson–Majorana C14 and C18 at B08.5, D01, D02. Input main **4cc6811a73ec4b481b9fa2ce27d9e199f4e9358e**, integrated with **fbd016ff2ddb5e45cb4bae7b65c58f6e9e59c8b4**, science **443207d07e6bdbba143bafa679d1293b97701e9a**.
+
+Use the original signed thermal law with spatial side and time period $N$, $m$ in a compact subset of $(-1,\infty)$ and $\beta/\log N$ in a compact positive interval. A [cube filling](n1/research/november_majorana_transfer_20261201/wilson_cube_filling_dec20.md) and [replacement](n1/research/november_majorana_transfer_20261201/wilson_cube_replacement_dec20.md) give [local flatness](n1/research/november_majorana_transfer_20261201/wilson_cube_flatness_dec20.md) at specified static charges. The [two half steps](n1/research/november_majorana_transfer_20261201/wilson_cube_paths_dec20.md) and [occupation estimate](n1/research/november_majorana_transfer_20261201/wilson_cube_occupation_dec20.md) remove the [local Fock charge](n1/research/november_majorana_transfer_20261201/wilson_cube_charge_dec20.md) against bounded link and spectator matrices. At [local maxima](n1/research/november_majorana_transfer_20261201/wilson_static_maxima_dec20.md), the [electric spectrum](n1/research/november_majorana_transfer_20261201/wilson_static_reality_dec20.md) and [current identity](n1/research/november_majorana_transfer_20261201/wilson_static_current_dec20.md) control unscaled derivatives. The [unit-flow comparison](n1/research/november_majorana_transfer_20261201/wilson_static_flow_dec20.md) gives $p(p-k)\ge0$ at doubled spin $k\ge p$, where $p=1$ allows all changes and $p=2$ fixes all parities. [Separation](n1/research/november_majorana_transfer_20261201/wilson_static_separation_dec20.md) uses simultaneous highest-spin projections at the neighbors of a zero of the potential. For every fixed separation, [exclusion](n1/research/november_majorana_transfer_20261201/wilson_static_exclusion_dec20.md) bounds the exponential moment of the number of violations. The unrestricted trace retains only separated fundamentals. At prescribed parities only the assigned fundamentals and isolated adjoints remain, with exponentially small error in the retained trace at identity.
+
+The [finite-cluster potential](n1/research/november_majorana_transfer_20261201/wilson_static_potential_dec20.md) allows bounded deficits on the $1/\beta$ scale. Restoring both endpoint parities gives a separate high-ratio estimate at a larger cutoff. Let $E$ sum all even lists and $P(x,y)$ sum all lists odd precisely at the two indicated sites, with the same multiplicity convention throughout. For the lattice unit-flow resistance $R(x,y)$ at any fixed displacement the [two-parity theorem](n1/research/november_majorana_transfer_20261201/wilson_static_parities_dec20.md) gives
+$$
+ -3R(x,y)/2-o(1)\le (\beta/N)\log(P(x,y)/E)
+                            \le R(x,y)/2+o(1).
+$$
+For nearest neighbors a strict upper limit below $1/6$ is equivalent to $E/Z_1-1\le e^{-cN/\beta}$ for some $c>0$, with $Z_1$ the actual neutral thermal partition. The [scope review](n1/research/november_majorana_transfer_20261201/wilson_static_cubes_scope_review_dec20.md) leaves that strict inequality, the unrestricted odd contributions, signed critical source bounds and the full trajectory open. No score change.
+
+Python 3.14.3 with SymPy 1.14.0 passed 389,578 exact finite checks. The uniform bounds rely on the analytic proofs. Replay after integrating the reviews and regenerating the research index follows.
+
+~~~
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_filling_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_replacement_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_flatness_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_paths_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_occupation_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_cube_charge_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_maxima_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_reality_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_current_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_flow_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_separation_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_exclusion_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_potential_dec20.py
+python3 -I -B n1/research/november_majorana_transfer_20261201/check_wilson_static_parities_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
