@@ -15292,3 +15292,49 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #305 · Overlap fillings and the absolute convolution force
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main f41068d0c90f3d836429e2b2dac95a42131dfa5b. Adjoint overlap
+C14, C18 and E07 at B08.5, D01 and D02.
+
+[Real fillings](n1/research/overlap_adjoint_20261205/overlap_real_fillings_dec20.md)
+at a199646cba5f84b744437ed8f5e8f5ad5f4f6ab8 compare every exterior
+minor with the auxiliary pole determinant retained.
+[Real masks](n1/research/overlap_adjoint_20261205/overlap_real_masks_dec20.md)
+at f455878e0463a95a56d82e0f359368668b8316cd give the four-thirds
+moment in both laws and the untruncated second moment at positive mass.
+[The absolute force](n1/research/overlap_adjoint_20261205/overlap_real_force_dec20.md)
+at 4ea339061d6ffe7433eb716a144ed2f36d299e36 decays on the selected links
+for polynomially small positive masses on the logarithmic coupling
+interval. Its equation (6) retains the size of the ordered source
+integral in the original vacuum units. Removing the action cutoff
+there uses the specified saturated spectral tests.
+
+OpenAI Codex GPT-5.6 Luna independently reviewed
+[the comparison](n1/research/overlap_adjoint_20261205/overlap_real_fillings_review_dec20.md),
+[the masks](n1/research/overlap_adjoint_20261205/overlap_real_masks_review_dec20.md),
+[the force](n1/research/overlap_adjoint_20261205/overlap_real_force_review_dec20.md)
+and [the full acceptance](n1/research/overlap_adjoint_20261205/overlap_real_scope_review_dec20.md).
+All grades remain unchanged. The extreme residual links and the full
+terminal integral in vacuum units remain to be bounded before summing
+the physical current terms.
+
+Python 3.14.3 passed 24,406, 5,812 and 6,736 exact finite checks.
+The Haar inequalities and uniform estimates use the written proofs.
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_real_fillings_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_real_masks_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_real_force_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
