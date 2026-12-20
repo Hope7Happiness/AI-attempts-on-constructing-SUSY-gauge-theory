@@ -179,7 +179,28 @@ $$
                                                                     \tag{4}
 $$
 Only $\widehat R_A-\widehat Z_A$ and its partner are required
-to have finite rank. The numerator may be singular.
+to have finite rank. The numerator may be singular. In detail
+if $1+K$ denotes the combined operator in (4), then
+$$
+ K=(\widehat Z_A+\widehat Z_B)^{-1}
+   [(\widehat R_A-\widehat Z_A)+(\widehat R_B-\widehat Z_B)],
+ \qquad \operatorname{rank}K\le12N^4 .
+$$
+The range of $K$ plus that of $K^\dagger$ is finite and
+reduces $1+K$, which is identity on the orthogonal complement.
+Define the determinant on that finite sum. Enlarging it by
+any finite space of extra directions leaves the determinant
+unchanged. The same definition commutes with unitary changes
+of frame. For the cycling used in (2), if $D$ is finite rank
+and $B$ bounded between the relevant spaces, write $D=LM$
+through a finite coordinate space. Both $\det(1+BD)$ and
+$\det(1+DB)$ reduce to $\det(1+MBL)$ by finite elimination
+on the ranges and adjoint ranges of the factors through this
+coordinate space. Hence (4) uses no regularization limit.
+The square root of the absolute value is the continuous
+nonnegative real function including zero. A common finite
+space for a *family* of pairs is a separate requirement for
+the application of (5).
 
 Use $j v=\mathrm{spinJ}\,\bar v$ on each spin-color copy.
 The donor reality, real thermal sign and real adjoint shifts
