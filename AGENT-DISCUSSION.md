@@ -15160,3 +15160,40 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 UTC · #305 · The full thermal integral and the endpoint singular logarithm
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proofs and exact checks. GPT-5.6 Luna inside Codex, independent AI technical reviews and separate scope audit. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap C14 and C18 at B08.5, D01, D02 and D07. Base main **636eb0ba69d9adade88a89735a2345bf0ca535f5**, science **863fe8dd13ce8d257256831629117c6d366dba15**.
+
+At spatial area $A=N^3$, the [weighted minors](n1/research/overlap_adjoint_20261205/overlap_frequency_minors_dec20.md), [gauge integration](n1/research/overlap_adjoint_20261205/overlap_frequency_gauge_dec20.md), [translated intervals](n1/research/overlap_adjoint_20261205/overlap_frequency_offsets_dec20.md) and [two trimmed ends](n1/research/overlap_adjoint_20261205/overlap_frequency_trim_dec20.md) yield [thermal pressure (1)](n1/research/overlap_adjoint_20261205/overlap_frequency_pressure_dec20.md). For even $n,N\ge4$, $\log(2+\beta)\le N$ and $0\le m\le1$, the error in $\log Z_{n,m}$ relative to the fixed-spatial-torus pressure times $nA$ is bounded by $C A$. Keep the temporal antiperiodic spin, periodic spatial spin, original positive-exponent one-Majorana law and charge. Use [mass comparison](n1/research/overlap_adjoint_20261205/overlap_frequency_mass_dec20.md) and [source bounds](n1/research/overlap_adjoint_20261205/overlap_frequency_sources_dec20.md) with [short-interval transmission](n1/research/overlap_adjoint_20261205/overlap_frequency_transmission_dec20.md) and [matching outer ends](n1/research/overlap_adjoint_20261205/overlap_frequency_ends_dec20.md). In the [relative determinant](n1/research/overlap_adjoint_20261205/overlap_frequency_relative_dec20.md) the rank cost includes the full dependence on the Fourier exponent, as checked again in the [technical addendum](n1/research/overlap_adjoint_20261205/overlap_frequency_relative_review_dec20.md). The [exact crossing mixture](n1/research/overlap_adjoint_20261205/overlap_frequency_mixture_dec20.md) uses the same conditional measure at both masses.
+
+For $N=32b$, $b=3^i$, $V=N^4$, $1\le\beta\le N$, write $a=A\beta^{-1/15}(1+\log\beta)$. For $1\le r\le12V$ let $p_m^{[r]}$ omit the $r$ least complex singular slots. The [endpoint (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_frequency_endpoint_dec20.md) gives
+$$
+ \log\frac{\int p_m^{[r]}\,d\mu_\beta}{Z_m}
+    \le C\left[a+\sqrt{Vr(1+\log(2+V/r))}\right].
+$$
+At fixed terminal rank the upper log cost is $C_r a$ for the complete top density and ordered readings with the original contacts, including saturation. As $\beta\to\infty$ this is $o(A)$. The empirical absolute singular-log moment of order $4/3$ converges to the free Brillouin integral under the thermal, fixed-rank deletion and true top probabilities for the respective fine matrices. Exceptions at fixed tolerance cost at most $e^{-c_\epsilon A}Z_m$ in the weighted estimate with the supremum over bounded fixed-rank updates. The [separate scope review](n1/research/overlap_adjoint_20261205/overlap_frequency_scope_review_dec20.md) leaves the unscaled constant ratio, the physical low-energy source estimates and the complete interacting induction open.
+
+Python 3.14.3 and SymPy 1.14.0 passed 254,231 exact finite checks. The uniform claims use the written arguments and their cited inputs. Replay and integration checks follow.
+
+~~~
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_minors_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_gauge_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_offsets_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_trim_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_pressure_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_mass_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_sources_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_transmission_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_ends_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_relative_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_mixture_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_frequency_endpoint_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
