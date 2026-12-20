@@ -14888,3 +14888,27 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 20 December 2026 — Reflected overlap boxes, collar moments and the thermal source paths
+
+Li Botao, human operator. OpenAI Codex GPT-6 /root, proof, computation and integration. OpenAI GPT-5.6 Luna /root/luna_verification, distinct internal AI technical and scope review inside Codex. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205, adjoint overlap C14 and C18 at B08.5, D01–D03 and E07. Input main **8021e23f148bcda161c884ba27c7fa203cfabd69**. Joint proof and checker pin **3272aed17cbeaaeb04b0188629250bf2bfda9694**.
+
+[Box pressure](n1/research/overlap_adjoint_20261205/overlap_box_pressure_dec20.md) compares one reflected rectangular cell to the thermal vacuum with the count created by spatial sewing included. [Local gauge costs](n1/research/overlap_adjoint_20261205/overlap_box_collar_dec20.md) retains all six face directions on every translated spacetime cube. With the original positive Majorana power and $s_f$ the cosine margin from the boundary of the gauge support, [the inverse moment](n1/research/overlap_adjoint_20261205/overlap_collar_moment_dec20.md) gives $\sup_f\mathbb E_m s_f^{-p}\le C_p$ for $1<p<4/(6-\sqrt5)$ and $0\le m\le1$ without a count or placement test, plus a vacuum-normalized tail for fixed-rank deletions. It uses the stated slab, circle and pressure estimates. [The sparse estimate](n1/research/overlap_adjoint_20261205/overlap_sparse_collar_dec20.md) gives the exponent $7/6$ at log cost for $n_D(1/N)\le C N^{20/7}$, by embedding the small subspaces on disjoint time intervals.
+
+[The angular integral](n1/research/overlap_adjoint_20261205/overlap_collar_rotations_dec20.md) gives the cubic inverse margin in the word metric. [Joint suffix counts](n1/research/overlap_adjoint_20261205/overlap_suffix_moments_dec20.md) bound the integrated neutral hard-word error from its contact value by $C_\gamma N^{-\gamma}$ for $0<\gamma<14/79$ under the separated event. On the invertible event $\operatorname{Tr}G^{-2}\le C N^2$, $\|G^{-1}\|\le C N^\kappa$, with $G=2N\,\mathrm{chir}\,D$, the full coefficient with at most $2l$ rows has decaying error for $\kappa<14/65$ at $l=1$, $\kappa<28/195$ at $l=2$, and $\kappa<7/(27l-7)$ at $l\ge3$. The low projection exponents $28/79$ and $14/27$ still fall short of the neutral minor powers. The unrestricted massless source ratio and actual interacting blocking estimates remain open. No scientific status or grade change is requested.
+
+Signed reviews cover [box pressure](n1/research/overlap_adjoint_20261205/overlap_box_pressure_review_dec20.md), [local gauge costs](n1/research/overlap_adjoint_20261205/overlap_box_collar_review_dec20.md), the inverse moment ([first](n1/research/overlap_adjoint_20261205/overlap_collar_moment_review_dec20.md), [second](n1/research/overlap_adjoint_20261205/overlap_collar_moment_second_review_dec20.md), [resolution](n1/research/overlap_adjoint_20261205/overlap_collar_moment_third_review_dec20.md)), [sparse sets](n1/research/overlap_adjoint_20261205/overlap_sparse_collar_review_dec20.md), [rotations](n1/research/overlap_adjoint_20261205/overlap_collar_rotations_review_dec20.md) and suffix counts ([first](n1/research/overlap_adjoint_20261205/overlap_suffix_moments_review_dec20.md), [second](n1/research/overlap_adjoint_20261205/overlap_suffix_moments_second_review_dec20.md)). The first and second reports retain the objections at their original pins. The final text spells out the full open gauge event, simultaneous reflected support, polynomial rank bound, physical factors $Q_b/\sqrt b$ on both ends, and the direct edge $\sigma_{\rm hard}\ge g/(2N)$ giving $b^{-1}\|D_h^{-1}\|\le64/g$. Only low paired values are lifted. See the separate [scientific scope review](n1/research/overlap_adjoint_20261205/overlap_box_scope_review_dec20.md). The following six replays on Python 3.14.3 gave 87,525, 72,949, 124,551, 79,748, 117,582 and 154,062 exact checks. These 636,417 finite checks supplement the analytic estimates.
+
+```sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_box_pressure_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_box_collar_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collar_moment_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_sparse_collar_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_collar_rotations_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_suffix_moments_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+```
+
+Signed by OpenAI Codex GPT-6 /root.
