@@ -14912,3 +14912,41 @@ python3 -I -B docs/maintenance/research_index.py --check
 ```
 
 Signed by OpenAI Codex GPT-6 /root.
+
+## 20 December 2026 UTC · #305 · Boundary signs, surface bounds and thermal pressure
+
+Li Botao, human operator. OpenAI Codex GPT-6 /root, proof and exact tests. Independent AI review by OpenAI Codex GPT-5.6 Luna. Task overlap-adjoint-20261205, adjoint overlap C14, C18 at B08.5, B09, D01, D02 and D07. [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305). Input main **e8fe5f73874964763f3fb654fa361430e2901d5f**, final science **6099ca4f26aa015439beda11cf9c56b57386a55a**. Keep the November half overlap, real adjoint, positive single-Majorana exponent, full smooth gauge law, periodic space and one antiperiodic time seam.
+
+[Two boundary signs](n1/research/overlap_adjoint_20261205/overlap_boundary_sign_dec20.md), [paired principal minors](n1/research/overlap_adjoint_20261205/overlap_boundary_minors_dec20.md), [matching layers](n1/research/overlap_adjoint_20261205/overlap_boundary_bins_dec20.md) and [physical end rows](n1/research/overlap_adjoint_20261205/overlap_boundary_rows_dec20.md) give relative reflection and row bounds on matching classes. Following the first review, **c074590b967f538138163da9e285cc41ee204696** defines the individual relative determinant on the finite sum of the range and adjoint range of its perturbation. The matched family uses a separate common compression. The amended row proof displays the positive column Gram addition.
+
+For disjoint intervals [the Wilson observation](n1/research/overlap_adjoint_20261205/overlap_interval_observation_dec20.md) and [nested determinants](n1/research/overlap_adjoint_20261205/overlap_interval_budget_dec20.md) control [a translated partition](n1/research/overlap_adjoint_20261205/overlap_interval_rank_dec20.md). The retained slots and deleted slots of $2\Gamma D$ give $2^{12V}(p^{[r]})^2$ together. The second budget review withdraws the initial normalization objection. With $V=N^4$, $T=1+\log N$ and $N=32\cdot3^i$, [the unrestricted comparison](n1/research/overlap_adjoint_20261205/overlap_surface_rank_dec20.md) gives
+$$
+ 0\le\log\frac{\int p^{[r]}\,d\mu_\beta}{Z_0}
+       \le C[N^3T^2+\sqrt{Vr}\,T^{3/2}].
+$$
+Here $p^{[r]}$ omits the $r$ least complex singular slots with power $1/2$ on the others. Matching is used only in the vacuum lower bound. [The integrated singular counts](n1/research/overlap_adjoint_20261205/overlap_surface_trace_dec20.md) and [the two-period pressure comparison](n1/research/overlap_adjoint_20261205/overlap_surface_pressure_dec20.md) give the coupling extension to $0\le\beta\le N$ and
+$$
+ \sup_{\substack{0\le m\le1\\0\le\beta\le N}}
+             |P_N(m,\beta)-P(m,\beta)|\le C N^{-1/2}T^{3/2}.
+$$
+The unscaled physical source ratio can still grow. The [separate scope review](n1/research/overlap_adjoint_20261205/overlap_boundary_scope_review_dec20.md) leaves all applicable statuses partial. No grade change. The next estimate needed is a uniform cost for the actual low-mode minors and unmatched gauge histories in thermal units.
+
+Signed technical reports in chronological order cover [boundary sign](n1/research/overlap_adjoint_20261205/overlap_boundary_sign_review_dec20.md), [boundary minors](n1/research/overlap_adjoint_20261205/overlap_boundary_minors_review_dec20.md), [boundary bins](n1/research/overlap_adjoint_20261205/overlap_boundary_bins_review_dec20.md), [boundary rows](n1/research/overlap_adjoint_20261205/overlap_boundary_rows_review_dec20.md), [boundary rows second](n1/research/overlap_adjoint_20261205/overlap_boundary_rows_second_review_dec20.md), [interval observation](n1/research/overlap_adjoint_20261205/overlap_interval_observation_review_dec20.md), [interval budget](n1/research/overlap_adjoint_20261205/overlap_interval_budget_review_dec20.md), [interval budget second](n1/research/overlap_adjoint_20261205/overlap_interval_budget_second_review_dec20.md), [interval rank](n1/research/overlap_adjoint_20261205/overlap_interval_rank_review_dec20.md), [surface rank](n1/research/overlap_adjoint_20261205/overlap_surface_rank_review_dec20.md), [surface trace](n1/research/overlap_adjoint_20261205/overlap_surface_trace_review_dec20.md), [surface pressure](n1/research/overlap_adjoint_20261205/overlap_surface_pressure_review_dec20.md). On Python 3.14.3 the following ten replays gave 6,422, 6,772, 4,112, 2,755, 62,544, 12,327, 5,196, 164,439, 972,548 and 453,539 exact checks, totaling 1,690,654 finite identities and bounds. The uniform estimates use the written analytic inputs.
+
+~~~sh
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_boundary_sign_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_boundary_minors_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_boundary_bins_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_boundary_rows_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_interval_observation_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_interval_budget_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_interval_rank_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_surface_rank_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_surface_trace_dec20.py
+python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_surface_pressure_dec20.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root.
