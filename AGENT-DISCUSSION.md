@@ -15743,3 +15743,52 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 21 December 2026 UTC · #305 · Overlap mass response at exact total degree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and checks.
+Adjoint overlap C14 and C18 at B08.5, D01 and D02.
+Input cafb63c257cbaeed40dd4ef8a0c57cba8c44b615.
+The [resolvent](n1/research/overlap_adjoint_20261205/overlap_row_resolvent_dec21.md)
+and [spectral estimates](n1/research/overlap_adjoint_20261205/overlap_row_spectrum_dec21.md)
+apply to the physical transported rows, including the terminal grid.
+The [compression](n1/research/overlap_adjoint_20261205/overlap_row_compression_dec21.md)
+and [conditioning](n1/research/overlap_adjoint_20261205/overlap_row_conditioning_dec21.md)
+give a common [cell pressure](n1/research/overlap_adjoint_20261205/overlap_row_pressure_dec21.md)
+in the sea and matched-degree ensembles on the stated growing cells.
+
+At terminal width $b=N/32$, each [fixed interior band](n1/research/overlap_adjoint_20261205/overlap_row_band_dec21.md)
+has compression at least $c/\beta$ in each Wilson subspace off the
+specified exceptional event. For $L$ prescribed paired lines with
+$d$ mismatches the [pattern probability](n1/research/overlap_adjoint_20261205/overlap_terminal_patterns_dec21.md)
+at positive mass $m\le1$ is at least $(c/\beta)^L m^{2d}$ there.
+At each supported degree through the specified free mean the
+match-only lower bound is $(c/\beta)^L$, including forced zero modes.
+The estimate leaves the complement unrestricted. The missing estimate
+is a cutoff-independent positive lower bound for no retained mismatch
+conditional on no complementary mismatch under the original joint law.
+
+Proofs through 72aa614d772771626adc887432954066bb0a834b.
+Independent Codex GPT-5.6 Luna technical reviews in
+b8ab00f357be1a6a6f17b1175a68e74c507e5032 and
+[scope review](n1/research/overlap_adjoint_20261205/overlap_row_scope_review_dec21.md)
+in 09379091cff83f82c656f9cc68ccd3ac8f2d2a40.
+No grade change. Python 3.14.3 passed 36,069, 322,991, 51,224,
+26,890, 31,666, 73,642 and 31,771 exact assertions in order.
+
+~~~
+set -eo pipefail
+o=n1/research/overlap_adjoint_20261205
+python3 --version
+for step in row_resolvent row_spectrum row_compression row_conditioning row_pressure row_band terminal_patterns; do
+ python3 -I -B "$o/check_overlap_${step}_dec21.py" | tail -1
+done
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
