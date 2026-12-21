@@ -15685,3 +15685,61 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 21 December 2026 UTC · #270 · Wilson holonomies and physical normalization
+
+Li Botao, operator. OpenAI Codex GPT-6 /root. Task
+november-majorana-source-pressure-20261201. C14, C18 at B08.5, D01
+and D02. Input 2723903ba33b75e43ae681bba77096e6dc7b3405, integrated
+through a4065830a63d45ff15c18121d1506483eef66137. The original
+periodic-space, antiperiodic-time signed Wilson–Majorana integral
+has vacuum $Z_1$. One more antiperiodic axis gives $Z_2$.
+
+[Reflection](n1/research/november_majorana_transfer_20261201/wilson_holonomy_reflection_dec20.md)
+bounds the weighted sum of all nonempty static spins by
+$Z_2 e^{-cN/\beta}$ on odd and even sides. For a lowest-energy
+static singlet, [rectangles](n1/research/november_majorana_transfer_20261201/wilson_holonomy_rectangles_dec20.md)
+match the upper and lower rates for every diverging duration
+through a whole period when $\beta\log(Z_2/Z_1)/N\to0$.
+At adjacent fundamental endpoints and the original lower mass the
+rate is $-1/2$, and at adjoint endpoints it is $-4/3$.
+Neither result gives the Ward sign.
+
+[Paths](n1/research/november_majorana_transfer_20261201/wilson_holonomy_paths_dec21.md)
+charge the spin ratio only on occupied cuts.
+[All terminal sources](n1/research/november_majorana_transfer_20261201/wilson_holonomy_forest_dec21.md),
+[fixed temporal links](n1/research/november_majorana_transfer_20261201/wilson_holonomy_arrays_dec21.md)
+and [time smearings](n1/research/november_majorana_transfer_20261201/wilson_holonomy_sources_dec21.md)
+retain the original numerator, Gaussian factors and joint contacts.
+The physical divisor in the forest estimate needs
+$\log(Z_2/Z_1)\le c_1N/(2\beta)$. The unconditional bound in
+$Z_2$ units leaves the comparison inside the critical mass window
+and the renormalized composites open.
+
+Proofs through 9f7031f1c5232ac7df5021eab47a6c0e7f40a96f.
+OpenAI Codex GPT-5.6 Luna independently reviewed the ten proofs
+in d99c2ed7abf1acd479a0cc57c49dd34541b72108 and the
+[scope](n1/research/november_majorana_transfer_20261201/wilson_holonomy_scope_review_dec21.md)
+in 56d5a9f8633c4414e76ad26caaddfdbc1e23671a. No grade change.
+Python 3.14.3 passed 96,764, 286,493, 117,320, 330,003, 212,522,
+6,191, 186,717, 1,072,686, 300,549 and 114,009 finite assertions.
+
+~~~
+set -eo pipefail
+w=n1/research/november_majorana_transfer_20261201
+python3 --version
+for step in spin reflection pairs groups rectangles halves;do
+ python3 -I -B "$w/check_wilson_holonomy_${step}_dec20.py" | tail -1
+done
+for step in paths forest arrays sources;do
+ python3 -I -B "$w/check_wilson_holonomy_${step}_dec21.py" | tail -1
+done
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
