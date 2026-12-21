@@ -251,24 +251,47 @@ This argument uses the actual independent auxiliary links.
 In particular the conjugated canonical maps are independent of
 the central spatial links.
 
-For each resulting operator $H$ on the lifted columns, subtract
-the same operator with the selected segment product left
-multiplied by $\exp(t'X)$ at arbitrary real $t'$. Write the
-difference as $H_\Delta$. After integration over this left
-multiplier against probability Haar one recovers $H$, since
-the segment enters once in a nontrivial irreducible entry.
-The subtraction is made **after** the reduction to one slice,
-so the altered entry need not be an intertwiner. Along the
-prefix circle the segment is left multiplied by $\exp(L t' X)$
-at parameter $t'$. All other multipliers and all differential
-operators commute with this circle, including the new logarithmic
-derivatives since their incident faces miss the segment.
-Consequently $P_0 H_\Delta P_0=0$ by the nonzero frequency
-shifts in $L\mathbb Z$ in spatial path §5. Open static indices
-can be kept until the contraction. Use
+For each resulting operator $H$ on the lifted columns,
+write $H(h)$ for the same operator with the segment product
+left multiplied by $h\in SU(2)$. Let $H_\Delta=H-H(h)$.
+By the irreducible representation of the segment, with
+**full group** probability Haar,
+$$
+                \int_{SU(2)} H_\Delta\,dh=H .
+$$
+Indeed the integral of the representation is the projection
+onto its invariant vectors. The subtraction is made after
+the reduction to one slice, so $H(h)$ need not intertwine.
+
+For each fixed $h$, choose $X$ of the path estimate with
+$h=\exp(t'X)$, possible by diagonalization. Use this direction
+also for $P_0=P_0(X)$ in (5). In the selected representation
+let $E_m$ project onto circle weight $m$, so the action on
+this summand at parameter $v$ is $e^{{\rm i}mv}$.
+Under the prefix circle at parameter $v$, the difference
+of the two selected matrices, with original segment product
+$U_{\rm seg}$ and representation $D$, becomes
+$$
+ \left(\sum_{m\ {\rm circle\ weights}}
+           (1-e^{{\rm i}m t'})e^{{\rm i}mLv} E_m\right)
+           D(U_{\rm seg}) .
+$$
+In particular the adjoint's zero weight is killed by
+$1-e^0=0$ **before averaging**. The circle average of
+the original adjoint would retain that weight. Every
+remaining frequency shift has size at least $L$.
+All other multipliers and differential operators commute
+with this circle, including the new logarithmic derivatives
+since their incident faces miss the segment. Hence
+$P_0 H_\Delta P_0=0$ by the spectral projections of spatial
+path §5. Open static indices can be kept until contraction.
+Use, for this particular $h$,
 $$
  H_\Delta=(1-P_0)H_\Delta+P_0 H_\Delta(1-P_0) .                     \tag{6}
 $$
+The norm estimate below is uniform in the chosen direction.
+Only the scalar matrix element **after** this estimate is
+integrated in $h$ over the whole group.
 
 For the first term estimate the norm of $H_\Delta\Phi$,
 for the second that of $H_\Delta^\dagger P_0\Phi$.

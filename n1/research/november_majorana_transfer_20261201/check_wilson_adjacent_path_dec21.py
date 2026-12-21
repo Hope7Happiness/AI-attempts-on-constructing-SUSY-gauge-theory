@@ -67,12 +67,23 @@ def paths():
                              U.H*(-K)**k if q == -1 else V)
                 result += term
             check("repeated link hits", (direct-result).expand() == s.zeros(2))
+    # At a fixed Cartan direction the adjoint retains a weight-zero axis.
+    # The difference removes it. Averaging the differences over four lifts
+    # of the diagonal rotations already recovers the full adjoint matrix.
+    axes = [s.diag(*(int(i == j) for i in range(3))) for j in range(3)]
+    rotations = [s.eye(3)]+[2*e-s.eye(3) for e in axes]
+    check("full adjoint projection", sum(rotations, s.zeros(3)) == s.zeros(3))
+    for axis, h in zip(axes, rotations[1:]):
+        check("circle alone fails", axis*h == axis and axis != s.zeros(3))
+        check("difference erases zero", axis*(s.eye(3)-h) == s.zeros(3))
+    for g in rotations:
+        check("recover adjoint", sum((g-h*g for h in rotations), s.zeros(3)) == 4*g)
     for length in range(1, 34):
         for mode in range(-5, 6):
             for k in range(-2*length, 2*length+1):
                 z = k+mode*length
                 if mode == 0:
-                    check("constant erased", z == k)
+                    check("constant erased", z == k and 1-(s.I)**mode == 0)
                     continue
                 hi, ho = abs(k)*2 >= length, abs(z)*2 >= length
                 check("low to low", hi or ho)
