@@ -154,13 +154,13 @@ their existing weights and earned values unchanged.
 
 The continuation does not prove the C14 physical infrared/source criterion,
 C18 normalized source ratios, D02 all-coefficient full-minor and cutoff
-control, D03 one common coincident scheme, E07 reconstruction/extra
-gauge-action/differentiated-minor control on the full physical source class,
+control, D03 one common coincident scheme, E07 the complete physically
+normalized Wilson plaquette-force comparison, reconstruction variation,
+and differentiated-minor control on the full physical source class,
 E08 local insertion expansion, E10 arbitrary-composite contacts, E11 all
 separated physical tests and limit exchanges, or E12 the complete mixed
-single-supercurrent operation. Wilson has no admissibility-collar term under
-this regulator, but E07's alternative-regulator clause still requires its
-actual Wilson defects to be enumerated and controlled. No critical root,
+single-supercurrent operation. Wilson has no separate admissibility-collar or
+alternative-regulator defect under this ordinary Wilson action. No critical root,
 compatible interacting trajectory, or renormalized local soft-mass
 identification is constructed, so B08.5 remains partial.
 

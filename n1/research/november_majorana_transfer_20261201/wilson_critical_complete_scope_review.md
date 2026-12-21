@@ -143,12 +143,13 @@ No grade or status increase is eligible.  The default partial grades remain:
 - `D03`: partial $1/2$, weight 2, earned 1.  The explicit smooth seminorms and
   contact bounds are useful, but no dense full local-field family and common
   coincident renormalization scheme are constructed.
-- `E07`: partial $1/2$, weight 2, earned 1.  Wilson has no admissibility-collar
-  term under this regulator, but the alternative-regulator clause requires the
-  actual Wilson defects to be enumerated and controlled.  Reconstruction
-  variation against source-weighted low modes, extra gauge-action derivative
-  control, and differentiated-minor backreaction remain open on the full
-  physical source class and one trajectory.
+- `E07`: partial $1/2$, weight 2, earned 1.  For the ordinary Wilson gauge
+  action there is no separate admissibility-collar or alternative-regulator
+  defect.  The actual Wilson plaquette force is explicit in the pinned Ward
+  action, but its complete physically normalized comparison with the continuum
+  curvature force, reconstruction variation against source-weighted low modes,
+  and differentiated-minor backreaction remain open on the full physical
+  source class and one trajectory.
 - `E08`: partial $1/2$, weight 2, earned 1.  Restricted finite contact and
   diagonal estimates do not give a local insertion expansion with uniformly
   controlled remainder on the full fluctuating measure.
