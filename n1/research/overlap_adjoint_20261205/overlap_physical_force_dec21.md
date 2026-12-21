@@ -49,10 +49,30 @@ Fix the two external rows before differentiating.
 For the positive Gaussian the ordered same-input-chirality pair
 is $-p_0P_{-s}C^{-1}P_{-s}^T$ times the site identity and inverse
 color metric, by [the chiral contact (1)–(2)](chiral_supercurrent_contact.md).
-The two rows use that input chirality. On a singular field
-the [index and even multiplicities](one_susy_ghost_chiral_index_selection.md)
-force at least four kernel slots. The undivided identity holds
-on the open untwisted admissible neighborhood. Moving the charge
+The two rows use that input chirality. Here the index input
+is the later [all-component theorem, Claim](nonabelian_center_index.md)
+at **16b339afb085c1c1a8dfa6ca6f02ec49f55d221f**, also used in
+[the one-ghost selection after (2)](one_susy_ghost_chiral_index_selection.md).
+All six center periods vanish. Thus the fine index belongs to
+$4\mathbb Z$ at every point of the closed support.
+By [the real structure and mass parity §§1,3](spectral_mass.md)
+at **44696809e864b0a0e87b725fe95a4626e1fed480**,
+$$
+ \dim\ker D=\operatorname{index}(D)
+                  +2\dim(\ker D)_{\rm chir=-1}\in4\mathbb Z .
+$$
+The negative chiral dimension is even. This excludes the potential
+two-slot case left open by the earlier Ward calculation. In the
+open Wilson-kernel gap the integer index is locally constant by
+continuity of the spectral sign. Taking a neighborhood of each
+support point preserves its divisibility, while the real structure
+holds on all these real gauge fields. Hence a singular kernel has
+at least four slots throughout this neighborhood, and both the
+two-row coefficient and the vacuum vanish there at every singular
+point. On the invertible locus the centered inverse exchanges
+chiralities by the overlap identity. Together these prove the
+undivided two-row equality on an open set before differentiation.
+Moving the charge
 form across the second row gives
 $$
  -\xi^T C\gamma_\kappa C^{-1}(P_s A^i\gamma_\nu)^T
