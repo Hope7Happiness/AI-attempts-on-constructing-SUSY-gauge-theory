@@ -78,6 +78,19 @@ def paths():
         check("difference erases zero", axis*(s.eye(3)-h) == s.zeros(3))
     for g in rotations:
         check("recover adjoint", sum((g-h*g for h in rotations), s.zeros(3)) == 4*g)
+    # The prefix circle uses norm-one directions. Test actual symmetric powers
+    # at exp(tX)=diag(z,z^-1), and the different derivative normalization.
+    X0 = s.diag(s.I, -s.I)
+    check("circle norm", X0.H*X0 == s.eye(2))
+    check("derivative norm", (X0/2).H*(X0/2) == s.eye(2)/4)
+    z = (s.Integer(3)+4*s.I)/5
+    for spin in range(1, 12):
+        for j in range(spin+1):
+            m = spin-2*j
+            check("symmetric power", s.expand(z**(spin-j)*s.conjugate(z)**j - z**m) == 0)
+            check("zero condition", (m == 0) == (spin % 2 == 0 and j == spin//2))
+            if spin == 1:
+                check("fundamental frequency", abs(m) == 1)
     for length in range(1, 34):
         for mode in range(-5, 6):
             for k in range(-2*length, 2*length+1):

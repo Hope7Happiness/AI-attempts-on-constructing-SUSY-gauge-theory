@@ -263,9 +263,17 @@ Indeed the integral of the representation is the projection
 onto its invariant vectors. The subtraction is made after
 the reduction to one slice, so $H(h)$ need not intertwine.
 
-For each fixed $h$, choose $X$ of the path estimate with
-$h=\exp(t'X)$, possible by diagonalization. Use this direction
-also for $P_0=P_0(X)$ in (5). In the selected representation
+For each fixed $h$, use the direction $X$ of spatial path
+§2 with $h=\exp(t'X)$, possible by diagonalization. Here
+$X$ has **fundamental operator norm one**, with eigenvalues
+$+{\rm i},-{\rm i}$, as required in that estimate. The
+angular derivatives in §2 above use their own original
+generators $-{\rm i}\sigma_i/2$ of norm $1/2$. In particular
+the circle of $D_X$ has period $2\pi$. In doubled spin
+$k$ its weights are $k-2j$ for $j=0,\ldots,k$, by taking
+the symmetric power of the fundamental action. The fundamental
+weights on this circle are $1,-1$. Use this direction also
+for $P_0=P_0(X)$ in (5). In the selected representation
 let $E_m$ project onto circle weight $m$, so the action on
 this summand at parameter $v$ is $e^{{\rm i}mv}$.
 Under the prefix circle at parameter $v$, the difference
