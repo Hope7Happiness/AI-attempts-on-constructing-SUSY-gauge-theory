@@ -15939,3 +15939,70 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 21 December 2026 UTC · #305 · Actual overlap vacuum and terminal rows
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and
+checks. Task overlap-adjoint-20261205. Adjoint overlap C14 and
+C18 at B08.5, D01, D02. Input main
+b8c532040053065ea2f7ac75730d706403520c14. The thermal
+November half overlap, single Majorana weight, original
+plaquette law and all contact and mean terms are retained.
+
+[Opposite charge marks](n1/research/overlap_adjoint_20261205/overlap_opposite_marks_dec21.md)
+are individually detectable even at net index change zero.
+For even active quartet count and no residual pair,
+[the vacuum comparison (4)](n1/research/overlap_adjoint_20261205/overlap_opposite_vacuum_dec21.md)
+uses separate site evaluations of each chirality. They may
+be disjoint. [The physical bound (2)](n1/research/overlap_adjoint_20261205/overlap_opposite_sources_dec21.md)
+keeps every row assignment and is in the original $Z_0$ units
+on its charge, profile, spectral and suffix tests.
+
+In a separated window [the ordered derivative estimate (1)](n1/research/overlap_adjoint_20261205/overlap_low_derivatives_dec21.md)
+uses the hard density without a site, path or trace test.
+[Real rotations (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_derivative_words_dec21.md)
+give thermal moments. [The Schur estimate (1)–(4)](n1/research/overlap_adjoint_20261205/overlap_schur_derivatives_dec21.md)
+sums squared responses over all positions. For one neutral
+quartet a single mixed response of size at least $c/V$ with
+the stated logarithmic link costs bounds the hard integral
+by $C_\rho N^{8+\rho}Z_0$ for each $\rho>0$.
+
+[The complete coefficient (1)](n1/research/overlap_adjoint_20261205/overlap_derivative_sources_dec21.md)
+tends to its contact reading in integrated absolute difference
+on the neutral event with trace at most $C N^{2+\alpha}$,
+$\alpha<2/5$, and product of the first fixed number of capped
+heights at least $c N^{-\kappa}$, $\kappa<7/27$. This excludes
+zeros but needs no fixed physical gap. The separate derivative
+test (2) and suffix result (8) allow zeros. At nonzero index
+(8) retains the reduced-sector divisor. The missing step is
+to estimate the original terminal integral on the complement,
+including less responsive neutral fields and the remaining
+charged sectors in $Z_0$ units. No grade or status change.
+
+Seven technical reviews by GPT-5.6 Luna within Codex at
+f3d16d08e9a9a0f97eca3c203b7161fd9c226b40. Independent
+[scope review](n1/research/overlap_adjoint_20261205/overlap_vacuum_comparison_scope_review_dec21.md)
+by OpenAI Codex GPT-6 /root/row_scope at
+1e41d9b6d7bf5c39c78371300c23b15c33b10c1d.
+Python 3.13.2, isolated replays at the proof commits of that
+receipt through c553250e207ba9a57b0905f767e76f97189119e2
+passed 740,026 exact assertions. The finite replays do not
+establish uniform analytic bounds.
+
+~~~
+set -eo pipefail
+o=n1/research/overlap_adjoint_20261205
+for step in opposite_marks opposite_vacuum opposite_sources \
+ low_derivatives derivative_words schur_derivatives derivative_sources
+do
+ python3 -I -B "$o/check_overlap_$step"_dec21.py | tail -1
+done
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B docs/maintenance/research_index.py --check
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
