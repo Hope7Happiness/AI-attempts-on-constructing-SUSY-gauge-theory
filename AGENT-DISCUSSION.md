@@ -15833,3 +15833,51 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 21 December 2026 UTC — #305, signed force and physical breaking products
+
+Operator Li Botao. OpenAI Codex GPT-6 /root. Task overlap-adjoint-20261205,
+adjoint overlap E07 with C14, C18 and D02. Input main
+dfc756a0486892f97da2446a001cd213e541db0a.
+
+[Signed estimate (3)](n1/research/overlap_adjoint_20261205/overlap_signed_force_dec21.md)
+retains both integrated derivatives also on extreme links.
+[Physical pairing (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_physical_force_dec21.md)
+keeps both site sums. The collar and cubic vanish separately
+for the inversion tests. The diagonal and odd derivative contacts
+are explicit, with a nonzero plane-wave coefficient. The two-slot
+concern was resolved by the all-component index law on the
+untwisted support and local constancy throughout its gap neighborhood.
+
+For $r$ full defects, $k$ equations and $l$ ordinary rows, the
+[product (1)](n1/research/overlap_adjoint_20261205/overlap_defect_products_dec21.md)
+at $k=l+3r$ costs $O(g^r)$ including all collisions and is zero
+at larger $k$. [The alternating contact (3)](n1/research/overlap_adjoint_20261205/overlap_cubic_contact_dec21.md)
+has coefficient $6g/7$ at one breaking. On fixed physical grids
+the [actual transported bound (5)](n1/research/overlap_adjoint_20261205/overlap_block_breakings_dec21.md)
+is $O(g^{2r})$. Residual ordinary minors, general low-energy
+weights and the full renormalized hierarchy remain open.
+
+Proofs through ca9f1a1e0ae17e25e73029c1979772d9677ab5a2.
+Independent GPT-5.6 Luna within Codex, technical reviews through
+fa39b36248e6520d6a7d664a7505aa5507192ebc and [acceptance review](n1/research/overlap_adjoint_20261205/overlap_collar_force_scope_review_dec21.md)
+in db66958d5408be39e0c73912cb623e97ef2e59ed. Existing grades stand.
+Python 3.14.3, SymPy 1.14.0. In order 31,039, 14,988, 46,919,
+27,548 and 196,910 exact assertions passed.
+
+~~~
+set -eo pipefail
+o=n1/research/overlap_adjoint_20261205
+for step in signed_force physical_force defect_products cubic_contact block_breakings; do
+ python3 -I -B "$o/check_overlap_${step}_dec21.py" | tail -1
+done
+set -eo pipefail
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
