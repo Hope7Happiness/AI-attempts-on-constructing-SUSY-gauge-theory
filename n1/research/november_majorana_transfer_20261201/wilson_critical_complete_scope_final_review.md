@@ -12,7 +12,7 @@ The first normalization pin was verified by
 
 ## Prefix-circle normalization
 
-The pinned thermal-path source 2bcde81915486d15390a706eab59620652c1d04,
+The pinned thermal-path source 2bcde819154a86d15390a706eab59620652c1d04,
 section 2, uses a traceless anti-Hermitian prefix generator $X$ of fundamental
 operator norm one. The separate angular derivative generator has norm one
 half:
