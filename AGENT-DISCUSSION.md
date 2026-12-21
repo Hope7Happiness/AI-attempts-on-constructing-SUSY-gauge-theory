@@ -15792,3 +15792,44 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 21 December 2026 UTC · #270 · Shrinking Wilson mass interval and physical test norms
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and checks.
+Wilson–Majorana C14 and C18 at B08.3, B08.5, D01, D02 and E07.
+Input 3f27618e2d8f1de1a9e457dcd4ff264ff351fea7.
+The [finite primitive](n1/research/november_majorana_transfer_20261201/wilson_moving_symbol_dec21.md)
+and [kinetic form](n1/research/november_majorana_transfer_20261201/wilson_moving_form_dec21.md)
+allow $\epsilon=\beta^{-1/10^9}$. The [signed pressure](n1/research/november_majorana_transfer_20261201/wilson_moving_phase_dec21.md)
+and [winding estimate](n1/research/november_majorana_transfer_20261201/wilson_moving_decay_dec21.md)
+extend the lower side to $m+\alpha_*g^2\le-\epsilon g^2$.
+For the original spin signs, the [terminal estimates](n1/research/november_majorana_transfer_20261201/wilson_moving_terminal_dec21.md)
+give the $C\beta^4/N$ error for bounded physical test norms with
+$b\ge A\beta\log N$ outside the [open interval (1)](n1/research/november_majorana_transfer_20261201/wilson_moving_endpoint_dec21.md).
+The Ward implication there is necessary. Neither a regular small
+residual nor the critical spin comparison follows inside the interval.
+
+Proofs through f88479785623e1d30fe78c464e91be3ad2be77c4.
+Independent Codex GPT-5.6 Luna technical reviews in
+3368872d6824fa31d5b6be4797c224c8afa4de32 and
+[scope review](n1/research/november_majorana_transfer_20261201/wilson_moving_scope_review_dec21.md)
+in 662b3623a92027952a8f434a3d2698c85a8fe172.
+No grade change. Python 3.14.3 passed 43,284, 6,025, 17,346,
+410,461, 53,214 and 62,837 exact assertions in order.
+
+~~~
+set -eo pipefail
+w=n1/research/november_majorana_transfer_20261201
+python3 --version
+for step in symbol form phase decay terminal endpoint; do
+ python3 -I -B "$w/check_wilson_moving_${step}_dec21.py" | tail -1
+done
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
