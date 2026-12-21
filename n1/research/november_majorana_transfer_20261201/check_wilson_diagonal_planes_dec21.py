@@ -158,6 +158,54 @@ def incidence():
                                   gamma*(gamma+F(1, h))/rho)
 
 
+def normalized_intervals():
+    # The actual early intervals, their translated partitions and denominators.
+    # Keep every beginning on a torus with one full aligned period of offsets.
+    random = Random(2702122)
+    for H, h0 in product((1, 3, 9), (3**7, 3**8, 3**9)):
+        h = h0*H
+        for u in (3**j*H for j in range(7, 10) if 3**j <= h0):
+            for phase1, phase2 in product(range(H), repeat=2):
+                length = u*random.randrange(h//u, 3*h//u)
+                first = list(range(((h+7)//8+phase1+H-1)//H*H,
+                                  h//4+phase1-H+1, H))
+                second = list(range(((u+7)//8+phase2+H-1)//H*H,
+                                   u//4+phase2-H+1, H))
+                n1, n2 = len(first), len(second)
+                check("full first probability", F(1, n1) <= F(16*H, h))
+                check("full second probability", F(1, n2) <= F(16*H, u))
+                # A fixed arbitrary mask on each run. Sample uniformly, including
+                # wrap and alignment. The shared plane is fixed in this count.
+                shift = random.randrange(3*h)*H
+                high1 = sum(((x+shift) % (3*h)//H) % 7 < 2 for x in first)
+                high2 = sum(((x+shift+length) % (3*h)//H) % 5 == 0 for x in second)
+                check("sample probability sum", F(high1, n1)+F(n1-high1, n1) == 1
+                      and F(high2, n2)+F(n2-high2, n2) == 1)
+                check("randomized joint probability",
+                      F(high1*high2, n1*n2) <= F(16**2*H**2*high1*high2, h*u))
+                rho = F(u, h)
+                for q in (h, h**2, h**3):
+                    for r in (h, h**2):
+                        gamma = F(q, h**3)
+                        a1 = F(q*h, h**3*n1)
+                        a2 = F(q*h, h**3*n2)
+                        a12 = F(q*r, h**3*n1*n2)
+                        check("normalized split", a1 <= 16*H*gamma and
+                              a2 <= 16*H*gamma/rho and
+                              a1*a2 <= 16**2*H**2*gamma**2/rho)
+                        check("normalized nonfirst pair", a12*F(q, h*r) <=
+                              16**2*H**2*gamma**2/rho)
+                        if r == h:
+                            check("normalized first pair", a12 <=
+                                  16**2*H**2*gamma/(h*rho))
+                        for left, right in ((a1, a2), (a2, a1)):
+                            check("error after lengths", rho**3*left*right/rho**2
+                                  <= 16**2*H**2*gamma**2)
+                            check("polynomial after lengths",
+                                  rho**6*(rho**3*gamma*left*right)**7/rho**16
+                                  <= rho**4*(16**2*H**2*gamma**3)**7)
+
+
 def powers():
     for N in (36, 108, 324, 972, 2916, 8748):
         check("one continued half", F(1, 2*N)+F(N-1, 2*N) == F(1, 2))
@@ -193,6 +241,7 @@ def powers():
 if __name__ == "__main__":
     geometry()
     incidence()
+    normalized_intervals()
     powers()
     for label, count in sorted(checks.items()):
         print(f"{label}: {count}")

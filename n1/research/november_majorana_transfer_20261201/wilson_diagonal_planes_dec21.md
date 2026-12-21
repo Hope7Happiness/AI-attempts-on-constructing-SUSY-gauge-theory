@@ -288,7 +288,19 @@ $$
                  A_- A_+\le C\beta^D\rho^{-1}
                                     \gamma(\gamma+h^{-1}).         \tag{11}
 $$
-For a split use the middle two lines of (10). With both
+To make the selection probabilities explicit, only the side
+assigned sample 2 pays its inverse interval length. On that
+side for a split the normalized bound, retaining $H$, is
+$$
+       h^{-3}(4q)(C h)(16H/u)
+                \le C' H(q/h^3)\rho^{-1}.
+$$
+On the opposite side replace $16H/u$ by $16H/h$, giving
+$C'H(q/h^3)$. The product costs $C''H^2\gamma^2/\rho$ for
+either split. The single factor $\rho^{-1}$ on line 2 of
+(10) is present already at **3fe259d0c4f9acf3950139fe6b8241724065842d**,
+line 261, despite the [first reading](wilson_diagonal_planes_first_review_dec21.md).
+With both
 on one side in a nonfirst plane band multiply the last
 line by $Cq/(hr)$. In a first plane band use $r=C_2 h$
 instead. Counting the planes on the side with neither
