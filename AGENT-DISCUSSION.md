@@ -15881,3 +15881,61 @@ git diff --cached --check
 ~~~
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 21 December 2026 UTC · #270 · One Wilson breaking with spatial gauge observables
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and
+checks. Task november-majorana-source-pressure-20261201.
+Wilson–Majorana C14, C18, D02, D03, E07 and E10.
+Inputs 035f63a16d01120ddf89b6474b41fbacd49fc285 and
+d3529c68751f59cd7086b320c8e428fb224bf428.
+
+For every fixed number of equation and ordinary fields on the
+spatial ternary trees and of independent bounded spatial gauge
+cylinders, [the physical breaking (1)](n1/research/november_majorana_transfer_20261201/wilson_breaking_polygons_dec21.md)
+vanishes uniformly over $|m|\le1/2592$ at $s=j$ and at fixed
+$L$ followed by $L\to\infty$. The original signed denominator,
+point-split cubic, joint contacts, temporal Haar integrations
+and all time ties remain. For one equation hitting a breaking
+slot and two residual ordinary fields the time sums leave
+$a^{-1}$. Without cylinders use the [joint count](n1/research/november_majorana_transfer_20261201/wilson_diagonal_joint_dec21.md)
+and [plane count](n1/research/november_majorana_transfer_20261201/wilson_diagonal_planes_dec21.md).
+A [centered polygon](n1/research/november_majorana_transfer_20261201/wilson_polygon_norm_dec21.md)
+gives $C\beta^D a$ at an end. The [neighboring insertion](n1/research/november_majorana_transfer_20261201/wilson_breaking_ends_dec21.md)
+gives $C N^{-c}$ in either order, $c>0$.
+
+Proofs through fd2a0c34530de29b48600c1cf78567073e18dfb1.
+GPT-5.6 Luna inside Codex supplied [independent technical review](n1/research/november_majorana_transfer_20261201/wilson_breaking_polygons_review_dec21.md)
+through 7dd0bec8 and [scope review](n1/research/november_majorana_transfer_20261201/wilson_breaking_polygons_scope_review_dec21.md)
+at d622b70a99ae220c8fd7c1753ddbd9a08ef90985. The earlier readings and the
+[corrected prefix and interval review](n1/research/november_majorana_transfer_20261201/wilson_critical_complete_scope_final_review.md)
+are preserved. E07 on this action concerns its actual Wilson
+terms (19), including the differentiated hops. Temporal
+averaging paths, the physical composite and current hierarchy,
+mixing and the interacting critical trajectory remain open.
+Next estimate the charged transfer along the temporal parts
+of the four-dimensional blocking paths at the original mass.
+No ledger change.
+
+Python 3.13.2. At the proof pins in the two cumulative
+review receipts, all 13 checkers passed 9,686,997 exact
+assertions in total. These are finite calculations.
+
+~~~
+set -eo pipefail
+w=n1/research/november_majorana_transfer_20261201
+for step in critical_products root_breaking tree_ward edge_contact \
+ adjacent_polynomial adjacent_path diagonal_power diagonal_joint \
+ diagonal_planes adjacent_schatten polygon_norm breaking_ends breaking_polygons
+do
+ python3 -I -B "$w/check_wilson_$step"_dec21.py | tail -1
+done
+python3 -I -B docs/maintenance/research_index.py
+python3 -I -B n1/milestones/manage.py check
+python3 -I -B coordination/manage.py check
+python3 -I -B docs/maintenance/research_index.py --check
+git diff --check origin/main
+git diff --cached --check
+~~~
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
