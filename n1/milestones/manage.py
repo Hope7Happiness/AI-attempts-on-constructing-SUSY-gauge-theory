@@ -1347,6 +1347,14 @@ SPECTRAL_CODE_REVIEW = {
     'path': 'n1/milestones/spectral_sources_implementation_review_1_11.md',
     'blob_sha': 'fb1ee1d3a9667eaa1a53ae8d3659d0bf1b4925db',
 }
+MEANS_PLAN = '7b7845ef2c1ed8b5a2253788625b7b180ac472db'
+MEANS_CODE_REVIEW = {
+    'reviewer': '/root/folded_review',
+    'candidate': '79eebb00f0860708c5f53855d6cd0c67ba3d32b8',
+    'commit': '0f4738a29926941e3733f99d33ff1cdac5d9ae3d',
+    'path': 'n1/milestones/overlap_means_implementation_review_1_11.md',
+    'blob_sha': '3b2658f2045486db5bc36b7eb2be7452867f2495',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
@@ -1358,13 +1366,47 @@ def spectral_plan():
     return pinned_document(HERE / 'spectral_sources_1_11.json', SPECTRAL_PLAN)
 
 
-def spectral_sources_ledger(with_proofs=True, *, references_only=False):
+def initial_spectral_sources_ledger(with_proofs=True, *, references_only=False):
     return refined_ledger(
         with_proofs, spectral_baseline, SPECTRAL_PINS, spectral_plan(), SPECTRAL_PLAN,
         SPECTRAL_CODE_REVIEW, '1.11.0', 'spectral_sources',
         ' Map 1.11.0 separates nested means, spectral measures, simultaneous series, tensor '
         'covariance, positive-time words and volume orders. Native records remain historical.',
         references_only=references_only)
+
+
+def means_plan():
+    return pinned_document(HERE / 'overlap_means_1_11.json', MEANS_PLAN)
+
+
+def spectral_sources_ledger(with_proofs=True, *, references_only=False):
+    """Replay the eleven decisions and the previous publication before adding C14.1."""
+    ledger = initial_spectral_sources_ledger(with_proofs, references_only=references_only)
+    if not with_proofs or references_only:
+        return ledger
+    update = means_plan()
+    for key, record in (('previous_ledger_blob', ledger), ('previous_assessment_blob', assess_graded(ledger))):
+        if git_blob((exact_json(record) + '\n').encode()) != update[key]:
+            raise ValueError('incorrect initial 1.11 replay: ' + key)
+    ids = physical_evidence(ledger, update)
+    review = ids['overlap_folded_scope_dec24']
+    revision = ledger['scoring_revision']
+    revision['overlap_means_update'] = {
+        'plan_blob': MEANS_PLAN, 'previous_main': ledger['assessed_main'],
+        'previous_ledger_blob': update['previous_ledger_blob'],
+        'previous_assessment_blob': update['previous_assessment_blob'],
+        'previous_implementation_review': revision.pop('implementation_review'),
+        'scope_review': review,
+    }
+    ledger.update(assessed_main=update['main'], assessed_main_tree=update['tree'], assessment_date=update['date'])
+    revision.update(parent_commit=update['main'], date=update['date'],
+                    review_status='pending', distinct_code_review='pending')
+    apply_physical_decisions(ledger, dict(update, prior_key='prior_scope_before_overlap_means',
+                                          partial_evidence=[]), ids, review)
+    if MEANS_CODE_REVIEW is not None:
+        revision.update(review_status='accepted', distinct_code_review='accepted',
+                        implementation_review=dict(MEANS_CODE_REVIEW))
+    return ledger
 
 
 def direct_evidence_audit(ledger):
@@ -1551,6 +1593,9 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
         neutral = assess_graded(replay(False), frozen_availability=True)
         after = assess_graded(ledger)
         if kind == 'spectral':
+            pins['verify_means_inputs'](means_plan())
+            if MEANS_CODE_REVIEW is not None:
+                pins['verify_review'](MEANS_CODE_REVIEW, means=True)
             prepared = replay(references_only=True)
             check = assess_graded(prepared)
             for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'categories',
@@ -1952,7 +1997,8 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.11.0':
             out[-2] = ('[Frozen map 1.10.0](history/map_1_10_0/assessment.json) · '
                        '[Physical means and tensor criteria](spectral_sources_1_11.md) · '
-                       '[Independent decisions](spectral_sources_scope_1_11.md). '
+                       '[Independent decisions](spectral_sources_scope_1_11.md) · '
+                       '[Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md). '
                        'Native records retain historical availability.')
         elif ledger['map_version'] == '1.10.0':
             out[-2] = ('[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · '
@@ -2290,7 +2336,9 @@ def render_readme(ledger, result):
                            '[Frozen 1.10.0](history/map_1_10_0/assessment.json) · '
                            '[Criteria](spectral_sources_1_11.md) · '
                            '[Evidence schedule](spectral_sources_evidence_1_11.md) · '
-                           '[Independent reviews](spectral_sources_scope_1_11.md)', '',
+                           '[Independent reviews](spectral_sources_scope_1_11.md) · '
+                           '[Initial assessment](history/map_1_11_0_initial/assessment.json) · '
+                           '[Overlap means](../research/overlap_adjoint_20261205/overlap_folded_scope_dec24.md)', '',
                            'All credited active records now cite a proof. The two dormant native routes '
                            'keep their historical grades and availability. The frozen direct-evidence '
                            'audit below includes empty lists in the last column. Repairs add zero points.', '',
