@@ -4,11 +4,11 @@
 Task overlap-adjoint-20261205. Adjoint overlap D01.2 and C14.2.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
 Use [gauge (1)–(5)](overlap_window_gauge_dec25.md)
-through **4b3c0ba4afdb000aedb514d6cc70291d35ecffd9**.
+through **03a91d2d9e626188b5d451261f4ba5ef50c0cb60**.
 For the wave and mass increments of [loop (3)](overlap_window_loop_dec25.md),
 blob **adfd5193f2963937adb8c996f1ea587c3362ee59**,
 and the local test of [pole (4)–(6)](overlap_window_pole_dec25.md),
-blob **35da27989b43fbd3a25ac4b70826d371807ad5ea**,
+blob **4aeccfbd196154aa6a6885ee2e334b5fca5e0674**,
 we prove
 $$
  \boxed{\displaystyle
