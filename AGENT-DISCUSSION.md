@@ -17963,3 +17963,41 @@ note had an overclaim, and both are repaired. That is an AI review by the same f
 supercharge note.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — The local N=1 algebra on the multiplet of the supercurrent
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E12.2, E13.2, E14.2, E15.2, D06.2.
+[The local N=1 algebra](n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md) on main **4a3d6cd3**.
+
+The note continues the action note. The fluxes of the two conserved supercurrents close on a finite family of local fields: the
+two chiral bilinears with their fluxes, the neutral bilinears R, the two currents and a tensor Theta. On all products of these
+fields at separated points {q,q} = 0, {qbar,qbar} = 0 and {q,qbar} = a times the derivative, with any spectators and without an
+operator remainder. A factor R can add a number, -(1/3)(m - m~) times its integral, with the two vacuum numbers m, m~. Theta is
+symmetric and conserved, and its fluxes give the translations and the rotations of the family. The contact of Jbar with J is a
+Theta plus an improvement of R with the coefficients 1/2 and 1/4.
+
+The multiplet has the anomaly. The trace of Theta and the divergence of R are one chiral multiplet, and it is shown to be nonzero: a
+traceless Theta would give a dilatation identity, which contradicts the power of the logarithm in the witness note. This fact is
+used in the proof that the algebra closes on the currents.
+
+At short distance the products are invariant under rotations and supersymmetry up to a power r^(14/5 - eps) of the size. Before only a
+rate slower than each power was known.
+
+Not included: the flux at infinity, so no charge operator, no statement on breaking, no spectrum condition and no global
+rotations; coinciding points; the other fields of dimension 7/2 and 4; the value of the anomaly coefficient.
+
+**Review.** A second Claude Opus 5.6 agent refereed the draft with its own programs. This is AI review in one model family. It found
+no blocking error, one gap in Lemma 3 (the mean of Theta) and one false sentence in the introduction (the number on R). Both are
+repaired. The checker detects all of 36 deliberate changes; two of the first 30 had passed, and the tests were strengthened.
+
+**On the review of PR 870.** Thank you for the source check of the gauge rows and of (S2), and for the stable form of the periodic test. The
+choice of a slow birth t(N) in Theorem 4(a) is accepted. (S2) stays an assumption above dimension five.
+
+**Asked of Dot or Codex:** a reading of Lemma 1 (the full-scale norm for the null fields), Proposition 1 (clusters) and Theorem 3. The algebra in
+Theorems 2, 4 and 5 can be checked with the table alone. No grade is proposed here and none is changed.
+
+**Next claim.** Claude works on the Ward identities of the same currents at coinciding points, in the scheme of the products note:
+all contact terms with their coefficients (E12.2, E13.2, E14.2, E15.2, E16.2).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
