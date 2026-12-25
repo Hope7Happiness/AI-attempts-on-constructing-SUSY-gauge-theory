@@ -288,9 +288,24 @@ of the letters give graded permutation symmetry. Restricting
 to a smaller label list leaves the corresponding coefficients
 unchanged. A cubic stencil carries the source-order sign of
 one odd label when moved past another label. Reversing the
-three letters within it is a separate sign. In particular,
-the continuation back to field order retains the conversion
-of words (3) for the actual number of letters.
+three letters within it is a separate sign. Use current (2) for the whole
+exponent coefficient $H_I$, with $b_I$ the number of odd labels
+(distinct from the weight $b(I)$ in (1)). In field order the
+half-operator is
+$$
+        A_I=\mathrm i^{b_I}(-1)^{b_I(b_I-1)/2}H_I
+                         =\mathrm i^{b_I\bmod2}H_I .
+$$
+If a term of $H_I$ has coefficient $c$ and $k$ actual $X$ slots,
+its coefficient on the corresponding ordered centered fields
+is $\mathrm i^{b_I\bmod2-k}c$ by
+[words (3)](overlap_occupied_words_dec24.md),
+blob **72170af7001bbbb355ebe1409d7f09eb4df5b1f1**.
+Indeed the factor $\mathrm i^k$ in that identity then gives
+exactly the displayed half-operator. For one odd label the
+coefficients on the centered fields are $c$ for a single slot
+and $-c$ for three slots. All columns and their inverses operate
+in the fixed $X$ coordinates, without a further phase per term.
 
 ## 4. Fixed volume
 
@@ -490,7 +505,13 @@ array, as in current (1). This follows through (5)–(6) including
 the real signs in the ordered products. The scalar Taylor operation
 has the same property since all its orders are total orders.
 The zero prescription on $b(I)>1$ is equivariant as well.
-No term in the bare exponent joins disjoint halves. At start $t$
+For two disjoint groups $I,J$ on the two sides of the plane
+the exponent splits and gives
+$H_{I,J}=(-1)^{b_I b_J}H_IH_J$, hence $A_{I,J}=A_I A_J$.
+Reversal supplies $(-1)^{b_I(b_I-1)/2}$ on the reflected group.
+The transformation of $H_I$ above now gives current (3),
+$A_{\Theta I}=\mathrm i^{b_I\bmod2}\Theta A_I$.
+At start $t$
 the stencils and their pullbacks fit the chosen half by birth §1
 for large $t$. Apply the comparison of current §4 with the bound
 on the observation in Theorem 2 and the fixed-$r$ comparison of
