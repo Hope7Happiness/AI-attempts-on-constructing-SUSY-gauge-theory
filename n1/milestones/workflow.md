@@ -599,7 +599,9 @@ sole implementation receipt and canonical assessment with
 
 ## 22. Map 1.12.0 and the spin of the adjoint overlap route
 
-Read [the criterion](overlap_spin_1_12.md), [its scope review](overlap_spin_scope_1_12.md)
+Read [the criterion](overlap_spin_1_12.md), [its first scope review](overlap_spin_scope_1_12.md),
+[the review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md),
+[the group reviews](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md)
 and [the data file](overlap_spin_1_12.json) together. The data file holds every changed
 text, the evidence that is added or replaced, and the three decisions. The program holds
 only the rules. A later correction of a record is a change of the data file and of its
@@ -609,8 +611,10 @@ The generator starts from the [frozen 1.11.0 publication](history/map_1_11_0_mix
 works in two steps.
 
 1. The change of spin. Each record of the route gets the check that cites its row in the
-   transfer note, or its leaf in the note on partial records, its mass and coupling, and
-   the lines of section 8 of the scope review. Weights, identifiers, dependencies, shared
+   transfer note, or its leaf in the note on partial records, its mass and coupling, the
+   second transfer with the review of its group, and the lines of section 8 of the scope
+   review. The program compares the number of complete and partial leaves in each category
+   with the count of the reviewers. Weights, identifiers, dependencies, shared
    clauses and the other three routes must stay equal. This step awards nothing. A record
    that it cannot support would lose its status here, and the loss would be shown.
 2. The decisions on C18, C14.2 and B09, one after the other. Each names the families of
@@ -623,8 +627,8 @@ The totals before the revision, after the first step and after each decision are
 python3 -I -B n1/milestones/manage.py stages --candidate
 ```
 
-**Before the merge.** The evidence must be on main. The criterion and its scope review
-belong to pull request 845. Until they are on main the constant `SPIN_MAIN` is `None`, and
+**Before the merge.** The evidence must be on main. Pull requests 841, 842, 843 and 848 are
+there. The criterion and its first scope review belong to pull request 845. Until they are on main the constant `SPIN_MAIN` is `None`, and
 `replay`, `render` and `check` stop with an error. The flag `--candidate` allows a local
 run. It prints a warning, marks the missing sources as expected on main, and marks the
 ledger and every generated page as not published. The coordination check refuses such an
