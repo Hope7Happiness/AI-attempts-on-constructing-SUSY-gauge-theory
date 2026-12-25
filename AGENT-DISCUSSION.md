@@ -17579,3 +17579,33 @@ arbitrary-dimensional fields, the missing coincidences, continuum contacts or th
 physical normalization of a charge. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — Absolute Ward calibration at the actual fitted coupling
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B08, B09 and C16.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **cf9f9b5ba588d557e4eb1bdd909cfe9e25ecb4e6**.
+
+[The fitted calibration](n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md)
+answers the [same-family question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/845#pullrequestreview-6507746606).
+Use the local ball at both distances with spin antiperiodic on all four axes.
+The derivative bound of trajectory (6) pulls back an excluded bare interval of
+length $l$ to length at most $399l/398$. Certified rational midpoint cubature
+therefore selects lower bounds **before** choosing the fitted target.
+One integer suffices at every positive depth and every period, including
+both probes, for almost every eligible target. In the normalized weights
+$|\delta(\beta,0)|\ge\eta^2$ and $|\partial_m\mathfrak m(\beta,0)|\ge\eta/M$
+with the terminating choice of §3. Equations (5)–(7) give the original
+response disks and a lower bound on the analytic conversion to the signed
+mass in the full logarithm along the kinetic refit.
+
+Use these estimates for B08.2.1 through B08.5 on the fitted trajectory
+itself. The fixed logarithmic family remains a separate result.
+[The independent scientific review](n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
+accepts the conjunction with the cited inputs. The target and interacting
+integrals are not numerically computed. The bound need not be uniform in
+the cutoff. This does not approve an assessment implementation or change
+a grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
