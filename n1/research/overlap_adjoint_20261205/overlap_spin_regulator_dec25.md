@@ -335,7 +335,10 @@ well-defined substitute on the new spin bundle.
   no assertion of a strict two-sided bracket. The physical
   fitted mass vanishes after division by the actual spacing.
 * **B08.5.** Keep the charged tests on the sixteen lowest signed
-  diagonal momenta averaged as in transfer §5. The set is
+  diagonals of the **reference** box of side $n_0$, averaged as
+  in transfer §5. Their momenta $p=(\pi/n_0)(\pm1,\pm1,\pm1,\pm1)$
+  have odd harmonic numbers $\pm3^i L^s$ on side $n_s(i)$.
+  The set is
   stable under reversal and each axis reflection. At opposite
   momenta the spin coefficient is alternating after averaging
   and the reality tests are unchanged. The radius is
@@ -362,9 +365,18 @@ well-defined substitute on the new spin bundle.
   zero to the first numerator derivative. Consequently
   [calibration (4)–(5)](overlap_charged_calibration_dec25.md) relates the two physical zero
   tests by an analytic nonzero factor on a cutoff-dependent disk.
-  This identifies the exact zero after the original conversion of
-  units. No cutoff-uniform derivative or equivalence for arbitrary
-  approximate roots is used.
+  With the physical mass parameter $u$ of that calibration, put
+  $H=\mathfrak m/a_N$ on either fitted path. Then
+  $$
+    H=\frac{2\mu_0}{a_0}\frac{H/u}{2(\mu_0/a_0)/u},
+    \qquad
+    \frac{|H'(0)|}{6}\le
+    \left|\frac{H/u}{2(\mu_0/a_0)/u}\right|
+       \le\frac{3|H'(0)|}{2}.
+  $$
+  The quotients are continued through zero. This is the
+  half-overlap conversion to physical units. No cutoff-uniform
+  derivative or equivalence for arbitrary approximate roots is used.
 
 These arguments cover the conjunctions B08.2.2, B08.2, B08.3 and
 B08. The three bare families in the calibration serve their own
