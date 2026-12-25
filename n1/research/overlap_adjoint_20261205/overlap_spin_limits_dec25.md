@@ -190,8 +190,8 @@ chiral massless readings reduce to the numerical contacts
 of bands §3 and [chiral §2](overlap_clover_chiral_dec23.md) with the unrestricted
 denominator. This avoids any infinite-volume index selection.
 
-In the positive-time test with margin $\tau$ on the positive
-mass window take $k=\lfloor\tau/(8a)\rfloor$ in the sign
+In the positive-time test include the identity in the dictionary.
+With margin $\tau$ on the positive mass window take $k=\lfloor\tau/(8a)\rfloor$ in the sign
 series on each insertion and internal subtraction. The
 unmodified action still has all the seams. No truncated
 walk of length at most $2k-1$ crosses either boundary.
@@ -227,7 +227,12 @@ coisometries give the same bound
 $(b_i b_j)^{-1/2}\langle|L|\|F_i\|_2\|F_j\|_2\rangle_0$
 for any measurable partition, widths $b_i,b_j$, retained
 rows $F_i,F_j$ and bounded spectator $L$. The shared noise
-is separate. The full opposite-Weyl low-energy statement
+is separate. In physical tests on the unit torus the fine
+variation carries $1/N$ against the two quadrature norms and
+the spectator supremum. On one grid of width $b$ the full
+unfiltered contact in (3) there carries
+$(1+b^{-1})(b/N)/2$ against the diagonal quadrature.
+The full opposite-Weyl low-energy statement
 on the fitted family remains open here.
 ## 3. D02 and D05 on the fitted zero-mass family
 
@@ -457,6 +462,25 @@ free-field positive-frequency sign or a chiral limit.
   [the common time profile](four_space_reflected_spatial_words.md) has the same error
   $(1-q)/(1+q)+2\sqrt2\,q^{N/4}$ times the squared initial
   norm, with $q=e^{-\lambda a}$ for fixed $\lambda>0$.
+  For the positive-mass path tests retain
+  [box rows (3)–(4)](overlap_thermal_boxes_rows_dec23.md) and [state §4](overlap_thermal_boxes_state_dec23.md).
+  In the [positive box estimate](overlap_thermal_boxes_pressure_dec23.md)
+  put the four cuts at tile boundaries and use the same
+  auxiliary comparison of §1 with $v=m$ and $\lceil\beta^2\rceil$
+  sign terms instead. Since $|\log m|\le C\beta$ the
+  deleted-slot cost is $C\beta^3/n$ per site. This supplies
+  the sharper marginal bound $Cn^3\beta^3$ needed there.
+  The two signed projections at expense $C\beta^{-3/50}$
+  per end give $C_R\beta^{-1/50}$ for four- and six-run
+  ordinary rows when $m\ge a\beta^{-1/10}$. With one extra
+  ordinary ternary tag, one projected end gives
+  $C_R\beta^{-1/100}$ when $m\ge a\beta^{-1/20}$.
+  In balanced terms both lists may be ternary, with no
+  such excess cost. In particular all three conclusions
+  hold at $m=a\beta^{-1/40}$. Use the same three orders
+  on each fixed support with the surviving connectors of
+  [frames §1](overlap_thermal_rows_frames_dec23.md) and
+  all signs on the common lift.
   Separately, §1 and the proof of §2 apply to
   [the four spatial-frame species](overlap_slice_limits_dec23.md) in their stated
   mass range. Their spatial faces are internal labels, and
