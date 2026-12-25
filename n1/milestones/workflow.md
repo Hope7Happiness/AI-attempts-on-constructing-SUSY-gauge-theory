@@ -615,24 +615,23 @@ works in two steps.
    second transfer with the review of its group, and the lines of section 8 of the scope
    review. The program compares the number of complete and partial leaves in each category
    with the count of the reviewers. Weights, identifiers, dependencies, shared
-   clauses and the other three routes must stay equal. This step awards nothing. A record
-   that it cannot support would lose its status here, and the loss would be shown.
+   clauses and the other three routes must stay equal. This step awards nothing, and the
+   program refuses a loss too. If a record could not be supported, the plan would have to be
+   revised and reviewed again, with the loss shown on its own line.
 2. The decisions on C18, C14.2 and B09, one after the other. Each names the families of
    its authors and reviewers.
 
-The totals before the revision, after the first step and after each decision are stored in
-`scoring_revision.stages`. Print them with
+The totals and the completed weights before the revision, after the first step and after each
+decision are stored in `scoring_revision.stages`. Print the totals with
 
 ```sh
-python3 -I -B n1/milestones/manage.py stages --candidate
+python3 -I -B n1/milestones/manage.py stages
 ```
 
-**Before the merge.** The evidence must be on main. Pull requests 841, 842, 843 and 848 are
-there. The criterion and its first scope review belong to pull request 845. Until they are on main the constant `SPIN_MAIN` is `None`, and
-`replay`, `render` and `check` stop with an error. The flag `--candidate` allows a local
-run. It prints a warning, marks the missing sources as expected on main, and marks the
-ledger and every generated page as not published. The coordination check refuses such an
-assessment.
+**The merge.** The evidence must be on main. The last part, the criterion and its first scope
+review, came with pull request 845, merged as `5090196c`. `SPIN_MAIN` names that commit. Before
+the merge the constant was `None`, and only the flag `--candidate` gave a local result. That
+path still marks its output as not published, and the coordination check refuses it.
 
 **Publication order.**
 
@@ -645,8 +644,24 @@ assessment.
    not on `origin/main` or does not descend from every packet.
 3. Run `replay`, `render` and `check` without the flag, and commit. This is the candidate.
 4. An independent reviewer reads that exact commit. The review is the sole change of the
-   next commit, at `n1/milestones/overlap_spin_implementation_review_1_12.md`. It names the
-   candidate and the reviewer.
+   next commit, at `n1/milestones/overlap_spin_implementation_review_1_12.md`. It has the
+   lines below, each once, and one line with the blob in the candidate for each file of
+   `SPIN_REVIEWED` in `published_pin.py`. A review with another decision is kept, but it
+   cannot be used as a receipt.
+
+   ```text
+   Reviewer: name, with the model family
+   Candidate: 40 digits
+   Candidate tree: 40 digits
+   Decision: ACCEPT
+   - `n1/milestones/ledger.json` 40 digits
+   ```
+
+   The export in step 5 archives the trees of both commits. The check then proves without
+   the repository that the review commit adds the review and nothing else, and that the plan,
+   the sources, the ledger and the assessment without the receipt are the reviewed bytes.
+   While 1.12.0 is the live map, `check` also requires the reviewed programs. Only
+   `SPIN_REVIEWER` and `SPIN_CODE_REVIEW` may differ.
 5. Export that commit into `n1/milestones/overlap_spin_implementation_pin_1_12.json`, set
    `SPIN_REVIEWER` in `published_pin.py` and `SPIN_CODE_REVIEW` in `manage.py`, and commit
    the reviewed assessment after `replay` and `render`.
@@ -654,5 +669,5 @@ assessment.
    exact bytes to `coordination/assessment.json`, update the pins and the route text in
    `coordination/project.json`, and run the coordination render and check.
 
-`test_overlap_spin.py` rehearses steps 2 and 3 in a temporary folder. It does not rehearse
-a review.
+`test_overlap_spin.py` rehearses steps 2 to 5 in a temporary folder with an invented reviewer,
+and rejects a refusal, another candidate, changed bytes and a commit with a further change.

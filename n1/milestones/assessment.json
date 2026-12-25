@@ -255,12 +255,12 @@
     "implementation_author": "Claude Opus 5.6 (Anthropic)",
     "review_status": "pending",
     "distinct_code_review": "pending",
-    "parent_commit": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
+    "parent_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
     "previous_assessed_main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "0919e10c3a1dcdd1dabd15cff92cb09ef954492e",
+    "criteria_and_decisions_blob": "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -2056,20 +2056,6 @@
         "all": "the November sources"
       }
     },
-    "publication": {
-      "state": "local candidate before the merge, not published",
-      "expected_on_main": [
-        {
-          "commit": "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
-          "pull_request": 845,
-          "paths": [
-            "n1/milestones/overlap_spin_1_12.md",
-            "n1/milestones/overlap_spin_scope_1_12.md"
-          ]
-        }
-      ],
-      "main_only_basis": "The main-only totals count these sources as if they were merged."
-    },
     "stages": [
       {
         "stage": "before",
@@ -2108,6 +2094,24 @@
           "adjoint_overlap": {
             "numerator": 779,
             "denominator": 10
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 279,
+            "denominator": 5
           }
         },
         "headline_score_rational": {
@@ -2163,6 +2167,24 @@
             "denominator": 10
           }
         },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 279,
+            "denominator": 5
+          }
+        },
         "headline_score_rational": {
           "numerator": 779,
           "denominator": 10
@@ -2213,6 +2235,24 @@
           },
           "adjoint_overlap": {
             "numerator": 392,
+            "denominator": 5
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 284,
             "denominator": 5
           }
         },
@@ -2279,6 +2319,24 @@
             "denominator": 5
           }
         },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 292,
+            "denominator": 5
+          }
+        },
         "headline_score_rational": {
           "numerator": 396,
           "denominator": 5
@@ -2340,6 +2398,24 @@
           "adjoint_overlap": {
             "numerator": 797,
             "denominator": 10
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 297,
+            "denominator": 5
           }
         },
         "headline_score_rational": {
@@ -6058,38 +6134,6 @@
       "adjoint_overlap": {
         "numerator": 9,
         "denominator": 5
-      }
-    }
-  },
-  "local_candidate": {
-    "state": "local candidate before the merge, not published",
-    "expected_on_main": [
-      {
-        "commit": "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
-        "pull_request": 845,
-        "paths": [
-          "n1/milestones/overlap_spin_1_12.md",
-          "n1/milestones/overlap_spin_scope_1_12.md"
-        ]
-      }
-    ],
-    "main_only_basis": "The main-only totals count these sources as if they were merged.",
-    "main_only_route_scores_before_the_merge_rational": {
-      "native_original": {
-        "numerator": 174,
-        "denominator": 5
-      },
-      "native_corners": {
-        "numerator": 164,
-        "denominator": 5
-      },
-      "wilson_majorana": {
-        "numerator": 727,
-        "denominator": 10
-      },
-      "adjoint_overlap": {
-        "numerator": 0,
-        "denominator": 1
       }
     }
   }

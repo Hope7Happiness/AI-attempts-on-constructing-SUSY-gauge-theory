@@ -731,6 +731,15 @@ says that this is not a proof. The second transfer treats each of the thirty, an
 reviews accept it. The notes that the first transfer only searched are listed in
 `scoring_revision.only_searched`.
 
+A first reading of the candidate by a third internal reader, OpenAI Dot, asked for narrower
+words, which the records now have. E05 names its supplier's family: a fixed side, multiples of
+six, 0 <= m <= 1 and beta_N = 4 log N / K. E14.2 names 0 <= m <= 1 and beta > 0 on one fixed
+lattice, and says that the derivative at zero in its free formula is that of the continuous
+symbol. D02 and D02.1 state the zero limit of unequal counts for unblocked rows only, and that
+of separated odd groups for disjoint fine supports with their birth columns. C05, C06 and C10
+hold at each finite cutoff for every m >= 0, without a bound uniform in a large mass or
+coupling. No status depends on the wider words.
+
 **Accounting of the change of spin.** No record gained or lost status. The headline and the
 coverage are maxima over the routes, and both stay at 77.9.
 

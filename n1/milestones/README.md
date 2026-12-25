@@ -26,8 +26,6 @@ The main-only total for each active route equals its own score. [Publication aud
 
 [Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
-**Local candidate, not published.** The files of pull request #845 are not on main yet. The totals and the availability labels below count them as merged. The implementation has no independent review.
-
 **The adjoint overlap route on tori with spin antiperiodic on all four axes**
 
 [Frozen 1.11.0](history/map_1_11_0_mixed/assessment.json) · [Criterion](overlap_spin_1_12.md) · [Scope review of the criterion](overlap_spin_scope_1_12.md) · [Review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md) · [Data of the revision](overlap_spin_1_12.json) · [Rules](workflow.md)
@@ -135,7 +133,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`a105290b4bc5605acd85055a5f2d9d8755dfa016`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a105290b4bc5605acd85055a5f2d9d8755dfa016).
+- Main: [`5090196cc6b49df46bfafeb042fb90cf38fcc644`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5090196cc6b49df46bfafeb042fb90cf38fcc644).
 - Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).

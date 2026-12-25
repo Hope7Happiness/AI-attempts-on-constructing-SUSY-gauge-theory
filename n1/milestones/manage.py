@@ -1537,12 +1537,12 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = '0919e10c3a1dcdd1dabd15cff92cb09ef954492e'
+SPIN_PLAN = 'fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab'
 # The one commit of origin/main that contains every packet of the plan, as
-# {'commit': 40 digits, 'tree': 40 digits}. It exists only after the pull request with the
-# criterion is merged. Until it is set here the published path stops with an error, and
-# only the explicit candidate path works. Workflow section 22 gives the order.
-SPIN_MAIN = None
+# {'commit': 40 digits, 'tree': 40 digits}. It is the merge of pull request 845, which holds
+# the criterion. While it was None only the explicit candidate path worked. Workflow section
+# 22 gives the order.
+SPIN_MAIN = {'commit': '5090196cc6b49df46bfafeb042fb90cf38fcc644', 'tree': 'ecaaa9bda578a9d67595422a6a8eb423166248b0'}
 SPIN_CODE_REVIEW = None
 # Maps whose active routes need a direct reference on main for main-only credit.
 LIVE_MAPS = ('1.11.0', '1.12.0')
@@ -1575,7 +1575,7 @@ def spin_totals(ledger):
     """Totals of one stage. A source expected on main counts here as if it were merged."""
     sources = {s['id']: s for s in spin_relabel(ledger, 'assessed_main')['evidence']}
     routes = [r['id'] for r in ledger['routes']]
-    full, merged = ({r: Fraction(0) for r in routes} for _ in range(2))
+    full, merged, completed = ({r: Fraction(0) for r in routes} for _ in range(3))
     coverage = [Fraction(0), Fraction(0)]
     for milestone in ledger['milestones']:
         for part, weight in atomic_entries(milestone):
@@ -1586,11 +1586,13 @@ def spin_totals(ledger):
                 live = grade if available(state, sources) else Fraction(0)
                 full[route] += weight * grade
                 merged[route] += weight * live
+                completed[route] += weight * (state['status'] == 'complete')
                 best = [max(best[0], grade), max(best[1], live)]
             coverage = [total + weight * value for total, value in zip(coverage, best)]
     return {
         'route_scores_rational': {r: rational_record(full[r]) for r in routes},
         'main_only_route_scores_rational': {r: rational_record(merged[r]) for r in routes},
+        'completed_weight_rational': {r: rational_record(completed[r]) for r in routes},
         'headline_score_rational': rational_record(max(full.values())),
         'cross_route_coverage_rational': rational_record(coverage[0]),
         'main_only_cross_route_coverage_rational': rational_record(coverage[1]),
@@ -1768,10 +1770,11 @@ def apply_spin_decision(ledger, plan, ids, entry):
     })
 
 
-def overlap_spin_ledger(*, candidate=False, decisions=None):
+def overlap_spin_ledger(*, candidate=False, decisions=None, receipt=True):
     """Replay map 1.12.0 from the frozen publication: first the transfer, then each decision.
 
-    decisions limits the number of new decisions. Zero gives the neutral revision.
+    decisions limits the number of new decisions. Zero gives the neutral revision. Without receipt the result is
+    the ledger that the implementation reviewer reads.
     """
     if SPIN_MAIN is None and not candidate:
         raise ValueError('SPIN_MAIN is not set. Map 1.12.0 can be published only from a commit of origin/main that '
@@ -1834,7 +1837,7 @@ def overlap_spin_ledger(*, candidate=False, decisions=None):
         stages.append(dict(stage='decision ' + entry['atom'], map_version=plan['version'], **spin_totals(ledger),
                            grade_changes=spin_grade_changes({'milestones': before}, ledger)))
     revision['stages'] = stages
-    if SPIN_CODE_REVIEW is not None:
+    if receipt and SPIN_CODE_REVIEW is not None:
         revision.update(review_status='accepted', distinct_code_review='accepted',
                         implementation_review=dict(SPIN_CODE_REVIEW))
     return ledger
@@ -1868,7 +1871,8 @@ def validate_overlap_spin(ledger, *, candidate=False):
         if not candidate:
             pins['verify_spin_sources'](plan, SPIN_MAIN)
         if SPIN_CODE_REVIEW is not None:
-            pins['verify_review'](SPIN_CODE_REVIEW, spin=True)
+            reviewed = pins['verify_review'](SPIN_CODE_REVIEW, spin=True)
+            spin_reviewed_bytes(reviewed, pins['SPIN_SOURCES_PIN'])
         neutral = overlap_spin_ledger(candidate=candidate, decisions=0)
         spin_neutrality(old, neutral, plan)
         spin_retention(neutral)
@@ -1899,6 +1903,18 @@ def validate_overlap_spin(ledger, *, candidate=False):
         return []
     except (KeyError, OSError, AttributeError, ValueError, TypeError, IndexError, StopIteration) as exc:
         return ['spin refinement: ' + str(exc)]
+
+
+def spin_reviewed_bytes(reviewed, sources_pin):
+    """The accepted plan, sources, ledger and assessment are those of the reviewed commit, up to the receipt."""
+    folder = 'n1/milestones/'
+    if (reviewed[folder + 'overlap_spin_1_12.json'] != SPIN_PLAN
+            or reviewed[sources_pin] != git_blob((HERE / Path(sources_pin).name).read_bytes())):
+        raise ValueError('the reviewer read another plan or another pin of the sources')
+    bare = overlap_spin_ledger(receipt=False)
+    for name, content in (('ledger.json', bare), ('assessment.json', assess(bare))):
+        if git_blob((exact_json(content) + '\n').encode()) != reviewed[folder + name]:
+            raise ValueError('the reviewer read another ' + name)
 
 
 def spin_neutrality(old, neutral, plan):
@@ -3186,6 +3202,16 @@ def products(ledger):
     return output
 
 
+def spin_reviewed_programs():
+    """While 1.12.0 is the live map, the programs are the reviewed ones apart from the two receipt constants."""
+    try:
+        pins = runpy.run_path(str(HERE / 'published_pin.py'))
+        pins['verify_spin_programs'](pins['verify_review'](SPIN_CODE_REVIEW, spin=True))
+        return []
+    except (KeyError, OSError, ValueError, TypeError) as exc:
+        return ['spin programs: ' + str(exc)]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['render', 'check', 'replay', 'stages'],
@@ -3209,6 +3235,8 @@ def main():
         return 0
     ledger = json.loads((HERE / 'ledger.json').read_text(), parse_float=Fraction)
     errors = validate(ledger, candidate=args.candidate)
+    if not errors and ledger.get('map_version') == '1.12.0' and SPIN_CODE_REVIEW is not None:
+        errors = spin_reviewed_programs()
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1

@@ -4,8 +4,8 @@
   "assessment_date": "2026-12-25",
   "assessment_timezone": "UTC",
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
-  "assessed_main": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
-  "assessed_main_tree": "c77b3757942b436c9a38f799c4247bc81e89c787",
+  "assessed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
+  "assessed_main_tree": "ecaaa9bda578a9d67595422a6a8eb423166248b0",
   "main_evidence_commits": [
     "e159bef587c5ef26a0a5b2cc09218dd7fe5df8a2",
     "a0807675f124c27be485c4fbb7f84976ba4956c5",
@@ -101,7 +101,8 @@
     "99fabaa6358c94d304ef8b7bf80f935106373b6e",
     "ae488a8fc812ecec4a2e87af6e2953581db3f38d",
     "d4dac36ccdb8453e8123b686bc9684f890570bc7",
-    "59f5998d902ee52dbdd06c655a89f832ef7f74cc"
+    "59f5998d902ee52dbdd06c655a89f832ef7f74cc",
+    "b329954702f8c62bbd6e1d1aefb28d214a4cf109"
   ],
   "assessment_updates": [
     {
@@ -20426,7 +20427,7 @@
       "kind": "status_note",
       "id": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_1_12.md",
       "commit": "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
-      "availability": "expected_main",
+      "availability": "assessed_main",
       "pull_request": 845,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md"
     },
@@ -20436,7 +20437,7 @@
       "kind": "scope_review",
       "id": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md",
       "commit": "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
-      "availability": "expected_main",
+      "availability": "assessed_main",
       "pull_request": 845,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md"
     }
@@ -31528,7 +31529,7 @@
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 1: the proof holds as written. The signs do not enter the norms, and a factor 3^j keeps an extent even.",
-            "Mass and coupling of this record: every real m>=0 and every beta>=0.",
+            "Mass and coupling of this record: every real m>=0 and every beta>=0, at each finite cutoff. Exact blocking, sections 1 to 4, with the density bound of the joint norm, section 3. For m>1 the norm of D_m-2 is bounded by (|m-3|+|m-1|)/2 and not by 2-m. Nothing here is uniform in a large mass or coupling, and no lower bound on a normalization is claimed.",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: blocking note, section 1, C05, C06 and C10. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -31765,7 +31766,7 @@
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 1: the proof holds as written. The table lists no change beyond naming the character. The scope review read the clause and searched the cited notes. It accepts the class, not a proof.",
-            "Mass and coupling of this record: every real m>=0 and every beta>=0.",
+            "Mass and coupling of this record: every real m>=0 and every beta>=0, at each finite cutoff. Exact blocking, sections 1 to 4, with the density bound of the joint norm, section 3. For m>1 the norm of D_m-2 is bounded by (|m-3|+|m-1|)/2 and not by 2-m. Nothing here is uniform in a large mass or coupling, and no lower bound on a normalization is claimed.",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: blocking note, section 1, C05, C06 and C10. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -33118,7 +33119,7 @@
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 1: the proof holds as written. The table lists no change beyond naming the character. The scope review read the clause and searched the cited notes. It accepts the class, not a proof.",
-            "Mass and coupling of this record: every real m>=0 and every beta>=0.",
+            "Mass and coupling of this record: every real m>=0 and every beta>=0, at each finite cutoff. Joint density norm, section 3, with the upper bound on the gauge weight stated there. For m>1 the norm of D_m-2 is bounded by (|m-3|+|m-1|)/2 and not by 2-m. Nothing here is uniform in a large mass or coupling, and no lower bound on a normalization is claimed.",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: blocking note, section 1, C05, C06 and C10. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -39786,7 +39787,7 @@
         },
         "adjoint_overlap": {
           "status": "complete",
-          "closure_note": "All three clauses hold together on the fitted massless sequence. In addition to the full fixed-period result the unmodified elementary family has compact-test bounds and limits on simultaneous expanding boxes with equal sides, with common gauge subdivisions, shared births, both chiralities, the nonzero mixed determinant, ordinary surplus and separated odd cancellation. D02.1 now uses that unmodified family, so both parts are on one sequence. The parent carries no extra credit.",
+          "closure_note": "All three clauses hold together on the fitted massless sequence. In addition to the full fixed-period result the unmodified elementary family has compact-test bounds and limits on simultaneous expanding boxes with equal sides, with common gauge subdivisions, shared births, both chiralities, the nonzero mixed determinant, the zero limit of unequal counts for unblocked rows, and the zero limit of separated odd groups whose fine supports, birth columns included, are disjoint. At positive widths the shared birth noise stays. D02.1 now uses that unmodified family, so both parts are on one sequence. The parent carries no extra credit.",
           "closure_evidence": [
             {
               "source": "99fabaa6358c94d304ef8b7bf80f935106373b6e:n1/research/overlap_adjoint_20261205/overlap_mixed_equation_dec25.md",
@@ -40073,7 +40074,7 @@
             },
             "adjoint_overlap": {
               "status": "complete",
-              "closure_note": "The unmodified elementary rows have bounds by explicit physical test seminorms and common distributional limits at every fixed number of equation and gluino rows, on one sequence of the fitted trajectory with spacing tending to zero and equal sides tending to infinity. The mixed coefficient is the source-ordered determinant (3) and is nonzero. The entire equation self-contact is subtracted. Every ordinary surplus and every separated odd group has limit zero. Bounded functions of any fixed finite list of terminal paths have their stated limits on the same sequence.",
+              "closure_note": "The unmodified elementary rows have bounds by explicit physical test seminorms and common distributional limits at every fixed number of equation and gluino rows, on one sequence of the fitted trajectory with spacing tending to zero and equal sides tending to infinity. The mixed coefficient is the source-ordered determinant (3) and is nonzero. The entire equation self-contact is subtracted. When every row is unblocked, a coefficient with unequal numbers of equation and ordinary rows has limit zero. At positive widths the complete shared birth noise stays, with its ordered covariance and all contacts, also for overlapping supports. Two separated groups of odd degree have limit zero for fixed transported blocks whose fine supports, birth columns included, are disjoint. Bounded functions of any fixed finite list of terminal paths have their stated limits on the same sequence.",
               "closure_evidence": [
                 {
                   "source": "ae488a8fc812ecec4a2e87af6e2953581db3f38d:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_transfer_dec25.md",
@@ -46041,7 +46042,7 @@
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 2; section 3, item 6; section 4, E02–E06: the proof holds with the written changes. Test spinors take the seam signs of the current on all axes, and compact supports are off all seams. The scope review read the clause and searched the cited notes. It accepts the class, not a proof.",
-            "Mass and coupling of this record: bounded real m>=0 at fixed physical volume, with the optional physical coupling factor stated in the closure note.",
+            "Mass and coupling of this record: one fixed physical side l and a = l/N, with N growing through multiples of six, so that the fine and the first coarse extents are even. The mass is 0 <= m_N <= 1, zero included, and the coupling is beta_N = 4 log N / K with one fixed K>0. With the optional factor g_N^(-2) = log N / K on the pair, the discarded normalized term is O(a^2 log N), the coefficients of the highest degree are O(a log N) and the range is O(a (log N)^2). This is not the fitted trajectory.",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: currents note, section 1, E05. Group E–F is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -50781,7 +50782,7 @@
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Reading of the partial records, sections 2 and 3, leaf E14.2, with items 1 and 6 of the transfer note: the partial result holds with the listed changes. The displacement and the ranges use no character. The spinor variation takes all seam signs. The scope review lists no separate decision on this leaf.",
-            "Mass and coupling of this partial result: every m>=0 admitted by the cited note. The exact identities hold at each cutoff and select no coupling sequence.",
+            "Mass and coupling of this partial result: 0 <= m <= 1 and beta>0 with g^2 = 4/beta, on one fixed admitted lattice. The exact identities hold at each cutoff and select no coupling sequence. The derivative at zero in (28) of the stress note is that of the continuous free symbol and not a momentum of this lattice. The currents note, section 5, corrects the reading note on this point. The complete part E14.1 has its own window.",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: currents note, section 5, E14.2 and E16.2. Group E–F is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -51019,7 +51020,7 @@
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 2; section 3, item 1; section 4, E07.1–E16.1: the proof holds with the written changes. The pressure bound is replaced by (2) and (13) of the transported resolvent note, which use the momentum mesh only. The scope review read the clause, the target and the pressure step only. It accepts the class, not a proof.",
-                "Mass and coupling of this record: beta^(-1/4) <= m <= 1 on beta = 3 log(1/a)/pi^2 + xi exp(-(32·3^(2j))^8). This is not the fitted trajectory.",
+                "Mass and coupling of this record: beta^(-1/4) <= m <= 1 on beta = 3 log(1/a)/pi^2 + xi exp(-(32·3^(2j))^8). Hence m/a tends to infinity. This is not the fitted trajectory, and it says nothing on E14.2.",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: currents note, section 4; pressure note, section 5. Group E–F is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -51211,7 +51212,7 @@
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Reading of the partial records, sections 2 and 3, leaf E14.2, with items 1 and 6 of the transfer note: the partial result holds with the listed changes. The displacement and the ranges use no character. The spinor variation takes all seam signs. The scope review lists no separate decision on this leaf.",
-                "Mass and coupling of this partial result: every m>=0 admitted by the cited note. The exact identities hold at each cutoff and select no coupling sequence.",
+                "Mass and coupling of this partial result: 0 <= m <= 1 and beta>0 with g^2 = 4/beta, on one fixed admitted lattice. The exact identities hold at each cutoff and select no coupling sequence. The derivative at zero in (28) of the stress note is that of the continuous free symbol and not a momentum of this lattice. The currents note, section 5, corrects the reading note on this point.",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: currents note, section 5, E14.2 and E16.2. Group E–F is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -57259,12 +57260,12 @@
     "implementation_author": "Claude Opus 5.6 (Anthropic)",
     "review_status": "pending",
     "distinct_code_review": "pending",
-    "parent_commit": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
+    "parent_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
     "previous_assessed_main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "0919e10c3a1dcdd1dabd15cff92cb09ef954492e",
+    "criteria_and_decisions_blob": "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -59060,20 +59061,6 @@
         "all": "the November sources"
       }
     },
-    "publication": {
-      "state": "local candidate before the merge, not published",
-      "expected_on_main": [
-        {
-          "commit": "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
-          "pull_request": 845,
-          "paths": [
-            "n1/milestones/overlap_spin_1_12.md",
-            "n1/milestones/overlap_spin_scope_1_12.md"
-          ]
-        }
-      ],
-      "main_only_basis": "The main-only totals count these sources as if they were merged."
-    },
     "stages": [
       {
         "stage": "before",
@@ -59112,6 +59099,24 @@
           "adjoint_overlap": {
             "numerator": 779,
             "denominator": 10
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 279,
+            "denominator": 5
           }
         },
         "headline_score_rational": {
@@ -59167,6 +59172,24 @@
             "denominator": 10
           }
         },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 279,
+            "denominator": 5
+          }
+        },
         "headline_score_rational": {
           "numerator": 779,
           "denominator": 10
@@ -59217,6 +59240,24 @@
           },
           "adjoint_overlap": {
             "numerator": 392,
+            "denominator": 5
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 284,
             "denominator": 5
           }
         },
@@ -59283,6 +59324,24 @@
             "denominator": 5
           }
         },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 292,
+            "denominator": 5
+          }
+        },
         "headline_score_rational": {
           "numerator": 396,
           "denominator": 5
@@ -59344,6 +59403,24 @@
           "adjoint_overlap": {
             "numerator": 797,
             "denominator": 10
+          }
+        },
+        "completed_weight_rational": {
+          "native_original": {
+            "numerator": 25,
+            "denominator": 1
+          },
+          "native_corners": {
+            "numerator": 26,
+            "denominator": 1
+          },
+          "wilson_majorana": {
+            "numerator": 1142,
+            "denominator": 25
+          },
+          "adjoint_overlap": {
+            "numerator": 297,
+            "denominator": 5
           }
         },
         "headline_score_rational": {
@@ -64977,7 +65054,7 @@
       },
       "spin": "Majorana field antiperiodic on all four axes. Links periodic. Limits on tori with equal sides.",
       "availability_basis": "Previous pins retained. The transfer notes of two model families, the criterion and the reviews are added. Evidence that concerns the former spin only is replaced where the plan says so.",
-      "assessed_main": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
+      "assessed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
       "latest_scope_review_commit": "59f5998d902ee52dbdd06c655a89f832ef7f74cc"
     }
   },

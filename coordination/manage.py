@@ -436,7 +436,7 @@ FROZEN_LEDGERS = {
     "1.11.0": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
 }
 SPIN_HISTORY = "n1/milestones/history/map_1_11_0_mixed/"
-SPIN_PLAN = "0919e10c3a1dcdd1dabd15cff92cb09ef954492e"
+SPIN_PLAN = "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab"
 
 
 def validate_local_products_assessment(assessment, route_ids):
@@ -791,7 +791,7 @@ def validate_overlap_spin_assessment(assessment, route_ids):
     value = {"complete": Fraction(1), "partial": Fraction(1, 2), "open": Fraction(0), "blocked": Fraction(0)}
 
     def totals(records, states):
-        full, merged = ({r: Fraction(0) for r in old["route_scores"]} for _ in range(2))
+        full, merged, done = ({r: Fraction(0) for r in old["route_scores"]} for _ in range(3))
         coverage = [Fraction(0), Fraction(0)]
         for atom, (node, weight) in records.items():
             best = [Fraction(0), Fraction(0)]
@@ -803,10 +803,12 @@ def validate_overlap_spin_assessment(assessment, route_ids):
                     bool(refs) or route not in active)
                 full[route] += weight * grade
                 merged[route] += weight * grade * there
+                done[route] += weight * (grade == 1)
                 best = [max(best[0], grade), max(best[1], grade * there)]
             coverage = [a + weight * b for a, b in zip(coverage, best)]
         return dict(route_scores_rational={r: rational(v) for r, v in full.items()},
                     main_only_route_scores_rational={r: rational(v) for r, v in merged.items()},
+                    completed_weight_rational={r: rational(v) for r, v in done.items()},
                     headline_score_rational=rational(max(full.values())),
                     cross_route_coverage_rational=rational(coverage[0]),
                     main_only_cross_route_coverage_rational=rational(coverage[1]))

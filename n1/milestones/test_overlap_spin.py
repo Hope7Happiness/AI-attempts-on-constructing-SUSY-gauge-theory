@@ -1,6 +1,8 @@
 """Independent checks of map 1.12.0: the frozen start, the neutral change of spin and three decisions."""
+import base64
 import copy
 from fractions import Fraction
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -22,6 +24,7 @@ OTHERS = ("native_original", "native_corners", "wilson_majorana")
 FULL = {"native_original": "39.8", "native_corners": "37.8", "wilson_majorana": "72.7"}
 MERGED = {"native_original": "34.8", "native_corners": "32.8", "wilson_majorana": "72.7"}
 TOTALS = {"before": "77.9", "transfer": "77.9", "decision C18": "78.4", "decision C14.2": "79.2", "decision B09": "79.7"}
+COMPLETED = {"before": "55.8", "transfer": "55.8", "decision C18": "56.8", "decision C14.2": "58.4", "decision B09": "59.4"}
 DECISIONS = {"C18": Fraction(1), "C14.2": Fraction(8, 5), "B09": Fraction(1)}
 FITTED = {"C16", "C17", "D02", "D02.1", "D02.2", "D05", "B08", "B08.5", "B09"}
 
@@ -152,6 +155,10 @@ class OverlapSpin(unittest.TestCase):
             self.assertEqual({r: shown(v) for r, v in stage["main_only_route_scores_rational"].items()},
                              {**MERGED, ROUTE: total})
             self.assertEqual(shown(stage["headline_score_rational"]), total)
+            self.assertEqual(shown(stage["completed_weight_rational"][ROUTE]), COMPLETED[stage["stage"]])
+            for route in OTHERS:
+                self.assertEqual(stage["completed_weight_rational"][route], stages[0]["completed_weight_rational"][route])
+        self.assertEqual(self.after["route_credit_breakdown"][ROUTE]["completed_weight"], Fraction(COMPLETED["decision B09"]))
         self.assertEqual([len(s["grade_changes"]) for s in stages], [0, 0, 1, 1, 1])
         self.assertEqual(self.after["physical_supplier_audit"]["accounting_only_score_increment_rational"],
                          {r: {"numerator": 0, "denominator": 1} for r in (*OTHERS, ROUTE)})
@@ -164,6 +171,8 @@ class OverlapSpin(unittest.TestCase):
             score = sum(w * grades[tree[k]["routes"][ROUTE]["status"]] for k, w in weights.items())
             self.assertEqual((sum(weights.values()), len(weights)), (100, 103))
             self.assertEqual(score, Fraction(total))
+            done = sum(w for k, w in weights.items() if tree[k]["routes"][ROUTE]["status"] == "complete")
+            self.assertEqual(done, Fraction(COMPLETED["decision B09" if ledger is self.ledger else "before"]))
 
     def test_the_change_of_spin_is_neutral(self):
         self.assertEqual(manager.spin_neutrality(self.old, self.neutral, self.plan), None)
@@ -519,25 +528,53 @@ class OverlapSpin(unittest.TestCase):
                 forged = manager.overlap_spin_ledger(candidate=self.candidate)
                 self.assertIn(message, " ".join(self.check(forged)))
 
+    def test_corrected_domains_and_words(self):
+        """The scope corrections of the first reading of this candidate by another model family."""
+        tree = nodes(self.ledger)
+        domain = lambda name: tree[name]["routes"][ROUTE]["hypothesis_checks"][1]
+        for phrase in ("multiples of six", "0 <= m_N <= 1", "beta_N = 4 log N / K with one fixed K>0", "O(a^2 log N)",
+                       "O(a log N)", "O(a (log N)^2)"):
+            self.assertIn(phrase, domain("E05"))
+        for name in ("E14", "E14.2"):
+            self.assertIn("0 <= m <= 1 and beta>0 with g^2 = 4/beta", domain(name))
+            self.assertIn("continuous free symbol and not a momentum of this lattice", domain(name))
+        self.assertIn("m/a tends to infinity", domain("E14.1"))
+        self.assertIn("says nothing on E14.2", domain("E14.1"))
+        for name in ("C05", "C06", "C10"):
+            self.assertIn("at each finite cutoff", domain(name))
+            self.assertIn("(|m-3|+|m-1|)/2", domain(name))
+        for name in ("D02", "D02.1"):
+            note = tree[name]["routes"][ROUTE]["closure_note"]
+            self.assertNotIn("very ordinary surplus", note)
+            self.assertIn("birth columns included", note)
+            self.assertIn("shared birth noise stays", note)
+        source = " ".join((NOTES / "overlap_mixed_expanding_dec25.md").read_text().split())
+        self.assertIn("For $h=1$ throughout there is no birth", source)
+        self.assertIn("blocks with disjoint fine supports, including the supports of their shared birth columns", source)
+
     def test_nothing_is_published_before_the_merge(self):
-        if not self.candidate:
-            self.skipTest("the main commit is set")
+        """The candidate path of the time before the merge still refuses to publish."""
+        change = patch.object(manager, "SPIN_MAIN", None)
+        change.start()
+        self.addCleanup(change.stop)
         with self.assertRaisesRegex(ValueError, "SPIN_MAIN is not set"):
             manager.overlap_spin_ledger()
-        self.assertIn("local candidate", " ".join(manager.validate(self.ledger)))
-        disguised = copy.deepcopy(self.ledger)
+        local = manager.overlap_spin_ledger(candidate=True, receipt=False)
+        after = json.loads(manager.exact_json(manager.assess(local)), parse_float=Fraction)
+        self.assertIn("local candidate", " ".join(manager.validate(local)))
+        disguised = copy.deepcopy(local)
         disguised["scoring_revision"].pop("publication")
         self.assertTrue(manager.validate(disguised))
-        self.assertEqual(self.after["assessment_state"], "proposed")
-        self.assertIn("not published", self.after["local_candidate"]["state"])
-        today = self.after["local_candidate"]["main_only_route_scores_before_the_merge_rational"]
+        self.assertEqual(after["assessment_state"], "proposed")
+        self.assertIn("not published", after["local_candidate"]["state"])
+        today = after["local_candidate"]["main_only_route_scores_before_the_merge_rational"]
         self.assertEqual(today[ROUTE], {"numerator": 0, "denominator": 1})
-        waiting = {s["pull_request"] for s in self.ledger["evidence"] if s["availability"] == "expected_main"}
+        waiting = {s["pull_request"] for s in local["evidence"] if s["availability"] == "expected_main"}
         self.assertEqual(waiting, {845})
         for name in ("README.md", "catalog.md"):
-            self.assertIn("**Local candidate, not published.**", manager.products(self.ledger)[name])
+            self.assertIn("**Local candidate, not published.**", manager.products(local)[name])
         with self.assertRaises(coord.Invalid):
-            coord.validate_overlap_spin_assessment(self.after, set((*OTHERS, ROUTE)))
+            coord.validate_overlap_spin_assessment(after, set((*OTHERS, ROUTE)))
         base = self.plan["base_main"]["commit"]
         if self.has_commit(base):
             with self.assertRaisesRegex(ValueError, "not an ancestor"):
@@ -545,7 +582,8 @@ class OverlapSpin(unittest.TestCase):
 
     def test_a_receipt_needs_its_pinned_reviewer(self):
         if manager.SPIN_CODE_REVIEW is not None:
-            pins.verify_review(manager.SPIN_CODE_REVIEW, spin=True)
+            pins.verify_spin_programs(pins.verify_review(manager.SPIN_CODE_REVIEW, spin=True))
+            self.assertEqual(manager.spin_reviewed_programs(), [])
             return
         self.assertNotIn("implementation_review", self.ledger["scoring_revision"])
         self.assertEqual(self.ledger["scoring_revision"]["review_status"], "pending")
@@ -612,6 +650,126 @@ class OverlapSpin(unittest.TestCase):
             (folder / "overlap_spin_sources_pin_1_12.json").write_text(json.dumps(bad))
             with self.subTest(change=change):
                 self.assertTrue(manager.validate(ledger))
+
+    def receipt(self, folder, ledger, raw, change=""):
+        """Archive an invented candidate and review, both built from Git objects made here."""
+        reader, author = "A. Reader (test family)", self.plan["implementation_author"]
+        if change == "author":
+            reader = author
+        root = folder.parents[1]
+        source = (HERE / "published_pin.py").read_text()
+        unset = re.sub(r"^SPIN_REVIEWER = .*$", "SPIN_REVIEWER = None", source, count=1, flags=re.M)
+        text = {p: (ROOT / p).read_bytes() for p in pins.SPIN_REVIEWED}
+        text["n1/milestones/published_pin.py"] = unset.encode()
+        text["n1/milestones/manage.py"] = re.sub(r"^SPIN_CODE_REVIEW = \{[^{}]*\}$", "SPIN_CODE_REVIEW = None", text[
+            "n1/milestones/manage.py"].decode(), count=1, flags=re.M).encode()
+        text["n1/milestones/ledger.json"] = (manager.exact_json(ledger) + "\n").encode()
+        text["n1/milestones/assessment.json"] = raw
+        text[pins.SPIN_SOURCES_PIN] = (folder / "overlap_spin_sources_pin_1_12.json").read_bytes()
+        if change in ("plan", "ledger", "assessment", "program"):
+            path = {"plan": "n1/milestones/overlap_spin_1_12.json", "ledger": "n1/milestones/ledger.json",
+                    "assessment": "n1/milestones/assessment.json", "program": "coordination/manage.py"}[change]
+            text[path] += b" "
+        name = lambda kind, data: hashlib.sha1(kind + b" %d\0" % len(data) + data).hexdigest()
+
+        def tree(rows):
+            return b"".join(mode + b" " + key.encode() + b"\0" + bytes.fromhex(sha) for key, (mode, sha) in sorted(rows.items()))
+
+        def commit(files, parent, extra=None):
+            rows = {folder: {} for folder in pins.SPIN_FOLDERS}
+            for path, data in files.items():
+                place, _, file = path.rpartition("/")
+                rows[place][file] = b"100644", name(b"blob", data)
+            rows[""]["AGENTS.md"] = b"100644", name(b"blob", b"rules")
+            rows["n1"]["research"] = b"40000", name(b"tree", b"")
+            if extra is not None:
+                rows[extra]["other.md"] = b"100644", name(b"blob", b"other")
+            trees = {}
+            for place in reversed(pins.SPIN_FOLDERS):
+                trees[place] = tree(rows[place])
+                if place:
+                    above, _, own = place.rpartition("/")
+                    rows[above][own] = b"40000", name(b"tree", trees[place])
+            head = b"tree " + name(b"tree", trees[""]).encode() + b"\n" + (b"parent " + parent.encode() + b"\n" if parent else b"")
+            return head + b"author A <a> 0 +0000\ncommitter A <a> 0 +0000\n\ntest\n", trees
+
+        first, trees = commit(text, "")
+        candidate = name(b"commit", first)
+        stated = {"candidate": candidate, "tree": name(b"tree", trees[""]), "decision": "ACCEPT"}
+        if change == "reject":
+            stated["decision"] = "REJECT"
+        if change == "tree":
+            stated["tree"] = "a" * 40
+        lines = ["# Review", "", "Reviewer: " + reader, "Candidate: " + stated["candidate"],
+                 "Candidate tree: " + stated["tree"], "Decision: " + stated["decision"], ""]
+        lines += [f"- `{p}` " + name(b"blob", d) for p, d in text.items()]
+        if change == "two decisions":
+            lines.append("Decision: REJECT")
+        if change == "no decision":
+            lines.remove("Decision: ACCEPT")
+        if change == "missing blob":
+            lines.pop()
+        review = ("\n".join(lines) + "\n").encode()
+        later = dict(text, **{pins.SPIN_REVIEW_PATH: review})
+        if change == "code after":
+            later["n1/milestones/manage.py"] += b" "
+        parent = name(b"commit", commit(text, "", extra="n1")[0]) if change == "unrelated" else candidate
+        places = {"extra root": "", "extra file": "n1/milestones", "extra coordination": "coordination"}
+        second, after = commit(later, parent, extra=places.get(change))
+        encode = lambda data: base64.b64encode(data).decode()
+        pin = {"commit": encode(second), "trees": [encode(after[k]) for k in ("", "n1", "n1/milestones")],
+               "reading": {side: {"commit": encode(c), "trees": {k: encode(v) for k, v in t.items()}}
+                           for side, (c, t) in (("candidate", (first, trees)), ("review", (second, after)))}}
+        (root / pins.SPIN_REVIEW_PATH).unlink(missing_ok=True)
+        (root / pins.SPIN_REVIEW_PIN).unlink(missing_ok=True)
+        (root / pins.SPIN_REVIEW_PATH).write_bytes(review)
+        (root / pins.SPIN_REVIEW_PIN).write_text(json.dumps(pin))
+        (folder / "published_pin.py").write_text(unset.replace("SPIN_REVIEWER = None", f"SPIN_REVIEWER = {reader!r}", 1))
+        return {"path": pins.SPIN_REVIEW_PATH, "commit": name(b"commit", second), "blob_sha": name(b"blob", review),
+                "candidate": candidate, "reviewer": reader}
+
+    def test_a_receipt_binds_the_exact_candidate(self):
+        folder, ledger, raw, pin = self.rehearsal()
+        routes = set((*OTHERS, ROUTE))
+
+        def run(change=""):
+            with patch.object(manager, "SPIN_CODE_REVIEW", self.receipt(folder, ledger, raw, change)):
+                final = manager.overlap_spin_ledger()
+                (folder / "ledger.json").write_text(manager.exact_json(final) + "\n")
+                after = json.loads(manager.exact_json(manager.assess(final)), parse_float=Fraction)
+                try:
+                    coord.validate_overlap_spin_assessment(after, routes)
+                    second = []
+                except coord.Invalid as exc:
+                    second = [str(exc)]
+                return after, manager.validate(final), manager.spin_reviewed_programs(), second
+
+        after, errors, programs, second = run()
+        self.assertEqual((errors, programs, second), ([], [], []))
+        self.assertEqual(after["assessment_state"], "reviewed")
+        self.assertEqual(after["route_scores"][ROUTE], Fraction("79.7"))
+        messages = {
+            "reject": "one decision ACCEPT", "two decisions": "one decision ACCEPT", "no decision": "one decision ACCEPT",
+            "tree": "one decision ACCEPT", "missing blob": "reviewed blob", "author": "author cannot review",
+            "unrelated": "reviewer or candidate disagrees", "extra root": "more than the review",
+            "extra file": "more than the review", "extra coordination": "more than the review",
+            "code after": "more than the review"}
+        for change, message in messages.items():
+            with self.subTest(change=change):
+                _, errors, programs, second = run(change)
+                for found in (errors, programs, second):
+                    self.assertIn(message, " ".join(found))
+        for change, message in (("plan", "another plan"), ("ledger", "another ledger.json"),
+                                ("assessment", "another assessment.json")):
+            with self.subTest(change=change):
+                self.assertIn(message, " ".join(run(change)[1]))
+        self.assertIn("not the reviewed one: coordination/manage.py", " ".join(run("program")[2]))
+        # A later change of a program is seen although the receipt is still valid.
+        (folder / "manage.py").unlink()
+        (folder / "manage.py").write_text((HERE / "manage.py").read_text() + "\n")
+        _, errors, programs, second = run()
+        self.assertEqual((errors, second), ([], []))
+        self.assertIn("not the reviewed one: n1/milestones/manage.py", " ".join(programs))
 
     def test_coordination_recounts_the_assessment(self):
         folder, ledger, raw, pin = self.rehearsal()
