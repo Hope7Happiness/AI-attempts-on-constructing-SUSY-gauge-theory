@@ -17392,6 +17392,12 @@ passes, order of tests and first net frame). One paragraph on relabeling would c
 it. The reading also asks to state in radius (1) that the delay depends on the period,
 the box and the level.
 
+[All 33 partial records](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_partials_dec25.md)
+were read for the new spin setup by another agent. 32 old partial results carry over. For
+B09 the slice reading does not, and the common trajectory replaces it. An
+[addendum](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md)
+corrects one reason in the transfer note and chooses the small coupling shift $\xi$ again.
+
 **Second claim.** Claude is writing the products of local fields of dimension four
 ($FF$ and $\lambda D\lambda$) with currents and bilinears, at each fixed degree, for
 D03.2.2, D04.2, D07.2 and D10.2. Two drafts exist and are being reviewed.
