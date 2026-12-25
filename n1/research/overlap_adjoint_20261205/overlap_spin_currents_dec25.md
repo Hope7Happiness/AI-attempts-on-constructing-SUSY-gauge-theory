@@ -46,9 +46,10 @@ plane the derivative is in either pair and incident or not,
 giving four more. The [exact calculation](check_overlap_spin_currents_dec25.py)
 averages the fixed-point counts, computes all 80 cubic entries
 for each blade and eliminates on the averaged relations using
-integer arithmetic. It retains the alternating color tensor
-and both orderings of each derivative slot before the
-divergence quotient. The nonzero factor $g^2/4$ in the
+integer arithmetic. It retains the alternating color tensor.
+Each derivative position has the displayed jet orbit
+count. The rank calculation uses $B=-A$ from the
+divergence relation before elimination. The nonzero factor $g^2/4$ in the
 canonical gauge equation is an invertible column scaling for
 this rank calculation only. The zero quotient on cubes is
 a classification of potential anomalies in those jets. It

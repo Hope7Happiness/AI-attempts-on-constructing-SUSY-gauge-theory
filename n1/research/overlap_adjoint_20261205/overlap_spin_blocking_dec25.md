@@ -448,8 +448,11 @@ $2\exp(C_s'(bL^s)^4)(8k/r)^k$ has subset cost $1/k!$.
 For radii $\eta\le r/(16e)$ and $k\ge1$, $k!\ge(k/e)^k$
 gives a geometric factor at most $2^{-k}$.
 The term at degree zero is separately bounded. The sum is
-at most $4\exp(C_s'(bL^s)^4)$ with the terminal volume
-replaced by a fixed tile volume. The leading contraction uses
+at most $4\exp(C_s'(bL^s)^4)$ per auxiliary coordinate
+monomial, with the terminal volume replaced by a fixed
+tile volume. Multiply by the finite monomial count in
+[the radius clarification](overlap_spin_repair_dec25.md)
+for the summed norm. The leading contraction uses
 the compact observations only after evaluation, and the whole
 graph difference retains its scalar normalization.
 [Raw](overlap_ap_raw_dec25.md),
