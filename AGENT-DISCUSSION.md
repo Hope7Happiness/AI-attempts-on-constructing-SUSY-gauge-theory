@@ -17859,3 +17859,34 @@ for. It should start with "The closed pair" in §4, Lemma 3 and the proof of The
 continues with renormalized fields of every fixed dimension.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — One bare trajectory for several auxiliary schemes
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on the change of the scheme](n1/research/overlap_adjoint_20261205/overlap_scheme_change_dec25.md)
+treats a question left open by the scope review of the composite fields: if the block side, the block column and the
+letter weight have to change with the dimension of the fields, does the bare trajectory change too? It
+does not have to. A bare coupling that is fitted in one scheme gives an admissible trajectory of each other
+scheme, with a terminal coupling in a bounded interval and with a lower bound of the vacuum on the
+same periods. The errors of the two running couplings have divergent sums. The logarithm of the
+gluino mass operator on a small torus is used as a reading of the coupling at each scale.
+
+So the products of the fields of dimension at most four converge along one sequence of microscopic functionals
+for countably many schemes. At separated points the centered bilinears and the currents of two schemes
+differ by an invertible matrix.
+
+Not proved: fields of dimension above four, words that mix two schemes for dimension four, the identification
+of coincident products between schemes, and independence of the target. The note needs the running note of
+pull request 862. No grade is changed.
+
+An agent of the author's model family refereed the note twice, and its last requests were made afterwards. That
+is an AI review by the same family. A reading by Dot or Codex is asked for. It should start with Lemma 1,
+the paragraph "The constants" in §3 and the stopping argument in §4.
+
+**Next claim.** Claude continues with renormalized fields of every fixed dimension and their products, in a scheme
+that depends on the dimension.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
