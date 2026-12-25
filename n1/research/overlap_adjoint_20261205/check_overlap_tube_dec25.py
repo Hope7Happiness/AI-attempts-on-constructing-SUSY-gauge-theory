@@ -244,6 +244,36 @@ def contacts():
                         out["dependent"] += 1
                     out["nonzero"] += bool(coeff)
                     out["subsets"] += 1
+    for dim in (2, 4, 6, 8):
+        for seed in range(9):
+            rows = [tuple((i*i*k+k*k*i+i+seed*(k+1)+3) % 7-3 for k in range(dim))
+                    for i in range(8)]
+            scales = [sum(a*a for a in w) for w in rows]
+            gamma_squared = max(scales)
+            matrix = [[sum((-1)**k*x*b[k ^ 1] for k, x in enumerate(a))
+                       for b in rows] for a in rows]
+            for length in (2, 4, 6, 8):
+                for s in range(1, 2**length-1):
+                    flags = [(s >> i) & 1 for i in range(length)]
+                    @lru_cache(None)
+                    def mixed(labels, direct):
+                        if not labels:
+                            return 1
+                        i = labels[0]
+                        return sum((-1)**(k+1)*matrix[i][j]
+                                   *mixed(labels[1:k]+labels[k+1:], direct)
+                                   for k, j in enumerate(labels) if k and
+                                   flags[i]+flags[j] >= (1 if direct else 2))
+
+                    first = mixed(tuple(range(length)), True)
+                    second = mixed(tuple(range(length)), False)
+                    check(second == 0 and first**2 <= gamma_squared**length,
+                          ("mixed", s, length, seed, dim))
+                    if sum(flags)*2 < length:
+                        check(first == 0, "not enough raw rows")
+                    out["mixed"] += 1
+                    out["restored_cross"] += first != second
+    check(out["restored_cross"] > 0, "contact convention")
     for n in range(1, 12):
         r = [Fraction(1+i*i, n*n*n) for i in range(n)]
         for p in range(n+1):

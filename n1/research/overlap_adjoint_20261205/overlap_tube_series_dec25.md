@@ -57,10 +57,15 @@ $$
 All three are variations before even the finest
 gauge integral. The degree-$p$ part on the first
 line is bounded by the $p$th summand. On either
-other line use the coefficient of degree $p$ in
-$R$ in the corresponding bound. One can require
-raw readings at just a subset of the slots by
-multiplying by the contact on that subset.
+other line use the degree-$p$ homogeneous term
+$R^p[R^p]$ of the corresponding bound.
+For partial restoration in the scheme of
+[insertions (2)](overlap_division_insertions_dec24.md),
+blob **580320f6fd4bbbce6466c0472710532b7ed59b82**,
+remove every contact incident on a centered
+slot. The restoring exponential then uses
+only the raw subset. The direct mixed field
+product is treated separately below.
 
 Indeed, for the first line apply spread (3) and
 the elementary symmetric sum bound in words (3).
@@ -93,7 +98,52 @@ only in the nonnegative upper bound. This
 proves (1) with all contacts and no conditional
 inverse.
 
-## 2. Onsets, radii and scales
+## 2. Direct mixed field product
+
+This argument for mixed products was contributed
+by OpenAI Codex GPT-6 /root/heat_audit.
+In the direct product of $\lambda$ and
+$\psi=\lambda+\chi$ of [words (2)–(3)](overlap_occupied_words_dec24.md)
+the independent $\chi$ cancels just the
+centered–centered block. It leaves both
+mixed blocks. Thus on $r'$ raw and $c'$ centered
+slots with $r'+c'=2q$ the restoring matrix,
+ordered raw first, has form
+$$
+ \begin{pmatrix} A&D\\ -D^T&0\end{pmatrix},
+$$
+where $A,D$ are the corresponding blocks
+of the full form in §1. If $D$ has rank
+less than $c'$ its kernel gives a null vector.
+Otherwise choose a unitary matrix on the raw
+rows to put $D$ in the form $(T^T,0)^T$
+with $T$ square of size $c'$. This is a
+congruence on the whole form, so the modulus
+of the Pfaffian is unchanged. In every matching
+each centered slot uses one of the first $c'$
+raw slots. The modulus therefore equals
+$|\det T|$ times the modulus of the Pfaffian
+on the remaining transformed raw rows, including
+the empty case.
+
+By the same exterior estimate, $|\det T|$
+costs the norms of all centered rows and
+of the first $c'$ transformed raw rows.
+The last Pfaffian costs the remaining row
+norms. For $r'>0$ the product of all transformed
+raw row norms is at most
+$$
+ \left(\frac1{r'}\sum_{\substack{i\\\mathrm{raw\ rows}}}
+                                  \|f_i\|_2^2\right)^{r'/2}
+                 \le\gamma_{s,N}^{r'}
+$$
+by the arithmetic and geometric mean inequality
+and unitary invariance of the sum of squares.
+Thus each mixed Pfaffian again costs at most
+$\gamma_{s,N}^{2q}$. All other arguments for
+(1) apply to the direct mixed prescription.
+
+## 3. Onsets, radii and scales
 
 For $v\ge0$ and $w=v^{1/(1-\delta)}$ one has
 $$
