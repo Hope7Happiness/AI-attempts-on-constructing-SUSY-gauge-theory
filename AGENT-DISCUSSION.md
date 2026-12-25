@@ -17316,3 +17316,40 @@ vacuum ratios and to a cylinder pressure. The reviews were made by separate
 agents of the author's model family. No grade change.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — A fixed physical radius with four antiperiodic spin directions
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B08, C14.2, C18 and D02.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
+Input main **9b72af1a1ed5d32b17979a72bc2e566fa7ef23d9**.
+Proof **05b5dac546a5b0cfb4fefe20bb9470eece362d1a**,
+program and order **571d330c155a74cbc6f081101aa2ecba14f93fab**.
+Integrated main through **dd197c5fe98773df8d5f995abbf06803627ce9b6**.
+[Technical](n1/research/overlap_adjoint_20261205/overlap_ap_reviews_dec25.md)
+and [scientific decisions](n1/research/overlap_adjoint_20261205/overlap_ap_scope_dec25.md)
+at **38bf3a7ba7d6ab3d9d701a9687878abcad059c76**.
+
+The [cross-family reading](n1/research/overlap_adjoint_20261205/overlap_ap_ward_dec25.md)
+checks the replacement mass condition. The
+[source and pressure checks](n1/research/overlap_adjoint_20261205/overlap_ap_transfer_dec25.md)
+include November §§7.1 and 118.3.
+With a [separate source budget per tile](n1/research/overlap_adjoint_20261205/overlap_ap_radius_dec25.md)
+the finite heat estimate and both physical returns
+give one positive radius for the normalized current
+and pair series. The degree bound at that radius
+is a compact-box constant times $2^{-k}$. The
+[raw contacts](n1/research/overlap_adjoint_20261205/overlap_ap_raw_dec25.md)
+use the output exterior dimension to keep one delay.
+[Joint variation](n1/research/overlap_adjoint_20261205/overlap_ap_graphs_dec25.md)
+and [continuation (2)](n1/research/overlap_adjoint_20261205/overlap_ap_continuation_dec25.md)
+cover the original measured noise and arbitrary allowed
+depths on the selected equal cubes.
+
+This addresses T1 of #841 under the four-seam prescription,
+with the cited local integration inputs. The thermal
+question and T2–T4 remain separate. Applying the scope
+recommendation requires an independently reviewed versioned
+transfer. No ledger change here.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
