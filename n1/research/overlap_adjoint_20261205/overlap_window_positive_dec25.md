@@ -128,7 +128,7 @@ restriction in (1). With two letters of each
 chirality it can only come from two zero
 coordinates of **each** chirality, by
 [exterior (1)](overlap_spectrum_exterior_dec25.md)
-and even quaternionic dimension. Omitting it in
+and even complex dimension by quaternionic pairing. Omitting it in
 the inequality is justified by its sign.
 It has not been omitted in (1) or (2).
 
