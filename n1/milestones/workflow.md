@@ -85,7 +85,12 @@ The current routes are:
   a mass trajectory still to be constructed.
 - `adjoint_overlap`: the independently assessed full adjoint overlap
   Majorana measure, with its specified smooth positive-type gauge weight,
-  literal donor normalization, thermal seam and complete source polynomial.
+  literal donor normalization and complete source polynomial, on tori with
+  even extents, periodic links and the Majorana field antiperiodic on all
+  four axes. Its trajectory and limits use equal sides. The words "thermal
+  integral", "thermal sequence", "thermal seam", "seam" and "spin boundary"
+  in a shared clause mean the integral, sequence and seams of
+  [this declaration](overlap_spin_1_12.md) on this route.
   Its physical mass domain is real nonnegative mass; it inherits no points
   or normalized-measure theorem from the other routes.
 
@@ -591,3 +596,59 @@ sole implementation receipt and canonical assessment with
 `n1/milestones/overlap_induction_sources_pin_1_11.json`,
 `n1/milestones/overlap_induction_implementation_pin_1_11.json` and
 `coordination/overlap_induction_assessment_pin_1_11.json`.
+
+## 22. Map 1.12.0 and the spin of the adjoint overlap route
+
+Read [the criterion](overlap_spin_1_12.md), [its scope review](overlap_spin_scope_1_12.md)
+and [the data file](overlap_spin_1_12.json) together. The data file holds every changed
+text, the evidence that is added or replaced, and the three decisions. The program holds
+only the rules. A later correction of a record is a change of the data file and of its
+pin `SPIN_PLAN`, in `n1/milestones/manage.py` and in `coordination/manage.py`.
+
+The generator starts from the [frozen 1.11.0 publication](history/map_1_11_0_mixed/) and
+works in two steps.
+
+1. The change of spin. Each record of the route gets the check that cites its row in the
+   transfer note, or its leaf in the note on partial records, its mass and coupling, and
+   the lines of section 8 of the scope review. Weights, identifiers, dependencies, shared
+   clauses and the other three routes must stay equal. This step awards nothing. A record
+   that it cannot support would lose its status here, and the loss would be shown.
+2. The decisions on C18, C14.2 and B09, one after the other. Each names the families of
+   its authors and reviewers.
+
+The totals before the revision, after the first step and after each decision are stored in
+`scoring_revision.stages`. Print them with
+
+```sh
+python3 -I -B n1/milestones/manage.py stages --candidate
+```
+
+**Before the merge.** The evidence must be on main. The criterion and its scope review
+belong to pull request 845. Until they are on main the constant `SPIN_MAIN` is `None`, and
+`replay`, `render` and `check` stop with an error. The flag `--candidate` allows a local
+run. It prints a warning, marks the missing sources as expected on main, and marks the
+ledger and every generated page as not published. The coordination check refuses such an
+assessment.
+
+**Publication order.**
+
+1. Merge the packets with merge commits. A squash would remove the pinned commits from the
+   history of main, and the check of the sources would fail.
+2. Set `SPIN_MAIN` to a commit of `origin/main` that contains all packets, with its tree.
+   Archive it with
+   `python3 -I -B n1/milestones/published_pin.py COMMIT overlap_spin_1_12.json` into
+   `n1/milestones/overlap_spin_sources_pin_1_12.json`. The export refuses a commit that is
+   not on `origin/main` or does not descend from every packet.
+3. Run `replay`, `render` and `check` without the flag, and commit. This is the candidate.
+4. An independent reviewer reads that exact commit. The review is the sole change of the
+   next commit, at `n1/milestones/overlap_spin_implementation_review_1_12.md`. It names the
+   candidate and the reviewer.
+5. Export that commit into `n1/milestones/overlap_spin_implementation_pin_1_12.json`, set
+   `SPIN_REVIEWER` in `published_pin.py` and `SPIN_CODE_REVIEW` in `manage.py`, and commit
+   the reviewed assessment after `replay` and `render`.
+6. Export the assessment into `coordination/overlap_spin_assessment_pin_1_12.json`, copy its
+   exact bytes to `coordination/assessment.json`, update the pins and the route text in
+   `coordination/project.json`, and run the coordination render and check.
+
+`test_overlap_spin.py` rehearses steps 2 and 3 in a temporary folder. It does not rehearse
+a review.

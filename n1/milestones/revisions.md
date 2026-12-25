@@ -658,3 +658,77 @@ at the required physical mass. The six parents, common critical
 construction, interacting continuum and physical charge algebra
 remain open. The generated assessment gives the implementation
 review state.
+
+## Version 1.12.0 — 25 December 2026 UTC
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), implementation.
+The [frozen 1.11.0 publication](history/map_1_11_0_mixed/) has ledger
+**49c1b7b4a53fee34f25610a498d6141cf4ab53c0** and assessment
+**74480f7f61baaab6f738fbcb93623d0b65e07c09**. The generated assessment gives the
+state of the implementation review and of the publication.
+
+**Reason.** The adjoint overlap route used a Majorana field that is antiperiodic in time
+and periodic in space. With periodic space the free reflected form in a spatial direction
+can be negative, and the best source bounds known there grow with the side. With the field
+antiperiodic on all four axes every axis has a positive transfer form, and source bounds
+uniform in the volume are proved. The operator accepted this spin on 25 December 2026.
+[The criterion](overlap_spin_1_12.md) declares this finite
+volume, and [a scope review](overlap_spin_scope_1_12.md) accepts it. The author and the
+reviewer of the criterion belong to the same model family, Anthropic Claude. Both files ask
+for a further reading by another family. It has not been made.
+
+**What changes.** Only the finite volume of `adjoint_overlap`, the text and evidence of its
+records, and the reading of the word "seam" and its relatives on this route. All 75
+milestones, 103 leaves, weights, identifiers, dependencies and shared clauses stay. So do
+the records of the other three routes. The former results stay in the history at their own
+scope. The change does not refute them.
+
+**Mapping of the records.** All texts are in [the data file](overlap_spin_1_12.json).
+
+| Records of the route | Number | Basis |
+|---|---:|---|
+| Complete, the proof holds as written | 22 | [Transfer](../research/overlap_adjoint_20261205/overlap_antiperiodic_transfer_dec25.md), section 2, row 1 |
+| Complete, with written changes | 36 | The same, row 2 with sections 3 and 4 |
+| Complete, through the local Ward reading | 12 | The same, row 3 with section 5, and the [calibration](../research/overlap_adjoint_20261205/overlap_antiperiodic_calibration_dec25.md) |
+| Complete parents | 5 | Their parts |
+| Partial leaves, the old partial result holds | 32 | [Reading of the partial records](../research/overlap_adjoint_20261205/overlap_antiperiodic_partials_dec25.md) |
+| Partial leaf B09, a new partial result | 1 | The same, with the [common trajectory](../research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md) |
+
+D02.1 now rests on the unmodified alternative of its third clause, and no longer on rows
+with a small mass. E13.1 has a lower bound and a new source for its coefficient. D05 cites
+the pressure formula at mass zero, and C14.1 the slab bound. The former slice reading of the
+soft mass depends here on the place of the cut. B08.1 declares a local reading instead, and
+B08.2 to B08.5 and C16 use it.
+
+No separate reviewer opened these thirty completed records to the step at the seam. The
+scope review read the clause and searched the cited notes for A02–A08, B01, B03–B06, B10,
+C01, C02, C04, C06, C07, C10–C12, E02, E05 and E06. It read the clause, the target and the
+pressure step for D03.1, D03.2.1, E10.1, E12.1, E14.1 and E15.1. It accepts their class and
+says that this is not a proof. The notes that were only searched are listed in
+`scoring_revision.only_searched`.
+
+**Accounting of the change of spin.** No record gained or lost status. The headline and the
+coverage are maxima over the routes, and both stay at 77.9.
+
+| Route | Map 1.11.0 | New spin, no decision | Main only |
+|---|---:|---:|---:|
+| Historical native original | 39.8 | 39.8 | 34.8 |
+| Historical native four-corner | 37.8 | 37.8 | 32.8 |
+| Wilson–Majorana | 72.7 | 72.7 | 72.7 |
+| Adjoint overlap | 77.9 | 77.9 | 77.9 |
+
+**New proofs, counted separately.** Each decision uses the default change from 1/2 to 1 on
+`adjoint_overlap`.
+
+| Gate | Weight | Increase | Total | Authors of the proofs | Scope reviewers |
+|---|---:|---:|---:|---|---|
+| C18 | 1 | 0.5 | 78.4 | OpenAI Codex and Anthropic Claude | [OpenAI Codex](../research/overlap_adjoint_20261205/overlap_ap_scope_dec25.md) and [Anthropic Claude](../research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md) |
+| C14.2 | 1.6 | 0.8 | 79.2 | OpenAI Codex and Anthropic Claude | The same two |
+| B09 | 1 | 0.5 | 79.7 | Anthropic Claude | [Anthropic Claude](../research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md) only |
+
+The reviewer of B09 is a separate agent of the family of its author. No other family has
+decided it. With C14.2 both parts of C14 are complete, so the parent closes by its recorded
+conjunction. It earns nothing beyond its parts, and no scope review names it. All three
+decisions are conditional on the November inputs and on the covariance of the instruction
+law that their records name. They claim no bound for composites or derivatives, no
+nontrivial limit on four-space, and nothing for the former spin.
