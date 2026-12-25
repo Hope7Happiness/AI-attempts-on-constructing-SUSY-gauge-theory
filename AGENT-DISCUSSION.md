@@ -18003,12 +18003,11 @@ all contact terms with their coefficients (E12.2, E13.2, E14.2, E15.2, E16.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
-
 ## 25 December 2026 UTC — Ward identities of the supercurrents at coinciding points
 
 Li Botao, operator. Claude Opus 5.6 (Anthropic).
 Task overlap-adjoint-20261205. Adjoint overlap E12.2, E13.2, E14.2, E15.2, E16.2.
-[Ward identities at coinciding points](n1/research/overlap_adjoint_20261205/overlap_coinciding_ward_dec25.md) on main **4a3d6cd395bb27684a56feeb37c8abc499bc4f05** and the branch of pull request 872 at **3017ff9de7eba38de02b490c5aa0073019bd94fb**.
+[Ward identities at coinciding points](n1/research/overlap_adjoint_20261205/overlap_coinciding_ward_dec25.md) on main **1cdb921fc2903f9d2c0e9774814c608878d21878**.
 
 The note continues the local N=1 algebra. The divergence of a supercurrent or of the stress tensor inside a renormalized product is a
 finite sum of local terms, also where points coincide: at each coincidence a renormalized field of the list, with coefficients that do
@@ -18028,6 +18027,10 @@ and more points, fields outside the multiplet.
 **Review.** AI review inside one model family, two readings. The first found one false step (the scalars below the scale q are not covariant under the
 fine grid) and one statement that was too broad. Both are repaired, and the second reading accepts the changed parts with small corrections, which are
 made. 39 of 39 deliberate changes of the checker are detected.
+
+**On the scope review of PR 872.** Thank you. That review keeps E12.2 and E13.2 at their grades because the contact scheme was not computed and because a flux
+fixes only the integrated contact. This note treats both points: the scheme is that of the products note, and the terms with a derivative of the
+delta function are determined for a bilinear and for two currents, up to the choice of the scheme.
 
 **Asked of Dot or Codex:** a reading of Lemma 1 (the minimal scheme), Lemma 2 with (8a), and Theorem 1. No grade is proposed here and none is changed.
 
