@@ -1409,6 +1409,14 @@ MASS_CODE_REVIEW = {
     'path': 'n1/milestones/overlap_mass_implementation_review_1_11.md',
     'blob_sha': '40c01983206ab4d81c7822ee23ef6dec41209848',
 }
+MIXED_PLAN = '8204cd05c75cabe04be225227e941c1f492ad368'
+MIXED_CODE_REVIEW = {
+    'reviewer': '/root/heat_audit',
+    'candidate': '6bc385bbc57adcec577fc262f6628e04f92e9006',
+    'commit': '19b22806ec65be1cc9f8e735b820618e5315c2a7',
+    'path': 'n1/milestones/overlap_mixed_implementation_review_1_11.md',
+    'blob_sha': '0d70d14611607c81781eacfffbf2f6f48cc53a06',
+}
 ACTIVE_ROUTES = ('wilson_majorana', 'adjoint_overlap')
 
 
@@ -1451,6 +1459,10 @@ def witness_plan():
 
 def mass_plan():
     return pinned_document(HERE / 'overlap_mass_1_11.json', MASS_PLAN)
+
+
+def mixed_plan():
+    return pinned_document(HERE / 'overlap_mixed_1_11.json', MIXED_PLAN)
 
 
 def add_overlap_decision(ledger, update, name, plan_blob, scope, receipt):
@@ -1504,11 +1516,16 @@ def witness_ledger():
                                 'overlap_spectrum_scope_dec25', WITNESS_CODE_REVIEW)
 
 
+def mass_ledger():
+    return add_overlap_decision(witness_ledger(), mass_plan(), 'overlap_mass', MASS_PLAN,
+                                'overlap_charged_scope_dec25', MASS_CODE_REVIEW)
+
+
 def spectral_sources_ledger(with_proofs=True, *, references_only=False):
     if not with_proofs or references_only:
         return initial_spectral_sources_ledger(with_proofs, references_only=references_only)
-    return add_overlap_decision(witness_ledger(), mass_plan(), 'overlap_mass', MASS_PLAN,
-                                'overlap_charged_scope_dec25', MASS_CODE_REVIEW)
+    return add_overlap_decision(mass_ledger(), mixed_plan(), 'overlap_mixed', MIXED_PLAN,
+                                'overlap_mixed_scope_dec25', MIXED_CODE_REVIEW)
 
 
 def direct_evidence_audit(ledger):
@@ -1713,6 +1730,9 @@ def validate_refinement(ledger, folder, baseline, validate_prior, read_plan, rep
             pins['verify_mass_inputs'](mass_plan())
             if MASS_CODE_REVIEW is not None:
                 pins['verify_review'](MASS_CODE_REVIEW, mass=True)
+            pins['verify_mixed_inputs'](mixed_plan())
+            if MIXED_CODE_REVIEW is not None:
+                pins['verify_review'](MIXED_CODE_REVIEW, mixed=True)
             prepared = replay(references_only=True)
             check = assess_graded(prepared)
             for key in ('route_scores', 'main_only_route_scores', 'route_credit_breakdown', 'categories',
@@ -2120,7 +2140,8 @@ def render_catalog(ledger, result):
                        '[Overlap trajectory](../research/overlap_adjoint_20261205/overlap_occupied_scope_dec24.md) · '
                        '[Overlap induction](../research/overlap_adjoint_20261205/overlap_division_scope_dec25.md) · '
                        '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md) · '
-                       '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md). '
+                       '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md) · '
+                       '[Overlap joint coefficients](../research/overlap_adjoint_20261205/overlap_mixed_scope_dec25.md). '
                        'Native records retain historical availability.')
         elif ledger['map_version'] == '1.10.0':
             out[-2] = ('[Frozen map 1.9.0](history/map_1_9_0/assessment.json) · '
@@ -2470,7 +2491,9 @@ def render_readme(ledger, result):
                            '[Induction assessment](history/map_1_11_0_induction/assessment.json) · '
                            '[Overlap interaction witness](../research/overlap_adjoint_20261205/overlap_spectrum_scope_dec25.md) · '
                            '[Witness assessment](history/map_1_11_0_witness/assessment.json) · '
-                           '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md)', '',
+                           '[Overlap soft mass](../research/overlap_adjoint_20261205/overlap_charged_scope_dec25.md) · '
+                           '[Soft-mass assessment](history/map_1_11_0_mass/assessment.json) · '
+                           '[Overlap joint coefficients](../research/overlap_adjoint_20261205/overlap_mixed_scope_dec25.md)', '',
                            'All credited active records now cite a proof. The two dormant native routes '
                            'keep their historical grades and availability. The frozen direct-evidence '
                            'audit below includes empty lists in the last column. Repairs add zero points.', '',
