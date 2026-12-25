@@ -103,8 +103,10 @@ found these gaps. The replacements are its proposals.
 ## 5. Status
 
 This is an addition to a transfer note, not a new assessment. The gaps were found by
-separate agents of the author's model family. The scope review read §§1–3 and found no
-error in them. §4 is its own finding, written here by the author. A reader of another model
-family is still needed. No finite check accompanies this note.
+separate agents of the author's model family. The scope review used §§1–3. It asked for a
+correction to one sentence of §2 and to the count of records in §3. It did not check the
+notes on filter, expansion and separation behind §2. §4 is its own finding, written here by
+the author. A reader of another model family is still needed. No finite check accompanies
+this note.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
