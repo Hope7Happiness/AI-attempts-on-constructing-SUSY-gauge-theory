@@ -143,7 +143,14 @@ half-word inequality on sums at each doubling.
 
 Use $\mathbb E$ for the original thermal reading.
 Apply division (4) only on the **single** original
-word. For products of at most $k$ slots let
+word. On the complement of the level-$j$ onset in
+division §1 bound the two readings separately by
+$e^{C_0 A_j}$ times the product costs from
+[target (4)](overlap_division_target_dec24.md)
+and common (1). There $2^{-(N-j)}e^{C' A_j}>1/2$,
+so increasing the final exponent gives the stated
+error on this complement too. For products of at
+most $k$ slots let
 $\mathcal B_\infty(F)$ denote the sum of the
 products of the respective suprema above. Then
 $$

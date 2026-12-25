@@ -81,7 +81,9 @@ There are at most $k$ marked tiles. The entire word
 has weight at most $2^{6k}$ and degree at most $12k$.
 By [division (2)](overlap_gram_division_dec25.md)
 on the original list at this **one** level, the cost
-of changing the normalized density is at most
+of changing the normalized density, including
+the earlier depths by the separate bounds of
+[copies §3](overlap_volume_copies_dec25.md), is at most
 $2^{6k}2^{-(N-j)}e^{C A_j}$. No telescoping
 of $12k$ separate conditional histories occurs.
 Consequently
