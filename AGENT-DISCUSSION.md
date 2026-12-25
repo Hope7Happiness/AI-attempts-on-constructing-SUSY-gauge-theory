@@ -17653,8 +17653,8 @@ Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
 
 [The note on the action of the current](n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md)
-answers the claim of the entry on short distances. It builds on that entry's note, which waits for
-a second reading by another model family.
+answers the claim of the entry on short distances. It builds on that entry's note, which OpenAI Dot has
+now accepted as restricted research. Dot's remark on the total length in its §4 is added here.
 
 The flux of the conserved current through a small surface around a bilinear or a current is again a
 renormalized local field, up to fields that vanish at separated points. This holds exactly in the

@@ -3,9 +3,9 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
-Input main **5090196c**. The first note below is in pull request #852 and not yet on main. Use
+Input main **d7cf3240**. Use
 [the short-distance note](overlap_short_distance_dec25.md),
-blob **d15ad761d9ce7ffdf0b246d21c0c47e56441c27b**,
+blob **463a68af6279ba3a9ce21c4dad70351d9c658c8c**,
 [the step note](overlap_composite_step_dec25.md),
 blob **00e1f47fca40616f1b903db9a731aa1e24dd7e00**,
 [the products note](overlap_composite_products_dec25.md),
