@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.13.0 · 75 milestones · 100 points · assessed 2026-12-25.**
+**Map 1.14.0 · 75 milestones · 100 points · assessed 2026-12-25.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -10,9 +10,9 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Six cross-family reviewed non-default partial grades on the existing four-axis antiperiodic overlap route; no criterion, status, weight, or completed-weight change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
 
-[Frozen map 1.12.0](history/map_1_12_0/assessment.json) · [Reviewed partial-grade proposal](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · [F01 scope review](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · [Corrected atomic arithmetic](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md). No completed-weight or status change.
+[Frozen map 1.13.0](history/map_1_13_0/assessment.json) · [Decision plan](grade_transitions/map_1_14_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d065104d69e43ab9cfc1c5762107f6b859389709/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_scope_review_dec25.md). No completed-weight or status change.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
@@ -12912,7 +12912,7 @@ Closure evidence:
 | Native original | open | sum of parts | 0/1 | Not closed |
 | Native four-corner | open | sum of parts | 0/1 | Not closed |
 | Wilson–Majorana | partial | sum of parts | 0.6/1 | Assessed main |
-| Adjoint overlap | partial | sum of parts | 0.6/1 | Assessed main |
+| Adjoint overlap | partial | sum of parts | 0.8/1 | Assessed main |
 
 **Full credit requires:**
 
@@ -13123,7 +13123,7 @@ Closure evidence:
 | Native original | open | 0 | 0/0.8 |
 | Native four-corner | open | 0 | 0/0.8 |
 | Wilson–Majorana | partial | 1/2 | 0.4/0.8 |
-| Adjoint overlap | partial | 1/2 | 0.4/0.8 |
+| Adjoint overlap | partial | 3/4 | 0.6/0.8 |
 
 **Full part acceptance:**
 
@@ -13192,6 +13192,11 @@ Closure evidence:
 
 **Assessment:** Inherited input from map 1.9.0. No same-theory renormalized stress tensor with translation Ward contacts and physical momentum normalization is constructed. New independently reviewed partial supplier: An actual even covariant displacement of the original full integration variables gives a local stress supplier with explicit translation contacts, the entire gauge, fermion and Haar Jacobian response, and a complete residual. The free translation coefficient is exactly one. The original Haar contribution has coefficient -3/16 and vacuum value -9/4. The overlap stress includes the complete smooth-collar classical coefficient; the Wilson application uses its own negative exponent, finite-range kernel and Wilson gauge coefficient. Full two-endpoint locality is proved for the overlap kernel.
 
+Nondefault grade basis: On the actual fitted massless four-axis AP continuum hierarchy, symmetric conserved mean-subtracted Theta is a renormalized field with spectator-independent translation normalization, explicit improvements, and exact separated translation Ward action on the declared supercurrent multiplet and its separated products. Full coincidence/contact prescription, unrestricted physical fields, identification with reconstructed H/P on a common physical operator domain, and absolute physical vacuum-energy normalization remain unresolved; equality of the two contact constants does not fix the vacuum energy.
+
+Grade review: OpenAI Dot GPT-6 /root/872_contact_prop and /root/872_anomaly
+- [n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_scope_review_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d065104d69e43ab9cfc1c5762107f6b859389709/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_scope_review_dec25.md), sections §1 accepted scope grade; §2 held grades; §3 exact arithmetic (assessed main; scope review) — Independent cross-family grade scope review for E14.2
+
 Hypothesis checks:
 
 - Majorana field antiperiodic on all four axes. Reading of the partial records, sections 2 and 3, leaf E14.2, with items 1 and 6 of the transfer note: the partial result holds with the listed changes. The displacement and the ranges use no character. The spinor variation takes all seam signs. The scope review lists no separate decision on this leaf.
@@ -13226,6 +13231,8 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md), sections 5, E14.2 and E16.2 (assessed main; proof note) — The displacement identity and the finite contact forest.
 - [n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md), sections 3, item 3 (assessed main; scope review) — Separate internal review of group E–F by OpenAI Codex GPT-6 /root/heat_audit, accepted.
 - [n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md), sections 4 (assessed main; scope review) — Partial result retained at its old grade on this spin.
+- [n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3017ff9de7eba38de02b490c5aa0073019bd94fb/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md), sections §§4,7,8; Theorems 2,4,5 and (17),(23a-b),(32),(38) (assessed main; proof note) — Proof support within the independently reviewed E14.2 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_scope_review_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d065104d69e43ab9cfc1c5762107f6b859389709/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_scope_review_dec25.md), sections §1 accepted scope grade; §2 held grades; §3 exact arithmetic (assessed main; scope review) — Independent cross-family grade scope review for E14.2
 
 ### E15
 

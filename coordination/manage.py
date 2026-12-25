@@ -1490,6 +1490,19 @@ def validate_physical_changes(assessment, route_ids, old, updates):
     return old
 
 
+def incremental_grade_api():
+    # Use run_path: the scripts run in isolated (-I) mode and must not rely on
+    # implicit sys.path imports.  The independent recount never calls the
+    # milestone manager.  Historical 1.13 rendering stays byte-identical.
+    return runpy.run_path(str(ROOT / "coordination/grade_transition.py"))
+
+
+def incremental_grade_version(version):
+    # Avoid loading the new module in archived 1.13 and older regression runs.
+    m = re.fullmatch(r"1\.([1-9][0-9]*)\.0", version) if isinstance(version, str) else None
+    return bool(m and int(m.group(1)) >= 14)
+
+
 def validate(project, assessment, task_document, assessment_bytes, published=False, *, candidate=False):
     fields(project, ("schema_version", "repository", "snapshot_date", "observed_main",
                      "completion_target", "milestone_source", "routes", "pull_requests"), "project")
@@ -1607,6 +1620,10 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                           "1.11.0": "overlap_mixed_assessment_pin_1_11.json",
                           "1.12.0": "overlap_spin_assessment_pin_1_12.json",
                           "1.13.0": "overlap_partial_grade_assessment_pin_1_13.json"}
+        incremental = incremental_grade_version(assessment["map_version"])
+        if incremental:
+            canonical_pins[assessment["map_version"]] = incremental_grade_api()["pin_path"](
+                assessment["map_version"]).removeprefix("coordination/")
         if assessment["map_version"] in canonical_pins:
             require(source["assessment_path"] == "n1/milestones/assessment.json"
                     and assessment_bytes == (ROOT / "n1/milestones/assessment.json").read_bytes(),
@@ -1625,18 +1642,30 @@ def validate(project, assessment, task_document, assessment_bytes, published=Fal
                         proof, source["commit"], source["assessment_path"], source["assessment_blob"], assessment_bytes)
                 except (ValueError, OSError, TypeError, KeyError, AttributeError) as exc:
                     raise Invalid("canonical assessment pin failed: " + str(exc)) from exc
-            # Run the old history checks on the exact assessed predecessor.
-            if assessment["map_version"] == "1.13.0":
-                assessment = validate_overlap_grade_assessment(assessment, route_ids, candidate=candidate)
-            if assessment["map_version"] == "1.12.0":
-                assessment = validate_overlap_spin_assessment(assessment, route_ids)
-            if assessment["map_version"] == "1.11.0":
-                assessment = validate_spectral_sources_assessment(assessment, route_ids)
-            if assessment["map_version"] == "1.10.0":
-                assessment = validate_ordered_ward_assessment(assessment, route_ids)
-            if assessment["map_version"] == "1.9.0":
-                assessment = validate_local_products_assessment(assessment, route_ids)
-            assessment = validate_physical_assessment(assessment, route_ids)
+            if incremental:
+                incremental_grade_api()["validate_transition"](
+                    globals(), assessment, route_ids, project, candidate=candidate, published=published)
+                # The complete 1.13 history chain is replayed in the archived
+                # snapshot by the historical regression runner; do not call its
+                # old live-ledger checks against the 1.14 ledger.  Retain the
+                # original frozen migration/completion-accounting checks below.
+                raw = (ROOT / "n1/milestones/history/map_1_7_0/assessment.json").read_bytes()
+                require(git_blob_sha(raw) == "a06c2be09df004f1d1d0dbab72773c59c39ba393",
+                        "historic 1.7 assessment pin mismatch")
+                assessment = json.loads(raw, parse_float=Fraction)
+            else:
+                # Run the old history checks on the exact assessed predecessor.
+                if assessment["map_version"] == "1.13.0":
+                    assessment = validate_overlap_grade_assessment(assessment, route_ids, candidate=candidate)
+                if assessment["map_version"] == "1.12.0":
+                    assessment = validate_overlap_spin_assessment(assessment, route_ids)
+                if assessment["map_version"] == "1.11.0":
+                    assessment = validate_spectral_sources_assessment(assessment, route_ids)
+                if assessment["map_version"] == "1.10.0":
+                    assessment = validate_ordered_ward_assessment(assessment, route_ids)
+                if assessment["map_version"] == "1.9.0":
+                    assessment = validate_local_products_assessment(assessment, route_ids)
+                assessment = validate_physical_assessment(assessment, route_ids)
         revision = assessment["scoring_revision"]
         history_scores = assessment["route_scores"]
         if assessment["map_version"] == "1.7.0":
@@ -1886,7 +1915,8 @@ def render(project, assessment, task_document):
         ward = assessment["map_version"] == "1.10.0"
         spectral = assessment["map_version"] == "1.11.0"
         spin = assessment["map_version"] == "1.12.0"
-        grade_only = assessment["map_version"] == "1.13.0"
+        incremental = incremental_grade_version(assessment["map_version"])
+        grade_only = assessment["map_version"] == "1.13.0" or incremental
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
@@ -1900,7 +1930,11 @@ def render(project, assessment, task_document):
         if physical:
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
-            if grade_only:
+            if incremental:
+                title = "**Reviewed incremental partial-grade reassessment, no new completed gates**"
+                criteria = incremental_grade_api()["plan_path"](assessment["map_version"]).removeprefix("n1/milestones/")
+                scope = None
+            elif grade_only:
                 title = "**Six reviewed partial-grade increases, no new completed gates**"
                 criteria, scope = GRADE_PLAN_FILE, "../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md"
             elif spin:
@@ -1919,11 +1953,17 @@ def render(project, assessment, task_document):
                 title = "**Physical sources, first defect and bare forces**"
                 criteria, scope = "physical_suppliers_1_8.md", "physical_suppliers_scope_1_8.md"
             if grade_only:
-                lines += [title, "",
-                          file_link(project, "n1/milestones/" + GRADE_PLAN_FILE, pin, "Pinned grade plan") + " · "
-                          + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md",
-                                      pin, "Corrected arithmetic") + " · "
-                          + file_link(project, GRADE_HISTORY + "assessment.json", pin, "Frozen 1.12.0 assessment"), "",
+                if incremental:
+                    predecessor = assessment["scoring_revision"]["from_map_version"]
+                    links = file_link(project, "n1/milestones/" + criteria, pin, "Pinned grade plan") + " · " + file_link(
+                        project, "n1/milestones/history/map_" + predecessor.replace(".", "_") + "/assessment.json",
+                        pin, "Frozen " + predecessor + " assessment")
+                else:
+                    links = (file_link(project, "n1/milestones/" + GRADE_PLAN_FILE, pin, "Pinned grade plan") + " · "
+                             + file_link(project, "n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md",
+                                         pin, "Corrected arithmetic") + " · "
+                             + file_link(project, GRADE_HISTORY + "assessment.json", pin, "Frozen 1.12.0 assessment"))
+                lines += [title, "", links, "",
                           "| Route | Prior evidence | Allocation change | New proof credit | Reviewed grade increase | New completions |",
                           "|---|---:|---:|---:|---:|---|"]
                 for route in project["routes"]:
@@ -1932,14 +1972,16 @@ def render(project, assessment, task_document):
                             ("no_new_proof_route_scores_rational", "accounting_only_score_increment_rational",
                              "new_mathematical_score_increment_rational", "scope_grade_score_increment_rational")]
                     lines.append("| " + " | ".join([route["title"], *vals, "None"]) + " |")
-                lines += ["", "All six atoms remain partial; completed-weight is unchanged.", "",
+                lines += ["", ("All reviewed decisions remain partial; completed-weight is unchanged." if incremental
+                                else "All six atoms remain partial; completed-weight is unchanged."), "",
                           "| Atom | Previous grade | Reviewed grade | Scientific scope review |",
                           "|---|---:|---:|---|"]
                 for decision in decisions:
                     commit, path = decision["scope_review"].split(":",1)
                     lines.append("| {} | 1/2 | 3/4 | {} |".format(
                         decision["atom"], file_link(project,path,commit,"Cross-family review")))
-                lines += ["", "The previous 1.12.0 spin, proof decisions and review history stay frozen.", ""]
+                lines += ["", ("The previous " + predecessor + " assessment, proof decisions and review history stay frozen."
+                                if incremental else "The previous 1.12.0 spin, proof decisions and review history stay frozen."), ""]
             else:
                 lines += [title, "",
                       file_link(project, "n1/milestones/" + criteria, pin, "Criteria") + " · "
@@ -2195,8 +2237,9 @@ def main(argv=None):
         parser.error("issue-body requires one task ID; render/check take none")
     try:
         project, assessment, tasks, assessment_bytes = read_inputs(ROOT)
-        if args.candidate and (assessment["map_version"] != "1.13.0" or args.command == "issue-body"):
-            raise Invalid("candidate mode requires a local Map 1.13.0 grade check or render")
+        if args.candidate and (args.command == "issue-body" or not (
+                assessment["map_version"] == "1.13.0" or incremental_grade_version(assessment["map_version"]))):
+            raise Invalid("candidate mode requires a local proposed grade check or render")
         validate(project, assessment, tasks, assessment_bytes,
                  published=args.command == "check" and not args.candidate, candidate=args.candidate)
         if args.candidate:
