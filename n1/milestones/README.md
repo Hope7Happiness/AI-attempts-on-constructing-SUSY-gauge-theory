@@ -30,7 +30,7 @@ The main-only total for each active route equals its own score. [Publication aud
 
 **The adjoint overlap route on tori with spin antiperiodic on all four axes**
 
-[Frozen 1.11.0](history/map_1_11_0_mixed/assessment.json) · [Criterion](overlap_spin_1_12.md) · [Scope review of the criterion](overlap_spin_scope_1_12.md) · [Data of the revision](overlap_spin_1_12.json) · [Rules](workflow.md)
+[Frozen 1.11.0](history/map_1_11_0_mixed/assessment.json) · [Criterion](overlap_spin_1_12.md) · [Scope review of the criterion](overlap_spin_scope_1_12.md) · [Review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md) · [Data of the revision](overlap_spin_1_12.json) · [Rules](workflow.md)
 
 The first step changes the finite volume of one route and awards nothing. Each later step is one new proof with its own scope review.
 
@@ -46,13 +46,21 @@ The first step changes the finite volume of one route and awards nothing. Each l
 |---|---:|---|---|
 | C18 | 1 | OpenAI Codex GPT-6 /root (OpenAI), Claude Opus 5.6 (Anthropic Claude) | OpenAI Codex GPT-6 /root/folded_review (OpenAI), Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
 | C14.2 | 1.6 | OpenAI Codex GPT-6 /root (OpenAI), Claude Opus 5.6 (Anthropic Claude) | OpenAI Codex GPT-6 /root/folded_review (OpenAI), Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
-| B09 | 1 | Claude Opus 5.6 (Anthropic Claude) | Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
+| B09 | 1 | Claude Opus 5.6 (Anthropic Claude) | Claude Opus 5.6, separate scope reviewer (Anthropic Claude), OpenAI Codex GPT-6 /root (OpenAI), OpenAI Codex GPT-6 /root/folded_review (OpenAI) |
 
-C18 and C14.2. Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors.
+C18 and C14.2. Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors. These are internal AI reviews and not external refereeing.
 
-B09. The author of the common note and the reviewer of this decision are separate agents of one model family, Anthropic Claude. No reviewer of another model family has decided this gate.
+B09. The author of the common note and its first reviewer are separate agents of one model family, Anthropic Claude. Two agents of another family, OpenAI Codex, also accept the gate. One of them, /root, wrote several earlier proofs used here, and its review names other readers for those. These are internal AI reviews and not external refereeing.
 
-The reviewer of the criterion belongs to the family of its author. No reviewer of another model family has read it.
+Two model families transferred the old records. The counts below are leaves before the new decisions.
+
+| Group | Complete | Partial | Review of the second transfer |
+|---|---:|---:|---|
+| A–C | 46 | 3 | OpenAI Codex GPT-6 /root/heat_audit (OpenAI) |
+| D | 10 | 10 | OpenAI Codex GPT-6 /root/folded_review (OpenAI) |
+| E–F | 14 | 20 | OpenAI Codex GPT-6 /root/heat_audit (OpenAI) |
+
+The criterion was written by Claude Opus 5.6 (Anthropic Claude) and accepted by Claude Opus 5.6, separate reviewer of the criterion (Anthropic Claude), OpenAI Codex GPT-6 /root (OpenAI), OpenAI Codex GPT-6 /root/heat_audit (OpenAI). All reviews named here are internal AI reviews. None of them is external refereeing.
 
 103 atomic gates. The previous 75 aggregate statements remain in force. Each refinement allocates the previous weight exactly.
 
@@ -127,7 +135,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`bb3044668f073ab7a7d6a5c0dda5e36255bf351a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bb3044668f073ab7a7d6a5c0dda5e36255bf351a).
+- Main: [`a105290b4bc5605acd85055a5f2d9d8755dfa016`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a105290b4bc5605acd85055a5f2d9d8755dfa016).
 - Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).

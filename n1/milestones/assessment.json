@@ -255,12 +255,12 @@
     "implementation_author": "Claude Opus 5.6 (Anthropic)",
     "review_status": "pending",
     "distinct_code_review": "pending",
-    "parent_commit": "bb3044668f073ab7a7d6a5c0dda5e36255bf351a",
+    "parent_commit": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
     "previous_assessed_main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "50587ff570d046185d0ef74c8634f735cb356c0b",
+    "criteria_and_decisions_blob": "b63d23180d786f7b0f9f3b1f952ad4221ff12956",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -1705,7 +1705,7 @@
           }
         ],
         "cross_family_reading": "d4dac36ccdb8453e8123b686bc9684f890570bc7:n1/research/overlap_adjoint_20261205/overlap_ap_reading_dec25.md",
-        "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors."
+        "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors. These are internal AI reviews and not external refereeing."
       },
       {
         "parent_closed_by_conjunction": "C14",
@@ -1746,7 +1746,7 @@
           }
         ],
         "cross_family_reading": "d4dac36ccdb8453e8123b686bc9684f890570bc7:n1/research/overlap_adjoint_20261205/overlap_ap_reading_dec25.md",
-        "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors."
+        "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors. These are internal AI reviews and not external refereeing."
       },
       {
         "route": "adjoint_overlap",
@@ -1771,10 +1771,26 @@
               "name": "Claude Opus 5.6, separate scope reviewer",
               "family": "Anthropic Claude"
             }
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md",
+            "sections": "1–3 and 5",
+            "reviewer": {
+              "name": "OpenAI Codex GPT-6 /root",
+              "family": "OpenAI"
+            }
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
+            "sections": "3, item 4",
+            "reviewer": {
+              "name": "OpenAI Codex GPT-6 /root/folded_review",
+              "family": "OpenAI"
+            }
           }
         ],
-        "cross_family_reading": null,
-        "attribution": "The author of the common note and the reviewer of this decision are separate agents of one model family, Anthropic Claude. No reviewer of another model family has decided this gate."
+        "cross_family_reading": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md",
+        "attribution": "The author of the common note and its first reviewer are separate agents of one model family, Anthropic Claude. Two agents of another family, OpenAI Codex, also accept the gate. One of them, /root, wrote several earlier proofs used here, and its review names other readers for those. These are internal AI reviews and not external refereeing."
       }
     ],
     "criteria": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_1_12.md",
@@ -1783,11 +1799,144 @@
       "name": "Claude Opus 5.6",
       "family": "Anthropic Claude"
     },
-    "criterion_reviewer": {
-      "name": "Claude Opus 5.6, separate reviewer of the criterion",
-      "family": "Anthropic Claude",
-      "note": "The reviewer belongs to the family of the author. Both files ask for a further reading by another model family. That reading has not been made."
-    },
+    "criterion_reviews": [
+      {
+        "source": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md",
+        "sections": "1, 9 and 12",
+        "reviewer": {
+          "name": "Claude Opus 5.6, separate reviewer of the criterion",
+          "family": "Anthropic Claude"
+        },
+        "decision": "Accepted after corrections R1 to R12, which the criterion contains."
+      },
+      {
+        "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md",
+        "sections": "Decision and 1–4",
+        "reviewer": {
+          "name": "OpenAI Codex GPT-6 /root",
+          "family": "OpenAI"
+        },
+        "decision": "Accepted with R1 to R12 for a versioned change of the finite volume. No loss of an old default grade with the evidence and qualifications given there."
+      },
+      {
+        "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
+        "sections": "3, item 5",
+        "reviewer": {
+          "name": "OpenAI Codex GPT-6 /root/heat_audit",
+          "family": "OpenAI"
+        },
+        "decision": "The criterion review and the twelve corrections accepted."
+      }
+    ],
+    "retention_reviews": [
+      {
+        "group": "A–C",
+        "letters": "ABC",
+        "review": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
+        "sections": "3, item 1",
+        "reviewer": {
+          "name": "OpenAI Codex GPT-6 /root/heat_audit",
+          "family": "OpenAI"
+        },
+        "decision": "Accepted",
+        "notes": [
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md",
+            "reviewed_commit": "6bd084477ae55d1110e0824db0c7454d78715e59",
+            "reviewed_blob": "e659b37f56ac5a4ba1bd13e4b9806ae4b4310ef4"
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_blocking_dec25.md",
+            "reviewed_commit": "52ab4c6f7f674b3348d3f99836c6b2c61d34dbe1",
+            "reviewed_blob": "8974185e0ffe87f00e6f6f2c73042c651272ea18",
+            "later_change": "One sentence of section 4 on the count of coordinate monomials changed at 0d066eb7. Item 4 of section 2 of the review accepts it with the repair note."
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md",
+            "reviewed_commit": "581ff6779697d1bd0a622e1dbc81715d5a50be7d",
+            "reviewed_blob": "1d39cd215cb35762c76bb37d0e3dc0f2caeaf316",
+            "later_change": "Clarified at 3a1f61cc, which the review names."
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_repair_dec25.md",
+            "reviewed_commit": "0d066eb712aa606483cdec138b00b0fc1c07c6b1",
+            "reviewed_blob": "6bf8084a4db06129c35acf754e2be2dc60282466"
+          }
+        ],
+        "leaves": {
+          "A": {
+            "complete": 9,
+            "partial": 0
+          },
+          "B": {
+            "complete": 20,
+            "partial": 1
+          },
+          "C": {
+            "complete": 17,
+            "partial": 2
+          }
+        }
+      },
+      {
+        "group": "D",
+        "letters": "D",
+        "review": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
+        "sections": "3, item 2",
+        "reviewer": {
+          "name": "OpenAI Codex GPT-6 /root/folded_review",
+          "family": "OpenAI"
+        },
+        "decision": "Accepted",
+        "notes": [
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md",
+            "reviewed_commit": "5ff567229d70e7b15797b370869868bc03058b4f",
+            "reviewed_blob": "c6e4c1918bb588a343d9d1e9d32e0a35983d266a"
+          },
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_pressure_dec25.md",
+            "reviewed_commit": "0ef96b1610c3509faf7129222a2f3c358f69eac5",
+            "reviewed_blob": "04590676daaff26834a732b349221731614f41a7",
+            "later_change": "Clarified at afe088cf, which the review names."
+          }
+        ],
+        "leaves": {
+          "D": {
+            "complete": 10,
+            "partial": 10
+          }
+        }
+      },
+      {
+        "group": "E–F",
+        "letters": "EF",
+        "review": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
+        "sections": "3, item 3",
+        "reviewer": {
+          "name": "OpenAI Codex GPT-6 /root/heat_audit",
+          "family": "OpenAI"
+        },
+        "decision": "Accepted",
+        "notes": [
+          {
+            "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md",
+            "reviewed_commit": "006822dd63273732f5d081b283918881c331626e",
+            "reviewed_blob": "ff99dc9d737bb2273a0f3797c23706b79753916d"
+          }
+        ],
+        "leaves": {
+          "E": {
+            "complete": 14,
+            "partial": 10
+          },
+          "F": {
+            "complete": 0,
+            "partial": 10
+          }
+        }
+      }
+    ],
     "reading": {
       "rule": "For this route the words thermal integral, thermal sequence, thermal seam, seam and spin boundary in a shared clause mean the integral, sequence and seams of the route description. The shared clauses stay word for word.",
       "reread": [
@@ -1893,16 +2042,19 @@
         "E14.1",
         "E15.1"
       ],
-      "statement": "No reviewer other than the readers of the author opened these completed records to the seam step."
+      "statement": "The first scope review did not open these completed records to the seam step. The transfer notes of OpenAI Codex treat each of them, and the group reviews accept those notes."
     },
     "only_searched": {
-      "C14.1": "probe, force, heat, trace, transport and iteration notes",
-      "E07.1–E16.1": "box, cover, shell filling and energy replacement notes",
-      "D01.1–D10.1": "slice Gaussian, edge clover, frame, Wilson plane and band notes",
-      "C12": "the rare tag note",
-      "D02.2": "exterior and separation notes",
-      "E13.1": "the pressure chain behind the former sharp coefficient",
-      "all": "the November sources"
+      "scope": "The first transfer and its scope review only searched these notes. The transfer notes of OpenAI Codex treat each of them, except that the real Wilson estimates of the November sources stay inputs.",
+      "notes": {
+        "C14.1": "probe, force, heat, trace, transport and iteration notes",
+        "E07.1–E16.1": "box, cover, shell filling and energy replacement notes",
+        "D01.1–D10.1": "slice Gaussian, edge clover, frame, Wilson plane and band notes",
+        "C12": "the rare tag note",
+        "D02.2": "exterior and separation notes",
+        "E13.1": "the pressure chain behind the former sharp coefficient",
+        "all": "the November sources"
+      }
     },
     "publication": {
       "state": "local candidate before the merge, not published",

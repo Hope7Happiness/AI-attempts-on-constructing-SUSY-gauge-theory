@@ -1537,7 +1537,7 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = '50587ff570d046185d0ef74c8634f735cb356c0b'
+SPIN_PLAN = 'b63d23180d786f7b0f9f3b1f952ad4221ff12956'
 # The one commit of origin/main that contains every packet of the plan, as
 # {'commit': 40 digits, 'tree': 40 digits}. It exists only after the pull request with the
 # criterion is merged. Until it is set here the published path stops with an error, and
@@ -1680,7 +1680,7 @@ def apply_spin_transfer(ledger, plan, ids):
             if state.get(field):
                 state[field] = rewrite(field, state[field])
         state['hypothesis_checks'] = (
-            [record['transfer_check'], record['domain']] + [lines[name] for name in record['hypotheses']]
+            [record['transfer_check'], record['domain'], record['second_transfer']] + [lines[name] for name in record['hypotheses']]
             + [rewrite('hypothesis_checks', text) for text in state['hypothesis_checks']])
         state['excluded_claims'] = ([rewrite('excluded_claims', text) for text in state['excluded_claims']]
                                     + [lines[name] for name in record['exclusions']])
@@ -1696,10 +1696,10 @@ def apply_spin_transfer(ledger, plan, ids):
     ledger['route_assessment_scopes'][route] = {
         'prior_scope_before_overlap_spin': previous,
         'spin': 'Majorana field antiperiodic on all four axes. Links periodic. Limits on tori with equal sides.',
-        'availability_basis': 'Previous pins retained. The transfer notes, the criterion and its scope review are '
-                              'added. Evidence that concerns the former spin only is replaced where the plan says so.',
+        'availability_basis': 'Previous pins retained. The transfer notes of two model families, the criterion and the '
+                              'reviews are added. Evidence that concerns the former spin only is replaced where the plan says so.',
         'assessed_main': ledger['assessed_main'],
-        'latest_scope_review_commit': plan['packets']['pr845']['commit'],
+        'latest_scope_review_commit': plan['packets']['pr848']['commit'],
     }
 
 
@@ -1810,7 +1810,10 @@ def overlap_spin_ledger(*, candidate=False, decisions=None):
     ids = spin_evidence(ledger, plan, candidate)
     revision.update(
         criteria=ids[plan['criterion']], scope_review=ids[plan['criterion_scope']],
-        criterion_author=plan['criterion_author'], criterion_reviewer=plan['criterion_reviewer'],
+        criterion_author=plan['criterion_author'],
+        criterion_reviews=[dict(r, source=ids[r['source']]) for r in plan['criterion_reviews']],
+        retention_reviews=[dict(r, review=ids[r['review']], notes=[dict(n, source=ids[n['source']]) for n in r['notes']])
+                           for r in plan['retention_reviews']],
         reading=plan['reading'], not_opened=plan['not_opened'], only_searched=plan['only_searched'])
     if candidate:
         waiting = [p for p in plan['packets'].values() if not p['on_base_main']]
@@ -1868,6 +1871,7 @@ def validate_overlap_spin(ledger, *, candidate=False):
             pins['verify_review'](SPIN_CODE_REVIEW, spin=True)
         neutral = overlap_spin_ledger(candidate=candidate, decisions=0)
         spin_neutrality(old, neutral, plan)
+        spin_retention(neutral)
         stages = ledger['scoring_revision']['stages']
         after = assess_graded(ledger)
         for key in ('route_scores_rational', 'main_only_route_scores_rational', 'headline_score_rational'):
@@ -1926,6 +1930,24 @@ def spin_neutrality(old, neutral, plan):
             raise ValueError('changed ' + key)
     if [r for r in old['routes'] if r['id'] != route] != [r for r in neutral['routes'] if r['id'] != route]:
         raise ValueError('changed the description of another route')
+
+
+def spin_retention(neutral):
+    """Compare the statuses with the counts of each review group, and require its review on every record."""
+    route, seen = 'adjoint_overlap', []
+    parts = {p['id']: p['routes'][route]['status'] for m in neutral['milestones'] for p, _ in atomic_entries(m)}
+    for group in neutral['scoring_revision']['retention_reviews']:
+        for letter in group['letters']:
+            seen.append(letter)
+            counted = Counter(status for name, status in parts.items() if name[0] == letter)
+            if counted != Counter({k: v for k, v in group['leaves'][letter].items() if v}):
+                raise ValueError('the leaf counts disagree with the review of group ' + letter)
+        for name, node in spin_nodes(neutral).items():
+            if name[0] in group['letters'] and group['review'] not in {
+                    r['source'] for r in node['routes'][route]['closure_evidence']}:
+                raise ValueError('missing group review on ' + name)
+    if sorted(seen) != sorted({name[0] for name in parts}):
+        raise ValueError('a category has no group review')
 
 
 def print_spin_stages(ledger):
@@ -2691,6 +2713,7 @@ def render_spin_section(ledger, result, names):
     out = ['**The adjoint overlap route on tori with spin antiperiodic on all four axes**', '',
            '[Frozen 1.11.0](history/map_1_11_0_mixed/assessment.json) · '
            '[Criterion](overlap_spin_1_12.md) · [Scope review of the criterion](overlap_spin_scope_1_12.md) · '
+           '[Review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md) · '
            '[Data of the revision](overlap_spin_1_12.json) · [Rules](workflow.md)', '']
     if 'local_candidate' in result:
         out[:0] = [spin_candidate_note(result), '']
@@ -2710,8 +2733,14 @@ def render_spin_section(ledger, result, names):
             shared.setdefault(item['attribution'], []).append(item['atom'])
         for text, atoms in shared.items():
             out += ['', ' and '.join(atoms) + '. ' + text]
-    out += ['', 'The reviewer of the criterion belongs to the family of its author. No reviewer of another model '
-            'family has read it.', '']
+    out += ['', 'Two model families transferred the old records. The counts below are leaves before the new decisions.', '',
+            '| Group | Complete | Partial | Review of the second transfer |', '|---|---:|---:|---|']
+    for group in revision['retention_reviews']:
+        counts = [sum(group['leaves'][c][k] for c in group['letters']) for k in ('complete', 'partial')]
+        out.append(f'| {group["group"]} | {counts[0]} | {counts[1]} | {people([group["reviewer"]])} |')
+    out += ['', 'The criterion was written by ' + people([revision['criterion_author']]) + ' and accepted by '
+            + people(r['reviewer'] for r in revision['criterion_reviews']) + '. All reviews named here are internal AI '
+            'reviews. None of them is external refereeing.', '']
     return out
 
 

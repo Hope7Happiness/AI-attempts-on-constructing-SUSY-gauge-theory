@@ -436,7 +436,7 @@ FROZEN_LEDGERS = {
     "1.11.0": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
 }
 SPIN_HISTORY = "n1/milestones/history/map_1_11_0_mixed/"
-SPIN_PLAN = "50587ff570d046185d0ef74c8634f735cb356c0b"
+SPIN_PLAN = "b63d23180d786f7b0f9f3b1f952ad4221ff12956"
 
 
 def validate_local_products_assessment(assessment, route_ids):
@@ -775,6 +775,19 @@ def validate_overlap_spin_assessment(assessment, route_ids):
                     and lines["X1"] in texts, "missing spin hypothesis on " + atom)
             require(all(r["source"] in sources for r in supplied["closure_evidence"]), "unknown source on " + atom)
 
+    # The counts of the group reviews, against the archived statuses.
+    tally = {}
+    for atom, (node, _) in first.items():
+        row = tally.setdefault(atom[0], {"complete": 0, "partial": 0})
+        state = node["routes"][changed]["status"]
+        require(state in row, "unexpected old status of " + atom)
+        row[state] += 1
+    require(tally == {letter: row for group in plan["retention_reviews"] for letter, row in group["leaves"].items()},
+            "the leaf counts disagree with the group reviews")
+    for group in plan["retention_reviews"]:
+        require(all(ids[group["review"]] in {r["source"] for r in node["routes"][changed]["closure_evidence"]}
+                    for atom, (node, _) in last.items() if atom[0] in group["letters"]), "missing group review")
+
     value = {"complete": Fraction(1), "partial": Fraction(1, 2), "open": Fraction(0), "blocked": Fraction(0)}
 
     def totals(records, states):
@@ -845,7 +858,10 @@ def validate_overlap_spin_assessment(assessment, route_ids):
         previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
         accounting_change_reason=plan["reason"], prior_graded_revision=prior, proof_decisions=decisions,
         criteria=ids[plan["criterion"]], scope_review=ids[plan["criterion_scope"]],
-        **{k: plan[k] for k in ("criterion_author", "criterion_reviewer", "reading", "not_opened", "only_searched")},
+        **{k: plan[k] for k in ("criterion_author", "reading", "not_opened", "only_searched")},
+        criterion_reviews=[{**r, "source": ids[r["source"]]} for r in plan["criterion_reviews"]],
+        retention_reviews=[{**r, "review": ids[r["review"]], "notes": [
+            {**n, "source": ids[n["source"]]} for n in r["notes"]]} for r in plan["retention_reviews"]],
         stages=stages)
     if reviewed:
         record = rev.get("implementation_review")

@@ -239,6 +239,114 @@ class OverlapSpin(unittest.TestCase):
         self.assertEqual({k for k, n in new.items() if lines["H2_center"] in n["routes"][ROUTE]["hypothesis_checks"]},
                          {"A09", "D11", "E01"})
 
+    def test_every_record_cites_the_review_of_its_group(self):
+        """The reviewers count the leaves in their own table. No number here comes from the plan."""
+        ids = {}
+        for packet in self.plan["packets"].values():
+            ids.update({k: packet["commit"] + ":" + v["path"] for k, v in packet["sources"].items()})
+        review = ids["spin_group_reviews"]
+        printed = {r[0]: (int(r[1]), int(r[2])) for r in table("overlap_spin_criterion_dec25.md", "## 4. Questions 4 and 5")}
+        old, new, last = nodes(self.old), nodes(self.neutral), nodes(self.ledger)
+        counted = {}
+        for name in leaves(self.old):
+            row = counted.setdefault(name[0], [0, 0])
+            row[{"complete": 0, "partial": 1}[old[name]["routes"][ROUTE]["status"]]] += 1
+        self.assertEqual(printed, {k: tuple(v) for k, v in counted.items()})
+        self.assertEqual(printed, {"A": (9, 0), "B": (20, 1), "C": (17, 2), "D": (10, 10), "E": (14, 10), "F": (0, 10)})
+        # The D count of the review record includes the parents.
+        text = (NOTES / "overlap_spin_reviews_dec25.md").read_text()
+        both = [sum(n["routes"][ROUTE]["status"] == s for k, n in old.items() if k[0] == "D") for s in ("complete", "partial")]
+        self.assertIn(f"Retain {both[0]} complete and {both[1]} partial records", text)
+        items = {"A": ("3, item 1", "heat_audit"), "B": ("3, item 1", "heat_audit"), "C": ("3, item 1", "heat_audit"),
+                 "D": ("3, item 2", "folded_review"), "E": ("3, item 3", "heat_audit"), "F": ("3, item 3", "heat_audit")}
+        proofs = {"A": ("regulator",), "B": ("regulator", "criterion_review"), "C": ("blocking",), "D": ("limits",),
+                  "E": ("currents",), "F": ("currents",)}
+        for name, node in new.items():
+            state = node["routes"][ROUTE]
+            refs = {r["source"]: r for r in state["closure_evidence"]}
+            section, reader = items[name[0]]
+            self.assertEqual(refs[review]["sections"], section, name)
+            self.assertIn("/root/" + reader, refs[review]["scope"])
+            self.assertIn(ids["spin_criterion_review"], refs, name)
+            own = {ids[("spin_" if k == "criterion_review" else "retain_") + k] for k in proofs[name[0]]}
+            self.assertTrue(own & set(refs), name)
+            self.assertTrue(state["hypothesis_checks"][2].startswith("Second transfer for this spin, by OpenAI Codex"), name)
+            # The records of the proposal stay beside them.
+            self.assertIn(ids["overlap_spin_scope_1_12"], refs, name)
+            self.assertIn(review, {r["source"] for r in last[name]["routes"][ROUTE]["closure_evidence"]}, name)
+        for group in self.plan["retention_reviews"]:
+            for note in group["notes"]:
+                packet = self.plan["packets"]["pr848"]
+                item = packet["sources"][note["source"]]
+                self.assertEqual("later_change" in note, note["reviewed_blob"] != item["blob_sha"], note["source"])
+                if self.has_commit(note["reviewed_commit"]):
+                    found = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", note["reviewed_commit"] + ":"
+                                                     + item["path"]], text=True).strip()
+                    self.assertEqual(found, note["reviewed_blob"])
+        for name in ("README.md", "catalog.md", "ledger.json"):
+            for sentence in re.findall(r"[^.]*external referee[^.]*", manager.products(self.ledger).get(name, "")
+                                       or manager.exact_json(self.ledger)):
+                self.assertRegex(sentence, "(?i)not external referee|none of them is external referee")
+
+        def leaf_count(plan):
+            plan["retention_reviews"][1]["leaves"]["D"]["complete"] += 1
+
+        def review_removed(plan):
+            row = next(r for r in plan["records"] if r["atom"] == "F05")
+            row["evidence"] = [e for e in row["evidence"] if e["source"] != "spin_group_reviews"]
+
+        for change, message in ((leaf_count, "leaf counts disagree"), (review_removed, "missing group review on F05")):
+            plan = copy.deepcopy(self.plan)
+            change(plan)
+            with self.subTest(change=change.__name__), patch.object(manager, "spin_plan", lambda: copy.deepcopy(plan)):
+                forged = manager.overlap_spin_ledger(candidate=self.candidate)
+                self.assertIn(message, " ".join(self.check(forged)))
+
+    def test_replaced_evidence_and_corrected_words(self):
+        tree, lines = nodes(self.neutral), self.plan["lines"]
+        state = lambda name: tree[name]["routes"][ROUTE]
+        refs = lambda name: {r["source"].rsplit("/", 1)[1]: r["sections"] for r in state(name)["closure_evidence"]}
+        checks = lambda name: " ".join(state(name)["hypothesis_checks"])
+        # D02.1: the unmodified alternative on the fitted family.
+        self.assertEqual(refs("D02.1")["overlap_mixed_expanding_dec25.md"], "1 and 2")
+        self.assertFalse([k for k in refs("D02.1") if "valence" in k])
+        self.assertNotIn(lines["H5"], state("D02.1")["hypothesis_checks"])
+        for key in ("H7", "H8", "H9", "H10", "H11"):
+            self.assertIn(lines[key], state("D02.1")["hypothesis_checks"])
+        # D05: the matched Wick test on the unit torus with the four-sign pressure.
+        self.assertIn("matched Wick test on the unit torus", checks("D05"))
+        self.assertIn("overlap_spin_pressure_dec25.md", refs("D05"))
+        self.assertIn(lines["margin"], state("D05")["excluded_claims"])
+        # C14.1: its window. E13.1: the sharp moments and the window of the common extension.
+        self.assertIn("a/sqrt(ell) <= m <= a with ell = 1 + log beta", checks("C14.1"))
+        self.assertEqual(refs("C14.1")["overlap_spin_blocking_dec25.md"], "3")
+        self.assertIn("beta^(-1/4) <= m <= 1 for the common extension", checks("E13.1"))
+        self.assertEqual(refs("E13.1")["overlap_spin_pressure_dec25.md"], "2 and 5")
+        self.assertIn("overlap_massless_boxes_dec23.md", refs("E13.1"))
+        # B08: an absolute scale on the fitted trajectory itself, fixed before the target.
+        for name in ("B08", "B08.2", "B08.2.2", "B08.2.2.2", "B08.5"):
+            self.assertIn(lines["scale"], state(name)["hypothesis_checks"], name)
+            self.assertIn("overlap_spin_axis_dec25.md", refs(name), name)
+        self.assertIn("B08.5 and C16", refs("B08.2.2.2")["overlap_spin_criterion_dec25.md"])
+        note = " ".join((NOTES / "overlap_spin_criterion_dec25.md").read_text().split())
+        self.assertIn("gives all absolute scales at once with one such $h$", note)
+        self.assertIn("with no asserted computable onset", note)
+        # The covariance of the instruction law is proved and no longer a hypothesis.
+        self.assertIn("This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md", lines["H11"])
+        for name in FITTED:
+            self.assertIn("overlap_spin_repair_dec25.md", refs(name), name)
+        # Charge on renormalized labels, and the meaning of the trace.
+        after = nodes(self.ledger)
+        for name in ("C16", "C17", "D02", "D02.2", "D05", "B08", "B08.5", "B09", "C18", "C14.2", "C14"):
+            self.assertIn(lines["charge"], after[name]["routes"][ROUTE]["excluded_claims"], name)
+        self.assertIn("preserved only modulo four", after["B09"]["routes"][ROUTE]["closure_note"])
+        for name in ("A01", "B09"):
+            self.assertIn(lines["trace"], after[name]["routes"][ROUTE]["excluded_claims"])
+        route = next(r for r in self.ledger["routes"] if r["id"] == ROUTE)
+        texts = route["prescription"] + [t for n in after.values() for t in record_texts(n)]
+        self.assertFalse([t for t in texts if re.search("trace over states|trace over a", t)])
+        self.assertTrue(any("fixes the boundary condition only" in t for t in route["prescription"]))
+
     def test_no_old_name_of_the_spin_survives(self):
         used, kept, removed = set(), set(), 0
         old, new = nodes(self.old), nodes(self.ledger)
@@ -295,9 +403,12 @@ class OverlapSpin(unittest.TestCase):
                                       {r["reviewer"]["family"] for r in item["scope_reviews"]})
         both = {"OpenAI", "Anthropic Claude"}
         self.assertEqual(families, {"C18": (both, both), "C14.2": (both, both),
-                                    "B09": ({"Anthropic Claude"}, {"Anthropic Claude"})})
+                                    "B09": ({"Anthropic Claude"}, both)})
         text = " ".join(tree["B09"]["routes"][ROUTE]["hypothesis_checks"])
-        self.assertIn("No reviewer of another model family has decided this gate.", text)
+        self.assertIn("Two agents of another family, OpenAI Codex, also accept the gate.", text)
+        for item in decisions:
+            self.assertIn("not external refereeing", item["attribution"])
+            self.assertEqual(sources[item["cross_family_reading"]]["kind"], "scope_review")
         common = [s for s in sources.values() if s["path"].endswith("overlap_antiperiodic_common_dec25.md")]
         self.assertEqual([s["blob_sha"] for s in common], ["7b906167516995dad0b39bbe0d74309ae5ea4eb4"])
         # C14 closes by its conjunction and earns no second credit.
@@ -450,10 +561,10 @@ class OverlapSpin(unittest.TestCase):
                                   capture_output=True).returncode
 
     def rehearsal(self):
-        """A temporary tree in which the head of the criterion packet plays the part of main."""
-        commit = self.plan["packets"]["pr845"]["commit"]
-        if not self.has_commit(commit):
+        """A temporary tree in which the current commit, which has every packet, plays the part of main."""
+        if not all(self.has_commit(p["commit"]) for p in self.plan["packets"].values()):
             self.skipTest("the packet commits are not in this checkout")
+        commit = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
         root = Path(temporary.name).resolve()
@@ -557,7 +668,8 @@ class OverlapSpin(unittest.TestCase):
         coord.validate(project, after, tasks, raw)
         report = coord.render(project, after, tasks)
         for snippet in ("overlap_spin_1_12.md", "overlap_spin_scope_1_12.md", "103 atomic gates", "C18, C14.2, B09",
-                        "79.7/100", "New spin, no new decision", "No reviewer of another model family has decided this gate",
+                        "79.7/100", "New spin, no new decision", "Two agents of another family, OpenAI Codex, also accept the gate",
+                        "overlap_spin_criterion_dec25.md",
                         "overlap_ap_scope_dec25.md", "overlap_antiperiodic_scope_radius_dec25.md"):
             self.assertIn(snippet, report)
         with self.assertRaises(coord.Invalid):
