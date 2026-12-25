@@ -1,0 +1,559 @@
+"""Independent checks of map 1.12.0: the frozen start, the neutral change of spin and three decisions."""
+import copy
+from fractions import Fraction
+import json
+from pathlib import Path
+import re
+import runpy
+import shutil
+import subprocess
+import tempfile
+import unittest
+from unittest.mock import patch
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BEFORE = HERE / "history/map_1_11_0_mixed"
+NOTES = ROOT / "n1/research/overlap_adjoint_20261205"
+helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
+read, manager, coord, pins = (helpers[k] for k in ("read", "manager", "coord", "pins"))
+ROUTE = "adjoint_overlap"
+OTHERS = ("native_original", "native_corners", "wilson_majorana")
+FULL = {"native_original": "39.8", "native_corners": "37.8", "wilson_majorana": "72.7"}
+MERGED = {"native_original": "34.8", "native_corners": "32.8", "wilson_majorana": "72.7"}
+TOTALS = {"before": "77.9", "transfer": "77.9", "decision C18": "78.4", "decision C14.2": "79.2", "decision B09": "79.7"}
+DECISIONS = {"C18": Fraction(1), "C14.2": Fraction(8, 5), "B09": Fraction(1)}
+FITTED = {"C16", "C17", "D02", "D02.1", "D02.2", "D05", "B08", "B08.5", "B09"}
+
+# Names of the former spin. No text of the route may use them, without exception.
+FORBIDDEN = re.compile(r"\bAP\b|thermal|temporal-antiperiodic|antiperiodic spin time|spin time antiperiodic", re.I)
+# "Seam" and "periodic" remain useful words. Every phrase that may contain them is listed here.
+ALLOWED = (
+    "antiperiodic on all four axes", "antiperiodic spin on the other three axes",
+    "eriodic links", "eriodic gauge links", "inks periodic", "inks are periodic", "links, which stay periodic",
+    "spin that is periodic on some axis",
+    "four antiperiodic spin directions", "The four seams are declared",
+    "seams of all four axes", "ll four seams", "four spin seams", "all seams", "choice of seams", "real seam signs",
+    "the seam signs of the current on all axes", "with the seam signs on all axes", "takes all seam signs",
+    "do not depend on the seam signs", "see the time seam only", "see no seam", "seams move to infinity on all axes",
+    "signs on the spatial seams", "moves a seam back",
+)
+# These two leaves repeat a shared clause word for word in the route list. The clause stays, and the
+# criterion says how to read "thermal" in it.
+SHARED_CLAUSES = {"B08.3.2": "with both thermal orientations", "B08.3.4": "thermal image"}
+
+
+def nodes(ledger):
+    found = {}
+
+    def walk(node):
+        found[node["id"]] = node
+        for child in node.get("credit_parts", []):
+            walk(child)
+
+    for milestone in ledger["milestones"]:
+        walk(milestone)
+    return found
+
+
+def leaves(ledger):
+    """An own recursive count of the weights."""
+    found = {}
+
+    def walk(node, weight):
+        if "credit_parts" not in node:
+            found[node["id"]] = weight
+        for child in node.get("credit_parts", []):
+            walk(child, Fraction(child["credit_units"], node["credit_divisor"]))
+
+    for milestone in ledger["milestones"]:
+        walk(milestone, Fraction(milestone["weight"]))
+    return found
+
+
+def record_texts(node):
+    state = node["routes"][ROUTE]
+    yield from (state[k] for k in ("closure_note", "next_action", "remaining_condition") if state.get(k))
+    yield from state["hypothesis_checks"] + state["excluded_claims"]
+    for ref in state["closure_evidence"]:
+        yield from (ref[k] for k in ("sections", "scope") if ref.get(k))
+    yield from node.get("route_acceptance", {}).get(ROUTE, [])
+
+
+def expand(cell):
+    """Read a list such as A02–A09, B08.3.1–B08.3.6 of the transfer tables."""
+    result = []
+    for item in cell.split(","):
+        first, _, last = item.strip().partition("–")
+        if last:
+            stem, start = re.fullmatch(r"(.*?)(\d+)", first).groups()
+            stop = re.fullmatch(r"(.*?)(\d+)", last).group(2)
+            result += [f"{stem}{n:0{len(start)}d}" for n in range(int(start), int(stop) + 1)]
+        else:
+            result.append(first)
+    return result
+
+
+def table(name, heading):
+    text = (NOTES / name).read_text().split(heading, 1)[1]
+    rows = []
+    for line in text.splitlines():
+        if line.startswith("|"):
+            rows.append([c.strip() for c in line.strip("|").split("|")])
+        elif rows:
+            return rows[2:]
+    raise AssertionError("missing table in " + name)
+
+
+class OverlapSpin(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.old = read(BEFORE / "ledger.json")
+        cls.before = read(BEFORE / "assessment.json")
+        cls.plan = read(HERE / "overlap_spin_1_12.json")
+        cls.candidate = manager.SPIN_MAIN is None
+        cls.neutral = manager.overlap_spin_ledger(candidate=cls.candidate, decisions=0)
+        cls.ledger = manager.overlap_spin_ledger(candidate=cls.candidate)
+        cls.after = json.loads(manager.exact_json(manager.assess(cls.ledger)), parse_float=Fraction)
+        cls.records = {r["atom"]: r for r in cls.plan["records"]}
+
+    def check(self, ledger):
+        return manager.validate(ledger, candidate=self.candidate)
+
+    def test_frozen_publication_replays_byte_for_byte(self):
+        self.assertEqual(manager.validate(self.old), [])
+        self.assertEqual(self.old, manager.spectral_sources_ledger())
+        self.assertEqual((manager.exact_json(self.old) + "\n").encode(), (BEFORE / "ledger.json").read_bytes())
+        for name, content in manager.products(self.old).items():
+            self.assertEqual(content.encode(), (BEFORE / name).read_bytes(), name)
+        for name, blob in manager.SPIN_PINS.items():
+            self.assertEqual(manager.git_blob((BEFORE / name).read_bytes()), blob)
+        source = read(BEFORE / "project.json")["milestone_source"]
+        self.assertEqual(source["assessment_blob"], manager.SPIN_PINS["assessment.json"])
+        pins.verify(read(ROOT / "coordination/overlap_mixed_assessment_pin_1_11.json"), source["commit"],
+                    source["assessment_path"], source["assessment_blob"], (BEFORE / "assessment.json").read_bytes())
+
+    def test_replay_is_deterministic_and_stored(self):
+        self.assertEqual(self.check(self.ledger), [])
+        text = manager.exact_json(manager.overlap_spin_ledger(candidate=self.candidate)) + "\n"
+        self.assertEqual(text, manager.exact_json(self.ledger) + "\n")
+        self.assertEqual(text.encode(), (HERE / "ledger.json").read_bytes())
+        for name, content in manager.products(self.ledger).items():
+            self.assertEqual(content.encode(), (HERE / name).read_bytes(), name)
+
+    def test_totals_of_every_stage(self):
+        stages = self.ledger["scoring_revision"]["stages"]
+        self.assertEqual([s["stage"] for s in stages], list(TOTALS))
+        shown = lambda r: manager.exact_decimal(Fraction(r["numerator"], r["denominator"]))
+        for stage in stages:
+            total = TOTALS[stage["stage"]]
+            self.assertEqual({r: shown(v) for r, v in stage["route_scores_rational"].items()}, {**FULL, ROUTE: total})
+            self.assertEqual({r: shown(v) for r, v in stage["main_only_route_scores_rational"].items()},
+                             {**MERGED, ROUTE: total})
+            self.assertEqual(shown(stage["headline_score_rational"]), total)
+        self.assertEqual([len(s["grade_changes"]) for s in stages], [0, 0, 1, 1, 1])
+        self.assertEqual(self.after["physical_supplier_audit"]["accounting_only_score_increment_rational"],
+                         {r: {"numerator": 0, "denominator": 1} for r in (*OTHERS, ROUTE)})
+        self.assertEqual(self.after["physical_supplier_audit"]["new_mathematical_score_increment_rational"][ROUTE],
+                         {"numerator": 9, "denominator": 5})
+        # Recount without the program.
+        grades = {"complete": Fraction(1), "partial": Fraction(1, 2), "open": Fraction(0), "blocked": Fraction(0)}
+        for ledger, total in ((self.old, "77.9"), (self.neutral, "77.9"), (self.ledger, "79.7")):
+            tree, weights = nodes(ledger), leaves(ledger)
+            score = sum(w * grades[tree[k]["routes"][ROUTE]["status"]] for k, w in weights.items())
+            self.assertEqual((sum(weights.values()), len(weights)), (100, 103))
+            self.assertEqual(score, Fraction(total))
+
+    def test_the_change_of_spin_is_neutral(self):
+        self.assertEqual(manager.spin_neutrality(self.old, self.neutral, self.plan), None)
+        old, new = nodes(self.old), nodes(self.neutral)
+        self.assertEqual(list(old), list(new))
+        self.assertEqual(leaves(self.old), leaves(self.neutral))
+        for name, node in old.items():
+            for route in OTHERS:
+                self.assertEqual(manager.exact_json(node["routes"][route]), manager.exact_json(new[name]["routes"][route]))
+            for key in ("title", "acceptance", "dependencies", "current_gap", "next_action", "evidence", "scope_note"):
+                self.assertEqual(node.get(key), new[name].get(key), name)
+            self.assertEqual(node["routes"][ROUTE]["status"], new[name]["routes"][ROUTE]["status"])
+            self.assertNotIn("grade", new[name]["routes"][ROUTE])
+        # After the decisions the other routes are still the same.
+        for name, node in nodes(self.ledger).items():
+            for route in OTHERS:
+                self.assertEqual(old[name]["routes"][route], node["routes"][route])
+        self.assertEqual(self.old["evidence"], self.ledger["evidence"][:len(self.old["evidence"])])
+
+    def test_every_record_names_the_spin_and_its_row(self):
+        rows = {}
+        for number, row in enumerate(table("overlap_antiperiodic_transfer_dec25.md", "## 2. Result"), 1):
+            for atom in expand(row[1]):
+                self.assertNotIn(atom, rows)
+                rows[atom] = number
+            self.assertEqual(len(expand(row[1])), int(row[2]))
+        old, new = nodes(self.old), nodes(self.neutral)
+        complete = {k for k, n in old.items() if n["routes"][ROUTE]["status"] == "complete"}
+        self.assertEqual(set(rows), complete)
+        self.assertEqual(len(complete), 75)
+        note = {}
+        for row in table("overlap_antiperiodic_partials_dec25.md", "Per leaf, with the items used:"):
+            for atom in expand(row[0]):
+                note[atom] = row[1].replace("\\", ""), row[2]
+        leaf = {k for k, n in old.items() if n["routes"][ROUTE]["status"] == "partial" and "credit_parts" not in n}
+        self.assertEqual((set(note), len(note)), (leaf, 33))
+        lines, ids = self.plan["lines"], {}
+        for packet in self.plan["packets"].values():
+            ids.update({k: packet["commit"] + ":" + v["path"] for k, v in packet["sources"].items()})
+        for name, node in new.items():
+            state = node["routes"][ROUTE]
+            first, sources = state["hypothesis_checks"][0], [r["source"] for r in state["closure_evidence"]]
+            self.assertTrue(first.startswith("Majorana field antiperiodic on all four axes. "), name)
+            self.assertIn(lines["H1"], state["hypothesis_checks"])
+            self.assertEqual(sum(lines[k] in state["hypothesis_checks"] for k in ("H2", "H2_center")), 1, name)
+            self.assertTrue(state["hypothesis_checks"][1].startswith("Mass and coupling of this "), name)
+            for key in ("X1", "X2", "X4"):
+                self.assertIn(lines[key], state["excluded_claims"], name)
+            self.assertIn(ids["overlap_spin_scope_1_12"], sources)
+            if name in FITTED:
+                for key in ("H7", "H8", "H9", "H10", "H11"):
+                    self.assertIn(lines[key], state["hypothesis_checks"], name)
+                for key in ("X5", "X6", "X7", "X8", "X9"):
+                    self.assertIn(lines[key], state["excluded_claims"], name)
+            if name in complete:
+                self.assertIn(f"Transfer note, section 2, row {rows[name]}", first, name)
+                self.assertIn(ids["spin_transfer"], sources)
+            else:
+                cited = re.search(r"sections 2 and 3, leaf ([A-F0-9.]+?)[,:] ", first).group(1)
+                self.assertTrue(cited == name or cited.startswith(name + "."), name)
+                self.assertIn(ids["spin_partials"], sources)
+                for number in re.findall(r"\d", note[cited][1]):
+                    self.assertIn(number, re.search(r"items? (.*?)(?: of the transfer note)", first).group(1), name)
+        # The three records with an external center background keep it as a variable.
+        self.assertEqual({k for k, n in new.items() if lines["H2_center"] in n["routes"][ROUTE]["hypothesis_checks"]},
+                         {"A09", "D11", "E01"})
+
+    def test_no_old_name_of_the_spin_survives(self):
+        used, kept, removed = set(), set(), 0
+        old, new = nodes(self.old), nodes(self.ledger)
+        for name, node in list(nodes(self.neutral).items()) + list(new.items()):
+            texts = list(record_texts(node))
+            for text in list(texts):
+                if text in node["acceptance"] and SHARED_CLAUSES.get(name, "\0") in text:
+                    kept.add(name)
+                    texts.remove(text)
+            for text in texts:
+                self.assertIsNone(FORBIDDEN.search(text), (name, text))
+                rest = text
+                for phrase in ALLOWED:
+                    if phrase in rest:
+                        used.add(phrase)
+                        rest = rest.replace(phrase, "")
+                self.assertIsNone(re.search("seam|periodic", rest, re.I), (name, text))
+            for text in record_texts(old[name]):
+                if re.search(r"\bAP\b|seam|thermal|periodic", text, re.I) and text not in node["acceptance"]:
+                    removed += 1
+                    self.assertNotIn(text, texts, name)
+        self.assertEqual(kept, set(SHARED_CLAUSES))
+        self.assertLessEqual(kept, set(self.plan["reading"]["reread"]))
+        self.assertEqual(set(ALLOWED), used, "an exception that nothing needs")
+        self.assertGreater(removed, 200)
+        self.assertEqual(manager.spin_words(self.ledger), [])
+        route = next(r for r in self.ledger["routes"] if r["id"] == ROUTE)
+        self.assertIsNone(FORBIDDEN.search(route["description"]))
+        self.assertIn("Majorana field antiperiodic on all four axes", route["description"])
+        self.assertEqual(len(route["prescription"]), 6)
+        copies = [k for k, n in new.items() if route["description"] in n.get("route_acceptance", {}).get(ROUTE, [])]
+        self.assertEqual(len(copies), 34)
+
+    def test_three_decisions_with_their_people_and_conditions(self):
+        decisions = self.ledger["scoring_revision"]["proof_decisions"]
+        self.assertEqual({d["atom"]: Fraction(d["weight"]) for d in decisions}, DECISIONS)
+        sources = {s["id"]: s for s in self.ledger["evidence"]}
+        tree, lines = nodes(self.ledger), self.plan["lines"]
+        families = {}
+        for item in decisions:
+            state = tree[item["atom"]]["routes"][ROUTE]
+            self.assertEqual((state["status"], state["remaining_condition"]), ("complete", ""))
+            kinds = [sources[r["source"]]["kind"] for r in state["closure_evidence"]]
+            self.assertIn("proof_note", kinds)
+            self.assertIn("scope_review", kinds)
+            for key in ("H1", "H2", "H7", "H8", "H9", "H10", "H11"):
+                self.assertIn(lines[key], state["hypothesis_checks"])
+            for number in range(1, 10):
+                self.assertIn(lines[f"X{number}"], state["excluded_claims"])
+            for phrase in ("C17 for this spin is an input", "Attribution. ", "The external center background is trivial"):
+                self.assertTrue(any(phrase in t for t in state["hypothesis_checks"]), phrase)
+            self.assertTrue(any("A = -s_1/tau_1" in t for t in state["excluded_claims"]))
+            families[item["atom"]] = ({p["family"] for p in item["authors"]},
+                                      {r["reviewer"]["family"] for r in item["scope_reviews"]})
+        both = {"OpenAI", "Anthropic Claude"}
+        self.assertEqual(families, {"C18": (both, both), "C14.2": (both, both),
+                                    "B09": ({"Anthropic Claude"}, {"Anthropic Claude"})})
+        text = " ".join(tree["B09"]["routes"][ROUTE]["hypothesis_checks"])
+        self.assertIn("No reviewer of another model family has decided this gate.", text)
+        common = [s for s in sources.values() if s["path"].endswith("overlap_antiperiodic_common_dec25.md")]
+        self.assertEqual([s["blob_sha"] for s in common], ["7b906167516995dad0b39bbe0d74309ae5ea4eb4"])
+        # C14 closes by its conjunction and earns no second credit.
+        self.assertEqual(tree["C14"]["routes"][ROUTE]["status"], "complete")
+        self.assertEqual({p["routes"][ROUTE]["status"] for p in tree["C14"]["credit_parts"]}, {"complete"})
+        self.assertEqual(self.after["refined_milestones"]["C14"]["route_credit"][ROUTE], tree["C14"]["weight"])
+        changed = {k for k, n in tree.items()
+                   if n["routes"][ROUTE]["status"] != nodes(self.neutral)[k]["routes"][ROUTE]["status"]}
+        self.assertEqual(changed, {"C18", "C14.2", "C14", "B09"})
+
+    def test_reject_ledger_substitutions(self):
+        def weight(row, bad):
+            row["C14.2"]["credit_units"] += 1
+
+        def other_route(row, bad):
+            row["C16"]["routes"]["wilson_majorana"]["closure_note"] += " "
+
+        def other_status(row, bad):
+            row["C18"]["routes"]["wilson_majorana"]["status"] = "complete"
+
+        def missing_line(row, bad):
+            row["A07"]["routes"][ROUTE]["hypothesis_checks"].remove(self.plan["lines"]["H2"])
+
+        def missing_exclusion(row, bad):
+            row["B09"]["routes"][ROUTE]["excluded_claims"].pop()
+
+        def old_wording(row, bad):
+            row["B02"]["routes"][ROUTE]["closure_note"] = nodes(self.old)["B02"]["routes"][ROUTE]["closure_note"]
+
+        def blob(row, bad):
+            next(s for s in bad["evidence"] if s["path"].endswith("common_dec25.md"))["blob_sha"] = "a" * 40
+
+        def extra_award(row, bad):
+            row["D10.2"]["routes"][ROUTE]["status"] = "complete"
+
+        def explicit_grade(row, bad):
+            row["D01.2"]["routes"][ROUTE]["grade"] = Fraction(3, 4)
+
+        def family(row, bad):
+            bad["scoring_revision"]["proof_decisions"][2]["scope_reviews"][0]["reviewer"]["family"] = "OpenAI"
+
+        def stage(row, bad):
+            bad["scoring_revision"]["stages"][1]["route_scores_rational"][ROUTE]["numerator"] += 1
+
+        def receipt(row, bad):
+            bad["scoring_revision"]["implementation_review"] = self.before["scoring_revision"]["implementation_review"]
+
+        def clause(row, bad):
+            row["A01"]["acceptance"].pop()
+
+        for change in (weight, other_route, other_status, missing_line, missing_exclusion, old_wording, blob, extra_award,
+                       explicit_grade, family, stage, receipt, clause):
+            bad = copy.deepcopy(self.ledger)
+            change(nodes(bad), bad)
+            with self.subTest(change=change.__name__):
+                self.assertTrue(self.check(bad))
+
+    def test_reject_changes_of_the_plan(self):
+        """The plan is pinned. Its content is also checked, in case someone changes the pin with it."""
+        def loss(plan):
+            plan["texts"][5]["old"] += "x"
+
+        def count(plan):
+            plan["texts"][5]["count"] += 1
+
+        def record(plan):
+            plan["records"].pop()
+
+        def word(plan):
+            plan["records"][3]["transfer_check"] += " The thermal seam stays."
+
+        def predecessor(plan):
+            plan["previous_ledger_blob"] = "a" * 40
+
+        def award(plan):
+            plan["decisions"].append(dict(plan["decisions"][0], atom="C17"))
+
+        def parent(plan):
+            plan["decisions"][1]["conjunction"]["parent"] = "D01"
+
+        def evidence(plan):
+            plan["records"][0]["dropped_evidence"] = ["a" * 40 + ":missing.md"]
+
+        with self.assertRaises(ValueError), patch.object(manager, "SPIN_PLAN", "a" * 40):
+            manager.overlap_spin_ledger(candidate=self.candidate)
+        for change in (loss, count, record, word, predecessor, award, parent, evidence):
+            plan = copy.deepcopy(self.plan)
+            change(plan)
+            with self.subTest(change=change.__name__), patch.object(manager, "spin_plan", lambda: copy.deepcopy(plan)), \
+                    self.assertRaises(ValueError):
+                manager.overlap_spin_ledger(candidate=self.candidate)
+
+        def hypothesis(plan):
+            plan["records"][10]["hypotheses"].remove("H2")
+
+        def exclusion(plan):
+            plan["records"][10]["exclusions"].remove("X1")
+
+        def source(plan):
+            plan["packets"]["pr843"]["sources"]["spin_common"]["blob_sha"] = "33464e872f207efac664b8dc094f0fded2a65417"
+
+        for change, message in ((hypothesis, "missing hypothesis line"), (exclusion, "missing hypothesis line"),
+                                (source, "reviewed evidence changed")):
+            plan = copy.deepcopy(self.plan)
+            change(plan)
+            with self.subTest(change=change.__name__), patch.object(manager, "spin_plan", lambda: copy.deepcopy(plan)):
+                forged = manager.overlap_spin_ledger(candidate=self.candidate)
+                self.assertIn(message, " ".join(self.check(forged)))
+
+    def test_nothing_is_published_before_the_merge(self):
+        if not self.candidate:
+            self.skipTest("the main commit is set")
+        with self.assertRaisesRegex(ValueError, "SPIN_MAIN is not set"):
+            manager.overlap_spin_ledger()
+        self.assertIn("local candidate", " ".join(manager.validate(self.ledger)))
+        disguised = copy.deepcopy(self.ledger)
+        disguised["scoring_revision"].pop("publication")
+        self.assertTrue(manager.validate(disguised))
+        self.assertEqual(self.after["assessment_state"], "proposed")
+        self.assertIn("not published", self.after["local_candidate"]["state"])
+        today = self.after["local_candidate"]["main_only_route_scores_before_the_merge_rational"]
+        self.assertEqual(today[ROUTE], {"numerator": 0, "denominator": 1})
+        waiting = {s["pull_request"] for s in self.ledger["evidence"] if s["availability"] == "expected_main"}
+        self.assertEqual(waiting, {845})
+        for name in ("README.md", "catalog.md"):
+            self.assertIn("**Local candidate, not published.**", manager.products(self.ledger)[name])
+        with self.assertRaises(coord.Invalid):
+            coord.validate_overlap_spin_assessment(self.after, set((*OTHERS, ROUTE)))
+        base = self.plan["base_main"]["commit"]
+        if self.has_commit(base):
+            with self.assertRaisesRegex(ValueError, "not an ancestor"):
+                pins.archive_spin_sources(self.plan, base)
+
+    def test_a_receipt_needs_its_pinned_reviewer(self):
+        if manager.SPIN_CODE_REVIEW is not None:
+            pins.verify_review(manager.SPIN_CODE_REVIEW, spin=True)
+            return
+        self.assertNotIn("implementation_review", self.ledger["scoring_revision"])
+        self.assertEqual(self.ledger["scoring_revision"]["review_status"], "pending")
+        prior = manager.MIXED_CODE_REVIEW
+        for record in (prior, dict(prior, path=pins.SPIN_REVIEW_PATH)):
+            with self.assertRaises(ValueError):
+                pins.verify_review(record, spin=True)
+            with patch.object(manager, "SPIN_CODE_REVIEW", record):
+                self.assertTrue(self.check(manager.overlap_spin_ledger(candidate=self.candidate)))
+
+    @staticmethod
+    def has_commit(commit):
+        return not subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", commit + "^{commit}"],
+                                  capture_output=True).returncode
+
+    def rehearsal(self):
+        """A temporary tree in which the head of the criterion packet plays the part of main."""
+        commit = self.plan["packets"]["pr845"]["commit"]
+        if not self.has_commit(commit):
+            self.skipTest("the packet commits are not in this checkout")
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name).resolve()
+        folder = root / "n1/milestones"
+        folder.mkdir(parents=True)
+        for name in ("coordination", "n1/research"):
+            (root / name).symlink_to(ROOT / name, target_is_directory=True)
+        for item in HERE.iterdir():
+            if item.name not in ("ledger.json", "assessment.json", "published_pin.py", "overlap_spin_sources_pin_1_12.json"):
+                (folder / item.name).symlink_to(item, target_is_directory=item.is_dir())
+        shutil.copy(HERE / "published_pin.py", folder)
+        pin = pins.archive_spin_sources(self.plan, commit)
+        (folder / "overlap_spin_sources_pin_1_12.json").write_text(json.dumps(pin))
+        tree = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", commit + "^{tree}"], text=True).strip()
+        for target, name, value in ((manager, "HERE", folder), (manager, "SPIN_MAIN", {"commit": commit, "tree": tree}),
+                                    (manager, "SPIN_CODE_REVIEW", None), (coord, "ROOT", root)):
+            change = patch.object(target, name, value)
+            change.start()
+            self.addCleanup(change.stop)
+        ledger = manager.overlap_spin_ledger()
+        (folder / "ledger.json").write_text(manager.exact_json(ledger) + "\n")
+        raw = (manager.exact_json(manager.assess(ledger)) + "\n").encode()
+        (folder / "assessment.json").write_bytes(raw)
+        return folder, ledger, raw, pin
+
+    def test_rehearsal_of_the_published_path(self):
+        folder, ledger, raw, pin = self.rehearsal()
+        after = json.loads(raw, parse_float=Fraction)
+        self.assertEqual(manager.validate(ledger), [])
+        self.assertNotIn("local_candidate", after)
+        self.assertNotIn("publication", ledger["scoring_revision"])
+        self.assertEqual({s["availability"] for s in ledger["evidence"]}, {"assessed_main", "open_pull_request"})
+        self.assertEqual(after["main_only_route_scores"][ROUTE], Fraction("79.7"))
+        with self.assertRaisesRegex(ValueError, "there is no candidate"):
+            manager.overlap_spin_ledger(candidate=True)
+        for change in ("tree", "ancestry", "commit"):
+            bad = copy.deepcopy(pin)
+            if change == "tree":
+                bad["trees"]["n1/milestones"] = bad["trees"]["n1"]
+            elif change == "ancestry":
+                bad["ancestry"] = []
+            else:
+                bad["commit"] = bad["ancestry"][0]
+            (folder / "overlap_spin_sources_pin_1_12.json").write_text(json.dumps(bad))
+            with self.subTest(change=change):
+                self.assertTrue(manager.validate(ledger))
+
+    def test_coordination_recounts_the_assessment(self):
+        folder, ledger, raw, pin = self.rehearsal()
+        after, routes = json.loads(raw, parse_float=Fraction), set((*OTHERS, ROUTE))
+        self.assertEqual(coord.validate_overlap_spin_assessment(after, routes), self.before)
+        self.assertEqual(coord.validate_spectral_sources_assessment(self.before, routes),
+                         read(HERE / "history/map_1_10_0/assessment.json"))
+
+        def total(bad):
+            bad["route_scores"][ROUTE] += Fraction(1, 10)
+
+        def parent(bad):
+            bad["refined_milestones"]["C14"]["parent_route_statuses"][ROUTE] = "partial"
+
+        def stage(bad):
+            bad["scoring_revision"]["stages"][1]["cross_route_coverage_rational"]["numerator"] += 1
+
+        def count(bad):
+            bad["atomic_status_counts"][ROUTE]["complete"] += 1
+
+        def other(bad):
+            bad["categories"][2]["scores"]["wilson_majorana"] += 1
+
+        def audit(bad):
+            bad["direct_evidence_audit"]["live"][ROUTE]["no_proof_note"]["atoms"].append("A01")
+
+        def state(bad):
+            bad["assessment_state"] = "reviewed"
+
+        for change in (total, parent, stage, count, other, audit, state):
+            bad = copy.deepcopy(after)
+            change(bad)
+            with self.subTest(change=change.__name__), self.assertRaises(coord.Invalid):
+                coord.validate_overlap_spin_assessment(bad, routes)
+        for name, change in (
+                ("other route", lambda row: row["C16"]["routes"]["wilson_majorana"].update(closure_note="")),
+                ("weight", lambda row: row["C14.2"].update(credit_units=9)),
+                ("spin", lambda row: row["A07"]["routes"][ROUTE]["hypothesis_checks"].remove(self.plan["lines"]["H2"])),
+                ("exclusion", lambda row: row["B09"]["routes"][ROUTE]["excluded_claims"].pop()),
+                ("award", lambda row: row["D10.2"]["routes"][ROUTE].update(status="complete"))):
+            bad = copy.deepcopy(ledger)
+            change(nodes(bad))
+            (folder / "ledger.json").write_text(manager.exact_json(bad))
+            with self.subTest(ledger=name), self.assertRaises(coord.Invalid):
+                coord.validate_overlap_spin_assessment(after, routes)
+
+    def test_coordination_accepts_and_renders_the_snapshot(self):
+        folder, ledger, raw, pin = self.rehearsal()
+        after = json.loads(raw, parse_float=Fraction)
+        project, tasks = read(BEFORE / "project.json"), read(ROOT / "coordination/tasks.json")
+        main = manager.SPIN_MAIN["commit"]
+        project["milestone_source"].update(
+            pending_pins=["commit", "pull_request"], commit=coord.PLACEHOLDER_COMMIT, pull_request=0,
+            assessment_blob=manager.git_blob(raw), proof_commit=main, assessed_main=main)
+        coord.validate(project, after, tasks, raw)
+        report = coord.render(project, after, tasks)
+        for snippet in ("overlap_spin_1_12.md", "overlap_spin_scope_1_12.md", "103 atomic gates", "C18, C14.2, B09",
+                        "79.7/100", "New spin, no new decision", "No reviewer of another model family has decided this gate",
+                        "overlap_ap_scope_dec25.md", "overlap_antiperiodic_scope_radius_dec25.md"):
+            self.assertIn(snippet, report)
+        with self.assertRaises(coord.Invalid):
+            coord.validate(project, after, tasks, raw, published=True)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

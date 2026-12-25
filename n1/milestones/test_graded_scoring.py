@@ -1193,6 +1193,10 @@ def load_tests(loader, tests, pattern):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     tests.addTests(loader.loadTestsFromTestCase(module.SpectralSources))
+    spec = importlib.util.spec_from_file_location("overlap_spin_tests", HERE / "test_overlap_spin.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    tests.addTests(loader.loadTestsFromTestCase(module.OverlapSpin))
     return tests
 
 

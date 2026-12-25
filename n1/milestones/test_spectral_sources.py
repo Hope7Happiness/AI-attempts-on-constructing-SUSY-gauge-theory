@@ -4,6 +4,7 @@ from fractions import Fraction
 import json
 from pathlib import Path
 import runpy
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -17,6 +18,7 @@ TRAJECTORY = HERE / "history/map_1_11_0_trajectory"
 INDUCTION = HERE / "history/map_1_11_0_induction"
 WITNESS = HERE / "history/map_1_11_0_witness"
 MASS = HERE / "history/map_1_11_0_mass"
+FINAL = HERE / "history/map_1_11_0_mixed"
 helpers = runpy.run_path(str(HERE / "test_ordered_ward.py"))
 read, nodes, atoms, index = (helpers[k] for k in ("read", "nodes", "atoms", "index"))
 manager, coord, pins = (helpers[k] for k in ("manager", "coord", "pins"))
@@ -54,8 +56,8 @@ class SpectralSources(unittest.TestCase):
         cls.calibrated = manager.mass_ledger()
         cls.seventh = read(MASS / "assessment.json")
         cls.mixed = read(HERE / "overlap_mixed_1_11.json")
-        cls.ledger = read(HERE / "ledger.json")
-        cls.raw = (HERE / "assessment.json").read_bytes()
+        cls.ledger = read(FINAL / "ledger.json")
+        cls.raw = (FINAL / "assessment.json").read_bytes()
         cls.after = json.loads(cls.raw, parse_float=Fraction)
         cls.plan = read(HERE / "spectral_sources_1_11.json")
         cls.routes = set(NATIVE + ACTIVE)
@@ -66,7 +68,7 @@ class SpectralSources(unittest.TestCase):
         self.assertEqual(self.ledger["scoring_revision"]["prior_graded_revision"], self.old["scoring_revision"])
         self.assertEqual(self.ledger["scoring_revision_history"],
                          self.old["scoring_revision_history"] + [self.old["scoring_revision"]])
-        for folder, document in ((BEFORE, self.old), (HERE, self.ledger)):
+        for folder, document in ((BEFORE, self.old), (FINAL, self.ledger)):
             self.assertEqual(manager.validate(document), [])
             self.assertEqual((manager.exact_json(document) + "\n").encode(), (folder / "ledger.json").read_bytes())
             for path, content in manager.products(document).items():
@@ -932,7 +934,7 @@ class SpectralSources(unittest.TestCase):
         record = manager.MIXED_CODE_REVIEW
         if record:
             pins.verify_review(record, mixed=True)
-            source = read(ROOT / "coordination/project.json")["milestone_source"]
+            source = read(FINAL / "project.json")["milestone_source"]
             proof = read(ROOT / "coordination/overlap_mixed_assessment_pin_1_11.json")
             args = (source["commit"], source["assessment_path"], source["assessment_blob"], self.raw)
             pins.verify(proof, *args)
@@ -959,7 +961,23 @@ class SpectralSources(unittest.TestCase):
                     coord.validate_spectral_sources_assessment(manager.assess(forged), self.routes)
 
     def test_publication(self):
-        project, snapshot, tasks, raw = coord.read_inputs(ROOT)
+        # Preserve the historical publication test against its own canonical bytes.
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        for name in ("coordination", "n1/research"):
+            (root / name).parent.mkdir(parents=True, exist_ok=True)
+            (root / name).symlink_to(ROOT / name, target_is_directory=True)
+        folder = root / "n1/milestones"
+        folder.mkdir()
+        for item in HERE.iterdir():
+            original = (FINAL / item.name) if item.name in ("assessment.json", "ledger.json") else item
+            (folder / item.name).symlink_to(original, target_is_directory=original.is_dir())
+        historical = patch.object(coord, "ROOT", root)
+        historical.start()
+        self.addCleanup(historical.stop)
+        project, tasks = read(FINAL / "project.json"), read(ROOT / "coordination/tasks.json")
+        snapshot, raw = self.after, self.raw
         source = project["milestone_source"]
         if manager.MIXED_CODE_REVIEW is None:
             self.assertEqual(self.after["assessment_state"], "proposed")

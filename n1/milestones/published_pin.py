@@ -202,6 +202,15 @@ def verify_spin_sources(plan, main, pin=None):
 
 def export_spin_sources(plan, commit):
     """Archive the Git objects that verify_spin_sources needs. The commit must be on origin/main."""
+    check = subprocess.run(['git', '-C', str(ROOT), 'merge-base', '--is-ancestor', commit, 'refs/remotes/origin/main'],
+                           capture_output=True)
+    if check.returncode:
+        raise ValueError('the commit is not on origin/main')
+    return archive_spin_sources(plan, commit)
+
+
+def archive_spin_sources(plan, commit):
+    """Collect the commit, its trees and the commits down to each packet, and verify the result."""
     if not re.fullmatch(r'[0-9a-f]{40}', commit):
         raise ValueError('full commit required')
 
@@ -211,8 +220,6 @@ def export_spin_sources(plan, commit):
     def payload(kind, ref):
         return base64.b64encode(subprocess.check_output(['git', '-C', str(ROOT), 'cat-file', kind, ref])).decode('ascii')
 
-    if git('merge-base', '--is-ancestor', commit, 'refs/remotes/origin/main').returncode:
-        raise ValueError('the commit is not on origin/main')
     folders = {'/'.join(path.split('/')[:i]) for path in spin_paths(plan) for i in range(len(path.split('/')))}
     ancestry = []
     for packet in sorted({p['commit'] for p in plan['packets'].values()}):
