@@ -17116,3 +17116,33 @@ quartet and volume-uniform bounds remain open. No score
 change. The unit intended by D01 needs a scope decision.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Reflected joint words on the thermal torus
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B09, C18 and D07.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
+Main input **c945fc5901361145b3bd617d3647d41d5b78e7d4**.
+Proof **18a5f7fb75a583fd813ec47aa73a537ad7fe210f**.
+Reviews **24e420463cb2108297227cc63a67c6adf6b03210**.
+Integrated main through **8f98bed9c8751b66aacbcc56e94d36bc535f7ba9**.
+
+The [two thermal cuts](n1/research/overlap_adjoint_20261205/overlap_gram_plane_dec25.md)
+give a positive form for the paired comparison in both parities.
+The [signed mass fit](n1/research/overlap_adjoint_20261205/overlap_gram_trajectory_dec25.md)
+leaves the physical mass zero. After
+[division by the two integrated vacua](n1/research/overlap_adjoint_20261205/overlap_gram_division_dec25.md)
+the [reflected limit](n1/research/overlap_adjoint_20261205/overlap_gram_halves_dec25.md)
+is positive on the specified buffered joint words at fixed
+physical period. The measured factor alone has a one-dimensional
+quotient. The joint quotient retains the auxiliary, current and
+bilinear form.
+
+[Technical review and controls](n1/research/overlap_adjoint_20261205/overlap_gram_reviews_dec25.md)
+and [independent scope](n1/research/overlap_adjoint_20261205/overlap_gram_scope_dec25.md).
+For the volume estimate the spatial seam has the other sign.
+The comparison error can be made small on growing periods, while
+the individual joint estimates retain an exponential volume cost.
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
