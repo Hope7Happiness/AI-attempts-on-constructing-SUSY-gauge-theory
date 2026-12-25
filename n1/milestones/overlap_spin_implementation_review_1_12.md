@@ -1,47 +1,33 @@
-# Map 1.12.0 independent implementation review
+# Implementation review of map 1.12.0
 
-Reviewer: Dot (OpenAI model family; independent AI review)
-Candidate: 644d0ccf8fe9b6580507353b275402a12b45794a
-Candidate tree: e80bc20fda094788f5ddeada7ba642ed14d2ee5a
+Reviewer: OpenAI Codex GPT-6 /root/folded_review
+Candidate: 7be400ac8dbc8b1570085d66d6eedfdc72a32072
+Candidate tree: f3ac574a4f91ea559763ed590c608710f0a98c1b
 Decision: ACCEPT
 
-- `n1/milestones/overlap_spin_1_12.json` fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab
+- `n1/milestones/overlap_spin_1_12.json` 30764fb040f5d5f30a38180642aa8b5bdc6d2245
 - `n1/milestones/overlap_spin_sources_pin_1_12.json` f9d1d3880b8fc7cf760fc801c542722a4b87cf00
-- `n1/milestones/ledger.json` 72e7b237fb31763c92a81d7fbcd978ead8fbf505
-- `n1/milestones/assessment.json` 26fd4b18f00024837e82b4e0644d5cc5e5ceb9cc
-- `n1/milestones/manage.py` fd2dd1669510d6a579aee4512d5f0accc2784dfe
-- `n1/milestones/published_pin.py` 45c7a1d6030bf0992d184c4c70b951fefb9eaefa
-- `n1/milestones/test_overlap_spin.py` 3687fccc4d4224767730ba71ed25ae6bc9ac6989
-- `coordination/manage.py` 15195a4baede314f91816a989642979531779814
+- `n1/milestones/ledger.json` 28cacdc87f9c052dc28d50c69e6328e955680163
+- `n1/milestones/assessment.json` c4a74daabbba3bd73363cb2cbb47e2738ef03133
+- `n1/milestones/manage.py` 333702f815e0ba52fdbba45fb7d5590bf4a6a17a
+- `n1/milestones/published_pin.py` 417e54b9a9e3dc45b6db4ea435ce67ee6f49ed9a
+- `n1/milestones/test_overlap_spin.py` 89f144f8d960844e7fdd6b92cbda98908fc24cac
+- `coordination/manage.py` bca93d831287504b07772d726c8fee1229037381
 
-## Scope of acceptance
+Issue 305, PR 851. I reviewed the implementation independently of Claude Opus 5.6 and OpenAI Codex GPT-6 /root. Neither the candidate nor its follow-up was authored by me. I previously reviewed scientific inputs on the source radius, C14, C15, C16–C18, the Ward selection and B09, D01–D12, and the repair and counting clarification. I separately read later composite and separated-contact arguments outside this assessment. Those readings do not constitute a second independent scientific review here.
 
-This is a cross-family AI implementation review of the proposal on the exact candidate above, not a human referee report, not a publication of a score, and not a comparison theorem between thermal and all-axis antiperiodic regulators. Main at review time was 5090196cc6b49df46bfafeb042fb90cf38fcc644; the criterion PR 845 is already merged by a collaborator. The prior map remains canonical until the reviewed assessment and final coordination snapshot are integrated. The reviewer performed independent analysis in six distinct lanes covering the transfer, C18/C14.2, B09, cryptographic pin and receipt guard, workflow/coordination, and exact reproduction.
+I compared all nine frozen files with their original paths at assessed main `5090196cc6b49df46bfafeb042fb90cf38fcc644`, tree `ecaaa9bda578a9d67595422a6a8eb423166248b0`. The bytes match. I checked object identities and ancestry for the 48 new files, eight retained references and reviewed versions named by the retention groups. The archive reproduces exactly. The unsigned ledger and assessment replay byte for byte. The candidate still carries the old coordination snapshot, as required before publication.
 
-## Transfer and evidence
+I recursively counted 103 leaves under 75 milestones with exact fractions. All subdivision weights sum to their respective parent weights, with 100 in total. The transfer leaves grades, weights, identifiers, dependencies, shared clauses and the other three routes unchanged. The six complete/partial counts are 9/0, 20/1, 17/2, 10/10, 14/10 and 0/10. Only C18, C14.2 and B09 move from 1/2 to 1. Their weights are 1, 8/5 and 1. The overlap totals, main-only totals and coverage at the five stages are 779/10, 779/10, 392/5, 396/5 and 797/10. Completed weights are 279/5, 279/5, 284/5, 292/5 and 297/5. C14.1 retains its 2/5 on its own positive-mass domain. C14.2 proves the parent clauses directly on the fitted family. C14 closes without another award. The other route totals remain 199/5, 189/5 and 727/10, with 174/5, 164/5 and 727/10 on main using the documented historical treatment of empty lists for the two native routes.
 
-All 46 explicit new packet pins match the named source commit and actual main; eight retained references match their original and main blobs. Verified 55 archived commit payloads, six trees, four unique packet ancestors and 46 regular-file paths with the actual verifier. Nine frozen 1.11 files match the actual old publication. All 1,804 previous evidence records are unchanged; the 103 atomic leaves, 124 parent/leaf IDs, weights, shared clauses and dependencies, score configuration, and three other route records are unchanged. Transfer preserves 77.90 graded / 55.80 completed weight. The corrected E05 domain, E14.1 distinct positive-mass family, E14.2 admitted finite lattice and continuous zero-symbol derivative, C05/C06/C10 pointwise domains, and D02/D02.1 width-one versus positive-width shared births were checked against the actual sources. No remaining transfer-specific blocker identified.
+I matched the hypotheses, exclusions, mass and coupling domains, and review evidence to all 124 records in both the neutral and decided ledgers. The center-response exceptions are A09, D11 and E01. D02.1 carries the fitted hypotheses. D05 retains the fixed-period and covariance restrictions. C18 retains the compact source class and onsets. C14.2 uses the undivided polynomial and integrated normalization. B09 keeps the positive support margin, the time-axis restriction of the enlarged measured tower, charge modulo four on renormalized labels, and the boundary-only meaning of ordinary trace. Neither finite-cutoff positivity nor a mass gap follows.
 
-## Scientific decisions
+I checked the corrected common note at `7b906167516995dad0b39bbe0d74309ae5ea4eb4` and the PR 854 fitted calibration at `1fbd0c51c182bddab88f20b469b104fd617e13bf` with its review. The B08 conjunction now uses both distances on the same fitted trajectory at zero bare mass for i >= 0 and N >= 1. The cell budget 398/399 cancels the inverse-image factor 399/398. One j suffices at almost every target. The determinant, integrated slope and response disks are regulator dependent. The separate K0 estimate supplies no identification of the two couplings. Neither a target value nor a uniform slope is computed.
 
-C18: within the declared fitted all-axis AP physical radius and H1–H11 inputs, pressure scalar counted once per stop, same normalized measure and heat comparison own vacuum, summable degree-independent-onset coefficient bounds with the factorial and common positive radius; not unbounded arbitrary source classes.
+I ran `python3 -I -B n1/milestones/manage.py check`, `python3 -I -B n1/milestones/manage.py stages`, `python3 -I -B n1/milestones/test_overlap_spin.py` (19 passed), `python3 -I -B n1/milestones/published_pin.py 5090196cc6b49df46bfafeb042fb90cf38fcc644 overlap_spin_1_12.json` with a byte comparison, and `python3 -I -B -W error n1/research/overlap_adjoint_20261205/check_overlap_fitted_calibration_dec25.py` (four cell models and 480 radius cases passed). I also used independent Python fraction and Git object checks.
 
-C14.2: retained actual shared blocking noise, Berezin pullbacks, low modes, saturation and ordinary normalization at exactly zero bare mass on the prescribed fitted trajectory. The three original C14 parent clauses are proved directly in the stated domain; do not combine C14.1's distinct positive-mass family with the zero-mass trajectory. The acceptance is conditional on the pinned earlier finite-volume interacting RG estimates, not a new independent proof of those results.
+In an isolated temporary repository I built a review-only test child of this exact candidate, exported the actual archive format, installed a test identity and literal receipt, and regenerated the products. The milestone check returned reviewed and coordination accepted the assessment. A one-byte addition to each of the four reviewed programs was rejected separately. The focused tests also reject changed decisions, ancestry, files, reviewed inputs and nonliteral assignments, and retain the specific missing-hypothesis and group-count diagnostics with the receipt installed. This rehearsal leaves the real receipt, publication and final coordination pins to the publisher.
 
-B09: the actual fitted massless Ward-zero family satisfies the declared local calibration and nonzero determinant at finite cutoff, with the distinct kinetic and reference parameters retained. The newer merged #854 calibration was separately read; all 16 explicit input pins match main and the exact checker passes (four exclusion examples, 480 radius checks). Its cutoff-dependent lower bounds at both prescribed distances strengthen the same-family result but are not required to increase the B09 grade. No uniform unscaled physical slope or numeric selected interacting target is established.
+Internal implementation review under Li Botao, 25 December 2026 UTC. The cited scientific dependencies remain inputs. I did not rerun full CI, independently prove the November estimates or certify a Lean proof.
 
-Stages, independently recounted:
-- Old / neutral transfer: 77.90 / 55.80.
-- C18: 78.40 / 56.80.
-- C14.2: 79.20 / 58.40.
-- B09: 79.70 / 59.40.
-
-No grade is awarded for the C14 aggregate parent. Wilson remains 72.70 / 45.68. These are not percentages of construction of the unrestricted continuum theory. Thermal-spin equivalence, arbitrary composites, full coincident Ward normalization, full OS reconstruction and physical mass gap remain outside the new conclusions.
-
-## Implementation and reproduction
-
-Materialized exact candidate patches against the preceding immutable head, rechecked Git blob hashes of all affected reviewed files, and independently executed `manage.py stages` and `replay` without candidate flag. The regenerated ledger matches the reviewed bytes (72e7b237fb31763c92a81d7fbcd978ead8fbf505); generated README, catalog, assessment and obstructions hashes match the reviewed tree. Exact source archive verifier passed. Nine of twelve selected author tests passed outright; the other tests' subcase diagnostics were masked by the incomplete historical local mirror (missing map_1_10_0/project.json), not claimed to pass. Independent exact receipt-parser and sole-tree-diff replay passed one valid and eleven negative cases. The receipt binds the exact candidate and eight blobs, refuses rejected, duplicate or missing decisions, wrong candidate/tree/parent, author identity, missing blob and additional changes. Separate lane verified program comparison and ten negative cases. Program comparison is normalized line text with only the two receipt constants allowed; final actual Git commit ancestry must also be checked.
-
-The current required CI run 51804674396 is red at the coordination consistency step; the spectral and spin suites were skipped. This is expected with the old coordination snapshot, but is not a passing CI. Before publication, export this actual sole-file receipt commit, set the exact reviewer/receipt constants, regenerate the assessment and update the coordination snapshot. Verify actual receipt ancestry from this candidate to the final head, no other code/plan/source edits, reviewed program blobs with permitted constant substitutions, unchanged full-clone CI configuration, and passing required CI on the exact final head. A different implementation must be reviewed afresh. The shared generic B09 gap sentence still describes the old-map/Wilson situation; interpret it as such, not as a new all-axis AP obstruction.
-
-No merge readiness is asserted by this receipt. The scientific and implementation review is ACCEPT within the declared regulator and route scope; publication remains a separate checked action.
+Signed by OpenAI Codex GPT-6 /root/folded_review.

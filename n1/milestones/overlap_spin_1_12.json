@@ -5,14 +5,14 @@
  "timezone": "UTC",
  "route": "adjoint_overlap",
  "human_operator": "Li Botao",
- "implementation_author": "Claude Opus 5.6 (Anthropic)",
+ "implementation_author": "Claude Opus 5.6 (Anthropic), with publication and evidence checks by OpenAI Codex GPT-6 /root",
  "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
  "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
  "previous_project_blob": "d476effbc463e09513202f44bc9e32533ad823f0",
  "base_main": {
   "commit": "a105290b4bc5605acd85055a5f2d9d8755dfa016",
   "tree": "c77b3757942b436c9a38f799c4247bc81e89c787",
-  "note": "Main at the time of writing. It holds every packet below except pr845, the criterion and its first scope review."
+  "note": "Main before the criterion and fitted calibration. Packets pr845 and pr854 were pending."
  },
  "reason": "The finite volume of the adjoint overlap route is now a torus with the Majorana field antiperiodic on all four axes. Every record of the route is rewritten for it from the transfer notes, with no change of a weight, an identifier, a dependency, a shared clause or another route. This step awards nothing. Three new decisions on C18, C14.2 and B09 are applied afterwards and are listed separately.",
  "review_scope": " Map 1.12.0 changes only the spin of the adjoint overlap route, antiperiodic on all four axes, and lists three later decisions separately.",
@@ -432,6 +432,23 @@
     }
    },
    "on_base_main": false
+  },
+  "pr854": {
+   "commit": "c1d76fcfd30754881673454b7b068798d29496ec",
+   "pull_request": 854,
+   "sources": {
+    "fit_calibration": {
+     "path": "n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+     "blob_sha": "1fbd0c51c182bddab88f20b469b104fd617e13bf",
+     "kind": "proof_note"
+    },
+    "fit_calibration_review": {
+     "path": "n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+     "blob_sha": "315e84e84d803eaff889b02c915dd3e517d4d185",
+     "kind": "scope_review"
+    }
+   },
+   "on_base_main": false
   }
  },
  "retained_references": {
@@ -622,7 +639,7 @@
   "H5": "An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.",
   "H6_prescription": "One weight phi(y) = max(0, rho_0^2/16 - |y - rho_0 e_4|^2) with one rational rho_0 <= 1/4, normalized to unit sum on each grid. At side l the reading uses phi(y/l). It is fixed once for all cutoffs and periods. This part holds for every such rho_0.",
   "H6": "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
-  "scale": "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+  "scale": "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
   "H7": "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
   "H8": "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
   "H9": "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
@@ -737,7 +754,7 @@
    "field": "closure_note",
    "count": 1,
    "old": "All five parts hold together on the fitted thermal adjoint overlap trajectory. Calibration sections 1–3 reapply the original two-spin prescription, full normalized response, determinant domain, exact root and compatible interacting coupling to the same family used for the critical locality, source and soft-mass identification. The exact Ward and local zeros hold before the limits at both sink distances. The parent has no separate credit.",
-   "new": "All five parts hold together on the fitted adjoint overlap trajectory with spin antiperiodic on all four axes. Section 4 of the Ward note gives the local reading declared in B08.1 on that trajectory, with a nonzero fitted determinant and the exact root at every depth and period. Section 5 of the transfer note applies the full normalized response and the compatible interacting coupling to the same family that carries the critical locality, source and soft-mass identification. The exact Ward and local zeros hold before the limits at both sink distances. The absolute determinant bound of B08.2 holds on the family of the calibration note, where the tuning of B08.3 and the trajectory of B08.4 are. On the fitted trajectory itself both readings have absolute scales at almost every target, by section 3 of the criterion review. They are fixed before the target is chosen and are not computed. The parent has no separate credit."
+   "new": "All five parts hold together on the fitted adjoint overlap trajectory with spin antiperiodic on all four axes. Both prescribed distances use the same local reading, bare parameters and target. Fitted calibration (4)–(7) gives absolute physical determinant and slope bounds before both limits and covers the exact root and kinetic refit on the family of the critical locality, full source response and local soft-mass identification. The separate K0 construction also covers the additional admitted even cutoffs. This parent has no separate credit."
   },
   {
    "field": "hypothesis_checks",
@@ -779,7 +796,7 @@
    "field": "closure_note",
    "count": 1,
    "old": "One computable common K0 gives positive partition and regular physical Ward domains at every admitted AP cutoff, with all finite source coefficients.",
-   "new": "One computable common K0 gives positive partition and regular physical Ward domains of the local reading at every admitted even cutoff, with all finite source coefficients."
+   "new": "On the fitted trajectory the partition and both ball readings have the regular domains of fitted calibration (5), with all finite source coefficients retained. One computable common K0 also supplies the independent domains on the other admitted even cutoffs."
   },
   {
    "field": "closure_note",
@@ -791,7 +808,7 @@
    "field": "closure_note",
    "count": 1,
    "old": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator is identically zero so the finite cutoff losses suffice for this exact tuning method.",
-   "new": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator vanishes at this mass for every coupling, so the finite cutoff losses suffice for this exact tuning method. It is not zero on a whole mass disk. The mass tuning and the compatible trajectory of B08.4 use the coupling data of B08.2.1 themselves. On the fitted trajectory of C16 the same local reading, scaled by the side, has an absolute scale at almost every target, and the zero numerator again makes its losses sufficient."
+   "new": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite responses are defined. The numerator vanishes at this mass for every coupling. Both ball readings have the absolute bounds of fitted calibration (4)–(7) at one common physical target. These bounds include the actual tuning domain and the compatible trajectory of B08.4, even with the kinetic refit. The zero at m=0 does not extend to a mass disk."
   },
   {
    "field": "closure_note",
@@ -815,7 +832,7 @@
    "field": "closure_note",
    "count": 1,
    "old": "One single computable K0 and the exact m_N=0 sequence give a compatible interacting bare trajectory throughout the original prescribed cutoffs and physical units, with zero additive shift.",
-   "new": "One single computable K0 and the exact m_N=0 sequence give a compatible interacting bare trajectory throughout the admitted even cutoffs and physical units, with zero additive shift."
+   "new": "At one target and the actual fitted couplings the critical mass is exactly zero, within the calibrated response disks at every required period and positive depth. The additional admitted even cutoffs have the independent common K0 construction with the same zero additive shift."
   },
   {
    "field": "hypothesis_checks",
@@ -827,7 +844,7 @@
    "field": "hypothesis_checks",
    "count": 13,
    "old": "Single selected K0 on original RC, both independent Ward histories, exact m_N=0 and complete normalized finite source response. No prescribed numerical or terminal coupling.",
-   "new": "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+   "new": "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
   },
   {
    "field": "closure_note",
@@ -1999,7 +2016,7 @@
    "class": "parent",
    "opened": "parts",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts.",
-   "domain": "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note for B08.5, and beta_N = 4 log N / K0 on the admitted cutoffs for B08.2 to B08.4.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2 and 3; axis note, section 5, fitted sequence; integration note; repair note, sections 1 and 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
@@ -2084,6 +2101,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "status_review": "overlap_spin_scope_1_12"
@@ -2093,18 +2120,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Ward (1)–(3) state the prescription, its domain and its exact response.",
-   "domain": "Mass and coupling of this record: every positive beta at which the fitted determinant is nonzero, for real m near zero as in the quotient rule.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6_prescription"
+    "H6_prescription",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2151,6 +2189,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2166,19 +2214,29 @@
    "class": "parent",
    "opened": "parts",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "scale"
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2220,6 +2278,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2236,18 +2304,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.1 and B08.2.2.1. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2289,6 +2368,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2305,19 +2394,29 @@
    "class": "parent",
    "opened": "parts",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "scale"
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2359,6 +2458,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2375,18 +2484,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.1 and B08.2.2.1. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2428,6 +2548,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2444,19 +2574,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2 and the paragraph on B08.5 and C16; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "scale"
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2498,6 +2638,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2514,18 +2664,29 @@
    "class": "parent",
    "opened": "parts",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2567,6 +2728,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2583,18 +2754,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2636,6 +2818,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2652,19 +2844,30 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "reading"
+    "reading",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2706,6 +2909,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2722,18 +2935,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2775,6 +2999,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2791,19 +3025,30 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "reading"
+    "reading",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2845,6 +3090,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2861,18 +3116,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2914,6 +3180,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -2930,19 +3206,30 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
     "H6",
-    "reading"
+    "reading",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -2984,6 +3271,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -3000,18 +3297,29 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-   "domain": "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+   "domain": "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "scale",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
    ],
    "exclusions": [
     "X1",
     "X2",
     "X3",
-    "X4"
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
    ],
    "evidence": [
     {
@@ -3053,6 +3361,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -3069,7 +3387,7 @@
    "class": "local_reading",
    "opened": "seam_step",
    "transfer_check": "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. The two changes are the weights at rho_0 and rho_0 3^i and the average over the sixteen momenta (2).",
-   "domain": "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note, with coupling and target selected for this spin.",
+   "domain": "Mass and coupling of this record are m=0 and beta_N-2 kappa of C16, with both probes and the kinetic refit of fitted calibration (5)–(7).",
    "second_transfer": "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2; 3, the paragraph on B08.5 and C16; finite law note, section 5, B08.5; axis note, section 5, fitted sequence; integration note; repair note, sections 1 and 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
    "hypotheses": [
     "H1",
@@ -3153,6 +3471,16 @@
      "source": "spin_group_reviews",
      "sections": "3, item 1",
      "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "status_review": "overlap_spin_scope_1_12"
@@ -3253,6 +3581,16 @@
      "source": "spin_criterion_review",
      "sections": "4",
      "scope": "Partial result retained at its old grade on this spin."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "dropped_evidence": [
@@ -4150,7 +4488,8 @@
     "H8",
     "H9",
     "H10",
-    "H11"
+    "H11",
+    "scale"
    ],
    "exclusions": [
     "X1",
@@ -4214,6 +4553,16 @@
      "source": "spin_criterion_review",
      "sections": "4",
      "scope": "Record retained at its old grade on this spin."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+    },
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
     }
    ],
    "status_review": "overlap_spin_scope_1_12"
@@ -8735,7 +9084,8 @@
     "H8",
     "H9",
     "H10",
-    "H11"
+    "H11",
+    "scale"
    ],
    "further_hypotheses": [
     "The cutoffs are those of target section 2, or of continuation section 4 for the full norm. The onsets depend on the period, the compact set and the fixed data.",
@@ -8857,6 +9207,11 @@
      "source": "overlap_charged_action",
      "sections": "4",
      "scope": "The renormalized local action."
+    },
+    {
+     "source": "fit_calibration",
+     "sections": "1–6",
+     "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
     }
    ],
    "reviews": [
@@ -8888,7 +9243,13 @@
      "decision": "Accepted for one massless fitted trajectory with an explicit order of limits."
     }
    ],
-   "review_evidence": [],
+   "review_evidence": [
+    {
+     "source": "fit_calibration_review",
+     "sections": "Signed decision",
+     "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
+    }
+   ],
    "next": "Use this one functional in the constructions of B10 and D01.2. A later normalization of the supercurrent needs its own bound for -s_1/tau_1.",
    "proof_packet": "pr843",
    "authors": [

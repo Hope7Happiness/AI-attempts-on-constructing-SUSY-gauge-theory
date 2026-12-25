@@ -661,7 +661,8 @@ review state.
 
 ## Version 1.12.0 — 25 December 2026 UTC
 
-Li Botao, operator. Claude Opus 5.6 (Anthropic), implementation.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), implementation. OpenAI Codex GPT-6
+/root, fitted calibration references and validation after the review is recorded.
 The [frozen 1.11.0 publication](history/map_1_11_0_mixed/) has ledger
 **49c1b7b4a53fee34f25610a498d6141cf4ab53c0** and assessment
 **74480f7f61baaab6f738fbcb93623d0b65e07c09**. The generated assessment gives the
@@ -717,11 +718,15 @@ common extension.
 
 The former slice reading of the soft mass depends here on the place of the cut. B08.1
 declares a local reading with one ball weight instead, and B08.2 to B08.5 and C16 use it. The
-tuning of B08.3 and the trajectory of B08.4 are on the family with the selected K0, where the
-determinant has the absolute bound of B08.2. The trajectory of B08.5 and C16 is another
-family. There the criterion review gives both readings an absolute scale at almost every
-target. It is fixed before the target is chosen, but it is not computed, and no relation
-between the two couplings is claimed.
+[fitted calibration](../research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md)
+and [its separate review](../research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
+put B08.1 through B08.5 on the same fitted trajectory as C16 and B09. For each period
+and positive depth, the bare inverse coupling is the fitted value minus twice the collar
+slope. Both distances use the same bare mass zero. Equations (4)–(7) control the two
+determinants, the integrated slopes and the kinetic refit at one target chosen after the
+bounds. The target and interacting cubatures have no computed values here. The earlier
+calibration at one K0 still covers the admitted even cutoffs in its own domain. Its
+bounds are never substituted for the fitted ones.
 
 The first scope review did not open thirty completed records to the step at the seam. It
 read the clause and searched the cited notes for A02–A08, B01, B03–B06, B10,
@@ -739,6 +744,12 @@ symbol. D02 and D02.1 state the zero limit of unequal counts for unblocked rows 
 of separated odd groups for disjoint fine supports with their birth columns. C05, C06 and C10
 hold at each finite cutoff for every m >= 0, without a bound uniform in a large mass or
 coupling. No status depends on the wider words.
+
+**Validation after review.** At candidate `644d0ccf` the 18 tests passed before signing.
+In a temporary rehearsal with the test receipt installed, an incorrect group count and a
+missing hypothesis both returned only the message that the ledger differed. The revised
+order validates those scientific conditions first and still compares the complete data
+and programs to the reviewed versions. No clause or grade changes in this repair.
 
 **Accounting of the change of spin.** No record gained or lost status. The headline and the
 coverage are maxima over the routes, and both stay at 77.9.

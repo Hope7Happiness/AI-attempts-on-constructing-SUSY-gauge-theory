@@ -436,7 +436,7 @@ FROZEN_LEDGERS = {
     "1.11.0": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
 }
 SPIN_HISTORY = "n1/milestones/history/map_1_11_0_mixed/"
-SPIN_PLAN = "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab"
+SPIN_PLAN = "30764fb040f5d5f30a38180642aa8b5bdc6d2245"
 
 
 def validate_local_products_assessment(assessment, route_ids):

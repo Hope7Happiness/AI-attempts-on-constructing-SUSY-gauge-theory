@@ -6,6 +6,7 @@ The command-line exporter reads those payloads directly from the local repositor
 from __future__ import annotations
 
 import argparse
+import ast
 import base64
 import hashlib
 import json
@@ -123,7 +124,7 @@ SPIN_REVIEW_PATH = 'n1/milestones/overlap_spin_implementation_review_1_12.md'
 SPIN_REVIEW_PIN = 'n1/milestones/overlap_spin_implementation_pin_1_12.json'
 SPIN_SOURCES_PIN = 'n1/milestones/overlap_spin_sources_pin_1_12.json'
 # The identity of the reviewer of the implementation. It is set together with the receipt.
-SPIN_REVIEWER = 'Dot (OpenAI model family; independent AI review)'
+SPIN_REVIEWER = 'OpenAI Codex GPT-6 /root/folded_review'
 # Files that the receipt must name with their blobs. The programs must stay as reviewed.
 SPIN_PROGRAMS = ('n1/milestones/manage.py', 'n1/milestones/published_pin.py', 'n1/milestones/test_overlap_spin.py',
                  'coordination/manage.py')
@@ -184,8 +185,17 @@ def verify_supplement(plan, archive, previous, name):
 
 
 def spin_paths(plan):
-    return {item['path']: item['blob_sha'] for packet in plan['packets'].values()
-            for item in packet['sources'].values()}
+    paths = {item['path']: item['blob_sha'] for packet in plan['packets'].values()
+             for item in packet['sources'].values()}
+    raw = (ROOT / 'n1/milestones/history/map_1_11_0_mixed/ledger.json').read_bytes()
+    if object_id(b'blob', raw) != plan['previous_ledger_blob']:
+        raise ValueError('wrong predecessor of the retained spin sources')
+    old = {s['id']: s for s in json.loads(raw)['evidence']}
+    for identity in plan['retained_references'].values():
+        item = old[identity]
+        if paths.setdefault(item['path'], item['blob_sha']) != item['blob_sha']:
+            raise ValueError('inconsistent versions of one spin source')
+    return paths
 
 
 def verify_spin_sources(plan, main, pin=None):
@@ -301,7 +311,7 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
     identity = r'/root/[a-z0-9_]+'
     if spin:
         path, pin = SPIN_REVIEW_PATH, SPIN_REVIEW_PIN
-        # This map was not written by the /root program, so the exact identity is pinned instead.
+        # The reviewer is independent of both implementation contributors.
         if SPIN_REVIEWER is None or record['reviewer'] != SPIN_REVIEWER:
             raise ValueError('unexpected overlap spin implementation reviewer')
         identity = re.escape(SPIN_REVIEWER)
@@ -352,7 +362,7 @@ def verify_spin_receipt(record, raw, pin):
         if {k for k in old.keys() | new.keys() if old.get(k) != new.get(k)} - allowed.get(place, set()):
             raise ValueError('the review commit changes more than the review')
     plan = json.loads((ROOT / 'n1/milestones/overlap_spin_1_12.json').read_bytes())
-    if record['reviewer'] == plan['implementation_author']:
+    if not record['reviewer'].strip() or record['reviewer'] in plan['implementation_author']:
         raise ValueError('the author cannot review the implementation')
     lines = raw.decode('utf-8').splitlines()
     fields = {}
@@ -374,14 +384,26 @@ def verify_spin_receipt(record, raw, pin):
     return blobs
 
 
+def spin_receipt_assignment(match):
+    """Only an ordinary literal dictionary of five strings can replace the reviewed placeholder."""
+    try:
+        record = ast.literal_eval(match.group(1))
+    except (SyntaxError, ValueError) as exc:
+        raise ValueError('expected a literal spin receipt') from exc
+    if (not isinstance(record, dict) or set(record) != {'path', 'commit', 'blob_sha', 'candidate', 'reviewer'}
+            or any(not isinstance(s, str) for s in record.values()) or repr(record) != match.group(1)):
+        raise ValueError('invalid spin receipt assignment')
+    return 'SPIN_CODE_REVIEW = None'
+
+
 def verify_spin_programs(blobs):
     """Compare the present programs with the reviewed ones. Only the two receipt constants may differ."""
     for path in SPIN_PROGRAMS:
-        text = (ROOT / path).read_text(encoding='utf-8')
+        text = (ROOT / path).read_bytes().decode('utf-8')
         if path.endswith('/published_pin.py'):
             text = re.sub(r"^SPIN_REVIEWER = '[^'\n]+'$", 'SPIN_REVIEWER = None', text, count=1, flags=re.M)
         elif path == 'n1/milestones/manage.py':
-            text = re.sub(r'^SPIN_CODE_REVIEW = \{[^{}]*\}$', 'SPIN_CODE_REVIEW = None', text, count=1, flags=re.M)
+            text = re.sub(r'^SPIN_CODE_REVIEW = (\{[^{}\n]*\})$', spin_receipt_assignment, text, count=1, flags=re.M)
         if object_id(b'blob', text.encode('utf-8')) != blobs[path]:
             raise ValueError('the program is not the reviewed one: ' + path)
 

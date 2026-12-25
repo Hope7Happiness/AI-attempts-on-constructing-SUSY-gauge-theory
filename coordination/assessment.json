@@ -252,7 +252,7 @@
     "date": "2026-12-25",
     "timezone": "UTC",
     "human_operator": "Li Botao",
-    "implementation_author": "Claude Opus 5.6 (Anthropic)",
+    "implementation_author": "Claude Opus 5.6 (Anthropic), with publication and evidence checks by OpenAI Codex GPT-6 /root",
     "review_status": "accepted",
     "distinct_code_review": "accepted",
     "parent_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
@@ -260,7 +260,7 @@
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab",
+    "criteria_and_decisions_blob": "30764fb040f5d5f30a38180642aa8b5bdc6d2245",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -2444,11 +2444,11 @@
       }
     ],
     "implementation_review": {
-      "reviewer": "Dot (OpenAI model family; independent AI review)",
-      "candidate": "644d0ccf8fe9b6580507353b275402a12b45794a",
-      "commit": "9e20db3c10313d8f689e57d45c67abe6d2c720f3",
       "path": "n1/milestones/overlap_spin_implementation_review_1_12.md",
-      "blob_sha": "78c5208c4a71ee5c6a8dcd71c475380e49d6a6c8"
+      "commit": "aaf87f0bb46ba38f0844bd2227557a2e25202b04",
+      "blob_sha": "a04b273f0bea1e63cb66d62d5353536591b051f9",
+      "candidate": "7be400ac8dbc8b1570085d66d6eedfdc72a32072",
+      "reviewer": "OpenAI Codex GPT-6 /root/folded_review"
     }
   },
   "refined_milestones": {

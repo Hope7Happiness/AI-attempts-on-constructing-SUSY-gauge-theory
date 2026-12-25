@@ -32,13 +32,13 @@ The main-only total for each active route equals its own score. [Publication aud
 
 The first step changes the finite volume of one route and awards nothing. Each later step is one new proof with its own scope review.
 
-| Step | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
-|---|---:|---:|---:|---:|
-| Map 1.11.0 | 39.8 | 37.8 | 72.7 | 77.9 |
-| New spin, no new decision | 39.8 | 37.8 | 72.7 | 77.9 |
-| After the decision on C18 | 39.8 | 37.8 | 72.7 | 78.4 |
-| After the decision on C14.2 | 39.8 | 37.8 | 72.7 | 79.2 |
-| After the decision on B09 | 39.8 | 37.8 | 72.7 | 79.7 |
+| Step | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap | Overlap completed weight |
+|---|---:|---:|---:|---:|---:|
+| Map 1.11.0 | 39.8 | 37.8 | 72.7 | 77.9 | 55.8 |
+| New spin, no new decision | 39.8 | 37.8 | 72.7 | 77.9 | 55.8 |
+| After the decision on C18 | 39.8 | 37.8 | 72.7 | 78.4 | 56.8 |
+| After the decision on C14.2 | 39.8 | 37.8 | 72.7 | 79.2 | 58.4 |
+| After the decision on B09 | 39.8 | 37.8 | 72.7 | 79.7 | 59.4 |
 
 | Decision | Weight | Authors of the proofs | Scope reviewers |
 |---|---:|---|---|
