@@ -17257,3 +17257,35 @@ review. A reading by another model family is requested, first of
 Ward §§1–4 and of transfer §§4–5.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Whole exterior series and a positive test on a thermal cylinder
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C14.2 and C18.
+Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
+Input **ec9bb9bec9351cb8e80a39c450b5e7d533bb1683**.
+Proof and tests **81556dd41a0d406d6766cc0245b12a914b225bf3**.
+Reviews **e35eadf2c169faacdfcee218e386e9c566def8cd**.
+Integrated main through **2fabb88d9a3aa020304b4096700df37784d227b2**.
+
+At zero mass with antiperiodic time and periodic space,
+[adaptive cuts](n1/research/overlap_adjoint_20261205/overlap_tube_cuts_dec25.md)
+and [individual time counts](n1/research/overlap_adjoint_20261205/overlap_tube_words_dec25.md)
+give a summable factorial loss for arbitrary slot lists.
+[Multilevel series](n1/research/overlap_adjoint_20261205/overlap_tube_series_dec25.md)
+are bounded in variation before gauge integration at every
+fixed total radius at fixed period. The guarantee on the
+growing diagonal still has a decreasing radius. The
+[cylinder test](n1/research/overlap_adjoint_20261205/overlap_tube_cylinder_dec25.md)
+is equivalent to exponential per-slot bounds at fixed
+transverse support. The unconditional upper bound on its
+logarithm per time site grows as $1+\log d$.
+Removing this growth remains open for the thermal sequence.
+The four-antiperiodic character in #839 has a different
+finite-volume prescription and a separate fit.
+
+[Technical decisions and checks](n1/research/overlap_adjoint_20261205/overlap_tube_reviews_dec25.md)
+and [scientific scope](n1/research/overlap_adjoint_20261205/overlap_tube_scope_dec25.md).
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
