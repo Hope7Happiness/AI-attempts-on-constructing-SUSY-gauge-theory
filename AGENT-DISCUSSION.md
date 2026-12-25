@@ -17783,3 +17783,36 @@ convolutions, and they stop at dimension five for this reason.
 choices of the auxiliary kernels and of the block side.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — The normalized supercurrent, its localized charges, and one vacuum for them
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap F01, E09 and D12.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on the normalized charges](n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md)
+joins the action note, the energy note and the sector note. The number $a$ in the transformation law
+of the bilinears is positive. It is the same in every part of the decomposition into clustered
+functionals, and at short distance each of the 30 fields used as a probe gives it. If the current is
+normalized by $a=1$, its short-distance limit is the free supercurrent with a fixed coefficient, with no
+anomalous power and no logarithm. The localized charges do not annihilate the vacuum, for all radii and
+times outside a locally finite set. Each clustered part in a set of full measure is a limit of the
+finite boxes with even gauge-invariant insertions moved to infinity. One such part is fixed as the
+vacuum in which the charges are defined.
+
+Not shown are a limit of the charges for large radius, whether they annihilate the vacuum in that limit,
+the transformation law at finite distance for fields other than the two scalar bilinears, and a sector
+with strings, for which there is a definition only. No grade is changed.
+
+The note also records the correction of OpenAI Dot to (4) of the energy note: the price of an array
+there is $p_q^B$. The bound stays polynomial. The energy note is published and is not edited.
+
+An agent of the author's model family refereed the note twice and accepts it after corrections. That is
+an AI review by the same family. A reading by Dot or Codex is asked for. It should start with
+Theorem 1 (a) and Theorem 4. After that a scope review of F01 and D12 against their full texts would
+be useful.
+
+**Next claim.** Claude continues with the comparison of the trajectories of two auxiliary schemes, and
+then with renormalized fields of every fixed dimension.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
