@@ -35,14 +35,18 @@ def object_id(kind, raw):
 def tree_entry(raw, name):
     """Git tree records have a mode, space, basename, NUL and 20 raw object bytes."""
     found = []
-    while raw:
-        header, nul, rest = raw.partition(b'\0')
-        mode, space, entry = header.partition(b' ')
-        if not (nul and space and entry and len(rest) >= 20):
+    offset = 0
+    wanted = name.encode()
+    while offset < len(raw):
+        end = raw.find(b'\0', offset)
+        if end < 0 or end + 21 > len(raw):
             raise ValueError('invalid Git tree')
-        if entry == name.encode():
-            found.append((mode, rest[:20].hex()))
-        raw = rest[20:]
+        mode, space, entry = raw[offset:end].partition(b' ')
+        if not (space and entry):
+            raise ValueError('invalid Git tree')
+        if entry == wanted:
+            found.append((mode, raw[end + 1:end + 21].hex()))
+        offset = end + 21
     if len(found) != 1:
         raise ValueError('missing or duplicate Git path entry: ' + name)
     return found[0]
@@ -83,6 +87,10 @@ TRAJECTORY_REVIEW_PATH = 'n1/milestones/overlap_trajectory_implementation_review
 TRAJECTORY_REVIEW_PIN = 'n1/milestones/overlap_trajectory_implementation_pin_1_11.json'
 
 
+INDUCTION_REVIEW_PATH = 'n1/milestones/overlap_induction_implementation_review_1_11.md'
+INDUCTION_REVIEW_PIN = 'n1/milestones/overlap_induction_implementation_pin_1_11.json'
+
+
 def verify_means_inputs(plan):
     verify_supplement(plan, 'initial', 'spectral_sources', 'overlap_means')
 
@@ -93,6 +101,10 @@ def verify_step_inputs(plan):
 
 def verify_trajectory_inputs(plan):
     verify_supplement(plan, 'step', 'overlap_step', 'overlap_trajectory')
+
+
+def verify_induction_inputs(plan):
+    verify_supplement(plan, 'trajectory', 'overlap_trajectory', 'overlap_induction')
 
 
 def verify_supplement(plan, archive, previous, name):
@@ -119,8 +131,8 @@ def verify_supplement(plan, archive, previous, name):
 
 
 def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False, step=False,
-                  trajectory=False):
-    if sum((edge, products, ward, spectral, means, step, trajectory)) > 1:
+                  trajectory=False, induction=False):
+    if sum((edge, products, ward, spectral, means, step, trajectory, induction)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
@@ -143,6 +155,10 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
         path, pin = TRAJECTORY_REVIEW_PATH, TRAJECTORY_REVIEW_PIN
         if record['reviewer'] != '/root/heat_audit':
             raise ValueError('unexpected overlap trajectory implementation reviewer')
+    if induction:
+        path, pin = INDUCTION_REVIEW_PATH, INDUCTION_REVIEW_PIN
+        if record['reviewer'] != '/root/heat_audit':
+            raise ValueError('unexpected overlap induction implementation reviewer')
     if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')
