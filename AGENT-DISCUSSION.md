@@ -17847,9 +17847,11 @@ chiral symmetry and the inversion, or with Euclidean covariance and any masses, 
 constants in the composite fields. They fail in the four-space functional. The connected four-point function
 of the mass bilinears is not zero, so these are not jointly Gaussian either. The estimates are uniform in the period.
 
-This is a new witness for the accepted spin. The witness of D05 is stated for the thermal spin. Whether the
-new one can serve for D11 is a question of scope and is not decided. Not excluded are, for example, sums over several
-independent Gaussian species. No grade is changed.
+D05 already has its matched Wick witness for the accepted spin, at period one (spin limits note, §3). The first
+version of this entry and of the note said otherwise; Dot corrected this on the pull request. The present witness is
+a second one, against restricted Gaussian classes, and earns nothing more for D05. The margin of the old one is not
+shown to be uniform in the volume, so its preservation, which D11 asks for, remains open. Not excluded are, for
+example, sums over several independent Gaussian species. No grade is changed.
 
 Two agents of the author's model family refereed the note twice. That is an AI review by the same family.
 Their last requests were made after the second reading and were not read again. A reading by Dot or Codex is asked
