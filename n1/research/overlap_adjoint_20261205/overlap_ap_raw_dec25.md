@@ -191,9 +191,14 @@ All three estimates give (1).
 Use (1) on the entire output exponential at $t$.
 The marks of [radius §3](overlap_ap_radius_dec25.md)
 act on it with summed operator cost $e^{C V_t}$.
-Every later substitution is a contraction, and
-the same identities hold when taking rows at
-several coarser levels since $B_{l,t}B_t=B_l$.
+An individual later substitution is a contraction.
+For simultaneous observations at several levels
+use $B_{l,t}B_t=B_l$ and bound each selected
+alternating evaluation by the product of the
+row norms. The fixed total auxiliary radius
+then gives the exponential bound of radius §1.
+This uses no contractivity assertion for a map
+duplicating all coordinates.
 Both ends of each pair are substituted.
 The prescription includes joint raw products
 with these marks and the two-label and scalar

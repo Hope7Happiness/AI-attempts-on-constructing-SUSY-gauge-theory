@@ -37,7 +37,12 @@ on the sites with the spin and color metrics.
 Use also [profiles (2)](overlap_division_profiles_dec24.md),
 blob **4944a3e51a6941f607060b420a0d189d982d270e**,
 with the square sum on the within-cell suprema
-and no noise, the four-run and six-run prescriptions
+and no noise on the original descending digit
+paths. For the graph and $\widehat M$ estimates
+use only these nested paths in this class.
+The larger monotone path class of profiles §1
+is not assigned a connector in that table.
+Include the four-run and six-run prescriptions
 of [graphs §1](overlap_division_graphs_dec25.md),
 blob **aa92b448538733531227348424686c86db543746**,
 and the fixed rays and sixteen local columns of
