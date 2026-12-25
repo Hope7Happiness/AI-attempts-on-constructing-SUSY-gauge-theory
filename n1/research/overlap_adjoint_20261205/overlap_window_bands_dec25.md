@@ -159,6 +159,26 @@ limiting error by variation convergence of
 (4). The same argument in $L^1$ works for
 saturated scalar coefficients by domination
 by the corresponding full measures.
+To extend the boxes beyond the countable
+basis use translation invariance of the two
+spatial marginals of the unrestricted positive
+measure in the left side of (3) after gauge
+expectation. Indeed for fixed $w$ a microscopic
+translation conjugates the kernel by the signed
+translation, and the spin signs drop out of
+the norm. Integrating the unobserved auxiliary
+laws costs one. Either marginal is therefore
+uniform site probability times a bounded total
+mass. The unrestricted saturated measures
+weighted by $r^2$ obey the same assertion by
+endpoint (1). Approximate each box by rational
+boxes within boundary strips of arbitrarily
+small limiting volume, preserving half the
+separation. The marginal bounds control the
+squared vector errors and the saturated scalar
+errors there, also after bounded multipliers
+by their supremum costs. This uses no translation
+invariance at fixed observed history.
 There is no claim of variation convergence
 of every **filtered** coefficient here.
 These are limits against every fixed bounded
