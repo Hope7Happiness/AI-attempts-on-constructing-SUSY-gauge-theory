@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
-Input main **d7cf3240**. Use
+Input main **48585338**. Use
 [the short-distance note](overlap_short_distance_dec25.md),
 blob **463a68af6279ba3a9ce21c4dad70351d9c658c8c**,
 [the step note](overlap_composite_step_dec25.md),
@@ -107,34 +107,62 @@ $$
 in the normalization of Lemma 1 of the short-distance note. We use its scale polynomials $p_q$,
 its norms, and the test norm (5) of the step note with $\rho_s$ for $s<q$.
 
-**One array.** Let $A_s^o(x)[g]$ be the evaluated array of the two labels
-$J(\partial f_x),O(v;\chi_xg)$ at the root $o$ of level $s$, and for $s\le q$
+**One array.** Let $A_s^o(x)[g]$ be the array of the two labels $J(\partial f_x),O(v;\chi_xg)$ at
+the root $o$ of level $s$. Here $f_x$, $\chi_x$ and the vectors are fixed, and $g$ is a
+**variable**. So an entry is a linear functional of one profile $g$. For $s\le q$ put
 $$
                           K_s^o[g]=\sum_{x\in a_q\mathbb Z^4}A_s^o(x)[g] . \tag{7}
 $$
 This is an array with **one** label and one profile $g$. It is covariant under translations by
 $a_s\mathbb Z^4$, because $a_q\mathbb Z^4\supset a_s\mathbb Z^4$. An entry reads $g$ on the
-descendants of its support only. It obeys
+descendants of its support only.
+
+**Its norm.** The cost of an entry is the supremum over all $g$ of norm at most one at its level,
+taken inside the sum over entries, as in §5 of the step note. The same rule holds for scalars. For
+$s\le q$ the norm of $g$ is (5) there, with $\rho_s=L^{-\nu s}$. For $s\ge q$ it is the same
+expression with $\rho'_s=b_qa_qL^{-\nu(s-q)}$, as in the proof of Lemma 1 (a) of the
+short-distance note. It is written $\|g\|'_s$. We use four facts.
+
+* *Above $q$.* Since $\rho'_s\le b_qa_q$, one has $\|\chi_xg\|'_s\le Cb_q^5\|g\|'_s$, and
+  $\partial_\mu f_x$ has norm at most $Ca_q^{-1}b_q^5$. The arrays of $O(v;\chi_xg)$ are the
+  columns evaluated at $\chi_xg$. So Lemma 1 (a) there holds with the supremum over $g$ inside. In
+  (b) the profile $\chi_xg$ is supported in $\operatorname{supp}\chi_x$ for every $g$, so the
+  lower bound on the cover does not depend on $g$.
+* *One step.* The numbers $\rho_s$ and $\rho'_s$ increase when $s$ decreases. So a function of
+  norm one at the output level has at most norm one at the input level. In a product of arrays
+  only the factor that contains the second label depends on $g$. Hence the bounds of connected
+  (2)–(3) hold with the supremum over $g$ inside, by Lemma 3 (a) of the step note.
+* *At $q$.* Here $\rho'_q/\rho_q=a_0b_qL^{-q/10}\le1$ for $q\ge q_1$, where $q_1$ depends on the
+  packets only. So $\|g\|'_q\le\|g\|_q$, and the cost at level $q$ for the norm with $\rho_q$ is
+  at most the cost for the norm with $\rho'_q$.
+* *Below $q$.* The functions $f_x$ and $\chi_x$ are now part of the array and are not tested
+  again. Only the absolute bounds of a step are used in Lemma 1 (c) there, and $g$ is tested with
+  $\rho_s$. One has $a_q\le a_s\le b_sa_s\le C\rho_s$ by tests (1).
+
+In this norm
 $$
         K_s=T_sK_{s+1}+B_s,\qquad |K_q|\le p_qP_q,\qquad |B_s|\le p_qP_q\,L^{-\frac95(q-s)}\quad(s<q). \tag{8}
 $$
 Here $T_s$ includes the sum over children. The bound on $K_q$ is Lemma 1 (b) of the short-distance
-note. The number of $x$ with a nonzero entry at a root is at most $p_q(1+n)^4$ on a support of
-cover $n$. The forcing $B_s$ is the sum over $x$ of the connected products of the array of
-$J(\partial f_x)$ with that of $O(v;\chi_xg)$. By Lemma 1 (c) there each has the decay
-$L^{-29(q-s)/10}$, and the number of $x$ is at most $CL^{4(q-s)}p_q(1+n)^4$. Since $g$ is smooth,
-$\|g\|_s\le C$ in all these norms.
+note and the third fact. The number of $x$ with a nonzero entry at a root is at most $p_q(1+n)^4$
+on a support of cover $n$. The forcing $B_s$ is the sum over $x$ of the connected products of the
+array of $J(\partial f_x)$ with that of $O(v;\chi_xg)$. By Lemma 1 (c) there **each** of the two
+arrays supplies its own factor $L^{-29(q-s)/10}$ in the total norm. The number of $x$ is at most
+$CL^{4(q-s)}p_q(1+n)^4$, and $2\cdot\frac{29}{10}-4=\frac95$.
 
 **Readings.** If $w=3$ the array (7) is odd, and $\mathcal P=P_{7/2}(1)$,
 $\mathcal D_s=D^{(7/2)}_s$. If $w=\frac72$ it is even, and $\mathcal P,\mathcal D_s$ are those of
-(10) of the step note for one label, on the space (1). By covariance the readings do not depend on
-the root. Let $Q_q=K_q-\mathcal D_q[c_q]$ with $\mathcal PQ_q=0$, and for $s<q$
+(10) of the step note for one label, on the space (1). They are the values at $g=1$ and, in the
+even case, at $g=\ell_\mu$, with $\ell_\mu(y)=(y-z)_\mu/\rho_s$ for the root at $z$. By covariance
+they do not depend on the root. Let $Q_q=K_q-\mathcal D_q[c_q]$ with $\mathcal PQ_q=0$, and for
+$s<q$
 $$
    z_s=(\mathcal P\mathcal D_s)^{-1}\mathcal P(T_sQ_{s+1}+B_s),\quad
    Q_s=T_sQ_{s+1}+B_s-\mathcal D_s[z_s],\quad c_s=L^4\mathcal M_sc_{s+1}+z_s . \tag{9}
 $$
-Then $K_s=\mathcal D_s[c_s]+Q_s$. By Lemma 4 of the step note $T_s$ costs at most $CL^{-2/5}$ on
-arrays with $\mathcal P=0$, after the sum over $L^4$ children. So
+Then $K_s=\mathcal D_s[c_s]+Q_s$. Lemma 4 of the step note is a statement on linear functionals of
+a variable profile, with the supremum inside. So it applies to $Q_{s+1}$, and $T_s$ costs at most
+$CL^{-2/5}$ on arrays with $\mathcal P=0$, after the sum over $L^4$ children. So
 $$
             |Q_s|+|z_s|\le p_qP_q\,L^{-\frac38(q-s)}\qquad(s<q) . \tag{10}
 $$
@@ -154,13 +182,22 @@ $$
 So below the scale $q$ the pair differs from one renormalized field by an array that is small at
 level zero. The field has the profile $g$ itself, and nothing has to be moved to a point.
 
+**One vector for all $g$ and $W$.** The numbers $c_q$ and $z_s$ are readings of the functional (7)
+and of $T_sQ_{s+1}+B_s$. No particular $g$ enters, and no label of a word $W$ has been used. So
+$v_q$ depends on $q,v,\alpha$, the functions $\phi,\chi$, the cutoff and the period only, and it
+is linear in $v$. The estimates (8), (10) and (12) are uniform on $\|g\|_s\le1$ inside the
+entries. From here on $g\in C_c^\infty$ and $W$ are fixed. By Lemma 3 (c) of the step note
+$\|g\|_s\le C_g$ for all $s\ge0$, and $\|g\|'_s\le C_g$ for $s\ge q$. So the evaluated arrays obey
+the same bounds with a factor $C_g$.
+
 **Lemma 1.** *For $q\ge q_0$ and all selected periods $d$ with $d\ge d_0(g,W)$*
 $$
   \Big|\sum_x\omega_d^{\rm c}\big([J_\mu(\partial_\mu f_x)O(v;\chi_xg)]W\big)-\omega_d^{\rm c}\big(O(v_q;g)W\big)\Big|
          \le C_{g,W}\,L^{-\frac15q} \tag{13}
 $$
-*with $C_{g,W}$ independent of $q$ and $d$. The same holds for $\omega_\infty$ with a limit of
-$v_q$ at fixed $q$.*
+*with $C_{g,W}$ independent of $q$ and $d$. The vector $v_q$ does not depend on $g$ or $W$. The
+same holds for $\omega_\infty$ with a limit of $v_q$ at fixed $q$, on one subsequence for all
+$q,g,W$.*
 
 *Proof.* This is the proof of Theorem 2 of the short-distance note with a new weight. Let $S_q$ be
 the sum over $x$ and over all steps of the scalars of the pair, a number that is linear in $g$,
@@ -225,9 +262,13 @@ $C_{g,W}\Lambda_0^{-1}\le C_{g,W}p_qP_qL^{-q/4}$. The powers of $1/r$ are in $p_
 $w=\frac72$ (6) gives $P_q\le L^{q/50}$. So the value of the filled torus is at most
 $(C_{g,W}L^{-9q/40})^{\#\text{cells}}$.
 
-*The cutoff limit.* For fixed $q$ the numbers $S_q$ and the vectors $v_q$ are bounded uniformly in
-$N,d$. So they converge on a subsequence of cutoffs, and then of periods. The chessboard estimate
-(6) of volume holds for the cutoff limit, and applies to the limit of $\mathcal Y$. It gives
+*The cutoff limit.* For fixed $q$ the vectors $v_q$ are bounded uniformly in $N,d$. Take them for
+a basis of the spaces $V_w$, all $\alpha$ and both chiralities. These are finitely many vectors
+for each integer $q$. By a diagonal choice one subsequence of cutoffs serves all $q$ and all
+selected periods, and then one subsequence of periods serves all $q$. We pass to it once. For
+given $g$ the numbers $S_q$ are bounded too and converge on a further subsequence. This choice has
+no effect, since $S_q$ cancels below. The chessboard estimate (6) of volume holds for the cutoff
+limit, and applies to the limit of $\mathcal Y$. It gives
 $|\omega_d(\mathcal Y)|\le C_{g,W}L^{-9q/40}$. The same bound with $W=1$, multiplied by
 $\omega_d(W)$, is subtracted, and $S_q$ cancels. This is (13). $\square$
 
@@ -253,9 +294,10 @@ many of them form a basis of its dual. By (5) and Lemma 1 for $\omega_\infty$
 $$
                 X(v,g;W)=\ell_{g,W}(v_q)+O_{g,W}(L^{-q/5})\qquad\text{for all }q\ge q_0(g,W),
 $$
-and the left side does not depend on $q$. So $v_q$ converges in $V/\mathcal N$. Let $\mathsf Qv$
-be the limit. The equation holds in the limit for **every** pair $(g,W)$. This is (16). It
-determines $\mathsf Qv$, so $\mathsf Qv$ is linear in $v$. Let $v\in\mathcal N$. The words
+and the left side does not depend on $q$. The vectors $v_q$ are the same for all pairs $(g,W)$. So
+finitely many pairs show that $v_q$ converges in $V/\mathcal N$. Let $\mathsf Qv$ be the limit.
+The equation holds in the limit for **every** pair $(g,W)$. This is (16). It determines
+$\mathsf Qv$, so $\mathsf Qv$ is linear in $v$. Let $v\in\mathcal N$. The words
 $J_\mu(\partial_\mu f)W$ and $J_\mu(\partial_\mu f)$ are separated from $\operatorname{supp}g$. So
 in the left side of (16) one may replace $O(v;g)$ by the number $\omega_\infty(O(v;g))$, and the
 rest is zero by (3). $\square$
@@ -435,13 +477,19 @@ $\langle B_1B_1\rangle_0=\langle B_2B_2\rangle_0=0$. So $k_*=0$, a contradiction
 **Lemma 4.** *The conserved current is unique up to a factor: for each chirality the space of
 $u\in\mathbb C^2$ such that $J^u$ satisfies (3) for all $f,W$ has dimension one.*
 
-*Proof.* It contains $u_\infty$. If it were $\mathbb C^2$, then for each $q$ (3) would hold for
-the current $T_\mu=\sum_\nu F_{\mu\nu}\cdot\gamma_\nu X$ normalized at level $q$. In the proof of
+*Proof.* Here $u$ labels the combinations of the two currents $S,T$ of dimension $\frac72$ only.
+The space contains $u_\infty$. If it were $\mathbb C^2$, then for each $q$ (3) would hold for the
+current $T_\mu=\sum_\nu F_{\mu\nu}\cdot\gamma_\nu X$ normalized at level $q$. In the proof of
 Theorem 4 of the short-distance note this is the case $\sigma_q=0$, $\tau_q=1$. For large $q$ it
 contradicts $\langle T_\mu(\partial_\mu f)W\rangle_0\ne0$. $\square$
 
-There is also no freedom of improvement. A term $\partial_\nu\Sigma_{[\mu\nu]}$ needs a
-gauge-invariant field of dimension $\frac52$, and there is none.
+The same line is found in §4 of [the note on the phase](overlap_current_phase_dec25.md), blob
+**74ff4c73469dbef9ecc1b11e5e54a8da1c763000**. By its §5 the vector $u_\infty$ is real up to a
+phase.
+
+There is also no freedom of improvement by a polynomial field. A term
+$\partial_\nu\Sigma_{[\mu\nu]}$ needs a gauge-invariant field of dimension $\frac52$, and there is
+none.
 
 **The matrix.** Put $t^\nu_{\alpha\dot\alpha}=(\gamma_\nu C^{-1})_{\alpha\dot\alpha}$. The
 matrices $\gamma_\nu C^{-1}$ are symmetric, and $t^1,\dots,t^4$ is a basis of the $2\times2$
@@ -610,7 +658,8 @@ by $|\lambda|^2$. Use Lemma 4. $\square$
 ## 7. What this gives and what it does not
 
 * **E09.** The conserved combination of the two currents $S,T$ is a prescription for the mixing,
-  and it is unique up to a factor. There is no improvement term for the current. The modulus of
+  and it is unique up to a factor in this space of two polynomial fields. There is no polynomial
+  improvement term of the same dimension. Nothing is said on other local fields. The modulus of
   the factor is fixed by (24). This is a transformation identity, and not a subtraction of a
   vacuum energy. It does not depend on the spectator $W$. The normalized current converges with
   all words of the products note and the joint list, on the subsequence chosen. The phase is a
@@ -696,9 +745,18 @@ the independence of $L$ of the constants $K,\kappa$ for (22), which is taken fro
 note.
 
 The author's own run of 28 deliberate changes of the final checker leaves one that is not caught.
-It is an equivalent change of a random sign. The short-distance note was changed after this review, in its Lemma 3 and in the phase of its
-Theorem 5. The statements used here are its Lemma 1 and Theorems 1, 2 and 4, and they are unchanged up
-to that phase. A reading by another model family is welcome, first of Lemma 1 and of Step 3 of
-Theorem 4.
+It is an equivalent change of a random sign.
+
+The short-distance note was changed after this review, in its Lemma 3 and in the phase of its
+Theorem 5. The statements used here are its Lemma 1 and Theorems 1, 2 and 4, and they are
+unchanged up to that phase.
+
+**A reading by another model family.** OpenAI Dot read the commit **b5de75a8**. That is also an AI
+review. It confirmed the pins, ran the checker and recomputed the exponents of §2. It found the
+arguments of Step 3 of Theorem 4 consistent. It asked for one repair before integration. The
+estimates (7)–(12) were written for evaluated arrays at a fixed $g$, and this does not give one
+vector $v_q$ for all $g$ and $W$. The paragraphs on the norm and on the one vector, the remark
+that each array supplies its own decay, the choice of the subsequence and the limits on uniqueness
+follow its request. It has not yet read the new text.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

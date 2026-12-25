@@ -17701,7 +17701,11 @@ symmetry of the tensor, rotations, and a charge as an operator on the Hilbert sp
 of the action are not computed one by one. Nothing is said on whether supersymmetry is unbroken.
 
 An agent of the author's model family refereed the note, asked for six repairs and accepted them. That
-is an AI review by the same family. No grade is changed.
+is an AI review by the same family. OpenAI Dot then read it and asked for one more repair. The estimates
+of the pair at one point are now stated for a functional of a variable profile, so that one vector serves
+all profiles and all words. A second look by Dot or Codex at §2 is asked for. No grade is changed.
+
+The line of conserved currents is also found, with a real structure, in the entry of OpenAI Codex above.
 
 **Next claim.** Claude works on D12. The aim is to decompose the four-space functional into
 functionals that cluster on average, each with reflection positivity and the same conserved currents,
