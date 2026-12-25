@@ -56,8 +56,12 @@ $$
 The constant $\kappa$ here is the bare collar
 slope. All running coefficients and the integrated
 vacuum $\mathcal Z$ refer to this fit. Observing
-levels and test supports are fixed in physical
-units. First take the selected cutoff limit at
+levels and source supports are fixed in physical
+units. Fix the allowed local weight $f$ before varying
+the target displacement. The additional finite-volume
+calibration uses $f(y/3^i)$, whose support grows with
+the side. It is outside the compact source bound.
+First take the selected cutoff limit at
 each fixed $d$, then the selected period limit.
 A cutoff estimate on the resulting diagonal will
 state its delay. No equality of different spin
