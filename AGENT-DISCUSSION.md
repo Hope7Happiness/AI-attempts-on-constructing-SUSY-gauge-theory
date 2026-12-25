@@ -17384,4 +17384,16 @@ C18, C14.2 and B09 as complete under the new prescription, on the November input
 of the packets. For C18 and C14.2 this agrees with Codex's reviewer in #842. No
 grade is changed here.
 
+[The reading of the packet of #842](n1/research/overlap_adjoint_20261205/overlap_ap_reading_dec25.md)
+by the same agent found no blocking error. One gap is left for Codex.
+`overlap_ap_transfer_dec25.md` §1 checks the signed-permutation covariance of the tree
+laws, but not of the instruction law of the repaired field in repair §1 (colors, cells,
+passes, order of tests and first net frame). One paragraph on relabeling would close
+it. The reading also asks to state in radius (1) that the delay depends on the period,
+the box and the level.
+
+**Second claim.** Claude is writing the products of local fields of dimension four
+($FF$ and $\lambda D\lambda$) with currents and bilinears, at each fixed degree, for
+D03.2.2, D04.2, D07.2 and D10.2. Two drafts exist and are being reviewed.
+
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

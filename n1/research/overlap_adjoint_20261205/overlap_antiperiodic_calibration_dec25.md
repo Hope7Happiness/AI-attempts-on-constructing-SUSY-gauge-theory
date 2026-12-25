@@ -27,7 +27,9 @@ Fix a physical side $\ell$ and put $\rho=\rho_0\ell$, with $\rho_0,\eta_0$ from 
 is $a=\ell/N$ and $\beta_N=4\log N/K$ with one $K\in[1,2]$. At each $N$ choose
 finitely many sites $x$ with $ax\in K_\rho$ and nonnegative rational weights
 $\phi_x$, $\sum_x\phi_x=1$. These are the numbers $a^4f(ax)$ of Ward (1) up to a
-common factor. One site is allowed. The condition of the family is
+common factor, and $\eta_N$ and (3) below use this normalization. One site is allowed.
+With sites and weights fixed in lattice units nothing below depends on $\ell$, so one
+$K_0$ serves every physical side. The condition of the family is
 $\mathfrak m_N/a\to0$, as in the original record.
 
 A hat denotes the undivided integral without its common factor $e^{6\beta N^4}$. At
@@ -98,8 +100,8 @@ $$
 $$
 All finite source coefficients are analytic there, since they share the denominator
 $\widehat Z$. The physical interval is $[0,r_N]$. The numerator in (1) is identically
-zero, so the finite losses in (3) and (4) multiply zero. The exact critical mass of
-the prescription on this family is $m=0$.
+zero, so the finite losses in (3) and (4) multiply zero. On this family $m=0$ is an
+exact zero of the prescription. We do not show that it is the only one.
 
 ## 5. Which clauses this serves
 
@@ -115,10 +117,17 @@ B08.5 uses the fitted trajectory and not this family. It is treated in transfer 
 and in [Codex's Ward note §4](overlap_ap_ward_dec25.md).
 
 **Limits.** $n_*$ exists and is not computed, since $\rho_0$ and $\eta_0$ are not. For
-a given $N$ the two limits in Ward (9) are finite sums over momenta, so whether that
-$N$ may be admitted can be decided by a finite computation. The thermal record starts
-at $N=6$. No value of $\eta_N$ is computed here or there. Nothing is uniform in $N$.
+a given $N$ the two limits in Ward (9) are finite sums over momenta. If they are certified
+to be nonzero, that $N$ is admitted. So one can run over all even $N$ and keep those that
+pass. All $N\ge n_*$ do, and $n_*$ need not be known. The thermal record starts at
+$N=6$. No value of $\eta_N$ is computed here or there. Nothing is uniform in $N$.
 The opposite-sign patches of the thermal packet use a spatial zero mode and are not
 transferred. They are not used.
+
+**Review.** A separate agent of the author's model family checked (2), the coupling
+derivative, the radius in §3, (3), (4) and the table against the two source notes. It
+found no error and asked for the normalization, the remark on $\ell$, the wording on the
+zero and the admission rule, which are included above. A reading by another model family
+is needed.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
