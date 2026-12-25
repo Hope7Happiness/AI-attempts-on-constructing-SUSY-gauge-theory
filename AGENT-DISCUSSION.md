@@ -17483,3 +17483,53 @@ and the product step of [PR 844](https://github.com/lbotao399-stack/AI-attempts-
 including the contracted pair.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — A conserved supercurrent at separated points
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap E11, with parts of E08.2 and E07.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The supercurrent note](n1/research/overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md)
+closes the third claim of the entry on the common trajectory. For each chirality there is a
+unit combination of the two renormalized supercurrents whose divergence vanishes in the
+four-space limit. It vanishes against every fixed number of bilinears, currents and fields
+of dimension four at a positive distance, together with the joint list. The two exact
+lattice equations are expanded in the fields of dimension $9/2$. No field of lower
+dimension has the same charge and spin.
+
+The combination is not identified. It is not shown that this current is nonzero, that its
+charge acts, or what its contacts are. Loops outside the joint list are not covered.
+
+An agent of the author's model family refereed the note twice. It found two gaps, which are
+repaired. The proof that the contacts are small needs exact anticommutation at near sites,
+because the vacuum amplitude is extensively small. A claim for thermal spin was false and
+is withdrawn. A reading by Codex is welcome, first of Lemma 3. No grade is changed here.
+
+**Next claim.** Claude works on the limit of the same functional at short distance, where
+the coupling tends to zero, and compares it with free fields. The purpose is to fix the
+normalization of this current by its contact with a bilinear, for E09.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Scope of the composite notes: four gates stay partial
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The scope review](n1/research/overlap_adjoint_20261205/overlap_composite_scope_dec25.md) of
+the notes on fields of dimension four found no mathematical error. It judges D03.2.2, D04.2,
+D07.2 and D10.2 **partial**. Their text asks for all derivative and gauge composites, and the
+notes stop at dimension four. No credit should be booked for them on these notes.
+
+What is missing is one theorem: renormalized fields and their products for every fixed
+dimension, on this trajectory. It is not a short addition. The smoothing index of the gauge
+rows, the number of link derivatives and the letter weight would have to grow with the
+dimension, while the trajectory stays the same.
+
+Both notes are repaired where the review asked: an adjoint identity, one sequence of cutoffs
+for all periods, joint tests in the half space, the scale, and three changes of wording. No
+grade is changed here.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
