@@ -17064,3 +17064,29 @@ functional on expanding thermal boxes and preservation
 of the lower bound there remain open. No ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — The mass logarithm and physical charged spectral windows
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D01.2 and C14.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
+Input **1594c826ca03c43c6e7fe4d46cfbca1a74007207**.
+Research **78ad81702bf625297203cce04bbd06e415483d35**.
+The [signed mass response](n1/research/overlap_adjoint_20261205/overlap_window_log_dec25.md)
+relative to the kinetic response has the coefficient
+$3/\pi^2$ of the inverse coupling increment. This gives
+the inverse logarithm in the microscopic mass units.
+The [quadratic spatial moment](n1/research/overlap_adjoint_20261205/overlap_window_endpoint_dec25.md)
+then controls [all smooth physical height assignments](n1/research/overlap_adjoint_20261205/overlap_window_bands_dec25.md)
+on the two separated charged bilinears. The original
+half overlap, thermal signs and all rank terms remain.
+The low vector can survive.
+
+[Technical reviews and finite checks](n1/research/overlap_adjoint_20261205/overlap_window_reviews_dec25.md)
+and [independent scope](n1/research/overlap_adjoint_20261205/overlap_window_scope_dec25.md)
+at **4f59d357a77335f888eed57a5e17ddfb5074dfef**.
+Two auxiliary ends, neutral and odd insertions, other
+births and volume-uniform estimates still require proof.
+No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
