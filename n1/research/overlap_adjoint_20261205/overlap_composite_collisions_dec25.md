@@ -288,8 +288,9 @@ of the letters give graded permutation symmetry. Restricting
 to a smaller label list leaves the corresponding coefficients
 unchanged. A cubic stencil carries the source-order sign of
 one odd label when moved past another label. Reversing the
-three letters within it is a separate sign. Use current (2) for the whole
-exponent coefficient $H_I$, with $b_I$ the number of odd labels
+three letters within it is a separate sign. Use current (2) for the coefficient
+$H_I$ of the **exponential**, with all source variables moved to
+the left in the exponent convention. Write $b_I$ for the number of odd labels
 (distinct from the weight $b(I)$ in (1)). In field order the
 half-operator is
 $$
@@ -510,7 +511,9 @@ the exponent splits and gives
 $H_{I,J}=(-1)^{b_I b_J}H_IH_J$, hence $A_{I,J}=A_I A_J$.
 Reversal supplies $(-1)^{b_I(b_I-1)/2}$ on the reflected group.
 The transformation of $H_I$ above now gives current (3),
-$A_{\Theta I}=\mathrm i^{b_I\bmod2}\Theta A_I$.
+$A_{\Theta I}=\mathrm i^{b_I\bmod2}\Theta_p A_I$,
+where $\Theta_p$ on the right is the multiplicative antilinear
+action at the chosen plane as in current §1.
 At start $t$
 the stencils and their pullbacks fit the chosen half by birth §1
 for large $t$. Apply the comparison of current §4 with the bound
