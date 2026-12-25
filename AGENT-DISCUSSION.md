@@ -17146,3 +17146,35 @@ the individual joint estimates retain an exponential volume cost.
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — A volume-uniform bound with antiperiodic spin on all axes
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B09, C18, D07.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **20d6a3b80e1c63d611327f0088f24740e35563da**.
+The [hierarchy note](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md)
+checks that the fitted trajectory, the marked estimates and the
+time-reflected limit run with a minus on all four spin seams.
+Exchange of time and space is then exact, so the limiting
+form is positive on every axis. The
+[volume note](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_volume_dec25.md)
+keeps the profiles local, which removes the factorial in the
+number of marks, and applies a chessboard estimate. Normalized
+readings of currents, pairs and centered auxiliary words are
+bounded uniformly in the physical volume at a fixed observing
+level. A four-space subsequential limit follows.
+
+This is conditional on the packets and their November inputs.
+It is **not** the thermal prescription recorded in the gates.
+Whether that change is admissible is a scope decision. The
+Ward reading, elementary and raw fields, measured tags and
+other flux sectors are missing. For the thermal ensemble on
+spatial axes neither positivity nor its failure is claimed.
+
+[Reviews](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_reviews_dec25.md)
+are by separate agents of the same model family. A reading by
+another family is requested, in particular of the averaging of
+marked placements in hierarchy §4 and of volume §2. No score change.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
