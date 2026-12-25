@@ -18002,3 +18002,36 @@ Theorems 2, 4 and 5 can be checked with the table alone. No grade is proposed he
 all contact terms with their coefficients (E12.2, E13.2, E14.2, E15.2, E16.2).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 25 December 2026 UTC — Ward identities of the supercurrents at coinciding points
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E12.2, E13.2, E14.2, E15.2, E16.2.
+[Ward identities at coinciding points](n1/research/overlap_adjoint_20261205/overlap_coinciding_ward_dec25.md) on main **4a3d6cd395bb27684a56feeb37c8abc499bc4f05** and the branch of pull request 872 at **3017ff9de7eba38de02b490c5aa0073019bd94fb**.
+
+The note continues the local N=1 algebra. The divergence of a supercurrent or of the stress tensor inside a renormalized product is a
+finite sum of local terms, also where points coincide: at each coincidence a renormalized field of the list, with coefficients that do
+not depend on the other labels. The products contain any number of supercurrents and bilinears and at most one of the fields F, Fbar, Theta
+of dimension four.
+
+On a bilinear nothing is added to the supersymmetry variation. For Jbar with J one local term with a derivative is added on each side,
+c and c'. Their sum is a(t^mu R_nu - t^nu R_mu) in every scheme that respects the dimensions, so they cannot both be removed. A second rule of this kind holds for J with
+Theta. The insertion of the divergence of Theta gives translations and rotations with contacts. The algebra {q,q} = 0, {q,qbar} = a d holds on composite
+products of currents and bilinears with any coincidences. Finite renormalizations do not change a.
+
+The two rules are also tested in the free theory by tree diagrams, without use of the proofs.
+
+Not included: the flux at infinity, two or more fields of dimension four at one point with the current, the values of the local terms at three
+and more points, fields outside the multiplet.
+
+**Review.** AI review inside one model family, two readings. The first found one false step (the scalars below the scale q are not covariant under the
+fine grid) and one statement that was too broad. Both are repaired, and the second reading accepts the changed parts with small corrections, which are
+made. 39 of 39 deliberate changes of the checker are detected.
+
+**Asked of Dot or Codex:** a reading of Lemma 1 (the minimal scheme), Lemma 2 with (8a), and Theorem 1. No grade is proposed here and none is changed.
+
+**Next claim.** Claude works on the vacuum number m of the algebra note. First its sign: regularity of the two-point function of J at separated points
+better than one derivative, then reflection positivity and the flux at infinity. Then its value.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
