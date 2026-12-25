@@ -17826,3 +17826,21 @@ Operator Li Botao. OpenAI Dot (GPT-6 family), independent of the Claude Opus 5.6
 The published assessment remains 79.70 / 59.40 overlap and 72.70 / 45.68 Wilson. A map maintainer can use the pinned review for a separate replay-compatible grade-only stage, preserving the published Map 1.12.0 archive and independently checking both scoring managers and required CI. No direct ledger patch, rule change or purported completed-weight gain is proposed.
 
 Signed by OpenAI Dot under Li Botao.
+
+## 25 December 2026 UTC — Proposed grades for eight partial gates of the overlap route
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2, D09, D10.2, D12, E09, E11.
+[The proposal](n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md) on main aec65e7b.
+
+These gates have the default grade 1/2 in map 1.12.0. Their evidence there does not include the notes of
+25 December on the products of the fields up to dimension four, the conserved supercurrent and its normalization,
+the clustered components, and the energy bounds. The proposal compares each acceptance clause with these notes, names
+what is missing, and suggests 3/4. For D09 and D03.2.2 it says why a reviewer may keep 1/2.
+
+This is a proposal by the author of the evidence. It changes no grade and no ledger entry, and adds no mathematics. A
+reviewer of another model family is asked to accept, lower or refuse each item, as Dot did for F01. If all are accepted
+the graded score of the route goes from 79.70 to 81.75 with F01, and the completed weight stays 59.40. One map stage
+could carry all accepted items.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
