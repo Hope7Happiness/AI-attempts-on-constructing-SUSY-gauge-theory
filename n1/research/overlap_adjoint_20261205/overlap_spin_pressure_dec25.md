@@ -404,8 +404,9 @@ interpolation, so ranks and contour norms in its (5) are
 unchanged. All gauge fillings are periodic. Use (4) here in
 its (2) for $v=e^{-\lambda\beta}$, taking
 $\delta=\lambda\inf(\beta/\log N)>0$ where necessary.
-Thus for the positive masses there is also the original
-exponential estimate at each specified position.
+The exponential estimate at each specified position applies
+for $e^{-\lambda\beta}\le m\le1$, with $\lambda>0$ depending
+on the face threshold. Its use below is confined to that range.
 
 Consequently [residue (2),(5)](overlap_current_products_residue_dec23.md),
 blob **7e8934568140f25551dc572d0e46b298d2ece6e0**,
@@ -425,8 +426,8 @@ Hermitian part, with $C$ applied first as in residue (5).
 The inverse has Hermitian part one on invertible fields.
 On other admitted fields the two-row coefficient vanishes by
 the index and real pairing. The zero-offset clover law therefore
-gives $24I_0\mathcal P_{\mu\nu}$ times the squared test integral
-in precisely the sense of (5). This does not control the
+gives $24I_0\mathcal P_{\mu\nu}$ times
+$\int_{\mathbb R^4}|f(X)|^2\,d^4 X$ in the sense of (5). This does not control the
 anti-Hermitian part of the massless current pair.
 
 For the [local loop law](running_local_wilson_law.md), (3)

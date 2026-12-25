@@ -26,6 +26,8 @@ $$
 The support condition $\rho\le\ell/4$ of that proof was sufficient
 for a whole ball of weights. For the present singleton one needs
 only disjointness of the changing variables and the probe.
+The nonvanishing theorem below covers $3\le t<N/2$,
+with a separate $t=2$ calculation only for $N=6$.
 The probe clover uses links with both endpoints at times
 $-1,0,1$. The link change is zero unless one endpoint is at
 $t$. The gluino shift at the probe is zero. The shifted gluinos
@@ -43,8 +45,12 @@ Every spatial difference of both currents is present. At zero
 bare mass the separated contact and the quaternionic kernel
 argument of [the independent reading §1](overlap_ap_ward_dec25.md),
 blob **5545602909174af6e775806f92bcb4189b855a31**,
-give $c_1=s_2=\tau_2=P=0$. The physical mass is
-$\mathfrak m/a$. We will use $t=N/3$ and, in the expanding
+give $c_1=s_2=\tau_2=P=0$. The physical domain is $\beta>0$, $0\le m\le1$.
+Use $Z\ne0$ for normalized readings and also $\delta\ne0$
+for the two fitted coefficients. The physical mass is
+$\mathfrak m/a$. Require $N\mathfrak m_N\to0$ at fixed
+side and $\mathfrak m/a\to0$ on the expanding families.
+Both quantities below vanish identically at the selected root. We will use $t=N/3$ and, in the expanding
 families, $t=(3a)^{-1}$, both integers on the specified grids.
 
 ## 2. Signs for $3\le t<N/2$
@@ -415,6 +421,23 @@ $$
 $$
 This is the local conversion of [calibration (3)–(5)](overlap_charged_calibration_dec25.md)
 at both original distances, with the **local** weight.
+For an absolute scale on the fitted sequence itself, enumerate
+the pairs of regulator and distance by $r\ge1$. Use the same
+shifted, per-site, undivided readings as for the cubature.
+For every integer $h\ge1$ choose for each $r$ the first
+$q\ge2$ for which the set where
+$\min(\widehat Z,|\widehat c_2|,|\widehat\tau_1|)\le2^{-q}$
+has measure at most $2^{-r-h}$ times the length of the fixed
+target interval. Such $q$ exists by nonidentity and continuity
+of measure from above. Outside the union over $r$ at this
+$h$, use $\eta=2^{-q}$ in the per-regulator determinant
+and fixed-coupling disk bounds above. For the fixed AP target
+interval the excluded fraction is at most $2^{-h}$. Taking
+the union of the good sets over $h$ gives full measure.
+Thus almost every selected target admits one such $h$ for
+the whole family with scales specified in advance for that
+$h$. This argument, suggested by /root/folded_review, uses
+no effective estimate on the size of an analytic sublevel set.
 The full-measure selection does not assert computability of
 the target. No cutoff-uniform interacting slope or analytic
 radius follows. Neither the bare $K_0$ nor the displaced
