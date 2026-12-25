@@ -254,7 +254,7 @@ with complex coupling, larger incoming arrays and exterior-algebra-valued
 exceptional terms. They list the changed steps without a full statement of
 the modified lemmas. Second, that manuscript was not available to this
 reading. The present note repairs neither. See also
-[the separate reading](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/836).
+[the separate reading](overlap_separate_reading_dec25.md).
 
 ## 6. Finite check
 
