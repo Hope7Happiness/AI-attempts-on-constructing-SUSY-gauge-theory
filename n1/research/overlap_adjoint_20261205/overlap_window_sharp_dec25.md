@@ -129,12 +129,16 @@ $$
                          C_{s,d,\epsilon}a^{\epsilon/2}.           \tag{5}
 $$
 Use $\eta=\epsilon/2$ in the two outside estimates.
-The **sum** on the interior has the very same
-limit on fixed output histories as the full
+For the **unweighted** interior sum of $A_c$ or
+$A_c+G_c$, keeping $A_c$ at every interior height,
+the limit on fixed output histories equals the full
 coefficient in [family §2](overlap_mixed_family_dec25.md).
-This convergence is in variation on the observed
-gauge variables. The error on each outside part
-is in the stronger order of (3).
+Indeed (5) removes the two tails and the second
+estimate of (4) removes even an arbitrary subset
+of contacts. This convergence is in variation
+on the observed gauge variables. Only the bounds
+(3)–(5) are asserted for arbitrary phases or
+selections dropping some $A_c$.
 
 In the fitted charged units the first line of
 (3) gives $C_{s,d}\delta$ at $u=q_N\delta$.
