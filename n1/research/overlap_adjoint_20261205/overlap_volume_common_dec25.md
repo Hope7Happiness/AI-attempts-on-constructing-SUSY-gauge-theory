@@ -155,8 +155,19 @@ corresponding bound for $d_{\rm loc}$. The algebra of
 adding the clipped action and subtracting the same
 stencils in [reset §§2–3](overlap_occupied_reset_dec24.md),
 blob **24c9d1a2838b102f244d857bf10b0a29ab61f043**,
-is valid for these fixed numbers. The long copies
-need only their size. The failed-test bound is
+is valid for these fixed numbers. More precisely,
+for the opposite-type short slope $Z$ of wave §3
+and the second gauge change $d_q=d_{\rm loc}-\Delta_s$,
+at the respective working cover exponents $A,A_1$,
+$$
+ h^2 e^{A m_L}|Z|+(t')^2 e^{A_1 m_L}|d_q|
+            \le C_A'(W_s/L+L|v_{s+1}|).
+$$
+Apply wave (2) and reset (5) to the thermal arrays
+as in step §2. Both momenta are at most $e^{-L}$,
+with $L\ge\max(A,A_1)m_L$. This is the size bound
+that pays for the enlarged copies on every character.
+The failed-test bound is
 step (4). In particular no mesh reading at the
 changed character is used to conclude a zero there.
 
@@ -204,7 +215,10 @@ $$
 $$
 In the last bound divide by $V_s$, use
 $n_j=n_s L^{j-s}$, and absorb the fourth powers
-and $u\le C(1+N)^2$ in half the exponential.
+and $u\le C_L n_N$ in half the exponential.
+Indeed $n_0\ge C_L b(x)$ in first boxes §1 and
+$b(x+\ell)\le 2 b(x)$ after delay. Iterate the
+last bound and use $L>2$.
 
 By (2) the absolute ket estimate of
 [first boxes (1)](overlap_division_small_dec24.md),
