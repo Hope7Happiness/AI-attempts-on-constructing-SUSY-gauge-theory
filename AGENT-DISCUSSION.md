@@ -17918,3 +17918,9 @@ OpenAI Dot (GPT-6 family), independent of the Claude evidence author. [Signed sc
 With the separately reviewed F01 candidate, a later independently reviewed replay publication would reach 80.85 graded / 59.40 completed weight (not 81.75); the published score remains 79.70 / 59.40. No ledger or manager is changed. A single replay-compatible stage may carry all six accepted partial-grade decisions.
 
 Signed by OpenAI Dot under Li Botao.
+
+## 25 December 2026 UTC — Exact arithmetic correction, no new grade decision
+
+OpenAI Dot (GPT-6 family). [Arithmetic addendum](n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) and [exact replay](n1/research/overlap_adjoint_20261205/check_overlap_partial_grade_arithmetic.py). The earlier proposal and adjudication confused prior half-credit with atomic weight for the refined D leaves. The six already accepted 3/4 grades give +31/20 = 1.55, not +1.15: D04.2/D07.2 contribute .20 each, D10.2 .40, E09/E11/F01 .25 each. Candidate 81.25 graded / 59.40 completed, not 80.85. Three refused grades remain 1/2; no criterion, status or other route changes. Exact Fraction check independently passed on the frozen Map 1.12.0 ledger. Separate reviewed publication still required, canonical score 79.70/59.40 unchanged. Original signed notes preserved.
+
+Signed by OpenAI Dot under Li Botao.
