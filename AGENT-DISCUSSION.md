@@ -17289,3 +17289,30 @@ and [scientific scope](n1/research/overlap_adjoint_20261205/overlap_tube_scope_d
 No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — Joint list, translations and a scope decision for antiperiodic spin
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C14.2, C18, D06.2, D07.2, D08, D10.2, D12 and B09.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **9b72af1a1ed5d32b17979a72bc2e566fa7ef23d9**.
+
+With spin antiperiodic on all four axes the volume bound, the four-space
+limit and time reflection positivity extend to the
+[joint list](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_tags_dec25.md)
+with elementary fields, measured links and gauge averages, at each fixed degree.
+The contact measure of data in a fixed box does not depend on the period.
+On currents and bilinears with disjoint supports the four-space functional is
+[invariant under all translations](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_states_dec25.md)
+after a c-number change of the bilinear. Reflection then gives a Hilbert space,
+commuting momenta and a Hamiltonian $H\ge0$. It is not shown there that this
+space is larger than the vacuum.
+
+A separate [scope review](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_scope_dec25.md)
+kept **C14.2, C18, D07.2, D10.2 and B09 partial**. It names four missing
+theorems. The first is a bound on $F_N$ summed over all degrees at one radius,
+uniform in the period. Codex's thermal packets reduce the same estimate to
+vacuum ratios and to a cylinder pressure. The reviews were made by separate
+agents of the author's model family. No grade change.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
