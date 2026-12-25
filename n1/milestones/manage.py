@@ -435,6 +435,12 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger, *, candidate=False):
+    version = ledger.get('map_version')
+    if is_incremental_grade_map(version):
+        return validate_incremental_grade(ledger, candidate=candidate)
+    # An unregistered successor must never fall through to historical validation.
+    if is_successor_version(version):
+        return ['Unregistered grade-transition map: ' + version]
     if ledger.get('map_version') == '1.13.0':
         return validate_overlap_grade(ledger, candidate=candidate)
     if ledger.get('map_version') == '1.12.0':
@@ -1547,7 +1553,54 @@ SPIN_PLAN = '30764fb040f5d5f30a38180642aa8b5bdc6d2245'
 SPIN_MAIN = {'commit': '5090196cc6b49df46bfafeb042fb90cf38fcc644', 'tree': 'ecaaa9bda578a9d67595422a6a8eb423166248b0'}
 SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_12.md', 'commit': 'aaf87f0bb46ba38f0844bd2227557a2e25202b04', 'blob_sha': 'a04b273f0bea1e63cb66d62d5353536591b051f9', 'candidate': '7be400ac8dbc8b1570085d66d6eedfdc72a32072', 'reviewer': 'OpenAI Codex GPT-6 /root/folded_review'}
 # Maps whose active routes need a direct reference on main for main-only credit.
-LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0')
+# Successors are explicitly admitted; files or arbitrary ledger versions do not
+# automatically become executable scoring stages. Each listed stage is bound to
+# a reviewed manifest and its receipt by the incremental engine.
+INCREMENTAL_GRADE_MAPS = ('1.14.0',)
+LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
+
+
+def is_incremental_grade_map(version):
+    return version in INCREMENTAL_GRADE_MAPS
+
+
+def is_successor_version(version):
+    return (isinstance(version, str) and re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version) is not None
+            and tuple(map(int, version.split('.'))) >= (1, 14, 0))
+
+
+def incremental_grade_module():
+    return runpy.run_path(str(HERE / 'grade_transition.py'))
+
+
+def transition_baseline(name, version='1.14.0'):
+    if not is_incremental_grade_map(version):
+        raise ValueError('Unregistered grade-transition map: ' + str(version))
+    return incremental_grade_module()['baseline'](globals(), name, version=version)
+
+
+def transition_plan(version='1.14.0'):
+    if not is_incremental_grade_map(version):
+        raise ValueError('Unregistered grade-transition map: ' + str(version))
+    return incremental_grade_module()['plan'](globals(), version=version)
+
+
+def transition_replay(version='1.14.0', *, candidate=False, receipt=True):
+    if not is_incremental_grade_map(version):
+        raise ValueError('Unregistered grade-transition map: ' + str(version))
+    return incremental_grade_module()['replay'](globals(), version=version, candidate=candidate, receipt=receipt)
+
+
+def validate_incremental_grade(ledger, *, candidate=False):
+    version = ledger.get('map_version')
+    if not is_incremental_grade_map(version):
+        return ['Unregistered grade-transition map: ' + str(version)]
+    try:
+        return incremental_grade_module()['validate'](globals(), ledger, candidate=candidate)
+    except (KeyError, OSError, ValueError, TypeError) as exc:
+        return ['Grade-transition validation: ' + str(exc)]
+
+
 SPIN_WORDS = re.compile(r'\bAP\b|thermal|temporal-antiperiodic|periodic (?:space|gauge/spatial)|antiperiodic (?:spin )?time')
 
 
@@ -2377,6 +2430,9 @@ def assess_graded(ledger, *, frozen_availability=False):
         result['assessment_updates'] = legacy['assessment_updates']
     predecessors = {'1.8.0': physical_baseline, '1.9.0': product_baseline, '1.10.0': ward_baseline}
     predecessors.update({'1.11.0': spectral_baseline, '1.12.0': spin_baseline, '1.13.0': grade_baseline})
+    if is_incremental_grade_map(ledger['map_version']):
+        version = ledger['map_version']
+        predecessors[version] = lambda name: transition_baseline(name, version=version)
     if spectral and not frozen_availability:
         result['direct_evidence_audit'] = {
             'active_routes': list(ACTIVE_ROUTES),
@@ -2398,7 +2454,7 @@ def assess_graded(ledger, *, frozen_availability=False):
                 r: rational_record(sum(d['weight'] * (d['grade'] - d['prior_grade'])
                                        for d in changes if d['route'] == r)) for r in routes},
         }
-        if ledger['map_version'] == '1.13.0':
+        if ledger['map_version'] == '1.13.0' or is_incremental_grade_map(ledger['map_version']):
             # A separately reviewed grade reassessment is neither a complete
             # proof decision nor a change to the scoring rule.
             audit = result['physical_supplier_audit']
@@ -2661,6 +2717,11 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif is_incremental_grade_map(ledger['map_version']):
+            proposal = transition_plan(ledger['map_version'])
+            out[-2] = ' · '.join(transition_links(proposal)) + '. No completed-weight or status change.'
+            if result['assessment_state'] == 'proposed':
+                out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
         elif ledger['map_version'] == '1.13.0':
             out[-2] = ('[Frozen map 1.12.0](history/map_1_12_0/assessment.json) · '
                        '[Reviewed partial-grade proposal](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · '
@@ -2756,7 +2817,7 @@ def render_catalog(ledger, result):
                 if note == m['current_gap'] and not state['closure_evidence']:
                     continue
                 out += ['', f'**{names[route]} assessment.** ' + note]
-                if ledger['map_version'] == '1.13.0' and 'grade_basis' in state:
+                if (ledger['map_version'] == '1.13.0' or is_incremental_grade_map(ledger['map_version'])) and 'grade_basis' in state:
                     out += ['', 'Nondefault grade basis: ' + state['grade_basis'], '',
                             'Grade review: ' + state['grade_review']['reviewer']]
                     out += ['- ' + evidence_text(ref, sources) for ref in state['grade_review']['evidence']]
@@ -2778,7 +2839,8 @@ def render_catalog(ledger, result):
             else:
                 out += ['', '**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.']
             if 'credit_parts' in m:
-                out += render_credit_parts(m, names, sources, graded, ledger['map_version'] == '1.13.0')
+                out += render_credit_parts(m, names, sources, graded, ledger['map_version'] == '1.13.0'
+                                           or is_incremental_grade_map(ledger['map_version']))
             out += ['']
     return '\n'.join(out).rstrip() + '\n'
 
@@ -2846,6 +2908,42 @@ def render_grade_section(ledger, result, names):
             item['atom'], exact_decimal(item['weight']), grade_label(item['prior_grade']),
             grade_label(item['grade']), src['url'], exact_decimal(item['weight'] * (item['grade'] - item['prior_grade']))))
     out += ['', 'No completion or new criterion is credited. The three refused grade changes D03.2.2, D09 and D12 remain at their prior grades.', '']
+    return out
+
+
+def transition_links(proposal):
+    predecessor = proposal['predecessor']
+    version = proposal['version']
+    old_dir = predecessor.replace('.', '_')
+    new_dir = version.replace('.', '_')
+    links = [f'[Frozen map {predecessor}](history/map_{old_dir}/assessment.json)',
+             f'[Decision plan](grade_transitions/map_{new_dir}.json)']
+    # Use the registered immutable scope-review links, never a floating branch.
+    for review_key in dict.fromkeys(d['review'] for d in proposal['decisions']):
+        source = proposal['sources'][review_key]
+        links.append(f'[Independent scope review]({source["url"]})')
+    return links
+
+
+def render_incremental_grade_section(ledger, result, names):
+    revision = ledger['scoring_revision']
+    sources = {s['id']: s for s in ledger['evidence']}
+    proposal = transition_plan(ledger['map_version'])
+    out = ['**Independent nondefault partial-grade reassessments**', '',
+           ' · '.join(transition_links(proposal)), '']
+    if result['assessment_state'] == 'proposed':
+        out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
+    out += ['The reviewed records remain partial; their unchanged atomic weights multiply the new grades. '
+            'The completed-weight, scoring rule, routes and acceptance conditions stay unchanged.', '',
+            '| Route | Atom | Weight | Prior grade | New grade | Scope reviewer | Graded increment |',
+            '|---|---|---:|---:|---:|---|---:|']
+    for item in revision['proof_decisions']:
+        src = sources[item['scope_review']]
+        out.append('| {} | {} | {} | {} | {} | [Independent scope review]({}) | {} |'.format(
+            names[item['route']], item['atom'], exact_decimal(item['weight']), grade_label(item['prior_grade']),
+            grade_label(item['grade']), src['url'], exact_decimal(item['weight'] * (item['grade'] - item['prior_grade']))))
+    out += ['', 'No completion or new criterion is credited. The held grade decisions remain at their prior grades: '
+            + (', '.join(proposal['refused']) or 'none') + '.', '']
     return out
 
 
@@ -3110,8 +3208,11 @@ def render_readme(ledger, result):
             local_products = ledger['map_version'] == '1.9.0'
             ordered_ward = ledger['map_version'] == '1.10.0'
             spectral = ledger['map_version'] in LIVE_MAPS
-            grade_only = ledger['map_version'] == '1.13.0'
-            if grade_only:
+            incremental_grade = is_incremental_grade_map(ledger['map_version'])
+            grade_only = ledger['map_version'] == '1.13.0' or incremental_grade
+            if incremental_grade:
+                banner += render_incremental_grade_section(ledger, result, names)
+            elif grade_only:
                 banner += render_grade_section(ledger, result, names)
             elif ledger['map_version'] == '1.12.0':
                 banner += render_spin_section(ledger, result, names)
@@ -3179,7 +3280,7 @@ def render_readme(ledger, result):
                 parents = 'C14, D01, D04, D06, D07 and D10'
             elif ordered_ward:
                 parents = 'D03, E08 and E14–E16'
-            if ledger['map_version'] in {'1.12.0', '1.13.0'}:
+            if ledger['map_version'] in {'1.12.0', '1.13.0'} or incremental_grade:
                 nodes = spin_nodes(ledger)
                 parents = [k for k, n in nodes.items() if 'credit_parts' in n
                            and n['routes']['adjoint_overlap']['status'] != 'complete']
@@ -3306,12 +3407,47 @@ def spin_reviewed_programs():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['render', 'check', 'replay', 'stages', 'grade-replay'],
+    parser.add_argument('command', choices=['render', 'check', 'replay', 'stages', 'grade-replay', 'grade-transition'],
                         help='replay writes ledger.json of map 1.12.0 from its frozen predecessor and the plan; '
                              'stages prints the totals before and after each step')
     parser.add_argument('--candidate', action='store_true',
                         help='local run before the evidence of map 1.12.0 is on main; publishes nothing')
+    parser.add_argument('--version', choices=INCREMENTAL_GRADE_MAPS,
+                        help='explicit grade-transition stage; defaults to the latest registered successor')
     args = parser.parse_args()
+    if args.version is not None and args.command != 'grade-transition':
+        parser.error('--version is only valid for grade-transition')
+    current_version = None
+    if args.command in ('grade-transition', 'grade-replay', 'replay', 'stages') and (HERE / 'ledger.json').exists():
+        try:
+            current_version = json.loads((HERE / 'ledger.json').read_text())['map_version']
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            print(exc, file=sys.stderr)
+            return 1
+    if args.command in ('grade-replay', 'replay', 'stages') and is_successor_version(current_version):
+        print('The active map is ' + current_version + '; use grade-transition, not a historical replay.', file=sys.stderr)
+        return 1
+    if args.command == 'grade-transition':
+        version = args.version or INCREMENTAL_GRADE_MAPS[-1]
+        if args.candidate:
+            print('WARNING: local Map ' + version + ' candidate; independent implementation review is pending. '
+                  'Nothing here is a publication.', file=sys.stderr)
+        try:
+            proposal = transition_plan(version)
+            if current_version is not None and current_version not in (proposal['predecessor'], version):
+                raise ValueError('Transition requires its exact predecessor or the target stage as the active map.')
+            ledger = transition_replay(version, candidate=args.candidate, receipt=not args.candidate)
+            errors = validate_incremental_grade(ledger, candidate=args.candidate)
+            if errors:
+                raise ValueError('; '.join(errors))
+            result = assess(ledger)
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            print(exc, file=sys.stderr)
+            return 1
+        (HERE / 'ledger.json').write_text(exact_json(ledger) + '\n')
+        print(exact_json({'map_version': ledger['map_version'], 'candidate': args.candidate,
+                          'route_scores': result['route_scores']}, indent=None))
+        return 0
     if args.command == 'grade-replay':
         if args.candidate:
             print('WARNING: local Map 1.13.0 candidate; independent implementation review is pending. Nothing here is a publication.', file=sys.stderr)
@@ -3328,8 +3464,10 @@ def main():
                           'route_scores': assess(ledger)['route_scores']}, indent=None))
         return 0
     if args.candidate:
-        is_grade = args.command in ('render', 'check') and json.loads((HERE/'ledger.json').read_text())['map_version'] == '1.13.0'
-        print('WARNING: local Map 1.13.0 candidate; independent implementation review is pending. Nothing here is a publication.'
+        current = (json.loads((HERE/'ledger.json').read_text())['map_version']
+                   if args.command in ('render', 'check') else None)
+        is_grade = current == '1.13.0' or is_incremental_grade_map(current)
+        print('WARNING: local Map ' + current + ' candidate; independent implementation review is pending. Nothing here is a publication.'
               if is_grade else 'WARNING: local candidate. The criterion of map 1.12.0 is not on main and this implementation '
               'has no independent review. Nothing here is a publication.', file=sys.stderr)
     if args.command in ('replay', 'stages'):
