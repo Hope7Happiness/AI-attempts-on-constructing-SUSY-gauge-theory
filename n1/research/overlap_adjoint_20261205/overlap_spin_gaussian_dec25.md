@@ -529,7 +529,7 @@ of a response. Color invariance kills the scalar gradient.
 Differentiated gauge invariance then kills a Hessian against any
 gradient, including constants on the lift. For constant $c$ and
 affine $d$ apply the site gauge with logarithm
-$ts\sum_{\mu=1}^4(x-o)^\mu c_\mu$ to the links with logarithms
+$ts(x-o)^\mu c_\mu$ with the link and site components paired to the links with logarithms
 $t(sc+s^2d)$. The linear term cancels. The coefficient at order
 two is affine, since the quadratic bracket of the same site
 potential with itself vanishes. The scalar Taylor series on that
@@ -738,6 +738,12 @@ the open end. The leading curl of an affine test is
 $L^{-2}t'/t$ times its coarse curl by (13.10) and the zero alias
 of the stationary gauge extension.
 
+Before taking a common row use the mask correction of linear §2
+on the entire ball. A nonzero correction attaches to a supplying
+flag and costs its exponentially small gain times a polynomial.
+Insert the flat fine band projection on the slot as in linear §3.
+The end has that range, so the insertion leaves the product
+unchanged and costs bounded second moments by the free strip.
 For an end starting at displacement of length $D$ from the marked
 root, the change to the root row in the outgoing second moment is
 bounded by $C L^{-5/2}(1+D)^2$. For $D\le L$ telescope the first
