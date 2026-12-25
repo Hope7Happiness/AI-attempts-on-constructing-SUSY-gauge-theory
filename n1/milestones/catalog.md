@@ -10,7 +10,7 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: The finite volume of the adjoint overlap route is now a torus with the Majorana field antiperiodic on all four axes. Every record of the route is rewritten for it from the transfer notes, with no change of a weight, an identifier, a dependency, a shared clause or another route. This step awards nothing. Three new decisions on C18, C14.2 and B09 are applied afterwards and are listed separately.
+**Assessment state:** reviewed. Scoring revision: The finite volume of the adjoint overlap route is now a torus with the Majorana field antiperiodic on all four axes. Every record of the route is rewritten for it from the transfer notes, with no change of a weight, an identifier, a dependency, a shared clause or another route. This step awards nothing. Three new decisions on C18, C14.2 and B09 are applied afterwards and are listed separately.
 
 [Frozen map 1.11.0](history/map_1_11_0_mixed/assessment.json) · [Spin of the adjoint overlap route](overlap_spin_1_12.md) · [Its scope review](overlap_spin_scope_1_12.md) · [Transfer of the proofs](../research/overlap_adjoint_20261205/overlap_antiperiodic_transfer_dec25.md) · [Transfer of the partial results](../research/overlap_adjoint_20261205/overlap_antiperiodic_partials_dec25.md) · [Decisions on C18 and C14.2, first review](../research/overlap_adjoint_20261205/overlap_ap_scope_dec25.md) · [Decisions on C18, C14.2 and B09, second review](../research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md). Native records retain historical availability.
 
