@@ -52,6 +52,8 @@ $$
 The following three bounds are equivalent along any
 of the delayed thermal sequences of division (2),
 with constants allowed to depend on $S,j$.
+Use the delay with $2^{-(N-j)}e^{C''A_j}\le1$
+as in [words §1](overlap_tube_words_dec25.md).
 For fixed $j=0$ only the density comparison,
 the cuts and positivity will be needed.
 
@@ -96,7 +98,9 @@ If the first condition holds on every fixed
 finite transverse box at $j$, it gives all
 the fixed compact auxiliary rows through $j$
 in [series (1)](overlap_tube_series_dec25.md)
-at any fixed total radius. Indeed the finite
+at any fixed total radius. Here all label supports
+fit in a common fixed compact transverse box,
+allowing common translations. Indeed the finite
 stencils from levels $l\le j$ extend the spatial
 support by a bounded number of $j$ sites. Each
 row costs the fixed sum of suprema of spread §2.
@@ -109,15 +113,19 @@ interval in this implication.
 ## 2. A logarithmic bound in the actual vacuum
 
 Independently of the first condition, for each
-fixed $j,S$ the estimates give
+fixed $j,S$ set
+$$
+       J=\max(1,j,\lceil\log_L(V_0/(n_0d))\rceil).
+$$
+Impose the words §1 onset also at $J$, including
+$2^{-(N-J)} e^{C''A_J}\le1$. On this delay
 $$
        0\le n_j^{-1}\log Z_{j,T}(1)
                \le C_{j,S}(1+\log d).                              \tag{3}
 $$
 To see this, use [spread (3)–(4)](overlap_tube_spread_dec25.md)
 with output levels through $s=j$, refining
-in its proof to the displayed level chosen
-there as a function of $d$. Include the
+in its proof to the level $J$ above. Include the
 fixed power $a_j^{3/2}$ for each cell slot.
 With $\eta=1/2$ each choice of $p\ge1$
 coordinates has variation at most
