@@ -85,7 +85,12 @@ The current routes are:
   a mass trajectory still to be constructed.
 - `adjoint_overlap`: the independently assessed full adjoint overlap
   Majorana measure, with its specified smooth positive-type gauge weight,
-  literal donor normalization, thermal seam and complete source polynomial.
+  literal donor normalization and complete source polynomial, on tori with
+  even extents, periodic links and the Majorana field antiperiodic on all
+  four axes. Its trajectory and limits use equal sides. The words "thermal
+  integral", "thermal sequence", "thermal seam", "seam" and "spin boundary"
+  in a shared clause mean the integral, sequence and seams of
+  [this declaration](overlap_spin_1_12.md) on this route.
   Its physical mass domain is real nonnegative mass; it inherits no points
   or normalized-measure theorem from the other routes.
 
@@ -591,3 +596,86 @@ sole implementation receipt and canonical assessment with
 `n1/milestones/overlap_induction_sources_pin_1_11.json`,
 `n1/milestones/overlap_induction_implementation_pin_1_11.json` and
 `coordination/overlap_induction_assessment_pin_1_11.json`.
+
+## 22. Map 1.12.0 and the spin of the adjoint overlap route
+
+Read [the criterion](overlap_spin_1_12.md), [its first scope review](overlap_spin_scope_1_12.md),
+[the review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md),
+[the group reviews](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md),
+[calibration on the fitted family](../research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md),
+[its review](../research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
+and [the data file](overlap_spin_1_12.json) together. The data file holds every changed
+text, the evidence that is added or replaced, and the three decisions. The program holds
+only the rules. A later correction of a record is a change of the data file and of its
+pin `SPIN_PLAN`, in `n1/milestones/manage.py` and in `coordination/manage.py`.
+
+The generator starts from the [frozen 1.11.0 publication](history/map_1_11_0_mixed/) and
+works in two steps.
+
+1. The change of spin. Each record of the route gets the check that cites its row in the
+   transfer note, or its leaf in the note on partial records, its mass and coupling, the
+   second transfer with the review of its group, and the lines of section 8 of the scope
+   review. The program compares the number of complete and partial leaves in each category
+   with the count of the reviewers. Weights, identifiers, dependencies, shared
+   clauses and the other three routes must stay equal. This step awards nothing, and the
+   program refuses a loss too. If a record could not be supported, the plan would have to be
+   revised and reviewed again, with the loss shown on its own line.
+2. The decisions on C18, C14.2 and B09, one after the other. Each names the families of
+   its authors and reviewers.
+
+The totals and the completed weights before the revision, after the first step and after each
+decision are stored in `scoring_revision.stages`. Print the totals with
+
+```sh
+python3 -I -B n1/milestones/manage.py stages
+```
+
+**The merge.** The evidence must be on main. The last part, the criterion and its first scope
+review, came with pull request 845, merged as `5090196c`. `SPIN_MAIN` names that commit. Before
+the merge the constant was `None`, and only the flag `--candidate` gave a local result. That
+path still marks its output as not published, and the coordination check refuses it.
+The pre-merge diagnostic removes the criterion and the fitted calibration from the
+proposed spin. Its zero overlap credit says nothing about the published 1.11.0
+thermal score of 77.9. The fitted calibration in pull request 854 was merged before 845.
+
+**Publication order.**
+
+1. Merge the packets with merge commits. A squash would remove the pinned commits from the
+   history of main, and the check of the sources would fail.
+2. Set `SPIN_MAIN` to a commit of `origin/main` that contains all packets, with its tree.
+   Archive it with
+   `python3 -I -B n1/milestones/published_pin.py COMMIT overlap_spin_1_12.json` into
+   `n1/milestones/overlap_spin_sources_pin_1_12.json`. The export refuses a commit that is
+   not on `origin/main` or does not descend from every packet. The archived main tree
+   verifies the 48 new files and the eight retained references of the plan.
+3. Run `replay`, `render` and `check` without the flag, and commit. This is the candidate.
+4. An independent reviewer reads that exact commit. The review is the sole change of the
+   next commit, at `n1/milestones/overlap_spin_implementation_review_1_12.md`. It has the
+   lines below, each once, and one line with the blob in the candidate for each file of
+   `SPIN_REVIEWED` in `published_pin.py`. A review with another decision is kept, but it
+   cannot be used as a receipt.
+
+   ```text
+   Reviewer: name, with the model family
+   Candidate: 40 digits
+   Candidate tree: 40 digits
+   Decision: ACCEPT
+   - `n1/milestones/ledger.json` 40 digits
+   ```
+
+   The export in step 5 archives the trees of both commits. The check then proves without
+   the repository that the review commit adds the review and nothing else, and that the plan,
+   the sources, the ledger and the assessment without the receipt are the reviewed bytes.
+   While 1.12.0 is the live map, `check` also requires the reviewed programs. Only
+   `SPIN_REVIEWER` and `SPIN_CODE_REVIEW` may differ.
+5. Export that commit into `n1/milestones/overlap_spin_implementation_pin_1_12.json`, set
+   `SPIN_REVIEWER` in `published_pin.py` and `SPIN_CODE_REVIEW` in `manage.py`, and commit
+   the reviewed assessment after `replay` and `render`.
+6. Export the assessment into `coordination/overlap_spin_assessment_pin_1_12.json`, copy its
+   exact bytes to `coordination/assessment.json`, update the pins and the route text in
+   `coordination/project.json`, and run the coordination render and check.
+
+`test_overlap_spin.py` rehearses steps 2 to 5 in a temporary folder with an invented reviewer,
+and rejects a refusal, another candidate, changed bytes and a commit with a further change.
+The same rehearsal exercises the scientific checks with the receipt installed. A missing
+hypothesis or group review must remain identifiable before the final comparison of bytes.

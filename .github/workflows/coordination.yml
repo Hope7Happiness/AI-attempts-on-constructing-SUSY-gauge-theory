@@ -30,11 +30,13 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The rehearsal of map 1.12.0 follows the ancestry of its pinned packets.
+          fetch-depth: 0
       - name: Check provenance, task registry and generated hub
         run: python3 -I -B coordination/manage.py check
       - name: Exercise rejected inconsistent inputs
@@ -47,6 +49,10 @@ jobs:
         run: python3 -I -B n1/milestones/test_overlap_route_scoring.py
       - name: Check graded migration, reviewed status updates and coordination arithmetic
         run: python3 -I -B n1/milestones/test_graded_scoring.py
+      - name: Replay the spectral source revision and its rejected substitutions
+        run: python3 -I -B n1/milestones/test_spectral_sources.py
+      - name: Replay the spin revision, its stages, its sources and its review receipt
+        run: python3 -I -B n1/milestones/test_overlap_spin.py
       - name: Exercise exact fractional assessment compatibility
         run: python3 -I -B coordination/test_fractional_assessment.py
       - name: Exercise November priority with the reviewed fractional score
