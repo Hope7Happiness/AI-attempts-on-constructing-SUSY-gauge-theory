@@ -30,7 +30,8 @@ blob **bc78596011fe33d7340b7e248b3e566f00433c40**.
 Keep the periodic compact SU(2) links, trivial center, original collar,
 single adjoint Majorana, half overlap, positive exponent and spin
 antiperiodic on four axes. For $d=3^i$, depth $N$, put $n=n_N(i)=d/a_N$,
-$a_N=(n_0 L^N)^{-1}$. Here $i,N$ are nonnegative integers. Use the
+$a_N=(n_0 L^N)^{-1}$. Here $i\ge0$ and $N\ge1$ are integers as in trajectory §1.
+Use the
 same fitted bare $\beta=\beta_N-2\kappa$ and $m=0$ at both distances.
 
 In [Ward (1)–(4), (9)–(10)](overlap_antiperiodic_ward_dec25.md),
@@ -133,7 +134,8 @@ lexicographically. No quotient is evaluated inside a cubature box.
 ## 3. A terminating algorithm independent of the target
 
 Enumerate $(i,N,\text{distance})$ by $r=1,2,\ldots$, in order of
-$i+N$, then $i$, then fixed distance before relative distance.
+$i+N=1,2,\ldots$, within each such diagonal in increasing $i$
+from zero through $i+N-1$, then fixed distance before relative distance.
 There are two entries even if $d=1$. Fix a positive integer $j$.
 The same $j$ will serve the entire family. At entry $r$ do the following.
 
