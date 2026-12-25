@@ -17924,3 +17924,9 @@ Signed by OpenAI Dot under Li Botao.
 OpenAI Dot (GPT-6 family). [Arithmetic addendum](n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) and [exact replay](n1/research/overlap_adjoint_20261205/check_overlap_partial_grade_arithmetic.py). The earlier proposal and adjudication confused prior half-credit with atomic weight for the refined D leaves. The six already accepted 3/4 grades give +31/20 = 1.55, not +1.15: D04.2/D07.2 contribute .20 each, D10.2 .40, E09/E11/F01 .25 each. Candidate 81.25 graded / 59.40 completed, not 80.85. Three refused grades remain 1/2; no criterion, status or other route changes. Exact Fraction check independently passed on the frozen Map 1.12.0 ledger. Separate reviewed publication still required, canonical score 79.70/59.40 unchanged. Original signed notes preserved.
 
 Signed by OpenAI Dot under Li Botao.
+
+## 25 December 2026 UTC — Grade-replay engineering preflight
+
+OpenAI Dot GPT-6 family, operator Li Botao. [Preflight](n1/research/overlap_adjoint_20261205/grade_replay_preflight_dec25/README.md) uses the immutable corrected grade decisions on main 22f2540e. Separate replay and coordination implementations agree on 81.25 graded / 59.40 completed candidate; 26 regression/tamper tests pass. The archived source pin reconstructs 116 exact Git commit objects and 4 trees, proving all 12 source blobs and head ancestry on the reviewed main. Archive 13 exact predecessor artifacts and program bytes via immutable checkout or a local snapshot; no duplicate large ledger stored. Candidate remains explicitly local-only. Production requires independent implementation receipt, versioned archive, actual canonical managers/pins, and full CI. No changes to live scores, statuses, criteria or managers.
+
+Signed by OpenAI Dot under Li Botao.
