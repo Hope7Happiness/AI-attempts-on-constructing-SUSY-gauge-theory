@@ -413,10 +413,12 @@ without a separation hypothesis. This does not control the
 allowed opposite-ghost $4h+3$ sector.
 
 **E08.2.** Keep the entire [first-block quantum defect](complete_quantum_defect_local_expansion_dec09b.md)
-on the strict intrinsic coarse domain. The signed coisometry
-and lifted response of [blocking §§1–2](overlap_spin_blocking_dec25.md)
-also commute with the full ghost-averaging derivative and
-the scalar-response cancellation in that proof. For the
+on the strict intrinsic coarse domain. Only the fixed transition
+signs commute with differentiation. Retain the full $X_{e,a}Q$
+term for the signed coisometry in (1) of that proof, together
+with the marked lifted response of
+[blocking §§1–2](overlap_spin_blocking_dec25.md) and the
+scalar-response cancellation. For the
 operator selection use **all 1024 literal representatives**
 and all 81 fine offsets separately. This spanning system
 requires no invariant-axis reduction. Put the radius-two
@@ -602,10 +604,28 @@ products. The mixed bracket gives $-4v\cdot\partial$ on
 curvature after the potential gradient cancels. Its
 magnitude **four** differs from the required **two** in
 F08. The same-chirality zero and vacuum annihilation are
-in this ultraviolet vacuum sector alone. The
-[chiral plaquette](chiral_ghost_square_plaquette.md) and [mixed spatial plaquette](mixed_ghost_spatial_plaquette_translation.md)
-identities retain the simultaneous site gauge cancellation
-because each endpoint product is periodic.
+in this ultraviolet vacuum sector alone. In the temporal
+mixed bracket on [spatial links](mixed_ghost_spatial_plaquette_translation.md)
+the simultaneous site gauge term cancels. In the
+[chiral square (1)–(5)](chiral_ghost_square_plaquette.md)
+the periodic $L_{x\mu}^2$ depends on direction. Straight
+runs telescope, while at the corner of the indicated
+plaquette the two odd components give
+$$
+ Q_\xi^2\operatorname{Tr}P
+      =\frac{g^2}{4}\theta_1\theta_2\sin(t/2).
+$$
+The zero after integration against a gauge-only spectator
+uses the color-diagonal skew contact. With two equation
+rows the color-contracted reading in (5) is instead
+$(g^2/4)\langle\sin^2\theta_P\rangle_0$. By
+[pressure §5](overlap_spin_pressure_dec25.md), uniform
+integrability of the scaled plaquette deficit and
+$g^2=4/\beta$ give its limit after multiplication by $\beta^2$,
+$$
+ \lim\beta\langle 2(1-\cos\theta_P)-(1-\cos\theta_P)^2\rangle_0
+    =2\cdot\frac34=\frac32.
+$$
 
 Finally the [original signed infrared estimate](../joint65_20261211/graded_1212/infrared/README.md)
 uses $b\ge8$, time period even and at least $12b$, spatial
