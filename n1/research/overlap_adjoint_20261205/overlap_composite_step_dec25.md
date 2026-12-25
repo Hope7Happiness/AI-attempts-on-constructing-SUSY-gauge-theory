@@ -65,9 +65,13 @@ single adjoint field has no invariant, which excludes $F$, $DF$ and $DDF$. Two h
 one, the contraction $\delta_{ab}$. The words with two fields and dimension at most
 four are $\lambda\lambda$, $F\lambda$, $FF$ and $\lambda D\lambda$. Three fields have
 dimension at least $9/2$. The $24$ combinations
-$K_{\alpha\beta\mu}-K_{\beta\alpha\mu}$ are the derivatives
-$\partial_\mu(\lambda_\alpha\lambda_\beta)$ to leading order, because the slots
-anticommute. The other $40$ are not derivatives. Derivatives of all fields are also
+$K_{\alpha\beta\mu}-K_{\beta\alpha\mu}$ are half the backward lattice difference of the link
+bilinear
+$h^{-2}\big(X_\alpha(o)\cdot\operatorname{Ad}U\,X_\beta(o+\mu)-(\alpha\leftrightarrow\beta)\big)$,
+because the slots anticommute. So they stand for $\partial_\mu(\lambda_\alpha\lambda_\beta)$. Their
+renormalization uses $M^{(4)}$ and that of the bilinears uses $M^{(3)}$. We do **not** show
+that the renormalized fields on these vectors are the derivatives of the renormalized
+bilinears. The other $40$ are not derivatives. Derivatives of all fields are also
 obtained by moving them to the profile. The list contains every component of the
 supercurrent, of the symmetric tensors $FF$ and $\lambda\gamma D\lambda$ from which a
 stress tensor is built, of $F\cdot F$ and $F\cdot\widetilde F$, and of the gluino
