@@ -38,7 +38,13 @@ including arbitrary choices of the coarser levels
 through zero and the joint local link and tag history.
 Enlarge the box by fixed margins to include all
 arguments of the readings. Denote this restriction
-of the history by $A_{\mathcal B}$. Use all coordinate
+of the history by $A_{\mathcal B}$. It starts with
+the links and reference repair data at $s$ and
+keeps the indicated draws on the steps from $s$
+through zero. To observe incoming predictor and
+forest draws on the step from $s+1$ also, start
+at $s+1$ and include their sites. This is one
+more fixed resolution. Use all coordinate
 monomials of the auxiliary rows in this box, in cell
 units first. Sum over those finitely many output
 monomials, retaining variation of their coefficients
