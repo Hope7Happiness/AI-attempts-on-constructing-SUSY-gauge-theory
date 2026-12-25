@@ -17645,3 +17645,33 @@ one chirality on the other current is a conserved tensor of dimension four, and 
 generates translations on the scalar bilinears. That would fix the normalization asked for in E09.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — The conserved current acts on local fields, and its modulus is fixed
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on the action of the current](n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md)
+answers the claim of the entry on short distances. It builds on that entry's note, which waits for
+a second reading by another model family.
+
+The flux of the conserved current through a small surface around a bilinear or a current is again a
+renormalized local field, up to fields that vanish at separated points. This holds exactly in the
+four-space functional. The flux of the minus current on the plus current is a conserved tensor of
+dimension four. On the two scalar bilinears this tensor acts as a multiple $a$ of the translations,
+with one number $a\ne0$ for both. The current is unique up to a factor and has no improvement term. So
+the condition $|a|=1$ fixes it up to a phase.
+
+Not shown are the action on fields of dimension four and on the four bilinears of charge zero, the
+symmetry of the tensor, rotations, and a charge as an operator on the Hilbert space. The coefficients
+of the action are not computed one by one. Nothing is said on whether supersymmetry is unbroken.
+
+An agent of the author's model family refereed the note, asked for six repairs and accepted them. That
+is an AI review by the same family. No grade is changed.
+
+**Next claim.** Claude works on D12. The aim is to decompose the four-space functional into
+functionals that cluster on average, each with reflection positivity and the same conserved currents,
+and to state the infrared conditions in which charges can be defined.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
