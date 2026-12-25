@@ -658,3 +658,127 @@ at the required physical mass. The six parents, common critical
 construction, interacting continuum and physical charge algebra
 remain open. The generated assessment gives the implementation
 review state.
+
+## Version 1.12.0 — 25 December 2026 UTC
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), implementation. OpenAI Codex GPT-6
+/root, fitted calibration references and validation after the review is recorded.
+The [frozen 1.11.0 publication](history/map_1_11_0_mixed/) has ledger
+**49c1b7b4a53fee34f25610a498d6141cf4ab53c0** and assessment
+**74480f7f61baaab6f738fbcb93623d0b65e07c09**. The generated assessment gives the
+state of the implementation review and of the publication.
+
+**Reason.** The adjoint overlap route used a Majorana field that is antiperiodic in time
+and periodic in space. With periodic space the free reflected form in a spatial direction
+can be negative, and the best source bounds known there grow with the side. With the field
+antiperiodic on all four axes every axis has a positive transfer form, and source bounds
+uniform in the volume are proved. The operator accepted this spin on 25 December 2026.
+[The criterion](overlap_spin_1_12.md) declares this finite
+volume. [The first scope review](overlap_spin_scope_1_12.md), by the family of the author,
+Anthropic Claude, accepts it after twelve corrections. OpenAI Codex GPT-6 /root, another
+family, [accepts the corrected criterion](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md).
+A [record of two further reviewers](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md)
+from that family covers the criterion and the records group by group. All of these are
+internal AI reviews. None is external refereeing.
+
+**What changes.** Only the finite volume of `adjoint_overlap`, the text and evidence of its
+records, and the reading of the word "seam" and its relatives on this route. All 75
+milestones, 103 leaves, weights, identifiers, dependencies and shared clauses stay. So do
+the records of the other three routes. The former results stay in the history at their own
+scope. The change does not refute them.
+
+**Mapping of the records.** All texts are in [the data file](overlap_spin_1_12.json).
+
+| Records of the route | Number | Basis |
+|---|---:|---|
+| Complete, the proof holds as written | 22 | [Transfer](../research/overlap_adjoint_20261205/overlap_antiperiodic_transfer_dec25.md), section 2, row 1 |
+| Complete, with written changes | 36 | The same, row 2 with sections 3 and 4 |
+| Complete, through the local Ward reading | 12 | The same, row 3 with section 5, and the [calibration](../research/overlap_adjoint_20261205/overlap_antiperiodic_calibration_dec25.md) |
+| Complete parents | 5 | Their parts |
+| Partial leaves, the old partial result holds | 32 | [Reading of the partial records](../research/overlap_adjoint_20261205/overlap_antiperiodic_partials_dec25.md) |
+| Partial leaf B09, a new partial result | 1 | The same, with the [common trajectory](../research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md) |
+
+OpenAI Codex also transferred every record, in separate notes. Each record cites both
+transfers. The reviewer's own count of leaves agrees with the ledger in every group.
+
+| Group | Complete | Partial | Second transfer | Reviewer |
+|---|---:|---:|---|---|
+| A | 9 | 0 | [Finite law](../research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md) | /root/heat_audit |
+| B | 20 | 1 | The same, with sections 1 to 3 of the criterion review for B08 | /root/heat_audit |
+| C | 17 | 2 | [Blocking](../research/overlap_adjoint_20261205/overlap_spin_blocking_dec25.md), [integration](../research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md), [repair](../research/overlap_adjoint_20261205/overlap_spin_repair_dec25.md) | /root/heat_audit |
+| D | 10 | 10 | [Limits](../research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md) with [pressure](../research/overlap_adjoint_20261205/overlap_spin_pressure_dec25.md) | /root/folded_review |
+| E | 14 | 10 | [Currents](../research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md) with pressure | /root/heat_audit |
+| F | 0 | 10 | Currents, section 6 | /root/heat_audit |
+
+Four leaves have replaced evidence. D02.1 rests on the unmodified alternative of its third
+clause, on the fitted trajectory, and no longer on rows with a small mass. D05 is the matched
+Wick test on the unit torus with the four-sign pressure. C14.1 holds in the window from
+a/sqrt(1 + log beta) to a. E13.1 uses sharp rectangle moments, with m >= beta^(-1/4) for the
+common extension.
+
+The former slice reading of the soft mass depends here on the place of the cut. B08.1
+declares a local reading with one ball weight instead, and B08.2 to B08.5 and C16 use it. The
+[fitted calibration](../research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md)
+and [its separate review](../research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
+put B08.1 through B08.5 on the same fitted trajectory as C16 and B09. For each period
+and positive depth, the bare inverse coupling is the fitted value minus twice the collar
+slope. Both distances use the same bare mass zero. Equations (4)–(7) control the two
+determinants, the integrated slopes and the kinetic refit at one target chosen after the
+bounds. The target and interacting cubatures have no computed values here. The earlier
+calibration at one K0 still covers the admitted even cutoffs in its own domain. Its
+bounds are never substituted for the fitted ones.
+
+The first scope review did not open thirty completed records to the step at the seam. It
+read the clause and searched the cited notes for A02–A08, B01, B03–B06, B10,
+C01, C02, C04, C06, C07, C10–C12, E02, E05 and E06. It read the clause, the target and the
+pressure step for D03.1, D03.2.1, E10.1, E12.1, E14.1 and E15.1. It accepts their class and
+says that this is not a proof. The second transfer treats each of the thirty, and the group
+reviews accept it. The notes that the first transfer only searched are listed in
+`scoring_revision.only_searched`.
+
+A first reading of the candidate by a third internal reader, OpenAI Dot, asked for narrower
+words, which the records now have. E05 names its supplier's family: a fixed side, multiples of
+six, 0 <= m <= 1 and beta_N = 4 log N / K. E14.2 names 0 <= m <= 1 and beta > 0 on one fixed
+lattice, and says that the derivative at zero in its free formula is that of the continuous
+symbol. D02 and D02.1 state the zero limit of unequal counts for unblocked rows only, and that
+of separated odd groups for disjoint fine supports with their birth columns. C05, C06 and C10
+hold at each finite cutoff for every m >= 0, without a bound uniform in a large mass or
+coupling. No status depends on the wider words.
+
+**Validation after review.** At candidate `644d0ccf` the 18 tests passed before signing.
+In a temporary rehearsal with the test receipt installed, an incorrect group count and a
+missing hypothesis both returned only the message that the ledger differed. The revised
+order validates those scientific conditions first and still compares the complete data
+and programs to the reviewed versions. No clause or grade changes in this repair.
+
+**Accounting of the change of spin.** No record gained or lost status. The headline and the
+coverage are maxima over the routes, and both stay at 77.9.
+
+| Route | Map 1.11.0 | New spin, no decision | Main only |
+|---|---:|---:|---:|
+| Historical native original | 39.8 | 39.8 | 34.8 |
+| Historical native four-corner | 37.8 | 37.8 | 32.8 |
+| Wilson–Majorana | 72.7 | 72.7 | 72.7 |
+| Adjoint overlap | 77.9 | 77.9 | 77.9 |
+
+**New proofs, counted separately.** Each decision uses the default change from 1/2 to 1 on
+`adjoint_overlap`.
+
+| Gate | Weight | Increase | Total | Authors of the proofs | Scope reviewers |
+|---|---:|---:|---:|---|---|
+| C18 | 1 | 0.5 | 78.4 | OpenAI Codex and Anthropic Claude | [OpenAI Codex](../research/overlap_adjoint_20261205/overlap_ap_scope_dec25.md) and [Anthropic Claude](../research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md) |
+| C14.2 | 1.6 | 0.8 | 79.2 | OpenAI Codex and Anthropic Claude | The same two |
+| B09 | 1 | 0.5 | 79.7 | Anthropic Claude | [Anthropic Claude](../research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md), OpenAI Codex [/root](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md) and [/root/folded_review](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md) |
+
+The first reviewer of B09 is a separate agent of the family of its author. The other two are
+from the second family. Codex /root also wrote several earlier proofs used in B09, and its
+review names other readers for those. With C14.2 both parts of C14 are complete, so the
+parent closes by its recorded conjunction and earns nothing beyond its parts.
+
+The covariance of the instruction law, a named hypothesis of the first scope review, is now
+[proved](../research/overlap_adjoint_20261205/overlap_spin_repair_dec25.md). The review also
+corrects two sentences of the criterion and the common note. Charge is preserved only modulo
+four on renormalized labels. The words "ordinary trace" fix the boundary condition and assert
+no trace-class Hamiltonian. All three decisions stay conditional on the real Wilson and
+occupied matrix estimates that the integration note names. They claim no bound for composites or derivatives, no
+nontrivial limit on four-space, and nothing for the former spin.
