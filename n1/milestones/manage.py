@@ -435,6 +435,8 @@ def validate_overlap_route_revision(ledger):
 
 
 def validate(ledger, *, candidate=False):
+    if ledger.get('map_version') == '1.13.0':
+        return validate_overlap_grade(ledger, candidate=candidate)
     if ledger.get('map_version') == '1.12.0':
         return validate_overlap_spin(ledger, candidate=candidate)
     if ledger.get('map_version') == '1.11.0':
@@ -1545,8 +1547,43 @@ SPIN_PLAN = '30764fb040f5d5f30a38180642aa8b5bdc6d2245'
 SPIN_MAIN = {'commit': '5090196cc6b49df46bfafeb042fb90cf38fcc644', 'tree': 'ecaaa9bda578a9d67595422a6a8eb423166248b0'}
 SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_12.md', 'commit': 'aaf87f0bb46ba38f0844bd2227557a2e25202b04', 'blob_sha': 'a04b273f0bea1e63cb66d62d5353536591b051f9', 'candidate': '7be400ac8dbc8b1570085d66d6eedfdc72a32072', 'reviewer': 'OpenAI Codex GPT-6 /root/folded_review'}
 # Maps whose active routes need a direct reference on main for main-only credit.
-LIVE_MAPS = ('1.11.0', '1.12.0')
+LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0')
 SPIN_WORDS = re.compile(r'\bAP\b|thermal|temporal-antiperiodic|periodic (?:space|gauge/spatial)|antiperiodic (?:spin )?time')
+
+
+# Map 1.13 uses a separate append-only replay. Historical 1.12 code and exact
+# publication receipts remain in force for archived predecessor validation.
+def grade_module():
+    return runpy.run_path(str(HERE / 'overlap_partial_grade_1_13.py'))
+
+
+def grade_baseline(name):
+    return grade_module()['baseline'](globals(), name)
+
+
+def grade_plan():
+    return grade_module()['plan'](globals())
+
+
+def overlap_grade_ledger(*, candidate=False, receipt=True):
+    return grade_module()['replay'](globals(), candidate=candidate, receipt=receipt)
+
+
+def validate_overlap_grade(ledger, *, candidate=False):
+    return grade_module()['validate'](globals(), ledger, candidate=candidate)
+
+
+def grade_reviewed_programs():
+    try:
+        module = grade_module()
+        pins = module['pins'](globals())
+        record = pins['GRADE_CODE_REVIEW']
+        if record is None:
+            raise ValueError('independent implementation review is pending')
+        pins['verify_grade_programs'](pins['verify_review'](record, plan=grade_plan()))
+        return []
+    except (KeyError, OSError, ValueError, TypeError) as exc:
+        return ['grade programs: ' + str(exc)]
 
 
 def spin_baseline(name):
@@ -2339,7 +2376,7 @@ def assess_graded(ledger, *, frozen_availability=False):
     if 'assessment_updates' in legacy:
         result['assessment_updates'] = legacy['assessment_updates']
     predecessors = {'1.8.0': physical_baseline, '1.9.0': product_baseline, '1.10.0': ward_baseline}
-    predecessors.update({'1.11.0': spectral_baseline, '1.12.0': spin_baseline})
+    predecessors.update({'1.11.0': spectral_baseline, '1.12.0': spin_baseline, '1.13.0': grade_baseline})
     if spectral and not frozen_availability:
         result['direct_evidence_audit'] = {
             'active_routes': list(ACTIVE_ROUTES),
@@ -2361,6 +2398,12 @@ def assess_graded(ledger, *, frozen_availability=False):
                 r: rational_record(sum(d['weight'] * (d['grade'] - d['prior_grade'])
                                        for d in changes if d['route'] == r)) for r in routes},
         }
+        if ledger['map_version'] == '1.13.0':
+            # A separately reviewed grade reassessment is neither a complete
+            # proof decision nor a change to the scoring rule.
+            audit = result['physical_supplier_audit']
+            audit['scope_grade_score_increment_rational'] = audit['new_mathematical_score_increment_rational']
+            audit['new_mathematical_score_increment_rational'] = {r: rational_record(0) for r in routes}
         if ledger['map_version'] == '1.12.0':
             # The effect of the new spin alone is a computed stage and not a declared zero.
             audit, stages = result['physical_supplier_audit'], ledger['scoring_revision']['stages']
@@ -2508,7 +2551,7 @@ def evidence_text(ref, sources):
     return text
 
 
-def render_credit_parts(milestone, names, sources, graded=False):
+def render_credit_parts(milestone, names, sources, graded=False, grade_basis=False):
     out = ['', '**Versioned atomic credit within this unchanged parent:**', '',
            milestone.get('credit_refinement_conjunction', milestone['credit_conjunction']), '',
            'The parent acceptance and original aggregate route records above are retained. '
@@ -2546,6 +2589,10 @@ def render_credit_parts(milestone, names, sources, graded=False):
             out += ['', f'**{names[route]} part acceptance:**', '']
             out += ['- ' + text for text in part['route_acceptance'][route]]
             out += ['', '**Assessment:** ' + state['closure_note']]
+            if grade_basis and 'grade_basis' in state:
+                out += ['', 'Nondefault grade basis: ' + state['grade_basis'], '',
+                        'Grade review: ' + state['grade_review']['reviewer']]
+                out += ['- ' + evidence_text(ref, sources) for ref in state['grade_review']['evidence']]
             if state.get('hypothesis_checks'):
                 out += ['', 'Hypothesis checks:', ''] + ['- ' + text for text in state['hypothesis_checks']]
             if state.get('excluded_claims'):
@@ -2614,6 +2661,14 @@ def render_catalog(ledger, result):
         elif ledger['map_version'] == '1.6.0':
             out[-2] = ('[Frozen map 1.5.0 assessment](history/map_1_5_0/assessment.json) · '
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
+        elif ledger['map_version'] == '1.13.0':
+            out[-2] = ('[Frozen map 1.12.0](history/map_1_12_0/assessment.json) · '
+                       '[Reviewed partial-grade proposal](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · '
+                       '[F01 scope review](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · '
+                       '[Corrected atomic arithmetic](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md). '
+                       'No completed-weight or status change.')
+            if result['assessment_state'] == 'proposed':
+                out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
         elif ledger['map_version'] == '1.12.0':
             out[-2] = ('[Frozen map 1.11.0](history/map_1_11_0_mixed/assessment.json) · '
                        '[Spin of the adjoint overlap route](overlap_spin_1_12.md) · '
@@ -2701,6 +2756,10 @@ def render_catalog(ledger, result):
                 if note == m['current_gap'] and not state['closure_evidence']:
                     continue
                 out += ['', f'**{names[route]} assessment.** ' + note]
+                if ledger['map_version'] == '1.13.0' and 'grade_basis' in state:
+                    out += ['', 'Nondefault grade basis: ' + state['grade_basis'], '',
+                            'Grade review: ' + state['grade_review']['reviewer']]
+                    out += ['- ' + evidence_text(ref, sources) for ref in state['grade_review']['evidence']]
                 if state['hypothesis_checks']:
                     out += ['', 'Hypothesis checks:', '']
                     out += ['- ' + s for s in state['hypothesis_checks']]
@@ -2719,7 +2778,7 @@ def render_catalog(ledger, result):
             else:
                 out += ['', '**Supporting evidence:** No closing proof is supplied by the assessed repository evidence.']
             if 'credit_parts' in m:
-                out += render_credit_parts(m, names, sources, graded)
+                out += render_credit_parts(m, names, sources, graded, ledger['map_version'] == '1.13.0')
             out += ['']
     return '\n'.join(out).rstrip() + '\n'
 
@@ -2763,6 +2822,30 @@ def render_spin_section(ledger, result, names):
     out += ['', 'The criterion was written by ' + people([revision['criterion_author']]) + ' and accepted by '
             + people(r['reviewer'] for r in revision['criterion_reviews']) + '. All reviews named here are internal AI '
             'reviews. None of them is external refereeing.', '']
+    return out
+
+
+def render_grade_section(ledger, result, names):
+    revision = ledger['scoring_revision']
+    sources = {s['id']: s for s in ledger['evidence']}
+    out = ['**Six nondefault partial-grade reassessments on the existing overlap route**', '',
+           '[Frozen map 1.12.0](history/map_1_12_0/assessment.json) · '
+           '[Scope review of five decisions](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · '
+           '[F01 scope review](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · '
+           '[Exact arithmetic correction](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) · '
+           '[Decision plan](overlap_partial_grade_1_13.json)', '']
+    if result['assessment_state'] == 'proposed':
+        out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
+    out += ['The six records remain partial; their unchanged atomic weights multiply the new grades. '
+            'The completed-weight, scoring rule, route and acceptance conditions stay unchanged.', '',
+            '| Atom | Weight | Prior grade | New grade | Scope reviewer | Graded increment |',
+            '|---|---:|---:|---:|---|---:|']
+    for item in revision['proof_decisions']:
+        src = sources[item['scope_review']]
+        out.append('| {} | {} | {} | {} | [Independent OpenAI scope review]({}) | {} |'.format(
+            item['atom'], exact_decimal(item['weight']), grade_label(item['prior_grade']),
+            grade_label(item['grade']), src['url'], exact_decimal(item['weight'] * (item['grade'] - item['prior_grade']))))
+    out += ['', 'No completion or new criterion is credited. The three refused grade changes D03.2.2, D09 and D12 remain at their prior grades.', '']
     return out
 
 
@@ -3027,7 +3110,10 @@ def render_readme(ledger, result):
             local_products = ledger['map_version'] == '1.9.0'
             ordered_ward = ledger['map_version'] == '1.10.0'
             spectral = ledger['map_version'] in LIVE_MAPS
-            if ledger['map_version'] == '1.12.0':
+            grade_only = ledger['map_version'] == '1.13.0'
+            if grade_only:
+                banner += render_grade_section(ledger, result, names)
+            elif ledger['map_version'] == '1.12.0':
                 banner += render_spin_section(ledger, result, names)
             elif spectral:
                 banner += ['**Physical means, spectral variation and four-space tensor tests**', '',
@@ -3078,22 +3164,22 @@ def render_readme(ledger, result):
                            '[Overlap force and defect review](../research/overlap_adjoint_20261205/overlap_edge_scope_dec23.md)', '']
             banner += [f'{result["atomic_gate_count"]} atomic gates. The previous 75 aggregate '
                        'statements remain in force. Each refinement allocates the previous weight exactly.', '',
-                       '| Route | Old evidence | Allocation change | Proof change | '
-                       + ('New completions' if spectral else 'First leaves completed') + ' |',
+                       '| Route | Old evidence | Allocation change | ' + ('Scope-grade change | Partial grades reassessed' if grade_only else
+                       'Proof change | ' + ('New completions' if spectral else 'First leaves completed')) + ' |',
                        '|---|---:|---:|---:|---|']
             for route in routes:
                 completed = [d['atom'] for d in result['scoring_revision']['proof_decisions'] if d['route'] == route]
                 banner.append('| ' + ' | '.join([
                     names[route], display('no_new_proof_route_scores_rational', route),
                     display('accounting_only_score_increment_rational', route),
-                    display('new_mathematical_score_increment_rational', route),
+                    display('scope_grade_score_increment_rational' if grade_only else 'new_mathematical_score_increment_rational', route),
                     ', '.join(completed) or 'None']) + ' |')
             parents = 'D03, E12 and E13' if local_products else 'D02, E07 and E10'
             if spectral:
                 parents = 'C14, D01, D04, D06, D07 and D10'
             elif ordered_ward:
                 parents = 'D03, E08 and E14–E16'
-            if ledger['map_version'] == '1.12.0':
+            if ledger['map_version'] in {'1.12.0', '1.13.0'}:
                 nodes = spin_nodes(ledger)
                 parents = [k for k, n in nodes.items() if 'credit_parts' in n
                            and n['routes']['adjoint_overlap']['status'] != 'complete']
@@ -3220,16 +3306,36 @@ def spin_reviewed_programs():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['render', 'check', 'replay', 'stages'],
+    parser.add_argument('command', choices=['render', 'check', 'replay', 'stages', 'grade-replay'],
                         help='replay writes ledger.json of map 1.12.0 from its frozen predecessor and the plan; '
                              'stages prints the totals before and after each step')
     parser.add_argument('--candidate', action='store_true',
                         help='local run before the evidence of map 1.12.0 is on main; publishes nothing')
     args = parser.parse_args()
+    if args.command == 'grade-replay':
+        if args.candidate:
+            print('WARNING: local Map 1.13.0 candidate; independent implementation review is pending. Nothing here is a publication.', file=sys.stderr)
+        try:
+            ledger = overlap_grade_ledger(candidate=args.candidate)
+            errors = validate_overlap_grade(ledger, candidate=args.candidate)
+            if errors:
+                raise ValueError('; '.join(errors))
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            print(exc, file=sys.stderr)
+            return 1
+        (HERE / 'ledger.json').write_text(exact_json(ledger) + '\n')
+        print(exact_json({'map_version': ledger['map_version'], 'candidate': args.candidate,
+                          'route_scores': assess(ledger)['route_scores']}, indent=None))
+        return 0
     if args.candidate:
-        print('WARNING: local candidate. The criterion of map 1.12.0 is not on main and this implementation '
+        is_grade = args.command in ('render', 'check') and json.loads((HERE/'ledger.json').read_text())['map_version'] == '1.13.0'
+        print('WARNING: local Map 1.13.0 candidate; independent implementation review is pending. Nothing here is a publication.'
+              if is_grade else 'WARNING: local candidate. The criterion of map 1.12.0 is not on main and this implementation '
               'has no independent review. Nothing here is a publication.', file=sys.stderr)
     if args.command in ('replay', 'stages'):
+        if (HERE / 'ledger.json').exists() and json.loads((HERE / 'ledger.json').read_text())['map_version'] == '1.13.0':
+            print('Map 1.13.0 is active in this directory; use grade-replay instead of historical 1.12 replay.', file=sys.stderr)
+            return 1
         try:
             ledger = overlap_spin_ledger(candidate=args.candidate)
         except ValueError as exc:
@@ -3243,6 +3349,8 @@ def main():
     errors = validate(ledger, candidate=args.candidate)
     if not errors and ledger.get('map_version') == '1.12.0' and SPIN_CODE_REVIEW is not None:
         errors = spin_reviewed_programs()
+    if not errors and ledger.get('map_version') == '1.13.0' and not args.candidate:
+        errors = grade_reviewed_programs()
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1

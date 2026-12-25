@@ -782,3 +782,27 @@ four on renormalized labels. The words "ordinary trace" fix the boundary conditi
 no trace-class Hamiltonian. All three decisions stay conditional on the real Wilson and
 occupied matrix estimates that the integration note names. They claim no bound for composites or derivatives, no
 nontrivial limit on four-space, and nothing for the former spin.
+
+## Map 1.13.0 candidate — six independently reviewed partial grades
+
+The previous Map 1.12.0 publication is archived, including its original
+program bytes under `history/map_1_12_0/programs/`. This candidate adds no
+new status, weight, acceptance criterion or regulator route.
+
+- Frozen predecessor ledger `d0211bca7fc5ae5ad32ab665b30d654d1ef4fca1`;
+  assessment `e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5`.
+- Scientific source main `22f2540e8a02c5f8868e7d11b88dc50c0c5981b6`,
+  tree `4b0a883eba32831ff115c425c633c2c1834b0562`; exact source tree/ancestry
+  archive from the verified preflight.
+- The Anthropic Claude evidence was reviewed by OpenAI Dot GPT-6 family:
+  [F01](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md)
+  and [five individual decisions](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md).
+  The [arithmetic addendum](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md)
+  corrects the earlier accidental confusion of credit and weight.
+- Candidate graded increase +31/20; completed-weight increase 0. Overlap
+  79.70 to 81.25, completed weight 59.40. Wilson remains 72.70/45.68;
+  native routes remain unchanged. The six accepted gates remain partial.
+- Formal implementation review and canonical publication require the
+  receipt-only workflow and all CI described in workflow §23. The existing
+  canonical publication remains unchanged until that review and publication.
+
