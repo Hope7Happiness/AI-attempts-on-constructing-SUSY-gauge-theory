@@ -27,7 +27,7 @@ no loss of old default grades with the evidence and qualifications
 below. Separately, on the new prescription I accept the B09
 argument at [common §§1–6](overlap_antiperiodic_common_dec25.md),
 blob **7b906167516995dad0b39bbe0d74309ae5ea4eb4**, for the
-scope in §5 below. The earlier blob ending in 5417 is superseded.
+scope in §5 below. The earlier blob beginning with 33464e87 is superseded.
 The two additional decisions for C14.2 and C18 have their own
 [review](overlap_ap_scope_dec25.md). These decisions require the
 same character throughout. None changes a grade for a theory
@@ -306,7 +306,7 @@ to B08.5 above.
   $(c_K/3)^{12V}$ at one chosen scale. Do not transfer this
   margin to a growing volume or to a comparison allowing
   different same-chirality covariances at each draw.
-* **D10.1.** Use [limits §§1–2](overlap_spin_limits_dec25.md)
+* **D10.1.** Use [limits §§1–2 and 5](overlap_spin_limits_dec25.md)
   with the open tile at fixed physical size. The boundary
   cost at positive mass is $Cn^3\beta^3$ for tile side
   $n$, independent of the number of tiles. The signed
@@ -315,7 +315,10 @@ to B08.5 above.
   original mass floor. The separate massless restrictions
   are not an absolute four-row saturation bound.
 * **E13.1.** A positive resolvent majorant alone would not
-  establish the residue. Pressure §§2 and 5 give the sharp
+  establish the residue. Retain [massless boxes (4)](overlap_massless_boxes_dec23.md)
+  with [addendum §1](overlap_antiperiodic_addendum_dec25.md)
+  as specified in R8. The common open tile proof is
+  in limits §1. Independently, pressure §§2 and 5 give the sharp
   rectangle moments, with density cost
   $C(1+\log\beta)^{33}\beta^{-3/2}$. This permits retaining
   $24 I_m\mathcal P_{\mu\nu}C^{-1}$ and the power $a^{3j'}$
