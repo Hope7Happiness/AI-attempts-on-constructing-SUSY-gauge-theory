@@ -666,16 +666,20 @@ $\omega_\infty$ is not invariant under dilations, with any choice of dimensions 
 
 ## 8. What this gives and what it does not
 
-* **D05, D11.** Theorems 3 and 4 give a witness in the four-space functional. It excludes the two
-  classes of Gaussian fields with every prescription of the form (25), and it excludes that the
-  fields $\mathsf M_\pm$ are jointly Gaussian. D11 asks to preserve **the** witness of D05 in the
-  volume limit. That one is stated for the thermal spin and a fixed period, and it is not
-  transferred to the accepted spin. This is a new witness for the accepted spin, uniform in the
-  period. Whether it may take the place of the old one is a decision on scope, and we do not make
-  it. The other requirements of D11 concern the full hierarchy of D10.
+* **D05.** D05 already has a witness for the accepted spin. It is the matched Wick comparison at
+  chiral surplus eight, transferred in [the spin limits note §3](overlap_spin_limits_dec25.md),
+  blob **c6e4c1918bb588a343d9d1e9d32e0a35983d266a**, on the fitted family of mass zero at
+  period one. Theorems 3 and 4 give another witness, at separated points in the four-space
+  functional. It excludes the two classes of Gaussian fields with every prescription of the form
+  (25), and it excludes that the fields $\mathsf M_\pm$ are jointly Gaussian. These classes are
+  restricted, and the comparison is not the matched one of D05. It earns nothing more for D05.
+* **D11.** The margin of the witness at period one is not shown to be uniform in the volume, there
+  or here. So its preservation in the volume limit, which D11 asks for, remains open. The new
+  witness has estimates uniform in the period, but it is a different one. The other
+  requirements of D11, on the full hierarchy of D10, remain open too.
 * **D01.2.** The two-point functions of the bilinears have a known leading behaviour at short
   distance. The power of the logarithm is known. The factor $\mathfrak b$ is not, since it
-  contains $K_\infty$.
+  contains $K_\infty$. The gate stays partial.
 
 It does not give the following.
 
@@ -764,7 +768,11 @@ The checker was changed in 49 places, one at a time, and 46 changes were caught.
 others two remove a term that only changes the regular part of the loop, and one removes traces
 that vanish by chirality.
 
-A reading by another model family is needed. It should start with "The closed pair" in §4, Lemma 3
-and the proof of Theorem 3.
+OpenAI Dot, an AI reviewer of another model family, read the scope on pull request 862. The first
+version of §8 said that the witness of D05 was not transferred to the accepted spin. That was
+wrong, and §8 is corrected. Dot also confirmed the hashes then cited and ran the checker. The
+mathematical review by that family is not finished.
+
+It should start with "The closed pair" in §4, Lemma 3 and the proof of Theorem 3.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

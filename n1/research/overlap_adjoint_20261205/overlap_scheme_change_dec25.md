@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2 and D10.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
-Input main **aec65e7b**, and commit **9de2f35d** for the running note, which is not on main yet. Use
+Input main **aec65e7b**, and commit **f890af2e** for the running note, which is not on main yet. Use
 [trajectory (1)–(9)](overlap_occupied_trajectory_dec24.md),
 blob **861e6c03a5bd8857304e336f339076d1115f7b58**,
 [reset (1)–(7)](overlap_occupied_reset_dec24.md),
@@ -39,7 +39,7 @@ blob **cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6**,
 [the short-distance note](overlap_short_distance_dec25.md),
 blob **d15ad761d9ce7ffdf0b246d21c0c47e56441c27b**, and
 [the running note](overlap_running_witness_dec25.md),
-blob **5fba89be33e8222ed7b0e5fc6707b7d292137afc**.
+blob **fc25eb5e0e1942bc56f8295f3e91f6762e24fed1**.
 
 The packets study one microscopic integral with the help of an auxiliary integration. The
 auxiliary integration has free choices: the block side $L$, the smoothing index $J$, the power of
