@@ -337,6 +337,17 @@ class OverlapSpin(unittest.TestCase):
             self.assertIn(lines["scale"], state(name)["hypothesis_checks"], name)
             self.assertIn("overlap_spin_axis_dec25.md", refs(name), name)
         self.assertIn("B08.5 and C16", refs("B08.2.2.2")["overlap_spin_criterion_dec25.md"])
+        for k in [key for key in tree if key.startswith("B08")] + ["B09", "C16"]:
+            self.assertIn("overlap_fitted_calibration_dec25.md", refs(k))
+            self.assertIn("overlap_fitted_calibration_review_dec25.md", refs(k))
+            self.assertIn("both prescribed distances at every i>=0, N>=1", checks(k))
+            self.assertIn("No uniform lower bound or equality with the separate K0 coupling", checks(k))
+            for key in ("H7", "H8", "H9", "H10", "H11"):
+                self.assertIn(lines[key], state(k)["hypothesis_checks"], k)
+        final = nodes(self.ledger)["B09"]["routes"][ROUTE]
+        self.assertIn(lines["scale"], final["hypothesis_checks"])
+        self.assertLessEqual({"overlap_fitted_calibration_dec25.md", "overlap_fitted_calibration_review_dec25.md"},
+                             {r["source"].rsplit("/", 1)[1] for r in final["closure_evidence"]})
         self.assertIn("vanishes at this mass for every coupling", state("B08.2.2.2")["closure_note"])
         note = " ".join((NOTES / "overlap_spin_criterion_dec25.md").read_text().split())
         self.assertIn("gives all absolute scales at once with one such $h$", note)
@@ -570,7 +581,7 @@ class OverlapSpin(unittest.TestCase):
         today = after["local_candidate"]["main_only_route_scores_before_the_merge_rational"]
         self.assertEqual(today[ROUTE], {"numerator": 0, "denominator": 1})
         waiting = {s["pull_request"] for s in local["evidence"] if s["availability"] == "expected_main"}
-        self.assertEqual(waiting, {845})
+        self.assertEqual(waiting, {845, 854})
         for name in ("README.md", "catalog.md"):
             self.assertIn("**Local candidate, not published.**", manager.products(local)[name])
         with self.assertRaises(coord.Invalid):
@@ -579,6 +590,15 @@ class OverlapSpin(unittest.TestCase):
         if self.has_commit(base):
             with self.assertRaisesRegex(ValueError, "not an ancestor"):
                 pins.archive_spin_sources(self.plan, base)
+
+    def test_only_a_plain_literal_receipt_can_change_the_reviewed_program(self):
+        receipt = {k: "fixture" for k in ("path", "commit", "blob_sha", "candidate", "reviewer")}
+        as_match = lambda line: re.fullmatch(r"(.+)", line)
+        self.assertEqual(pins.spin_receipt_assignment(as_match(repr(receipt))), "SPIN_CODE_REVIEW = None")
+        for text in ("{}", repr({**receipt, "additional": "field"}), repr({**receipt, "candidate": 1}),
+                     repr(receipt).replace("'fixture'", "str(1)", 1)):
+            with self.assertRaises(ValueError):
+                pins.spin_receipt_assignment(as_match(text))
 
     def test_a_receipt_needs_its_pinned_reviewer(self):
         if manager.SPIN_CODE_REVIEW is not None:
@@ -764,6 +784,16 @@ class OverlapSpin(unittest.TestCase):
             with self.subTest(change=change):
                 self.assertIn(message, " ".join(run(change)[1]))
         self.assertIn("not the reviewed one: coordination/manage.py", " ".join(run("program")[2]))
+        # Once a receipt is present, scientific diagnostics must still identify the affected record.
+        with patch.object(manager, "SPIN_CODE_REVIEW", self.receipt(folder, ledger, raw)):
+            for kind, message in (("hypothesis", "missing hypothesis line"), ("count", "leaf counts disagree")):
+                altered = copy.deepcopy(self.plan)
+                if kind == "hypothesis":
+                    altered["records"][10]["hypotheses"].remove("H2")
+                else:
+                    altered["retention_reviews"][1]["leaves"]["D"]["complete"] += 1
+                with self.subTest(kind=kind), patch.object(manager, "spin_plan", lambda: copy.deepcopy(altered)):
+                    self.assertIn(message, " ".join(manager.validate(manager.overlap_spin_ledger())))
         # A later change of a program is seen although the receipt is still valid.
         (folder / "manage.py").unlink()
         (folder / "manage.py").write_text((HERE / "manage.py").read_text() + "\n")

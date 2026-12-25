@@ -1537,7 +1537,7 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = 'fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab'
+SPIN_PLAN = '30764fb040f5d5f30a38180642aa8b5bdc6d2245'
 # The one commit of origin/main that contains every packet of the plan, as
 # {'commit': 40 digits, 'tree': 40 digits}. It is the merge of pull request 845, which holds
 # the criterion. While it was None only the explicit candidate path worked. Workflow section
@@ -1701,7 +1701,7 @@ def apply_spin_transfer(ledger, plan, ids):
         'availability_basis': 'Previous pins retained. The transfer notes of two model families, the criterion and the '
                               'reviews are added. Evidence that concerns the former spin only is replaced where the plan says so.',
         'assessed_main': ledger['assessed_main'],
-        'latest_scope_review_commit': plan['packets']['pr848']['commit'],
+        'latest_scope_review_commit': plan['packets']['pr854']['commit'],
     }
 
 
@@ -1824,7 +1824,8 @@ def overlap_spin_ledger(*, candidate=False, decisions=None, receipt=True):
             'state': 'local candidate before the merge, not published',
             'expected_on_main': [{'commit': p['commit'], 'pull_request': p['pull_request'],
                                   'paths': [i['path'] for i in p['sources'].values()]} for p in waiting],
-            'main_only_basis': 'The main-only totals count these sources as if they were merged.',
+            'main_only_basis': ('The main-only totals count these sources as merged. The diagnostic without them '
+                                'tests the proposed spin without its criterion. It leaves the frozen 1.11.0 intact.'),
         }
     apply_spin_transfer(ledger, plan, ids)
     if spin_words(ledger):
@@ -1870,12 +1871,13 @@ def validate_overlap_spin(ledger, *, candidate=False):
                     raise ValueError('reviewed evidence changed: ' + item['path'])
         if not candidate:
             pins['verify_spin_sources'](plan, SPIN_MAIN)
-        if SPIN_CODE_REVIEW is not None:
-            reviewed = pins['verify_review'](SPIN_CODE_REVIEW, spin=True)
-            spin_reviewed_bytes(reviewed, pins['SPIN_SOURCES_PIN'])
         neutral = overlap_spin_ledger(candidate=candidate, decisions=0)
         spin_neutrality(old, neutral, plan)
         spin_retention(neutral)
+        # Keep the specific scientific diagnostics available after a receipt has been installed.
+        if SPIN_CODE_REVIEW is not None:
+            reviewed = pins['verify_review'](SPIN_CODE_REVIEW, spin=True)
+            spin_reviewed_bytes(reviewed, pins['SPIN_SOURCES_PIN'])
         stages = ledger['scoring_revision']['stages']
         after = assess_graded(ledger)
         for key in ('route_scores_rational', 'main_only_route_scores_rational', 'headline_score_rational'):
@@ -1974,6 +1976,7 @@ def print_spin_stages(ledger):
             'stage': stage['stage'], 'map': stage['map_version'],
             'route_scores': {r: value(v) for r, v in stage['route_scores_rational'].items()},
             'main_only': {r: value(v) for r, v in stage['main_only_route_scores_rational'].items()},
+            'completed_weight': {r: value(v) for r, v in stage['completed_weight_rational'].items()},
             'headline': value(stage['headline_score_rational']), 'coverage': value(stage['cross_route_coverage_rational']),
             'grade_changes': [f'{c["route"]} {c["atom"]}: {grade_label(c["previous_grade"])} to {grade_label(c["grade"])}'
                               for c in stage['grade_changes']],
@@ -2244,7 +2247,7 @@ def assess_graded(ledger, *, frozen_availability=False):
     """Route score = sum of weight x grade over atomic route records (graded_v1)."""
     if any(s['availability'] == 'expected_main' for s in ledger['evidence']):
         # A local candidate. The declared totals count the waiting sources as merged. The
-        # totals on the main of today are reported next to them, so nothing is hidden.
+        # diagnostic with them removed concerns only this candidate spin.
         result = assess_graded(spin_relabel(ledger, 'assessed_main'), frozen_availability=frozen_availability)
         today = assess_graded(spin_relabel(ledger, 'open_pull_request'), frozen_availability=frozen_availability)
         result['local_candidate'] = dict(
@@ -2735,11 +2738,14 @@ def render_spin_section(ledger, result, names):
         out[:0] = [spin_candidate_note(result), '']
     out += ['The first step changes the finite volume of one route and awards nothing. Each later step is one new '
             'proof with its own scope review.', '',
-            '| Step | ' + ' | '.join(names.values()) + ' |', '|---|' + '---:|' * len(names)]
+            '| Step | ' + ' | '.join(names.values()) + ' | Overlap completed weight |',
+            '|---|' + '---:|' * (len(names) + 1)]
     labels = {'before': 'Map 1.11.0', 'transfer': 'New spin, no new decision'}
     for stage in revision['stages']:
         label = labels.get(stage['stage'], 'After ' + stage['stage'].replace('decision ', 'the decision on '))
-        out.append('| ' + ' | '.join([label] + [value(stage['route_scores_rational'][r]) for r in names]) + ' |')
+        scores = [value(stage['route_scores_rational'][r]) for r in names]
+        completed = value(stage['completed_weight_rational']['adjoint_overlap'])
+        out.append('| ' + ' | '.join([label, *scores, completed]) + ' |')
     if revision['proof_decisions']:
         out += ['', '| Decision | Weight | Authors of the proofs | Scope reviewers |', '|---|---:|---|---|']
         shared = {}

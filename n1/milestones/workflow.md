@@ -601,7 +601,9 @@ sole implementation receipt and canonical assessment with
 
 Read [the criterion](overlap_spin_1_12.md), [its first scope review](overlap_spin_scope_1_12.md),
 [the review by another model family](../research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md),
-[the group reviews](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md)
+[the group reviews](../research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md),
+[calibration on the fitted family](../research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md),
+[its review](../research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
 and [the data file](overlap_spin_1_12.json) together. The data file holds every changed
 text, the evidence that is added or replaced, and the three decisions. The program holds
 only the rules. A later correction of a record is a change of the data file and of its
@@ -632,6 +634,9 @@ python3 -I -B n1/milestones/manage.py stages
 review, came with pull request 845, merged as `5090196c`. `SPIN_MAIN` names that commit. Before
 the merge the constant was `None`, and only the flag `--candidate` gave a local result. That
 path still marks its output as not published, and the coordination check refuses it.
+The pre-merge diagnostic removes the criterion and the fitted calibration from the
+proposed spin. Its zero overlap credit says nothing about the published 1.11.0
+thermal score of 77.9. The fitted calibration in pull request 854 was merged before 845.
 
 **Publication order.**
 
@@ -641,7 +646,8 @@ path still marks its output as not published, and the coordination check refuses
    Archive it with
    `python3 -I -B n1/milestones/published_pin.py COMMIT overlap_spin_1_12.json` into
    `n1/milestones/overlap_spin_sources_pin_1_12.json`. The export refuses a commit that is
-   not on `origin/main` or does not descend from every packet.
+   not on `origin/main` or does not descend from every packet. The archived main tree
+   verifies the 48 new files and the eight retained references of the plan.
 3. Run `replay`, `render` and `check` without the flag, and commit. This is the candidate.
 4. An independent reviewer reads that exact commit. The review is the sole change of the
    next commit, at `n1/milestones/overlap_spin_implementation_review_1_12.md`. It has the
@@ -671,3 +677,5 @@ path still marks its output as not published, and the coordination check refuses
 
 `test_overlap_spin.py` rehearses steps 2 to 5 in a temporary folder with an invented reviewer,
 and rejects a refusal, another candidate, changed bytes and a commit with a further change.
+The same rehearsal exercises the scientific checks with the receipt installed. A missing
+hypothesis or group review must remain identifiable before the final comparison of bytes.

@@ -102,7 +102,8 @@
     "ae488a8fc812ecec4a2e87af6e2953581db3f38d",
     "d4dac36ccdb8453e8123b686bc9684f890570bc7",
     "59f5998d902ee52dbdd06c655a89f832ef7f74cc",
-    "b329954702f8c62bbd6e1d1aefb28d214a4cf109"
+    "b329954702f8c62bbd6e1d1aefb28d214a4cf109",
+    "c1d76fcfd30754881673454b7b068798d29496ec"
   ],
   "assessment_updates": [
     {
@@ -20440,6 +20441,26 @@
       "availability": "assessed_main",
       "pull_request": 845,
       "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+      "blob_sha": "1fbd0c51c182bddab88f20b469b104fd617e13bf",
+      "kind": "proof_note",
+      "id": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+      "commit": "c1d76fcfd30754881673454b7b068798d29496ec",
+      "availability": "assessed_main",
+      "pull_request": 854,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c1d76fcfd30754881673454b7b068798d29496ec/n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+      "blob_sha": "315e84e84d803eaff889b02c915dd3e517d4d185",
+      "kind": "scope_review",
+      "id": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+      "commit": "c1d76fcfd30754881673454b7b068798d29496ec",
+      "availability": "assessed_main",
+      "pull_request": 854,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c1d76fcfd30754881673454b7b068798d29496ec/n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md"
     }
   ],
   "milestones": [
@@ -24043,7 +24064,7 @@
         },
         "adjoint_overlap": {
           "status": "complete",
-          "closure_note": "All five parts hold together on the fitted adjoint overlap trajectory with spin antiperiodic on all four axes. Section 4 of the Ward note gives the local reading declared in B08.1 on that trajectory, with a nonzero fitted determinant and the exact root at every depth and period. Section 5 of the transfer note applies the full normalized response and the compatible interacting coupling to the same family that carries the critical locality, source and soft-mass identification. The exact Ward and local zeros hold before the limits at both sink distances. The absolute determinant bound of B08.2 holds on the family of the calibration note, where the tuning of B08.3 and the trajectory of B08.4 are. On the fitted trajectory itself both readings have absolute scales at almost every target, by section 3 of the criterion review. They are fixed before the target is chosen and are not computed. The parent has no separate credit.",
+          "closure_note": "All five parts hold together on the fitted adjoint overlap trajectory with spin antiperiodic on all four axes. Both prescribed distances use the same local reading, bare parameters and target. Fitted calibration (4)–(7) gives absolute physical determinant and slope bounds before both limits and covers the exact root and kinetic refit on the family of the critical locality, full source response and local soft-mass identification. The separate K0 construction also covers the additional admitted even cutoffs. This parent has no separate credit.",
           "closure_evidence": [
             {
               "source": "fa5e0d36e373b01952b391adfb7ee3b9868d26a5:n1/research/overlap_adjoint_20261205/overlap_charged_calibration_dec25.md",
@@ -24174,11 +24195,21 @@
               "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
               "sections": "3, item 1",
               "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+            },
+            {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+              "sections": "1–6",
+              "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+            },
+            {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+              "sections": "Signed decision",
+              "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
             }
           ],
           "hypothesis_checks": [
             "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts.",
-            "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note for B08.5, and beta_N = 4 log N / K0 on the admitted cutoffs for B08.2 to B08.4.",
+            "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
             "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2 and 3; axis note, section 5, fitted sequence; integration note; repair note, sections 1 and 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
             "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
             "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -24188,7 +24219,7 @@
             "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
             "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
             "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
-            "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+            "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
             "Use one full-measure target with the stated exclusions, the original collar and half overlap, periodic links, spin antiperiodic on all four axes and trivial center background. Use the fitted inverse coupling minus twice the collar slope, the prescribed wave and all current defect terms of the local reading, with the weights f at the distance rho_0 and f(y/3^i) at the distance rho_0 3^i. Keep the original factor of inverse microscopic spacing.",
             "Use the weak-chart logarithm on the nonzero occupied line and the complete flagged representation elsewhere, with all ranks, six regular link derivatives, fitted physical source budgets, shared noise and mixed contacts. Use the normalized critical estimates at each fixed period with their cutoff onsets. The analytic Ward comparison can have cutoff-dependent radii because the trajectory has exact zeros."
           ],
@@ -25337,15 +25368,31 @@
                   "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                   "sections": "3, item 1",
                   "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                  "sections": "1–6",
+                  "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                  "sections": "Signed decision",
+                  "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                 }
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Ward (1)–(3) state the prescription, its domain and its exact response.",
-                "Mass and coupling of this record: every positive beta at which the fitted determinant is nonzero, for real m near zero as in the quotient rule.",
+                "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                 "One weight phi(y) = max(0, rho_0^2/16 - |y - rho_0 e_4|^2) with one rational rho_0 <= 1/4, normalized to unit sum on each grid. At side l the reading uses phi(y/l). It is fixed once for all cutoffs and periods. This part holds for every such rho_0.",
+                "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                 "Torus with trivial center background and spin antiperiodic on all four axes, original clover, positive beta, full Grassmann and Haar integrations, and nonzero fitted determinant. The local reading replaces the former sum over a whole time slice, which would depend here on the position of the spatial cut."
               ],
               "excluded_claims": [
@@ -25353,7 +25400,12 @@
                 "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                 "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                 "No nontrivial center flux in the vacuum.",
-                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                "No positivity at a finite cutoff."
               ],
               "next_action": "Bound the two unrestricted massless readings on a common coupling family.",
               "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -25621,25 +25673,45 @@
                   "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                   "sections": "3, item 1",
                   "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                  "sections": "1–6",
+                  "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                  "sections": "Signed decision",
+                  "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                 }
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+                "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                 "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
-                "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+                "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                 "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
               ],
               "excluded_claims": [
                 "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                 "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                 "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                 "No nontrivial center flux in the vacuum.",
-                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                "No positivity at a finite cutoff."
               ],
               "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
               "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -26147,7 +26219,7 @@
                 },
                 "adjoint_overlap": {
                   "status": "complete",
-                  "closure_note": "One computable common K0 gives positive partition and regular physical Ward domains of the local reading at every admitted even cutoff, with all finite source coefficients.",
+                  "closure_note": "On the fitted trajectory the partition and both ball readings have the regular domains of fitted calibration (5), with all finite source coefficients retained. One computable common K0 also supplies the independent domains on the other admitted even cutoffs.",
                   "closure_evidence": [
                     {
                       "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
@@ -26198,24 +26270,45 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.1 and B08.2.2.1. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -26749,25 +26842,45 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
-                    "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -27005,24 +27118,45 @@
                           "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                           "sections": "3, item 1",
                           "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                        },
+                        {
+                          "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                          "sections": "1–6",
+                          "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                        },
+                        {
+                          "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                          "sections": "Signed decision",
+                          "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                         }
                       ],
                       "hypothesis_checks": [
                         "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                        "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                        "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                         "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.1 and B08.2.2.1. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                         "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                         "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                         "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                        "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                        "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                        "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                        "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                        "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                        "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                         "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                        "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                        "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                       ],
                       "excluded_claims": [
                         "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                         "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                         "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                         "No nontrivial center flux in the vacuum.",
-                        "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                        "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                        "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                        "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                        "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                        "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                        "No positivity at a finite cutoff."
                       ],
                       "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                       "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -27342,7 +27476,7 @@
                     },
                     "adjoint_overlap": {
                       "status": "complete",
-                      "closure_note": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator vanishes at this mass for every coupling, so the finite cutoff losses suffice for this exact tuning method. It is not zero on a whole mass disk. The mass tuning and the compatible trajectory of B08.4 use the coupling data of B08.2.1 themselves. On the fitted trajectory of C16 the same local reading, scaled by the side, has an absolute scale at almost every target, and the zero numerator again makes its losses sufficient.",
+                      "closure_note": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite responses are defined. The numerator vanishes at this mass for every coupling. Both ball readings have the absolute bounds of fitted calibration (4)–(7) at one common physical target. These bounds include the actual tuning domain and the compatible trajectory of B08.4, even with the kinetic refit. The zero at m=0 does not extend to a mass disk.",
                       "closure_evidence": [
                         {
                           "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
@@ -27393,25 +27527,45 @@
                           "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                           "sections": "3, item 1",
                           "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                        },
+                        {
+                          "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                          "sections": "1–6",
+                          "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                        },
+                        {
+                          "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                          "sections": "Signed decision",
+                          "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                         }
                       ],
                       "hypothesis_checks": [
                         "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                        "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note. On the fitted trajectory of C16 the absolute scale named below applies.",
+                        "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                         "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2 and the paragraph on B08.5 and C16; axis note, section 5, fitted sequence. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                         "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                         "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                         "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
-                        "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+                        "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                        "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                        "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                        "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                        "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                        "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                         "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                        "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                        "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                       ],
                       "excluded_claims": [
                         "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                         "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                         "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                         "No nontrivial center flux in the vacuum.",
-                        "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                        "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                        "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                        "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                        "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                        "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                        "No positivity at a finite cutoff."
                       ],
                       "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                       "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -27535,24 +27689,45 @@
                   "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                   "sections": "3, item 1",
                   "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                  "sections": "1–6",
+                  "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                  "sections": "Signed decision",
+                  "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                 }
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 4: this parent follows from its parts. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                 "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                 "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
               ],
               "excluded_claims": [
                 "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                 "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                 "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                 "No nontrivial center flux in the vacuum.",
-                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                "No positivity at a finite cutoff."
               ],
               "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
               "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -27867,24 +28042,45 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -28095,25 +28291,46 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
                     "In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -28314,24 +28531,45 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -28565,25 +28803,46 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
                     "In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -28764,24 +29023,45 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -28975,25 +29255,46 @@
                       "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                       "sections": "3, item 1",
                       "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                      "sections": "1–6",
+                      "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                    },
+                    {
+                      "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                      "sections": "Signed decision",
+                      "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                     }
                   ],
                   "hypothesis_checks": [
                     "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                    "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                    "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                     "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                     "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                     "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                     "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
                     "In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.",
+                    "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                    "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                    "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                    "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                    "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                    "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                     "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                    "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                    "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
                   ],
                   "excluded_claims": [
                     "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                     "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                     "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                     "No nontrivial center flux in the vacuum.",
-                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                    "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                    "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                    "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                    "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                    "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                    "No positivity at a finite cutoff."
                   ],
                   "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
                   "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -29103,7 +29404,7 @@
             },
             "adjoint_overlap": {
               "status": "complete",
-              "closure_note": "One single computable K0 and the exact m_N=0 sequence give a compatible interacting bare trajectory throughout the admitted even cutoffs and physical units, with zero additive shift.",
+              "closure_note": "At one target and the actual fitted couplings the critical mass is exactly zero, within the calibrated response disks at every required period and positive depth. The additional admitted even cutoffs have the independent common K0 construction with the same zero additive shift.",
               "closure_evidence": [
                 {
                   "source": "f5a70c8095f2c7d8b055e1ace2926872500021e4:n1/research/overlap_adjoint_20261205/ward_mass_calibrated_domains.md",
@@ -29154,24 +29455,45 @@
                   "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                   "sections": "3, item 1",
                   "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                  "sections": "1–6",
+                  "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                  "sections": "Signed decision",
+                  "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                 }
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. Calibration (1)–(4) select one K0 and give the determinant bound for the new weight.",
-                "Mass and coupling of this record: beta_N = 4 log N / K0 on the admitted cutoffs, at m = 0 and on the interval 0 <= m <= r_N of the calibration note.",
+                "Mass and coupling of this record on the common family are m=0 and beta_N-2 kappa from C16. Both local probes use the finite mass domains of fitted calibration (5)–(7). On the additional admitted even cutoffs the independent K0 result uses beta_n=4 log n/K0 and the mass interval of calibration (4).",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 3, B08.2.2.2, B08.3.1–6 and B08.4. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
                 "The weight phi of B08.1 for one rational rho_0 that is small enough for section 3 of the Ward note. This number exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are nonzero. Exact algebraic arithmetic decides this at each N, and all even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
+                "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
+                "Equal sides 3^i, a_s = 1/(n_0 L^s), n_0 >= n_* and large as in the trajectory, one target x_* in a set of full measure, bare mass zero.",
+                "Gauge condition at 2 pi e_0. Wave condition (1) of the hierarchy note at plus and minus pi (1,1,1,1). Third condition: the local reading vanishes, with f = phi of B08.1 at the fixed distance rho_0 in place of the former reading at one third. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed.",
+                "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
+                "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
+                "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
                 "Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.",
-                "Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling."
+                "On the added logarithmic family take a single K0 with beta_N = 4 log N / K0 and m_N=0. On the common fitted trajectory the gauge and wave outputs are prescribed. The complete normalized finite source response is retained on each family."
               ],
               "excluded_claims": [
                 "No B08.5 renormalized local-mass identification or fixed-resolution physical source bound; no RG reentry, supersymmetric continuum or different regulator.",
                 "No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.",
                 "No finite-volume supercharge, Witten index or unbroken supersymmetry identity.",
                 "No nontrivial center flux in the vacuum.",
-                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves."
+                "No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.",
+                "No bound below the onsets. No constant uniform in the observation cube or in the auxiliary level.",
+                "No lower bound uniform in the cutoff for delta(0), m'(0) or tau_1(0) of the local reading. No uniqueness of the root. No agreement with the slice reading away from m=0.",
+                "No cutoff-dependent gauge multipliers, composites or derivative bilinears.",
+                "No unrestricted volume limit at fixed spacing. No bound on the whole growing auxiliary array. No separately resolved renormalized index projection. No complete composite hierarchy of D03, D04, D07 and D10.",
+                "No positivity at a finite cutoff."
               ],
               "next_action": "Control the preserved physical normalized source hierarchy on the actual critical trajectory and identify the full local output mass.",
               "completion_status_review": "b329954702f8c62bbd6e1d1aefb28d214a4cf109:n1/milestones/overlap_spin_scope_1_12.md"
@@ -29446,11 +29768,21 @@
                   "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md",
                   "sections": "3, item 1",
                   "scope": "Separate internal review of group A–C by OpenAI Codex GPT-6 /root/heat_audit, accepted."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+                  "sections": "1–6",
+                  "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+                },
+                {
+                  "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+                  "sections": "Signed decision",
+                  "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
                 }
               ],
               "hypothesis_checks": [
                 "Majorana field antiperiodic on all four axes. Transfer note, section 2, row 3; section 5: the statement is replaced by the local Ward reading and proved directly for this spin. The two changes are the weights at rho_0 and rho_0 3^i and the average over the sixteen momenta (2).",
-                "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note, with coupling and target selected for this spin.",
+                "Mass and coupling of this record are m=0 and beta_N-2 kappa of C16, with both probes and the kinetic refit of fitted calibration (5)–(7).",
                 "Second transfer for this spin, by OpenAI Codex GPT-6 /root: criterion review, section 2; 3, the paragraph on B08.5 and C16; finite law note, section 5, B08.5; axis note, section 5, fitted sequence; integration note; repair note, sections 1 and 2. Group A–C is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.",
                 "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
                 "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
@@ -29459,7 +29791,7 @@
                 "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
                 "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
                 "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
-                "Absolute scale on the fitted trajectory of C16, with the inputs of that record. For every regulator and each of the two readings, and for each integer h, a dyadic threshold is fixed before the target is chosen, by the measure of a sublevel set. Almost every target x_* admits one h for the whole family. The disk and response bounds of the calibration then hold at the fitted coupling. The thresholds exist and are not computed. No relation between the fitted coupling and K0 is claimed.",
+                "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
                 "Use one full-measure target with the stated exclusions, the original collar and half overlap, periodic links, spin antiperiodic on all four axes and trivial center background. Use the fitted inverse coupling minus twice the collar slope, the prescribed wave and all current defect terms of the local reading, with the weights f at the distance rho_0 and f(y/3^i) at the distance rho_0 3^i. Keep the original factor of inverse microscopic spacing.",
                 "Use the weak-chart logarithm on the nonzero occupied line and the complete flagged representation elsewhere, with all ranks, six regular link derivatives, fitted physical source budgets, shared noise and mixed contacts. Use the normalized critical estimates at each fixed period with their cutoff onsets. The analytic Ward comparison can have cutoff-dependent radii because the trajectory has exact zeros."
               ],
@@ -30013,6 +30345,16 @@
               "scope": "The renormalized local action."
             },
             {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+              "sections": "1–6",
+              "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+            },
+            {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+              "sections": "Signed decision",
+              "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
+            },
+            {
               "source": "d4dac36ccdb8453e8123b686bc9684f890570bc7:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md",
               "sections": "1, 2, 4, 6 and 8",
               "scope": "Separate scope review of B09 by Claude Opus 5.6, separate scope reviewer (Anthropic Claude). Complete, conditional on the hypotheses of its section 6. The common note must be blob 7b906167516995dad0b39bbe0d74309ae5ea4eb4."
@@ -30043,6 +30385,7 @@
             "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
             "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
             "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
+            "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
             "The cutoffs are those of target section 2, or of continuation section 4 for the full norm. The onsets depend on the period, the compact set and the fixed data.",
             "The observations are compact, at fixed auxiliary resolutions and at all permitted measured depths. The external center background is trivial, with every admitted component kept.",
             "C17 for this spin is an input. The packets of 24 and 25 December and their November inputs are upstream dependencies that the reviewers did not prove again. The modified local integration lemmas of C16 and C17 are written out in overlap_spin_gaussian_dec25.md, relative to the real Wilson and occupied matrix estimates that it names.",
@@ -37939,6 +38282,16 @@
               "source": "59f5998d902ee52dbdd06c655a89f832ef7f74cc:n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md",
               "sections": "4",
               "scope": "Record retained at its old grade on this spin."
+            },
+            {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md",
+              "sections": "1–6",
+              "scope": "Absolute determinant and slope on the same fitted family at both distances. The exact zero is in the response domain, including on the kinetic refit."
+            },
+            {
+              "source": "c1d76fcfd30754881673454b7b068798d29496ec:n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md",
+              "sections": "Signed decision",
+              "scope": "Independent internal scientific review of the B08 conjunction by OpenAI Codex GPT-6 /root/heat_audit."
             }
           ],
           "hypothesis_checks": [
@@ -37952,6 +38305,7 @@
             "The cutoff sequence of the target, with onsets that depend on the side and on the compact set.",
             "The November inputs with the changes listed in section 5 of the hierarchy note. The integration note (overlap_spin_gaussian_dec25.md) writes the modified lemmas out, relative to the real Wilson estimates and the occupied matrix estimates that it names. Those estimates stay inputs.",
             "Where a permutation of axes is used, the instruction law and the repair map are covariant under signed permutations. This is proved in sections 1 and 2 of overlap_spin_repair_dec25.md.",
+            "On the fitted trajectory of C16 use both prescribed distances at every i>=0, N>=1. A terminating rational cubature procedure defines dyadic lower bounds at each regulator before choosing the target. Almost every target admits one integer j for the entire family. The determinant, integrated slope and analytic response disks in fitted calibration (4)–(7) apply to this same fit. The target and cubature values are not computed. No uniform lower bound or equality with the separate K0 coupling is claimed.",
             "Use one massless adjoint Majorana, half overlap, smooth collar, probability Haar and positive Berezin exponent. Links are periodic and spin is antiperiodic on all four axes. Take L a sufficiently large power of three, n_0 = 32 times 3^j_0 at least n_* and sufficiently large as in trajectory section 1 and a_s = 1/(n_0 L^s). The physical sides are 3^i for i >= 0. The real target is fixed outside the exceptional Ward set of the local reading. The bare coefficient can depend on volume.",
             "Use the actual stationary subtractions and full fitted scalar and two-excitation readings at terminal spacing 1/n_0. Apply the smooth auxiliary integration after forming any measured word. The marked ternary images remain distinct. Use the fixed tests, complex coupling bands, short lifted zeros and adjacent array bounds of reset and the joint covariance on the held-real chart."
           ],
@@ -57257,7 +57611,7 @@
     "date": "2026-12-25",
     "timezone": "UTC",
     "human_operator": "Li Botao",
-    "implementation_author": "Claude Opus 5.6 (Anthropic)",
+    "implementation_author": "Claude Opus 5.6 (Anthropic), with publication and evidence checks by OpenAI Codex GPT-6 /root",
     "review_status": "pending",
     "distinct_code_review": "pending",
     "parent_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
@@ -57265,7 +57619,7 @@
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab",
+    "criteria_and_decisions_blob": "30764fb040f5d5f30a38180642aa8b5bdc6d2245",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -65055,7 +65409,7 @@
       "spin": "Majorana field antiperiodic on all four axes. Links periodic. Limits on tori with equal sides.",
       "availability_basis": "Previous pins retained. The transfer notes of two model families, the criterion and the reviews are added. Evidence that concerns the former spin only is replaced where the plan says so.",
       "assessed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
-      "latest_scope_review_commit": "59f5998d902ee52dbdd06c655a89f832ef7f74cc"
+      "latest_scope_review_commit": "c1d76fcfd30754881673454b7b068798d29496ec"
     }
   },
   "main_publication": {
