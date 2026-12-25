@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-12-25",
-  "observed_main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
+  "observed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "654b1ae81f035f97518c09bbdc6d12655409e0ec",
-    "branch": "work/305-overlap-mixed-grade-20261225",
-    "pull_request": 831,
+    "commit": "2e9f966ed6ed4567bc7ddc4ab3e0952cf8a0ed4e",
+    "branch": "work/305-map-1-12-assessment-20261225",
+    "pull_request": 851,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "assessed_main": "99fabaa6358c94d304ef8b7bf80f935106373b6e",
-    "proof_commit": "99fabaa6358c94d304ef8b7bf80f935106373b6e"
+    "assessment_blob": "f33d275f63b952a9efb7b1fd4ff9b2cdf6245eff",
+    "assessed_main": "5090196cc6b49df46bfafeb042fb90cf38fcc644",
+    "proof_commit": "5090196cc6b49df46bfafeb042fb90cf38fcc644"
   },
   "routes": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "adjoint_overlap",
       "title": "Adjoint overlap [ACTIVE PARALLEL]",
-      "scope": "Independent complete one-adjoint-Majorana overlap measure with the donor normalization, admissible SU(2) gauge weight and thermal boundary prescription. No inherited Wilson evidence or pooled credit. All current atomic closure sources have been verified on the assessed main or its ancestors."
+      "scope": "Independent complete one-adjoint-Majorana overlap measure with the donor normalization, admissible SU(2) gauge weight and spin antiperiodic on all four axes of the finite torus (map 1.12.0). The thermal prescription of map 1.11.0 stays readable in its frozen history. No inherited Wilson evidence or pooled credit. All current atomic closure sources have been verified on the assessed main or its ancestors."
     }
   ],
   "pull_requests": [
