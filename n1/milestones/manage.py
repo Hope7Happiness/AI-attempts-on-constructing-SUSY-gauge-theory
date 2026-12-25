@@ -1543,7 +1543,13 @@ SPIN_PLAN = 'fb1bf8ef66fe159b09df6a3808bbbd6e758c08ab'
 # the criterion. While it was None only the explicit candidate path worked. Workflow section
 # 22 gives the order.
 SPIN_MAIN = {'commit': '5090196cc6b49df46bfafeb042fb90cf38fcc644', 'tree': 'ecaaa9bda578a9d67595422a6a8eb423166248b0'}
-SPIN_CODE_REVIEW = None
+SPIN_CODE_REVIEW = {
+    'reviewer': 'Dot (OpenAI model family; independent AI review)',
+    'candidate': '644d0ccf8fe9b6580507353b275402a12b45794a',
+    'commit': '9e20db3c10313d8f689e57d45c67abe6d2c720f3',
+    'path': 'n1/milestones/overlap_spin_implementation_review_1_12.md',
+    'blob_sha': '78c5208c4a71ee5c6a8dcd71c475380e49d6a6c8',
+}
 # Maps whose active routes need a direct reference on main for main-only credit.
 LIVE_MAPS = ('1.11.0', '1.12.0')
 SPIN_WORDS = re.compile(r'\bAP\b|thermal|temporal-antiperiodic|periodic (?:space|gauge/spatial)|antiperiodic (?:spin )?time')

@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.12.0 · assessed 2026-12-25.**
 
-**Map 1.12.0: graded credit; assessment state: proposed.**
+**Map 1.12.0: graded credit; assessment state: reviewed.**
 
 The finite volume of the adjoint overlap route is now a torus with the Majorana field antiperiodic on all four axes. Every record of the route is rewritten for it from the transfer notes, with no change of a weight, an identifier, a dependency, a shared clause or another route. This step awards nothing. Three new decisions on C18, C14.2 and B09 are applied afterwards and are listed separately.
 

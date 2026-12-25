@@ -123,7 +123,7 @@ SPIN_REVIEW_PATH = 'n1/milestones/overlap_spin_implementation_review_1_12.md'
 SPIN_REVIEW_PIN = 'n1/milestones/overlap_spin_implementation_pin_1_12.json'
 SPIN_SOURCES_PIN = 'n1/milestones/overlap_spin_sources_pin_1_12.json'
 # The identity of the reviewer of the implementation. It is set together with the receipt.
-SPIN_REVIEWER = None
+SPIN_REVIEWER = 'Dot (OpenAI model family; independent AI review)'
 # Files that the receipt must name with their blobs. The programs must stay as reviewed.
 SPIN_PROGRAMS = ('n1/milestones/manage.py', 'n1/milestones/published_pin.py', 'n1/milestones/test_overlap_spin.py',
                  'coordination/manage.py')
