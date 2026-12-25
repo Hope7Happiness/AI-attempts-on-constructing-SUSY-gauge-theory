@@ -4,7 +4,7 @@
 Task overlap-adjoint-20261205. Adjoint overlap B09, C18 and D07.2.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
 Use [step (1)–(4)](overlap_gram_step_dec25.md)
-through **915427225c88fd593a6d1458649ab4e8925ec6c1**.
+through **319bd014f576ce5bfe9dd5a43df6ef0558757ae5**.
 Keep the original comparison increments, target
 and domains of [trajectory (1)–(6)](overlap_occupied_trajectory_dec24.md).
 In particular $x_j=x+j\ell$, $c_j$ is the center of
