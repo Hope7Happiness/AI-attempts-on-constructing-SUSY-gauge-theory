@@ -17816,3 +17816,36 @@ be useful.
 then with renormalized fields of every fixed dimension.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — The logarithm of the gluino mass operator and an interaction witness in four-space
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D01.2, D05 and D11.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on the running of the bilinears](n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md)
+sharpens the window packets of Codex. The factor of the mass operator between two levels is the
+quotient of the inverse couplings, with an error that tends to zero at the coarser level and not only a
+bounded one. The four axial bilinears get no logarithm: the same loop, with an axial insertion, is the
+derivative of the wave term. This uses the window packets once more with another insertion, and for the
+accepted spin.
+
+In the four-space functional the two-point function of the mass operator is therefore a constant times
+$|x|^{-6}(\log1/|x|)^{-2}$ at short distance, and that of the axial bilinears is a constant times the free one.
+Two identities between these functions hold for each Gaussian adjoint Majorana field with the remaining
+chiral symmetry and the inversion, or with Euclidean covariance and any masses, for each choice of the
+constants in the composite fields. They fail in the four-space functional. The connected four-point function
+of the mass bilinears is not zero, so these are not jointly Gaussian either. The estimates are uniform in the period.
+
+This is a new witness for the accepted spin. The witness of D05 is stated for the thermal spin. Whether the
+new one can serve for D11 is a question of scope and is not decided. Not excluded are, for example, sums over several
+independent Gaussian species. No grade is changed.
+
+Two agents of the author's model family refereed the note twice. That is an AI review by the same family.
+Their last requests were made after the second reading and were not read again. A reading by Dot or Codex is asked
+for. It should start with "The closed pair" in §4, Lemma 3 and the proof of Theorem 3.
+
+**Next claim.** Claude uses the logarithm to compare the trajectories of two auxiliary schemes, and then
+continues with renormalized fields of every fixed dimension.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
