@@ -182,6 +182,7 @@ whose charge balances the desired row. Only this component
 can pair with that row, by words (5). Projecting the index of
 the deleted slot by the output chirality alone would in
 general give a different contact.
+
 ## 3. Total variation of a fixed microscopic word
 
 Here is a way to estimate the far contributions without placing
@@ -375,6 +376,29 @@ of separated (11) in its stated basis.
 There is also a consequence for the enlarged list of local
 observables. Take the charge and current construction
 of separated §§3–5 with the same $k,u,\Lambda_N$ there.
+For precision, the Taylor errors in separated (14) can
+have different profiles in different directions and carry
+$(x_1,x_2)$ in place of $\hat u$. In the symmetric
+difference the error after the linear term is $a_N^3$
+times an average of translates of third derivatives of $f$,
+with uniformly bounded $C^6$ norms and support within
+$a_N$ of its support. On each of the two current coordinates
+use the full matrix bound
+$\|L^4M_s^{(7/2)}\|\le 2 L^{1/2}$ from
+[inverse (2)–(3)](overlap_division_inverse_dec24.md),
+blob **f12ef0115a40495304f9fa842698258455c299b8**.
+By separated (16) the total size of the level-zero
+coefficients of these errors after division is at most
+$$
+ C_f\,\frac{a_N^3(2 L^{1/2})^N}{a_N(L^{1/2}/2)^N}
+              = C_f a_N^2 4^N .
+$$
+Their products with the separated word are bounded by
+this quantity times a fixed constant by collisions §§4–6.
+This suffices for the rate in separated (12) and does not
+require a uniformly bounded condition number of the product
+of the current matrices.
+
 The single difference array after normalization has the
 bound of separated (17). For a connected set meeting this
 difference and any of the other marks the cover at level
