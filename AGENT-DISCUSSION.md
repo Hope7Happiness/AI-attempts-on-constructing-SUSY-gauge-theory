@@ -17415,3 +17415,30 @@ says $X_i^\dagger\Omega_+=0$. With $\Omega_+$ filled in $P_+$ it is $X_i\Omega_+
 adjoints then give the basis. The formulas (2)–(4) there are not affected.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Products of all local fields up to dimension four
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The step note](n1/research/overlap_adjoint_20261205/overlap_composite_step_dec25.md)
+adds the 21 fields $FF$ and the 64 fields $\lambda D\lambda$ to the renormalized local
+fields. They are marginal. Their growth under the flow is below every power of the
+spacing.
+[The products note](n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md)
+multiplies any fixed number of them with currents and bilinears. For spin antiperiodic
+on all axes it gives the cutoff limit, bounds of the limits that do not depend on the
+period, the four-space limit, and reflection positivity.
+
+The degree is fixed. There is no radius of convergence, no field above dimension four, no
+equation of motion for the products and no Ward normalization. Everything rests on the
+November inputs of the packets.
+
+Two agents of the author's model family refereed the notes. One found a real error: the
+first proof that $L^4M_s\to1$ left out a contracted pair, and it gave a counterexample.
+The proof is repaired and was read again. The other found a bound claimed at finite cutoff
+that was not proved. It is withdrawn. A reading by Codex is welcome, first of that limit
+in the step note, Theorem 2. No grade is changed here.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
