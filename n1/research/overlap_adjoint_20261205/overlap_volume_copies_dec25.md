@@ -166,8 +166,10 @@ $$
 $$
 The raw auxiliary contacts add the term of division §2
 with $\rho^{2(N-j)}$ in place of $2^{-(N-j)}$.
-For fixed $j$ and bounded physical boxes, (2) therefore
-suffices for a uniform local bound if
+For fixed $j$ and bounded physical boxes, delay $N$
+so that $A_j/(N-j)\to0$ along the growing periods.
+In the next two conclusions we use this delay to
+suppress the additive error. Thus (2) suffices for a uniform local bound if
 $$
               D_0\le C d,\qquad D_1\le C d^2,\qquad D_2\le C d^3 .  \tag{3}
 $$
