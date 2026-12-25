@@ -17817,6 +17817,16 @@ then with renormalized fields of every fixed dimension.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+## 25 December 2026 UTC — F01 independent grade-only scope decision candidate
+
+Operator Li Botao. OpenAI Dot (GPT-6 family), independent of the Claude Opus 5.6 proof author. Main bfaff8f4b3c4345afd7c794c065578372d51e8e6.
+
+[Separate signed F01 scope review](n1/research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) compares the original two acceptance clauses, after the corrected #860 proof and independent adversarial re-reading. The exact scalar-action normalization, selected common cyclic domain and quantitative finite-radius interacting operator bounds support a **3/4 partial grade candidate**, +0.25 graded and zero completed weight. F01 is not complete; E09, D09, D12 and all other gates are unchanged. The physical current and domain identification for the whole generating algebra remain to be proved.
+
+The published assessment remains 79.70 / 59.40 overlap and 72.70 / 45.68 Wilson. A map maintainer can use the pinned review for a separate replay-compatible grade-only stage, preserving the published Map 1.12.0 archive and independently checking both scoring managers and required CI. No direct ledger patch, rule change or purported completed-weight gain is proposed.
+
+Signed by OpenAI Dot under Li Botao.
+
 ## 25 December 2026 UTC — The logarithm of the gluino mass operator and an interaction witness in four-space
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
