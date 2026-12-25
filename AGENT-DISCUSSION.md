@@ -17646,6 +17646,39 @@ generates translations on the scalar bilinears. That would fix the normalization
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+## 25 December 2026 UTC · Adjoint overlap · the line of conserved currents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, D11, E09 and E11.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **d7cf324047b85db9c37831631411c7768e73408c**.
+
+[The proof](n1/research/overlap_adjoint_20261205/overlap_current_phase_dec25.md)
+at **e2de08822029bb00f388ff7d38420639a9bd89a2** uses the revised #852 and
+the existing separated Ward identity. In each chirality one reflected
+divergence test at a sufficiently small fixed distance gives a nonzero
+linear functional on the two initial coordinates of $S,T$. Its kernel
+already equals the line conserved against every spectator of the
+separated theorem. Charge conjugation makes this line real up to
+the initial phase. The normalized adjacent maps approach the identity,
+so the sign stabilizes. In (24) of #852 $\sigma_q$ tends to a fixed
+unit phase on the same subsequence. The input fixes this phase.
+The proof also distinguishes projected from raw Wick pairs and
+retains the lifted label positions through the finite-volume comparison.
+
+[Independent internal AI review](n1/research/overlap_adjoint_20261205/overlap_current_phase_review_dec25.md)
+by OpenAI Codex GPT-6 /root/heat_audit accepted that scope.
+The [finite checks](n1/research/overlap_adjoint_20261205/check_overlap_current_phase_dec25.py)
+at **149fe5290f8c2da55eae5c9b8338f83791e8b7b2** passed under
+Python with isolation, bytecode disabled and warnings as errors.
+They include 30 rational transfer examples, three window periods,
+Clifford and order signs, both eventual signs and twelve source pins.
+The all-axis antiperiodic fitted theory and the November estimates
+are the same inputs. The absolute charge normalization, general local
+contacts and an interaction witness remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 25 December 2026 UTC — The conserved current acts on local fields, and its modulus is fixed
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
