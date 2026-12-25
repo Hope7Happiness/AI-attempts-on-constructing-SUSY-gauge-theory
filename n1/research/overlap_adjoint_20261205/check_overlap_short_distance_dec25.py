@@ -2,7 +2,8 @@
 """Finite checks for overlap_short_distance_dec25.md.
 
 They test free fields, Gaussian algebra and the exponents. They do not test an
-estimate of the packets, a limit of the interacting integral or Lemma 3.
+estimate of the packets, a limit of the interacting integral or the
+replacements in Lemma 3 for the interacting step.
 """
 import itertools
 import math
@@ -452,6 +453,143 @@ def check_budget():
     fail_unless(20 * log_x * 5 * 60.0 ** 2 - log_x / 2 > 0, "u=1 is not allowed")
 
 
+# ---------------------------------------------------------------- model forms and tree tags
+def check_axial_strips(rng, reach=2):
+    """(12b): a potential in the axial gauge is the sum of the curl over a strip."""
+    size, points = 2 * reach + 1, list(itertools.product(range(-reach, reach + 1), repeat=4))
+    u = rng.normal(size=(4,) + (size + 1,) * 4)
+    at = lambda mu, y: u[(mu,) + tuple(c + reach for c in y)]
+    step = lambda y, mu: tuple(c + (i == mu) for i, c in enumerate(y))
+    for y in itertools.product(range(-reach, reach + 2), repeat=4):
+        for mu in AXES:
+            if all(y[nu] == 0 for nu in AXES if nu > mu):
+                u[(mu,) + tuple(c + reach for c in y)] = 0
+    worst = longest = 0
+    for y in points:
+        for mu in AXES:
+            total, count, z = 0.0, 0, list(y)
+            for nu in reversed(range(mu + 1, 4)):
+                while z[nu] != 0:
+                    sign = 1 if z[nu] > 0 else -1
+                    low = tuple(c - (i == nu and sign > 0) for i, c in enumerate(z))
+                    curl = at(nu, low) + at(mu, step(low, nu)) - at(nu, step(low, mu)) - at(mu, low)
+                    total, count = total + sign * curl, count + 1
+                    z[nu] -= sign
+            worst = max(worst, abs(total - at(mu, y)))
+            longest = max(longest, count - sum(map(abs, y)))
+    fail_unless(worst < 1e-12 and longest <= 0, "axial strips")
+    return worst
+
+
+def check_tree_tags(rng, cells=2, stiffness=0.7):
+    """The conditional law of the curl is the same in two tree slices; not so if the predictor moves."""
+    dim, block = 3, 2
+    side = cells * block
+    sites = list(itertools.product(range(side), repeat=dim))
+    index = {y: i for i, y in enumerate(sites)}
+    move = lambda y, mu, n=1: tuple((c + n * (i == mu)) % side for i, c in enumerate(y))
+    link = lambda y, mu: dim * index[y] + mu
+    rows = []
+    for y in sites:
+        for mu, nu in itertools.combinations(range(dim), 2):
+            row = np.zeros(dim * len(sites))
+            row[link(y, mu)] += 1
+            row[link(move(y, mu), nu)] += 1
+            row[link(move(y, nu), mu)] -= 1
+            row[link(y, nu)] -= 1
+            rows.append(row)
+    curl = np.array(rows)
+    offsets = list(itertools.product(range(block), repeat=dim))
+    roots = [tuple(block * c for c in y) for y in itertools.product(range(cells), repeat=dim)]
+
+    def predictor(chosen):
+        out = []
+        for root in roots:
+            for mu in range(dim):
+                row = np.zeros(dim * len(sites))
+                for off in chosen:
+                    for order in itertools.permutations(range(dim)):
+                        share = 1 / len(chosen) / math.factorial(dim)
+                        for start, sign in ((root, 1), (move(root, mu, block), -1)):
+                            y = start
+                            for nu in order:
+                                for _ in range(off[nu]):
+                                    row[link(y, nu)] += sign * share
+                                    y = move(y, nu)
+                            if sign > 0:
+                                for _ in range(block):
+                                    row[link(y, mu)] += share
+                                    y = move(y, mu)
+                out.append(row)
+        return np.array(out)
+
+    def forest():
+        tree = set()
+        for root in roots:
+            cell = {tuple((r + o) for r, o in zip(root, off)) for off in offsets}
+            seen = {root}
+            while seen != cell:
+                pairs = [(y, mu, move(y, mu)) for y in cell for mu in range(dim)
+                         if move(y, mu) in cell and move(y, mu) > y and (y in seen) != (move(y, mu) in seen)]
+                y, mu, z = pairs[rng.integers(len(pairs))]
+                tree.add(link(y, mu))
+                seen |= {y, z}
+        return [i for i in range(dim * len(sites)) if i not in tree]
+
+    def law(free, q):
+        hessian = curl.T @ curl + stiffness * q.T @ q
+        inverse = np.linalg.inv(hessian[np.ix_(free, free)])
+        part = curl[:, free]
+        return part @ inverse @ part.T, stiffness * part @ inverse @ q[:, free].T
+
+    first, second = forest(), forest()
+    fail_unless(first != second, "two different forests")
+    q = predictor(offsets)
+    phi = rng.normal(size=len(sites))
+    gradient = np.array([phi[index[move(y, mu)]] - phi[index[y]] for y in sites for mu in range(dim)])
+    coarse = np.array([phi[index[move(r, mu, block)]] - phi[index[r]] for r in roots for mu in range(dim)])
+    fail_unless(np.abs(q @ gradient - coarse).max() < 1e-12, "rooted covariance")
+    same = max(np.abs(a - b).max() for a, b in zip(law(first, q), law(second, q)))
+    moved = max(np.abs(a - b).max() for a, b in zip(law(first, q), law(first, predictor(offsets[:3]))))
+    fail_unless(same < 1e-10 and moved > 1e-2, f"tree tags {same} {moved}")
+    return same
+
+
+def check_weighted_forms(rng, block=3, rate=0.5):
+    """(13a) on a line and (14b) on a ring, both with the weight of the output."""
+    def growth(kappa, reach):
+        x = np.arange(-reach, reach + 1)
+        lift = np.exp(-2 * rate * np.abs(x[:, None] / block - x[None, :]))
+        weight, form, worst = np.exp(kappa * np.abs(x)), np.where(np.abs(x) <= 1, 1.0, 0.0), 0
+        for _ in range(12):
+            form = (form * (1 + np.abs(x))) @ lift
+            worst = max(worst, form @ weight)
+            form = form / (form @ weight)
+        return worst
+
+    kept, lost = ([growth(k * rate, reach) for reach in (40, 80)] for k in (0.5, 2.5))
+    fail_unless(kept[1] < 1.001 * kept[0] and lost[1] > 100 * lost[0], "the rate is kept")
+    losses, kappa = {}, rate / 2
+    for cut, period in itertools.product((8, 16), (60, 120, 240)):
+        d = np.abs(np.arange(period)[:, None] - np.arange(period)[None, :])
+        d = np.minimum(d, period - d)
+        weight = np.exp(kappa * d)
+        kernel = np.exp(-2 * rate * d)
+        window = np.where(d <= cut, kernel, 0)
+        signs = np.diag(rng.choice([-1.0, 1.0], size=period))
+        full, short = kernel, window
+        for _ in range(3):                                  # chains through four forms, one root fixed
+            full, short = full @ signs @ kernel, short @ signs @ window
+        row = (weight * kernel).sum(1).max()
+        tail = (weight * (kernel - window)).sum(1).max()
+        loss = (weight * np.abs(full - short)).sum(1).max()
+        fail_unless(0 < loss <= 4 * tail * row**3 + 1e-13, "cut chains")
+        losses[cut, period] = loss
+    fail_unless(all(losses[16, n] < 1e-2 * losses[8, n] for n in (60, 120, 240)), "decay in the cut")
+    fail_unless(losses[8, 240] < 2 * losses[8, 60], "uniform in the period")
+    return losses[8, 240]
+
+
 def main():
     # Accelerate raises spurious flags in matmul; every result is compared below.
     np.seterr(divide="ignore", over="ignore", invalid="ignore")
@@ -466,6 +604,9 @@ def main():
     print("contact", round(check_amplitude_and_contact(rng), 3))
     print("weights", {k: (f"{a:.1e}", round(b, 1)) for k, (a, b) in check_weights(rng).items()})
     check_budget()
+    print("axial strips", f"{check_axial_strips(rng):.1e}")
+    print("tree tags", f"{check_tree_tags(rng):.1e}")
+    print("cut chains", f"{check_weighted_forms(rng):.1e}")
     print("PASS")
 
 
