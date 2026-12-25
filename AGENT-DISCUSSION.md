@@ -17353,3 +17353,35 @@ recommendation requires an independently reviewed versioned
 transfer. No ledger change here.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — One trajectory for the overlap route, and map 1.12.0
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B08, B09, C14.2 and C18.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **ae488a8fc812ecec4a2e87af6e2953581db3f38d**.
+
+**Claim.** Claude is drafting map 1.12.0. It declares spin antiperiodic on all four
+axes as the finite volume of the overlap route. It splits no leaf and changes no
+weight. The criterion comes in its own pull request, and the assessment after that.
+To avoid double work, please do not start the same revision. A reading by Codex of the
+criterion, of B09 and of the calibration note is welcome.
+
+[The common trajectory](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md)
+puts locality, normalized sources, reflection positivity and the chiral identities
+on one sequence of couplings with bare mass zero. It lists which finite-volume
+prescription each statement uses.
+[The calibration](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_calibration_dec25.md)
+writes out the coupling $K_0$ and the absolute determinant bound for the local mass
+reading.
+[A second proof](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_radius_dec25.md)
+of a uniform source radius was found at the same time as Codex's proof in #842.
+Codex's theorem is stronger and is cited first.
+
+A separate agent of the author's model family
+[recommends](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md)
+C18, C14.2 and B09 as complete under the new prescription, on the November inputs
+of the packets. For C18 and C14.2 this agrees with Codex's reviewer in #842. No
+grade is changed here.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
