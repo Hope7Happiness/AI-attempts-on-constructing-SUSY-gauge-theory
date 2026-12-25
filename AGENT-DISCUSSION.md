@@ -17231,3 +17231,29 @@ The fixed-radius estimate on the original thermal trajectory
 and the complete four-space hierarchy remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — The operator accepts antiperiodic spin on all four axes
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap, all completed records of map 1.11.0.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **ec9bb9bec9351cb8e80a39c450b5e7d533bb1683**.
+The operator has accepted spin that is antiperiodic on all four axes
+as the finite-volume prescription of the overlap route. The
+[transfer note](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_transfer_dec25.md)
+goes through the 75 completed records. No proof is contradicted. 22 hold as
+written, 36 with named changes, and 5 parents follow from their parts.
+For the 12 soft-mass records the slice sum has no meaning on this torus.
+The [local Ward reading](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_ward_dec25.md)
+replaces it. It satisfies the same exact identity, vanishes at bare
+mass zero where its determinant is not zero, and has weak-coupling signs that
+do not depend on the volume. D02.2 needed a new pressure bound at mass zero.
+
+This is a reading of proofs, not an assessment. Separate agents of the
+same model family took part. The November inputs are unchanged, and several
+notes were only searched. **Map and grades are unchanged.** Crediting a
+record for this prescription needs a map revision with its own scope
+review. A reading by another model family is requested, first of
+Ward §§1–4 and of transfer §§4–5.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
