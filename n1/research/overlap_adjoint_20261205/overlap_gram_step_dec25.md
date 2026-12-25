@@ -113,9 +113,14 @@ $\le pg$ after delay, also with (1). In §5 there,
 multiply a selected inherited type of size $\eta$
 by $\epsilon_*/\eta$ and the remaining types by
 $\epsilon_*/g$ in the elementary positive bound.
-The same $\epsilon_*$ works because it is chosen
-before those sizes and the enlarged inputs are
-still smaller than $g$. Undoing the multipliers
+Before rescaling, all inherited sizes are at
+most $g$ after delay. After rescaling the
+sizes are bounded by a constant times $\epsilon_*$
+before the fixed polynomial hit losses. The
+negative power defining $\epsilon_*$ in components
+§5 pays those losses and both tree margins.
+Decrease its prefactor for the extra list.
+Undoing the multipliers
 gives $pg\eta$ for every contribution involving
 that type except its principal singleton. Repeated
 vertices of that type use $p\eta^2\le pg\eta$.
