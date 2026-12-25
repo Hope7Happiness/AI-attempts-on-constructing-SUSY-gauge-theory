@@ -68,9 +68,15 @@ bra gives
 $$
              K C^{-1}M^T+(N C^{-1})^T=0,\qquad M K=N .             \tag{2}
 $$
-For the first equation use that the bra kills
-a leftmost $X^\dagger$, and for the second
-use skewness of $K C^{-1}$. This derivation
+For the first equation use $X_i\Omega_+=0$
+or equivalently $\langle\Omega_+|X_i^\dagger=0$.
+This corrects the adjoint on the ket in the
+sentence following (1) of words. The plus
+creations see filled slots and the minus removals
+see empty slots. In the mixed block of words §2,
+$X_1^\dagger|12\rangle=-|1\rangle$ while
+$X_1|12\rangle=0$. The second equation uses
+skewness of $K C^{-1}$. This derivation
 applies to every Taylor coefficient of the
 quadratic ket. A scalar multiple of the ket
 cancels from (2).
