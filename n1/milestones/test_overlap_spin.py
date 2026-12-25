@@ -37,6 +37,7 @@ ALLOWED = (
     "the seam signs of the current on all axes", "with the seam signs on all axes", "takes all seam signs",
     "do not depend on the seam signs", "see the time seam only", "see no seam", "seams move to infinity on all axes",
     "signs on the spatial seams", "moves a seam back",
+    "the seams and the spin boundary are those of the route description",
 )
 # These two leaves repeat a shared clause word for word in the route list. The clause stays, and the
 # criterion says how to read "thermal" in it.
@@ -226,6 +227,14 @@ class OverlapSpin(unittest.TestCase):
                 self.assertIn(ids["spin_partials"], sources)
                 for number in re.findall(r"\d", note[cited][1]):
                     self.assertIn(number, re.search(r"items? (.*?)(?: of the transfer note)", first).group(1), name)
+        # Eighteen leaves have a shared clause with a word tied to the former seam. A01, A07 and B09 only
+        # describe a distinction there.
+        reread = {k for k, n in new.items() if lines["reading"] in n["routes"][ROUTE]["hypothesis_checks"]}
+        self.assertEqual(reread | {"A01", "A07", "B09"}, set(self.plan["reading"]["reread"]))
+        self.assertEqual(len(self.plan["reading"]["reread"]), 21)
+        clause = re.compile("thermal|seam|spin boundary", re.I)
+        words = {k for k, n in new.items() if any(clause.search(t) for t in n["acceptance"])}
+        self.assertLessEqual({k for k in words if "credit_parts" not in new[k]} | {"B08.3.6"}, reread | {"A01", "A07", "B09"})
         # The three records with an external center background keep it as a variable.
         self.assertEqual({k for k, n in new.items() if lines["H2_center"] in n["routes"][ROUTE]["hypothesis_checks"]},
                          {"A09", "D11", "E01"})

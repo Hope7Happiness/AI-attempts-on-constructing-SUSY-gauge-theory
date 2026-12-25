@@ -1537,7 +1537,7 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = 'db07c5f2238fa430a766d9542d21dd37b9bb2d78'
+SPIN_PLAN = '50587ff570d046185d0ef74c8634f735cb356c0b'
 # The one commit of origin/main that contains every packet of the plan, as
 # {'commit': 40 digits, 'tree': 40 digits}. It exists only after the pull request with the
 # criterion is merged. Until it is set here the published path stops with an error, and
@@ -1647,7 +1647,7 @@ def apply_spin_transfer(ledger, plan, ids):
     entry = next(r for r in ledger['routes'] if r['id'] == route)
     if entry['description'] != description['old']:
         raise ValueError('unexpected route description')
-    entry.update(description=description['new'], prescription=description['prescription'])
+    entry.update(description=description['new'], prescription=description['prescription'], reading=plan['reading']['rule'])
     nodes = spin_nodes(ledger)
     repeated = [name for name, node in nodes.items()
                 if description['old'] in node.get('route_acceptance', {}).get(route, [])]
@@ -2620,7 +2620,7 @@ def render_catalog(ledger, result):
     for route in ledger['routes']:
         if 'prescription' in route:
             out += [f'**Finite volume of {route["title"]}.** ' + route['description'], '']
-            out += [f'{i}. {item}' for i, item in enumerate(route['prescription'], 1)] + ['']
+            out += [f'{i}. {item}' for i, item in enumerate(route['prescription'], 1)] + ['', route['reading'], '']
     for group in ledger['categories']:
         out += [f'## {group["id"]}', '', f'**{group["title"]} — {group["weight"]} points.**', '', group['purpose'], '']
         for m in [m for m in ledger['milestones'] if m['category'] == group['id']]:

@@ -330,6 +330,26 @@
    "A07",
    "B09"
   ],
+  "line_added": [
+   "B08.3.2",
+   "B08.3.4",
+   "B08.3.6",
+   "C14.1",
+   "D01.1",
+   "D02.1",
+   "D03.1",
+   "D03.2.1",
+   "D04.1",
+   "D06.1",
+   "D07.1",
+   "D10.1",
+   "E08.1",
+   "E12.1",
+   "E13.1",
+   "E14.1",
+   "E15.1",
+   "E16.1"
+  ],
   "neutral": [
    "A02",
    "A08",
@@ -400,6 +420,7 @@
   "H1": "One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.",
   "H2": "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.",
   "H2_center": "Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. The external center background is the response variable of this record, not a change of the vacuum.",
+  "reading": "In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.",
   "H5": "An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.",
   "H6_prescription": "One declared weight phi >= 0 with support in the ball of radius rho_0/4 around rho_0 e_4, for one explicit rational rho_0 <= 1/4, scaled by the side. An example is phi(y) = max(0, rho_0^2/16 - |y - rho_0 e_4|^2). It is fixed once for all cutoffs and periods. This part holds for every such rho_0.",
   "H6": "One declared weight phi >= 0 with support in the ball of radius rho_0/4 around rho_0 e_4, rho_0 <= 1/4, scaled by the side. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are certified to be nonzero. All even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.",
@@ -2005,7 +2026,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -2111,7 +2133,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -2217,7 +2240,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H6"
+    "H6",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -2360,6 +2384,11 @@
      "source": "ap_ward",
      "sections": "3 and 4",
      "scope": "Separate check of the traces and of the response on the fitted mass line."
+    },
+    {
+     "source": "overlap_spin_1_12",
+     "sections": "5",
+     "scope": "The three renormalization conditions as declared."
     },
     {
      "source": "overlap_spin_scope_1_12",
@@ -2908,7 +2937,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3128,6 +3158,11 @@
      "scope": "The physical continuation norm at every permitted depth."
     },
     {
+     "source": "overlap_spin_1_12",
+     "sections": "5",
+     "scope": "The three renormalization conditions as declared."
+    },
+    {
      "source": "overlap_spin_scope_1_12",
      "sections": "5, 8",
      "scope": "Separate review of the spin criterion for C17 and of the lines it must carry."
@@ -3218,7 +3253,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3346,7 +3382,8 @@
     "H8",
     "H9",
     "H10",
-    "H11"
+    "H11",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3394,6 +3431,11 @@
      "source": "spin_addendum",
      "sections": "4, D02.1",
      "scope": "Why the former evidence is replaced."
+    },
+    {
+     "source": "overlap_spin_1_12",
+     "sections": "5",
+     "scope": "The three renormalization conditions as declared."
     },
     {
      "source": "overlap_spin_scope_1_12",
@@ -3467,6 +3509,11 @@
      "scope": "Correction of one reason in the transfer note."
     },
     {
+     "source": "overlap_spin_1_12",
+     "sections": "5",
+     "scope": "The three renormalization conditions as declared."
+    },
+    {
      "source": "overlap_spin_scope_1_12",
      "sections": "5, 8",
      "scope": "Separate review of the spin criterion for D02.2 and of the lines it must carry."
@@ -3517,7 +3564,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3591,7 +3639,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3699,7 +3748,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -3822,6 +3872,11 @@
      "scope": "The same pressure formula serves D05."
     },
     {
+     "source": "overlap_spin_1_12",
+     "sections": "5",
+     "scope": "The three renormalization conditions as declared."
+    },
+    {
      "source": "overlap_spin_scope_1_12",
      "sections": "5, 8",
      "scope": "Separate review of the spin criterion for D05 and of the lines it must carry."
@@ -3878,7 +3933,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -4003,7 +4059,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -4196,7 +4253,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -4673,7 +4731,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -4957,7 +5016,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -5065,7 +5125,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -5179,7 +5240,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -5287,7 +5349,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",
@@ -5395,7 +5458,8 @@
    "hypotheses": [
     "H1",
     "H2",
-    "H5"
+    "H5",
+    "reading"
    ],
    "exclusions": [
     "X1",

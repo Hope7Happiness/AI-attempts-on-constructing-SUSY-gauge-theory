@@ -260,7 +260,7 @@
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "db07c5f2238fa430a766d9542d21dd37b9bb2d78",
+    "criteria_and_decisions_blob": "50587ff570d046185d0ef74c8634f735cb356c0b",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
@@ -1817,6 +1817,26 @@
         "A01",
         "A07",
         "B09"
+      ],
+      "line_added": [
+        "B08.3.2",
+        "B08.3.4",
+        "B08.3.6",
+        "C14.1",
+        "D01.1",
+        "D02.1",
+        "D03.1",
+        "D03.2.1",
+        "D04.1",
+        "D06.1",
+        "D07.1",
+        "D10.1",
+        "E08.1",
+        "E12.1",
+        "E13.1",
+        "E14.1",
+        "E15.1",
+        "E16.1"
       ],
       "neutral": [
         "A02",

@@ -25,6 +25,8 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 5. External center backgrounds stay available as a response variable, as in A09, D11 and E01.
 6. This spin breaks supersymmetry at every finite side. No finite-volume supercharge, Witten index or unbroken supersymmetry identity is claimed. The exact regulated Ward identities keep their defect and the seam terms on all axes. That the limit exists is not part of A01.
 
+For this route the words thermal integral, thermal sequence, thermal seam, seam and spin boundary in a shared clause mean the integral, sequence and seams of the route description. The shared clauses stay word for word.
+
 ## A
 
 **Complete finite-regulator definition — 10 points.**
@@ -3047,6 +3049,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - One declared weight phi >= 0 with support in the ball of radius rho_0/4 around rho_0 e_4, rho_0 <= 1/4, scaled by the side. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are certified to be nonzero. All even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.
 - Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling.
 
@@ -3301,6 +3304,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - One declared weight phi >= 0 with support in the ball of radius rho_0/4 around rho_0 e_4, rho_0 <= 1/4, scaled by the side. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are certified to be nonzero. All even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.
 - Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling.
 
@@ -3546,6 +3550,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - One declared weight phi >= 0 with support in the ball of radius rho_0/4 around rho_0 e_4, rho_0 <= 1/4, scaled by the side. The number rho_0 has the property stated in section 3 of the Ward note. It exists and is not computed. The cutoffs are the admitted even N >= 16/rho_0, for which the two finite momentum sums for c_2 and tau_1 in (9) of the Ward note are certified to be nonzero. All even N >= n_* are admitted. They replace the former cutoffs divisible by six and the former slice at one third. One selected K0. No value of n_* or eta_N is computed.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Actual original SU(2) adjoint overlap, complete Pfaffian minors and compact Haar/collar law, and the original clover in the local reading declared in B08.1. In this route 'original', said of a mass prescription, a separation, a quotient or a soft-mass limit, means that prescription. It is not claimed to be equivalent to the former slice reading.
 - Single selected K0 with beta_N = 4 log N / K0, exact m_N=0 and complete normalized finite source response on the admitted even cutoffs. No prescribed numerical or terminal coupling.
 
@@ -3780,6 +3785,7 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_ward_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_ward_dec25.md), sections 4 (assessed main; proof note) — The exact zeros (10) on the trajectory.
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md), sections 1–5 (assessed main; proof note) — The trajectory for this spin and its November inputs.
 - [n1/research/overlap_adjoint_20261205/overlap_ap_ward_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_ap_ward_dec25.md), sections 3 and 4 (assessed main; proof note) — Separate check of the traces and of the response on the fitted mass line.
+- [n1/milestones/overlap_spin_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md), sections 5 (expected on main with pull request #845; status note) — The three renormalization conditions as declared.
 - [n1/milestones/overlap_spin_scope_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md), sections 4, 8 (expected on main with pull request #845; scope review) — Separate review of the spin criterion for B08.5 and of the lines it must carry.
 
 Supporting evidence:
@@ -6132,6 +6138,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original single adjoint Majorana integral with spin antiperiodic on all four axes, the smooth collar, common mass and its own Z_m. Use a = 1/(32 b) with ternary b, the prescribed logarithmic coupling and fixed or expanding equal periods of the scope review. For ell = 1 + log beta use a/sqrt(ell) <= m <= a. The gauge estimate is slab (1), since 1/sqrt(ell) >= beta^(-1/10) for large beta.
 - Bounded deterministic profiles on fixed compact physical supports with summable radius-weighted supremum in each list. Use the discrete mixed sums, positive Berezin exponent, both chiralities, corrected equation contact and fixed terminal graph. Continuum quadrature additionally needs the weighted cellwise Lipschitz bound.
 
@@ -6790,6 +6797,7 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_ap_raw_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_ap_raw_dec25.md), sections Full note (assessed main; proof note) — Restored raw contacts.
 - [n1/research/overlap_adjoint_20261205/overlap_ap_graphs_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_ap_graphs_dec25.md), sections Full note (assessed main; proof note) — Joint variation on measured and auxiliary arguments.
 - [n1/research/overlap_adjoint_20261205/overlap_ap_continuation_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_ap_continuation_dec25.md), sections 1, 2 and 4 (assessed main; proof note) — The physical continuation norm at every permitted depth.
+- [n1/milestones/overlap_spin_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md), sections 5 (expected on main with pull request #845; status note) — The three renormalization conditions as declared.
 - [n1/milestones/overlap_spin_scope_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md), sections 5, 8 (expected on main with pull request #845; scope review) — Separate review of the spin criterion for C17 and of the lines it must carry.
 
 **Supporting or partial evidence:**
@@ -7115,6 +7123,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
 - Periodic links, spin antiperiodic on all four axes, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
 - Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
@@ -7404,6 +7413,7 @@ Hypothesis checks:
 - The cutoff sequence of the target, with onsets that depend on the side and on the compact set.
 - The November inputs and their modified versions as in section 5 of the hierarchy note. The modified lemmas are listed there and are not written out in full.
 - Where a permutation of axes is used, covariance of the instruction law of section 1 of the repair note under signed permutations is a hypothesis.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original massless overlap Majorana law with spin antiperiodic on all four axes and the actual gauge weight. All inserted rows are unmodified. Retain the full undivided polynomial on singular fields.
 - Use sections 1 and 2 of the expanding note with its diagonal of depths and periods, its compact physical tests and a common subdivision of the paths. This is the unmodified alternative that the third clause allows. The former marked rows with a small mass are no longer the evidence.
 
@@ -7420,6 +7430,7 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_mixed_raw_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/99fabaa6358c94d304ef8b7bf80f935106373b6e/n1/research/overlap_adjoint_20261205/overlap_mixed_raw_dec25.md), sections 1 (assessed main; proof note) — Raw contacts of the common family.
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md), sections 1–5 (assessed main; proof note) — The trajectory for this spin and its November inputs.
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d4dac36ccdb8453e8123b686bc9684f890570bc7/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md), sections 4, D02.1 (assessed main; proof note) — Why the former evidence is replaced.
+- [n1/milestones/overlap_spin_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md), sections 5 (expected on main with pull request #845; status note) — The three renormalization conditions as declared.
 - [n1/milestones/overlap_spin_scope_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md), sections 5, 8 (expected on main with pull request #845; scope review) — Separate review of the spin criterion for D02.1 and of the lines it must carry.
 #### D02.2
 
@@ -7535,6 +7546,7 @@ Closure evidence:
 - [n1/research/joint65_20261211/transported_resolvent_dec12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/joint65_20261211/transported_resolvent_dec12.md), sections (2) (assessed main; proof note) — Input of the pressure formula at mass zero.
 - [n1/research/overlap_adjoint_20261205/overlap_corner_frames_dec19.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_corner_frames_dec19.md), sections (1) (assessed main; proof note) — Input of the pressure formula at mass zero.
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d4dac36ccdb8453e8123b686bc9684f890570bc7/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md), sections 1 (assessed main; proof note) — Correction of one reason in the transfer note.
+- [n1/milestones/overlap_spin_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md), sections 5 (expected on main with pull request #845; status note) — The three renormalization conditions as declared.
 - [n1/milestones/overlap_spin_scope_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md), sections 5, 8 (expected on main with pull request #845; scope review) — Separate review of the spin criterion for D02.2 and of the lines it must carry.
 
 ### D03
@@ -7716,6 +7728,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Half overlap with spin antiperiodic on all four axes, positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
 - Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
 - Pure singlet products suffice. Use their own physical weights, exact equation subtraction, all six explicit clovers and arbitrary fixed terminal lists. The shared-vertex prescriptions use finite inclusion and exclusion.
@@ -7927,6 +7940,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Adjoint half overlap with spin antiperiodic on all four axes, positive fermion exponent, original gauge convolution and Z_m. Six-run paths at beta^(-1/4) <= m <= 1. The physical bare ratio m/a diverges.
 - Fixed orders and compact supports. Use the original ordered equation correction, both chiralities, six curvature planes, composite and current spectators, the stated joint derivative norms and bounded tests of fixed finite terminal lists.
 - Keep shifted endpoints and one scaling factor per difference. The finite inverse respects nested and intersecting collision sets. Stagger the six-run cuts and keep the rotations shared across offsets. The Wilson input supplies finite algebra only.
@@ -8241,6 +8255,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
 - Periodic links, spin antiperiodic on all four axes, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
 - Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
@@ -8468,6 +8483,7 @@ Closure evidence:
 - [n1/research/joint65_20261211/transported_resolvent_dec12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/joint65_20261211/transported_resolvent_dec12.md), sections (2) (assessed main; proof note) — Input of the pressure formula at mass zero.
 - [n1/research/overlap_adjoint_20261205/overlap_corner_frames_dec19.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_corner_frames_dec19.md), sections (1) (assessed main; proof note) — Input of the pressure formula at mass zero.
 - [n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d4dac36ccdb8453e8123b686bc9684f890570bc7/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md), sections 4, D05 (assessed main; proof note) — The same pressure formula serves D05.
+- [n1/milestones/overlap_spin_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_1_12.md), sections 5 (expected on main with pull request #845; status note) — The three renormalization conditions as declared.
 - [n1/milestones/overlap_spin_scope_1_12.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b329954702f8c62bbd6e1d1aefb28d214a4cf109/n1/milestones/overlap_spin_scope_1_12.md), sections 5, 8 (expected on main with pull request #845; scope review) — Separate review of the spin criterion for D05 and of the lines it must carry.
 
 **Supporting or partial evidence:**
@@ -8652,6 +8668,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
 - Periodic links, spin antiperiodic on all four axes, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
 - Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
@@ -8934,6 +8951,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
 - Periodic links, spin antiperiodic on all four axes, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
 - Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
@@ -9385,6 +9403,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Original positive-exponent adjoint half overlap with the gauge convolution, Z_m, spacing a=(32·3^j)^(-1), N=32·3^i and logarithmic coupling. Use a beta^(-1/40) <= m <= 1, for instance m=a beta^(-1/40).
 - Periodic links, spin antiperiodic on all four axes, original physical site powers and ordered equation correction, compact supports, both chiralities and undivided coefficients.
 - Use each i >= j+c_0 surrounding the compact lift. Keep the positive mass in action, insertions and denominator.
@@ -10941,6 +10960,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Adjoint half overlap with spin antiperiodic on all four axes, positive fermion exponent, original gauge convolution and Z_m. Six-run paths at beta^(-1/4) <= m <= 1. The physical bare ratio m/a diverges.
 - Fixed orders and compact supports. Use the original ordered equation correction, both chiralities, six curvature planes, composite and current spectators, the stated joint derivative norms and bounded tests of fixed finite terminal lists.
 - Keep gauge force, cubic hits, unsaturated slots, all intervertex pairings and overlapping proximity corrections. The full differentiated overlap kernel is retained. The improved fully assigned bound uses the summed cubic cancellation.
@@ -11783,6 +11803,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Half overlap with spin antiperiodic on all four axes, positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
 - Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
 - Include every kernel, link, equation and subtraction variation. The three-hit term costs g and all other remainders gain a power of the spacing at fixed degree. The elementary E07.1 result is an input only.
@@ -12094,6 +12115,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Half overlap with spin antiperiodic on all four axes, positive exponent, original convolution and same-mass Z_m. Six-run physical probes at beta^(-1/4) <= m <= 1. The physical ratio m/a diverges.
 - Use the actual localized overlap polynomial, marked-kernel estimates, segment replacement and clover placements. The common slot algebra imports no Wilson integral estimate.
 - Retain the original current weights and charge transpose. Bounds hold on joint test balls with the specified physical gauge observations. Only the Hermitian part is established at zero mass. The coefficient 24 I_m and this line use massless boxes (4) with section 1 of the addendum.
@@ -12406,6 +12428,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Adjoint half overlap with spin antiperiodic on all four axes, positive fermion exponent, original gauge convolution and Z_m. Six-run paths at beta^(-1/4) <= m <= 1. The physical bare ratio m/a diverges.
 - Fixed orders and compact supports. Use the original ordered equation correction, both chiralities, six curvature planes, composite and current spectators, the stated joint derivative norms and bounded tests of fixed finite terminal lists.
 - Include the integration divergence, all other variations and the finite difference of prescriptions. Freeze the profiles only in the local subtraction. Extend to bounded terminal multipliers after transfer.
@@ -12723,6 +12746,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Adjoint half overlap with spin antiperiodic on all four axes, positive fermion exponent, original gauge convolution and Z_m. Six-run paths at beta^(-1/4) <= m <= 1. The physical bare ratio m/a diverges.
 - Fixed orders and compact supports. Use the original ordered equation correction, both chiralities, six curvature planes, composite and current spectators, the stated joint derivative norms and bounded tests of fixed finite terminal lists.
 - Compare the full even and bracket Ward combinations with their own remaining variations. The displacement, divergence and change of prescription from E14.1 are inputs only.
@@ -13066,6 +13090,7 @@ Hypothesis checks:
 - One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
 - Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
 - An allowed xi in (0,1) is chosen for the local reading by section 3 of the addendum. The sequence starts at an admitted side.
+- In the shared clauses of this record the integral, the sequence, the seams and the spin boundary are those of the route description, with spin antiperiodic on all four axes.
 - Adjoint half overlap with spin antiperiodic on all four axes, positive fermion exponent, original gauge convolution and Z_m. Six-run paths at beta^(-1/4) <= m <= 1. The physical bare ratio m/a diverges.
 - Fixed orders and compact supports. Use the original ordered equation correction, both chiralities, six curvature planes, composite and current spectators, the stated joint derivative norms and bounded tests of fixed finite terminal lists.
 - Retain the original graded order, independent breaking sources and the additional Taylor order even for the spectator list. Restriction and conjugation are coefficientwise. Only joint compatibility and the new mixed estimate earn credit here.
