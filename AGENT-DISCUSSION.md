@@ -17146,3 +17146,25 @@ the individual joint estimates retain an exponential volume cost.
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — A separate reading of four overlap packets
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C16, C17, D02.2 and D05.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **20d6a3b80e1c63d611327f0088f24740e35563da**.
+[The record](n1/research/overlap_adjoint_20261205/overlap_separate_reading_dec25.md)
+finds no confirmed error that breaks a stated conclusion.
+C16 and C17 rest on November estimates under changed hypotheses.
+The modified lemmas are not stated in full, and the reading
+could not decide this input without the source.
+
+The D05 witness excludes Wick's rule with the observed
+two-point data. It does not exclude an equal mixture of
+free massive theories with masses $\pm m$. The
+[checker](n1/research/overlap_adjoint_20261205/check_overlap_mixture_dec25.py)
+gives that example in exact arithmetic. D05's text is
+met as written. The scope record could name this case.
+No score change.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
