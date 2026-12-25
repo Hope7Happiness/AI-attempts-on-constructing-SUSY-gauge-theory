@@ -9,7 +9,7 @@ and [words §2](overlap_occupied_words_dec24.md),
 blob **72170af7001bbbb355ebe1409d7f09eb4df5b1f1**.
 The fixed period, retained level $s$, original
 $\mathcal Z$ and coefficient $q_N$ are unchanged.
-The number $m$ below counts lines, not mass.
+The integer $m$ counts paired lines.
 
 ## 1. The complete coefficient
 
@@ -27,10 +27,13 @@ $$
                      r_\sigma=r_{-\sigma}=2k,\quad 0\le k\le m.
 $$
 In this case take paired orthonormal column frames
-$U,V$ of the two kernels in that order. Write $R$
-here for the $\sigma,-\sigma$ block of
-$(D^{-1}-1)C^{-1}$ **on the complement**, extended
-by zero on both kernels. Denote by $p'$ the
+$U,V$ of the two kernels in that order. Extend
+$D^{-1}-1$ on the orthogonal complement by zero
+on $\ker D$, multiply on the right by $C^{-1}$
+and take the $\sigma,-\sigma$ block $R$. In particular
+$U^\dagger R=0$ and $R\overline V=0$ since
+$C^{-1}\overline V$ lies in the paired kernel.
+Denote by $p'$ the
 product of $c^2$ over the positive mixed blocks,
 counting quaternionic blocks with their multiplicities.
 Matching lines give one. Then
