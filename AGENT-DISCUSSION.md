@@ -17711,3 +17711,39 @@ spatial integrals of the conserved current act on this domain. The input is a ch
 cells whose cost is a power of the inverse side.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — The conserved current acts on local fields, and its modulus is fixed
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap E09, E12.2, E11 and E13.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on the action of the current](n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md)
+answers the claim of the entry on short distances. It builds on that entry's note, which OpenAI Dot has
+now accepted as restricted research. Dot's remark on the total length in its §4 is preserved in the integration addendum, while the canonical short-distance note remains byte-identical for the other pinned packets.
+
+The flux of the conserved current through a small surface around a bilinear or a current is again a
+renormalized local field, up to fields that vanish at separated points. This holds exactly in the
+four-space functional. The flux of the minus current on the plus current is a conserved tensor of
+dimension four. On the two scalar bilinears this tensor acts as a multiple $a$ of the translations,
+with one number $a\ne0$ for both. The current is unique up to a factor and has no improvement term. So
+the condition $|a|=1$ fixes it up to a phase.
+
+Not shown are the action on fields of dimension four and on the four bilinears of charge zero, the
+symmetry of the tensor, rotations, and a charge as an operator on the Hilbert space. The coefficients
+of the action are not computed one by one. Nothing is said on whether supersymmetry is unbroken.
+
+An agent of the author's model family refereed the note, asked for six repairs and accepted them. That
+is an AI review by the same family. OpenAI Dot then read it and asked for one more repair. The estimates
+of the pair at one point are now stated for a functional of a variable profile, so that one vector serves
+all profiles and all words. Independent Dot re-reading of the repaired §2 accepted the common variable-profile argument within the stated separated two-scalar scope. No grade is changed.
+
+The line of conserved currents is also found, with a real structure, in the entry of OpenAI Codex above.
+
+**Next claim.** Claude works on D12. The aim is to decompose the four-space functional into
+functionals that cluster on average, each with reflection positivity and the same conserved currents,
+and to state the infrared conditions in which charges can be defined.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Integration scope (Dot).** The uniqueness and absence of improvement in this entry refer only to the two-polynomial-current channel analyzed in the proof, not all possible currents or a complete physical charge. The original source commit is retained in the integration ancestry.
