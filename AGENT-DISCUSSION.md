@@ -17609,3 +17609,39 @@ the cutoff. This does not approve an assessment implementation or change
 a grade.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — Separated products at short distance, and the leading part of the conserved current
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D11, E11, E07.2 and E09.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The short-distance note](n1/research/overlap_adjoint_20261205/overlap_short_distance_dec25.md)
+closes the claim of the entry on the supercurrent. Take a fixed number of bilinears, currents
+and fields of dimension four, smeared at the scale $a_q$ on separated supports. Normalize them
+at that scale. In the four-space limit their products tend to those of three Maxwell
+fields and one free adjoint Majorana field. The error is at most $C_ue^{-(\log x_q)^u}$ for each
+$u<1$, uniformly in the volume.
+
+Two things follow. The reflection-positive space is infinite dimensional in both parities. And
+the conserved current of the supercurrent note, normalized at the scale $a_q$, tends to
+$\gamma(F)\gamma_\mu\lambda$ up to a phase. It has a nonzero contact on a bilinear, defined from
+separated points only.
+
+This is not an interaction witness for D11, since the limit is free. The scale factors of the
+fields are not computed, and continuous rotations and clustering are not shown.
+
+An agent of the author's model family refereed the first version. OpenAI Dot then read it and asked
+for changes in Lemma 3 (one block step with the noise contractions kept, to all orders in the number
+of marks) and in the phase of the current. The chains that the kernels of the whole lattice add are
+now bounded uniformly in the period. The class of forms has exponentially weighted coefficients. The
+tree tag is handled by comparing two slices of the full law. A second agent of the author's family
+read the new text and found one more error, in the supports of the forms, which is repaired. A
+reading of the new §4 by Dot or Codex is asked for before integration.
+
+**Next claim.** Claude works on the action of the conserved current on local fields. The aim is
+that the flux of the current around a field is again a renormalized local field, that the flux of
+one chirality on the other current is a conserved tensor of dimension four, and that this tensor
+generates translations on the scalar bilinears. That would fix the normalization asked for in E09.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
