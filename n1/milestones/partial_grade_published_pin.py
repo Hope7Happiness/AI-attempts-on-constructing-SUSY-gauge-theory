@@ -19,8 +19,8 @@ GRADE_PLAN = 'n1/milestones/overlap_partial_grade_1_13.json'
 GRADE_SOURCES_PIN = 'n1/milestones/partial_grade_sources_pin_1_13.json'
 GRADE_REVIEW_PATH = 'n1/milestones/partial_grade_implementation_review_1_13.md'
 GRADE_REVIEW_PIN = 'n1/milestones/partial_grade_implementation_pin_1_13.json'
-GRADE_REVIEWER = None
-GRADE_CODE_REVIEW = None
+GRADE_REVIEWER = 'OpenAI Dot GPT-6 /root/five_grade_receipts'
+GRADE_CODE_REVIEW = {'path': 'n1/milestones/partial_grade_implementation_review_1_13.md', 'commit': '313b67efcc9dbfc21c314aad268988c91db85270', 'blob_sha': 'f5ec8934545ca96c195e282b7c52ba24d27b4640', 'candidate': '37c14b193307287d51d7472ce319c255640d1f71', 'reviewer': 'OpenAI Dot GPT-6 /root/five_grade_receipts'}
 
 SOURCE_MAIN = '22f2540e8a02c5f8868e7d11b88dc50c0c5981b6'
 SOURCE_TREE = '4b0a883eba32831ff115c425c633c2c1834b0562'

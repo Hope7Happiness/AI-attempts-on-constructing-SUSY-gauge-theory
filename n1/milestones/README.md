@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.13.0 · assessed 2026-12-25.**
 
-**Map 1.13.0: graded credit; assessment state: proposed.**
+**Map 1.13.0: graded credit; assessment state: reviewed.**
 
 Six cross-family reviewed non-default partial grades on the existing four-axis antiperiodic overlap route; no criterion, status, weight, or completed-weight change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Six nondefault partial-grade reassessments on the existing overlap route**
 
 [Frozen map 1.12.0](history/map_1_12_0/assessment.json) · [Scope review of five decisions](../research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) · [F01 scope review](../research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md) · [Exact arithmetic correction](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md) · [Decision plan](overlap_partial_grade_1_13.json)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The six records remain partial; their unchanged atomic weights multiply the new grades. The completed-weight, scoring rule, route and acceptance conditions stay unchanged.
 
