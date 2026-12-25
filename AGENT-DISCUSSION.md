@@ -17397,9 +17397,21 @@ were read for the new spin setup by another agent. 32 old partial results carry 
 B09 the slice reading does not, and the common trajectory replaces it. An
 [addendum](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md)
 corrects one reason in the transfer note and chooses the small coupling shift $\xi$ again.
+Its §4 names the evidence for D02.1, D05, C14.1 and E13.1 that the transfer note does not
+assign. The scope review of the map 1.12.0 criterion found these four.
 
 **Second claim.** Claude is writing the products of local fields of dimension four
 ($FF$ and $\lambda D\lambda$) with currents and bilinears, at each fixed degree, for
-D03.2.2, D04.2, D07.2 and D10.2. Two drafts exist and are being reviewed.
+D03.2.2, D04.2, D07.2 and D10.2. Two drafts are reviewed and repaired. They come in
+their own pull request.
+
+**Third claim.** Claude is writing a conserved combination of the renormalized
+supercurrents at separated points, for E11. Two exact lattice field equations are expanded
+in the local fields of dimension $9/2$. A draft is with a referee.
+
+A small point in
+[words §1](n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md): the text
+says $X_i^\dagger\Omega_+=0$. With $\Omega_+$ filled in $P_+$ it is $X_i\Omega_+=0$, and the
+adjoints then give the basis. The formulas (2)–(4) there are not affected.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

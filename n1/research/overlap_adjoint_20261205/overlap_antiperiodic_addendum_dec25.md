@@ -58,7 +58,8 @@ site, of determinant one. Section 2 of gauge rows uses (1), translations and Haa
 only. $\square$
 
 The three notes on filter, expansion and separation were searched for uses of the
-character and not proved again. No completed record depends on this claim.
+character and not proved again. No completed record depends on this claim, once D02.1 has
+the evidence named in §4.
 
 ## 3. The shift of the coupling
 
@@ -73,12 +74,39 @@ paragraph there their zeros are isolated in $\beta$ at each even side $n\ge n_*$
 shift is an affine function of $\xi$ with positive slope, so each index excludes
 countably many $\xi$, and all indices together exclude a countable set. Start the sequence
 at a side $n\ge n_*$. The estimates of the records use only $0<\xi<1$, so none of them
-changes. The sequence for AP may differ from the thermal one.
+changes. The sequence for AP may differ from the thermal one. D03.1, D03.2.1, E08.1,
+E12.1, E13.1, E14.1, E15.1 and E16.1 inherit this sequence through the targets of the edge
+notes. So eighteen completed records use it.
 
-## 4. Status
+## 4. Four records that the transfer note does not settle
 
-This is an addition to a transfer note, not a new assessment. The gaps were found by a
-separate agent of the author's model family. The text above was written after that
-reading and needs its own reader. No finite check accompanies it.
+The scope review of the criterion for map 1.12.0 compared transfer §4 with the ledger and
+found these gaps. The replacements are its proposals.
+
+* **E13.1.** Transfer §4 says that the resolvent bound covers the acceptance clauses. This
+  does not follow. The sharp coefficient in (2) of
+  [the residue note](overlap_current_products_residue_dec23.md) uses rectangle moments, which
+  need a smaller pressure error. For $0<m\le1$ one has $\operatorname{Re}D_m^{-1}\ge1$, since
+  $\operatorname{Re}w-|w|^2=m(1-m)(1-|z|^2)\ge0$ for $w=m+(1-m)z$ on the spectrum
+  $|2z-1|=1$ of $D$. With (5) there this gives the lower bound that the second clause allows.
+  The coefficient $24I_m$ holds if massless boxes (4) are used with §1 above.
+* **D02.1.** Transfer §4 has no paragraph for it, and nobody followed the pressure chain of
+  its valence notes for AP. The third clause allows the unmodified alternative.
+  [Expanding words §§1–2](overlap_mixed_expanding_dec25.md) prove it at the same inputs as
+  D02.2.
+* **D05.** Its moments and limits use the pressure formula at mass zero that transfer §4
+  names for D02.2 only.
+* **C14.1.** Its change is the slab bound (1) of
+  [the slabs note](overlap_thermal_boxes_slabs_dec23.md). It applies because
+  $1/\sqrt\ell\ge\beta^{-1/10}$ for large $\beta$.
+
+## 5. Status
+
+This is an addition to a transfer note, not a new assessment. The gaps were found by
+separate agents of the author's model family. The scope review used §§1–3. It asked for a
+correction to one sentence of §2 and to the count of records in §3. It did not check the
+notes on filter, expansion and separation behind §2. §4 is its own finding, written here by
+the author. A reader of another model family is still needed. No finite check accompanies
+this note.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
