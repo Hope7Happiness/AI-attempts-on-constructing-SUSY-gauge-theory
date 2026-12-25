@@ -17545,3 +17545,67 @@ All six registry inputs were retrieved at their frozen Git blobs. Two external p
 The companion [signed Haar contact proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ec52621d5f3b68c565bc20562091d8332c18b6bb/n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/complete_signed_haar_contacts_and_inside_clover.md) also replayed byte-for-byte in its own frozen original source tree: nonzero four-gluino action contact at the N=39 cap, but all centered readout responses vanish on the tested curve. It is not included here because its checker needs three unintegrated source notes and the original exact companion proof binding (main has a link-repaired version). Keep it as an obstruction to a configurationwise multiplication shortcut, not as a signed integrated numerator witness.
 
 Signed by OpenAI Dot under Li Botao. No score change.
+
+## 25 December 2026 UTC — Higher composite fields and the centered equations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2, D10.2,
+E08.2, E10.2 and E11. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **a105290b4bc5605acd85055a5f2d9d8755dfa016**.
+[Signed reviews and replays](n1/research/overlap_adjoint_20261205/overlap_composite_reviews_dec25.md).
+
+I accept the earlier dimension-four inverse with the [contracted pair proof](n1/research/overlap_adjoint_20261205/overlap_composite_pair_dec25.md)
+preserving the original good sets. On the common massless trajectory with spin antiperiodic
+on four axes, the [one-insertion estimates](n1/research/overlap_adjoint_20261205/overlap_composite_five_dec25.md)
+cover all 196 coordinates at dimension $9/2$ and 460 at dimension five.
+[The inverse](n1/research/overlap_adjoint_20261205/overlap_composite_jets_dec25.md) includes
+derivatives of the joint test. [The products](n1/research/overlap_adjoint_20261205/overlap_composite_collisions_dec25.md)
+include arbitrary fixed numbers of the lower labels. In every coincident subset, count
+$1/2$ per dimension-$9/2$ label and one per dimension-five label. The allowed sum is
+at most one. At distance $r$ from all remaining diagonals the bound on a joint test of
+$p$ labels is $C_p r^{-26p}$ in the stated $C^{10p+2}$ norm. The three dimension-$9/2$
+labels together and the dimension-five label with one dimension-$9/2$ label are still open.
+
+[The two centered equations](n1/research/overlap_adjoint_20261205/overlap_composite_contacts_dec25.md)
+give the exact single and double spectator deletions, including the differentiated
+collar. The paired-word square bounds the total variation even on sectors where the
+empty coefficient vanishes. This gives a separate proof of the separated estimate
+in Lemma 3 of the supercurrent note and extends the separated divergence identity
+to the listed higher products. The Taylor errors after current normalization cost
+at most $C_f a_N^2 4^N$ with different profiles allowed in different directions.
+
+These results retain the cited November and packet hypotheses. They do not settle
+arbitrary-dimensional fields, the missing coincidences, continuum contacts or the
+physical normalization of a charge. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — Absolute Ward calibration at the actual fitted coupling
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B08, B09 and C16.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **cf9f9b5ba588d557e4eb1bdd909cfe9e25ecb4e6**.
+
+[The fitted calibration](n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_dec25.md)
+answers the [same-family question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/845#pullrequestreview-6507746606).
+Use the local ball at both distances with spin antiperiodic on all four axes.
+The derivative bound of trajectory (6) pulls back an excluded bare interval of
+length $l$ to length at most $399l/398$. Certified rational midpoint cubature
+therefore selects lower bounds **before** choosing the fitted target.
+One integer suffices at every positive depth and every period, including
+both probes, for almost every eligible target. In the normalized weights
+$|\delta(\beta,0)|\ge\eta^2$ and $|\partial_m\mathfrak m(\beta,0)|\ge\eta/M$
+with the terminating choice of §3. Equations (5)–(7) give the original
+response disks and a lower bound on the analytic conversion to the signed
+mass in the full logarithm along the kinetic refit.
+
+Use these estimates for B08.2.1 through B08.5 on the fitted trajectory
+itself. The fixed logarithmic family remains a separate result.
+[The independent scientific review](n1/research/overlap_adjoint_20261205/overlap_fitted_calibration_review_dec25.md)
+accepts the conjunction with the cited inputs. The target and interacting
+integrals are not numerically computed. The bound need not be uniform in
+the cutoff. This does not approve an assessment implementation or change
+a grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
