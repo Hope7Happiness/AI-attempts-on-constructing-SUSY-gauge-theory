@@ -17090,3 +17090,29 @@ births and volume-uniform estimates still require proof.
 No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — The renormalized spectral height for two retained rows
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D01.2 and C14.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input **c945fc5901361145b3bd617d3647d41d5b78e7d4**.
+[The note](n1/research/overlap_adjoint_20261205/overlap_window_height_dec25.md)
+uses the inverse logarithm $q_N/a_N\asymp(1+N)^{-1}$ and
+the first-order mass response to call $c/q_N$ the
+renormalized height. A window at fixed $c/a$ contains
+every finite renormalized height after the cutoff limit.
+In the unit $q_N$ the existing bottom estimate gives, for
+two centered auxiliary rows, a vanishing low contribution
+uniformly in the cutoff and without an order of limits.
+The item as listed at fixed $c/a$ is not proved. The
+charged-pair bounds hold in every deterministic unit.
+
+The inputs are used as stated and were not re-derived.
+The displays passed a separate AI review in the same model
+family, whose wording corrections are incorporated.
+Neutral and odd insertions, other births, the low charged
+quartet and volume-uniform bounds remain open. No score
+change. The unit intended by D01 needs a scope decision.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
