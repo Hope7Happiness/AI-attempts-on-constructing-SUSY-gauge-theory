@@ -103,6 +103,13 @@ MIXED_REVIEW_PATH = 'n1/milestones/overlap_mixed_implementation_review_1_11.md'
 MIXED_REVIEW_PIN = 'n1/milestones/overlap_mixed_implementation_pin_1_11.json'
 
 
+SPIN_REVIEW_PATH = 'n1/milestones/overlap_spin_implementation_review_1_12.md'
+SPIN_REVIEW_PIN = 'n1/milestones/overlap_spin_implementation_pin_1_12.json'
+SPIN_SOURCES_PIN = 'n1/milestones/overlap_spin_sources_pin_1_12.json'
+# The identity of the reviewer of the implementation. It is set together with the receipt.
+SPIN_REVIEWER = None
+
+
 def verify_means_inputs(plan):
     verify_supplement(plan, 'initial', 'spectral_sources', 'overlap_means')
 
@@ -154,9 +161,76 @@ def verify_supplement(plan, archive, previous, name):
             raise ValueError('unexpected proof tree for ' + name)
 
 
+def spin_paths(plan):
+    return {item['path']: item['blob_sha'] for packet in plan['packets'].values()
+            for item in packet['sources'].values()}
+
+
+def verify_spin_sources(plan, main, pin=None):
+    """Check that one main commit holds every source of map 1.12.0 and descends from every packet.
+
+    The archive has the payload of the main commit, the trees of the directories used, and
+    the commits on the way from it to each packet commit. No access to the network or to
+    the history of the repository is needed.
+    """
+    if pin is None:
+        pin = json.loads((ROOT / SPIN_SOURCES_PIN).read_bytes())
+    if not re.fullmatch(r'[0-9a-f]{40}', main['commit']) or not re.fullmatch(r'[0-9a-f]{40}', main['tree']):
+        raise ValueError('full main commit and tree required')
+    for path, blob in spin_paths(plan).items():
+        names = path.split('/')
+        chain = {'commit': pin['commit'],
+                 'trees': [pin['trees']['/'.join(names[:i])] for i in range(len(names))]}
+        header = verify(chain, main['commit'], path, blob, (ROOT / path).read_bytes())
+        if header[0] != b'tree ' + main['tree'].encode():
+            raise ValueError('unexpected tree of the main commit')
+    commits = {}
+    for encoded in [pin['commit'], *pin['ancestry']]:
+        raw = base64.b64decode(encoded, validate=True)
+        commits[object_id(b'commit', raw)] = [
+            line[7:].decode('ascii') for line in raw.split(b'\n\n', 1)[0].splitlines() if line.startswith(b'parent ')]
+    reached, todo = set(), [main['commit']]
+    while todo:
+        commit = todo.pop()
+        if commit not in reached:
+            reached.add(commit)
+            todo += commits.get(commit, [])
+    missing = {packet['commit'] for packet in plan['packets'].values()} - reached
+    if missing:
+        raise ValueError('not an ancestor of the main commit: ' + ', '.join(sorted(missing)))
+
+
+def export_spin_sources(plan, commit):
+    """Archive the Git objects that verify_spin_sources needs. The commit must be on origin/main."""
+    if not re.fullmatch(r'[0-9a-f]{40}', commit):
+        raise ValueError('full commit required')
+
+    def git(*args):
+        return subprocess.run(['git', '-C', str(ROOT), *args], capture_output=True)
+
+    def payload(kind, ref):
+        return base64.b64encode(subprocess.check_output(['git', '-C', str(ROOT), 'cat-file', kind, ref])).decode('ascii')
+
+    if git('merge-base', '--is-ancestor', commit, 'refs/remotes/origin/main').returncode:
+        raise ValueError('the commit is not on origin/main')
+    folders = {'/'.join(path.split('/')[:i]) for path in spin_paths(plan) for i in range(len(path.split('/')))}
+    ancestry = []
+    for packet in sorted({p['commit'] for p in plan['packets'].values()}):
+        if git('merge-base', '--is-ancestor', packet, commit).returncode:
+            raise ValueError('not an ancestor of the main commit: ' + packet)
+        listing = git('rev-list', '--ancestry-path', packet + '..' + commit)
+        ancestry += [c for c in listing.stdout.decode().split() if c not in ancestry]
+    pin = {'commit': payload('commit', commit),
+           'trees': {folder: payload('tree', commit + ':' + folder) for folder in sorted(folders)},
+           'ancestry': [payload('commit', c) for c in ancestry if c != commit]}
+    tree = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', commit + '^{tree}'], text=True).strip()
+    verify_spin_sources(plan, {'commit': commit, 'tree': tree}, pin)
+    return pin
+
+
 def verify_review(record, *, edge=False, products=False, ward=False, spectral=False, means=False, step=False,
-                  trajectory=False, induction=False, witness=False, mass=False, mixed=False):
-    if sum((edge, products, ward, spectral, means, step, trajectory, induction, witness, mass, mixed)) > 1:
+                  trajectory=False, induction=False, witness=False, mass=False, mixed=False, spin=False):
+    if sum((edge, products, ward, spectral, means, step, trajectory, induction, witness, mass, mixed, spin)) > 1:
         raise ValueError('select one implementation receipt')
     path, pin = (EDGE_REVIEW_PATH, EDGE_REVIEW_PIN) if edge else (REVIEW_PATH, REVIEW_PIN)
     if products:
@@ -195,7 +269,14 @@ def verify_review(record, *, edge=False, products=False, ward=False, spectral=Fa
         path, pin = MIXED_REVIEW_PATH, MIXED_REVIEW_PIN
         if record['reviewer'] != '/root/heat_audit':
             raise ValueError('unexpected overlap joint coefficient implementation reviewer')
-    if (record['path'] != path or not re.fullmatch(r'/root/[a-z0-9_]+', record['reviewer'])
+    identity = r'/root/[a-z0-9_]+'
+    if spin:
+        path, pin = SPIN_REVIEW_PATH, SPIN_REVIEW_PIN
+        # This map was not written by the /root program, so the exact identity is pinned instead.
+        if SPIN_REVIEWER is None or record['reviewer'] != SPIN_REVIEWER:
+            raise ValueError('unexpected overlap spin implementation reviewer')
+        identity = re.escape(SPIN_REVIEWER)
+    if (record['path'] != path or not re.fullmatch(identity, record['reviewer'])
             or not re.fullmatch(r'[0-9a-f]{40}', record['candidate'])):
         raise ValueError('invalid implementation receipt')
     raw = (ROOT / path).read_bytes()
@@ -225,6 +306,10 @@ def export(commit, path):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('commit')
-    parser.add_argument('path')
+    parser.add_argument('path', help='one file, or overlap_spin_1_12.json for all sources of map 1.12.0')
     args = parser.parse_args()
-    print(json.dumps(export(args.commit, args.path), indent=2))
+    if args.path == 'overlap_spin_1_12.json':
+        spin_plan = json.loads((ROOT / 'n1/milestones' / args.path).read_bytes())
+        print(json.dumps(export_spin_sources(spin_plan, args.commit), indent=2))
+    else:
+        print(json.dumps(export(args.commit, args.path), indent=2))
