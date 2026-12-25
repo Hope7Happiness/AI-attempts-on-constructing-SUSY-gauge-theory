@@ -17795,7 +17795,7 @@ joins the action note, the energy note and the sector note. The number $a$ in th
 of the bilinears is positive. It is the same in every part of the decomposition into clustered
 functionals, and at short distance each of the 30 fields used as a probe gives it. If the current is
 normalized by $a=1$, its short-distance limit is the free supercurrent with a fixed coefficient, with no
-anomalous power and no logarithm. The localized charges do not annihilate the vacuum, for all radii and
+anomalous power and no multiplicative logarithm. The localized charges do not annihilate the vacuum, for all radii and
 times outside a locally finite set. Each clustered part in a set of full measure is a limit of the
 finite boxes with even gauge-invariant insertions moved to infinity. One such part is fixed as the
 vacuum in which the charges are defined.

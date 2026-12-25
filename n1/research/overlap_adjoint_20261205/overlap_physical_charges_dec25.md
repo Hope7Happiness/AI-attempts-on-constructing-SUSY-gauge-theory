@@ -163,8 +163,9 @@ functions and profiles are scaled by $a_q$, as in $f^{(q)}$ of the short-distanc
 
 *(b) Let $O^{[q]}$ be any one of the 24 currents or six bilinears normalized at the level $q$,
 with a fixed vector $v\ne0$, and $\Phi_O$ its free field. Let $W^{(q)}$ be a finite sum of
-products of such fields with disjoint supports, also disjoint from that of $f_1$, and with
-$z=\sum_\nu t^\nu_{\alpha\dot\alpha}\langle(\partial_\nu\Phi_O)(g)W\rangle_0\ne0$. Then*
+products of such fields with disjoint supports, also disjoint from that of $f_1$. All products in
+the sum contain the same number of currents and the same number of bilinears. Let
+$z=\sum_\nu t^\nu_{\alpha\dot\alpha}\langle(\partial_\nu\Phi_O)(g)W\rangle_0$ be not zero. Then*
 $$
    \boxed{\ \lim_{q\to\infty}\ \frac{\mathcal L_{\alpha\dot\alpha}(O^{[q]},g^{(q)};W^{(q)})}
           {\sum_\nu t^\nu_{\alpha\dot\alpha}\,\omega_\infty\big((\partial_\nu O^{[q]})(g^{(q)})\,W^{(q)}\big)}=a\ } .        \tag{7}
@@ -199,7 +200,10 @@ the bound stated above.
 
 (b) In each term of $\mathcal L$ the factors have disjoint supports. Theorem 1 of the
 short-distance note applies to it, with $\partial_\mu(f^{(q)})=a_q^{-1}(\partial_\mu f)^{(q)}$.
-Let $\mathsf n$ be the factor $\widehat S_q^{\,n_F}h^{n_\lambda}$ for $O$ and $W$. Then
+Let $\mathsf n$ be the factor $\widehat S_q^{\,n_F}h^{n_\lambda}$ for $O$ and $W$, where $n_F$ and
+$n_\lambda$ count the letters $F$ and $\lambda$. It is common to all products in $W^{(q)}$. In a
+sum of products with different numbers the terms have different powers of the running coupling,
+and (7) would need the leading part to be nonzero. Then
 $$
    \mathsf n\,a_q\,\mathcal L(O^{[q]},g^{(q)};W^{(q)})
       =s_q\big(\langle[\bar S(\partial f_1)-\bar S(\partial f_2)]\,S(\partial f)\,\Phi_O(g)\,W\rangle_0+o(1)\big)
@@ -234,12 +238,13 @@ free value has degree $n$ in $\rho$, because $S$ has dimension $\frac72$. The fr
 $n$ contractions of each kind, so it is proportional to $(\kappa\kappa')^n$, as is $c_0^n$.
 $\square$
 
-So the current with the transformation law $a=1$ has no anomalous power and no logarithm at short
-distance. Its limit is $c_0^{-1/2}S$, which satisfies the same law in the free theory. The bound
-obtained for the error is weaker than each power of the coupling. With unequal numbers of $J$ and
-$\bar J$, and no other field, the free value is zero, since equal chiralities do not contract. So
-the limit is zero too. In words that also contain normalized bilinears the numbers can differ.
-Then the limit exists with a fixed phase, by §5 of the note on the phase.
+So the current with the transformation law $a=1$ has no anomalous power and no multiplicative
+logarithm at short distance. Its limit is $c_0^{-1/2}S$, which satisfies the same law in the free
+theory. The bound obtained for the error is weaker than each power of the coupling, so logarithms
+in the corrections are not excluded. With unequal numbers of $J$ and $\bar J$, and no other field,
+the free value is zero, since equal chiralities do not contract. So the limit is zero too. In
+words that also contain normalized bilinears the numbers can differ. Then the limit exists with a
+fixed phase, by §5 of the note on the phase.
 
 **Theorem 2.** *(a) Let $\omega$ be in the set $\mathcal K$ of the sector note, for example one of
 the parts $\omega_\lambda$. Then (6) holds for $\omega$ with the **same** current and the **same**
@@ -387,11 +392,11 @@ $\varepsilon>0$ and $g\in C_c^\infty(\mathbb R^3)$. Since
 $V_{\varepsilon+\sigma}=e^{-\sigma H}V_\varepsilon$ and $e^{-\sigma H}$ is injective, this holds
 for all $\varepsilon>0$ with the same $g$.
 
-*The radius.* The form $\langle V_\varepsilon(g),V_\varepsilon(g')\rangle$ is continuous on
-$\mathcal S(\mathbb R^3)$, positive, and invariant under translations, because $\mathbf P$
-commutes with $H$. By the theorem of Bochner and Schwartz there is a positive measure
-$\nu_\varepsilon\ne0$ of polynomial growth with
-$\|V_\varepsilon(g)\|^2=\int|\hat g(\mathbf p)|^2d\nu_\varepsilon(\mathbf p)$. For
+*The radius.* In this proof (10) is used for all $R>0$. The form
+$\langle V_\varepsilon(g),V_\varepsilon(g')\rangle$ is continuous on $\mathcal S(\mathbb R^3)$,
+positive, and invariant under translations, because $\mathbf P$ commutes with $H$. By the theorem
+of Bochner and Schwartz there is a positive measure $\nu_\varepsilon\ne0$ of polynomial growth
+with $\|V_\varepsilon(g)\|^2=\int|\hat g(\mathbf p)|^2d\nu_\varepsilon(\mathbf p)$. For
 $g=\chi(\cdot/R)$
 $$
            \|V_\varepsilon(\chi(\cdot/R))\|^2=R^6\int|\hat\chi(R\mathbf p)|^2\,d\nu_\varepsilon(\mathbf p) .   \tag{12}
@@ -649,6 +654,14 @@ Of the four that passed, one is equivalent, one changes the color factor of term
 replaces the cutoff by another valid one, and one puts both averages in the same box, which makes
 no difference in the limit.
 
-A reading by another model family is needed. It should start with Theorem 1 (a) and Theorem 4.
+A review on [pull request
+860](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/860) of
+25 December 2026, 18:13 UTC, is labelled as an audit by another model family. It does not name the
+model. It accepts the proofs, conditional on the packets, except for one point. In the first
+version of Theorem 1 (b) the word $W^{(q)}$ could be a sum of products with different numbers of
+letters, and then the common factor $\mathsf n$ does not exist. The present statement has the
+restriction that was asked for. The words on logarithms after the proof of Theorem 1, and the
+range of $R$ in the proof of Theorem 3, were made precise after its remarks. The audit keeps D12
+partial and gives no grade for F01.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
