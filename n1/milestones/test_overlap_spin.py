@@ -328,6 +328,7 @@ class OverlapSpin(unittest.TestCase):
             self.assertIn(lines["scale"], state(name)["hypothesis_checks"], name)
             self.assertIn("overlap_spin_axis_dec25.md", refs(name), name)
         self.assertIn("B08.5 and C16", refs("B08.2.2.2")["overlap_spin_criterion_dec25.md"])
+        self.assertIn("vanishes at this mass for every coupling", state("B08.2.2.2")["closure_note"])
         note = " ".join((NOTES / "overlap_spin_criterion_dec25.md").read_text().split())
         self.assertIn("gives all absolute scales at once with one such $h$", note)
         self.assertIn("with no asserted computable onset", note)

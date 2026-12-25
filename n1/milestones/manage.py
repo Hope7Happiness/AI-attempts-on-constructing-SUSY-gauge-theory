@@ -1537,7 +1537,7 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = 'b63d23180d786f7b0f9f3b1f952ad4221ff12956'
+SPIN_PLAN = '0919e10c3a1dcdd1dabd15cff92cb09ef954492e'
 # The one commit of origin/main that contains every packet of the plan, as
 # {'commit': 40 digits, 'tree': 40 digits}. It exists only after the pull request with the
 # criterion is merged. Until it is set here the published path stops with an error, and

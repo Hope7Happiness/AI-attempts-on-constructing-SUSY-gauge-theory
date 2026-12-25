@@ -791,7 +791,7 @@
    "field": "closure_note",
    "count": 1,
    "old": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator is identically zero so the finite cutoff losses suffice for this exact tuning method.",
-   "new": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator is identically zero so the finite cutoff losses suffice for this exact tuning method. The mass tuning and the compatible trajectory of B08.4 use the coupling data of B08.2.1 themselves. On the fitted trajectory of C16 the same local reading, scaled by the side, has an absolute scale at almost every target, and the zero numerator again makes its losses sufficient."
+   "new": "At the predetermined zero bare mass the calibrated denominator is nonzero and all finite source/quotient responses are defined; the numerator vanishes at this mass for every coupling, so the finite cutoff losses suffice for this exact tuning method. It is not zero on a whole mass disk. The mass tuning and the compatible trajectory of B08.4 use the coupling data of B08.2.1 themselves. On the fitted trajectory of C16 the same local reading, scaled by the side, has an absolute scale at almost every target, and the zero numerator again makes its losses sufficient."
   },
   {
    "field": "closure_note",

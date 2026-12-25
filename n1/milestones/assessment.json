@@ -260,7 +260,7 @@
     "previous_ledger_blob": "49c1b7b4a53fee34f25610a498d6141cf4ab53c0",
     "previous_assessment_path": "history/map_1_11_0_mixed/assessment.json",
     "previous_assessment_blob": "74480f7f61baaab6f738fbcb93623d0b65e07c09",
-    "criteria_and_decisions_blob": "b63d23180d786f7b0f9f3b1f952ad4221ff12956",
+    "criteria_and_decisions_blob": "0919e10c3a1dcdd1dabd15cff92cb09ef954492e",
     "previous_route_scores_rational": {
       "native_original": {
         "numerator": 199,
