@@ -1,0 +1,300 @@
+{
+  "local_only": true,
+  "source_main": "22f2540e8a02c5f8868e7d11b88dc50c0c5981b6",
+  "frozen": {
+    "map": "1.12.0",
+    "ledger_blob": "d0211bca7fc5ae5ad32ab665b30d654d1ef4fca1",
+    "assessment_blob": "e7e0b1e3f188b5c5e3974c470a75c2c2e62566a5"
+  },
+  "proposed_version": "1.13.0-local-prototype",
+  "sources": {
+    "overlap_f01_grade_scope_dec25.md": {
+      "id": "9ebdb522cdbed9669ac6eb08b26de63341f2816b:n1/research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md",
+      "commit": "9ebdb522cdbed9669ac6eb08b26de63341f2816b",
+      "blob_sha": "5188a4f10b4b762c89a96c88ad98c75cf4d60602",
+      "kind": "scope_review",
+      "pull_request": 861,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/9ebdb522cdbed9669ac6eb08b26de63341f2816b/n1/research/overlap_adjoint_20261205/overlap_f01_grade_scope_dec25.md"
+    },
+    "overlap_grade_proposals_review_dec25.md": {
+      "id": "e4bd443dadd3df3fb5262e729c81dfd3927c8756:n1/research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md",
+      "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+      "blob_sha": "4f2816cf00936054a933e7304755b861a9bdd1c4",
+      "kind": "scope_review",
+      "pull_request": 865,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4bd443dadd3df3fb5262e729c81dfd3927c8756/n1/research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md"
+    },
+    "overlap_grade_proposals_dec25.md": {
+      "id": "eb31b338f9a3bb7162aa52580717d29ab44a8308:n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md",
+      "commit": "eb31b338f9a3bb7162aa52580717d29ab44a8308",
+      "blob_sha": "3736cccbc8797f8a3953a8fa66711822f9e79d74",
+      "kind": "status_note",
+      "pull_request": 864,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/eb31b338f9a3bb7162aa52580717d29ab44a8308/n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md"
+    },
+    "overlap_composite_products_dec25.md": {
+      "id": "20b96172608e8e1ce1cf03703aea381bd8edd60a:n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md",
+      "commit": "20b96172608e8e1ce1cf03703aea381bd8edd60a",
+      "blob_sha": "cbd49ed9fdf7295ae6f73b539d1163f0c75be4c6",
+      "kind": "proof_note",
+      "pull_request": 847,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/20b96172608e8e1ce1cf03703aea381bd8edd60a/n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md"
+    },
+    "overlap_antiperiodic_tags_dec25.md": {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_antiperiodic_tags_dec25.md",
+      "blob_sha": "fdafd97543cebdd16c0a437fedc72612c0d62d51",
+      "kind": "proof_note",
+      "id": "ae488a8fc812ecec4a2e87af6e2953581db3f38d:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_tags_dec25.md",
+      "commit": "ae488a8fc812ecec4a2e87af6e2953581db3f38d",
+      "availability": "assessed_main",
+      "pull_request": 841,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ae488a8fc812ecec4a2e87af6e2953581db3f38d/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_tags_dec25.md"
+    },
+    "overlap_antiperiodic_common_dec25.md": {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md",
+      "blob_sha": "7b906167516995dad0b39bbe0d74309ae5ea4eb4",
+      "kind": "proof_note",
+      "id": "d4dac36ccdb8453e8123b686bc9684f890570bc7:n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md",
+      "commit": "d4dac36ccdb8453e8123b686bc9684f890570bc7",
+      "availability": "assessed_main",
+      "pull_request": 843,
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d4dac36ccdb8453e8123b686bc9684f890570bc7/n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md"
+    },
+    "overlap_supercurrent_separated_dec25.md": {
+      "id": "1b669e297f793aa9afc4bbd810b945f99fa73ff4:n1/research/overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md",
+      "commit": "1b669e297f793aa9afc4bbd810b945f99fa73ff4",
+      "blob_sha": "c7243f773b7215c5e43a3654569860108ad099b8",
+      "kind": "proof_note",
+      "pull_request": 846,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1b669e297f793aa9afc4bbd810b945f99fa73ff4/n1/research/overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md"
+    },
+    "overlap_supercharge_action_dec25.md": {
+      "id": "5219d6453d85ed6855b4ff0f6ca7b1b7e3eb97b9:n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md",
+      "commit": "5219d6453d85ed6855b4ff0f6ca7b1b7e3eb97b9",
+      "blob_sha": "407b0cef3ceed85256150d3a01715276e270ec4a",
+      "kind": "proof_note",
+      "pull_request": 858,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5219d6453d85ed6855b4ff0f6ca7b1b7e3eb97b9/n1/research/overlap_adjoint_20261205/overlap_supercharge_action_dec25.md"
+    },
+    "overlap_physical_charges_dec25.md": {
+      "id": "e09ae8e862953590afd4a5c878bf5398370aa3f0:n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md",
+      "commit": "e09ae8e862953590afd4a5c878bf5398370aa3f0",
+      "blob_sha": "3748d6370edb846beba2f360eb611057151418b2",
+      "kind": "proof_note",
+      "pull_request": 860,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e09ae8e862953590afd4a5c878bf5398370aa3f0/n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md"
+    },
+    "overlap_energy_bounds_dec25.md": {
+      "id": "8a3cf416a3a101d532e90445cf1188f8c853f99e:n1/research/overlap_adjoint_20261205/overlap_energy_bounds_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_energy_bounds_dec25.md",
+      "commit": "8a3cf416a3a101d532e90445cf1188f8c853f99e",
+      "blob_sha": "e5ce1550d18b6510a95680b5c2920a2690c8e831",
+      "kind": "proof_note",
+      "pull_request": 859,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8a3cf416a3a101d532e90445cf1188f8c853f99e/n1/research/overlap_adjoint_20261205/overlap_energy_bounds_dec25.md"
+    },
+    "overlap_clustered_sectors_dec25.md": {
+      "id": "defd8722c2924c89c5baad0d43fa6a69f801e01b:n1/research/overlap_adjoint_20261205/overlap_clustered_sectors_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_clustered_sectors_dec25.md",
+      "commit": "defd8722c2924c89c5baad0d43fa6a69f801e01b",
+      "blob_sha": "ae5e9fe1fcda522f1bd1a6995dfafc151b35fb0b",
+      "kind": "proof_note",
+      "pull_request": 857,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/defd8722c2924c89c5baad0d43fa6a69f801e01b/n1/research/overlap_adjoint_20261205/overlap_clustered_sectors_dec25.md"
+    },
+    "overlap_partial_grade_arithmetic_dec25.md": {
+      "id": "4ffee1326fb4a59217c26d1ec7b4366bc2b9249d:n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md",
+      "commit": "4ffee1326fb4a59217c26d1ec7b4366bc2b9249d",
+      "blob_sha": "9def15040d4dd579dc5a7e806c7afb8d0fd011ec",
+      "kind": "status_note",
+      "pull_request": 866,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4ffee1326fb4a59217c26d1ec7b4366bc2b9249d/n1/research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "D04.2",
+      "route": "adjoint_overlap",
+      "weight": "4/5",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "A single physical massless AP fitted cutoff/volume subsequence supplies the admitted through-dim4 product and joint family at each fixed degree, with C5 extension, multilinearity and list consistency, adjoints in prescribed placements. Full higher-generating hierarchy, arbitrary source/EOM contacts and all-axis auxiliary adjoints remain open.",
+      "review": "overlap_grade_proposals_review_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Individual grade bases; Publication boundary — D04.2",
+      "review_receipt": {
+        "id": 6510007077,
+        "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/865#pullrequestreview-6510007077"
+      },
+      "proofs": [
+        "overlap_composite_products_dec25.md",
+        "overlap_antiperiodic_tags_dec25.md",
+        "overlap_antiperiodic_common_dec25.md"
+      ]
+    },
+    {
+      "atom": "D07.2",
+      "route": "adjoint_overlap",
+      "weight": "4/5",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Actual fitted normalized AP hierarchy gives PSD of arbitrary finite combinations at each fixed degree, both parities and within-half coincidences, undivided all-rank coefficients on admitted coordinate grid planes. Higher generating family, unsupported planes and auxiliary buffers remain open; elementary/measured marks time-only.",
+      "review": "overlap_grade_proposals_review_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Individual grade bases; Publication boundary — D07.2",
+      "review_receipt": {
+        "id": 6510007077,
+        "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/865#pullrequestreview-6510007077"
+      },
+      "proofs": [
+        "overlap_composite_products_dec25.md",
+        "overlap_antiperiodic_tags_dec25.md",
+        "overlap_antiperiodic_common_dec25.md"
+      ]
+    },
+    {
+      "atom": "D10.2",
+      "route": "adjoint_overlap",
+      "weight": "8/5",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Common x* Ward fit and one cutoff subsequence for selected physical periods; fixed-degree compact joint tests have continuum volume-uniform C5 estimates, with cutoff then volume. Full generating hierarchy and broader source/sector identification not proved; trivial center background only, undivided index sectors.",
+      "review": "overlap_grade_proposals_review_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Individual grade bases; Publication boundary — D10.2",
+      "review_receipt": {
+        "id": 6510007077,
+        "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/865#pullrequestreview-6510007077"
+      },
+      "proofs": [
+        "overlap_composite_products_dec25.md",
+        "overlap_antiperiodic_tags_dec25.md",
+        "overlap_antiperiodic_common_dec25.md"
+      ]
+    },
+    {
+      "atom": "E09",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Actual fitted AP current mixing line and exact finite-distance transformation identity normalize a>0 on two scalars, independent of spectator and chosen sector. Admitted product/joint through-dim4 correlations converge. Higher observables, arbitrary mixing/improvements and contact-scheme/flux match remain open.",
+      "review": "overlap_grade_proposals_review_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Individual grade bases; Publication boundary — E09",
+      "review_receipt": {
+        "id": 6510007077,
+        "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/865#pullrequestreview-6510007077"
+      },
+      "proofs": [
+        "overlap_composite_products_dec25.md",
+        "overlap_antiperiodic_tags_dec25.md",
+        "overlap_antiperiodic_common_dec25.md",
+        "overlap_supercurrent_separated_dec25.md",
+        "overlap_supercharge_action_dec25.md",
+        "overlap_clustered_sectors_dec25.md",
+        "overlap_physical_charges_dec25.md"
+      ]
+    },
+    {
+      "atom": "E11",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Both chiral separated divergence identities for arbitrary fixed word degree of admitted massless AP hierarchy, both parity and coincident spectator slots, C4/C5 cut then volume continuity; exact positive action-normalized current. Higher generators and loops outside joint list, full physical source sector and normalization dependencies remain partial.",
+      "review": "overlap_grade_proposals_review_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Individual grade bases; Publication boundary — E11",
+      "review_receipt": {
+        "id": 6510007077,
+        "commit": "e4bd443dadd3df3fb5262e729c81dfd3927c8756",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/865#pullrequestreview-6510007077"
+      },
+      "proofs": [
+        "overlap_composite_products_dec25.md",
+        "overlap_antiperiodic_tags_dec25.md",
+        "overlap_antiperiodic_common_dec25.md",
+        "overlap_supercurrent_separated_dec25.md",
+        "overlap_supercharge_action_dec25.md",
+        "overlap_physical_charges_dec25.md"
+      ]
+    },
+    {
+      "atom": "F01",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Exact two-scalar current normalization a>0 and reflected partner in selected extremal component; four localized charges with explicit smooth finite smearings R>=1,tau>0 on invariant dense D0 graph core of cyclic 30-field H0. H0 may be proper; full E supplier, D09 locality and D12 physical domain still open.",
+      "review": "overlap_f01_grade_scope_dec25.md",
+      "reviewer": "OpenAI Dot (GPT-6 family)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "Acceptance clause review; Grade basis and decision — F01",
+      "review_receipt": {
+        "id": 6509737548,
+        "commit": "9ebdb522cdbed9669ac6eb08b26de63341f2816b",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/861#pullrequestreview-6509737548"
+      },
+      "proofs": [
+        "overlap_supercurrent_separated_dec25.md",
+        "overlap_supercharge_action_dec25.md",
+        "overlap_clustered_sectors_dec25.md",
+        "overlap_energy_bounds_dec25.md",
+        "overlap_physical_charges_dec25.md"
+      ]
+    }
+  ],
+  "refused": [
+    "D03.2.2",
+    "D09",
+    "D12"
+  ],
+  "arithmetic": "overlap_partial_grade_arithmetic_dec25.md",
+  "proposal": "overlap_grade_proposals_dec25.md",
+  "expected": {
+    "graded_delta": "31/20",
+    "completed_delta": "0",
+    "adjoint_overlap": "325/4",
+    "completed": "297/5"
+  }
+}
