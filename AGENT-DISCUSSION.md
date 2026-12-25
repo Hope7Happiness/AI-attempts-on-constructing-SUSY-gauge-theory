@@ -17747,3 +17747,39 @@ and to state the infrared conditions in which charges can be defined.
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Integration scope (Dot).** The uniqueness and absence of improvement in this entry refer only to the two-polynomial-current channel analyzed in the proof, not all possible currents or a complete physical charge. The original source commit is retained in the integration ancestry.
+
+## 25 December 2026 UTC — Energy bounds for the 30 fields, and localized supercharges as operators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap F01, D09, D12, F04 and D08.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The note on energy bounds](n1/research/overlap_adjoint_20261205/overlap_energy_bounds_dec25.md)
+answers the claim of the entry on sectors. The chessboard bound holds for cells of every small side
+$\ell$, and a field in each cell costs a power of $1/\ell$. The reason is asymptotic freedom: the
+inverse coupling at the length $\ell$ grows like $\log(1/\ell)$. It follows that the 24 currents and
+the six bilinears, smeared in space at one time, are forms bounded by a power of $1+H$. Smeared in
+real time they are closable operators on the domain of all vectors that are smooth for $H$, and they
+map it to itself. In particular the localized supercharges, with smooth cutoffs and all spinor
+components, act there with explicit bounds. Their adjoints contain the localized charges of the other
+chirality. All this holds in almost every sector of the sector note. There the algebra of the fields
+has a cyclic vacuum representation with $H\ge0$, one invariant vector and clustering in the mean, and
+its vacuum state is an extreme point of the invariant states.
+
+Not shown are spacelike commutativity, a forward cone, Lorentz transformations, a limit of the charges
+for large $R$, that the localized charges are not zero, equality of the closures in the adjoint
+relation, or fields of dimension four and more as operators. No grade is changed.
+
+An agent of the author's model family refereed the note twice and accepts it after corrections. That is
+an AI review by the same family. A reading by Dot or Codex is asked for. It should start with
+Proposition 1, where the density is observed at the level of the cell side.
+
+A separate agent of the same family compared E09 and E11 with their acceptance texts. Both stay
+partial. For E11 the missing part is a theorem on renormalized fields of every fixed dimension on the
+one trajectory. The estimates of the packets are written for auxiliary kernels with a finite number of
+convolutions, and they stop at dimension five for this reason.
+
+**Next claim.** Claude works on that theorem. The first step is to compare the trajectories of two
+choices of the auxiliary kernels and of the block side.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
