@@ -38,12 +38,10 @@ $$
    \{\mathsf q_\alpha,\mathsf q_\beta\}=0,\qquad\{\bar{\mathsf q}_{\dot\alpha},\bar{\mathsf q}_{\dot\beta}\}=0,\qquad
      \{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha}\}=a\,\sum_\nu t^\nu_{\alpha\dot\alpha}\,\partial_\nu ,
 $$
-  with any other fields at a distance (Theorems 1, 2 and 4). There is no operator remainder. The
-  first two equations are exact. In the third each factor $R_\lambda(g)$ can add a number, the
-  multiple $-\frac13(m-\tilde m)$ of $t^\lambda_{\alpha\dot\alpha}\int g$ (Corollary 1). We do not
-  know if the two vacuum numbers $m,\tilde m$ are equal.
+  with any other fields at a distance (Theorems 1, 2 and 4). There is no remainder, and the
+  vacuum numbers are included, if $R$ is taken with mean zero ((23b) and Corollary 1).
 * $\Theta$ is symmetric and conserved, and generates translations **and rotations** of these
-  fields, with the same proviso on the numbers of $R$ (Theorem 5).
+  fields (Theorem 5).
 * The multiplet has the anomaly. The two scalars $\mathsf X,\bar{\mathsf X}$ in it, with
   $\Theta_{\mu\mu}=\frac12(\mathsf X+\bar{\mathsf X})$ and
   $\partial_\mu R_\mu=\frac13(\mathsf X-\bar{\mathsf X})$, are chiral and **not zero** (Theorem 3).
@@ -440,7 +438,8 @@ the exact conservation. The witness note obtains the same from its window packet
 
 **Numbers.** The classes do not see the numbers $\omega_\infty(\mathsf q_\alpha O)$. By charge,
 inversion and Remark 2 after Theorem 1 of the action note, they are zero for
-$\varphi,\bar\varphi,R$. We take $\Theta,F,\bar F$ with mean zero. Then there are two numbers
+$\varphi,\bar\varphi,R$. We take $R,\Theta,F,\bar F$ with mean zero. A flux does not see this. For the
+charged and the odd fields the mean is zero. Then there are two numbers
 $m,\tilde m$ with
 $$
    \omega_\infty(\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}(g))=m\,t^\mu_{\alpha\dot\alpha}\!\int\!g,\qquad
@@ -451,9 +450,32 @@ $\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}$ in (17), so $m$ is a vacuum energy. 
 numbers in $\bar{\mathsf q}_{\dot\alpha}\bar\Lambda_{\dot\beta}$ and
 $\mathsf q_\alpha\Lambda_\beta$ are fixed by $rN=-4m$ and $\bar r\widetilde N=-4\tilde m$, if
 $N,\widetilde N$ are added to $\bar F$ and $F$. The derivation rule (2) holds with these numbers
-included. They have dimension four. A flux of a number is zero. We do not show that $m$ or
-$\tilde m$ vanishes. This is equivalent to a statement on the flux of $\bar J_{\dot\alpha}$ at
-infinity around one $J_\alpha$, and it is not a local question.
+included. They have dimension four. A flux of a number is zero.
+
+*The two numbers are equal.* For disjoint supports
+$\omega_\infty(\bar J_{\mu\dot\alpha}(f)J_{\nu\alpha}(g))$ is invariant under all translations, by
+Theorem 1 of the note on translations. By (16) and Theorem 5 of the products note and the paragraph
+on distributions after (16), it extends to a distribution on $\mathbb R^4\times\mathbb R^4$ of finite
+order, invariant under $a_0\mathbb Z^4$. Its average over the
+translations in a cell is an extension that is invariant under $\mathbb R^4$. So it is given by a
+distribution $G_{\mu\nu}$ in $z=x-y$ of finite order. Away from $z=0$ it is conserved in both indices. So
+$\partial_\mu G_{\mu\nu}$ and $\partial_\nu G_{\mu\nu}$ are finite sums of derivatives of $\delta(z)$. The
+terms without a derivative are the fluxes (23), because one can test with a function that is one near
+$z=0$. So for each $h\in C_c^\infty(\mathbb R^4)$, with sums over repeated indices,
+$$
+   G_{\mu\nu}(\partial_\mu h)=m\,t^\nu_{\alpha\dot\alpha}h(0)+\dots,\qquad
+   G_{\mu\nu}(\partial_\nu h)=\tilde m\,t^\mu_{\alpha\dot\alpha}h(0)+\dots .                                   \tag{23a}
+$$
+The dots contain derivatives of $h$ at zero. In the second equation the sign from the order of the two
+currents cancels the sign from $\partial^yh(x-y)=-(\partial h)(x-y)$. Put $h=\partial_\nu k$ in the first and
+$h=\partial_\mu k$ in the second equation, and sum. The left sides are the same. The terms with one
+derivative of $k$ give $m\,t^\nu\partial_\nu k(0)=\tilde m\,t^\mu\partial_\mu k(0)$ for all $k$. Hence
+$$
+                                    \tilde m=m .                                                   \tag{23b}
+$$
+
+We do not show that $m$ vanishes. This is equivalent to a statement on the flux of
+$\bar J_{\dot\alpha}$ at infinity around one $J_\alpha$, and it is not a local question.
 
 ## 5. Weighted fluxes and small clusters
 
@@ -690,18 +712,22 @@ $\bigcup\operatorname{supp}g_i$ with $f=1$ near $\operatorname{supp}f_2$, and $W
 separated from $\operatorname{supp}f_1$. Then*
 $$
    \omega_\infty\Big(\big[\bar J_{\nu\dot\alpha}(\partial_\nu f_1)-\bar J_{\nu\dot\alpha}(\partial_\nu f_2)\big]J_{\mu\alpha}(\partial_\mu f)\,E\,W\Big)
-       =a\,\omega_\infty\big((\partial_{\alpha\dot\alpha}E)\,W\big)+n_{\alpha\dot\alpha}(E;W) .                                    \tag{37}
+       =a\,\omega_\infty\big((\partial_{\alpha\dot\alpha}E)\,W\big) .                                    \tag{37}
 $$
-*$n$ is the contribution of numbers. It is zero if no $O_i$ is $R$. A factor $R_\lambda(g)$ gives
-$-\frac13(m-\tilde m)\,t^\lambda_{\alpha\dot\alpha}\int g$ times the word without it.*
+*This is an equation of numbers. It holds in $\omega_\infty$, not only in $\omega^{\rm c}$.*
 
-*Proof.* This is (32) with (2). The number in $\mathsf D_{\alpha\dot\alpha}O(g)$ is invariant
-under signed permutations. By inversion and charge it occurs for $R$ only. Insert the numbers in
-(20). $T$ and $-\widetilde T$ give
+*Proof.* This is (32) with (2), if $\mathsf D_{\alpha\dot\alpha}O(g)$ contains no number. Such a
+number is invariant under signed permutations. By inversion and charge it can occur for $R$ only.
+Insert the numbers in (20). $T$ and $-\widetilde T$ give
 $(m-\tilde m)\sum_\mu t^\mu_{\beta\dot\beta}t^\mu_{\alpha\dot\alpha}$. By $rN=-4m$ and
 $\bar r\widetilde N=-4\tilde m$ the last term gives
 $\frac83(m-\tilde m)\epsilon_{\alpha\beta}\epsilon_{\dot\alpha\dot\beta}$, which is $-\frac43$ times
-the first, by (3). $\square$
+the first, by (3). So
+$$
+   \mathsf D_{\alpha\dot\alpha}R_\lambda(g)=a\,(\partial_{\alpha\dot\alpha}R_\lambda)(g)
+          -\tfrac13(m-\tilde m)\,t^\lambda_{\alpha\dot\alpha}\!\int\!g ,                                      \tag{37a}
+$$
+and the last term is zero by (23b). $\square$
 
 ## 8. Rotations
 
@@ -747,15 +773,15 @@ $\varphi,\bar\varphi,R$ to all of $\mathfrak M$. $\square$
 
 So $\mathsf q,\bar{\mathsf q},\partial,\mathsf M$ generate the $N=1$ super-Poincaré algebra on
 $\mathfrak M$, with the exact coefficient $a$. On each word it is a finite set of identities
-between products at separated points, with all fields renormalized. They hold as they stand if no
-factor is $R$. A factor $R_\lambda(g)$ adds the number of Corollary 1 to $\mathsf D$. So with
-$\Theta$ of mean zero the flux of $\Theta_{\mu\nu}$ on it adds
-$-\frac{m-\tilde m}{3a}\delta_{\nu\lambda}\int g$, and that of $M_{\mu;\rho\sigma}$ adds
-$-\frac{m-\tilde m}{3a}\int(x_\rho\delta_{\sigma\lambda}-x_\sigma\delta_{\rho\lambda})g$. Neither
-the improvement in (17) nor the anomaly changes the algebra. The anomaly breaks dilatations:
+between products at separated points, with all fields renormalized. No number is left out. For
+$\mathsf q,\bar{\mathsf q}$ and $\mathsf D$ this is §4 and Corollary 1. The number
+$\omega_\infty(\mathsf M_{\rho\sigma}O(g))$ is invariant under translations, because $\mathsf D$ gives none.
+So it is a constant tensor times $\int g$, antisymmetric in $\rho\sigma$ and invariant under proper
+signed permutations. For $R$ it vanishes by inversion. For $F,\bar F$ and the symmetric $\Theta$ there
+is no such tensor. For the other fields it vanishes by charge or parity. Neither the improvement in (17) nor the anomaly changes the algebra. The anomaly breaks dilatations:
 $\partial_\mu(x_\nu\Theta_{\mu\nu})=\Theta_{\mu\mu}=\frac12(\mathsf X+\bar{\mathsf X})\ne0$. The
-sum is not zero, because $\bar{\mathsf X}=-\mathsf X$ would contradict the first two limits in
-Corollary 2.
+sum is not zero. Otherwise $\bar{\mathsf X}=-\mathsf X$, and by the first two limits in Corollary 2
+$r_J\bar r_J\,\mathfrak b=0$. This contradicts Theorem 3 and $\mathfrak b>0$.
 
 ## 9. Short distances
 
@@ -823,8 +849,9 @@ This agrees with the perturbative form of the anomaly. No perturbation theory is
   number (23). Products of several currents at separated points follow from (2).
 * **E14.2.** $\Theta$ is a symmetric conserved renormalized field. Its normalization is fixed by
   the translations, and the Ward identities for translations and rotations hold on $\mathfrak M$
-  at separated points, up to the numbers of Corollary 1 for factors $R$. The vacuum energy enters
-  as the numbers $m,\tilde m$. They are not computed, and they are not shown to be zero.
+  at separated points. The vacuum energy enters as one number $m$, the same in
+  $\omega_\infty(\bar{\mathsf q}J)$ and $\omega_\infty(\mathsf q\bar J)$. It is not computed, and it is
+  not shown to be zero.
 * **E15.2.** The variations under $\mathsf q,\bar{\mathsf q},\partial,\mathsf M$ satisfy the
   consistency identities on $\mathfrak M$. The trace and the divergence of $R$ are one chiral
   multiplet with one complex number for each chirality. We do not identify $r$ with the one-loop
@@ -844,7 +871,7 @@ It does not give the following.
 * The other currents and the fields of dimension four outside $\mathfrak M$. On them (32) is not
   claimed. For example we do not treat the second current $T_\mu$ of the supercurrent note.
 * Gauge variation or elementary fields. All fields are gauge invariant.
-* The value of $r$, a proof that $m=\tilde m$, or uniqueness of the four-space limit.
+* The value of $r$ or of $m$, or uniqueness of the four-space limit.
 * Thermal spin. The cluster estimate uses reflections on all axes.
 
 ## 11. Finite check
@@ -870,7 +897,8 @@ The [checker](check_overlap_supercharge_algebra_dec25.py) tests the finite state
 * The $40$ relations of Lemma 1 vanish on the two-particle amplitudes of the free theory.
 * (39) by partial integration, as an identity that also keeps the term with the divergence of the
   current. The spinor steps in Theorem 4.
-* The number $-\frac13$ in Corollary 1. The identities (25), the exponents in Lemma 3 and in (27),
+* The number $-\frac13$ in (37a). Equation (23b) on all kernels of degree $-3$ that are covariant
+  under rotations and conserved in both indices. The identities (25), the exponents in Lemma 3 and in (27),
   and the argument on logarithms after (31).
 
 It does not test an estimate of the packets, a limit, or an interacting integral.
@@ -886,15 +914,17 @@ It found no error that blocks a theorem. It found one gap and one false statemen
 
 * In the proof of Lemma 3 the mean of $\Theta$ was discarded with a bound that the sources do not
   give. The argument is now (26a), with Proposition 1.
-* The introduction said that the algebra has no remainder. A factor $R$ can add a number, as
-  Corollary 1 said already. The number is now computed, and the proviso is stated wherever the
-  algebra is quoted.
+* The introduction said that the algebra has no remainder, while Corollary 1 of the draft allowed a
+  multiple of $m-\tilde m$ for a factor $R$. The referee computed the multiple, $-\frac13$. The proof
+  of $\tilde m=m$ in §4 was added after this. The referee checked it, also on kernels that are not
+  covariant. They noted that $R$ must have mean zero and that the numbers in the rotations need an
+  argument. Both are added. So the statement is now true as it stands.
 
 Seven places were made more precise. The referee took the November inputs and the proofs in the
 cited packets as given. It did not test an interacting integral, a limit or a uniform estimate
 numerically.
 
-The checker was run on 36 deliberate changes of itself. In the first run two of 30 passed. One
+The checker was run on 39 deliberate changes of itself. In the first run two of 30 passed. One
 of them showed that the test of (39) compared zero with zero. That test was replaced, and a test
 of the relations of Lemma 1 was added. All changes are detected now.
 

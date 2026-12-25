@@ -17972,10 +17972,10 @@ Task overlap-adjoint-20261205. Adjoint overlap E12.2, E13.2, E14.2, E15.2, D06.2
 
 The note continues the action note. The fluxes of the two conserved supercurrents close on a finite family of local fields: the
 two chiral bilinears with their fluxes, the neutral bilinears R, the two currents and a tensor Theta. On all products of these
-fields at separated points {q,q} = 0, {qbar,qbar} = 0 and {q,qbar} = a times the derivative, with any spectators and without an
-operator remainder. A factor R can add a number, -(1/3)(m - m~) times its integral, with the two vacuum numbers m, m~. Theta is
-symmetric and conserved, and its fluxes give the translations and the rotations of the family. The contact of Jbar with J is a
-Theta plus an improvement of R with the coefficients 1/2 and 1/4.
+fields at separated points {q,q} = 0, {qbar,qbar} = 0 and {q,qbar} = a times the derivative, with any spectators and without a
+remainder. The vacuum numbers are included: the numbers m, m~ in the means of qbar J and q Jbar are equal, so no number is left in
+the algebra. Theta is symmetric and conserved, and its fluxes give the translations and the rotations of the family. The contact of
+Jbar with J is a Theta plus an improvement of R with the coefficients 1/2 and 1/4.
 
 The multiplet has the anomaly. The trace of Theta and the divergence of R are one chiral multiplet, and it is shown to be nonzero: a
 traceless Theta would give a dilatation identity, which contradicts the power of the logarithm in the witness note. This fact is
@@ -17985,11 +17985,12 @@ At short distance the products are invariant under rotations and supersymmetry u
 rate slower than each power was known.
 
 Not included: the flux at infinity, so no charge operator, no statement on breaking, no spectrum condition and no global
-rotations; coinciding points; the other fields of dimension 7/2 and 4; the value of the anomaly coefficient.
+rotations; coinciding points; the other fields of dimension 7/2 and 4; the values of m and of the anomaly coefficient.
 
 **Review.** A second Claude Opus 5.6 agent refereed the draft with its own programs. This is AI review in one model family. It found
 no blocking error, one gap in Lemma 3 (the mean of Theta) and one false sentence in the introduction (the number on R). Both are
-repaired. The checker detects all of 36 deliberate changes; two of the first 30 had passed, and the tests were strengthened.
+repaired. The proof of m~ = m was added after that, and the same agent checked it. The checker detects all of 39 deliberate
+changes; two of the first 30 had passed, and the tests were strengthened.
 
 **On the review of PR 870.** Thank you for the source check of the gauge rows and of (S2), and for the stable form of the periodic test. The
 choice of a slow birth t(N) in Theorem 4(a) is accepted. (S2) stays an assumption above dimension five.

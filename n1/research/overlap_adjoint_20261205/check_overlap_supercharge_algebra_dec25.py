@@ -457,6 +457,25 @@ def check_turn(rng):
                                (r == m) * GAMMA[s] - (s == m) * GAMMA[r])
 
 
+def check_vacuum(rng):
+    """Kernels G_{mu nu rho}(z) of degree -3, conserved in mu and in nu, have equal fluxes."""
+    def kernel(z):
+        s = z @ z
+        return np.array([mix('mn,r->mnr', EYE, z), mix('m,nr->mnr', z, EYE), mix('n,mr->mnr', z, EYE),
+                         mix('m,n,r->mnr', z, z, z) / s, mix('mnrs,s->mnr', EPS4, z)]) / s**2
+    rows, h = [], 1e-4
+    for z in rng.normal(size=(4, 4)):
+        z = z / np.linalg.norm(z)
+        slope = np.array([kernel(z + h * v) - kernel(z - h * v) for v in EYE]) / (2 * h)
+        rows += [mix('lklnr->knr', slope).reshape(5, -1).T, mix('lkmlr->kmr', slope).reshape(5, -1).T]
+    keep = null(np.vstack(rows), 1e-5).T.real
+    assert len(keep) == 3
+    first = np.array([.25, 1, .25, .25, 0])                # sphere averages of n_mu G and n_nu G
+    second = np.array([.25, .25, 1, .25, 0])
+    assert np.allclose(keep @ first, keep @ second, atol=1e-6) and np.abs(keep @ first).max() > .1
+    assert not np.allclose(first, second)
+
+
 def check_identities(rng):
     """The spinor identities in the proof of the closure."""
     e, f = EPS[0], EPS[1]
@@ -547,6 +566,7 @@ def main():
     norm = check_letter(rng)
     pairs = check_module(rng)
     check_turn(rng)
+    check_vacuum(rng)
     check_identities(rng)
     check_partition(rng)
     check_weights()
