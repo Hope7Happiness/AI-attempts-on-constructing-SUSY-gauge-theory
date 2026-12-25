@@ -13,7 +13,7 @@ Each atomic route record earns its exact weight times a grade. Allowed grades: c
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
 | Wilson–Majorana | 45.68 | 27.02 | 72.7 | 72.7 |
-| Adjoint overlap | 55.8 | 22.1 | 77.9 | 77.9 |
+| Adjoint overlap | 59.4 | 20.3 | 79.7 | 79.7 |
 
 The main-only total for each active route equals its own score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
 
@@ -22,7 +22,7 @@ The main-only total for each active route equals its own score. [Publication aud
 | Native original | 24 | 0 | 34 | 0 | 45 |
 | Native four-corner | 25 | 0 | 28 | 0 | 50 |
 | Wilson–Majorana | 61 | 0 | 40 | 0 | 2 |
-| Adjoint overlap | 70 | 0 | 33 | 0 | 0 |
+| Adjoint overlap | 73 | 0 | 30 | 0 | 0 |
 
 [Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
@@ -38,6 +38,19 @@ The first step changes the finite volume of one route and awards nothing. Each l
 |---|---:|---:|---:|---:|
 | Map 1.11.0 | 39.8 | 37.8 | 72.7 | 77.9 |
 | New spin, no new decision | 39.8 | 37.8 | 72.7 | 77.9 |
+| After the decision on C18 | 39.8 | 37.8 | 72.7 | 78.4 |
+| After the decision on C14.2 | 39.8 | 37.8 | 72.7 | 79.2 |
+| After the decision on B09 | 39.8 | 37.8 | 72.7 | 79.7 |
+
+| Decision | Weight | Authors of the proofs | Scope reviewers |
+|---|---:|---|---|
+| C18 | 1 | OpenAI Codex GPT-6 /root (OpenAI), Claude Opus 5.6 (Anthropic Claude) | OpenAI Codex GPT-6 /root/folded_review (OpenAI), Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
+| C14.2 | 1.6 | OpenAI Codex GPT-6 /root (OpenAI), Claude Opus 5.6 (Anthropic Claude) | OpenAI Codex GPT-6 /root/folded_review (OpenAI), Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
+| B09 | 1 | Claude Opus 5.6 (Anthropic Claude) | Claude Opus 5.6, separate scope reviewer (Anthropic Claude) |
+
+C18 and C14.2. Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors.
+
+B09. The author of the common note and the reviewer of this decision are separate agents of one model family, Anthropic Claude. No reviewer of another model family has decided this gate.
 
 The reviewer of the criterion belongs to the family of its author. No reviewer of another model family has read it.
 
@@ -48,9 +61,9 @@ The reviewer of the criterion belongs to the family of its author. No reviewer o
 | Native original | 39.8 | 0 | 0 | None |
 | Native four-corner | 37.8 | 0 | 0 | None |
 | Wilson–Majorana | 72.7 | 0 | 0 | None |
-| Adjoint overlap | 77.9 | 0 | 0 | None |
+| Adjoint overlap | 77.9 | 0 | 1.8 | C18, C14.2, B09 |
 
-On the adjoint overlap route the split parents C14, D01, D03, D03.2, D04, D06, D07, D10, E07, E08, E10, E12, E13, E14, E15 and E16 remain incomplete. The active routes keep their distinct source and transport restrictions. Historical updates below retain their original scopes.
+On the adjoint overlap route the split parents D01, D03, D03.2, D04, D06, D07, D10, E07, E08, E10, E12, E13, E14, E15 and E16 remain incomplete. The active routes keep their distinct source and transport restrictions. Historical updates below retain their original scopes.
 
 [Full milestone catalog](catalog.md) · [Machine-readable ledger](ledger.json) · [How to work and revise the map](workflow.md) · [Scope audit](scope_audit.md) · [Known obstructions](obstructions.md) · [Revision history](revisions.md)
 
@@ -64,24 +77,24 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route 77.9/100. Main-only strongest route 77.9/100.**
+**Strongest coherent route 79.7/100. Main-only strongest route 79.7/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
 | [A: Complete finite-regulator definition](catalog.md#a) | 9 | 10 | 10 | 10 | 10 | 10 |
-| [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 9.1 | 9.5 |
-| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.7 | 23.7 |
+| [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 9.1 | 10 |
+| [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.7 | 25 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 3.5 | 1.5 | 11.3 | 13.1 |
 | [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 14.1 | 14.1 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 7.5 | 7.5 |
-| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **77.9** |
+| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **79.7** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 72.7 | 77.9 |
-| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 77.9 |
+| Assessed main only | 34.8 | 32.8 | 72.7 | 79.7 |
+| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 79.7 |
 
-The cross-route inventory covers **77.9/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
+The cross-route inventory covers **79.7/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
 
 These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. A score changes through a reviewed status change or an other-family reviewed grade change. The assessment updates below distinguish new proofs from changes of accounting.
 

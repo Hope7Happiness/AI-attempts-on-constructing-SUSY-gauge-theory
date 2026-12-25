@@ -5801,5 +5801,476 @@
    ]
   }
  ],
- "decisions": []
+ "decisions": [
+  {
+   "atom": "C18",
+   "prior_status": "partial",
+   "finding": "The three clauses hold on the fitted trajectory with spin antiperiodic on all four axes. The extensive vacuum contribution is extracted once at every stop of the same induction, with one residual pressure bound for all selected periods. The normalized source functionals of all degrees have one positive physical radius on each compact cube for every selected period and every cutoff above its onset, and the full physical continuation norm has a uniform bound at the selected cutoffs. The replicated estimate removes the exponential of the volume from every physical bound. Volume factors remain only inside proofs at a fixed period, where they move the onset.",
+   "clauses": [
+    "Met by radius section 2 with hierarchy items 1 and 2: one scalar extraction and residual pressure bound at every stop.",
+    "Met by radius (1) and continuation (2), and by Theorems 1 and 3 of the second proof.",
+    "Met by the replicated bound of radius sections 3 to 5, and by (15) of the second proof."
+   ],
+   "domain": "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note, with coupling and target selected for this spin.",
+   "hypotheses": [
+    "H1",
+    "H2",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
+   ],
+   "further_hypotheses": [
+    "The cutoffs are those of target section 2, or of continuation section 4 for the full norm. The onsets depend on the period, the compact set and the fixed data.",
+    "The observations are compact, at fixed auxiliary resolutions and at all permitted measured depths. The external center background is trivial, with every admitted component kept.",
+    "C17 for this spin is an input. The packets of 24 and 25 December and their November inputs, with the modified local integration inputs of C16 and C17, are upstream dependencies that the reviewers did not prove again.",
+    "The tree records and the rooted prescription are covariant under signed permutations by section 1 of the Codex transfer note (overlap_ap_transfer_dec25.md). Only the instruction law of the repair note stays a named hypothesis."
+   ],
+   "exclusions": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
+   ],
+   "further_exclusions": [
+    "No bound for the fitted coefficient A = -s_1/tau_1 at m=0, which a later normalization of the supercurrent may need. No equivalence of approximate roots.",
+    "No nontriviality of the four-space limit. No explicit onset, target or value of rho_0."
+   ],
+   "evidence": [
+    {
+     "source": "ap_target",
+     "sections": "Full note",
+     "scope": "The finite integral, the source experiment and the required estimates."
+    },
+    {
+     "source": "ap_radius",
+     "sections": "1–5",
+     "scope": "One positive radius for physical sources on the growing cubes."
+    },
+    {
+     "source": "ap_continuation",
+     "sections": "1–4",
+     "scope": "The physical continuation norm, low modes, saturation and the common choice of data."
+    },
+    {
+     "source": "ap_measured",
+     "sections": "Full note",
+     "scope": "Measured hierarchy with actual shared births."
+    },
+    {
+     "source": "ap_raw",
+     "sections": "Full note",
+     "scope": "Absolute summation of restored raw contacts."
+    },
+    {
+     "source": "ap_graphs",
+     "sections": "Full note",
+     "scope": "Joint variation at all degrees on measured and auxiliary arguments."
+    },
+    {
+     "source": "ap_transfer",
+     "sections": "1 and 2",
+     "scope": "Signed samplers, covariance of the tree laws and density moments at mass zero."
+    },
+    {
+     "source": "ap_ward",
+     "sections": "4",
+     "scope": "The replacement mass calibration on the trajectory."
+    },
+    {
+     "source": "spin_hierarchy",
+     "sections": "1–5",
+     "scope": "The trajectory for this spin and its November inputs."
+    },
+    {
+     "source": "spin_volume",
+     "sections": "1–4",
+     "scope": "Volume estimate on the cubes."
+    },
+    {
+     "source": "spin_tags",
+     "sections": "Theorem 1",
+     "scope": "The joint list of tags."
+    },
+    {
+     "source": "spin_radius",
+     "sections": "Theorems 1–3",
+     "scope": "Second proof of the source bound by another author."
+    },
+    {
+     "source": "overlap_saturation",
+     "sections": "1",
+     "scope": "Undivided polynomial on every rank."
+    },
+    {
+     "source": "overlap_raw",
+     "sections": "1",
+     "scope": "Raw contacts on every rank."
+    },
+    {
+     "source": "spin_transfer",
+     "sections": "2–5",
+     "scope": "Transfer of the completed inputs."
+    }
+   ],
+   "reviews": [
+    {
+     "source": "ap_scope",
+     "sections": "1, 3 and 4",
+     "reviewer": {
+      "name": "OpenAI Codex GPT-6 /root/folded_review",
+      "family": "OpenAI"
+     },
+     "decision": "Conditional pass, default complete on the prescription with four antiperiodic spin directions."
+    },
+    {
+     "source": "spin_scope_radius",
+     "sections": "1–3, 6 and 8",
+     "reviewer": {
+      "name": "Claude Opus 5.6, separate scope reviewer",
+      "family": "Anthropic Claude"
+     },
+     "decision": "Complete, conditional on the hypotheses of its section 6."
+    }
+   ],
+   "review_evidence": [
+    {
+     "source": "ap_reviews",
+     "sections": "Full note",
+     "scope": "Technical review of the packet by the family of its author."
+    },
+    {
+     "source": "ap_reading",
+     "sections": "1–7",
+     "scope": "Reading of the packet by another model family and the union of the conditions."
+    }
+   ],
+   "next": "Use the normalized bound in D01.2 and D10.2. Bounds for composites, for derivatives and for the whole growing auxiliary array need their own proof.",
+   "proof_packet": "pr842",
+   "authors": [
+    {
+     "name": "OpenAI Codex GPT-6 /root",
+     "family": "OpenAI"
+    },
+    {
+     "name": "Claude Opus 5.6",
+     "family": "Anthropic Claude"
+    }
+   ],
+   "cross_family_reading": "ap_reading",
+   "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors. "
+  },
+  {
+   "atom": "C14.2",
+   "prior_status": "partial",
+   "finding": "The four clauses hold on the fitted trajectory with spin antiperiodic on all four axes. The integrability estimate is the source bound of radius (1) and of the full continuation norm (2) at all permitted depths. Both chiralities, near-zero mixed blocks, accidental kernel pairs, four bare saturating rows and every larger surplus are kept in the undivided polynomial. The integrated vacuum replaces the route through a spectral profile, with no inverse at a singular field. The list contains the measured hierarchy with its actual shared noise, equation and ordinary rows, two further path prescriptions, rays, gauge averages and local columns on tori with equal sides.",
+   "clauses": [
+    "Met by radius sections 3 to 5, and by Theorems 1 and 3 of the second proof.",
+    "Met by continuation section 3 with saturation section 1 and raw section 1.",
+    "Met by the second alternative: integrated vacua, radius (2)–(4), and the return to the physical fit.",
+    "Met by measured sections 1 and 2, raw sections 1 to 3, graphs sections 2 to 4 and continuation sections 1, 2 and 4."
+   ],
+   "domain": "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note, with coupling and target selected for this spin.",
+   "hypotheses": [
+    "H1",
+    "H2",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
+   ],
+   "further_hypotheses": [
+    "The cutoffs are those of target section 2, or of continuation section 4 for the full norm. The onsets depend on the period, the compact set and the fixed data.",
+    "The observations are compact, at fixed auxiliary resolutions and at all permitted measured depths. The external center background is trivial, with every admitted component kept.",
+    "C17 for this spin is an input. The packets of 24 and 25 December and their November inputs, with the modified local integration inputs of C16 and C17, are upstream dependencies that the reviewers did not prove again.",
+    "The tree records and the rooted prescription are covariant under signed permutations by section 1 of the Codex transfer note (overlap_ap_transfer_dec25.md). Only the instruction law of the repair note stays a named hypothesis."
+   ],
+   "exclusions": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
+   ],
+   "further_exclusions": [
+    "No bound for the fitted coefficient A = -s_1/tau_1 at m=0, which a later normalization of the supercurrent may need. No equivalence of approximate roots.",
+    "No nontriviality of the four-space limit. No explicit onset, target or value of rho_0.",
+    "Gauge composites and derivatives are not among the required sources of this gate. They stay with D03.2."
+   ],
+   "evidence": [
+    {
+     "source": "ap_target",
+     "sections": "Full note",
+     "scope": "The finite integral, the source experiment and the required estimates."
+    },
+    {
+     "source": "ap_radius",
+     "sections": "1–5",
+     "scope": "One positive radius for physical sources on the growing cubes."
+    },
+    {
+     "source": "ap_continuation",
+     "sections": "1–4",
+     "scope": "The physical continuation norm, low modes, saturation and the common choice of data."
+    },
+    {
+     "source": "ap_measured",
+     "sections": "Full note",
+     "scope": "Measured hierarchy with actual shared births."
+    },
+    {
+     "source": "ap_raw",
+     "sections": "Full note",
+     "scope": "Absolute summation of restored raw contacts."
+    },
+    {
+     "source": "ap_graphs",
+     "sections": "Full note",
+     "scope": "Joint variation at all degrees on measured and auxiliary arguments."
+    },
+    {
+     "source": "ap_transfer",
+     "sections": "1 and 2",
+     "scope": "Signed samplers, covariance of the tree laws and density moments at mass zero."
+    },
+    {
+     "source": "ap_ward",
+     "sections": "4",
+     "scope": "The replacement mass calibration on the trajectory."
+    },
+    {
+     "source": "spin_hierarchy",
+     "sections": "1–5",
+     "scope": "The trajectory for this spin and its November inputs."
+    },
+    {
+     "source": "spin_volume",
+     "sections": "1–4",
+     "scope": "Volume estimate on the cubes."
+    },
+    {
+     "source": "spin_tags",
+     "sections": "Theorem 1",
+     "scope": "The joint list of tags."
+    },
+    {
+     "source": "spin_radius",
+     "sections": "Theorems 1–3",
+     "scope": "Second proof of the source bound by another author."
+    },
+    {
+     "source": "overlap_saturation",
+     "sections": "1",
+     "scope": "Undivided polynomial on every rank."
+    },
+    {
+     "source": "overlap_raw",
+     "sections": "1",
+     "scope": "Raw contacts on every rank."
+    },
+    {
+     "source": "spin_transfer",
+     "sections": "2–5",
+     "scope": "Transfer of the completed inputs."
+    }
+   ],
+   "reviews": [
+    {
+     "source": "ap_scope",
+     "sections": "1, 2 and 4",
+     "reviewer": {
+      "name": "OpenAI Codex GPT-6 /root/folded_review",
+      "family": "OpenAI"
+     },
+     "decision": "Conditional pass, default complete on the prescription with four antiperiodic spin directions."
+    },
+    {
+     "source": "spin_scope_radius",
+     "sections": "1–3, 6 and 8",
+     "reviewer": {
+      "name": "Claude Opus 5.6, separate scope reviewer",
+      "family": "Anthropic Claude"
+     },
+     "decision": "Complete, conditional on the hypotheses of its section 6."
+    }
+   ],
+   "review_evidence": [
+    {
+     "source": "ap_reviews",
+     "sections": "Full note",
+     "scope": "Technical review of the packet by the family of its author."
+    },
+    {
+     "source": "ap_reading",
+     "sections": "1–7",
+     "scope": "Reading of the packet by another model family and the union of the conditions."
+    }
+   ],
+   "next": "Use the estimate for the physical low modes of D01.2 and the joint functional of D03.2.2. Derivatives and composites need their own proof.",
+   "proof_packet": "pr842",
+   "authors": [
+    {
+     "name": "OpenAI Codex GPT-6 /root",
+     "family": "OpenAI"
+    },
+    {
+     "name": "Claude Opus 5.6",
+     "family": "Anthropic Claude"
+    }
+   ],
+   "cross_family_reading": "ap_reading",
+   "attribution": "Two families of authors and two scope reviewers support this decision. Each reviewer belongs to the family of one of the authors. ",
+   "conjunction": {
+    "parent": "C14",
+    "finding": "C14.2 states the three original clauses of C14 word for word as its first three clauses, and they are met on the fitted trajectory. This is a direct proof of the entire parent, which the recorded conjunction allows. C14.1 is a separate result at positive mass on its own coupling sequence, and the two are not joined in one estimate. No scope review names the parent. The parent carries no credit of its own."
+   }
+  },
+  {
+   "atom": "B09",
+   "prior_status": "partial",
+   "finding": "One trajectory with bare mass zero and one selected sequence carries all four statements: the locality of C16 and C17, the source bounds, asymptotic positivity with a positive physical margin, and the chiral identities with the exact root of the local reading and of the renormalized soft mass. The finite torus with equal sides and spin antiperiodic on all four axes, the fixed period and the four-space limit are declared, and the cutoff limit comes first. The former prescription and the parity trace are listed and not used. This route has no native comparison. The error of its own positive comparison vanishes at each fixed period after the physical rescalings, at the endpoint m=0.",
+   "clauses": [
+    "Met. Locality: C16, C17 and section 3 of the charged calibration. Sources: radius (1), continuation (2) and the second proof. Positivity: division (2)–(4) at a fixed period and Theorem 3 of the tag note in the limits, for a positive margin and planes x_4 in (Z + 1/2) a_0. Chirality: Ward (4) and (10), and section 4 of the charged action note with section 5 of the transfer note. The clause does not ask for a lower bound on delta(0).",
+    "Met by section 4 of the common note, with section 4 of the volume note and Theorem 2 of the tag note for the limit.",
+    "Not applicable, since this route has no native comparison."
+   ],
+   "domain": "Mass and coupling of this record: bare mass zero on the fitted trajectory of the hierarchy note, with coupling and target selected for this spin.",
+   "hypotheses": [
+    "H1",
+    "H2",
+    "H7",
+    "H8",
+    "H9",
+    "H10",
+    "H11"
+   ],
+   "further_hypotheses": [
+    "The cutoffs are those of target section 2, or of continuation section 4 for the full norm. The onsets depend on the period, the compact set and the fixed data.",
+    "The observations are compact, at fixed auxiliary resolutions and at all permitted measured depths. The external center background is trivial, with every admitted component kept.",
+    "C17 for this spin is an input. The packets of 24 and 25 December and their November inputs, with the modified local integration inputs of C16 and C17, are upstream dependencies that the reviewers did not prove again.",
+    "The tree records and the rooted prescription are covariant under signed permutations by section 1 of the Codex transfer note (overlap_ap_transfer_dec25.md). Only the instruction law of the repair note stays a named hypothesis."
+   ],
+   "exclusions": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
+   ],
+   "further_exclusions": [
+    "No bound for the fitted coefficient A = -s_1/tau_1 at m=0, which a later normalization of the supercurrent may need. No equivalence of approximate roots.",
+    "No nontriviality of the four-space limit. No explicit onset, target or value of rho_0.",
+    "The inequality delta(0) not zero holds at finite cutoff and period only and is not claimed for the limits. No positivity error uniform in the period."
+   ],
+   "evidence": [
+    {
+     "source": "spin_common",
+     "sections": "1–5",
+     "scope": "The four statements on one sequence and the list of prescriptions."
+    },
+    {
+     "source": "spin_ward",
+     "sections": "1–4",
+     "scope": "The local reading, its zeros and its root on the trajectory."
+    },
+    {
+     "source": "spin_hierarchy",
+     "sections": "1–5",
+     "scope": "The trajectory for this spin and its November inputs."
+    },
+    {
+     "source": "spin_volume",
+     "sections": "4",
+     "scope": "The four-space limit."
+    },
+    {
+     "source": "spin_tags",
+     "sections": "Theorems 2 and 3",
+     "scope": "The joint list in the limits and its positivity."
+    },
+    {
+     "source": "spin_calibration",
+     "sections": "1–4",
+     "scope": "Absolute determinant bound on the calibrated family."
+    },
+    {
+     "source": "spin_transfer",
+     "sections": "3–5",
+     "scope": "Transfer of the completed inputs."
+    },
+    {
+     "source": "ap_radius",
+     "sections": "(1)",
+     "scope": "Source bound on the growing cubes."
+    },
+    {
+     "source": "ap_continuation",
+     "sections": "(2)",
+     "scope": "Source bound in the full physical norm."
+    },
+    {
+     "source": "spin_radius",
+     "sections": "Theorems 1–3",
+     "scope": "Second proof of the source bound."
+    },
+    {
+     "source": "ap_ward",
+     "sections": "1–4",
+     "scope": "Separate check of the Ward note."
+    },
+    {
+     "source": "overlap_gram_division",
+     "sections": "(1)–(4)",
+     "scope": "Positive comparison at a fixed period."
+    },
+    {
+     "source": "overlap_charged_calibration",
+     "sections": "3",
+     "scope": "Local soft mass on the trajectory."
+    },
+    {
+     "source": "overlap_charged_action",
+     "sections": "4",
+     "scope": "The renormalized local action."
+    }
+   ],
+   "reviews": [
+    {
+     "source": "spin_scope_radius",
+     "sections": "1, 2, 4, 6 and 8",
+     "reviewer": {
+      "name": "Claude Opus 5.6, separate scope reviewer",
+      "family": "Anthropic Claude"
+     },
+     "decision": "Complete, conditional on the hypotheses of its section 6. The common note must be blob 7b906167516995dad0b39bbe0d74309ae5ea4eb4."
+    }
+   ],
+   "review_evidence": [],
+   "next": "Use this one functional in the constructions of B10 and D01.2. A later normalization of the supercurrent needs its own bound for -s_1/tau_1.",
+   "proof_packet": "pr843",
+   "authors": [
+    {
+     "name": "Claude Opus 5.6",
+     "family": "Anthropic Claude"
+    }
+   ],
+   "cross_family_reading": null,
+   "attribution": "The author of the common note and the reviewer of this decision are separate agents of one model family, Anthropic Claude. No reviewer of another model family has decided this gate. "
+  }
+ ]
 }

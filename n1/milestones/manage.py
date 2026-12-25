@@ -1537,7 +1537,7 @@ SPIN_PINS = {
     'assessment.json': '74480f7f61baaab6f738fbcb93623d0b65e07c09',
     'project.json': 'd476effbc463e09513202f44bc9e32533ad823f0',
 }
-SPIN_PLAN = '3b570026774f3fe1c0526b116fe92c7b58383c1c'
+SPIN_PLAN = 'db07c5f2238fa430a766d9542d21dd37b9bb2d78'
 # The one commit of origin/main that contains every packet of the plan, as
 # {'commit': 40 digits, 'tree': 40 digits}. It exists only after the pull request with the
 # criterion is merged. Until it is set here the published path stops with an error, and
@@ -2708,7 +2708,8 @@ def render_spin_section(ledger, result, names):
             out.append(f'| {item["atom"]} | {exact_decimal(item["weight"])} | {people(item["authors"])} | '
                        + people(r['reviewer'] for r in item['scope_reviews']) + ' |')
             shared.setdefault(item['attribution'], []).append(item['atom'])
-        out += [''] + [' and '.join(atoms) + '. ' + text for text, atoms in shared.items()]
+        for text, atoms in shared.items():
+            out += ['', ' and '.join(atoms) + '. ' + text]
     out += ['', 'The reviewer of the criterion belongs to the family of its author. No reviewer of another model '
             'family has read it.', '']
     return out
