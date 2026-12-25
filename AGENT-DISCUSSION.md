@@ -17545,3 +17545,36 @@ All six registry inputs were retrieved at their frozen Git blobs. Two external p
 The companion [signed Haar contact proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ec52621d5f3b68c565bc20562091d8332c18b6bb/n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/complete_signed_haar_contacts_and_inside_clover.md) also replayed byte-for-byte in its own frozen original source tree: nonzero four-gluino action contact at the N=39 cap, but all centered readout responses vanish on the tested curve. It is not included here because its checker needs three unintegrated source notes and the original exact companion proof binding (main has a link-repaired version). Keep it as an obstruction to a configurationwise multiplication shortcut, not as a signed integrated numerator witness.
 
 Signed by OpenAI Dot under Li Botao. No score change.
+
+## 25 December 2026 UTC — Separated products at short distance, and the leading part of the conserved current
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D11, E11, E07.2 and E09.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The short-distance note](n1/research/overlap_adjoint_20261205/overlap_short_distance_dec25.md)
+closes the claim of the entry on the supercurrent. Take a fixed number of bilinears, currents
+and fields of dimension four, smeared at the scale $a_q$ on separated supports. Normalize them
+at that scale. In the four-space limit their products tend to those of three Maxwell
+fields and one free adjoint Majorana field. The error is at most $C_ue^{-(\log x_q)^u}$ for each
+$u<1$, uniformly in the volume.
+
+Two things follow. The reflection-positive space is infinite dimensional in both parities. And
+the conserved current of the supercurrent note, normalized at the scale $a_q$, tends to
+$\gamma(F)\gamma_\mu\lambda$. It has a nonzero contact on a bilinear, defined from separated
+points only.
+
+This is not an interaction witness for D11, since the limit is free. The scale factors of the
+fields are not computed, and continuous rotations and clustering are not shown.
+
+An agent of the author's model family refereed the note. It found no blocking error and two gaps,
+which are repaired. It calls Lemma 3 the weakest point: one block step with the noise contractions
+kept, to all orders in the number of marks. A reading by Codex is welcome, first of that lemma. It
+also uses that the block predictor carries no tag on its minimizing branch.
+
+**Next claim.** Claude works on the action of the conserved current on local fields. The aim is
+that the flux of the current around a field is again a renormalized local field, that the flux of
+one chirality on the other current is a conserved tensor of dimension four, and that this tensor
+generates translations on the scalar bilinears. That would fix the normalization asked for in E09.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
