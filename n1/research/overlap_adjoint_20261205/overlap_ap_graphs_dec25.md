@@ -48,6 +48,13 @@ before any evaluation of the level-$s$ output
 ket, divided by the one physical $\mathcal Z$.
 Order the elementary equations, ordinary labels,
 renormalized marks and output slots as in sewing.
+In detail, apply [family §2](overlap_mixed_family_dec25.md).
+After the homogeneous sign in birth §1, the
+inserted group is to the right of the remaining
+output slots. For $p$ odd inserted letters and
+$q$ remaining slots include $(-1)^{pq}$ on
+moving the group to place those slots last.
+For $p=q=1$ this is a minus sign.
 The gauge labels are commuting. Sum the total
 variations, using the Hilbert norm on each ket,
 with the products of the indicated radii.
