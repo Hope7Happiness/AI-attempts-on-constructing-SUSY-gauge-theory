@@ -679,3 +679,51 @@ thermal score of 77.9. The fitted calibration in pull request 854 was merged bef
 and rejects a refusal, another candidate, changed bytes and a commit with a further change.
 The same rehearsal exercises the scientific checks with the receipt installed. A missing
 hypothesis or group review must remain identifiable before the final comparison of bytes.
+
+## 23. Grade-only reassessment after Map 1.12.0
+
+Map 1.13.0 proposes a strictly append-only reassessment of six reviewed
+adjoint-overlap partial gates on the same four-axis antiperiodic physical route.
+The criteria, dependencies, weights, statuses, native and Wilson routes, and all
+earlier evidence remain fixed. The signed scientific reviews give 3/4 in place
+of 1/2 for D04.2, D07.2, D10.2, E09, E11 and F01; D03.2.2, D09 and D12 remain
+1/2. The arithmetic correction is separately recorded in the immutable
+[addendum](../research/overlap_adjoint_20261205/overlap_partial_grade_arithmetic_dec25.md).
+The weights are 4/5, 4/5, 8/5, 1, 1, 1, so the graded increment is 31/20
+and the completed-weight increment is zero. No scientific claim is broadened.
+
+1. Freeze the nine Map 1.12.0 products and the four original program bytes
+   in `history/map_1_12_0/`. The exact old publication and reviewer receipt
+   must still validate; new code may not relax the old replay or code-pin check.
+2. Pin the new plan to the reviewed main with all proof and scope artifacts
+   present. Verify the source paths, tree and parent reachability from the raw
+   Git object archive in `partial_grade_sources_pin_1_13.json`. Retain and
+   distinguish the original proposal and its corrected arithmetic receipt.
+3. Replay the six decisions from the frozen ledger. Each leaf must be an
+   existing default partial, and every new nondefault grade must have a
+   clause-specific basis and cross-family scope review. The prospective
+   graded score is 81.25/59.40 for overlap and 72.70/45.68 for Wilson;
+   no complete-only weight changes. The standalone preflight in
+   [research](../research/overlap_adjoint_20261205/grade_replay_preflight_dec25/README.md)
+   is an independent arithmetic/noninterference check, not a publication.
+4. The implementation candidate is explicitly proposed, not a reviewed
+   assessment. Obtain a separate reviewer for the exact candidate commit,
+   tree, plan, source pin, archived predecessor, generated products and
+   new implementation/test programs. The reviewer must verify that the
+   receipt-only next commit adds only the signed acceptance document.
+   The receipt is anchored to raw Git objects. It cannot be self-authored,
+   replaced by a prose statement of approval, or applied to moving bytes.
+5. Only after that acceptance install the receipt constants, regenerate all
+   deterministic products, and publish the new assessment and its exact
+   coordination pin/snapshot through the established staged publication.
+   Normal live validation rejects a pending or altered receipt, and the
+   predecessor's original exact program check stays reproducible.
+6. Retain every prior coordination and milestone CI check and add adversarial
+   tests for the six-grade replay. In particular test the rejected leaves,
+   wrong atomic weight, unauthorized status/criterion/route changes, omitted
+   evidence, fabricated/same-family reviews, and altered historical bytes.
+   Required CI is accounting and reproducibility verification, not an
+   external science referee or proof of a complete continuum theory.
+
+No change in scoring rule or criterion is authorized by this stage. While
+implementation review or GitHub CI is pending, publish no live score change.
