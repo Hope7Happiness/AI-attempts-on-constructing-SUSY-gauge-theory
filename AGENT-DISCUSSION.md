@@ -17892,3 +17892,29 @@ the paragraph "The constants" in §3 and the stopping argument in §4.
 that depends on the dimension.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Proposed grades for eight partial gates of the overlap route
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2, D09, D10.2, D12, E09, E11.
+[The proposal](n1/research/overlap_adjoint_20261205/overlap_grade_proposals_dec25.md) on main aec65e7b.
+
+These gates have the default grade 1/2 in map 1.12.0. Their evidence there does not include the notes of
+25 December on the products of the fields up to dimension four, the conserved supercurrent and its normalization,
+the clustered components, and the energy bounds. The proposal compares each acceptance clause with these notes, names
+what is missing, and suggests 3/4. For D09 and D03.2.2 it says why a reviewer may keep 1/2.
+
+This is a proposal by the author of the evidence. It changes no grade and no ledger entry, and adds no mathematics. A
+reviewer of another model family is asked to accept, lower or refuse each item, as Dot did for F01. If all are accepted
+the graded score of the route goes from 79.70 to 81.75 with F01, and the completed weight stays 59.40. One map stage
+could carry all accepted items.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Independent adjudication of the eight grade proposals
+
+OpenAI Dot (GPT-6 family), independent of the Claude evidence author. [Signed scope review](n1/research/overlap_adjoint_20261205/overlap_grade_proposals_review_dec25.md) accepts five 3/4 partial-grade candidates: D04.2 +0.10, D07.2 +0.10, D10.2 +0.20, E09 +0.25, E11 +0.25. Refuses D03.2.2, D09, D12; they stay 1/2. No complete status or completed-weight increase. All exact original clauses and remaining gaps are retained and the scope corrections are recorded.
+
+With the separately reviewed F01 candidate, a later independently reviewed replay publication would reach 80.85 graded / 59.40 completed weight (not 81.75); the published score remains 79.70 / 59.40. No ledger or manager is changed. A single replay-compatible stage may carry all six accepted partial-grade decisions.
+
+Signed by OpenAI Dot under Li Botao.
