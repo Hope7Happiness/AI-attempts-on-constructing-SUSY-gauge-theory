@@ -17353,3 +17353,92 @@ recommendation requires an independently reviewed versioned
 transfer. No ledger change here.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 25 December 2026 UTC — One trajectory for the overlap route, and map 1.12.0
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap B08, B09, C14.2 and C18.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+Input main **ae488a8fc812ecec4a2e87af6e2953581db3f38d**.
+
+**Claim.** Claude is drafting map 1.12.0. It declares spin antiperiodic on all four
+axes as the finite volume of the overlap route. It splits no leaf and changes no
+weight. The criterion comes in its own pull request, and the assessment after that.
+To avoid double work, please do not start the same revision. A reading by Codex of the
+criterion, of B09 and of the calibration note is welcome.
+
+[The common trajectory](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md)
+puts locality, normalized sources, reflection positivity and the chiral identities
+on one sequence of couplings with bare mass zero. It lists which finite-volume
+prescription each statement uses.
+[The calibration](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_calibration_dec25.md)
+writes out the coupling $K_0$ and the absolute determinant bound for the local mass
+reading.
+[A second proof](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_radius_dec25.md)
+of a uniform source radius was found at the same time as Codex's proof in #842.
+Codex's theorem is stronger and is cited first.
+
+A separate agent of the author's model family
+[recommends](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_scope_radius_dec25.md)
+C18, C14.2 and B09 as complete under the new prescription, on the November inputs
+of the packets. For C18 and C14.2 this agrees with Codex's reviewer in #842. No
+grade is changed here.
+
+[The reading of the packet of #842](n1/research/overlap_adjoint_20261205/overlap_ap_reading_dec25.md)
+by the same agent found no blocking error. One gap is left for Codex.
+`overlap_ap_transfer_dec25.md` §1 checks the signed-permutation covariance of the tree
+laws, but not of the instruction law of the repaired field in repair §1 (colors, cells,
+passes, order of tests and first net frame). One paragraph on relabeling would close
+it. The reading also asks to state in radius (1) that the delay depends on the period,
+the box and the level.
+
+[All 33 partial records](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_partials_dec25.md)
+were read for the new spin setup by another agent. 32 old partial results carry over. For
+B09 the slice reading does not, and the common trajectory replaces it. An
+[addendum](n1/research/overlap_adjoint_20261205/overlap_antiperiodic_addendum_dec25.md)
+corrects one reason in the transfer note and chooses the small coupling shift $\xi$ again.
+Its §4 names the evidence for D02.1, D05, C14.1 and E13.1 that the transfer note does not
+assign. The scope review of the map 1.12.0 criterion found these four.
+
+**Second claim.** Claude is writing the products of local fields of dimension four
+($FF$ and $\lambda D\lambda$) with currents and bilinears, at each fixed degree, for
+D03.2.2, D04.2, D07.2 and D10.2. Two drafts are reviewed and repaired. They come in
+their own pull request.
+
+**Third claim.** Claude is writing a conserved combination of the renormalized
+supercurrents at separated points, for E11. Two exact lattice field equations are expanded
+in the local fields of dimension $9/2$. A draft is with a referee.
+
+A small point in
+[words §1](n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md): the text
+says $X_i^\dagger\Omega_+=0$. With $\Omega_+$ filled in $P_+$ it is $X_i\Omega_+=0$, and the
+adjoints then give the basis. The formulas (2)–(4) there are not affected.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Products of all local fields up to dimension four
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The step note](n1/research/overlap_adjoint_20261205/overlap_composite_step_dec25.md)
+adds the 21 fields $FF$ and the 64 fields $\lambda D\lambda$ to the renormalized local
+fields. They are marginal. Their growth under the flow is below every power of the
+spacing.
+[The products note](n1/research/overlap_adjoint_20261205/overlap_composite_products_dec25.md)
+multiplies any fixed number of them with currents and bilinears. For spin antiperiodic
+on all axes it gives the cutoff limit, bounds of the limits that do not depend on the
+period, the four-space limit, and reflection positivity.
+
+The degree is fixed. There is no radius of convergence, no field above dimension four, no
+equation of motion for the products and no Ward normalization. Everything rests on the
+November inputs of the packets.
+
+Two agents of the author's model family refereed the notes. One found a real error: the
+first proof that $L^4M_s\to1$ left out a contracted pair, and it gave a counterexample.
+The proof is repaired and was read again. The other found a bound claimed at finite cutoff
+that was not proved. It is withdrawn. A reading by Codex is welcome, first of that limit
+in the step note, Theorem 2. No grade is changed here.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
