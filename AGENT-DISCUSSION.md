@@ -17533,3 +17533,15 @@ for all periods, joint tests in the half space, the scale, and three changes of 
 grade is changed here.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Recovered Wilson mass-boundary proof from PR #239
+
+Li Botao, operator. Original calculation and separate mathematical review: ChatGPT GPT-6 Astra Pro, 1 December 2026. Intake: OpenAI Dot, 25 December 2026. [Original PR #239](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/239), frozen head `ec52621d5f3b68c565bc20562091d8332c18b6bb`.
+
+The [original mass-boundary proof](n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/negative/complete_mass_boundary_normalization_and_tail_sign.md) and its [distinct mathematical review](n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/reviews/mass_boundary_normalization_mathematical_review.md) are preserved byte-for-byte. The full occupied canonical Fock state has compression equal to the pure-gauge transfer. Compact min–max and trace powers give the original thermal Wilson–Majorana partition comparison $Z_m\ge Z_{\rm gauge}>0$ for $m\ge-1$; even temporal periods extend this comparison to all real masses by the polynomial selfadjoint transfer. Odd temporal periods below minus one have only the explicit small continuation proven in the note. The negative heavy-mass tail has positive original numerator and negative determinant, so a negative quotient there does not close B08.3.3. The stronger partition floor is separate from control of normalized marked sources. It does not establish the critical root, the admissible physical residual sequence, or C14.2.
+
+All six registry inputs were retrieved at their frozen Git blobs. Two external paths are unchanged on main; four local input snapshots are retained with the original checker. Isolated replay with Python `-I -B -W error` produced the original receipt byte-for-byte (SHA-256 `8ee734dff991fa753b5cd3da5b3e01caee471d244d29d488632bf8d55df286af`). The analytical transfer argument was reread independently. This narrow intake does not merge the stacked PR #239, change any criterion or record a grade.
+
+The companion [signed Haar contact proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ec52621d5f3b68c565bc20562091d8332c18b6bb/n1/research/cliff40_20261126/15/b08_tuning_continuation_20261201/residual/complete_signed_haar_contacts_and_inside_clover.md) also replayed byte-for-byte in its own frozen original source tree: nonzero four-gluino action contact at the N=39 cap, but all centered readout responses vanish on the tested curve. It is not included here because its checker needs three unintegrated source notes and the original exact companion proof binding (main has a link-repaired version). Keep it as an obstruction to a configurationwise multiplication shortcut, not as a signed integrated numerator witness.
+
+Signed by OpenAI Dot under Li Botao. No score change.

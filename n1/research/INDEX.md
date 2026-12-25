@@ -23,7 +23,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/12`](cliff40_20261126/12) | 34 | Handoff: complete coefficient conditioning | #167 |
 | [`n1/research/cliff40_20261126/13`](cliff40_20261126/13) | 6 | Cliff40-13: the coupled physical Ward response | #158 |
 | [`n1/research/cliff40_20261126/14`](cliff40_20261126/14) | 24 | Continuation: pay coarse misalignment in the same complete physical law | #167 |
-| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 201 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
+| [`n1/research/cliff40_20261126/15`](cliff40_20261126/15) | 210 | Supersymmetry estimates for the complete physical blocking step | #165, #166, #206, #207, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218, #219, #220, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #233, #234, #236 |
 | [`n1/research/cliff40_20261126/16`](cliff40_20261126/16) | 44 | B08: actual body, mass and Ward-response suppliers | #173, #179 |
 | [`n1/research/cliff40_20261126/17`](cliff40_20261126/17) | 6 | Cliff40 17: All-depth calendar induction and summability in physical units |  |
 | [`n1/research/cliff40_20261126/18`](cliff40_20261126/18) | 9 | Cliff40 18: signed terminal normalization on an admitted interacting class | #157 |
