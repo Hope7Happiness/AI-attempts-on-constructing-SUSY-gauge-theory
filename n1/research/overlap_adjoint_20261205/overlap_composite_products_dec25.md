@@ -3,8 +3,8 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
-Input main **ae488a8fc812ecec4a2e87af6e2953581db3f38d** with
-[the step note](overlap_composite_step_dec25.md), blob **bca7f6661525dcecbb6ec2e4a0574c10896fa3a1**. Use
+Input main **bb3044668f073ab7a7d6a5c0dda5e36255bf351a** with
+[the step note](overlap_composite_step_dec25.md), blob **00e1f47fca40616f1b903db9a731aa1e24dd7e00**. Use
 [connected (1)–(3)](overlap_division_connected_dec24.md),
 blob **410a60374454c009fc491f795d845805283f7f17**,
 [collision (1)–(11)](overlap_division_collision_dec24.md),
@@ -68,9 +68,9 @@ To see this in connected §3, give every label a small nilpotent radius and undo
 the end. The number of partitions of $I$ depends on $p$ only.
 
 Three conventions. The supremum in the norm (5) of the step note is over positions in the
-box hull of the descendants of the support of the entry, not over its whole short lift. The anchor of a set is the average
-over its labels as in current §2, not the first one, so that (5) and (6) below do not
-depend on the order of the labels. The stencils of $G_{pq}$ have no fermion slots, so the
+box hull of the descendants of the support of the entry, not over its whole short lift. The
+anchor of a set is the average over its labels as in current §2, not the first one, so that
+(5) and (6) below do not depend on the order of the labels. The stencils of $G_{pq}$ have no fermion slots, so the
 count of raw slots in insertions §2 does not limit how many of them meet one flag. At most
 $p$ do in one coefficient, or $C_p$ per flag in the filled torus of §5. Each costs a fixed
 power of $x_s$, and $x_s^{C_p}e^{-cS_{x_s}^2}$ is bounded.
@@ -236,7 +236,8 @@ pending ones cost at most $C_p\sum_{j<s}V_jL^{\kappa_pj}$ by the count of birth 
 the Taylor orders up to four. The unmarked part is that of density (1). This proves the
 bound. Density §§2 and 3 then apply without change. They use only an $L^\infty$ bound, the
 transfer of the entire ket, which does not see the marks, and a countable dense set of
-profiles, here in $C^5$.
+profiles, here in $C^5$. Density §3 selects over all periods at once. So one sequence of
+cutoffs serves all selected periods.
 
 For the birth at $t$ we go through matching with a tilde for the start at $t$ and
 $\omega_j=L^{-(t-1-j)/20}$. For $D^{(3)}$ and $D^{(7/2)}$ use matching (1). At $t-1$ both
@@ -423,6 +424,25 @@ error in division (4) is $2^{-(N-j)}$ times a constant $e^{CV_t}$ of the birth, 
 to zero for the $t(N)$ used there. The limits in $d$ follow from Theorem 4, and joint
 list §5 for the elementary fields. $\square$
 
+**Corollary (adjoints).** *Let $F$ be a word in the three kinds of labels and buffered
+auxiliary words, with compact support, also with coinciding points. For every axis and every
+plane $q\in(\mathbb Z+\frac12)a_0$, also one that meets the support,*
+$$
+              \omega_\infty(\Theta_qF)=\overline{\omega_\infty(F)} .            \tag{18}
+$$
+
+*Proof.* Take a plane $q'$ of the same axis below the support, with the margins of Theorem 5.
+The reflected form on $\{1,F\}$ is positive semidefinite, so it is Hermitian. For even $F$ this
+is (18) for $q'$. For odd $F$ both sides are zero. Then use
+$\Theta_q=T_{2(q-q')}\Theta_{q'}$ and the invariance under $a_0\mathbb Z^4$. $\square$
+
+With elementary fields or measured links this proof gives (18) for the time axis and planes
+below the support, by Theorem 3 of the joint list.
+
+*Joint tests.* Positivity extends to smooth functions of all positions with compact support in
+the half space. Multiply the Fourier series by a product of cutoffs supported in the half.
+Each term is then a product of profiles there, and (16) sums the series.
+
 There is no circle between Theorems 4 and 5. Positivity at a fixed period uses Theorem 2
 only, at the total degree $pM^4$ of the filled torus. The definitions (3), (5), (6), (9) do
 not depend on the degree, so the same products occur at every degree.
@@ -437,8 +457,12 @@ not depend on the degree, so the same products occur at every degree.
   scheme. It is not derived from a Ward identity, and the new fields are not identified with
   products of the elementary fields.
 * **D04.2 and D10.2.** One sequence carries all fixed degrees of this family with the
-  elementary fields, measured links and gauge averages. For the cutoff limits the bounds do
-  not depend on the volume. The order is cutoff first, then volume.
+  elementary fields, measured links and gauge averages. It is taken on the trajectory of
+  [common §1](overlap_antiperiodic_common_dec25.md),
+  blob **7b906167516995dad0b39bbe0d74309ae5ea4eb4**. There $L$ is chosen first, large enough
+  also for the step note and this note, and $x_*$ lies in the set of full measure. So the
+  renormalization scale is fixed by (1) of common and by local Ward (10). For the cutoff
+  limits the bounds do not depend on the volume. The order is cutoff first, then volume.
 * **D07.2.** Reflection positivity on the same functional, at a positive margin and with
   buffered auxiliary words. Elementary fields and measured links are included on the time
   axis only.
@@ -446,11 +470,12 @@ not depend on the degree, so the same products occur at every degree.
 It does **not** give the following.
 
 * Fields of dimension above four that are not derivatives, for example $\lambda DF$ or
-  four gluinos. Whether "all derivative and gauge composites" in D03.2.2 means more than
-  dimension four is for the scope review.
+  four gluinos. The [scope review](overlap_composite_scope_dec25.md) finds that "all
+  derivative and gauge composites" in D03.2.2 includes them. So **none** of the four gates
+  above is complete, and the items above describe partial results.
+* That the 24 antisymmetric fields $K$ are the derivatives of the renormalized bilinears.
 * A bound uniform in $d$ at a finite cutoff, or uniform as the observing level $s$ grows.
-* The clause "at fixed renormalization scale" of D10.2, which by joint list §6 needs the
-  three conditions of the local Ward note §4, and center flux other than the trivial one.
+* Center flux other than the trivial one. By common §4 it is not part of the functional.
 * A radius of convergence, or a bound uniform in the degree.
 * The equations of motion for the products, a contact of an equation row with a new
   field, a transformation law or a current algebra.
@@ -508,5 +533,10 @@ a few lines of the antiperiodic Ward note. It read division small, division loca
 ends note only in part. That the November prescription is closed under signed permutations
 was only read, not derived. It then re-read the changed parts, and has not seen the wording
 that followed from that. It did not judge a grade.
+
+A [scope review](overlap_composite_scope_dec25.md) by another agent of that family read the
+two notes at the blobs pinned there. It found no mathematical error and judged all four gates
+partial. The corollary (18), the joint tests, the sentences on the single sequence of cutoffs
+and on the scale, and three changes of wording follow its §§7–8. It has not seen this text.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

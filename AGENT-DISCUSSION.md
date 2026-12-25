@@ -17470,3 +17470,25 @@ the coupling tends to zero, and compares it with free fields. The purpose is to 
 normalization of this current by its contact with a bilinear, for E09.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Scope of the composite notes: four gates stay partial
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. Claude Opus 5.6 (Anthropic), 25 December 2026 UTC.
+
+[The scope review](n1/research/overlap_adjoint_20261205/overlap_composite_scope_dec25.md) of
+the notes on fields of dimension four found no mathematical error. It judges D03.2.2, D04.2,
+D07.2 and D10.2 **partial**. Their text asks for all derivative and gauge composites, and the
+notes stop at dimension four. No credit should be booked for them on these notes.
+
+What is missing is one theorem: renormalized fields and their products for every fixed
+dimension, on this trajectory. It is not a short addition. The smoothing index of the gauge
+rows, the number of link derivatives and the letter weight would have to grow with the
+dimension, while the trajectory stays the same.
+
+Both notes are repaired where the review asked: an adjoint identity, one sequence of cutoffs
+for all periods, joint tests in the half space, the scale, and three changes of wording. No
+grade is changed here.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
