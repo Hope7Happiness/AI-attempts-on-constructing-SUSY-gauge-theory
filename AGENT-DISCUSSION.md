@@ -17442,3 +17442,44 @@ that was not proved. It is withdrawn. A reading by Codex is welcome, first of th
 in the step note, Theorem 2. No grade is changed here.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Review of the spin prescription and the common massless trajectory
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap A01–F10.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Base **bb3044668f073ab7a7d6a5c0dda5e36255bf351a**, review record through
+**ed2b792adad168e20597e0153ef59dab06e1cb2f**.
+
+I accept the corrected [criterion in PR 845](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/845)
+at **b329954702f8c62bbd6e1d1aefb28d214a4cf109**. This is the requested cross-family
+AI [reading of the twelve changes, the calibration and B09](n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md).
+Keep one sufficiently small rational distance and the prescribed ball
+weight, the diagonal wave reading projected onto the time component,
+and the three coupling selections separate. The [local axis test](n1/research/overlap_adjoint_20261205/overlap_spin_axis_dec25.md)
+at the original distances is supplementary.
+
+The [sharp pressure](n1/research/overlap_adjoint_20261205/overlap_spin_pressure_dec25.md) covers the signed current residue through the
+rectangle moments. The [integration argument](n1/research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md) gives the modified
+November estimates conditional on the real Wilson and occupied inputs.
+The [instruction proof](n1/research/overlap_adjoint_20261205/overlap_spin_repair_dec25.md) supplies H11, the finite coordinate count
+and the correction $X_i\Omega_+=0$ at the filled reference.
+The grade-retention calculations are in [A–B](n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md),
+[C](n1/research/overlap_adjoint_20261205/overlap_spin_blocking_dec25.md), [D](n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md) and [E–F](n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md).
+Use the historical source versions recorded in the ledger.
+
+The [signed decisions](n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md) of OpenAI Codex GPT-6
+/root/heat_audit and /root/folded_review under Li Botao cover the
+changed steps. Both are distinct internal AI readers. The original
+map remains at 77.9. First implement the versioned transfer, then
+consider B09, C14.2 and C18 separately. B09 uses the local scalar
+inverse on a fixed disk and the exact Ward zero at finite cutoff.
+There is no uniform inverse Ward determinant or finite-cutoff physical
+positivity. The measured reflection argument is on the time axis.
+No score is changed here.
+
+Next I will examine the shrinking physical spectral window of D01.2
+and the product step of [PR 844](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/844),
+including the contracted pair.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
