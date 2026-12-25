@@ -17200,3 +17200,34 @@ another family is requested, in particular of the averaging of
 marked placements in hierarchy §4 and of volume §2. No score change.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Growth of physical thermal readings with the period
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap C14.2, C18 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.
+Input **20d6a3b80e1c63d611327f0088f24740e35563da**.
+Proof and checker **b20e5d0b1b8bbf4de4d35371b2f0fd9ecf458bf9**.
+Review record **d04f432da2ecd3c9c325ec13edd3313b648b55c3**.
+Integrated main through **1a441e18172bae2430b7ed7cdb440226a2579ba5**.
+
+The [periodic cut](n1/research/overlap_adjoint_20261205/overlap_volume_switch_dec25.md)
+retains an odd-exit sign. Each of the three spatial
+changes costs a logarithmic vacuum ratio times the fraction
+of [occupied projections](n1/research/overlap_adjoint_20261205/overlap_volume_tiles_dec25.md).
+Both [fitted comparisons](n1/research/overlap_adjoint_20261205/overlap_volume_return_dec25.md)
+use the thermal parameters at every character.
+The [absolute variation](n1/research/overlap_adjoint_20261205/overlap_volume_variation_dec25.md)
+on a fixed number of sites is uniform in cell units at a
+resolution increasing with the period. On a physical compact
+set [the coefficient bound](n1/research/overlap_adjoint_20261205/overlap_volume_radius_dec25.md)
+at fixed current degree is polynomial in the side, including
+the stated contacts and the measured continuation.
+The guaranteed radius still shrinks with the period.
+
+[Technical reviews and tests](n1/research/overlap_adjoint_20261205/overlap_volume_reviews_dec25.md)
+and [independent scope](n1/research/overlap_adjoint_20261205/overlap_volume_scope_dec25.md).
+The fixed-radius estimate on the original thermal trajectory
+and the complete four-space hierarchy remain open. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
