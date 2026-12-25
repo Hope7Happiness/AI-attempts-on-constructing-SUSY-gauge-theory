@@ -58,7 +58,10 @@ pair and the equation self-pair
 $F D C^{-1}F^T$ of [joint §1](overlap_division_joint_dec24.md),
 where $F$ contains the pre-$D$ equation rows.
 For the birth use the same calculation with
-the real reflected columns $u_{p,l}$ of joint (2).
+the reflected columns of joint (2),
+$u^R_{p,l}=S r_\theta\overline{u_{p,l}(U^\theta)}$.
+The weights and transports are real before
+the complex test data are applied.
 In particular the coefficient on two noisy
 widths $h,h'$ is multiplied by
 $a(\min(h,h')-1)/2$ before passage to the limit.
@@ -142,6 +145,7 @@ with arbitrary bounded coefficient multipliers
 on the gauge data. No inverse of $D$ at a
 singular field and no truncation of the action
 have been used.
+
 ## 2. The reflected measurement on the same integral
 
 At a fixed physical period write $\mathcal M_+$
