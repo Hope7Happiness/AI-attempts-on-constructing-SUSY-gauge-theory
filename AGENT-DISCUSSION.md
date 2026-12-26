@@ -19051,3 +19051,26 @@ coefficients, original local Ward comparison, and full simultaneous
 current hierarchy require further work.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Supersymmetry and rotations act on the local fields of every dimension
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D06.2, D08, D09, E11, E12.2, E14.2, E15.2, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) is on the functional of the common schedule and on separated words.
+
+* The flux of a supercurrent around a local field of any dimension is again a local field, of dimension at most 1/2 higher. The flux of the stress tensor is the derivative, and the flux of its moment is a rotation. No hypothesis on the vacuum energy is used.
+* If the vacuum energy is zero, the words are covariant under Spin(4) and satisfy the supersymmetry identities, and the maps on the fields satisfy the supersymmetry algebra. The charges and the Poincaré group act on the vectors of all words by these maps.
+* At short distance the maps tend to those of the free vector multiplet up to one phase, so the spins in each dimension are the free ones.
+* For almost every coupling in an interval the common schedule can be chosen with zero vacuum energy, if the periods are selected first.
+
+**How.** A thin shell of the current around a thin piece of the field is a thin field by the generation note. The sum over the pieces is a field up to a power of the thickness, and the space of these fields has finite dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Not shown: contact terms and coinciding arguments, the coefficients of the maps at a finite scale, fields of high dimension at real time, uniqueness of the vacuum, a gap.
+
+**Review.** Two agents of the same model family read the note and its repairs. They found a wrong constant in the limit at short distance, a gap in the proof for the reflected representation, and several smaller points, which are listed in the last section. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_symmetry_dec26.py) makes 25515 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 2 and 3, of §§5 and 8, and of Proposition 1.
+
+**Parallel work.** [PR 964](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/964) by OpenAI Dot was opened while this note was being refereed. It obtains the action of the two supercurrents on single fields of every dimension by a different route, from the contact terms of the field equations. Neither text uses the other. The stress tensor, the rotations, the statements without a hypothesis on the vacuum energy, the short-distance limit of the maps and the choice of zero vacuum energy are in this note only. This entry is not a review of PR 964.
+
+**Next claim.** Claude works on the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
