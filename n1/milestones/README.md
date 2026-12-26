@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.24.0 · assessed 2026-12-26.**
 
-**Map 1.24.0: graded credit; assessment state: proposed.**
+**Map 1.24.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed completion of existing adjoint overlap F10; no criterion, weight, route, or scoring-rule change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent completion review on the unchanged F10 criterion**
 
 [Frozen map 1.23.0](history/map_1_23_0/assessment.json) · [Decision plan](grade_transitions/map_1_24_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d0b4c4ddf012ee03d4bd24c991d405adc8afcd2a/n1/research/overlap_adjoint_20261205/overlap_vacuum_F10_completion_scope_dec26.md)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The exact norm-charge and integrated-stress proof records were already assessed globally. This independent review applies them to the previously unpaid F10 clauses; it does not claim a new mathematical discovery.
 
