@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.18.0 · 75 milestones · 100 points · assessed 2026-12-26.**
+**Map 1.19.0 · 75 milestones · 100 points · assessed 2026-12-26.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -10,9 +10,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
+**Assessment state:** proposed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
 
-[Frozen map 1.17.0](history/map_1_17_0/assessment.json) · [Decision plan](grade_transitions/map_1_18_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b08c64094c251e9437e9a306463e7bfcf2a147bb/n1/research/overlap_adjoint_20261205/overlap_charge_limits_grade_scope_dec26.md). No completed-weight or status change.
+[Frozen map 1.18.0](history/map_1_18_0/assessment.json) · [Decision plan](grade_transitions/map_1_19_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8a50bbebed1252bac32f331f30e69973b3bab77/n1/research/overlap_adjoint_20261205/overlap_locality_grade_scope_dec26.md). No completed-weight or status change.
+
+**Local candidate, not published.** Independent implementation review is pending.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
@@ -14135,7 +14137,7 @@ Next route action: Carry the renormalized interacting current to the physical do
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
-| Adjoint overlap | partial | 1/2 | 1/2 | Assessed main |
+| Adjoint overlap | partial | 3/4 | 1.5/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -14187,6 +14189,11 @@ Next route action: Control matrix elements at shrinking energy and phase differe
 
 **Adjoint overlap assessment.** No infrared convergence of charge approximants on a specified dense physical domain is proved. Separately reviewed partial result: Strong graph convergence holds in the gapless ultraviolet space for the specified profiles. The vacuum threshold is sharp at T equal to the square root of the radius and the ballistic multiplier gives a profile obstruction. The signed original law isolates the remaining small angles.
 
+Nondefault grade basis: On the same selected interacting four-axis AP e=0 current multiplet, actual compact local-field vectors form a dense H^k graph core. Soft spatial momentum estimate O(δ) in vector norm and shell summation give O(R^-1/2) localized charge matrix-element convergence with actual local fields on both sides, uniform admitted plateau profiles and time window, no gap. This is not vector or weak-Hilbert convergence; generic fixed-time vacuum norm grows as sqrt(R), arbitrary profiles, mixed core and full physical domains remain open.
+
+Grade review: OpenAI Dot GPT-6 /root/883_charge and /root/882_mixed_repair and /root/882_shift_repair
+- [n1/research/overlap_adjoint_20261205/overlap_locality_grade_scope_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8a50bbebed1252bac32f331f30e69973b3bab77/n1/research/overlap_adjoint_20261205/overlap_locality_grade_scope_dec26.md), sections §1 F02; §2 Holds; §3 Arithmetic (assessed main; scope review) — Independent cross-family grade scope review for F02
+
 Hypothesis checks:
 
 - Majorana field antiperiodic on all four axes. Reading of the partial records, sections 2 and 3, leaf F02, with items 4, 5 and 6, and 1 in the inputs of the transfer note: the partial result holds with the listed changes. The test spinor takes the signs of all axes, and its profile lies off all seams.
@@ -14236,6 +14243,8 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_currents_dec25.md), sections 6 (assessed main; proof note) — The two short-distance limits, the charges there and the remaining infrared interval.
 - [n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_reviews_dec25.md), sections 3, item 3 (assessed main; scope review) — Separate internal review of group E–F by OpenAI Codex GPT-6 /root/heat_audit, accepted.
 - [n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/59f5998d902ee52dbdd06c655a89f832ef7f74cc/n1/research/overlap_adjoint_20261205/overlap_spin_criterion_dec25.md), sections 4 (assessed main; scope review) — Partial result retained at its old grade on this spin.
+- [n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2beb58e6a105ec642ec0fc117fba8840451a8cf4/n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md), sections §1 Lemma1; §3 Theorem2; §4 Lemma2; §5 Theorem3 (13),(15), Corollary1 (assessed main; proof note) — Proof support within the independently reviewed F02 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_locality_grade_scope_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a8a50bbebed1252bac32f331f30e69973b3bab77/n1/research/overlap_adjoint_20261205/overlap_locality_grade_scope_dec26.md), sections §1 F02; §2 Holds; §3 Arithmetic (assessed main; scope review) — Independent cross-family grade scope review for F02
 
 Remaining condition: Control the massless soft interval, all higher cofactors and profile independence for admissible physical interacting charges.
 

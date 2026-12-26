@@ -95,6 +95,27 @@ APPROVED_STAGES = {
         "completed": F("59.40"),
         "explicit_grades": 21,
     },
+    "1.19.0": {
+        "predecessor": "1.18.0",
+        "prior_ledger_blob": "08b07de4a15a97231bce2f724219597b2faec849",
+        "prior_assessment_blob": "cf6025cfa9d5dc6830537f111e74f2404b34fc08",
+        "prior_test_blob": "8bfb15dc8123b03ce373b24c02a2c32e784104c7",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("F02", "adjoint_overlap"): F(2)},
+        "held": {"D08", "D09", "D11", "D12", "F03", "F05", "F06", "F08", "F10"},
+        "prior_grades": {("D08", "adjoint_overlap"): F(3, 4),
+                         ("D09", "adjoint_overlap"): F(3, 4),
+                         ("D12", "adjoint_overlap"): F(3, 4),
+                         ("F03", "adjoint_overlap"): F(3, 4),
+                         ("F05", "adjoint_overlap"): F(3, 4),
+                         ("F06", "adjoint_overlap"): F(3, 4),
+                         ("F08", "adjoint_overlap"): F(3, 4),
+                         ("F10", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("86.50"),
+        "score": F("87.00"),
+        "completed": F("59.40"),
+        "explicit_grades": 22,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
