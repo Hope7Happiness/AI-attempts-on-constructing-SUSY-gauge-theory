@@ -35,6 +35,60 @@ COMPLETION_REASONS = {
                'no criterion, weight, route, or scoring-rule change.'),
 }
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
+# The one explicitly mixed stage uses a single joint cross-family receipt.
+# Other stages retain their own distinct completion-review guards.
+MIXED_128 = (
+    ('adjoint_overlap', 'D03.2.2', F(6, 5), 'partial'),
+    ('adjoint_overlap', 'D04.2', F(4, 5), 'complete'),
+    ('adjoint_overlap', 'D07.2', F(4, 5), 'complete'),
+    ('adjoint_overlap', 'D10.2', F(8, 5), 'complete'),
+)
+MIXED_128_REASON = ('Cross-family reviewed partial grade on D03.2.2 and completion of existing adjoint overlap '
+                    'D04.2, D07.2 and D10.2; no criterion, weight, route, or scoring-rule change.')
+SCHEDULE_128_REVIEW = '3c9b014d31aa13bc3e9c410446842cf9cca94cd9:n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md'
+SCHEDULE_128_ORIGINS = {
+    'schedule': '690e8d8e13649a4c33da63ef1cf564dcaf9dfb7d',
+    'joint_schedule': '50cb16c8193adf2cec89e1b2b0b6bd06c5418099',
+}
+# Only the exact proof package affirmed by PR 945 may discharge the four
+# named obligations. The shared receipt cannot authorize an unrelated leaf.
+SCHEDULE_128_REQUIRED = {
+    'D03.2.2': {'schedule_' + n for n in ('bands', 'stationary', 'step', 'tangent', 'ratio', 'common', 'columns',
+                                         'products', 'derivatives', 'limits', 'translations')},
+    'D04.2': {'joint_schedule_' + n for n in ('table', 'passage', 'local', 'ordinary', 'contacts', 'variation',
+                                             'sewing', 'limits')} | {'schedule_products', 'schedule_translations'},
+    'D07.2': {'joint_schedule_' + n for n in ('halves', 'offsets', 'limits', 'contacts', 'sewing')} | {'schedule_reflection'},
+    'D10.2': {'joint_schedule_' + n for n in ('volume', 'limits', 'sewing')} | {'schedule_common', 'schedule_limits', 'schedule_translations'},
+}
+SCHEDULE_128_BLOBS = {
+    'schedule_bands': '74bd292239c35addb62e0774ca61a0914f78a452',
+    'schedule_stationary': '2aed01970a66f66d323d33ed362d1e66aabe5280',
+    'schedule_step': '6733e4b85872a5f19ef58c725d7b51242c4d2bd8',
+    'schedule_tangent': 'ffd0ec4dda00d0dd630947703869f086a53e975a',
+    'schedule_ratio': 'da2614105c391e79be4e5a213805338f0ff91923',
+    'schedule_common': 'c07cdcd69795530093b3566ba10ce8640ca61923',
+    'schedule_columns': '0af3494e8e99bbc22130965f8848da43fbe0af50',
+    'schedule_products': '6e9b4c707fe61b3e652d119cd70eb058fc749b41',
+    'schedule_derivatives': 'fbdcb76d2c635202ced943ba9b9ca62f88abf29e',
+    'schedule_limits': '6cb1cb6755310124994ad9b99596bf95b2c66336',
+    'schedule_translations': '5f988c639db34254db83b538ce41e709b3d2a66e',
+    'schedule_reflection': 'beb174559c379ad9e4ffc9b8e89671e49aeee1ba',
+    'joint_schedule_table': 'e740066ac9bbe1c41b68ec70286c9397fefc5486',
+    'joint_schedule_passage': '38643b7d3b4d7afff33f193983795526fad3569c',
+    'joint_schedule_local': 'b2fa9955f2a05b98345fa2e6112b989148dfae21',
+    'joint_schedule_ordinary': '661f48fbbcb25b807c71b6268f17e5e6370aefa1',
+    'joint_schedule_contacts': '24bc7c181e95df09246f538a18e4f703027665f6',
+    'joint_schedule_variation': '12bdbf486f0432f8c14c37b4f4e2107536bf0b27',
+    'joint_schedule_sewing': '599d8226d8e7f5990d673531c3631825515b9c8b',
+    'joint_schedule_limits': '61cffc261002b5877ff8a6035100c614e8fbff8b',
+    'joint_schedule_volume': '48faa6d0fc2eb97759fbc6e3de2f1ade5411e5a2',
+    'joint_schedule_halves': '9488b30ffc1686bfc4ad72498be5cf0289237307',
+    'joint_schedule_offsets': 'bcf777ee69429c05a9095ee8a59b8b2eb6ab1b1b',
+}
+def schedule_128_proof(name):
+    kind = 'joint_schedule' if name.startswith('joint_schedule_') else 'schedule'
+    return SCHEDULE_128_ORIGINS[kind] + ':n1/research/overlap_adjoint_20261205/overlap_' + name + '_dec26.md'
+
 # These immutable proof records are globally assessed already, but are not
 # in the frozen F10 closure references. Map 1.24 credits only the newly
 # reviewed closure of F10, not a newly discovered mathematical theorem.
@@ -252,7 +306,7 @@ def _pending(api, version):
         criteria_and_decisions_blob=api['git_blob'](plan_path(api, version).read_bytes()),
         previous_route_scores_rational=old_assessment['route_scores_rational'],
         previous_main_only_route_scores_rational=old_assessment['main_only_route_scores_rational'],
-        accounting_change_reason=COMPLETION_REASONS.get(version, REASON), prior_graded_revision=copy.deepcopy(prior),
+        accounting_change_reason=(MIXED_128_REASON if version == '1.28.0' else COMPLETION_REASONS.get(version, REASON)), prior_graded_revision=copy.deepcopy(prior),
         arithmetic_receipt=ids[descriptor['decisions'][0]['review']], proof_decisions=[],
     )
     leaves = {part['id']: (part, weight) for m in ledger['milestones'] for part, weight in api['atomic_entries'](m)}
@@ -264,6 +318,12 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.28.0':
+        require(tuple((row['route'], row['atom'], F(row['weight']), row['status'])
+                      for row in descriptor['decisions']) == MIXED_128,
+                'unexpected authorized mixed frontier for Map 1.28')
+        require(descriptor['refused'] == ['D11', 'E07.2', 'E11', 'E12.2', 'E13.2', 'E14.2', 'E15.2', 'E16.2'],
+                'unexpected held frontier for Map 1.28')
     if version == '1.23.0':
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
                 == (('adjoint_overlap', 'E13.2', F(8, 5)),),
@@ -283,6 +343,7 @@ def _pending(api, version):
     accepted, used = set(), set()
     completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
+        completion = bool(authorized) or (version == '1.28.0' and row.get('status') == 'complete')
         require(isinstance(row, dict) and set(row) == DECISION_KEYS | (COMPLETION_KEYS if completion else set()), 'invalid decision fields')
         atom, route = row['atom'], row['route']
         target = route, atom
@@ -292,7 +353,8 @@ def _pending(api, version):
         part, weight = leaves[atom]
         state = part['routes'][route]
         if completion:
-            require((route, atom, weight) in authorized and weight == F(row['weight'])
+            require(((route, atom, weight) in authorized or
+                     (version == '1.28.0' and (route, atom, weight, 'complete') in MIXED_128)) and weight == F(row['weight'])
                     and row['status'] == 'complete' and state['status'] == 'partial'
                     and F(row['prior_grade']) == api['grade_of'](state) == F(3, 4)
                     and F(row['grade']) == 1 and api['on_main'](state, held)
@@ -328,7 +390,18 @@ def _pending(api, version):
                 and all(_text(x) for x in row['proof_sections'].values())
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
-        if completion:
+        if version == '1.28.0':
+            require(ids[rname] == SCHEDULE_128_REVIEW
+                    and rsrc['blob_sha'] == '3d19e0b78335123c5b99584c9952d0ee784074d5'
+                    and rsrc['pull_request'] == 945 and receipt['id'] == 6515970024
+                    and family(row['reviewer_family']) == 'anthropic' and family(row['author_family']) == 'openai',
+                    'Map 1.28 requires the exact joint cross-family scope receipt')
+            required = {schedule_128_proof(name): SCHEDULE_128_BLOBS[name]
+                        for name in SCHEDULE_128_REQUIRED[atom]}
+            supplied = {ids[name]: held[ids[name]]['blob_sha'] for name in row['proofs']}
+            require(supplied == required and set(required).isdisjoint(old_ids),
+                    'Map 1.28 requires the exact globally new reviewed schedule proofs for ' + atom)
+        if completion and version != '1.28.0':
             require(ids[rname] not in completion_reviews and receipt['id'] not in completion_receipts,
                     'completion requires a distinct scope receipt per atom')
             completion_reviews.add(ids[rname])
@@ -393,11 +466,12 @@ def _pending(api, version):
                                                review_receipt=copy.deepcopy(receipt), status=row['status'], prior_status='partial'))
     require(used == set(ids), 'unapproved or unused source registration')
     changes = api['spin_grade_changes'](old, ledger)
+    expected = {(row['route'], row['atom']): (row['status'], F(row['grade']), F(row['prior_grade']))
+                for row in descriptor['decisions']}
     require(len(changes) == len(accepted) and {(x['route'], x['atom']) for x in changes} == accepted
-            and all(x['status'] == ('complete' if completion else 'partial')
-                    and x['previous_status'] == 'partial' and x['grade'] == (F(1) if completion else F(3, 4))
-                    and x['previous_grade'] == (F(3, 4) if completion else F(1, 2)) for x in changes),
-            'unexpected grade or status change')
+            and all(x['previous_status'] == 'partial'
+                    and (x['status'], x['grade'], x['previous_grade']) == expected[(x['route'], x['atom'])]
+                    for x in changes), 'unexpected grade or status change')
     return descriptor, pin_api, root, old, old_assessment, ledger, changes
 
 
@@ -450,7 +524,6 @@ def validate(api, ledger, candidate=False):
         require(api['exact_json'](ledger) == api['exact_json'](expected),
                 'unexpected change to pinned grade-transition replay')
         after = api['assess_graded'](ledger)
-        completion = version in COMPLETION_STAGES
         deltas = {r: F(0) for r in before['route_scores']}
         for x in changes:
             deltas[x['route']] += x['weight'] * (x['grade'] - x['previous_grade'])
@@ -463,9 +536,12 @@ def validate(api, ledger, candidate=False):
             require(after['route_credit_breakdown'][route]['completed_weight']
                     == before['route_credit_breakdown'][route]['completed_weight'] + completed_gain,
                     'unexpected completed weight movement: ' + route)
-            n = sum(x['route'] == route for x in changes)
-            shifts = (('3/4', -n), ('1', n)) if completion else (('1/2', -n), ('3/4', n))
-            for key, expected_shift in shifts:
+            shifts = {key: 0 for key in before['grade_counts'][route]}
+            for x in changes:
+                if x['route'] == route:
+                    shifts[str(x['previous_grade'])] -= 1
+                    shifts[str(x['grade'])] += 1
+            for key, expected_shift in shifts.items():
                 require(after['grade_counts'][route][key] == before['grade_counts'][route][key] + expected_shift,
                         'unexpected route grade counts: ' + route)
         for main_only, key in ((False, 'cross_route_coverage'), (True, 'main_only_cross_route_coverage')):
@@ -475,16 +551,24 @@ def validate(api, ledger, candidate=False):
                     and F(0) <= direct_new - direct_old <= sum(deltas.values(), F(0)),
                     'wrong exact coverage increment: ' + key)
         expected_counts = {key: copy.deepcopy(before[key]) for key in ('status_counts', 'atomic_status_counts')}
-        if completion:
-            for counts in expected_counts.values():
-                counts['adjoint_overlap']['partial'] -= len(COMPLETION_STAGES[version])
-                counts['adjoint_overlap']['complete'] += len(COMPLETION_STAGES[version])
+        aggregate_ids = {m['id'] for m in old['milestones']}
+        for x in changes:
+            if x['status'] == 'complete':
+                counts = expected_counts['atomic_status_counts']
+                counts[x['route']]['partial'] -= 1
+                counts[x['route']]['complete'] += 1
+                # The original aggregate status of refined parents is frozen.
+                if x['atom'] in aggregate_ids:
+                    counts = expected_counts['status_counts']
+                    counts[x['route']]['partial'] -= 1
+                    counts[x['route']]['complete'] += 1
+        explicit_shift = sum(-1 if x['status'] == 'complete' else 1 for x in changes)
         require(after['status_counts'] == expected_counts['status_counts']
                 and after['atomic_status_counts'] == expected_counts['atomic_status_counts']
                 and after['atomic_gate_count'] == before['atomic_gate_count'] == 103
                 and after['milestone_count'] == before['milestone_count'] == 75
                 and after['total_points'] == before['total_points'] == 100
-                and after['explicit_grade_count'] == before['explicit_grade_count'] + (-len(changes) if completion else len(changes)),
+                and after['explicit_grade_count'] == before['explicit_grade_count'] + explicit_shift,
                 'status, budget, or fractional grade count changed')
         require(after['assessment_state'] == ('proposed' if candidate else 'reviewed'),
                 'candidate/publication state mismatch')
