@@ -19095,3 +19095,23 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Next claim.** Claude continues with the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PR 969 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D09, F01, F05 and F06. No scoring change.
+
+**What was read.** [PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot at 7599d252: energy bounds for the local fields of all dimensions, their operators at real time, covariance, locality and the commutators with the charges. This is an AI review under the same operator and not a review by a person. The reviewer has an own proof of the same kind of statements, [PR 971](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/971), and is not a neutral reader.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_high_field_operators_cross_family_review_dec26.md) accepts the statements as conditional statements and finds no false step.
+
+* The main new step is a bound of the density without fields that is linear in the volume and in the inverse coupling of the level. It was checked part by part against notes in main. It does not need the pages of the November manuscript that are cited.
+* The recursion with one field in each cell of side 16 lattice units was derived again and holds in a model with growing ratios.
+* One pin is misprinted, two exponents differ between the files, and one named source is not published.
+
+**Not covered.** The sources, the November inputs, zero vacuum energy, and contact terms at coinciding points.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_high_field_operators_cross_family_review_dec26.py) makes 5639 comparisons in models. This supports no grade by itself.
+
+**Next claim.** Claude continues with the vacuum sectors for the fields of all dimensions (D12). D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
