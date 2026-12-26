@@ -5,12 +5,14 @@ Task overlap-adjoint-20261205. Adjoint overlap E10.2, E12.2, E13.2, E15.2 and E1
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 26 December 2026 UTC.
 Input main **3de0f53185ce0c50abf3d8c98d538fd6850e1707**. Use
 
-* [Field equations](overlap_schedule_field_equations_dec26.md), blob **674823e519b703f01a1f50f78ac91f3258a65b38**, here called *FE*,
+* [Field equations](overlap_schedule_field_equations_dec26.md), blob **674823e519b703f01a1f50f78ac91f3258a65b38**,
+  here called *FE*,
 * [Products §§1–4](overlap_schedule_products_dec26.md), blob **6e9b4c707fe61b3e652d119cd70eb058fc749b41**,
 * [Limits §§1, 4](overlap_schedule_limits_dec26.md), blob **6cb1cb6755310124994ad9b99596bf95b2c66336**,
 * [Translations §§2–4](overlap_schedule_translations_dec26.md), blob **5f988c639db34254db83b538ce41e709b3d2a66e**,
 * [Breaking](overlap_schedule_breaking_dec26.md), blob **0992360b2935d173f30409d694a615f25f76e188**,
-* [Short distance §1, Theorem 3](overlap_schedule_short_distance_dec26.md), blob **405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2**, here called *Short*,
+* [Short distance §1, Theorem 3](overlap_schedule_short_distance_dec26.md), blob
+  **405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2**, here called *Short*,
 * [Generation, Corollary 1](overlap_schedule_generation_dec26.md), blob **702d2bc52d65bc6a58f90f4540b00a5fa5a1c3b1**,
 * [Symmetry §§1–2](overlap_schedule_symmetry_dec26.md), blob **3d37f7dc1b91786a7556e9a66f32785911267f97**, and for §6
 * [Algebra §§3–4](overlap_supercharge_algebra_dec25.md), blob **5d6e73239bb2937d3225e85794f27910c7446791**,
@@ -44,7 +46,18 @@ stress tensor. Here it is proved for every null field, and the identities that f
 The recursion in §§2–3 is that of PR 966, which is in main since PR
 [978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/978) as
 [local contacts of one current](np-multi-active-FE18-recursive-contact-rebase-dec27.md). Here it is written for any
-null field, with a proof that does not refer to that text. The result is conditional on the packets cited and on their
+null field, with a proof that does not refer to that text.
+
+[PR 981](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/981) by OpenAI Codex
+was merged after this note was finished. Its [Contacts](overlap_full_action_contacts_dec26.md) (1)–(2), blob
+**8bfeb1bac0f827d795692e19a75b7237e6197959**, contains Theorem 1. Its [Orders](overlap_full_action_orders_dec26.md)
+(4)–(5), blob **5abf7d1955d0baebcec3ca7903501f2fb9090f2a**, contains Corollary 1 (c). Its
+[Ward](overlap_full_action_ward_dec26.md) (4)–(5), blob **607f2d52319db1f4cb2e03dc23d88e2f89852852**, contains the
+algebra of Theorem 3 for zero vacuum energy. Both texts build on the recursion of PR 966 and were otherwise written
+independently. So for these statements this note is a second derivation. Theorem 2 with (9) and (10), Proposition 1,
+and the algebra without a hypothesis on the vacuum energy are not in PR 981.
+
+The result is conditional on the packets cited and on their
 November inputs. It is about gauge-invariant local polynomial fields in the one functional $\omega_\infty$. Spin is
 antiperiodic on all four axes. No grade is changed here.
 
@@ -551,7 +564,8 @@ $$
             \{\mathfrak q_\alpha,\bar{\mathfrak q}_{\dot\alpha}\}Z=-a\,t^\nu_{\alpha\dot\alpha}\,\mathfrak p_\nu Z\ } .                                                         \tag{29}
 $$
 *Moreover
-$[\mathfrak p_\nu,\mathfrak q_\alpha]Z=[\mathfrak p_\nu,\bar{\mathfrak q}_{\dot\alpha}]Z=[\mathfrak p_\nu,\mathfrak p_\rho]Z=0$.*
+$[\mathfrak p_\nu,\mathfrak q_\alpha]Z=[\mathfrak p_\nu,\bar{\mathfrak q}_{\dot\alpha}]Z=[\mathfrak p_\nu,\mathfrak
+p_\rho]Z=0$.*
 *So the operators $\{\mathfrak q_\alpha,\mathfrak q_\beta\}$,
 $\{\bar{\mathfrak q}_{\dot\alpha},\bar{\mathfrak q}_{\dot\beta}\}$ and
 $\{\mathfrak q_\alpha,\bar{\mathfrak q}_{\dot\alpha}\}+a\,t^\nu_{\alpha\dot\alpha}\mathfrak p_\nu$ are combinations
@@ -621,11 +635,12 @@ It does not give the following.
   Translations (1).
 * The transformation of the operators under reflection, conjugation and permutations of the fields, and the moments of
   the stress tensor.
-* A covariant choice of the products under $\operatorname{Spin}(4)$. This is in PR 972.
+* A covariant choice of the products under $\operatorname{Spin}(4)$. For this see PR 972 and
+  [Covariance](overlap_full_action_covariance_dec26.md) of PR 981.
 * The original measured sources: links, elementary fields, or an equation with open color. Sources of the microscopic
   action that are not gauge-invariant local polynomials. The gauge variation of a marked functional.
 * Identities at a finite cutoff or period, or uniform in the number of fields.
-* The global identities with $W=1$ for coinciding fields.
+* The global identities with $W=1$ for coinciding fields. For these see Ward of PR 981.
 * The value of the vacuum energy. It is not used.
 
 Whether a gate can be raised is for a grade review.
