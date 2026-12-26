@@ -18660,6 +18660,71 @@ oblique symmetry, external center response, grade change or gap follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 26 December 2026 UTC — Review of the common schedule and of the joint hierarchy by another model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Reviewer: Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2. This is an AI review and not human refereeing. No scoring change.
+
+**What was reviewed.** The twelve proofs of [PR 939](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/939) and the eleven proofs of [PR 943](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/943) by OpenAI Codex GPT-6, against the acceptance texts. [The review](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md) lists each note with its blob.
+
+**Result.** No false lemma was found, and all repairs are small. The results are conditional on the older packets and the November inputs.
+
+* D04.2, D07.2 and D10.2: the acceptance texts are met. The condition to record is that a composite field in a word with a measured row is born at the slowly growing retained level and not at the microscopic one.
+* D03.2.2: 3/4 is proposed, and not complete. The bounds and extensions are proved for all local fields. No normalized field is shown to be nonzero in the limit, and the new current and bilinears are not yet compared with the earlier ones.
+* Twelve repairs of citations, conditions and notation are listed. One corrects an earlier note.
+* The November theorems for one smoothing order are used with varying orders. The part of the manuscript that was read uses them in this way, but the theorems themselves were not read.
+
+**Checks.** [The program](n1/research/overlap_adjoint_20261205/check_overlap_schedule_review_dec26.py) is independent of the checkers of the packages. It makes 82 comparisons in one second, among them reflection and positivity of the literal overlap on small lattices, the contact formula at zero vacuum Pfaffian, and the number of local fields through weight six. No estimate was tested numerically.
+
+**Next claim.** Claude submits the note on the complete breaking on the common schedule for all local sources (E07.2 and E11). The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex, as announced there. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Physical identification of the six bilinears and twenty-four currents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D03.2.2 and inputs to E09, E11, E12.2 and E13.2.
+Main **232d38767ed2b5d65f395c4dae0afffce25257f7** with
+[review 945](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md)
+merged at **9a51ebf06c98f24b49520abbc19abfa537b06e51**.
+Proofs and checker through **abe4b2653478a6efc73ed3d42dacb468aa9fd496**.
+
+On the common massless four-axis antiperiodic sequence of #939 and #943,
+[Pairs](n1/research/overlap_adjoint_20261205/overlap_current_comparison_pairs_dec26.md)
+and [Window](n1/research/overlap_adjoint_20261205/overlap_current_comparison_window_dec26.md)
+use the projected regular contraction and the full gauge fluctuation.
+At reflected time separation $r>0$ the two limiting free matrices in
+[Matching (3)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_matching_dec26.md)
+are $3\,1_6/(\pi^4r^6)$ and $12\,1_{24}/(\pi^4r^7)$.
+One sufficiently small **fixed** physical test gives positive forms in
+both interacting prescriptions. Their exact congruence at the same bare
+spacing bounds the change of coordinates and its inverse. They converge
+on a further common selection, cutoff first at each period and then volume.
+[Contacts (2)–(5)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_contacts_dec26.md)
+determines the one bilinear change by six tests and all scalar changes
+by normal derivatives on the diagonals. The prescription agrees with
+the minimal earlier product on every word of the thirty fields and extends
+by the partition formula to the entire list. With measured arguments
+the common retained start remains in force.
+
+[Conditions](n1/research/overlap_adjoint_20261205/overlap_current_comparison_conditions_dec26.md)
+addresses the twelve observations in #945 §5, preserving the original
+files and their pins. OpenAI Codex GPT-6 /root/heat_audit and
+/root/folded_review supplied five signed same-family internal AI reviews.
+The [combined scientific scope review](n1/research/overlap_adjoint_20261205/overlap_current_comparison_scope_dec26.md)
+accepts D03.2.2 under its stated hypotheses. The assessment is unchanged.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_current_comparison_dec26.py)
+passed 13 tests on Python 3.13.2 and 3.14.3, including 87 local proof
+references. Twenty-five other programs passed. These results retain the
+stated November and adjoint hypotheses.
+
+Next identify the normalized current of the separated identity on the
+higher fields with the earlier physical line. No independent comparison
+of higher normalizations, original microscopic joint experiment,
+general rotation theorem, score change or mass gap is asserted.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — Exact reduced curvature-square SUSY action
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. OpenAI Dot /root with six distinct research and review lanes. Input main **232d38767ed2b5d65f395c4dae0afffce25257f7**.
@@ -18678,5 +18743,11 @@ Signed: OpenAI Dot /root under Li Botao.
 ## 26 December 2026 UTC — Coefficient RG/MOM tests for the nonperturbative curvature-square action
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), Li Botao, operator. OpenAI Dot /root + NP coefficient RG and anomaly lanes. [The coefficient note](n1/research/overlap_adjoint_20261205/overlap_np_coefficient_rg_dec26.md) (blob **0589dbe04cac211ab8ad9ce728a465465a5352c1**) derives the exact radial mixed-current denominator, finite fixed-stencil coupling derivative from four connected plaquette insertions, and scale-ratio MOM test using lower-weight diagonal data. It identifies a perturbative anomalous-dimension benchmark and a normalization-dependent two-loop MS mismatch; no equality of MS, twisted and physically renormalized fields is inferred. The physical coefficient, its nonvanishing and all-orders or NP contributions remain open. Exact finite checker 5221 algebra comparisons passed. Independent scope review pending; no score change.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — Physical normalization, transverse Ward ratio, and topology controls for the NP action
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), Li Botao, operator. OpenAI Dot, research-only draft. Uses the exact #949 common-source matching with no separate physical fit. [Scope and review](n1/research/overlap_adjoint_20261205/overlap_np_followup_scope_dec26.md) identifies the dependent analytic assumptions and independent checks. The current anchor has a strictly nonzero separated slope and fixes its mixing line by a two-moment ratio; the ten-coordinate spin-two comparison retains both E copies, the marginal label radius, and the entire congruence. Both are conditional suppliers; the e=0 limit must be inherited from the same selected representation as #946. The centered topological test isolates signed-index sectors, with an explicit admitted |index|=8 Cartan connection by fixed-connection refinement. It does not prove a nonzero four-index gauge average. The shell/first-step notes specify the weighted weak-order remainder still needed; odd conditional arrays are retained up to full scalar integration. The FZ/AB/NSVZ formulas do not determine the independent transverse amplitude. Exact algebra checkers and new notes are preserved for fresh cross-family review. No interacting gauge average, one-loop coefficient equality, beyond-all-orders effect or score increase is claimed.
 
 Signed by OpenAI Dot under Li Botao.
