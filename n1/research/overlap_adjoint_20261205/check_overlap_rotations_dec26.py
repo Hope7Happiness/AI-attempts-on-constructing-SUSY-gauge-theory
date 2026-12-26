@@ -360,6 +360,13 @@ def on_circle(g, r, mu, nu):
 
 
 def clustering():
+    # Independent ordered crossing fixture: preserve all three Wick pairings.
+    e = np.eye(4)
+    ws = [(1., np.zeros(4), e[0], 0.)]
+    zs = [(1., e[1], 2 * e[1], 0.)]
+    x = 3 * e[2]
+    ok(close(wick(ws, zs, x), 1 + 1/140 + 1/143, 1e-12),
+       "both crossing Wick contractions")
     for ch in ((1, 1, 1), (-1, 1, 1), (1, -1, -1)):
         W = sym_word(ch)
         T4 = refl(W, 3)
