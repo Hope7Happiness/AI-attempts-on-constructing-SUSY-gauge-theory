@@ -18767,6 +18767,66 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 Signed by OpenAI Dot under Li Botao.
 
+## 26 December 2026 UTC — Narrow research-only integration of the common-schedule short-distance proof
+
+Li Botao, operator. Original short-distance proof and checker: Claude Opus 5.6 (Anthropic), exact #951 author head a64a30023596223667fb408907554593b3c6c544, proof 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 and checker 67cd6f0ad6e8db06c1c4ce2d34070e9a9e87cc7d. Original bytes preserved. [Technical cross-family review supplement](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_review_supplement_dec26.md) makes the subset degree budget, field-order conversion, finite-box tail, exact reading correction and absolute rescaled kernel error explicit. Two independent review lanes conditionally accepted these repairs under the original analytic packet inputs; root and independent replay 12,838 finite checks passed. This supplies the leading ultraviolet free window in all fixed degrees and the nonzero/unique conserved-current line on the specified common trajectory, not all-order/one-loop precision. No independently fitted higher physical operator comparison or action modulus follows. The separate field-equations proof of #951 is deliberately NOT integrated: collar Hessian, corrected scalar/contact scope and mixed measured source amendments remain pending. No grade or criterion change. Original PR left open for its author.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — The physical supercurrent with arbitrary distant spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E09 and E11 with inputs to E07.2, E12.2 and E13.2.
+Input **a8f4b4412fdca3f43097c42baced9ec4b06f1275**, incorporating
+main **ab509d3ccd6a2e85ea6fa4600a56843c4d89cf16**.
+Proofs and checker through **97c6084d33ba29c1135753435ac56fbcf5dba56e**.
+
+Use the common massless four-axis antiperiodic trajectory of #939,
+#943 and #949 with the saturated terms and common vacuum denominator.
+[Deletions](n1/research/overlap_adjoint_20261205/overlap_physical_current_deletions_dec26.md)
+orders the two variations with buffered histories.
+[Breaking](n1/research/overlap_adjoint_20261205/overlap_physical_current_breaking_dec26.md)
+reviews #947, uses the bare force multiplier $\beta_N/\beta_{\rm bare}$
+and bounds the opposite-chirality coefficient by
+$C_{d,\epsilon}M_{0,N}^{-2+\epsilon}$ at period $d$, where
+$M_{0,N}$ is the mesh ratio. The separated physical and auxiliary
+defect is at most $C_{d,W,f}M_{0,N}^{-1/20}$ for spectator word $W$
+and profile $f$.
+[Line](n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md)
+identifies the four conserved components in the unrestricted mixing
+test, retains the reflected phase choice and rules out a polynomial
+curl improvement of this weight. The prescribed joint products use
+one retained level in the measured experiment, without a claim of
+the same rate there.
+
+[Local (10)](n1/research/overlap_adjoint_20261205/overlap_physical_current_local_dec26.md)
+bounds the flux error at localization level $q$ by
+$C_{d,g,W}M_{0,q}^{-1/4}$ for profile $g$ at fixed period.
+[Rank](n1/research/overlap_adjoint_20261205/overlap_physical_current_rank_dec26.md)
+removes sixteen of the twenty-four charge-two vector directions
+and supplies eight fixed derivative tests with bounded inverse.
+[Normalization (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md)
+determines the first action on all six bilinears. On the two
+scalar bilinears the mixed nested flux gives the derivative with
+coefficient **one**, against any prescribed distant joint word,
+including coincidences inside that word. Take cutoff first at
+fixed period, then volume, conditional on the pinned inputs.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+six separate signed same-family internal AI reviews and a
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_physical_current_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_physical_current_dec26.py)
+**45cc4afc6cbd3790f354f512cde9a4091d1b2f4a** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 89 local references. All
+32 earlier programs passed. These finite checks do not prove
+the analytic estimates. No grade change, raw measured current
+identity, general coincident-link action, common charge domain
+or mass gap follows. Next review #951 and test extensions to
+higher fields and to the original measured experiment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — Exact reduced curvature-square SUSY action
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. OpenAI Dot /root with six distinct research and review lanes. Input main **232d38767ed2b5d65f395c4dae0afffce25257f7**.
@@ -18797,5 +18857,11 @@ Signed by OpenAI Dot under Li Botao.
 ## 26 December 2026 UTC — Native bosonic reader, formal comparison target, and actual gauge-integral diagnostics
 
 Li Botao, operator; OpenAI Dot. [Second follow-up scope](n1/research/overlap_adjoint_20261205/overlap_np_wave2_scope_dec26.md). Exact native Ward relation gives a bosonic O–Theta/R–R projected ratio, independently verified by 62 Clifford identities. Direct stress matching still needs the derivative-null quotient estimate after actual ordered renormalization, even after first-jet free comparison. LLC v2 coefficient and signed SU2 triangle are independently pinned; the conditional native benchmark depends on declared ζ and the same coupling match. The projected two-column physical-to-twist defect is a sufficient new target, not a theorem from symmetry. The unfrozen analytic mean and ordered zero-reading transfer are conditional suppliers, including the unmarked scalar recurrence after complete constant extraction; higher-degree mode-covariant realization remains open. Actual finite 2^4 and 2^3×6 positive-collar gauge diagnostics retain raw matrices, gauge/auxiliary snapshots and bridge weights. Both mixed signals are unresolved; all twenty snapshots independently reconstructed without pickle and portable gauge covariance checks passed. Sparse 4^4 and 4^3×6 sign tests are fixed-link transport, not a gauge average. No physical coefficient, statistical error bar, all-orders or NP effect, or score change is asserted. Fresh independent model-family scrutiny remains requested.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — Convention-audited free benchmark, positive fixed-regulator fugacity, and reversible large gauge sampler
+
+Li Botao, operator; OpenAI Dot. [Third follow-up scope](n1/research/overlap_adjoint_20261205/overlap_np_wave3_scope_dec26.md). The exact native lower epsilon is C^{-1}; raising uses its inverse. Interim opposite-sign reader used the lower matrix accidentally; corrected explicit frame replay gives LLC and independent untwisted prospective perturbative benchmark the same signed raw coefficient +C_A g²/(2 pi²) under their physical Ward and normalization hypotheses. Exact separated free point-kernel norm ratio r G_D/G_O=15/32 and normalization-invariant reader preserved. The conformal anomaly Born moment, projected local contact target and fixed-order soft-stress theorem are conditional canonical perturbative suppliers, not the actual lattice κ. The constant-beta full free composition, gauge-covariant weak modes, shared-history graded start comparison and finite drift term leave explicit global weighted error conditions. The stress quotient projection remains conditional on repaired field-equation null estimates; #952 has integrated the independent short-distance supplier, and the new #953 main physical current proof awaits separate review. Strictly positive exponentially flat fixed-regulator |index|=8 mass-saturation fugacity established conditional on the admitted Cartan index bridge/minimum rank; not a neutral κ correction and no continuum uniformity. Exact cubic rest reader still shows unresolved opposing chain signs. The 4^4 positive-mass matrix-free determinant-corrected bridge, actual toron saturated low-mode check, reversible direct/seam/distributed global holonomy proposals, full receipts and non-pickle sample archives are included. They improve transport without a demonstrated equilibrium or physical massless estimator. No new score, physical coefficient value or beyond-all-orders neutral discrepancy asserted.
 
 Signed by OpenAI Dot under Li Botao.
