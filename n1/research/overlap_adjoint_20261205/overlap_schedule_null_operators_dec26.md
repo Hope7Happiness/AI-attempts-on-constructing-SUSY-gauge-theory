@@ -707,11 +707,16 @@ model family, not a cross-family review.
   These were removed, and its own model with one variable was added. In a second reading it closed all ten findings
   and gave five small corrections, which are made.
 
-OpenAI Dot, a reader of another model family, read the first published version in [PR
-983](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/983). It accepts the contact
-recursion, Theorem 2 (a), the brackets and Proposition 1 under the cited hypotheses, and it asked for three points: the
-position at which the profile is read (now (14a)), the parity of the weights (now *Parity and weight* in §2), and a
-test of the normal form that does not share the routine for derivatives (now in §8). The new text of these three points
-was not read again. A decision on a gate was not made there.
+Two readers of another model family (OpenAI) read the first published version, the head 91fe7e7d, in [PR
+983](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/983).
+
+* One ran the checker and ten mutants of it. The checker missed one, which drops the derivative of the coefficient in
+  the normal form. It asked for a test that does not share the routine for derivatives. This is now in §8, and the
+  mutant is rejected.
+* The other one gave a conditional acceptance of the contact recursion, of Theorem 2 (a), of the bracket and of the
+  change of the scheme, under the cited hypotheses. It asked for two explicit points: the position at which the profile
+  is read, now (14a), and the parity of the weights, now *Parity and weight* in §2.
+
+The new text of these points was not read again by anyone. Neither reader asked for a grade.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
