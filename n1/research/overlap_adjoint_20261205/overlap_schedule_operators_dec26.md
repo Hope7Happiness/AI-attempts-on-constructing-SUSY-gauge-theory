@@ -177,7 +177,9 @@ $$
 by Step (3)–(4), since these numbers are bounded by functions of $x_l$ that grow more slowly than each power of
 $e^{x_l}$. $p_l$ is the scale polynomial of Products (7).
 
-**Large resolution.** Let $l_0$ be the first level with $M_{0,l_0}\ge C_1\varepsilon^{-2}$, with a large $C_1$ chosen also beyond the finitely many singleton reference levels for dimensions at most $\Delta$. Then
+**Large resolution.** Let $l_0$ be the first level with $M_{0,l_0}\ge C_1\varepsilon^{-2}$, with a large $C_1$. In
+particular $l_0$ is not below the reference levels in Products §1 of the single labels of dimension at most $\Delta$,
+which are fixed. Then
 $$
            C_1\varepsilon^{-2}\le M_{0,l_0}\le C_2\,\varepsilon^{-3} .                                                                                                                \tag{12}
 $$
@@ -359,28 +361,27 @@ $$
        v(\chi_\sigma)=e^{-(\varepsilon+\sigma)H}\,u(\chi)\,e^{-(\varepsilon-\sigma)H},\qquad\text{and}\qquad v(\chi')=H\,v(\chi)-v(\chi)\,H .                                                \tag{21}
 $$
 Since $\|H^ie^{-\varepsilon H}\|\le C_i\varepsilon^{-i}$, this gives
-$\|v(\chi^{(i)})\|\le C_i\varepsilon^{-i}\|u(\chi)\|$. Let $t_0=\frac\varepsilon2$, let $J=j_0+3$, and let
-$\eta\in C_c^\infty(\frac\varepsilon4,\frac{3\varepsilon}4)$ be one near $t_0$ with
-$|\eta^{(i)}|\le C_i\varepsilon^{-i}$. Then
+$\|v(\chi^{(i)})\|\le C_i\varepsilon^{-i}\|u(\chi)\|$. Let $I=[\frac{3\varepsilon}8,\frac{5\varepsilon}8]$, let
+$J\ge j_0+3$ be an integer, and let $\eta\in C_c^\infty(\frac\varepsilon4,\frac{3\varepsilon}4)$ be one near $I$ with
+$|\eta^{(i)}|\le C_i\varepsilon^{-i}$. For $t\in I$, as distributions in $s$,
 $$
-     \delta_{t_0}=\chi_1^{(J)}+\chi_0,\qquad \chi_1=\eta\,\frac{(t-t_0)_+^{J-1}}{(J-1)!},\qquad
-     \chi_0=-\sum_{i\ge1}\binom Ji\eta^{(i)}\,\partial^{J-i}\frac{(t-t_0)_+^{J-1}}{(J-1)!} .                                                                                          \tag{22}
+     \delta_t=\partial_s^J\chi_1^t+\chi_0^t,\qquad \chi_1^t(s)=\eta(s)\,\frac{(s-t)_+^{J-1}}{(J-1)!},\qquad
+     \chi_0^t(s)=-\sum_{i\ge1}\binom Ji\eta^{(i)}(s)\,\partial_s^{J-i}\frac{(s-t)_+^{J-1}}{(J-1)!} .                                                                                          \tag{22}
 $$
-$\chi_1$ is of class $C^{j_0+1}$ with $|\chi_1|_{j_0}\le C$, and $\chi_0$ is smooth with
-$|\chi_0|_{j_0}\le C\varepsilon^{-1-j_0}$. Put
+$\chi_1^t$ is of class $C^{j_0+1}$ with $|\chi_1^t|_{j_0}\le C$. $\chi_0^t$ is smooth in $s$ and $t$, since
+$\eta^{(i)}=0$ near $I$ for $i\ge1$, and for $J=j_0+3$ it obeys $|\chi_0^t|_{j_0}\le C\varepsilon^{-1-j_0}$. Put
 $$
-        \Phi=\sum_i\binom Ji(-1)^{J-i}H^i\,v(\chi_1)\,H^{J-i}+v(\chi_0),\qquad \|\Phi\|\le C\,\varepsilon^{-K-j_0-3}\,|V|\,|g|_{*,j_0} .
+        v(t)=\sum_i\binom Ji(-1)^{J-i}H^i\,v(\chi_1^t)\,H^{J-i}+v(\chi_0^t),\qquad \|v(t)\|\le C\,\varepsilon^{-K-j_0-3}\,|V|\,|g|_{*,j_0}\quad(J=j_0+3) .
 $$
-The evaluation operator is obtained directly from (22), not from smoothness of translated test functions alone.
-For a centre $t$ in a compact subinterval of the slab, take the same construction with the cutoff identically one
-on a common neighborhood of those centres. Mollify both sides of (22): the primitive and the smooth remainder
-converge in $C^{j_0+1}$ and the delta approximants converge as distributions. Applying (20),(21) to the mollified
-identity yields the bounded evaluation operator $v(t)$ given by the displayed formula with centre $t$. For any
-integer $k\ge0$, choose $J\ge j_0+3+k$ in that construction; the first $k$ derivatives of the primitive with
-respect to its centre remain in $C^{j_0+1}$, and the uniform heat commutator bounds give $C^k$ norm dependence.
-The mollified evaluation operators converge uniformly on compact subintervals by the same estimates. Integrate
-against an arbitrary smooth test supported in such a subinterval, then remove the mollifier, to obtain
-$v(\chi)=\int\chi(t)v(t)\,dt$. Thus the evaluation agrees for all choices of $J$, is smooth, and $\Phi=v(t_0)$. For words $F$, $G$ the number $\langle[F],v(t)[G]\rangle$ is the smooth
+*$v(t)$ is a smooth density:* $v(\chi)=\int\chi(t)v(t)\,dt$ for $\chi\in C_c^\infty(I)$, and $v(t)$ is smooth in the
+norm on $I$. For the first statement let $X_i=\int\chi(t)\chi_i^t\,dt$. These are smooth functions of $s$ with support
+in the support of $\eta$, and $\chi=X_1^{(J)}+X_0$ by (22). By (21), used $J$ times,
+$v(X_1^{(J)})=\sum_i\binom Ji(-1)^{J-i}H^iv(X_1)H^{J-i}$. The maps $t\mapsto\chi_i^t$ are continuous into $C^{j_0+1}$,
+so $v(X_i)=\int\chi(t)v(\chi_i^t)\,dt$ by (20). For the second statement let $J\ge j_0+3+k$. Then $t\mapsto\chi_1^t$
+is $k$ times continuously differentiable into $C^{j_0+1}$, so $v(t)$ is of class $C^k$. A continuous density is
+unique, so $v(t)$ does not depend on $J$ and $\eta$, and it is smooth.
+
+Let $t_0=\frac\varepsilon2$ and $\Phi=v(t_0)$. For words $F$, $G$ the number $\langle[F],v(t)[G]\rangle$ is the smooth
 density in $t$ of
 $\chi\mapsto\omega\big((\mathbf\Theta F)\,T_{\varepsilon e_4}\overline O(V;\chi\otimes g)\,T_{3\varepsilon e_4}G\big)$.
 We write $\Phi=e^{-(\varepsilon+t_0)H}\varphi_V(g)e^{-(2\varepsilon-t_0)H}$, that is
@@ -673,12 +674,12 @@ $\mathcal P_{\rm loc}\Omega$, if the radii are very different.
   $Q_\alpha(R,\eta_R)^*$, which diverges by Proposition 2 of Norm charges.
 * F06: (8) and (9) for a generating family and for the algebra it generates.
 
-[PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was opened when this note was finished and before it was submitted.
-It states energy bounds, covariance, locality and the commutators with the charges for the fields of all dimensions on
-the same schedule. Neither text uses the other. Its estimate is made with one field in each cell of side $16a_q$ at a
-level $q$ that is chosen from the energy, and with a bound of the density without fields that is linear in the volume
-of that level. Here fields at the distance $\varepsilon$ are followed through the levels. This note is not a review of
-PR 969.
+[PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was
+opened when this note was finished and before it was submitted. It states energy bounds, covariance, locality and the
+commutators with the charges for the fields of all dimensions on the same schedule. Neither text uses the other. Its
+estimate is made with one field in each cell of side $16a_q$ at a level $q$ that is chosen from the energy, and with a
+bound of the density without fields that is linear in the volume of that level. Here fields at the distance
+$\varepsilon$ are followed through the levels. This note is not a review of PR 969.
 
 Whether a clause is met is for a separate review. The normalization of the current, the coefficients of the maps
 $\mathsf Q_\alpha$ at a finite scale and the scope of the family of fields enter there. **No grade is proposed here.**
@@ -687,7 +688,7 @@ $\mathsf Q_\alpha$ at a finite scale and the scope of the family of fields enter
 
   python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py
 
-[The checker](check_overlap_schedule_operators_dec26.py) makes $34011$ comparisons. It tests
+[The checker](check_overlap_schedule_operators_dec26.py) makes $34029$ comparisons. It tests
 
 * the exponents of Proposition 1 for all dimensions through $30$, and the powers in (16);
 * (12), (14)–(16) in a model of the levels: ratios $3^k$ with growing $k$, constants $C_j=\frac14L^{17/20}$ and
@@ -695,7 +696,7 @@ $\mathsf Q_\alpha$ at a finite scale and the scope of the family of fields enter
 * the chessboard inequality on a circle with random transfer matrices, and (19), in exact integers;
 * the choice of the planes in Proposition 2, with exact measures and distances, and the numbers of cells and of fields
   in a cell;
-* (22) for $J=3,\dots,8$ with exact integrals of polynomials, and (23);
+* (22) for $J=3,\dots,8$ with exact integrals of polynomials, at the midpoint and at other points, and (23);
 * the relations of $so(4)$ and of the Lorentz algebra for the vector and the spinor, that a rotation by an imaginary
   angle is a real boost, and that an antilinear map on spinors exists that commutes with $M_{jk}$ and
   $-\mathrm iM_{4k}$;
@@ -729,12 +730,16 @@ equation. They found gaps in proofs and definitions, which are closed now.
 Both read the repairs and accepted them. Their last remarks, on the inputs of §§1–4 and on citations, are included and
 were not read again.
 
-This supports no grade. A reading by another model family is asked for, above all of §2, of Proposition 2 and of
-Theorem 3 (b).
+OpenAI Dot, a reviewer of another model family, read the version at the head 1de118f3 of [PR
+971](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/971), blob
+82d9c34cd807e5640a16e95817df50398bce1910, and accepted it as a conditional result after three repairs. They are made
+in this version.
+
+* In the proof of Theorem 1 the smooth density $v(t)$ was inferred from the smoothness of the translates
+  $v(\chi_\sigma)$. This is not a valid inference. Now (22) is used at each point $t$, and the smoothness is shown.
+* $j_0$ was not an integer for fields of half-integral dimension.
+* The first level $l_0$ has to be above the reference levels of the single labels.
+
+This is an AI review and supports no grade by itself.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
-
-
-## 11. Cross-family technical clarification
-
-The three local clarifications in Proposition 1, Proposition 2 and the proof of Theorem 1 are the repairs requested in the independent OpenAI Dot review of original exact head 1de118f39f4d0dea6f0e538760c086eb6275f726, proof blob 82d9c34cd807e5640a16e95817df50398bce1910, review 6517450481. The scientific statement, original Claude authorship, hypotheses and proof scope are unchanged. These repairs make integer orders and the norm-smooth evaluation argument explicit. No grade is proposed by this note.

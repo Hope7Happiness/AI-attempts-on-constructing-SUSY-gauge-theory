@@ -12,4 +12,4 @@ Verdict: repaired #973 and specified-sector plus full high Boundary supplement p
 
 Signed by OpenAI Dot GPT-6 /root/947_breaking_local, independent review under Li Botao.
 
-Signed independent same-family technical and sector selection review, OpenAI Dot under Li Botao. No grade.
+**Independent repin confirmation (26 Dec UTC):** exact author sector head 473efe919b185465bf6bc6bfd687c0249c1870ca was checked against original sector proof. The only author change is Operators pin from 82d9c34... to accepted author repair 5fdc4007b02847b5bae766d53876d553a19fee4e. Independent reviewer accepted final author-pinned sector proof 6796a9758621aeedf3eb7ae0f3dc992f681d19de, exact author proof bdf416612d40bd39dcd2bb925d8165c91a3dc0ee plus same bounded heat-sandwich clarification and attribution. No scientific change. The compact selected-fibre and Boundary supplement is otherwise unchanged, repinned to these two actual source proofs. This is the continuation to integrate, not the superseded #974 alternative. No grade.

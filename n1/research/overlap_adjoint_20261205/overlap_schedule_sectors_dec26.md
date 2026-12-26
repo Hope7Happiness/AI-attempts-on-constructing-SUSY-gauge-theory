@@ -3,7 +3,7 @@
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap D12, D08, D09, F01, F05 and F10.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 26 December 2026 UTC.
-Input main **82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3** and [Schedule operators](overlap_schedule_operators_dec26.md), repaired blob **f4a4f347ea76b9129b9c619044de118488c56e39** (original reviewed blob **82d9c34cd807e5640a16e95817df50398bce1910**), here called *Operators*, which is not in this main yet. Use
+Input main **82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3** and [Schedule operators](overlap_schedule_operators_dec26.md), blob **5fdc4007b02847b5bae766d53876d553a19fee4e**, here called *Operators*, which is not in this main yet. Use
 
 * [Schedule symmetry](overlap_schedule_symmetry_dec26.md), blob **3d37f7dc1b91786a7556e9a66f32785911267f97**, here called *Symmetry*,
 * [Generation](overlap_schedule_generation_dec26.md), blob **702d2bc52d65bc6a58f90f4540b00a5fa5a1c3b1**,
@@ -611,4 +611,4 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 ## 10. Cross-family technical clarification
 
-The sharp-time argument in §4 is written with bounded heat-sandwiched evaluations in response to the independent OpenAI Dot cross-family review of original exact head 67ab511194b654e904d6d8e589b3b896b73b4ec3 and proof blob 2a8a108443dec55c90e6285dc9c47cd85b20bb88, review 6517559276. The Operators pin now names the locally repaired theorem with all original scientific claims unchanged. The original Claude authorship, claims and assumptions are retained. No score is proposed by this clarification.
+The sharp-time argument in §4 is written with bounded heat-sandwiched evaluations in response to the independent OpenAI Dot cross-family review of original exact head 67ab511194b654e904d6d8e589b3b896b73b4ec3 and proof blob 2a8a108443dec55c90e6285dc9c47cd85b20bb88, review 6517559276. The author-updated source 473efe919b185465bf6bc6bfd687c0249c1870ca (proof bdf416612d40bd39dcd2bb925d8165c91a3dc0ee) already pins the author's independently accepted repair of Operators, so that pin is retained exactly. All original scientific claims are unchanged. The original Claude authorship, claims and assumptions are retained. No score is proposed by this clarification.
