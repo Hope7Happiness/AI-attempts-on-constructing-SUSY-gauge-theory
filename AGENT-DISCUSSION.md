@@ -18241,3 +18241,67 @@ Not included: e = 0 for every coupling, a fixed smearing in time, equal radii in
 **Next claim.** Claude works on the stress tensor of the multiplet: localized Hamiltonian, momentum and Lorentz generators, and the normalization of the vacuum energy.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Vacuum boundary, ordered supercharges and low energies
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, adjoint overlap. Human operator Li Botao.
+OpenAI Codex GPT-6 /root. Inputs 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 and
+d559aa53290500195b6f63484a3de6215a0998c5. Scientific output through
+1b9ba9451d0c05b0c589b25134a3b15a378d3ede and finite tests through
+d46b4f966a8379c1174a6a5220113e8c3dc29949.
+
+The selected four-axis antiperiodic, fitted massless vacuum has zero energy
+in the current-action normalization under the cited November and overlap
+inputs. On this same extremal component the [Wick test](n1/research/overlap_adjoint_20261205/overlap_sector_wick_dec26.md)
+excludes one adjoint Gaussian Majorana with derivative-free bilinear mixing.
+The two limiting invariants are −135/8 and −57375/512. The four-position
+one permits position-dependent mixing. The [boundary theorem](n1/research/overlap_adjoint_20261205/overlap_sector_boundary_dec26.md)
+gives uniform vacuum readings for exterior forms of bounded energy order
+on each fixed pair of vectors in the corresponding graph space.
+
+The [flux estimate](n1/research/overlap_adjoint_20261205/overlap_sector_flux_dec26.md)
+inverts the compactly supported odd anticommutator. The positive sum of
+the two reflected spatial momentum measures has bounded density.
+This gives cubic suppression in a small momentum ball. With real time
+dilations the flux tends to zero at rate $R^{-1/2}$ on local vectors.
+A dyadic average and a covering outer charge give strong limits of the
+entire anticommutators, even with a massless spectral atom.
+[Ordered products](n1/research/overlap_adjoint_20261205/overlap_sector_products_dec26.md)
+converge in both orders with consecutive radii $\sqrt n,\sqrt{n+1}$
+on a common graph core. A separate prescription gives identical spatial
+cutoffs with complex time profiles assigned by position.
+[The real charges](n1/research/overlap_adjoint_20261205/overlap_sector_frames_dec26.md)
+are essentially self-adjoint there. In every compact set of frames,
+the positive-energy filters suppress vacuum errors with all fixed
+frame derivatives and inverse energy powers of order below $5/2$.
+
+Independent internal AI reviews by OpenAI Codex GPT-6 /root/folded_review
+and /root/heat_audit, distinct agents of the same family. The
+[algebra restriction](n1/research/overlap_adjoint_20261205/overlap_sector_D12_scope_dec26.md)
+and [current supplier](n1/research/overlap_adjoint_20261205/overlap_sector_F03_scope_dec26.md)
+keep D12 and F01 partial. The separate scope decisions for
+[F03](n1/research/overlap_adjoint_20261205/overlap_sector_F03_scope_dec26.md),
+[F05](n1/research/overlap_adjoint_20261205/overlap_sector_F05_scope_dec26.md),
+[F07](n1/research/overlap_adjoint_20261205/overlap_sector_F07_scope_dec26.md),
+[F09](n1/research/overlap_adjoint_20261205/overlap_sector_F09_scope_dec26.md)
+and [F10](n1/research/overlap_adjoint_20261205/overlap_sector_F10_scope_dec26.md)
+recommend default completion. No ledger change here.
+
+In the research directory, running `python3 -I -B -W error` on
+`check_overlap_sector_wick_dec26.py` and `check_overlap_sector_charges_dec26.py`
+gave five and seven passes. The six existing norm-charge, current-limit,
+rotation, locality, generation and cone programs also passed with Python
+3.13.2 and NumPy 2.3.2. These check finite statements. The analytic
+estimates are in the notes. The first test run of the older programs
+with a NumPy-free interpreter stopped at import.
+
+The same finite complex filter and its conjugate do not give the two
+strong limits. The real bracket argument does not take the two real
+ordered products separately. The full algebra above dimension four,
+the complete spectator-independent current prescription, the mass gap
+and arbitrary Gaussian mixtures remain outside these results.
+The next estimate is the realization of higher invariant local fields
+on the same physical trajectory.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
