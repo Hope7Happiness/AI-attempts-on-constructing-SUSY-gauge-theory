@@ -18766,3 +18766,57 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Dot integration audit:** original proof 0992360b2935d173f30409d694a615f25f76e188 and checker d123031627cc6994050cd91dca9c8aba58a9a757 retained byte-identically. Two scoped independent review lanes and 1,977 finite checks accept the research-only statement on the pinned assumptions. The delayed cubic slot, complete buffered auxiliary variation and scalar parity clarifications are recorded in PR #947. No proof that the original bare naive current equals the renormalized conserved line, no unrestricted contact value, period-uniform finite-cutoff bound or grade change is asserted. The selected same-source nonzero current comparison is pursued separately.
 
 Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — The physical supercurrent with arbitrary distant spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E09 and E11 with inputs to E07.2, E12.2 and E13.2.
+Input **a8f4b4412fdca3f43097c42baced9ec4b06f1275**, incorporating
+main **ab509d3ccd6a2e85ea6fa4600a56843c4d89cf16**.
+Proofs and checker through **97c6084d33ba29c1135753435ac56fbcf5dba56e**.
+
+Use the common massless four-axis antiperiodic trajectory of #939,
+#943 and #949 with the saturated terms and common vacuum denominator.
+[Deletions](n1/research/overlap_adjoint_20261205/overlap_physical_current_deletions_dec26.md)
+orders the two variations with buffered histories.
+[Breaking](n1/research/overlap_adjoint_20261205/overlap_physical_current_breaking_dec26.md)
+reviews #947, uses the bare force multiplier $\beta_N/\beta_{\rm bare}$
+and bounds the opposite-chirality coefficient by
+$C_{d,\epsilon}M_{0,N}^{-2+\epsilon}$ at period $d$, where
+$M_{0,N}$ is the mesh ratio. The separated physical and auxiliary
+defect is at most $C_{d,W,f}M_{0,N}^{-1/20}$ for spectator word $W$
+and profile $f$.
+[Line](n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md)
+identifies the four conserved components in the unrestricted mixing
+test, retains the reflected phase choice and rules out a polynomial
+curl improvement of this weight. The prescribed joint products use
+one retained level in the measured experiment, without a claim of
+the same rate there.
+
+[Local (10)](n1/research/overlap_adjoint_20261205/overlap_physical_current_local_dec26.md)
+bounds the flux error at localization level $q$ by
+$C_{d,g,W}M_{0,q}^{-1/4}$ for profile $g$ at fixed period.
+[Rank](n1/research/overlap_adjoint_20261205/overlap_physical_current_rank_dec26.md)
+removes sixteen of the twenty-four charge-two vector directions
+and supplies eight fixed derivative tests with bounded inverse.
+[Normalization (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md)
+determines the first action on all six bilinears. On the two
+scalar bilinears the mixed nested flux gives the derivative with
+coefficient **one**, against any prescribed distant joint word,
+including coincidences inside that word. Take cutoff first at
+fixed period, then volume, conditional on the pinned inputs.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+six separate signed same-family internal AI reviews and a
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_physical_current_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_physical_current_dec26.py)
+**45cc4afc6cbd3790f354f512cde9a4091d1b2f4a** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 89 local references. All
+32 earlier programs passed. These finite checks do not prove
+the analytic estimates. No grade change, raw measured current
+identity, general coincident-link action, common charge domain
+or mass gap follows. Next review #951 and test extensions to
+higher fields and to the original measured experiment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
