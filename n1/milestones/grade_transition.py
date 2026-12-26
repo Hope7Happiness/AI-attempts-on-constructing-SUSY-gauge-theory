@@ -23,6 +23,7 @@ COMPLETION_STAGES = {
     '1.21.0': (('adjoint_overlap', 'F04', F(1)), ('adjoint_overlap', 'F08', F(2))),
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
     '1.24.0': (('adjoint_overlap', 'F10', F(2)),),
+    '1.29.0': (('adjoint_overlap', 'F09', F(2)),),
 }
 COMPLETION_REASONS = {
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
@@ -33,8 +34,15 @@ COMPLETION_REASONS = {
                'no criterion, weight, route, or scoring-rule change.'),
     '1.24.0': ('Cross-family reviewed completion of existing adjoint overlap F10; '
                'no criterion, weight, route, or scoring-rule change.'),
+    '1.29.0': ('Cross-family reviewed completion of existing adjoint overlap F09; '
+               'no criterion, weight, route, or scoring-rule change.'),
 }
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
+# Exact signed scientific review preserved in #968; the receipt records the scope adjudication.
+F09_129_ORIGIN = 'd66dfdfc182861d55ea0725a51779b3faa8653a5:n1/research/overlap_adjoint_20261205/'
+F09_129_PROOF = F09_129_ORIGIN + 'np-same-chiral-surface-filter-proof-dec27.md'
+F09_129_SCOPE = F09_129_ORIGIN + 'overlap_common_charges_cross_family_review_dec26.md'
+F09_129_HELD = ["D06.2","D09","D11","E07.2","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]
 # The one explicitly mixed stage uses a single joint cross-family receipt.
 # Other stages retain their own distinct completion-review guards.
 MIXED_128 = (
@@ -318,6 +326,8 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.29.0':
+        require(descriptor['refused'] == F09_129_HELD, 'unexpected held frontier for Map 1.29')
     if version == '1.28.0':
         require(tuple((row['route'], row['atom'], F(row['weight']), row['status'])
                       for row in descriptor['decisions']) == MIXED_128,
@@ -390,6 +400,16 @@ def _pending(api, version):
                 and all(_text(x) for x in row['proof_sections'].values())
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
+        if version == '1.29.0':
+            supplied = {ids[name]: held[ids[name]]['blob_sha'] for name in row['proofs']}
+            require(supplied == {F09_129_PROOF: '2e437203a27458bef6c1961dc0aa23c30f12e3b0'}
+                    and F09_129_PROOF not in old_ids and held[F09_129_PROOF]['pull_request'] == 968,
+                    'Map 1.29 requires the exact newly reviewed same-chirality surface proof')
+            require(ids[rname] == F09_129_SCOPE and rsrc['blob_sha'] == '27782b13f59c21501a295e8473c0ea3b47afe4fe'
+                    and rsrc['pull_request'] == 968 and receipt['id'] == 6517343812
+                    and family(row['reviewer_family']) == 'anthropic' and family(row['author_family']) == 'openai'
+                    and row['review_sections'].startswith('§1 PR 963:'),
+                    'Map 1.29 requires the exact signed Claude F09 scope and recorded receipt')
         if version == '1.28.0':
             require(ids[rname] == SCHEDULE_128_REVIEW
                     and rsrc['blob_sha'] == '3d19e0b78335123c5b99584c9952d0ee784074d5'

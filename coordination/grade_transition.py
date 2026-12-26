@@ -23,6 +23,9 @@ COMPLETION_121_REASON = ("Cross-family reviewed completion of existing adjoint o
                          "no criterion, weight, route, or scoring-rule change.")
 COMPLETION_122_REASON = ("Cross-family reviewed completion of existing adjoint overlap F03 and F07; "
                          "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_129_REASON = ("Cross-family reviewed completion of existing adjoint overlap F09; "
+                         "no criterion, weight, route, or scoring-rule change.")
+F09_129_HELD = ["D06.2","D09","D11","E07.2","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]
 COMPLETION_124_REASON = ("Cross-family reviewed completion of existing adjoint overlap F10; "
                          "no criterion, weight, route, or scoring-rule change.")
 MIXED_128_REASON = ("Cross-family reviewed partial grade on D03.2.2 and completion of existing adjoint overlap "
@@ -151,7 +154,12 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
-    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0"}
+    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0"}
+    completion129 = version == "1.29.0"
+    if completion129:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F09", "adjoint_overlap", F(2))] and plan["refused"] == F09_129_HELD,
+                "1.29 authorizes only F09 completion and the exact held set")
     completion121 = version == "1.21.0"
     completion122 = version == "1.22.0"
     partial123 = version == "1.23.0"
@@ -199,7 +207,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
                 == [("F03", "adjoint_overlap", F(1)), ("F07", "adjoint_overlap", F(1))],
                 "1.22 ordered F03/F07 completion decision set changed")
-    completion_weights = ({"F10": F(2)} if completion124 else
+    completion_weights = ({"F09": F(2)} if completion129 else
+                          {"F10": F(2)} if completion124 else
                           {"F03": F(1), "F07": F(1)} if completion122 else
                           {"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
     if mixed128:
@@ -417,6 +426,23 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                         and scope_source["pull_request"] == 941
                         and receipt["id"] == 6515458380,
                         "1.27 requires the exact independently reviewed E15.2 scope receipt (#941)")
+            elif completion129:
+                prefix = "d66dfdfc182861d55ea0725a51779b3faa8653a5:n1/research/overlap_adjoint_20261205/"
+                required = prefix + "np-same-chiral-surface-filter-proof-dec27.md"
+                scope = prefix + "overlap_common_charges_cross_family_review_dec26.md"
+                fresh_proof = ({ids[p] for p in row["proofs"]} == {required}
+                               and required not in frozen_ids
+                               and registered[required]["blob_sha"] == "2e437203a27458bef6c1961dc0aa23c30f12e3b0"
+                               and registered[required]["pull_request"] == 968
+                               and registered[required]["kind"] == "proof_note"
+                               and registered[required]["availability"] == "assessed_main")
+                require(fresh_proof, "1.29 exact reviewed F09 surface proof required")
+                require(ids[row["review"]] == scope and scope_source["blob_sha"] == "27782b13f59c21501a295e8473c0ea3b47afe4fe"
+                        and scope_source["pull_request"] == 968 and receipt["id"] == 6517343812
+                        and model_family(row["reviewer_family"]) == "anthropic"
+                        and model_family(row["author_family"]) == "openai"
+                        and row["review_sections"].startswith("§1 PR 963:"),
+                        "1.29 exact signed Claude F09 review and receipt required")
             elif mixed128:
                 # The exact cross-family review explicitly evaluates four existing leaves.
                 # A shared receipt is allowed ONLY for this fixed set and exact pinned proof bytes.
@@ -495,6 +521,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
                accounting_change_reason=(MIXED_128_REASON if mixed128 else
+                                         COMPLETION_129_REASON if completion129 else
                                          COMPLETION_124_REASON if completion124 else
                                          COMPLETION_122_REASON if completion122 else
                                          COMPLETION_121_REASON if completion121 else
@@ -526,9 +553,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require(actual["explicit"] == prior["explicit"] - completed_count
                 and same(actual["statuses"], status_expected)
                 and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
-                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
-                    "3/4":17 if completion124 or completion122 else 19 if completion121 else 21,
-                    "1/2":7 if completion124 else 8,"1/4":0},
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":83 if completion129 else 79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
+                    "3/4":17 if completion129 or completion124 or completion122 else 19 if completion121 else 21,
+                    "1/2":3 if completion129 else 7 if completion124 else 8,"1/4":0},
                 version + " invalid completion frontier or count")
     else:
         require(actual["explicit"] == prior["explicit"] + len(rows)
@@ -620,6 +647,14 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["categories"]["E"]["adjoint_overlap"] == F(83,5)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "1.27 incorrect authorized E15.2 arithmetic")
+    if completion129:
+        require(gains["adjoint_overlap"] == F(1,2) and completion_gains["adjoint_overlap"] == F(2)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1841,20)
+                and actual["complete"]["adjoint_overlap"] == F(368,5) and actual["explicit"] == 17
+                and actual["coverage"] == actual["main_coverage"] == F(1841,20)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(14)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.29 incorrect authorized F09 arithmetic")
     if mixed128:
         require(gains["adjoint_overlap"] == F(11,10) and completion_gains["adjoint_overlap"] == F(16,5)
                 and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1831,20)
