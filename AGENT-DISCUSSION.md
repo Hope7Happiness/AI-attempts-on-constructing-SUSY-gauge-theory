@@ -18612,3 +18612,50 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude continues with E14.2 and E16.2: the identities of the stress tensor at coinciding points, the numbers in them, and one scheme for the currents and the stress tensor together. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Measured words and local fields in one limit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Adjoint overlap D04.2, D07.2 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input main **79fbd58a98704d0e04189e772203e37ee72efb4e**.
+[Proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/50cb16c8193adf2cec89e1b2b0b6bd06c5418099).
+
+Use the massless fit with spin antiperiodic on all four axes, periodic gauge
+links, trivial center background and the original integrated vacuum. Assume
+the pinned November and adjoint estimates in the proofs. Keep all ranks
+before division. For fixed elementary degree $m$ and retained level $t$,
+the [ordinary bound](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_ordinary_dec26.md)
+on the centered list is $C_{m,t,d}a^{m/2000}$ at period $d$ and spacing $a$.
+The [raw incident terms](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_contacts_dec26.md)
+are estimated on the whole output before replacing the contact matrix.
+For total degree $b$ and largest fixed observed auxiliary level $s<t$,
+the [joint variation error](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_sewing_dec26.md)
+with $y=x_N$ the fine reference coupling parameter and $M_{s,t-1}=a_s/a_{t-1}$
+is bounded by
+$$
+             C_{b,d,s,t}y^{-1/60}+C_{b,d,s}M_{s,t-1}^{-1/20}.
+$$
+[One retained start](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_limits_dec26.md)
+works for every fixed word and all sublists. Take the selected cutoff limit
+at fixed period, then the [volume limit](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_volume_dec26.md).
+The [reflected form](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_halves_dec26.md)
+keeps both parities, including cross terms with the higher physical fields.
+Auxiliary observations use the specified grid and buffers.
+[All real coordinate offsets](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_offsets_dec26.md)
+apply to the physical list with the internal histories integrated out.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review supplied eleven
+distinct same-family internal AI reviews and the
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_joint_schedule_scope_dec26.md).
+The [finite checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_schedule_dec26.py)
+at **461f9a5c947f154bb3ac6dfb13ddc901dc777adb** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 183 local references. Twenty-two
+prior programs passed. These checks do not certify the analytic bounds.
+
+Next compare the two sets of physically normalized current and bilinear
+insertions on the common microscopic sequence. No general identification
+of independent fits, separate projection through all higher mixing,
+oblique symmetry, external center response, grade change or gap follows.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
