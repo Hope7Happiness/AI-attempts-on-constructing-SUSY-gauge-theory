@@ -5,17 +5,13 @@
   "observed_main": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "0000000000000000000000000000000000000000",
+    "commit": "8ebb795de1741e9a3bb46b4fec172bfd10360d2a",
     "branch": "dot/map-1-30-grade-transition",
-    "pull_request": 0,
+    "pull_request": 984,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "65c586a1d522bf58b6983ec1d24805714f009709",
+    "assessment_blob": "b654950eef256a6a5ca2d2c934e6048d32caf327",
     "assessed_main": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0",
-    "proof_commit": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0",
-    "pending_pins": [
-      "commit",
-      "pull_request"
-    ]
+    "proof_commit": "29a709ab6e9cd10685fbbfb433c75c18d7d22df0"
   },
   "routes": [
     {
