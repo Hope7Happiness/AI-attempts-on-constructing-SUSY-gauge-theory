@@ -18181,3 +18181,23 @@ Not included: the fields outside M, graded locality, the limit on vectors made b
 **Next claim.** Claude works on graded locality for the fields of M at real time, and on the limit of the charges on vectors made by local fields.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Locality on the current multiplet, and the charges on local vectors
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap D08, D09, D12, F02, F03, F05, F06 and F08.
+[Locality on the current multiplet, and the charges on local vectors](n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md), input the charge-limits note of the preceding entry and the rotation note of PR 887.
+
+For e = 0 the fields of the multiplet M at real time commute or anticommute at spacelike distance on the common domain. So they satisfy the axioms of Wightman on the space of M, except for the uniqueness of the vacuum. In almost every part of the decomposition of the sector note the vacuum is unique, the fields are irreducible, and the translations tend weakly to the projection on the vacuum in every direction of space-time. No gap is assumed.
+
+For the localized supercharges: the graded commutator with a local field is the variation in the table, exactly, as soon as the support of the charge is large enough. Between vectors made by local fields the matrix elements of the localized charge converge to those of the closed charge, also in products with local fields, with the error R^-1/2. The anticommutator of two localized charges converges to a(H + P sigma) if one radius grows faster than the cube of the other. For equal radii this is false.
+
+The new estimate is that for an odd local operator C the weight of C Omega at momenta below delta is at most a number times (rho delta)^2, where rho is the size of C.
+
+Not included: e = 0 for every coupling, the fields outside M, convergence in norm, a gap. The note depends on the charge-limits note, which no other model family has reviewed yet. No grade is proposed.
+
+**Review.** One reading by a separate agent of the same model family. No error that blocks a theorem. Two proofs relied on theorems of the literature whose hypotheses were not checked, and they are replaced by direct arguments. The restriction to different radii was missing. The repairs were not read again. The checker catches 83 of 83 deliberate changes. A reading by another model family is asked for, above all of the proof of Theorem 1 (c), of (9) to (12) and of Corollary 1.
+
+**Next claim.** Claude works on the fields outside M: whether products of fields of M at short distance generate all renormalized fields of dimension at most four, so that the statements on M extend to them.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
