@@ -205,6 +205,26 @@ APPROVED_STAGES = {
         "completed": F("66.40"),
         "explicit_grades": 18,
     },
+    "1.24.0": {
+        "predecessor": "1.23.0",
+        "prior_ledger_blob": "54e9c569e76cf0396e9f91a7438a0ceeb911b7b5",
+        "prior_assessment_blob": "e1faee566e8826e6f3d628888ae2edc9a85086c0",
+        "prior_test_blob": "6b1545d99f399360e378e24c8e89ee4ac321d798",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("F10", "adjoint_overlap"): F(2)},
+        "held": {"D10.2", "D11", "D12", "E14.2", "F01", "F05", "F06", "F09"},
+        "prior_grades": {("D10.2", "adjoint_overlap"): F(3, 4),
+                         ("D12", "adjoint_overlap"): F(3, 4),
+                         ("F01", "adjoint_overlap"): F(3, 4),
+                         ("F05", "adjoint_overlap"): F(3, 4),
+                         ("F06", "adjoint_overlap"): F(3, 4),
+                         ("F09", "adjoint_overlap"): F(3, 4),
+                         ("E14.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("89.15"),
+        "score": F("89.65"),
+        "completed": F("68.40"),
+        "explicit_grades": 17,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -220,7 +240,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0")
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
@@ -228,8 +248,16 @@ DUAL_COMPLETION = VERSION in ("1.21.0", "1.22.0")
 SECOND_ATOM = list(APPROVED["decisions"])[1][0] if DUAL_COMPLETION else None
 # The held-atom mutation must actually change a default-half grade;
 # a previously reviewed 3/4 hold would make that test a no-op.
-HELD_ATOM = next(atom for atom in sorted(APPROVED["held"])
-                 if (atom, ROUTE) not in APPROVED["prior_grades"])
+if VERSION == "1.24.0":
+    # The exact F10 scope may list only already-reviewed partial holds.
+    HELD_ATOM = next((atom for atom in sorted(APPROVED["held"])
+                      if APPROVED["prior_grades"].get((atom, ROUTE), F(1, 2)) == F(1, 2)),
+                     min(APPROVED["held"]))
+else:
+    HELD_ATOM = next(atom for atom in sorted(APPROVED["held"])
+                     if (atom, ROUTE) not in APPROVED["prior_grades"])
+HELD_MUTATION_GRADE = F(1, 2) if (VERSION == "1.24.0" and
+    APPROVED["prior_grades"].get((HELD_ATOM, ROUTE)) == F(3, 4)) else F(3, 4)
 DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0))
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
@@ -425,6 +453,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.20.0": {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0},
                                  "1.21.0": {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0},
                                  "1.22.0": {"0": 0, "1": 78, "3/4": 17, "1/2": 8, "1/4": 0},
+                                 "1.24.0": {"0": 0, "1": 79, "3/4": 17, "1/2": 7, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -541,6 +570,32 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
+        if VERSION == "1.24.0":
+            def alternate_equal_weight(p):
+                p["decisions"][0]["atom"] = "F09"
+                p["refused"] = [atom for atom in p["refused"] if atom != "F09"]
+            mutations.append(("other equal-weight 3/4 partial instead of F10", alternate_equal_weight))
+            required_proofs = {"overlap_norm_charges_dec26.md", "overlap_stress_generators_dec26.md"}
+            self.assertTrue(required_proofs <= set(self.plan["decisions"][0]["proofs"]))
+            def omitted(name):
+                def change(p):
+                    row = p["decisions"][0]
+                    row["proofs"].remove(name)
+                    del row["proof_sections"][name]
+                return change
+            for name in sorted(required_proofs):
+                mutations.append(("omitted " + name, omitted(name)))
+            alternatives = [name for name in self.plan["decisions"][0]["proofs"]
+                            if name not in required_proofs]
+            if alternatives:
+                def replaced(p):
+                    row = p["decisions"][0]
+                    target = "overlap_norm_charges_dec26.md"
+                    row["proofs"].remove(target)
+                    del row["proof_sections"][target]
+                    # Substitute another existing proof reference, not an added fake blob.
+                    row["proof_sections"][alternatives[0]] = "substitute for required F10 norm proof"
+                mutations.append(("substituted older proof for F10 norm proof", replaced))
         if VERSION == "1.23.0":
             mutations.extend([
                 ("other equal-weight default partial instead of E13.2", set_row("atom", "D01.2")),
@@ -634,7 +689,7 @@ class IncrementalGradeTransition(unittest.TestCase):
     def test_unreviewed_ledger_changes_rejected(self):
         mutations = (
             ("changed completion", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(status="partial" if COMPLETION else "complete")),
-            ("unapproved held atom", lambda d: leaf_records(d)[HELD_ATOM][0]["routes"][ROUTE].update(grade=F(3, 4))),
+            ("unapproved held atom", lambda d: leaf_records(d)[HELD_ATOM][0]["routes"][ROUTE].update(grade=HELD_MUTATION_GRADE)),
             ("rewritten original criterion", lambda d: leaf_records(d)[ATOM][0]["acceptance"].append("forged criterion")),
             ("rewritten prior grade basis", lambda d: leaf_records(d)["E14.2"][0]["routes"][ROUTE].update(grade_basis="forged")),
             ("source deleted", lambda d: d["evidence"].pop()),
