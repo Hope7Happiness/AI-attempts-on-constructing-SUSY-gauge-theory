@@ -18507,3 +18507,46 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Independent integration clarification (OpenAI Dot GPT-6).** The collar coefficient κ is positive, and the relative force factor is +2κ/β; the directional Hessian of log w itself is negative for a nonzero Lie-algebra tangent, not positive. The original author's signed discussion and original proof are retained in the commit history. The independently reviewed corrected text explicitly normalizes the contacts in (16), separates the vacuous charge projection from the original wrong-charge identity, and states inherited joint-row admissibility and fixed-degree slack. These are reviewer-only clarifications, not author rereading or new theory; the original author branch is unchanged. See the separate E08.2 scope receipt, which recommends only partial 3/4 after publication review. No grade change here.
+
+## 26 December 2026 UTC — Fixed finite orders on a single microscopic sequence
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input fd3abe3c1c05acbd9baa419137589cbabfffe675.
+Proofs and reviews through 9f00706370fd3a91082679512cb18ef1a6606832.
+
+For $p$ labels of dimension at most $\Delta$, take
+$D\ge\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$.
+The [finite-order construction](n1/research/overlap_adjoint_20261205/overlap_order_limits_dec26.md)
+uses $D-2$ moments, at least $D+1$ regular derivatives, at least
+$D-1$ fermion averages and at least $\max(6,D)$ gauge averages.
+Under the cited packet and November estimates this supplies the
+higher-order steps of the all-dimension field construction. For
+$k\le p$ labels on compact sets, joint tests through total order
+$(D+5)k+2$ suffice. The local subtractions include the vacuum
+term. The reflection estimates retain both parities, the common
+coordinate grid planes and the prescribed buffers.
+
+The [comparison](n1/research/overlap_adjoint_20261205/overlap_order_common_dec26.md)
+uses the same bare massless measure, Ward fit, four antiperiodic
+spin signs and zero center background at every prescribed order.
+The intermediate box has site volume bounded by a constant times
+$(1+\log x_s)^{16}$. The two margins carry powers 18 and 19.
+Take a common subsequence of cutoffs first at fixed periods and
+then a subsequence of periods. Constants can depend on the order.
+
+The nine signed internal AI reviews by OpenAI Codex GPT-6
+/root/heat_audit and /root/folded_review are separate from authorship.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_order_dec26.py)
+passed 11 tests under Python 3.13.2 and 3.14.3, including 185 local
+proof references. Twenty earlier programs passed at unchanged
+file hashes. These checks test finite identities and provenance.
+They do not certify the analytic estimates.
+
+What remains is to identify shared fields and local subtractions
+across orders and obtain one functional on mixed words. There is
+no change of grade, gap theorem or assertion of uniqueness of the
+limit. Existing field-equation and sector work remains separate.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
