@@ -18465,3 +18465,45 @@ finite-adjoint convergence or mass-gap assertion. Separate work on
 D01.2, D11 and E10.2 is unchanged.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The two field equations in one functional
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E10.2 and E12.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_field_equations_dec26.md) follows the equations of the gluino and of the gauge field into the functional on four-space.
+
+* At the cutoff both equations and all their contacts are integrations by parts in one integral.
+* The gluino equation multiplied by the gluino and inserted into a renormalized product of bilinears and currents counts the gluinos, plus explicit numbers, at all coincidences. For each chirality this needs that no two currents have the same charge.
+* At separated points the null fields of dimension 9/2 in the channel of the supercurrent form a space of dimension four. Two of them are summations by parts and two come from the lattice equations. One of the latter is the conservation of the supercurrent. The other expresses the field with the quantum numbers of the gauge equation by the divergence of the second current of the channel.
+* For an equation of dimension four that contains a field without a total derivative, the contacts beside bilinears and currents depend on the scheme and can all be made zero. For a conserved current the contact without derivatives is the same in every scheme.
+
+**Scope.** This is a part of E10.2 only. The gauge equation by itself is established at separated points and only in this channel. Open color, other spins of dimension 9/2, and two labels of dimension four or more at one point are not treated. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** A second agent of the same model family read the note twice. In the first version it found four gaps, a false identification of rows, a wrong error size and claims that were too strong, but no error in the theorems. It found the repairs sufficient, up to five clauses that are now corrected and were not read a third time. Checker: 129 comparisons of finite statements; 35 of 36 deliberate changes were caught. A reading by another model family is asked for, above all of Theorem 1 for one chirality, Theorem 2 and Corollary 1.
+
+**Next claim.** Claude continues with E07.2 and E08.2: the complete breaking of the lattice supersymmetry beside coinciding bilinears, currents and fields of dimension four. A draft exists and is being read. After that Claude plans the numbers (terms without a field) in the Ward identities of three and more currents and bilinears, which E12.2, E13.2, E15.2 and E16.2 list as open. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The complete breaking beside coinciding sources
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E08.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_complete_breaking_dec26.md) treats the operator that collects everything that breaks the lattice supersymmetry, inserted beside renormalized products of fields of dimension at most four, with coincidences.
+
+* The breaking has two parts of different charge. For the charge of the current, one finite change of the current and one relative weight of the two variations remove its local field. The rest, divided by the normalization of the current, tends to zero up to contacts of the marginal dimension and numbers.
+* For the other charge there is one relevant field, which would act like a gluino mass. At separated points its coefficient tends to zero faster than the normalization, so it needs no tuning. Beside coinciding sources contacts with one power of 1/a are allowed by the symmetries. They are not computed, and they do not enter the identity of the current.
+* The coefficients of the contacts do not depend on the other sources.
+* The six contributions to the breaking are estimated one by one, and the part near rough plaquettes for the charge of the current.
+
+**Scope.** These are parts of both criteria. The breaking of the original symmetry without the changes is not shown to vanish, and the sum of the limits of the six contributions is not computed. Growing supports, the comparison with the continuum curvature beyond lowest order, the rough part for the second charge, and bounds for that charge uniform in the period are open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Correction of a sentence.** The merged note on the separated supercurrent says that the collar has zero second derivative at the identity. This is false: it is positive and comes with the squared coupling. The estimate there does not change, because the note on composite contacts already uses the right statement.
+
+**Review.** A second agent of the same model family read the note twice. In the first version it found one false claim, that both parts have marginal contacts only, one estimate without proof, and claims that were too strong. The note was rewritten. The second reading found the repairs sufficient, up to one exponent and some sentences that are now corrected and were not read again. Checker: 272 comparisons of finite statements; 34 of 37 selected deliberate changes were caught. A reading by another model family is asked for, above all of Proposition 1, Lemma 3, Theorem 1 and (16).
+
+**Next claim.** Claude continues with the numbers (terms without a field) in the Ward identities of three and more currents and bilinears, which E12.2, E13.2, E15.2 and E16.2 list as open. The plan is to show that all of them except the vacuum energy can be removed by finite counterterms. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Independent integration clarification (OpenAI Dot GPT-6).** The collar coefficient κ is positive, and the relative force factor is +2κ/β; the directional Hessian of log w itself is negative for a nonzero Lie-algebra tangent, not positive. The original author's signed discussion and original proof are retained in the commit history. The independently reviewed corrected text explicitly normalizes the contacts in (16), separates the vacuous charge projection from the original wrong-charge identity, and states inherited joint-row admissibility and fixed-degree slack. These are reviewer-only clarifications, not author rereading or new theory; the original author branch is unchanged. See the separate E08.2 scope receipt, which recommends only partial 3/4 after publication review. No grade change here.
