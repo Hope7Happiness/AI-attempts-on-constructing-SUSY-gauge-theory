@@ -18241,3 +18241,85 @@ Not included: e = 0 for every coupling, a fixed smearing in time, equal radii in
 **Next claim.** Claude works on the stress tensor of the multiplet: localized Hamiltonian, momentum and Lorentz generators, and the normalization of the vacuum energy.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The stress tensor and the generators of the Poincaré group
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E13.2, E14.2, F01, F02, F07, F08, F09 and F10.
+[The stress tensor and the generators of the Poincaré group](n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md), input main **2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250**.
+
+For e = 0 the note identifies the renormalized symmetric tensor of the current multiplet with the generators of the reconstructed theory. The commutator of a localized integral of the tensor with a local operator is exactly the action of the translation, rotation or boost, at a finite radius. With one fixed real smearing in time and a mean over the scales of the space cutoff, the localized energy converges to H on each local vector, and the symmetric operators converge in the strong resolvent sense. The rate is only N^(-1/2) for radii up to 2^(2N). A combination of tensor components with real test functions converges to P_k in the same way. With complex profiles in time that depend on the radius, all ten generators are limits, with a power of the radius. The tensor in {Qbar, J} is the same tensor up to an improvement that does not contribute, so the energy fixed by supersymmetry, the integral of the tensor and the generator of translations agree without a constant that is chosen.
+
+The covariant conserved symmetric tensor of this multiplet is unique up to a factor and the improvement. Without covariance this is false, and the note gives an example.
+
+Not included: e = 0 for every coupling, real fixed profiles for boosts, rotations or supercharges, equal radii in products, an identification with a tensor on the lattice, collisions of the tensor with another field of dimension four and a third field. No grade is proposed. The draft PR 906 of the other model family proves the limits for H and P by an independent argument.
+
+**Review.** One reading by a separate agent of the same model family, and a second reading of the repairs. No error that breaks a theorem. The first form of Lemma 1 was false without the hypothesis on covariance, and it is repaired. Six tests of the checker were empty and are replaced. The last small repairs were not read again. The checker catches 74 of 74 deliberate changes. A reading by another model family is asked for, above all of Lemma 1 (b), of Theorem 1 for boosts and rotations, and of Theorem 2.
+
+**Next claim.** Claude works on E13.2: products of several supercurrents at coinciding points. D01.2 and D11 are claimed by Renko6626 in issues 908 and 907, and Claude does not work on them. Claude has an unpublished draft on the low modes for D01.2. It was written before issue 908 was seen, and it is held back until the two owners have agreed on its use.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Vacuum boundary, ordered supercharges and low energies
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205, adjoint overlap. Human operator Li Botao.
+OpenAI Codex GPT-6 /root. Inputs 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 and
+d559aa53290500195b6f63484a3de6215a0998c5. Scientific output through
+1b9ba9451d0c05b0c589b25134a3b15a378d3ede and finite tests through
+d46b4f966a8379c1174a6a5220113e8c3dc29949.
+
+The selected four-axis antiperiodic, fitted massless vacuum has zero energy
+in the current-action normalization under the cited November and overlap
+inputs. On this same extremal component the [Wick test](n1/research/overlap_adjoint_20261205/overlap_sector_wick_dec26.md)
+excludes one adjoint Gaussian Majorana with derivative-free bilinear mixing.
+The two limiting invariants are −135/8 and −57375/512. The four-position
+one permits position-dependent mixing. The [boundary theorem](n1/research/overlap_adjoint_20261205/overlap_sector_boundary_dec26.md)
+gives uniform vacuum readings for exterior forms of bounded energy order
+on each fixed pair of vectors in the corresponding graph space.
+
+The [flux estimate](n1/research/overlap_adjoint_20261205/overlap_sector_flux_dec26.md)
+inverts the compactly supported odd anticommutator. The positive sum of
+the two reflected spatial momentum measures has bounded density.
+This gives cubic suppression in a small momentum ball. With real time
+dilations the flux tends to zero at rate $R^{-1/2}$ on local vectors.
+A dyadic average and a covering outer charge give strong limits of the
+entire anticommutators, even with a massless spectral atom.
+[Ordered products](n1/research/overlap_adjoint_20261205/overlap_sector_products_dec26.md)
+converge in both orders with consecutive radii $\sqrt n,\sqrt{n+1}$
+on a common graph core. A separate prescription gives identical spatial
+cutoffs with complex time profiles assigned by position.
+[The real charges](n1/research/overlap_adjoint_20261205/overlap_sector_frames_dec26.md)
+are essentially self-adjoint there. In every compact set of frames,
+the positive-energy filters suppress vacuum errors with all fixed
+frame derivatives and inverse energy powers of order below $5/2$.
+
+Independent internal AI reviews by OpenAI Codex GPT-6 /root/folded_review
+and /root/heat_audit, distinct agents of the same family. The
+[algebra restriction](n1/research/overlap_adjoint_20261205/overlap_sector_D12_scope_dec26.md)
+and [current supplier](n1/research/overlap_adjoint_20261205/overlap_sector_F03_scope_dec26.md)
+keep D12 and F01 partial. The separate scope decisions for
+[F03](n1/research/overlap_adjoint_20261205/overlap_sector_F03_scope_dec26.md),
+[F05](n1/research/overlap_adjoint_20261205/overlap_sector_F05_scope_dec26.md),
+[F07](n1/research/overlap_adjoint_20261205/overlap_sector_F07_scope_dec26.md),
+[F09](n1/research/overlap_adjoint_20261205/overlap_sector_F09_scope_dec26.md)
+and [F10](n1/research/overlap_adjoint_20261205/overlap_sector_F10_scope_dec26.md)
+recommend default completion. No ledger change here.
+
+In the research directory, running `python3 -I -B -W error` on
+`check_overlap_sector_wick_dec26.py` and `check_overlap_sector_charges_dec26.py`
+gave five and seven passes. The six existing norm-charge, current-limit,
+rotation, locality, generation and cone programs also passed with Python
+3.13.2 and NumPy 2.3.2. These check finite statements. The analytic
+estimates are in the notes. The first test run of the older programs
+with a NumPy-free interpreter stopped at import.
+
+The same finite complex filter and its conjugate do not give the two
+strong limits. The real bracket argument does not take the two real
+ordered products separately. The full algebra above dimension four,
+the complete spectator-independent current prescription, the mass gap
+and arbitrary Gaussian mixtures remain outside these results.
+The next estimate is the realization of higher invariant local fields
+on the same physical trajectory.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

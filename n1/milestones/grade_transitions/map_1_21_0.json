@@ -1,0 +1,251 @@
+{
+  "version": "1.21.0",
+  "predecessor": "1.20.0",
+  "date": "2026-12-26",
+  "timezone": "UTC",
+  "human_operator": "Li Botao",
+  "implementation_author": "OpenAI Dot GPT-6 /root",
+  "implementation_authors": [
+    "/root",
+    "/root/882_shift_repair",
+    "/root/882_mixed_repair",
+    "/root/883_replay"
+  ],
+  "source_main": {
+    "commit": "d559aa53290500195b6f63484a3de6215a0998c5",
+    "tree": "84cceb98e2cfe3361ce123ddf0862d1882bcf7b8"
+  },
+  "archive": {
+    "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+    "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+    "n1/milestones/revisions.md": "b599674cb6026eff1488e0250b7171cf04b2fcb8",
+    "n1/milestones/README.md": "4422229fc26cb25fad312a7948ae0728c391e728",
+    "n1/milestones/workflow.md": "ce8d36082677f15ad6485ba8a945665b91471dec",
+    "n1/milestones/assessment.json": "9e565e391bf2604f638fb94b160e772398d69321",
+    "n1/milestones/catalog.md": "9d24f4d848ee65555a74d14ddab20ccc5b027542",
+    "n1/milestones/ledger.json": "e11970a29f215e759cd15e662a5f3bbe97c83e6c",
+    "n1/milestones/partial_grade_published_pin.py": "2f5e985f09bf29340a85269e3b38164940d67b5e",
+    "n1/milestones/overlap_partial_grade_1_13.py": "df617b7b9b328431237fc1486904d72fcda76b37",
+    "coordination/assessment.json": "9e565e391bf2604f638fb94b160e772398d69321",
+    "n1/milestones/published_pin.py": "cf0ad2edb03450f5b0f0a7ff5c170e5cdf2cd065",
+    "COORDINATION.md": "38cd5c7ac381929e8ef57089762501d3cd96f423",
+    "coordination/manage.py": "03b75d7c4485eedd178b06f61b6124d33541e0fc",
+    "n1/milestones/manage.py": "16a81fb6a12d6fecb3ee3d92a2946177c8cdd48b",
+    "coordination/project.json": "952959dec2cac95bff24199b073f7699311938f0",
+    "n1/milestones/grade_transition_pin.py": "d269b6bbe0c29c596d2e2a36e1f3c9835ff96b39",
+    "n1/milestones/test_overlap_partial_grade.py": "d9dd07a46a2df00c0b2d40669c808af0f1611fa8",
+    "n1/milestones/test_overlap_spin.py": "8827b674e846a6f5a36958e536602f0e109962e3",
+    "n1/milestones/replay_grade_history.py": "16bc14e29d3723c4fdcdce63f9203fe7c5cee3cf",
+    "n1/milestones/grade_transition.py": "897fb6f769d300f2ab4fb02c92ddf57035ef1764",
+    ".github/workflows/coordination.yml": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+    "n1/milestones/test_graded_scoring.py": "512730bb88907b6d58c58ef8cce9cf6b6fd38f93",
+    "n1/milestones/test_grade_transition.py": "2fa2974fcbe0810460874785c7b4d4c13dd32f5c",
+    "coordination/grade_transition.py": "afa416494f46eeeb06ee33a543189100557faa05"
+  },
+  "sources": {
+    "overlap_supercharge_algebra_dec25.md": {
+      "id": "3017ff9de7eba38de02b490c5aa0073019bd94fb:n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md",
+      "commit": "3017ff9de7eba38de02b490c5aa0073019bd94fb",
+      "blob_sha": "5d6e73239bb2937d3225e85794f27910c7446791",
+      "kind": "proof_note",
+      "pull_request": 872,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3017ff9de7eba38de02b490c5aa0073019bd94fb/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md"
+    },
+    "overlap_forward_cone_dec26.md": {
+      "id": "4e55995fffea881b6ffc9e1f0ce0b595560ccc4c:n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md",
+      "commit": "4e55995fffea881b6ffc9e1f0ce0b595560ccc4c",
+      "blob_sha": "d62c681a43badce702f3eccd0bf1cf00f0b3b70a",
+      "kind": "proof_note",
+      "pull_request": 883,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4e55995fffea881b6ffc9e1f0ce0b595560ccc4c/n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md"
+    },
+    "overlap_closed_adjoint_domains_dec26.md": {
+      "id": "98e0b5bb3d3bf24fa1fdbf47df0351219534e566:n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_domains_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_domains_dec26.md",
+      "commit": "98e0b5bb3d3bf24fa1fdbf47df0351219534e566",
+      "blob_sha": "cbd6364eb3c9711ddb11467f45c0b2a3a212411e",
+      "kind": "proof_note",
+      "pull_request": 904,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/98e0b5bb3d3bf24fa1fdbf47df0351219534e566/n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_domains_dec26.md"
+    },
+    "overlap_integrated_stress_generators_dec26.md": {
+      "id": "7f6c75f668b414e315cabc24e1b931f7ddf9f5da:n1/research/overlap_adjoint_20261205/overlap_integrated_stress_generators_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_integrated_stress_generators_dec26.md",
+      "commit": "7f6c75f668b414e315cabc24e1b931f7ddf9f5da",
+      "blob_sha": "e14c109aed8de7c84945a064731564c1676fa8b0",
+      "kind": "proof_note",
+      "pull_request": 906,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7f6c75f668b414e315cabc24e1b931f7ddf9f5da/n1/research/overlap_adjoint_20261205/overlap_integrated_stress_generators_dec26.md"
+    },
+    "overlap_closed_adjoint_F04_completion_scope_dec26.md": {
+      "id": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1:n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_F04_completion_scope_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_F04_completion_scope_dec26.md",
+      "commit": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1",
+      "blob_sha": "8480bbf28f61f462803b2147857d2265300861a2",
+      "kind": "scope_review",
+      "pull_request": 911,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7d93d6a48c571a69d08783e0fc0f1128a3e63fc1/n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_F04_completion_scope_dec26.md"
+    },
+    "overlap_physical_mixed_F08_completion_scope_dec26.md": {
+      "id": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1:n1/research/overlap_adjoint_20261205/overlap_physical_mixed_F08_completion_scope_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_physical_mixed_F08_completion_scope_dec26.md",
+      "commit": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1",
+      "blob_sha": "d34f9985639c2ba0706463f59ab95eed36b3325d",
+      "kind": "scope_review",
+      "pull_request": 911,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7d93d6a48c571a69d08783e0fc0f1128a3e63fc1/n1/research/overlap_adjoint_20261205/overlap_physical_mixed_F08_completion_scope_dec26.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "F04",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "On the actual selected interacting massless four-axis antiperiodic continuum Hilbert space H_F=H_M generated by every enumerated renormalized gauge-invariant local field through dimension four, original scalar-product adjunction, graph closure and heat smoothing yield a maximal physical adjoint pair for every chiral component and reflected partner. Bounded heat regularizations characterize each individual closed domain; the pair intersection is exactly the corresponding positive cone-energy form domain, and the common four-component domain is exactly D(H^(1/2)). D_loc is a graph core for each actual closed charge and adjoint.",
+      "review": "overlap_closed_adjoint_F04_completion_scope_dec26.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/882_replay (anchored exact scope; independently verified by /root/883_cone and /root/883_charge)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "§1 Original criteria and exact inputs; §2 Two clauses; §3 Scope and accounting",
+      "review_receipt": {
+        "id": 6512963809,
+        "commit": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/911#pullrequestreview-6512963809"
+      },
+      "proofs": [
+        "overlap_forward_cone_dec26.md",
+        "overlap_closed_adjoint_domains_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_forward_cone_dec26.md": "Proposition 1 (21)–(24), Theorem 3 (28)–(30), closed physical chiral adjunction on the actual sector",
+        "overlap_closed_adjoint_domains_dec26.md": "§§1–4, maximal adjoints, bounded-heat characterization, pair/common domains, D_loc core; same-family checked corollary"
+      },
+      "hypothesis_checks": [
+        "Literal half-overlap single adjoint Majorana, actual fitted all-axis AP spin, periodic gauge links, zero bare mass, trivial vacuum center background, selected coupling almost everywhere in I′ with e=0 along fixed cutoff and coupling-dependent bounded-deficit volume subsequences. Same November and review-pinned upstream analytic inputs.",
+        "Original #883 scalar-product identity (21), positive normalization a, joint forward cone H≥|P| and heat-invariant dense D0; H_F=H_M and D_loc energy graph core via #901/#893, actual independently localized strong chiral graph limits #902.",
+        "For T0 linear combination on D0 and reflected R0, adjunction, H^(1/2) estimate, closed and weakly closed graph, heat commutation and maximal R=T*; no assertion of domain equality of arbitrary naive componentwise sums. The same-family #904 graph-domain corollary is distinct from the original Claude cross-family-reviewed proof."
+      ],
+      "excluded_claims": [
+        "No unrestricted field/source hierarchy, all coincidence prescriptions, different regulator, every coupling/volume sequence, Wilson or native transfer, full physical stress-vacuum identification.",
+        "No claim each individual domain universally equals D(H^(1/2)), maximal domain equals the intersection of naive componentwise sum domains, or essential self-adjointness of real combinations.",
+        "No actual finite-radius adjoint convergence (conjugate complex profiles diverge for relevant nonzero spectral measure), real-profile existence, equal-radius or unrestricted product exchange, absence of IR divergence for adjoint-compatible families, mass gap. F05 and F10 remain separate."
+      ],
+      "next_action": "Address unqualified joint product exchange and adjoint-compatible infrared cutoffs as separate remaining F05 and F10 obligations; preserve exact closed operator domain theorem."
+    },
+    {
+      "atom": "F08",
+      "route": "adjoint_overlap",
+      "weight": "2",
+      "prior_grade": "3/4",
+      "grade": "1",
+      "status": "complete",
+      "grade_basis": "On the same selected interacting massless four-axis AP gauge-invariant reconstructed H_F=H_M, closed physical chiral charges on their common invariant domain satisfy exact mixed operator anticommutator 2σ·P using the original D translations. Its coefficient is fixed by the renormalized mixed current contact with unit translation-normalized stress: the actual scalar m vanishes, opposite C1 terms cancel, and C3 boundary tends to zero in every H^k graph norm under the verified complex cutoff class. Integrated stress identifies the same H and P; no extra scalar, gauge remainder or integrated contact anomaly survives on this physical sector.",
+      "review": "overlap_physical_mixed_F08_completion_scope_dec26.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/883_replay (anchored exact scope; independently verified by /root/883_charge and /root/883_cone)",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "§1 Original criteria and exact inputs; §2 Three clauses; §3 Scope and accounting",
+      "review_receipt": {
+        "id": 6512962873,
+        "commit": "7d93d6a48c571a69d08783e0fc0f1128a3e63fc1",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/911#pullrequestreview-6512962873"
+      },
+      "proofs": [
+        "overlap_supercharge_algebra_dec25.md",
+        "overlap_forward_cone_dec26.md",
+        "overlap_integrated_stress_generators_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_supercharge_algebra_dec25.md": "§4 (17),(19),(23),(23b), §8 conclusion: actual interacting mixed-current contact normalization and improvement terms",
+        "overlap_forward_cone_dec26.md": "Proposition 1(b), Theorem 3 (28)–(30): actual operator identity, cone and physical normalization",
+        "overlap_integrated_stress_generators_dec26.md": "§§1–3: same integrated stress/translation identity and vanishing spatial improvement, same-family checked corollary"
+      },
+      "hypothesis_checks": [
+        "Same fitted zero-bare-mass single-adjoint-Majorana overlap with all-axis AP spin, periodic links, selected a.e. reference coupling I′ and established cutoff/volume subsequences giving actual e=0; original same interacting H_F=H_M.",
+        "Common invariant D∞, D(H) equality and current-multiplet D_loc^M graph core; independently localized one-sided complex normalized time filters p≥4, fixed compact time support; all graph estimates use same exact source normalization and no finite-radius Hilbert adjoint identification.",
+        "Actual a>0 from #872 renormalized mixed current-current contact with unit translation flux; m=0 derives from #882, not a shift of H; #906 independently checked same-family corollary proves integrated Θ=H/P (Euclidean signs stated) and improvement decay; original Claude proof is cross-family reviewed."
+      ],
+      "excluded_claims": [
+        "No arbitrary coincident source Ward prescription or all stress/current contact extension (E13/E14), unrepresented source sectors, elementary gauge transformations, unrestricted fields or full interacting hierarchy.",
+        "No actual finite-radius adjoint/real profile or equal-radius product convergence, F05/F10 closure, mass gap, all couplings/volume choices, time-only AP equivalence or Wilson/native transfer.",
+        "No redefinition of physical momentum, arbitrary Hamiltonian shift or blanket claim of all-sector continuum algebra; exact integrated identity on specified physical gauge-invariant sector only."
+      ],
+      "next_action": "Retain exact physical global mixed operator bracket; pursue unproved all-coincident current/translation Ward prescription, unqualified joint product limits and real/adjoint-compatible infrared response separately."
+    }
+  ],
+  "refused": [
+    "D08",
+    "D09",
+    "D10.2",
+    "D11",
+    "D12",
+    "F01",
+    "F03",
+    "F05",
+    "F06",
+    "F10"
+  ],
+  "reviewed_paths": [
+    ".github/workflows/coordination.yml",
+    "coordination/grade_transition.py",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "n1/milestones/assessment.json",
+    "n1/milestones/grade_transition.py",
+    "n1/milestones/grade_transition_pin.py",
+    "n1/milestones/grade_transitions/map_1_21_0.json",
+    "n1/milestones/grade_transitions/map_1_21_0_sources.json",
+    "n1/milestones/history/map_1_20_0/COORDINATION.md",
+    "n1/milestones/history/map_1_20_0/README.md",
+    "n1/milestones/history/map_1_20_0/assessment.json",
+    "n1/milestones/history/map_1_20_0/catalog.md",
+    "n1/milestones/history/map_1_20_0/coordination_assessment.json",
+    "n1/milestones/history/map_1_20_0/ledger.json",
+    "n1/milestones/history/map_1_20_0/obstructions.md",
+    "n1/milestones/history/map_1_20_0/programs/.github/workflows/coordination.yml",
+    "n1/milestones/history/map_1_20_0/programs/coordination/grade_transition.py",
+    "n1/milestones/history/map_1_20_0/programs/coordination/manage.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/grade_transition.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/grade_transition_pin.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/manage.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/published_pin.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/replay_grade_history.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/test_grade_transition.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/test_graded_scoring.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/history/map_1_20_0/programs/n1/milestones/test_overlap_spin.py",
+    "n1/milestones/history/map_1_20_0/project.json",
+    "n1/milestones/history/map_1_20_0/revisions.md",
+    "n1/milestones/history/map_1_20_0/scope_audit.md",
+    "n1/milestones/history/map_1_20_0/workflow.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/published_pin.py",
+    "n1/milestones/replay_grade_history.py",
+    "n1/milestones/test_grade_transition.py",
+    "n1/milestones/test_graded_scoring.py",
+    "n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/test_overlap_spin.py",
+    "n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_F04_completion_scope_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_domains_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_integrated_stress_generators_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_physical_mixed_F08_completion_scope_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md"
+  ]
+}
