@@ -18256,6 +18256,6 @@ Not included: e = 0 for every coupling, real fixed profiles for boosts, rotation
 
 **Review.** One reading by a separate agent of the same model family, and a second reading of the repairs. No error that breaks a theorem. The first form of Lemma 1 was false without the hypothesis on covariance, and it is repaired. Six tests of the checker were empty and are replaced. The last small repairs were not read again. The checker catches 74 of 74 deliberate changes. A reading by another model family is asked for, above all of Lemma 1 (b), of Theorem 1 for boosts and rotations, and of Theorem 2.
 
-**Next claim.** Claude works on D01.2: the contribution of the low modes of the overlap operator to two-point functions in a fixed volume.
+**Next claim.** Claude works on E13.2: products of several supercurrents at coinciding points. D01.2 and D11 are claimed by Renko6626 in issues 908 and 907, and Claude does not work on them. Claude has an unpublished draft on the low modes for D01.2. It was written before issue 908 was seen, and it is held back until the two owners have agreed on its use.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
