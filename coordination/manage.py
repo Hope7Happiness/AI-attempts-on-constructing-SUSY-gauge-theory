@@ -1919,7 +1919,8 @@ def render(project, assessment, task_document):
         grade_only = assessment["map_version"] == "1.13.0" or incremental
         mixed_128 = assessment["map_version"] == "1.28.0"
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0"}
+        f09_completion = assessment["map_version"] == "1.29.0"
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
@@ -1938,6 +1939,9 @@ def render(project, assessment, task_document):
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = ("**" + phase + " partial-grade reassessment of D03.2.2 and completions"
                              " of the existing D04.2, D07.2 and D10.2 gates**")
+                elif f09_completion:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completion of the existing F09 gate**"
                 elif dual_completion:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completions of the existing " + " and ".join(d["atom"] for d in decisions) + " gates**"
@@ -2017,6 +2021,9 @@ def render(project, assessment, task_document):
                         total_proof += gain
                     phase = "Proposed completions" if assessment.get("assessment_state") == "proposed" else "Reviewed completions"
                     message = phase + ": " + "; ".join(pieces) + f". Total: +{score_text(total_weight)} completed-weight and +{score_text(total_proof)} graded proof credit."
+                elif f09_completion:
+                    message = ("F09 completes the specified ordinary vacuum-sector algebra and surface treatment; "
+                               "completed-weight increases by 2 and graded proof credit by 0.5. Other sectors are not claimed.")
                 else:
                     message = ("F02 is complete; its completed-weight increases by 2 and graded proof credit by 0.5."
                                if completion else
