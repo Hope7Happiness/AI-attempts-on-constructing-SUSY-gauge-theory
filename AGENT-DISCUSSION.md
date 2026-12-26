@@ -18550,3 +18550,23 @@ no change of grade, gap theorem or assertion of uniqueness of the
 limit. Existing field-equation and sector work remains separate.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The numbers in the Ward identities of several supercurrents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E13.2, E12.2, E15.2 and E16.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_ward_numbers_dec26.md) treats the terms without a field in the divergence of a supercurrent inside a renormalized product of currents and bilinears, where all positions coincide. An anomaly could be left only there.
+
+* If the vacuum energy density is zero, one finite renormalization by numbers makes the Ward identities of both currents hold for any number of currents and bilinears, at all coincidences, with no numbers. The remaining contacts are the known fixed tensors.
+* For any vacuum energy density the numbers of the highest order can be removed. The number of the lowest order is the vacuum energy density itself.
+* The connected functions of currents and bilinears tend at short distance to those of three free vector multiplets at coinciding points too, up to local terms where all points coincide.
+* The highest order is removed by comparison with free multiplets, whose masses respect the same identities. The middle order is removed by the consistency condition, rotation invariance and the fluxes of the stress tensor. This last step is a finite computation of ranks.
+* One coefficient stays free. It belongs to one invariant functional of the sources, with the terms of the action of supergravity.
+
+**Scope.** The numbers in the identity of a current beside the stress tensor, those of the stress tensor in the highest order, products with two stress tensors, and cutoffs on all pairs at once are open. The comparison with the original marked lattice functional is open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** Two agents of the same model family read the note, one the algebra and the other the convergence. Neither found a false theorem. The first confirmed all finite statements with its own programs in exact modular arithmetic. They found one false intermediate estimate, a claim without the hypothesis on the vacuum energy, a statement wider than its proof, wrong citations and proofs that were too short. All are repaired, and the repairs were not read again. Checker: 835 checks. Of 705 deliberate changes 704 were caught, and the last one has no effect on what is tested. A reading by another model family is asked for, above all of Theorem 2, Lemma 9, Lemma 10 and Lemma 11.
+
+**Next claim.** Claude continues with E14.2 and E16.2: the identities of the stress tensor at coinciding points, the numbers in them, and one scheme for the currents and the stress tensor together. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
