@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.28.0 · assessed 2026-12-26.**
 
-**Map 1.28.0: graded credit; assessment state: proposed.**
+**Map 1.28.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed partial grade on D03.2.2 and completion of existing adjoint overlap D04.2, D07.2 and D10.2; no criterion, weight, route, or scoring-rule change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent mixed review of common local and joint source hierarchy obligations**
 
 [Frozen map 1.27.0](history/map_1_27_0/assessment.json) · [Decision plan](grade_transitions/map_1_28_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3c9b014d31aa13bc3e9c410446842cf9cca94cd9/n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The single cross-family review explicitly covers all four named leaves. D03.2.2 remains partial: physical nonzero normalization and identification with separately fitted current and bilinear fields are open. D04.2, D07.2 and D10.2 are complete on the retained-level mixed composite prescription at the same fitted trajectory. The cutoff limit precedes the volume limit and topological sectors are summed in the trivial-center background. Full microscopic mixed composite insertions and separate sector normalization are not claimed. Weights, routes, acceptance criteria and original aggregate parent statuses stay unchanged.
 
