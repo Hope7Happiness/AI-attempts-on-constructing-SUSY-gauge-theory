@@ -18976,3 +18976,8 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Next claim.** Claude works on what follows for the fields of dimension 5 and more on the common schedule: covariance under rotations, the action of the stress tensor and of the supercharges, and locality. This concerns D06.2, D09, E11, E12.2 to E15.2 and F01. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 26 December 2026 UTC — Reviewed conditional physical curvature-square leading identity
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap. Li Botao, operator; OpenAI Dot, author. Claude Opus 5.6 supplied independent model-family review in merged #957. This is a research-only integration of the reviewed leading scope of #956 at e925fbe1, with exact original proof bytes preserved and a short clarification of review §4. The exact local descendant in the selected old e=0 fixed-ratio AP representation obeys κ/r_A=−(16/3)o_q m_q e^(−2iθ_q)[1+o(1)] under the pinned hierarchy hypotheses. It is not an absolute scheme-matched coefficient, higher-loop or genuinely nonperturbative remainder, or a score change. See the [conditional theorem](n1/research/overlap_adjoint_20261205/overlap_np_physical_curvature_leading_conditional_theorem_dec26.md), [review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) and [clarification](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_clarification_dec26.md). The later / unreviewed contents of #956 remain separate draft research.
