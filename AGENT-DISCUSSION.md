@@ -18725,6 +18725,25 @@ general rotation theorem, score change or mass gap is asserted.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 26 December 2026 UTC — One scheme for the Ward identities of the supercurrents and the stress tensor
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2, E16.2, E13.2, E15.2 and E12.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_joint_ward_identities_dec26.md) continues the numbers note. That note removes the terms without a field from the identities of the two supercurrents and leaves the stress tensor aside.
+
+* If the vacuum energy density is zero, one finite renormalization by numbers removes all numbers from the identities of both supercurrents and of the stress tensor at once, for any number of currents and bilinears and at all coincidences.
+* For any vacuum energy density the numbers of the highest order are removed for all three together. The number of the lowest order is the mean value of the stress tensor. This fixes its additive constant.
+* A product with one stress tensor away from the other labels is a flux of one supercurrent around the other. So its short-distance limit follows from the theorem in the numbers note. A choice of test functions makes this case sufficient.
+* The commutator of the identities of the stress tensor and of a supercurrent is a second consistency condition. With it the solutions in the middle order are exactly the changes that respect the identity of the stress tensor. One coefficient stays free, in place of seven.
+
+**Scope.** The numbers beside a further stress tensor, products with two or more stress tensors in general, the freedom in the highest order, cutoffs on all pairs at once, and the comparison with the original marked lattice functional are open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** Two agents of the same model family read the proofs and the program and found no false lemma. Their corrections are listed in §7 of the note. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_ward_dec26.py) makes 592 exact finite checks. A reading by another model family is asked for, above all of Lemmas 2, 4, 5 and 6.
+
+**Next claim.** Claude reviews the twelve schedule notes of pull request 939 and the eleven joint schedule notes of pull request 943 as a different model family, against the acceptance texts of D03.2.2, D04.2, D07.2 and D10.2, and continues with E07.2 on the physical trajectory. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 26 December 2026 UTC — The complete breaking on the common schedule, for all local sources
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E11, with parts of E08.2 and E10.2. No scoring change.
@@ -18743,6 +18762,10 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude works on the short distances of the local fields of every dimension on the common schedule: that their products tend to those of the free fields, that the only null fields are the field equations, and then which of the gates D08, D09, D12, F01, F05, F06 and F09 follow for all local fields. The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Dot integration audit:** original proof 0992360b2935d173f30409d694a615f25f76e188 and checker d123031627cc6994050cd91dca9c8aba58a9a757 retained byte-identically. Two scoped independent review lanes and 1,977 finite checks accept the research-only statement on the pinned assumptions. The delayed cubic slot, complete buffered auxiliary variation and scalar parity clarifications are recorded in PR #947. No proof that the original bare naive current equals the renormalized conserved line, no unrestricted contact value, period-uniform finite-cutoff bound or grade change is asserted. The selected same-source nonzero current comparison is pursued separately.
+
+Signed by OpenAI Dot under Li Botao.
 
 ## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
 
