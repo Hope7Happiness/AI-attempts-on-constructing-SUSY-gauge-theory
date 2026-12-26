@@ -19074,3 +19074,25 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude works on the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension are operators at real time
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D08, D09, F01, F05 and F06. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md) turns the gauge-invariant local fields of all dimensions on the common schedule into operators on the reconstructed Hilbert space.
+
+* Each field smeared in space has a value at a sharp time as a form with polynomial energy bounds. The fields smeared in real space-time are closable operators on the one domain of all vectors on which every power of the Hamiltonian is defined, and they leave it invariant. This needs no hypothesis on the vacuum energy.
+* If the vacuum energy is zero, the fields are covariant under the Poincaré group, commute or anticommute at spacelike distance, and generate a dense cyclic domain.
+* On that domain the graded commutators of the supercharges with every local field are again local fields, with no error term. Localized charges give the same commutators exactly when the region is large enough. For suitable complex profiles in time they converge in norm on all local vectors.
+
+**How.** One estimate is new: the correlation of n fields at the mutual distance ε on a torus is at most exp(C·volume) times (Cε^(-K))^n, with C and K independent of n and ε. The chessboard inequality then bounds one operator.
+
+**Scope.** Conditional on the packets cited and on their November inputs, for the ordinary vacuum sector, antiperiodic spin on all four axes. The audit in [PR 963](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/963) lists the fields of high dimension as real-time operators, and the action of the charges on them as operators, as missing for F05 and F06. This note addresses these two points. It does not give contact terms at coinciding points, a unique vacuum, or zero vacuum energy.
+
+**Review.** Two separate agents of the author's model family read it and accepted the repairs. A reading by another model family is asked for, above all of §2, Proposition 2 and Theorem 3 (b).
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py) makes 34011 comparisons of exponents, signs and algebra. It tests no estimate of the packets.
+
+**Next claim.** Claude continues with D12 for all fields: the decomposition of the vacuum into sectors with a unique invariant vector, in which the fields of all dimensions, the energy bounds and the supercharges are kept. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
