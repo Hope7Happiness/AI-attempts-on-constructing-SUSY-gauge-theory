@@ -168,6 +168,69 @@ def check_recursion():
     assert logr[0] < 0 < logr[-1]
 
 
+def check_comparison():
+    """(7a)-(7d): a relevant reading u with growth G per step and an irrelevant variable k, in the ensembles A and P."""
+    big, growth = 3., 2 * 3.**4
+    wind = lambda s: np.exp(-1.5 * big**(.95 * s))
+
+    def readings(n, top):
+        """The reading u of P at each level. In A it is removed by the number t; P uses the same number."""
+        k, u, out = top, 0., [0.] * (n + 1)
+        for s in range(n - 1, -1, -1):
+            t = k * (1 - k)                                                  # the number that A subtracts
+            u = growth * u * (1 + .1 * k) + k * (1 - k) + wind(s) * (1 + k) - t
+            k = k / 2 + .1 * k * k
+            out[s] = u
+        return out, k
+    gap = []
+    for n in (10, 20, 40):
+        first, k_first = readings(n, 0.)
+        second, k_second = readings(n, 1.)
+        assert first[0] > 10 * wind(0) and abs(k_first - k_second) < 1.6 * 2.**-n                     # the effect of winding stays
+        gap.append(abs(first[0] - second[0]))
+    assert gap[0] > 100 * gap[1] > 1e6 * gap[2]                              # the difference of the two integrals does not
+    for n in (320, 480, 640):
+        s0 = int(np.ceil(2 * np.log(n) / np.log(big)))
+        assert big**(s0 / 2) >= n > big**((s0 - 1) / 2)
+        diff = 4 * 2.**-(n - s0) + 2 * wind(s0)                              # (7c)
+        assert diff <= 2.**(-n / 2)
+        for s in range(s0 - 1, -1, -1):
+            diff = growth * (1 + s) * (diff + 2.**-(n - s))
+        assert diff <= 2.**(-n / 4) and (big * n**2)**4 * diff <= 2.**(-n / 8)                   # (7d), (iv)
+        assert n * np.log2(growth) - n > 0                                   # from the level N the same recursion is useless
+
+
+def check_shift():
+    """(16a): quotients of finite cutoffs need not converge at a common zero, the identity of the limits holds there."""
+    slope = lambda y: y + 1.5 + np.sin(5 * y) / 2000                         # beta_K - x, with |slope' - 1| < 1/399
+    y = np.linspace(-1, 2, 30001)
+    assert np.max(np.abs(np.diff(slope(y)) / np.diff(y) - 1)) < 1 / 399
+    f = lambda d: np.interp(d, slope(y), y)
+    d = np.linspace(1, 3, 2001)
+    assert np.max(np.abs(np.diff(f(d)) / np.diff(d) - 1)) < 1 / 398 and np.all(d - f(d) >= 1)
+    zero = .5
+    small = lambda n, z: ((z - zero)**2 * np.exp(-z), (z - zero)**2 + 4.**-n)
+    ratio = lambda n, z: small(n, z)[0] / small(n, z)[1]
+    at = float(slope(zero))
+    assert abs(f(at) - zero) < 1e-7 and ratio(40, zero) == 0 < np.exp(-zero)
+    far = np.abs(f(d) - zero) > .01
+    assert np.max(np.abs(ratio(40, f(d)[far]) - np.exp(-f(d)[far]))) < 1e-12
+    assert np.max(np.abs(ratio(4, f(d)[far]) - np.exp(-f(d)[far]))) > .01
+
+
+def check_quadrature():
+    """The step for (19a): the error of a periodic sum on one axis is O(a^m) for m derivatives, also after d/du."""
+    g = lambda y: np.where(np.abs(y) < 1, np.maximum(1 - y * y, 0)**6, 0.)   # five derivatives and more
+    dg = lambda y: np.where(np.abs(y) < 1, -12 * y * np.maximum(1 - y * y, 0)**5, 0.)
+    exact = 2048 / 3003
+    for a in (1 / 2, 1 / 4, 1 / 8):
+        z = a * np.arange(-40, 41)
+        u = a * np.linspace(0, 1, 41)
+        err = max(abs(a * np.sum(g(z + v)) - exact) for v in u)
+        lip = max(abs(a * np.sum(dg(z + v))) for v in u)
+        assert err <= .2 * a**5 and lip <= 2 * a**4
+
+
 def check_deficit():
     """Lemma 6 (a): the exponential of the deficit, for zeros at arbitrary places."""
     rng = np.random.default_rng(6)
@@ -282,7 +345,10 @@ if __name__ == '__main__':
     check_schwarz()
     check_energy()
     check_sign()
+    check_comparison()
     check_recursion()
+    check_shift()
+    check_quadrature()
     check_deficit()
     check_exponents()
     check_cells()

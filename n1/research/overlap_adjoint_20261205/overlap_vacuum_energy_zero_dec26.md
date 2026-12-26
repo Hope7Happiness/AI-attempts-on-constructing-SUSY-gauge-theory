@@ -165,7 +165,7 @@ Put $\nu_s=n_s/b(x_s)$. There is $c>0$ such that for $x$ large, uniformly in $i,
 * *(b) The arrays of P obey the bounds of reset (1) with $w(x_s)/500$ in place of $w(x_s)/1000$,
   without the statement on short zeros. First boxes (1) hold for P with the numbers of A and with
   a larger $C_{L,h}$. In particular $|D^P_{i,N}|\le e^{MV_0}$ on the complex disk, where it is
-  holomorphic.*
+  holomorphic. The constant $M$ is that of first boxes (1), enlarged for P.*
 * *(c) Theorems 1 and 2 of the products note hold for $w_P$ at each fixed period with
   $D(\delta)>0$, on a common subsequence of cutoffs.*
 
@@ -259,13 +259,73 @@ $\epsilon=1$, $\Omega=1$. So by Cauchy–Schwarz
 $|\widetilde N^{\epsilon,\Omega}|\le\lim\sum\|K_l[1]_{\alpha\beta}\|^2=\widetilde N^{1,1}$. Four
 steps give (5).
 
-By gram division (1) with $j=0$ the difference of $e^{-u_0}\mathcal Z_A$ and
-$e^{-\widetilde u_0}\widetilde N$ is at most $2^{-N}e^{C(1+x)V_0}$. The same holds for P with the
-numbers of A. Indeed by Lemma 1 the differences of the comparison arrays and the original ones in
-P are those in A up to a factor $1+O(e^{-c\nu_s})$ in each step, and the readings that are not
-removed add at the level $s$ at most
-$\sum_{t>s}(CL^4)^{t-s}e^{-2c\nu_t}2^{-(N-t)}\le2^{-(N-s)}e^{-c\nu_s}$. So the proof of gram division
-(1) applies. For $N\to\infty$ at fixed $i$ this gives $D^P_i\le D_i$. $\square$
+*Removing the auxiliary integral.* Let $\widetilde u_0$ be the total scalar of $\widetilde N$ in
+A. We show that at fixed $i$ and $\delta$
+$$
+      e^{-u_0}\mathcal Z_P-e^{-\widetilde u_0}\widetilde N_P\ \longrightarrow\ 0\qquad(N\to\infty) .                      \tag{7a}
+$$
+In A this is gram division (1) with $j=0$. So (5) gives $D_i^P\le D_i$, and $D_i^P\ge0$ since
+$\mathcal Z_P\ge0$.
+
+In P we give $\widetilde N_P$ the numbers of the comparison trajectory of A: couplings, waves and
+mass coordinates. Let $\mathsf E_s$ and $\widetilde{\mathsf E}_s$ be the arrays at the level $s$,
+regular and exceptional, of the original and of the comparison integral in A, and
+$\mathsf E^P_s,\widetilde{\mathsf E}{}^P_s$ those in P. Differences and sizes of arrays, and of
+numbers, are taken in the units (2) of gram trajectory. In this proof $C$ depends on $L,h$ and not
+on $N,s$.
+
+*(i) A and P.* The proof of Lemma 1 (a) applies to the comparison integral, with the allowance
+$W_s$ of gram step (1) in place of $w(x_s)$. It satisfies $W_{t+1}\le2W_t$ by step §1, which is
+all that (3) needs. The bounds of the step are (3) there and pair §§2, 3. They hold at each
+prescribed cover exponent, if the full size of a winding support is counted. The short zeros hold
+in A for the residual part at the levels $s<N$, and the scalar stencil has the factor $L$ per
+step. In the first step from the level $N$, where the heat residual need not have the short zeros,
+use the rough bound of step §2, which is at most $W_{N-1}/L$. So for all $s\le N$
+$$
+     \|\mathsf E^P_s-\mathsf E_s\|+\|\widetilde{\mathsf E}{}^P_s-\widetilde{\mathsf E}_s\|\le Ce^{-c\nu_s},                       \tag{7b}
+$$
+and the same for the scalar at one root that is extracted in the step to the level $s$. This
+scalar includes the flat terms of reset (7) and the term at the entry of heat §3. In A and P they
+differ by the error of a periodization.
+
+*(ii) One level.* Let $s_0$ be the least level with $L^{s_0/2}\ge N$. Since
+$\nu_s\ge c\,L^{\frac{19}{20}s}$, $\nu_{s_0}\ge cN^{\frac{19}{10}}$. In A the two integrals differ
+at the level $s_0$ by at most $4\cdot2^{-(N-s_0)}$, by (4) of gram trajectory. With (7b)
+$$
+     \|\mathsf E^P_{s_0}-\widetilde{\mathsf E}{}^P_{s_0}\|\le4\cdot2^{-(N-s_0)}+Ce^{-c\nu_{s_0}}\le2^{-N/2}                        \tag{7c}
+$$
+for $N$ large. Here the winding is so small that no mixed estimate is needed.
+
+*(iii) Below this level.* For $s<s_0$ both $\mathsf E^P_s$ and $\widetilde{\mathsf E}{}^P_s$ come
+from the arrays at the level $s+1$ by the **same** step of P, with two sets of numbers. These sets
+differ by at most $C2^{-(N-s)}$, by (4), (5) of gram trajectory. This includes the two parts of
+the shift $\Delta_s$ of the coupling, by Cauchy's estimate for the step of A. The step is
+holomorphic in the arrays and in the numbers, on lines that vary all of them with tests and
+supports fixed, and it is bounded there without the short zeros, if a factor $CL^4$ is allowed.
+This was used in the proof of Lemma 1. So by Cauchy's estimate the difference at the level $s$ is
+at most $Cx_s^C$ times the sum of the difference at the level $s+1$ and of $2^{-(N-s)}$. There are
+only $s_0\le C\log N$ steps, and $x_s\le C\log N$ in them. So for $s\le s_0$
+$$
+     \|\mathsf E^P_s-\widetilde{\mathsf E}{}^P_s\|\le(C\log N)^{C\log N}\,2^{-N/2}\le2^{-N/4}                                     \tag{7d}
+$$
+for $N$ large, and the same for the scalars at one root in the steps to these levels, in P and in A.
+
+*(iv) Scalars.* Let $u^P_0$, $\widetilde u{}_0^P$ be the total scalars that are extracted in P
+itself. The short constants of the arrays of P are extracted here too. The readings for the wave,
+the coupling and the mass are left in the arrays, as in Lemma 1. Let $\Delta=u^P_0-u_0$,
+$\widetilde\Delta=\widetilde u{}^P_0-\widetilde u_0$. By (7b) both are at most
+$C\sum_sV_se^{-c\nu_s}\le CV_0$. In $\Delta-\widetilde\Delta$ the levels $s\ge s_0$ contribute at
+most $C\sum_{s\ge s_0}V_se^{-c\nu_s}$. For $s<s_0$ write the term as the difference of the two
+integrals in P minus that in A. By (7d) these levels contribute at most $C s_0V_{s_0}2^{-N/4}$,
+and $V_{s_0}\le V_0(LN^2)^4$. So $\Delta-\widetilde\Delta\to0$.
+
+*(v) The densities.* $d^P=e^{-u_0^P}\mathcal Z_P$ and
+$\widetilde d{}^P=e^{-\widetilde u{}_0^P}\widetilde N_P$ are the integrals of the pairing of the
+bra with the densities formed from $\mathsf E^P_0$ and $\widetilde{\mathsf E}{}^P_0$. The proof of
+gram division (1) for $j=0$ uses only the sizes of the arrays and of their difference. With (7d)
+it gives $|d^P|+|\widetilde d{}^P|\le e^{C(1+x)V_0}$ and
+$|d^P-\widetilde d{}^P|\le2^{-N/4}e^{C(1+x)V_0}$. The left side of (7a) is
+$e^{\Delta}d^P-e^{\widetilde\Delta}\,\widetilde d{}^P$, and it tends to zero. $\square$
 
 ## 3. The first boxes
 
@@ -405,29 +465,44 @@ $r_i^{[l]}(\delta)>0$. So there $e_i^{[l]}$ is one measurable function.
 
 Put $u_i^{[l]}=-\mathcal V_i^{-1}\log r_i^{[l]}\in[0,\infty]$, and $e^-=\max(0,-e)$.
 
-**Lemma 5.** *Assume that $\int_I|e_i^{[l]}|\,\mathrm d\delta<\infty$ for all $i,l$. Then all
-$u_i^{[l]}$ are finite and absolutely continuous on $I$, with
-$\partial_\delta u_i=4\varkappa_ie_i$ almost everywhere, and for $i\ge k'$, $\delta\in I$,
-$\delta\ge C_1$*
+**Lemma 5.** *Assume that $\int_I|e_i^{[l]}|\,\mathrm d\delta<\infty$ for all $i,l$ and for each
+choice of $e_i^{[l]}$ at the points where (13) does not determine it. Then all $u_i^{[l]}$ are
+finite and absolutely continuous on $I$, with $\partial_\delta u_i=4\varkappa_ie_i$ almost
+everywhere, and for $i\ge k'$, $\delta\in I$, $\delta\ge C_1$*
 $$
      u_i^{[l]}(\delta)\le L^{-4K}\Big(u_{i-k'}^{[l+1]}(\delta)+C\int_I(e_{i-k'}^{[l+1]})^-\,\mathrm d\delta\Big) .               \tag{17}
 $$
 
-*Proof.* $r_i^{[l]}$ is the quotient of two functions that are holomorphic near $I$, and it has
-values in $[0,1]$ on $I$ off the zeros of $D_i$. So it extends to an analytic function on $I$. If
-it is not identically zero, then it has finitely many zeros on $I$, and off these and the zeros of
-$D_i$ (13) gives $\partial_\delta u_i=4\varkappa_ie_i$. Since $e_i$ is integrable, $u_i$ is
-bounded near each such point. So $r_i$ has no zero on $I$.
+*Proof.* *The shift.* For $\delta\in I$, $\delta\ge C_1$ let $f_N(\delta)$ be the number $\delta'$
+of (15). By (6) of trajectory $\beta_K(\delta')-\delta'$ in the box $(i-k',N+K)$ has a Lipschitz
+constant of at most $\frac1{399}$. So $f_N$ is increasing with $|f_N'-1|\le\frac1{398}$. Since
+$\beta_K$ converges uniformly along $N_j+lK$, so does $f_N$. The limit $f$ is continuous and
+strictly increasing, and $\delta-f(\delta)\in[1,C_1]$.
 
-For $i<k'$ Lemmas 2 and 3 give $r_i^{[l]}\ge e^{-(A_1+M)V_0}$, so $r_i\not\equiv0$. For $i\ge k'$
-take (16) along $N_j+lK$. On a subsequence $\delta'_j\to\delta'$ with $\delta-\delta'\in[1,C_1]$,
-so $r_i^{[l]}(\delta)=r_{i-k'}^{[l+1]}(\delta')$, which is positive by induction in $i$. Divide
-the logarithm by $\mathcal V_i=L^{4K}\mathcal V_{i-k'}$. This gives
+*The limit of (16).* The quotient $r_i^{[l]}$ of two functions that are holomorphic near $I$ has
+values in $[0,1]$ on $I$ off the zeros of $D_i$. So it extends to an analytic function on $I$,
+which we denote in the same way. The functions $D_i^{[l]}$ and $D_{i-k'}^{[l+1]}$ do not vanish
+identically, by target §1. So they have finitely many zeros on $I$. Let $\delta\ge C_1$ be a point
+where $D_i^{[l]}(\delta)\ne0$ and $D_{i-k'}^{[l+1]}(f(\delta))\neq0$. This excludes finitely many
+points, because $f$ is injective. By uniform convergence
+$D_{i-k',N+K}(f_N(\delta))\to D_{i-k'}^{[l+1]}(f(\delta))>0$, and the same holds for $D^P$. So
+(16) has the limit
+$$
+                    r_i^{[l]}(\delta)=r_{i-k'}^{[l+1]}\big(f(\delta)\big)\qquad(\delta\in I,\ \delta\ge C_1),                      \tag{16a}
+$$
+first at these points and then everywhere, because both sides are continuous. At the excluded points
+nothing is said on the quotients at finite $N$. They need not converge there.
+
+*Positivity.* Suppose that $r_i^{[l]}$ is not identically zero. It has finitely many zeros on $I$,
+and off these and the zeros of $D_i$ (13) gives $\partial_\delta u_i=4\varkappa_ie_i$. Since $e_i$
+is integrable, $u_i$ is bounded near each such point. So $r_i$ has no zero on $I$. For $i<k'$
+Lemmas 2 and 3 give $r_i^{[l]}\ge e^{-(A_1+M)V_0}$, so $r_i\not\equiv0$. For $i\ge k'$ it follows
+by induction from (16a), since $r^{[l+1]}_{i-k'}>0$ on $I$. Divide the logarithm of (16a) by
+$\mathcal V_i=L^{4K}\mathcal V_{i-k'}$. With $\delta'=f(\delta)$ this gives
 $$
    u_i^{[l]}(\delta)=L^{-4K}u_{i-k'}^{[l+1]}(\delta')=L^{-4K}\Big(u^{[l+1]}_{i-k'}(\delta)-\int_{\delta'}^\delta4\varkappa_{i-k'}e_{i-k'}^{[l+1]}\Big) ,        \tag{18}
 $$
-and $-e\le e^-$. In (16) the limit is allowed at points where $D_{i-k'}(\delta')=0$ too, by
-continuity of $r$ in $\delta$. $\square$
+and $-e\le e^-$. $\square$
 
 ## 6. Boxes with a large deficit
 
@@ -454,7 +529,8 @@ and the integral of the right side is bounded.
 
 (b) *Small cells.* Let $\ell=\frac12\,3^{-\bar m}$ with an integer $\bar m\ge0$, so that $d/\ell$
 is an even integer for all $i$. Let $s=s(\ell)$ be a level with $a_sb_s\ll\ell$ such that $\ell$ is
-a multiple of $a_s$. There is one, since $a_0=1/(32\cdot3^{j_0})$ and $L$ is a power of three. Put
+a multiple of $a_s$. There is one, since $a_0=1/(32\cdot3^{j_0})$ and $L$ is a power of three. In
+particular $L$ is odd. Put
 the faces of the cells on link planes of the level $s$, that is
 $x_\mu\in(k_\mu+\frac12)a_s+\ell\mathbb Z$. The reflections at these planes preserve the grids
 $a_t\mathbb Z^4$ for $t\ge s$ and not the coarser ones. So we use the hierarchy at the levels
@@ -479,11 +555,14 @@ $$
   O_{(s)}(f)-\overline O(f)=a_N^4\sum_yf(a_Ny)\Big[\sum_{t<s}\langle c_t\rangle-\sum_{t\ge s}\big(c_t(y)-\langle c_t\rangle\big)\Big],                                     \tag{19a}
 $$
 where $\langle\ \rangle$ is the mean over a period. This is a number that does not depend on the
-functional either. The term $t\ge s$ is $-a_t^{-4}$ times the scalar at one root, applied to the
-function $E_t(u)=a_t^4\sum_{z\in a_t\mathbb Z^4}f(z+u)-\int f$. By Poisson's formula
-$\sup|E_t|\le Ca_t^5\|f\|_{C^5}$, and the Lipschitz constant of $E_t$ is at most
-$Ca_t^4\|f\|_{C^5}$. In the test norm of the packets, with $\rho_t=L^{-9t/10}$, this is at most
-$CL^{-\frac{49}{10}t}\|f\|_{C^5}$. The scalar at one root is at most
+functional either. Up to the term $\langle c_t\rangle(a_N^4\sum_yf(a_Ny)-\int f)$, whose sum over
+$t$ tends to zero with $a_N$, the term $t\ge s$ is $-a_t^{-4}$ times the scalar at one root,
+applied to the function $E_t(u)=a_t^4\sum_{z\in a_t\mathbb Z^4}f(z+u)-\int f$. Replace the sum by
+the integral on one axis after the other. On one axis the error for a function $g$ with support in
+a fixed interval is at most $Ca_t^m\sup|g^{(m)}|$, for each $m\ge1$. With $m=5$ for $f$ and $m=4$
+for $\partial f$ this gives $\sup|E_t|\le Ca_t^5\|f\|_{C^5}$ and a Lipschitz constant of $E_t$ of
+at most $Ca_t^4\|f\|_{C^5}$. In the test norm of the packets, with $\rho_t=L^{-9t/10}$, this is at
+most $CL^{-\frac{49}{10}t}\|f\|_{C^5}$. The scalar at one root is at most
 $C_\varepsilon L^{-(1-\varepsilon)t}$ in this norm, by the size of the arrays of a field of
 dimension three. So the term $t$ is at most
 $C_\varepsilon L^{(3+\varepsilon-\frac{49}{10})t}\|f\|_{C^5}$, and the sum is bounded uniformly in
@@ -648,10 +727,16 @@ not addressed. **No grade is proposed here.**
   trace the flux of one charge around the other is zero, without it the flux is the mean energy.
   The derivative of the logarithm of the quotient has the sign of (13).
 * (16)–(18), (23) and (24) for quotients that depend on the physical side only.
+* (7a)–(7d) in a recursion with one growing and one decreasing variable. The effect of winding on
+  the growing variable does not tend to zero as $N\to\infty$, but its difference between two
+  integrals does. The choice of $s_0$ and the sums in (iii) and (iv).
+* (16a) for a shift with the bounds of (6) of trajectory, and quotients at finite cutoff that do not
+  converge at a common zero of the limits.
 * Lemma 6 (a) for zeros at random places and for zeros at one point.
 * The sums (3), (4), the choice of $K$ in (15), and the exponents in (20) and (21).
-* The cells of side $\frac12\,3^{-\bar m}$: the grids that the reflections at link planes of a level
-  preserve, and the size of the terms in (19a) for a smooth profile in one dimension.
+* The cells of side $\frac12\,3^{-\bar m}$: the grids that the reflections at link planes of a
+  level preserve, and the size of the terms in (19a) and of their derivative for a profile in one
+  dimension.
 
 No interacting functional is tested.
 
@@ -678,7 +763,34 @@ found that the bound of (19a) used a norm that the packets do not control. It as
 four smaller additions. They are made as it proposed, and were not read again.
 
 It did not check the proofs of the packets, the November inputs, or the covariance of the trees and
-repairs in the source. The checker catches all of $45$ deliberate changes. A reading by another model
-family is asked for, above all of §1, Lemma 2, Lemma 4 and Lemmas 6 and 7.
+repairs in the source.
+
+*Reviews on [pull request
+882](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/882)*,
+of 26 December 2026, 02:14 UTC. They are labelled as an independent audit by another model family
+and do not name the model. They hold the first submitted version for two gaps in proofs.
+
+* In Lemma 2 the comparison of the original and the auxiliary integral in P needs a bound that is
+  small in both the winding and the cutoff. The first version had only the product of two separate
+  statements. The second half of the proof of Lemma 2, from (7a) on, is new. It compares the two
+  integrals at a level of order $\log N$, where the winding is already smaller than $2^{-N}$, and
+  uses a crude bound below it.
+* In Lemma 5 the first version passed to the limit in quotients at moving points near common
+  zeros. The reviewer gave a counterexample to this step and the outline of the repair. (16a) and
+  its proof follow this outline.
+
+They accept Lemmas 3, 4 and Proposition 1 given the transfer in §1, and Lemmas 6 and 7. For (19a)
+they asked for the quadrature argument that is now in the text. The repairs were not read by that
+reviewer when this version was submitted.
+
+*The repairs.* A separate Claude agent then read the new part of the proof of Lemma 2, the new
+proof of Lemma 5 with its use in Proposition 2, and the text at (19a), against gram division, gram
+trajectory, gram step and gram pair. It found no gap in these parts. It asked for nine places to
+be more precise, among them the first step from the level $N$ in (i) and the scalars in (iv), and
+these are changed. It is again a reading inside one model family. It did not check the proofs of
+the packets, §§3, 4 or Lemmas 6 and 7.
+
+The checker catches all of $63$ deliberate changes. A reading of the new part of Lemma 2 by
+another model family is asked for.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
