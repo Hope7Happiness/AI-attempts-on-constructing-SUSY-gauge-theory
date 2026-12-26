@@ -429,7 +429,12 @@ $$
 $$
 Here the small factors $L^{(w-4)(s-q)}$ may be discarded.
 Multiplication of a profile by the cutoff at the center
-costs a constant in this norm since $a_s\le a_q$. The
+costs a constant in this norm since $a_s\le a_q$. At $s=N$ use the
+same raw stencil with the two lifted multipliers in
+(10). The comparison with its projected flat image
+is made **at the first transfer**, including the
+flag payment as in (4). No unmasked raw coefficient
+is compared directly with a projected one. The
 product rule also works under the entry supremum.
 The flat models have the indicated bound without the
 small factor in the exponential length sum. Keep the
