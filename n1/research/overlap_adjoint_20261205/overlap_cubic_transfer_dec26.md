@@ -14,6 +14,12 @@ Input main **9de1549b46fc289eed6c4e8968b987d75211eaf0**.
   **291da9587c301e16e86a6a5c23bbd411f8a86413**.
 * [Higher energy (1)–(2) and §4](overlap_higher_energy_dec26.md)
   **f8490c1abc22a1e9a8aaee643c0ce6dfb6d84128**.
+* [Both deletions (7)](overlap_composite_contacts_dec25.md)
+  **02e29204efe6f5ff3735143eb36d3046fb870056**.
+* [Action (15)–(16) and Remark 2](overlap_supercharge_action_dec25.md)
+  **407b0cef3ceed85256150d3a01715276e270ec4a**.
+* [Algebra (13)–(23b), (32)–(37a)](overlap_supercharge_algebra_dec25.md)
+  **5d6e73239bb2937d3225e85794f27910c7446791**.
 * [Generation (1)–(7), (14), (19)](overlap_generation_dec26.md)
   **665ec8161370442f24ec4a74efc49f2925192fb7**.
 * [Generation scope and supplements](overlap_generation_scope_review_dec26.md)
@@ -425,8 +431,68 @@ Since $1/4-1/100>1/5$ the result is (19)
 there with the larger $W$.
 
 For (8) a translation of all supports permits
-work in the positive half-space. On the
-multiplet use higher action Theorem 3.
+work in the positive half-space. For the multiplet we detail
+the local part of higher action Theorem 3,
+since its global charge argument uses zero
+vacuum energy.
+
+Use conservation of the two currents against
+higher spectators from both deletions (7)
+with the same finite normalization as in
+higher action §1. Use higher action (12)
+**before** removing the one-point term
+by any global flux estimate. All estimates
+up to that equation use only separated
+conservation and the marked array and volume
+bounds. As in action (16), take a finite
+separating list for the output classes, then
+the limit against every other spectator.
+For an old input $A$ of dimension $3,7/2$
+and either current shell $\mathsf q$, this
+gives, in all enlarged pairings,
+$$
+ \mathsf q A(g)=
+      \overline O(\mathsf Q A;g)+
+                   \omega(\mathsf q A(g))\,1 .
+$$
+The centered output class is the old class
+by higher action Lemma 2 and generation
+Corollary 1. The number uses only old fields
+and equals a constant times $\int g$ by
+action Remark 2. In particular the two
+current numbers $m,\tilde m$ are exactly
+those of algebra (23).
+
+Work first modulo scalar multiples of $1$.
+An outer shell applied to a scalar vanishes
+against any exterior word by conservation.
+A scalar addition to a transformed current
+has zero flux by $\int\partial_\mu f=0$.
+Thus the two nested cutoffs of higher action
+§5 still give its (15) as a local flux on
+enlarged words, with the same improvements
+whose integrated second derivatives vanish
+by antisymmetry. This also proves conservation
+of the centered stress tensor against these
+words. The action on the six bilinears is the
+derivative modulo scalars by algebra (13)–(18)
+and the transferred old classes. Algebra
+Theorem 4, Steps 1–4, now applies in this
+quotient, using the outer shells as additional
+spectators. In particular (34) gives the
+antisymmetric commutator, (18) and the two
+nonzero anomaly coefficients give the derivative
+on the scalar descendants, and (35), (36)
+force the residual commutators on the currents
+and stress tensor to vanish. This proves (8)
+on the multiplet modulo scalars. Recover its
+scalar by setting $W=1$, a test involving only
+old fields. Algebra Corollary 1 gives zero
+there, including on $R$ since the coefficient
+in (37a) is $-(m-\tilde m)/3=0$ by (23b).
+This proves (8) on the multiplet without
+setting either number to zero.
+
 For an ordered product of two fields satisfying
 (8), put two disjoint plateaux around their
 supports inside the plateau of $f$. The
