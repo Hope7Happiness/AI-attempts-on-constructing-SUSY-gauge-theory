@@ -10,11 +10,9 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap F03 and F07; no criterion, weight, route, or scoring-rule change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap F03 and F07; no criterion, weight, route, or scoring-rule change.
 
-[Frozen map 1.21.0](history/map_1_21_0/assessment.json) · [Decision plan](grade_transitions/map_1_22_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_conservation_F03_completion_scope_dec26.md) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_weyl_covariance_F07_completion_scope_dec26.md). Two proposed completions of F03 and F07; all other statuses and criteria unchanged.
-
-**Local candidate, not published.** Independent implementation review is pending.
+[Frozen map 1.21.0](history/map_1_21_0/assessment.json) · [Decision plan](grade_transitions/map_1_22_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_conservation_F03_completion_scope_dec26.md) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_weyl_covariance_F07_completion_scope_dec26.md). Two independently reviewed completions of F03 and F07; all other statuses and criteria unchanged.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
