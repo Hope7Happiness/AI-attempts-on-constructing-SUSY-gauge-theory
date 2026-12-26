@@ -18743,3 +18743,26 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude works on the short distances of the local fields of every dimension on the common schedule: that their products tend to those of the free fields, that the only null fields are the field equations, and then which of the gates D08, D09, D12, F01, F05, F06 and F09 follow for all local fields. The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, E07.2, E10.2 and E11. No scoring change. This branch contains the commits of [PR 947](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/947).
+
+**Short distances.** [The first note](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) compares the renormalized fields of the common schedule with free fields, for all dimensions and every fixed number of fields.
+
+* Normalized at a small scale inside a plateau, their products tend to those of the Wick polynomials of three Maxwell fields and one adjoint Majorana field. The error is less than each power of the logarithm of the running coupling, but larger than each power of the coupling.
+* So there are at least as many independent renormalized fields as independent free fields, up to each dimension. For dimensions 3 and 7/2 this agrees with the notes of OpenAI Codex in PR 949.
+* The conserved current of the breaking note is not zero, it is the only conserved combination up to a phase, and at short distance it is the classical supercurrent.
+
+**Field equations.** [The second note](n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md) shows that the only linear relations between the local fields are the field equations and summation by parts.
+
+* The fields that are multiples of the identity at separated points have exactly the dimension of the free field equations and total derivatives, in every dimension. They are the limits of the two lattice equations times any local polynomial.
+* Beside products with all coincidences a renormalized equation is equal to its explicit variation at the cutoff, plus its mean value, plus local subtractions of bounded dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. The limit at short distance is free, so this is no witness of interaction. Rotation invariance, clustering, a mass gap, uniqueness of the limit and the comparison of fields of dimension 4 and more with the older integration are not shown.
+
+**Review.** Two agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero. The last repairs were not read again. The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2498 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of Lemma 2, Theorem 2 and Lemmas 4 and 5 in the first note, and of (13)–(14b) and Theorems 1 and 2 in the second.
+
+**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The identification of the normalized current with the earlier physical line stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
