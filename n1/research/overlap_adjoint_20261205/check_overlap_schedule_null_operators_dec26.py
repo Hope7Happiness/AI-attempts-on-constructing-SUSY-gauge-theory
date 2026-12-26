@@ -567,8 +567,23 @@ def test_normal_form():
         for (g, i, b), c in form.items():
             back = lin((1, back), (c, dx({tuple(sorted((("a", i), ("e1", 0), ("e2", b)))): Fr(1)}, g)))
         ok(back == {mon: 1}, "(24)")
+        # closed formulas that do not use dx: the total derivative by the multinomial Leibniz rule, and
+        # a (d^b1 eta_1)(d^b2 eta_2) = sum_g binom(b1, g) (-1)^(b1-g) d^g (eta_1 d^(b1-g)(a d^b2 eta_2))
+        for (g, i, b) in form:
+            want = {}
+            for p, q in itertools.product(range(g + 1), repeat=2):
+                if p + q <= g:
+                    n = math.factorial(g) // (math.factorial(p) * math.factorial(q) * math.factorial(g - p - q))
+                    add(want, tuple(sorted((("a", i + p), ("e1", q), ("e2", b + g - p - q)))), n)
+            ok(dx({tuple(sorted((("a", i), ("e1", 0), ("e2", b)))): 1}, g) == want, "Leibniz")
+        want = {}
+        for g in range(b1 + 1):
+            for i in range(b1 - g + 1):
+                add(want, (g, i, b2 + b1 - g - i), (-1) ** (b1 - g) * math.comb(b1, g) * math.comb(b1 - g, i))
+        ok(form == want, "(24): closed formula")
         # weights: derivatives are only moved
         ok(all(g + i + b == b1 + b2 for g, i, b in form), "derivatives")
+
 
 if __name__ == "__main__":
     for name, fn in sorted((k, v) for k, v in globals().items() if k.startswith("test_")):

@@ -258,10 +258,29 @@ The number is local, of order at most $W_A$, by (8) of Products and §2 of Trans
 
 **One variable.** Let now $K$ be a contact insertion of the weight $u$ that reads a function $g(x_0)$ of one position
 and its derivatives. In the norm of profiles in units of $a_N$ its array has the size
-$C_\epsilon M_{0,N}^{u-4+\epsilon}$. Let $w_0\in\{3,\frac72\}$ be the lowest dimension in the parity of $K$. For all
-insertions below $u-w_0$ is an integer, because $2W_A$ is odd exactly if $V$ and $O_A$ have an odd number of odd
-labels together. Let $\mathcal V_u$ be the space for this parity. It is zero if $u<w_0$. Let $\mathcal U_u$ be a fixed
+$C_\epsilon M_{0,N}^{u-4+\epsilon}$. Let $w_0\in\{3,\frac72\}$ be the lowest dimension in the parity of $K$.
+
+*Parity and weight.* The dimensions of odd fields are in $\mathbb Z+\frac12$ and those of even fields are in
+$\mathbb Z$. So $2W_A$ is odd exactly if $V$ and $O_A$ have an odd number of odd labels together, that is if the
+insertion is odd. The weights of the insertions below arise from the $W_A$ by adding $\Delta_i-4$ for each new label
+$i$ and by subtracting orders of derivatives. So for each of them $u-w_0$ is an integer, with the $w_0$ of its own
+parity. The dimensions that are allowed for the parity of $K$ are in $w_0+\mathbb Z$, and the next one above $u$ is at
+least $u+1$. If $u<w_0$, then $u\le w_0-1$. This is why the gaps below are one and not one half. Let $\mathcal V_u$ be
+the space for this parity. It is zero if $u<w_0$. Let $\mathcal U_u$ be a fixed
 complement of $\mathcal N_u$ in $\mathcal V_u$.
+
+*Where the profile is read.* In FE the profile of a row at the bare site $o'$ is read at $o'$ and next to it. In a
+contact insertion with the root $o'$ it is read at points $y$ that a chain of $n$ steps can reach, with
+$|y-a_No'|\le C(1+n)a_N$. If $o$ is the ancestor of $o'$ at the level $s$, then
+$$
+             \frac{|y-a_so|}{a_s}\le C+C\,(1+n)\,M_{s,N}^{-1}\le C\,(1+n) .                                                                                                 \tag{14a}
+$$
+So in the units $a_s$ of FE a monomial of order $k$ of the profile, and a Taylor remainder of order $k$, cost at most a
+further factor $C_k(1+n)^k$. The kernels of the chain give $Ce^{-cn}$, and
+$\sum_n(1+n)^{C_j}e^{-cn/2}\le C_j'$ for the finitely many orders that occur at one index $j$. We keep $e^{cn/2}$ in
+the norm of the part of $K$ with chains of $n$ steps, for each $n$, and sum over $n$ at the end. The labels are not
+changed by this: the shift acts on the profile only, and (14a) improves with decreasing $s$. With this the steps (8),
+(9) of FE hold for contact insertions, with other constants $C_j$ that are fixed before $L(j)$.
 
 **Lemma 2 (beside separated fields).** *Let $d\ge d_0$ and $N\ge N_0(d)$. There is an exact identity of insertions*
 $$
@@ -335,7 +354,8 @@ weight $u+\sum_U(\Delta_i-4)$, which depends on $K$ and $O_U$ only.*
   subtractions are made through the weight $w_U=u+\sum_U(\Delta_i-4)$. The scalars that are subtracted are of the form
   (8) of Products, that is local numbers of order at most $w_U$, and there are none if $w_U<0$. If $w_U$ is less than
   the lowest dimension, no fields are subtracted, as in Products (4). The linear multiplier on arrays without readings
-  is at most $C_jL^{-1}$ in the units $M_{0,s}^{w_U-4}$ in both cases. This gives the contacts with the weight $w_U$
+  is at most $C_jL^{-1}$ in the units $M_{0,s}^{w_U-4}$ in both cases, since $w_U$ and the dimensions in the parity of
+  the contact differ by integers. This gives the contacts with the weight $w_U$
   and the error $O(a_N^{1/20})$. $E_N$ is covariant, since $K$, $O_N(c_N)$ and $R_N$ are. So by the induction in
   Products §2 the coefficients of its contacts are the same at all sites.
 * The number $\sigma_N$ is applied to $h$. The result is a smooth function of the other positions. $\square$
@@ -370,7 +390,9 @@ $$
 Here $K(B)^\beta$ is the insertion in (19) and $(\cdot)_U$ is the insertion $K_U$ of Lemma 3. The weight of the term is
 $W_B-|\beta|+\sum_{A\setminus B}(\Delta_i-4)=W_A-|\beta|$, and it is applied to $h_{B,\beta}$, which has the
 $|\beta|$ derivatives of $h$. So $K(A)$ is a contact insertion of the weight $W_A$, also for its local numbers. It
-depends on $V_N$, $O_A$ and $p$ only.
+depends on $V_N$, $O_A$ and $p$ only. The terms with $|\beta|>W_B$ in (20) are finitely many, for the fixed $p$. They
+are zero for $|\beta|>W_A$, as shown next, and the last term in (19) is paid by the bound for microscopic words. So
+only finitely many weights, with a bound that depends on the fields only, produce contacts.
 
 The number of its letters and the orders of the derivatives in it are bounded by the fields, and do not grow with $p$.
 This is used after (19). It is shown by induction on $|A|$. If $W_B-|\beta|\ge w_0$, then $|\beta|\le W_B-w_0$. If
@@ -649,7 +671,7 @@ Whether a gate can be raised is for a grade review.
 
     python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_schedule_null_operators_dec26.py
 
-[The checker](check_overlap_schedule_null_operators_dec26.py) makes $2717$ comparisons in exact arithmetic. It tests
+[The checker](check_overlap_schedule_null_operators_dec26.py) makes $2877$ comparisons in exact arithmetic. It tests
 
 * (9) and the weights in a classical model on the line. The fields are the monomials in the jets of one function, and
   the null fields come from its variations by $f$ times a polynomial. The commutator is compared with the variation
@@ -664,7 +686,8 @@ Whether a gate can be raised is for a grade review.
   taken over from the second reader;
 * the sign in (29) on graded sources, with random odd maps;
 * the exponents in (16) and the lists in §5;
-* the existence of the normal form (24) for two sources in one dimension.
+* the normal form (24) for two sources in one dimension. It is compared with a closed formula, and the total derivative
+  with the multinomial Leibniz rule, so that both do not depend on the routine for derivatives.
 
 It tests no estimate of the packets. Lemmas 1–3, (28) and the flux of the improvements are not tested.
 
@@ -684,7 +707,11 @@ model family, not a cross-family review.
   These were removed, and its own model with one variable was added. In a second reading it closed all ten findings
   and gave five small corrections, which are made.
 
-A reading by another model family is asked for, above all of Lemmas 2 and 3, of the choice of $p$ in §3, and of the
-proof of Theorem 2 (a).
+OpenAI Dot, a reader of another model family, read the first published version in [PR
+983](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/983). It accepts the contact
+recursion, Theorem 2 (a), the brackets and Proposition 1 under the cited hypotheses, and it asked for three points: the
+position at which the profile is read (now (14a)), the parity of the weights (now *Parity and weight* in §2), and a
+test of the normal form that does not share the routine for derivatives (now in §8). The new text of these three points
+was not read again. A decision on a gate was not made there.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

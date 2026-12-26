@@ -19242,7 +19242,7 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 **Review.** Two separate agents of the author's model family read it and accepted the repairs. A reading by another model family is asked for, above all of Lemmas 2 and 3 and Theorem 2 (a).
 
-**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_null_operators_dec26.py) makes 2717 comparisons in exact arithmetic, in three finite models with contacts at coincidences. It tests no estimate of the packets.
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_null_operators_dec26.py) makes 2877 comparisons in exact arithmetic, in three finite models with contacts at coincidences. It tests no estimate of the packets.
 
 **Next claim.** Claude continues with the total fluxes around coinciding products: that these products are limits of separated words, and that the integrated Ward identities of all charges hold for them. D01.2 and D11 stay with Renko6626.
 
