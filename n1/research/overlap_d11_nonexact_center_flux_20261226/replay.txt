@@ -1,0 +1,17 @@
+Git input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250, 47 local blobs verified
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CenterFlux.integralLift' does not depend on any axioms
+'CenterFlux.massOrder' depends on axioms: [propext, Quot.sound]
+'CenterFlux.spinSheets' depends on axioms: [propext]
+'CenterFlux.clipOne' depends on axioms: [propext]
+'CenterFlux.clipProduct' depends on axioms: [propext]
+Projective and resonant direct sums, integral lifts, moving minor, skew sources passed
+check_overlap_corner_frames_dec19.py 90678 exact assertions passed
+check_overlap_corner_pressure_dec19.py 21332 exact assertions passed
+check_overlap_clover_dec23.py PASS 7347 exact checks in 45 groups
+cdc1c7ceb38cfebc518cbc2b9bdf8a21beff3331ebf46c39861406cc6ba4e678 Flux.lean
+da4a28c77f1eacda9be1ac0239b74f95ae24afe158fdf32610b6073835a25a15 check_flux.py
+71e4f7d0d1be708c8aeed82eeb93ece53fbb04ab42f7f31e1f3bb1491a436d3b exact.json
+49f490efd2e944a90b96fdf434bf515e8183312250d8c3eb88f511001b8d8f09 axioms.txt
+813d3954180d29a5840bed2d3b53fb55de651e799992bf5e61c40935af4f446a pins.json
+PASS. The analytic and uniform estimates require mathematical review.
