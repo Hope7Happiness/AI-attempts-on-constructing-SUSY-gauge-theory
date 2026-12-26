@@ -231,12 +231,24 @@ def check_mollifier():
     """(11): a one-dimensional mollifier with vanishing moments, as an exact polynomial bump."""
     t = np.polynomial.Polynomial([0, 1])
     for order in range(1, 7):
-        bump = (1 - t**2)**(order + 6)
+        from math import comb
         size = 2 * order
-        moment = np.array([[(t**(i + j) * bump).integ()(1.) - (t**(i + j) * bump).integ()(-1.)
-                            for j in range(size)] for i in range(size)])
-        coef = np.linalg.solve(moment, np.eye(size)[0])
-        eta = np.polynomial.Polynomial(coef) * bump
+        def moment(j):
+            return Q(0) if j % 2 else sum((Q(2*(-1)**k*comb(order+6,k),j+2*k+1)
+                                          for k in range(order+7)), Q(0))
+        matrix = [[moment(i+j) for j in range(size)] + [Q(i==0)] for i in range(size)]
+        for i in range(size):
+            pivot = next(k for k in range(i,size) if matrix[k][i])
+            matrix[i], matrix[pivot] = matrix[pivot], matrix[i]
+            scale = matrix[i][i]
+            matrix[i] = [v/scale for v in matrix[i]]
+            for j in range(size):
+                if j != i:
+                    scale = matrix[j][i]
+                    matrix[j] = [a-scale*b for a,b in zip(matrix[j],matrix[i])]
+        P = np.polynomial.Polynomial([float(row[-1]) for row in matrix])
+        def eta(x):
+            return P(x)*(1-x*x)**(order+6)
         # values and moments of L eta(L t) - eta(t), here with L = 3
         x, w = rule(-1, 1, 6)
         inner = np.where(abs(x) < 1 / 3, 3 * eta(3 * x), 0.) - eta(x)
