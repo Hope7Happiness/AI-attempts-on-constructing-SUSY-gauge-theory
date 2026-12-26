@@ -164,6 +164,29 @@ APPROVED_STAGES = {
         "completed": F("64.40"),
         "explicit_grades": 19,
     },
+    "1.22.0": {
+        "predecessor": "1.21.0",
+        "prior_ledger_blob": "b70e7bfabc029ac08e2d714367cb3a54e6a2d66b",
+        "prior_assessment_blob": "b8bee506e5d5b7706091acf264d8c6217a7de1b9",
+        "prior_test_blob": "b362a3152e9f2a6e3975980c429cd04685f6c546",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("F03", "adjoint_overlap"): F(1),
+                      ("F07", "adjoint_overlap"): F(1)},
+        # Held obligations from the published F03 and F07 scope receipts.
+        "held": {"D08", "D09", "D10.2", "D11", "D12", "F01", "F05", "F06", "F10"},
+        "prior_grades": {("D08", "adjoint_overlap"): F(3, 4),
+                         ("D09", "adjoint_overlap"): F(3, 4),
+                         ("D10.2", "adjoint_overlap"): F(3, 4),
+                         ("D12", "adjoint_overlap"): F(3, 4),
+                         ("F01", "adjoint_overlap"): F(3, 4),
+                         ("F05", "adjoint_overlap"): F(3, 4),
+                         ("F06", "adjoint_overlap"): F(3, 4),
+                         ("F10", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("88.25"),
+        "score": F("88.75"),
+        "completed": F("66.40"),
+        "explicit_grades": 17,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -179,10 +202,12 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0")
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
+DUAL_COMPLETION = VERSION in ("1.21.0", "1.22.0")
+SECOND_ATOM = list(APPROVED["decisions"])[1][0] if DUAL_COMPLETION else None
 # The held-atom mutation must actually change a default-half grade;
 # a previously reviewed 3/4 hold would make that test a no-op.
 HELD_ATOM = next(atom for atom in sorted(APPROVED["held"])
@@ -354,7 +379,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         self.assertEqual({k: F(row["weight"]) for k, row in rows.items()},
                          APPROVED["decisions"])
         self.assertEqual(set(self.plan["refused"]), APPROVED["held"])
-        if VERSION == "1.21.0":
+        if DUAL_COMPLETION:
             self.assertEqual(list(rows), list(APPROVED["decisions"]))
             self.assertEqual(len({r["review"] for r in rows.values()}), 2)
             self.assertEqual(len({r["review_receipt"]["id"] for r in rows.values()}), 2)
@@ -378,8 +403,11 @@ class IncrementalGradeTransition(unittest.TestCase):
             self.assertEqual(after[key], expected)
         if COMPLETION:
             self.assertEqual(after["grade_counts"][ROUTE],
-                             {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0} if VERSION == "1.20.0" else
-                             {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0})
+                             {
+                                 "1.20.0": {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0},
+                                 "1.21.0": {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0},
+                                 "1.22.0": {"0": 0, "1": 78, "3/4": 17, "1/2": 8, "1/4": 0},
+                             }[VERSION])
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
@@ -492,7 +520,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
-        if VERSION == "1.21.0":
+        if DUAL_COMPLETION:
             def second(field, value):
                 return lambda p: p["decisions"][1].__setitem__(field, value)
             def reused_scope(p):
@@ -503,7 +531,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("reversed completion order", lambda p: p["decisions"].reverse()),
                 ("second wrong route", second("route", "wilson_majorana")),
                 ("second wrong atom", second("atom", HELD_ATOM)),
-                ("second wrong weight", second("weight", "1")),
+                ("second wrong weight", second("weight", "1" if VERSION == "1.21.0" else str(F(self.plan["decisions"][1]["weight"]) + F(1, 5)))),
                 ("second wrong status", second("status", "partial")),
                 ("second wrong grade", second("grade", "3/4")),
                 ("second wrong prior grade", second("prior_grade", "1/2")),
@@ -592,11 +620,11 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("forged completion scope", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(completion_status_review="forged")),
                 ("stale remaining condition", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(remaining_condition="forged")),
             )
-        if VERSION == "1.21.0":
+        if DUAL_COMPLETION:
             mutations += (
-                ("second changed completion", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(status="partial")),
-                ("second implicit grade forgery", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(grade=F(1))),
-                ("second forged scope", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(completion_status_review="forged")),
+                ("second changed completion", lambda d: leaf_records(d)[SECOND_ATOM][0]["routes"][ROUTE].update(status="partial")),
+                ("second implicit grade forgery", lambda d: leaf_records(d)[SECOND_ATOM][0]["routes"][ROUTE].update(grade=F(1))),
+                ("second forged scope", lambda d: leaf_records(d)[SECOND_ATOM][0]["routes"][ROUTE].update(completion_status_review="forged")),
             )
         for name, edit in mutations:
             wrong = copy.deepcopy(self.pending)
@@ -644,13 +672,13 @@ class IncrementalGradeTransition(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "cross-family"):
                     independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
-            if VERSION == "1.21.0":
+            if DUAL_COMPLETION:
                 def reused_scope(p):
                     p["decisions"][1]["review"] = p["decisions"][0]["review"]
                     p["decisions"][1]["review_receipt"] = copy.deepcopy(p["decisions"][0]["review_receipt"])
                 for mutate in (lambda p: p["decisions"].pop(),
                                lambda p: p["decisions"].reverse(), reused_scope,
-                               lambda p: p["decisions"][1].update(weight="1"),
+                               lambda p: p["decisions"][1].update(weight="1" if VERSION == "1.21.0" else str(F(p["decisions"][1]["weight"]) + F(1, 5))),
                                lambda p: p["decisions"][1].update(status="partial")):
                     with self.changed_plan(mutate):
                         with self.assertRaises((coord.Invalid, ValueError)):

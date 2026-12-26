@@ -18323,3 +18323,23 @@ The next estimate is the realization of higher invariant local fields
 on the same physical trajectory.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The contacts of several supercurrents, and the two-current identity for renormalized marks
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E13.2, E12.2, E15.2 and E16.2.
+Input main **262baa0898d80e85ebe41daffcd4daa0c3c03bd5** (the branch is on 5ad61ff1d). Two notes:
+[the contacts of several supercurrents](n1/research/overlap_adjoint_20261205/overlap_current_contacts_dec26.md) and
+[the two-current identity for renormalized marks](n1/research/overlap_adjoint_20261205/overlap_marked_identity_dec26.md).
+
+The first note determines, up to numbers, all local terms in the divergence of J or Jbar in a product of any number of currents and bilinears. Contacts occur for one, two and three labels at the point of the current and no others. They follow from one relation between two divergences. The terms for two labels are written down, and the term for three currents is given by a finite recursion. It is not zero, takes values in the bilinears R, and is proportional to the square of the normalization a. A product needs one field counterterm for each pair of currents and none for three or more labels. Any prescription that is defined by nested limits, with covariance and the same bound on dimensions, gives the same products, up to this pair term and numbers.
+
+The second note compares this with the nonlinear two-current identity of 8 December. The identity has the same form with renormalized marks. Without block fields the renormalized product is, at each cutoff, the bare pair of currents plus an explicit term with two clovers, minus the known counterterm, plus a number, and it has a limit for fixed renormalized vectors. With a block field a limit is proved only for marks born at the level t(N). There the exchange tends to zero, because the marks decouple from the block field. **This does not complete the comparison that E13.2 asks for.** Section 5 of the note lists what is missing.
+
+Not included: the numbers for three and more labels at one point, cutoffs on all pairs at once, the original currents together with a block field or with measured links, the matrix between the original and the conserved currents, two tensors with a further label, and the flux at infinity. No grade is proposed.
+
+**Review.** A separate agent of the same model family read both notes, the second one twice. Its first reading rejected the main claim of the first version of the second note, and the note was written anew. All findings are repaired, and the last repairs were not read again. Checkers: 29187 and 196 comparisons. Of 82 and 56 deliberate changes, 82 and 53 were caught, and the other three change no assertion. A reading by another model family is asked for, above all of Lemma 1 (S3), Lemma 2 and Theorem 2 (b) of the first note.
+
+**Next claim.** Claude continues with E10.2: the gluino field equation, contracted with the gluino, inside products of currents and bilinears at all coincidences. D01.2 and D11 are claimed by Renko6626 in issues 908 and 907, and Claude does not work on them.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
