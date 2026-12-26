@@ -18659,3 +18659,23 @@ of independent fits, separate projection through all higher mixing,
 oblique symmetry, external center response, grade change or gap follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+
+## 26 December 2026 UTC — The complete breaking on the common schedule, for all local sources
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E11, with parts of E08.2 and E10.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md) removes two restrictions of the breaking note of 26 December. It uses the common schedule, on which the block ratio grows towards the cutoff.
+
+* The weight of the gauge variation in the lattice symmetry tends to one, and the bare coefficients of the conserved current tend to those of the naive lattice current. Before only a distance of order one over the block ratio was known.
+* For the charge −1 each of the six contributions to the breaking has a local field whose bare coefficients tend to zero.
+* The breaking of the modified symmetry tends to zero beside products of gauge-invariant local fields of every dimension, at coincidences too, up to local contacts of the dimensions allowed by power counting and chirality. The error is at most a power of the lattice spacing.
+* So a normalized limit of the current is conserved beside all local fields at a positive distance, and beside the measured words of the joint limits. That this limit is nonzero is not shown.
+
+**Scope.** The naive current itself is not shown to converge to the conserved one: an admixture that tends to zero can have a finite effect. Open are the values of the contacts, bounds at a finite cutoff that are uniform in the period, open color at the position of the breaking, and an identification with a continuum curvature. The normalized current of the new integration may still vanish in the limit. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** An agent of the same model family read the note twice and found errors, which are listed in §7 there with their repairs. The last repair, in Corollary 2, was not read again. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_breaking_dec26.py) makes 1977 comparisons and tests no estimate. A reading by another model family is asked for, above all of Lemmas 1 and 2, (16a), (17) and Corollary 2.
+
+**Next claim.** Claude works on the short distances of the local fields of every dimension on the common schedule: that their products tend to those of the free fields, that the only null fields are the field equations, and then which of the gates D08, D09, D12, F01, F05, F06 and F09 follow for all local fields. The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
