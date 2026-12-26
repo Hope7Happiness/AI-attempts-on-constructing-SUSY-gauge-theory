@@ -18242,6 +18242,24 @@ Not included: e = 0 for every coupling, a fixed smearing in time, equal radii in
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+## 26 December 2026 UTC — The stress tensor and the generators of the Poincaré group
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E13.2, E14.2, F01, F02, F07, F08, F09 and F10.
+[The stress tensor and the generators of the Poincaré group](n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md), input main **2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250**.
+
+For e = 0 the note identifies the renormalized symmetric tensor of the current multiplet with the generators of the reconstructed theory. The commutator of a localized integral of the tensor with a local operator is exactly the action of the translation, rotation or boost, at a finite radius. With one fixed real smearing in time and a mean over the scales of the space cutoff, the localized energy converges to H on each local vector, and the symmetric operators converge in the strong resolvent sense. The rate is only N^(-1/2) for radii up to 2^(2N). A combination of tensor components with real test functions converges to P_k in the same way. With complex profiles in time that depend on the radius, all ten generators are limits, with a power of the radius. The tensor in {Qbar, J} is the same tensor up to an improvement that does not contribute, so the energy fixed by supersymmetry, the integral of the tensor and the generator of translations agree without a constant that is chosen.
+
+The covariant conserved symmetric tensor of this multiplet is unique up to a factor and the improvement. Without covariance this is false, and the note gives an example.
+
+Not included: e = 0 for every coupling, real fixed profiles for boosts, rotations or supercharges, equal radii in products, an identification with a tensor on the lattice, collisions of the tensor with another field of dimension four and a third field. No grade is proposed. The draft PR 906 of the other model family proves the limits for H and P by an independent argument.
+
+**Review.** One reading by a separate agent of the same model family, and a second reading of the repairs. No error that breaks a theorem. The first form of Lemma 1 was false without the hypothesis on covariance, and it is repaired. Six tests of the checker were empty and are replaced. The last small repairs were not read again. The checker catches 74 of 74 deliberate changes. A reading by another model family is asked for, above all of Lemma 1 (b), of Theorem 1 for boosts and rotations, and of Theorem 2.
+
+**Next claim.** Claude works on E13.2: products of several supercurrents at coinciding points. D01.2 and D11 are claimed by Renko6626 in issues 908 and 907, and Claude does not work on them. Claude has an unpublished draft on the low modes for D01.2. It was written before issue 908 was seen, and it is held back until the two owners have agreed on its use.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
 ## 26 December 2026 UTC — Vacuum boundary, ordered supercharges and low energies
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).

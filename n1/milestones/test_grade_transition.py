@@ -140,6 +140,30 @@ APPROVED_STAGES = {
         "completed": F("61.40"),
         "explicit_grades": 21,
     },
+    "1.21.0": {
+        "predecessor": "1.20.0",
+        "prior_ledger_blob": "e11970a29f215e759cd15e662a5f3bbe97c83e6c",
+        "prior_assessment_blob": "9e565e391bf2604f638fb94b160e772398d69321",
+        "prior_test_blob": "2fa2974fcbe0810460874785c7b4d4c13dd32f5c",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("F04", "adjoint_overlap"): F(1),
+                      ("F08", "adjoint_overlap"): F(2)},
+        # Held obligations from the published F04 and F08 scope receipts.
+        "held": {"D08", "D09", "D10.2", "D11", "D12", "F01", "F03", "F05", "F06", "F10"},
+        "prior_grades": {("D08", "adjoint_overlap"): F(3, 4),
+                         ("D09", "adjoint_overlap"): F(3, 4),
+                         ("D10.2", "adjoint_overlap"): F(3, 4),
+                         ("D12", "adjoint_overlap"): F(3, 4),
+                         ("F01", "adjoint_overlap"): F(3, 4),
+                         ("F03", "adjoint_overlap"): F(3, 4),
+                         ("F05", "adjoint_overlap"): F(3, 4),
+                         ("F06", "adjoint_overlap"): F(3, 4),
+                         ("F10", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("87.50"),
+        "score": F("88.25"),
+        "completed": F("64.40"),
+        "explicit_grades": 19,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -155,7 +179,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION == "1.20.0"
+COMPLETION = VERSION in ("1.20.0", "1.21.0")
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
@@ -330,6 +354,10 @@ class IncrementalGradeTransition(unittest.TestCase):
         self.assertEqual({k: F(row["weight"]) for k, row in rows.items()},
                          APPROVED["decisions"])
         self.assertEqual(set(self.plan["refused"]), APPROVED["held"])
+        if VERSION == "1.21.0":
+            self.assertEqual(list(rows), list(APPROVED["decisions"]))
+            self.assertEqual(len({r["review"] for r in rows.values()}), 2)
+            self.assertEqual(len({r["review_receipt"]["id"] for r in rows.values()}), 2)
         after = self.pending_assessment
         self.assertEqual(after["assessment_state"], "proposed")
         self.assertEqual(self.before_assessment["route_scores"][ROUTE], APPROVED["prior_score"])
@@ -345,12 +373,13 @@ class IncrementalGradeTransition(unittest.TestCase):
         for key in ("status_counts", "atomic_status_counts"):
             expected = copy.deepcopy(self.before_assessment[key])
             if COMPLETION:
-                expected[ROUTE]["partial"] -= 1
-                expected[ROUTE]["complete"] += 1
+                expected[ROUTE]["partial"] -= len(APPROVED["decisions"])
+                expected[ROUTE]["complete"] += len(APPROVED["decisions"])
             self.assertEqual(after[key], expected)
         if COMPLETION:
             self.assertEqual(after["grade_counts"][ROUTE],
-                             {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0})
+                             {"0": 0, "1": 74, "3/4": 21, "1/2": 8, "1/4": 0} if VERSION == "1.20.0" else
+                             {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0})
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
@@ -358,7 +387,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  self.before_assessment["main_only_route_scores"][route])
             self.assertEqual(after["route_credit_breakdown"][route]["completed_weight"],
                              self.before_assessment["route_credit_breakdown"][route]["completed_weight"]
-                             + (F(2) if COMPLETION and route == ROUTE else F(0)))
+                             + (sum(APPROVED["decisions"].values(), F(0)) if COMPLETION and route == ROUTE else F(0)))
         previous = leaf_records(self.before)
         current = leaf_records(self.pending)
         self.assertEqual(set(previous), set(current))
@@ -463,6 +492,27 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
+        if VERSION == "1.21.0":
+            def second(field, value):
+                return lambda p: p["decisions"][1].__setitem__(field, value)
+            def reused_scope(p):
+                p["decisions"][1]["review"] = p["decisions"][0]["review"]
+                p["decisions"][1]["review_receipt"] = copy.deepcopy(p["decisions"][0]["review_receipt"])
+            mutations.extend([
+                ("missing second completion", lambda p: p["decisions"].pop()),
+                ("reversed completion order", lambda p: p["decisions"].reverse()),
+                ("second wrong route", second("route", "wilson_majorana")),
+                ("second wrong atom", second("atom", HELD_ATOM)),
+                ("second wrong weight", second("weight", "1")),
+                ("second wrong status", second("status", "partial")),
+                ("second wrong grade", second("grade", "3/4")),
+                ("second wrong prior grade", second("prior_grade", "1/2")),
+                ("second missing proof", second("proofs", [])),
+                ("second empty hypotheses", second("hypothesis_checks", [])),
+                ("second empty exclusions", second("excluded_claims", [])),
+                ("second empty next action", second("next_action", "")),
+                ("second reused scope", reused_scope),
+            ])
         with self.fixture_modules():
             self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
             for name, mutation in mutations:
@@ -542,6 +592,12 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("forged completion scope", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(completion_status_review="forged")),
                 ("stale remaining condition", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(remaining_condition="forged")),
             )
+        if VERSION == "1.21.0":
+            mutations += (
+                ("second changed completion", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(status="partial")),
+                ("second implicit grade forgery", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(grade=F(1))),
+                ("second forged scope", lambda d: leaf_records(d)["F08"][0]["routes"][ROUTE].update(completion_status_review="forged")),
+            )
         for name, edit in mutations:
             wrong = copy.deepcopy(self.pending)
             edit(wrong)
@@ -588,6 +644,18 @@ class IncrementalGradeTransition(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "cross-family"):
                     independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
+            if VERSION == "1.21.0":
+                def reused_scope(p):
+                    p["decisions"][1]["review"] = p["decisions"][0]["review"]
+                    p["decisions"][1]["review_receipt"] = copy.deepcopy(p["decisions"][0]["review_receipt"])
+                for mutate in (lambda p: p["decisions"].pop(),
+                               lambda p: p["decisions"].reverse(), reused_scope,
+                               lambda p: p["decisions"][1].update(weight="1"),
+                               lambda p: p["decisions"][1].update(status="partial")):
+                    with self.changed_plan(mutate):
+                        with self.assertRaises((coord.Invalid, ValueError)):
+                            independent["validate_transition"](vars(coord), self.pending_assessment, routes,
+                                self.pending_project, candidate=True, published=False)
 
     def test_reviewed_receipt_and_publication(self):
         if CANDIDATE:
