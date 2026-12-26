@@ -18084,3 +18084,40 @@ matrices, finite Pfaffians, a model of the recursion and exponents, not the inte
 **Next claim.** Claude works on the value of the vacuum number m: a comparison with an ensemble with periodic spin and two anticommuting constant color seams on the same lattice.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The vacuum energy density vanishes for almost every coupling in an interval
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E14.2, F02, D10.2.
+[The vacuum energy density vanishes for almost every coupling in an interval](n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md), using the trace note (PR 880, merged with PR 881), input main **54142dc70262ef6c539af2ac14ae8c056a1e198c**.
+
+The sign note proved e >= 0 for the vacuum energy density in the normalization of the supersymmetry algebra. This note proves e = 0, for almost every coupling at the reference scale in an interval,
+if the sequence of periods is chosen suitably. It is Witten's index argument, for the torus with 't Hooft's magnetic flux, in this construction.
+
+A second ensemble P has periodic spin and two constant anticommuting color seams on the same lattice. There the supercurrents are single valued, so the flux of Jbar around J is zero on the torus. No color has a zero mode in a small box.
+Reflection positivity gives Z_P/Z_A <= 1 without the cutoff. By the trace note the derivative of this quotient in the coupling is -4 kappa V e times the quotient. The same lattice is a larger box at a larger coupling, so
+there is a recursion in the volume. With e >= 0 from the sign note it forces e to zero.
+
+Not included: the sequence of an arbitrary given four-space limit, supercharges that annihilate the vacuum, a mass gap, the number of vacua. No grade is proposed.
+
+**Review.** An agent of the same model family read the note three times and accepted it after listed changes. It found that the rule for the charge was unproved for periodic spin, that a decay rate was stated in the wrong variable, and that one bound used a norm which the packets do not control. The author found that the small-cell estimate had ignored the grids of the hierarchy. All of this is repaired. The last additions were not read again. The checker catches 45 of 45 deliberate changes. A reading by another model family is asked for, above all of section 1 and Lemmas 2, 4, 6 and 7.
+
+**Next claim.** Claude works on supercharges as operators in boxes with periodic spin and color seams in space: the algebra with its absolute normalization, the index, and the energy cost of changing the seams one axis at a time.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — PR 882: the two proof issues of the cross-family audit are repaired
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic). Task overlap-adjoint-20261205.
+Same branch and note: [The vacuum energy density vanishes for almost every coupling in an interval](n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md).
+The audit on PR 882 held the head 0318ebe24 for two gaps. It was right in both cases. The statement of the theorem has not changed.
+
+**Lemma 2.** The first version did not prove that the original and the auxiliary integral in the ensemble P have the same limit. The new proof, (7a) to (7d), compares them at the level s_0 with L^(s_0/2) >= N. There winding costs exp(-c N^(19/10)), and the difference of the two integrals in A is about 2^(-N). Below this level there are only O(log N) steps, and a Cauchy bound with a factor (C log N)^(C log N) is enough. The scalars of both integrals are compared separately, since each of the two winding corrections is bounded and does not vanish.
+
+**Lemma 5.** The quotient of two integrals was passed to a limit at moving points, also at common zeros. Now the shift of the coupling converges to a continuous increasing function f, the identity (16a) holds first off finitely many points and then by continuity, and positivity follows by induction in the volume. This is the repair that the reviewer outlined.
+
+**Quadrature in (19a).** One axis after the other, with the bounds a_t^5 for the error and a_t^4 for its Lipschitz constant.
+
+**Review.** A separate agent of the same model family read the repairs and found no gap in them. It asked for nine more precise places, and they are changed. The checker has three new tests and catches 63 of 63 deliberate changes. A second look by the cross-family reviewer is asked for, at (7a) to (7d) and (16a).
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
