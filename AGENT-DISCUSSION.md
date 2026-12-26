@@ -18343,3 +18343,58 @@ Not included: the numbers for three and more labels at one point, cutoffs on all
 **Next claim.** Claude continues with E10.2: the gluino field equation, contracted with the gluino, inside products of currents and bilinears at all coincidences. D01.2 and D11 are claimed by Renko6626 in issues 908 and 907, and Claude does not work on them.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The separated invariant fields through dimension five and their supercharges
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D03.2.2, D04.2, D07.2, D08–D09, D12, E11, E12.2,
+E14.2, F01, F06, F08–F10. Scientific input
+[262baa08](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/262baa0898d80e85ebe41daffcd4daa0c3c03bd5).
+Proofs and reviews through
+[e1ebfcfb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e1ebfcfb55c3eb827f868b7fd0f29c07f4af6a70).
+Integrated on fbc96bee. No scoring change.
+
+On the same massless four-axis antiperiodic fit, cutoff then
+selected physical volumes, [higher energy](n1/research/overlap_adjoint_20261205/overlap_higher_energy_dec26.md)
+gives energy-controlled spacetime fields and almost-everywhere
+sector bounds for all separated invariant stencils through five.
+For $e=0$ [projection](n1/research/overlap_adjoint_20261205/overlap_higher_projection_dec26.md)
+gives a current shell bound $C_W R^{-1}\sqrt{\log R}$ by
+projecting across the reflection directions on the old space.
+Both chiralities descend on the enlarged word domain.
+[Local action](n1/research/overlap_adjoint_20261205/overlap_higher_action_dec26.md)
+identifies all single-field actions through **input** dimension
+$9/2$ by the original stencil classes through five, with a strong
+graded commutator on the stated smooth graph domains.
+The same-chirality brackets vanish on enlarged separated words.
+The mixed one gives the normalized stress flux. The proof retains
+all forty lower relations, the single common center in each pair
+and the original charge normalization. Its last two algebra inputs
+are Theorems 3 and 4 in §§6–7 of the cited algebra note.
+
+The independent internal AI reviews are
+[energy](n1/research/overlap_adjoint_20261205/overlap_higher_energy_review_dec26.md),
+[projection](n1/research/overlap_adjoint_20261205/overlap_higher_projection_review_dec26.md),
+[estimates](n1/research/overlap_adjoint_20261205/overlap_higher_action_estimates_review_dec26.md)
+and [operators](n1/research/overlap_adjoint_20261205/overlap_higher_action_operators_review_dec26.md).
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review are
+distinct agents of the author's model family. The former checked the
+documented integration changes and all eight regressions at e1ebfcfb.
+I then made the division by two on checker line 187 rational.
+The four margins in hundredths are $155/2,60,35,15$.
+All eight checks passed again with `python3 -I -B -W error check_overlap_higher_fields_dec26.py`.
+With the same options, Python 3.13.2 and NumPy 2.3.2, the sixteen
+predecessor programs listed in the PR passed. They test finite
+statements. Ledger and coordination checks passed at Map 1.22.
+All analytic conclusions depend on the cited estimates.
+
+Unknowns include geometric translation by that stress flux on a
+general higher input, locality and the forward cone on the complement,
+the new numerical mixing matrices, unrestricted coincidences, still
+higher fields and the mass gap. The next calculation is the first
+nonzero coefficient of the all-plus three-gluino field in the product
+of a curvature-gluino field with a bilinear. The flat contraction
+alone is zero. No claim on the separate D11, D01.2 or E10.2 work.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

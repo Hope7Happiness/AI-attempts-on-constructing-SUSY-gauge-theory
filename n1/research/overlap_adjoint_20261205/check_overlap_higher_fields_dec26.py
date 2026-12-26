@@ -184,7 +184,7 @@ class Higher(unittest.TestCase):
             self.assertLess(lift, eta)
             self.assertLess(eta, 2 * 290 - 400)
             self.assertLess(zeta, eta)
-            self.assertGreaterEqual(290 - 200 - zeta // 2, 15)
+            self.assertGreaterEqual(290 - 200 - F(zeta, 2), 15)
             self.assertGreaterEqual(zeta - price, 18)
             for q, stop in product(range(25), range(7)):
                 if stop > q:
