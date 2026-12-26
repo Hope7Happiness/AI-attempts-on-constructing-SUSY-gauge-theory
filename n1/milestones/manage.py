@@ -1556,7 +1556,7 @@ SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_
 # Successors are explicitly admitted; files or arbitrary ledger versions do not
 # automatically become executable scoring stages. Each listed stage is bound to
 # a reviewed manifest and its receipt by the incremental engine.
-INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0')
+INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0', '1.24.0')
 LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
 
 
@@ -1566,7 +1566,7 @@ def is_incremental_grade_map(version):
 
 def is_completion_map(version):
     """Explicitly authorized completions of existing atomic gates."""
-    return version in {'1.20.0', '1.21.0', '1.22.0'}
+    return version in {'1.20.0', '1.21.0', '1.22.0', '1.24.0'}
 
 
 def is_successor_version(version):
@@ -2737,6 +2737,10 @@ def render_catalog(ledger, result):
                 wording = ('proposed completions' if result['assessment_state'] == 'proposed'
                            else 'independently reviewed completions')
                 suffix = f'. Two {wording} of {atoms}; all other statuses and criteria unchanged.'
+            elif ledger['map_version'] == '1.24.0':
+                wording = ('proposed completion' if result['assessment_state'] == 'proposed'
+                           else 'independently reviewed completion')
+                suffix = f'. One {wording} of F10; all other statuses and criteria unchanged.'
             else:
                 suffix = ('. One independently reviewed F02 completion; all other statuses and criteria unchanged.'
                           if is_completion_map(ledger['map_version']) else '. No completed-weight or status change.')
@@ -2954,11 +2958,17 @@ def render_incremental_grade_section(ledger, result, names):
         heading = ('**Independent completion review on the unchanged ' +
                    ' and '.join(d['atom'] for d in proposal['decisions']) + ' criteria**'
                    if ledger['map_version'] in {'1.21.0', '1.22.0'} else
+                   '**Independent completion review on the unchanged F10 criterion**'
+                   if ledger['map_version'] == '1.24.0' else
                    '**Independent completion review on the unchanged F02 criterion**')
         out = [heading, '',
                ' · '.join(transition_links(proposal)), '']
         if result['assessment_state'] == 'proposed':
             out += ['**Local candidate, not published.** Independent implementation review is pending.', '']
+        if ledger['map_version'] == '1.24.0':
+            out += ['The exact norm-charge and integrated-stress proof records were already '
+                    'assessed globally. This independent review applies them to the previously '
+                    'unpaid F10 clauses; it does not claim a new mathematical discovery.', '']
         out += ['The previously reviewed partial credit is retained and only the unearned '
                 'graded share is added. The full atomic weight moves into completed credit; '
                 'the scoring rule, weights, routes and acceptance conditions stay unchanged.', '',
@@ -3040,7 +3050,7 @@ def render_readme(ledger, result):
             '| Assessed main plus reviewed open pull requests | ' + ' | '.join(exact_decimal(result['route_scores'][r]) for r in routes) + ' |', '',
             inventory, '',
             'These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. The initial roadmap contribution added no scientific completion points; subsequent proof contributions change the score only when their unchanged acceptance conditions pass review. The assessment updates below distinguish those new proofs from changes of accounting.', '',
-            (f'**{progress}** E13.2 gains partial credit for explicit field-valued multi-current contacts and nested collision prescriptions on the selected interacting construction. Higher numerical contacts, simultaneous cutoff and original marked-lattice matching, and the unrestricted observable hierarchy stay open.' if ledger['map_version'] == '1.23.0' else f'**{progress}** The F03 and F07 decisions concern time-independent physical charges, vanishing boundary leakage and their Weyl-spinor covariance on the selected interacting construction. The unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.22.0' else f'**{progress}** The F04 and F08 decisions establish closed physical adjoint domains and the mixed supercharge algebra on the selected interacting construction. Integrated stress/translation identification is proved on the stated graph core; the unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.21.0' else f'**{progress}** F02 closes the strong localized charge limits on the selected interacting local graph core. The unrestricted observable hierarchy, full physical stress normalization, and remaining algebra and domain obligations are still open.' if ledger['map_version'] == '1.20.0' else f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.'), '',
+            (f'**{progress}** F10 establishes a supersymmetric vacuum on the selected interacting construction with the same physical stress and translation normalization and vanishing unnormalized independently localized chiral charge approximants in the admitted class. Real or actual finite-adjoint-compatible profiles, the unrestricted observable hierarchy and remaining contact and full-theory obligations stay open.' if ledger['map_version'] == '1.24.0' else f'**{progress}** E13.2 gains partial credit for explicit field-valued multi-current contacts and nested collision prescriptions on the selected interacting construction. Higher numerical contacts, simultaneous cutoff and original marked-lattice matching, and the unrestricted observable hierarchy stay open.' if ledger['map_version'] == '1.23.0' else f'**{progress}** The F03 and F07 decisions concern time-independent physical charges, vanishing boundary leakage and their Weyl-spinor covariance on the selected interacting construction. The unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.22.0' else f'**{progress}** The F04 and F08 decisions establish closed physical adjoint domains and the mixed supercharge algebra on the selected interacting construction. Integrated stress/translation identification is proved on the stated graph core; the unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.' if ledger['map_version'] == '1.21.0' else f'**{progress}** F02 closes the strong localized charge limits on the selected interacting local graph core. The unrestricted observable hierarchy, full physical stress normalization, and remaining algebra and domain obligations are still open.' if ledger['map_version'] == '1.20.0' else f'**{progress}** The existing local current identities and subtractions in E do not yet give a conserved renormalized supercurrent or a charge algebra.'), '',
             '## The next work packets', '',
             'Each item below specifies a concrete deliverable on its named route. The queue develops the strongest coherent route while retaining explicit native source, covariance and positivity targets. Work on distinct routes is not added into one completion total.', '',
             '| Milestone and route | Next deliverable | Why it comes next |', '|---|---|---|']

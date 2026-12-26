@@ -22,6 +22,7 @@ COMPLETION_STAGES = {
     '1.20.0': (('adjoint_overlap', 'F02', F(2)),),
     '1.21.0': (('adjoint_overlap', 'F04', F(1)), ('adjoint_overlap', 'F08', F(2))),
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
+    '1.24.0': (('adjoint_overlap', 'F10', F(2)),),
 }
 COMPLETION_REASONS = {
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
@@ -30,8 +31,17 @@ COMPLETION_REASONS = {
                'no criterion, weight, route, or scoring-rule change.'),
     '1.22.0': ('Cross-family reviewed completion of existing adjoint overlap F03 and F07; '
                'no criterion, weight, route, or scoring-rule change.'),
+    '1.24.0': ('Cross-family reviewed completion of existing adjoint overlap F10; '
+               'no criterion, weight, route, or scoring-rule change.'),
 }
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
+# These immutable proof records are globally assessed already, but are not
+# in the frozen F10 closure references. Map 1.24 credits only the newly
+# reviewed closure of F10, not a newly discovered mathematical theorem.
+F10_REQUIRED_PROOFS = frozenset({
+    'e6c74f97cff343d1b7793235e10b51cb221604a7:n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md',
+    '048558646bdc30e3eb482544af1bbd858d85ad4b:n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md',
+})
 HEX = re.compile(r'[0-9a-f]{40}\Z')
 VERSION = re.compile(r'1\.([1-9][0-9]*)\.0\Z')
 DOCS = ('README.md', 'assessment.json', 'catalog.md', 'ledger.json', 'obstructions.md',
@@ -311,8 +321,15 @@ def _pending(api, version):
                     'completion requires a distinct scope receipt per atom')
             completion_reviews.add(ids[rname])
             completion_receipts.add(receipt['id'])
-            require(any(ids[name] not in old_ids for name in row['proofs']),
-                    'completion requires a new direct proof')
+            if version == '1.24.0':
+                supplied = {ids[name] for name in row['proofs']}
+                prior_refs = {item['source'] for item in state['closure_evidence']}
+                require(F10_REQUIRED_PROOFS <= supplied and F10_REQUIRED_PROOFS <= old_ids
+                        and F10_REQUIRED_PROOFS.isdisjoint(prior_refs),
+                        'Map 1.24 requires both exact new-to-F10 direct proof references')
+            else:
+                require(any(ids[name] not in old_ids for name in row['proofs']),
+                        'completion requires a new direct proof')
         if version == '1.23.0':
             require(any(ids[name] not in old_ids for name in row['proofs']),
                     'Map 1.23 requires a new direct E13.2 proof')

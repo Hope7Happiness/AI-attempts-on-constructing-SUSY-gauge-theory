@@ -23,6 +23,8 @@ COMPLETION_121_REASON = ("Cross-family reviewed completion of existing adjoint o
                          "no criterion, weight, route, or scoring-rule change.")
 COMPLETION_122_REASON = ("Cross-family reviewed completion of existing adjoint overlap F03 and F07; "
                          "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_124_REASON = ("Cross-family reviewed completion of existing adjoint overlap F10; "
+                         "no criterion, weight, route, or scoring-rule change.")
 ACTIVE_ROUTES = ("wilson_majorana", "adjoint_overlap")
 PLAN_PREFIX = "n1/milestones/grade_transitions/"
 # The first generic step is anchored to the actually published map, not any
@@ -114,10 +116,15 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
-    completion = version in {"1.20.0", "1.21.0", "1.22.0"}
+    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0"}
     completion121 = version == "1.21.0"
     completion122 = version == "1.22.0"
     partial123 = version == "1.23.0"
+    completion124 = version == "1.24.0"
+    if completion124:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F10", "adjoint_overlap", F(2))],
+                "1.24 authorizes only F10 completion")
     if partial123:
         require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
                 == [("E13.2", "adjoint_overlap", F(8,5))],
@@ -134,7 +141,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
                 == [("F03", "adjoint_overlap", F(1)), ("F07", "adjoint_overlap", F(1))],
                 "1.22 ordered F03/F07 completion decision set changed")
-    completion_weights = ({"F03": F(1), "F07": F(1)} if completion122 else
+    completion_weights = ({"F10": F(2)} if completion124 else
+                          {"F03": F(1), "F07": F(1)} if completion122 else
                           {"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
     completed_count = 2 if completion121 or completion122 else 1
     if version == "1.14.0":
@@ -285,7 +293,26 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                         version + " requires independent distinct scope sources and review receipt IDs")
                 completion_scope_ids.add(ids[row["review"]])
                 completion_receipt_ids.add(receipt["id"])
-            require(any(ids[p] not in frozen_ids for p in row["proofs"])
+            if completion124:
+                # These exact main-available proofs were used for different gates.
+                # Newly attributing them to F10 is not a second global registration.
+                required = {
+                    "e6c74f97cff343d1b7793235e10b51cb221604a7:n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md": "1e98715c10fbfb5ad50f63ccba0405e9e37b9994",
+                    "048558646bdc30e3eb482544af1bbd858d85ad4b:n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md": "fab02bb6850cad013f7e8b148a10a9d72a59de5b",
+                }
+                old_target_refs = {x["source"] for x in st["closure_evidence"]}
+                require(set(required) <= {ids[p] for p in row["proofs"]}
+                        and set(required) <= frozen_ids
+                        and not (set(required) & old_target_refs)
+                        and all(registered[sid]["blob_sha"] == digest
+                                and registered[sid]["kind"] == "proof_note"
+                                and registered[sid]["availability"] == "assessed_main"
+                                for sid,digest in required.items()),
+                        "1.24 requires the immutable norm and stress proofs new to F10 closure evidence")
+                fresh_proof = True
+            else:
+                fresh_proof = any(ids[p] not in frozen_ids for p in row["proofs"])
+            require(fresh_proof
                     and isinstance(row["review_sections"], str) and row["review_sections"].strip()
                     and all(isinstance(v,str) and v.strip() for v in row["proof_sections"].values()),
                     version + (" partial reassessment requires new direct proof with exact sections" if partial123 else
@@ -331,7 +358,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                criteria_and_decisions_blob=blob(raw_plan),
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
-               accounting_change_reason=(COMPLETION_122_REASON if completion122 else
+               accounting_change_reason=(COMPLETION_124_REASON if completion124 else
+                                         COMPLETION_122_REASON if completion122 else
                                          COMPLETION_121_REASON if completion121 else
                                          COMPLETION_REASON if completion else REASON),
                prior_graded_revision=before["scoring_revision"],
@@ -352,8 +380,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         require(actual["explicit"] == prior["explicit"] - completed_count
                 and same(actual["statuses"], status_expected)
                 and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
-                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":78 if completion122 else 76 if completion121 else 74,
-                    "3/4":17 if completion122 else 19 if completion121 else 21,"1/2":8,"1/4":0},
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
+                    "3/4":17 if completion124 or completion122 else 19 if completion121 else 21,
+                    "1/2":7 if completion124 else 8,"1/4":0},
                 version + " invalid completion frontier or count")
     else:
         require(actual["explicit"] == prior["explicit"] + len(rows)
@@ -410,6 +439,14 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["categories"]["E"]["adjoint_overlap"] == F(79,5)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "1.23 incorrect authorized E13.2 arithmetic")
+    if completion124:
+        require(gains["adjoint_overlap"] == F(1,2) and completion_gains["adjoint_overlap"] == F(2)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1793,20)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 17
+                and actual["coverage"] == actual["main_coverage"] == F(1793,20)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(27,2)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.24 incorrect authorized F10 arithmetic")
     expected = copy.deepcopy(old)
     if completion:
         for counts_key in ("status_counts", "atomic_status_counts"):
