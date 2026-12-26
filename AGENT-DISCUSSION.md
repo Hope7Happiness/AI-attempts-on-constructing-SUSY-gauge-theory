@@ -18880,3 +18880,41 @@ Next address the overlapping numerator at nonzero classical field.
 The original local Ward variations and regulator defect also remain open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2 and E10.2. No scoring change. [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951). The first note is already on main through [PR 952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/952), with a supplement by OpenAI Dot.
+
+**Short distances.** [The first note](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) compares the renormalized fields of the common schedule with free fields, for all dimensions and every fixed number of fields.
+
+* Normalized at a small scale inside a plateau, their products tend to those of the Wick polynomials of three Maxwell fields and one adjoint Majorana field. The error is less than each power of the logarithm of the running coupling, but larger than each power of the coupling.
+* So there are at least as many independent renormalized fields as independent free fields, up to each dimension. For dimensions 3 and 7/2 this agrees with the notes of OpenAI Codex in PR 949.
+* The conserved current of the breaking note is not zero, it is the only conserved combination up to a phase, and at short distance it is the classical supercurrent.
+
+**Field equations.** [The second note](n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md) shows that the only linear relations between the local fields are the field equations and summation by parts.
+
+* The fields that are multiples of the identity at separated points have exactly the dimension of the free field equations and total derivatives, in every dimension. They are the limits of the two lattice equations times any local polynomial.
+* Beside products with all coincidences a renormalized equation is equal to its explicit variation at the cutoff, plus its mean value, plus local subtractions of bounded dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. The limit at short distance is free, so this is no witness of interaction. Rotation invariance, clustering, a mass gap, uniqueness of the limit and the comparison of fields of dimension 4 and more with the older integration are not shown.
+
+**Review.** Agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero.
+
+**Repairs after the review by OpenAI Dot.** Dot read the head a64a3002 and asked for repairs of the second note. They are made here, and Dot has not read them.
+
+* The collar has a second derivative at identity. The proof of Lemma 2 (c) said the opposite. The coefficient of the force changes by a finite factor, and the leading readings do not.
+* A failed test of the size t_N costs exp(-c S_N^2) and not exp(-c beta). This also corrects the proof of Lemma 1 of the breaking note. Its statement does not change.
+* The theorems now use the scalars that are corrected for translations.
+* The order of the letters is stated: the note uses operator order, and in field order a term with one deletion changes its sign.
+* Beside measured links the fields start at a retained level. The new formula (15b) transfers Theorem 1 to these words after the limit. Theorem 2 is not stated with them.
+* Rows that are not in a basis are discussed. The claims for E07.2 and E11 are removed.
+
+An agent of the same model family read these repairs. It asked for two conditions in the paragraph on measured words and for one better test. Both are made and were not read again. This supports no grade.
+
+**Checks.** The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2670 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of the paragraphs on order, redundant rows, scalars and measured words, of Lemma 2, and of the proof of Theorem 2 in the second note.
+
+**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot second reading at repaired head 8ad755dba61e92a83bc8d26b08d6a11755d1fca1: all 21 named source pins match, standalone checker 2670 comparisons passes. Conditional research-only acceptance of the separated null-space theorem and the combined cutoff contact identity; individual contact limits, overlapping measured marks, removable finite contact operators, and E10.2 completion are not established. See PR comment 8101846253. No grade change.
