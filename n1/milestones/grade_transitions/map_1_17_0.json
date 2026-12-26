@@ -1,0 +1,171 @@
+{
+  "version": "1.17.0",
+  "predecessor": "1.16.0",
+  "date": "2026-12-26",
+  "timezone": "UTC",
+  "human_operator": "Li Botao",
+  "implementation_author": "OpenAI Dot GPT-6 /root",
+  "implementation_authors": [
+    "/root",
+    "/root/882_shift_repair"
+  ],
+  "source_main": {
+    "commit": "fea3ceeec8f7bd19b716fe84532bd071fd17c9b7",
+    "tree": "08c995e52bc31f001b4e34833e506b031ed4efa4"
+  },
+  "archive": {
+    "n1/milestones/README.md": "0fcfe94e43094963bf3e85709950a01fb9046dbd",
+    "n1/milestones/assessment.json": "5218ad8371ebbc12aca5bcf3440263c02025b0b6",
+    "n1/milestones/catalog.md": "67dc8535459a8f7bef5646fa45770d51f9a4f2bf",
+    "n1/milestones/ledger.json": "11c933224bc82042099418265d5f17d857d57f10",
+    "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+    "n1/milestones/revisions.md": "b599674cb6026eff1488e0250b7171cf04b2fcb8",
+    "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+    "n1/milestones/workflow.md": "ce8d36082677f15ad6485ba8a945665b91471dec",
+    "coordination/project.json": "a50f30ed9f98cc8f8da57e149d91a3b6fe0cfa6b",
+    "coordination/assessment.json": "5218ad8371ebbc12aca5bcf3440263c02025b0b6",
+    "COORDINATION.md": "f84bc5eb162fcfe063c75e04ce256139cc1d3471",
+    "n1/milestones/manage.py": "6618bf896576cd923f8c2e1dac2040061ed4d196",
+    "n1/milestones/published_pin.py": "cf0ad2edb03450f5b0f0a7ff5c170e5cdf2cd065",
+    "n1/milestones/partial_grade_published_pin.py": "2f5e985f09bf29340a85269e3b38164940d67b5e",
+    "n1/milestones/overlap_partial_grade_1_13.py": "df617b7b9b328431237fc1486904d72fcda76b37",
+    "coordination/manage.py": "9c91d0f4a2225dbaa406a566cdd4797f71fd3124",
+    "n1/milestones/test_overlap_spin.py": "8827b674e846a6f5a36958e536602f0e109962e3",
+    "n1/milestones/test_graded_scoring.py": "512730bb88907b6d58c58ef8cce9cf6b6fd38f93",
+    "n1/milestones/test_overlap_partial_grade.py": "d9dd07a46a2df00c0b2d40669c808af0f1611fa8",
+    ".github/workflows/coordination.yml": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+    "n1/milestones/grade_transition.py": "759beb1914b67e8beec336ae8470c98df86bdf41",
+    "n1/milestones/grade_transition_pin.py": "d269b6bbe0c29c596d2e2a36e1f3c9835ff96b39",
+    "n1/milestones/replay_grade_history.py": "c716f57aa31a75bce6b953c3ddc04da282edca84",
+    "n1/milestones/test_grade_transition.py": "e4858c7b201fdc6604ae1a77587e663da18e2e05",
+    "coordination/grade_transition.py": "ef81ead3621a478cb1c6846c727624edf9cc947c"
+  },
+  "sources": {
+    "overlap_rotations_dec26.md": {
+      "id": "bf0b404fc2171dc1cd7618aa3a2bc03d4c5366a6:n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md",
+      "commit": "bf0b404fc2171dc1cd7618aa3a2bc03d4c5366a6",
+      "blob_sha": "85f13a2f3805d247d5966581607b14f31523f1a6",
+      "kind": "proof_note",
+      "pull_request": 887,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bf0b404fc2171dc1cd7618aa3a2bc03d4c5366a6/n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md"
+    },
+    "overlap_rotations_grade_scope_dec26.md": {
+      "id": "8731784c913b94da6eb4dce1c519d3482c2cb0ba:n1/research/overlap_adjoint_20261205/overlap_rotations_grade_scope_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_rotations_grade_scope_dec26.md",
+      "commit": "8731784c913b94da6eb4dce1c519d3482c2cb0ba",
+      "blob_sha": "81204afa70e8636763925090ef3e79771c9ff468",
+      "kind": "scope_review",
+      "pull_request": 889,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/8731784c913b94da6eb4dce1c519d3482c2cb0ba/n1/research/overlap_adjoint_20261205/overlap_rotations_grade_scope_dec26.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "D06.2",
+      "route": "adjoint_overlap",
+      "weight": "4/5",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "On the same selected actual interacting four-axis AP e=0 functional, all separated current-multiplet words at arbitrary fixed distance transform under continuous Spin(4) with positions, spinors and derivative vector indices; disjoint smearing gives corresponding distributions and continuous translations already established on this functional. Full D10 arbitrary source hierarchy, remaining fields, coincident distributions, anisotropy counterterms and unrestricted source mixing remain open.",
+      "review": "overlap_rotations_grade_scope_dec26.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/883_cone and /root/882_mixed_repair",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "§2 D06.2; §4 holds and arithmetic",
+      "review_receipt": {
+        "id": 6512422490,
+        "commit": "8731784c913b94da6eb4dce1c519d3482c2cb0ba",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/889#pullrequestreview-6512422490"
+      },
+      "proofs": [
+        "overlap_rotations_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_rotations_dec26.md": "§§1–4 Theorem 1 and (4), Lemmas 1–3, Propositions 1–2"
+      }
+    },
+    {
+      "atom": "F07",
+      "route": "adjoint_overlap",
+      "weight": "1",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "Actual unitary universal-cover Poincare representation on the selected current-multiplet H_M, Weyl transformation of closed Q,Q* on D(H^1/2) via analytic matrix elements, adjoint core and Lorentz energy-domain inequality, with same reconstructed translation commutation and local contact normalization. Full physical observable/graph domains, localized Q(R,tau) limit/identification, F05 and E14 stress-generator matching remain open.",
+      "review": "overlap_rotations_grade_scope_dec26.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/883_charge and /root/882_mixed_repair",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "§3 F07; §4 holds and arithmetic",
+      "review_receipt": {
+        "id": 6512422490,
+        "commit": "8731784c913b94da6eb4dce1c519d3482c2cb0ba",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/889#pullrequestreview-6512422490"
+      },
+      "proofs": [
+        "overlap_rotations_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_rotations_dec26.md": "§6 Theorem 3 (26)–(28); §7 scope"
+      }
+    }
+  ],
+  "refused": [
+    "D08",
+    "F02",
+    "F05",
+    "E14.2"
+  ],
+  "reviewed_paths": [
+    ".github/workflows/coordination.yml",
+    "coordination/grade_transition.py",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "n1/milestones/assessment.json",
+    "n1/milestones/grade_transition.py",
+    "n1/milestones/grade_transition_pin.py",
+    "n1/milestones/grade_transitions/map_1_17_0.json",
+    "n1/milestones/grade_transitions/map_1_17_0_sources.json",
+    "n1/milestones/history/map_1_16_0/COORDINATION.md",
+    "n1/milestones/history/map_1_16_0/README.md",
+    "n1/milestones/history/map_1_16_0/assessment.json",
+    "n1/milestones/history/map_1_16_0/catalog.md",
+    "n1/milestones/history/map_1_16_0/coordination_assessment.json",
+    "n1/milestones/history/map_1_16_0/ledger.json",
+    "n1/milestones/history/map_1_16_0/obstructions.md",
+    "n1/milestones/history/map_1_16_0/programs/.github/workflows/coordination.yml",
+    "n1/milestones/history/map_1_16_0/programs/coordination/grade_transition.py",
+    "n1/milestones/history/map_1_16_0/programs/coordination/manage.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/grade_transition.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/grade_transition_pin.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/manage.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/published_pin.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/replay_grade_history.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/test_grade_transition.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/test_graded_scoring.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/history/map_1_16_0/programs/n1/milestones/test_overlap_spin.py",
+    "n1/milestones/history/map_1_16_0/project.json",
+    "n1/milestones/history/map_1_16_0/revisions.md",
+    "n1/milestones/history/map_1_16_0/scope_audit.md",
+    "n1/milestones/history/map_1_16_0/workflow.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/published_pin.py",
+    "n1/milestones/replay_grade_history.py",
+    "n1/milestones/test_grade_transition.py",
+    "n1/milestones/test_graded_scoring.py",
+    "n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/test_overlap_spin.py",
+    "n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_rotations_grade_scope_dec26.md"
+  ]
+}
