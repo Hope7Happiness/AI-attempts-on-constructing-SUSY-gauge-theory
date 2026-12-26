@@ -11,6 +11,8 @@ import copy
 from fractions import Fraction as F
 import importlib.util
 import json
+import os
+import subprocess
 from pathlib import Path
 import runpy
 import shutil
@@ -1203,6 +1205,122 @@ with tempfile.TemporaryDirectory() as directory:
                                 env=env, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+
+# Focused exact-Git replay mechanism test. This miniature repository exercises
+# the frozen pre-direct-anchor archived implementation and the current traversal;
+# it supplements, rather than substitutes for, the full immutable history run.
+DISKFIX_ORIGINAL = (HERE / "history/map_1_19_0/programs/n1/milestones/replay_grade_history.py").read_bytes()
+DISKFIX_RUNNER_REL=history['RUNNER_REL']
+
+def diskfix_write(root,p,raw):
+    f=root/p;f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(raw)
+
+def diskfix_git(root,*a):return subprocess.check_output(['git','-C',str(root),*a],stderr=subprocess.STDOUT).decode().strip()
+
+def diskfix_commit(root):
+    diskfix_git(root,'add','.');diskfix_git(root,'commit','-qm','fixture');return {'commit':diskfix_git(root,'rev-parse','HEAD'),'tree':diskfix_git(root,'rev-parse','HEAD^{tree}')}
+
+DISKFIX_LEAF=b'import os, pathlib\nwith open(os.environ["LEAF_LOG"],"a") as f: f.write(str(pathlib.Path.cwd())+"|"+__file__+"\\n")\n'
+
+def diskfix_workflow(suite):return ('\n'.join('run: python3 -I -B '+' '.join(x) for x in suite)+'\n').encode()
+
+def diskfix_archive(root,pred,version,source):
+    path=root/'n1/milestones/history'/('map_'+pred.replace('.','_'))
+    required={'n1/milestones/'+n for n in history['DOCUMENTS']}|set(history['TOP_DOCS'])|{'.github/workflows/coordination.yml','n1/milestones/manage.py','n1/milestones/published_pin.py','coordination/manage.py'}
+    if pred=='1.13.0': required|={'n1/milestones/'+n for n in ['partial_grade_published_pin.py','overlap_partial_grade_1_13.py','test_overlap_spin.py','test_graded_scoring.py','test_overlap_partial_grade.py']}
+    else: required|={'n1/milestones/'+n for n in ['grade_transition.py','grade_transition_pin.py','replay_grade_history.py','test_grade_transition.py']}|{'coordination/grade_transition.py'}
+    pins={}
+    for p in sorted(required):
+        raw=(root/p).read_bytes(); dest=history['archive_file'](path,p);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw);pins[p]=history['git_blob'](raw)
+    plan={'version':version,'predecessor':pred,'source_main':source,'archive':pins}
+    diskfix_write(root,'n1/milestones/grade_transitions/map_'+version.replace('.','_')+'.json',json.dumps(plan).encode())
+    return plan
+
+class IterativeHistoricalTraversal(unittest.TestCase):
+    def setUp(self):
+        self.t=tempfile.TemporaryDirectory(prefix='diskfix-test-');self.base=Path(self.t.name);self.addCleanup(self.t.cleanup)
+        self.root=self.base/'root';self.root.mkdir();diskfix_git(self.root,'init','-q');diskfix_git(self.root,'config','user.name','fixture');diskfix_git(self.root,'config','user.email','fixture@example.invalid')
+        all_leaves={p for p,*_ in history['HISTORICAL_113']+history['SUCCESSOR_SUITE'] if p!=DISKFIX_RUNNER_REL}
+        for p in all_leaves:diskfix_write(self.root,p,DISKFIX_LEAF)
+        for n in history['DOCUMENTS']:diskfix_write(self.root,'n1/milestones/'+n,b'fixture')
+        for p in history['TOP_DOCS']:diskfix_write(self.root,p,b'fixture')
+        for p in ['n1/milestones/published_pin.py','n1/milestones/partial_grade_published_pin.py','n1/milestones/overlap_partial_grade_1_13.py','n1/milestones/grade_transition.py','n1/milestones/grade_transition_pin.py','coordination/grade_transition.py']:diskfix_write(self.root,p,b'# fixture')
+        diskfix_write(self.root,DISKFIX_RUNNER_REL,DISKFIX_ORIGINAL);diskfix_write(self.root,'n1/research/marker.txt',b'outer input');diskfix_write(self.root,'README.md',b'root outer')
+        diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.13.0"}');diskfix_write(self.root,'.github/workflows/coordination.yml',diskfix_workflow(history['HISTORICAL_113']));self.s13=diskfix_commit(self.root)
+        diskfix_archive(self.root,'1.13.0','1.14.0',self.s13);diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.14.0"}');diskfix_write(self.root,'.github/workflows/coordination.yml',diskfix_workflow(history['SUCCESSOR_SUITE']));self.s14=diskfix_commit(self.root)
+        self.plan=diskfix_archive(self.root,'1.14.0','1.15.0',self.s14);diskfix_write(self.root,'n1/milestones/ledger.json',b'{"map_version":"1.15.0"}');diskfix_commit(self.root)
+        self.folder=self.base/'stages';self.folder.mkdir();self.log=self.base/'leaf.log';self.old=os.environ.get('LEAF_LOG');os.environ['LEAF_LOG']=str(self.log)
+        self.addCleanup(self.reset_env)
+    def reset_env(self):
+        if self.old is None: os.environ.pop('LEAF_LOG',None)
+        else: os.environ['LEAF_LOG']=self.old
+    def test_actual_git_and_unchanged_old_snapshot(self):
+        rows=history['iterative_replay'](self.root,self.plan,self.folder,2)
+        self.assertEqual(rows,[('1.15.0','1.14.0',True,3),('1.14.0','1.13.0',False,11)])
+        lines=self.log.read_text().splitlines();self.assertEqual(len(lines),14)
+        self.assertEqual(sum('stage-1.14.0' in x for x in lines),3);self.assertEqual(sum('stage-1.13.0' in x for x in lines),11)
+        self.assertFalse(list(self.folder.iterdir()));self.assertEqual(diskfix_git(self.root,'status','--porcelain'),'')
+    def test_original_recursive_same_leaf_multiset(self):
+        history['iterative_replay'](self.root,self.plan,self.folder,2)
+        def signatures():
+            from collections import Counter
+            return Counter(x.split('|',1)[1].split('/n1/',1)[-1] if '/n1/' in x.split('|',1)[1] else x.split('|',1)[1].split('/coordination/',1)[-1] for x in self.log.read_text().splitlines())
+        expected=signatures();self.log.unlink()
+        oldsnap=self.base/'old-snap';oldsnap.mkdir()
+        old_path=self.base/'original/n1/milestones/replay_grade_history.py';old_path.parent.mkdir(parents=True);old_path.write_bytes(DISKFIX_ORIGINAL)
+        old=runpy.run_path(str(old_path))
+        orig=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            suite=old['make_snapshot'](self.root,oldsnap,self.plan,require_git=True)
+            old['run_suite'](oldsnap,suite,2)
+        finally:
+            if orig is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=orig
+        self.assertEqual(expected,signatures())
+    def test_frozen_workflow_mutation(self):
+        p=history['archive_file'](self.root/'n1/milestones/history/map_1_14_0','.github/workflows/coordination.yml');p.write_bytes(p.read_bytes()+b'wrong')
+        with self.assertRaisesRegex(ValueError,'archive byte mismatch'):history['iterative_replay'](self.root,self.plan,self.folder,2)
+        self.assertFalse(self.log.exists())
+    def test_missing_recursive_edge(self):
+        with self.assertRaisesRegex(ValueError,'unexpected successor'):history['split_historical_suite'](history['SUCCESSOR_SUITE'][1:],'1.14.0')
+        with self.assertRaisesRegex(ValueError,'unexpected terminal'):history['split_historical_suite'](history['HISTORICAL_113'][:-1],'1.13.0')
+    def test_leaf_failure_propagates(self):
+        def run(*a):raise ValueError('injected leaf failure')
+        with self.assertRaisesRegex(ValueError,'leaf failure'):history['iterative_replay'](self.root,self.plan,self.folder,2,{'make_snapshot':history['make_snapshot'],'run_suite':run})
+        self.assertEqual(len(self.log.read_text().splitlines()),11)
+    def test_later_untracked_outer_addition_is_not_historical_input(self):
+        def run(snap,suite,jobs):
+            history['run_suite'](snap,suite,jobs)
+            (self.root/'later-untracked').mkdir()
+        rows=history['iterative_replay'](self.root,self.plan,self.folder,2,{'make_snapshot':history['make_snapshot'],'run_suite':run})
+        self.assertEqual(len(rows),2)
+        self.assertEqual(len(self.log.read_text().splitlines()),14)
+    def test_symlink_retarget_rejected(self):
+        child=self.folder/'child';child.mkdir();(child/'n1').mkdir();(child/'n1/research').symlink_to(self.root/'n1/research');(child/'README.md').symlink_to(self.root/'n1/research/marker.txt')
+        with self.assertRaisesRegex(ValueError,'target changed'):history['direct_external_links'](self.root,child)
+    def test_head_retarget_rejected(self):
+        child=self.folder/'child';child.mkdir();old=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            history['make_snapshot'](self.root,child,self.plan,require_git=True)
+            (child/'.git/HEAD').write_text(self.s13['commit']+'\n')
+            with self.assertRaisesRegex(ValueError,'HEAD changed'):
+                history['direct_git_context'](child,self.plan,self.root/'.git/objects',str(self.root/'.git/objects'))
+        finally:
+            if old is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=old
+    def test_historical_runner_mutation_rejected(self):
+        child=self.folder/'child';child.mkdir();old=os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES')
+        try:
+            history['make_snapshot'](self.root,child,self.plan,require_git=True)
+            p=child/DISKFIX_RUNNER_REL;p.write_bytes(p.read_bytes()+b'# altered archived program\n')
+            with self.assertRaisesRegex(ValueError,'runner archive hash mismatch'):
+                history['historical_driver'](child,self.plan)
+        finally:
+            if old is None:os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES',None)
+            else:os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES']=old
+    def test_source_pin_mutation(self):
+        bad=json.loads(json.dumps(self.plan));bad['source_main']['tree']='a'*40
+        with self.assertRaisesRegex(ValueError,'source-main tree differs'):history['iterative_replay'](self.root,bad,self.folder,2)
 
 if __name__ == "__main__":
     unittest.main()
