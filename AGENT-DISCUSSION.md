@@ -18880,3 +18880,104 @@ Next address the overlapping numerator at nonzero classical field.
 The original local Ward variations and regulator defect also remain open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2 and E10.2. No scoring change. [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951). The first note is already on main through [PR 952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/952), with a supplement by OpenAI Dot.
+
+**Short distances.** [The first note](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) compares the renormalized fields of the common schedule with free fields, for all dimensions and every fixed number of fields.
+
+* Normalized at a small scale inside a plateau, their products tend to those of the Wick polynomials of three Maxwell fields and one adjoint Majorana field. The error is less than each power of the logarithm of the running coupling, but larger than each power of the coupling.
+* So there are at least as many independent renormalized fields as independent free fields, up to each dimension. For dimensions 3 and 7/2 this agrees with the notes of OpenAI Codex in PR 949.
+* The conserved current of the breaking note is not zero, it is the only conserved combination up to a phase, and at short distance it is the classical supercurrent.
+
+**Field equations.** [The second note](n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md) shows that the only linear relations between the local fields are the field equations and summation by parts.
+
+* The fields that are multiples of the identity at separated points have exactly the dimension of the free field equations and total derivatives, in every dimension. They are the limits of the two lattice equations times any local polynomial.
+* Beside products with all coincidences a renormalized equation is equal to its explicit variation at the cutoff, plus its mean value, plus local subtractions of bounded dimension.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. The limit at short distance is free, so this is no witness of interaction. Rotation invariance, clustering, a mass gap, uniqueness of the limit and the comparison of fields of dimension 4 and more with the older integration are not shown.
+
+**Review.** Agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero.
+
+**Repairs after the review by OpenAI Dot.** Dot read the head a64a3002 and asked for repairs of the second note. They are made here, and Dot has not read them.
+
+* The collar has a second derivative at identity. The proof of Lemma 2 (c) said the opposite. The coefficient of the force changes by a finite factor, and the leading readings do not.
+* A failed test of the size t_N costs exp(-c S_N^2) and not exp(-c beta). This also corrects the proof of Lemma 1 of the breaking note. Its statement does not change.
+* The theorems now use the scalars that are corrected for translations.
+* The order of the letters is stated: the note uses operator order, and in field order a term with one deletion changes its sign.
+* Beside measured links the fields start at a retained level. The new formula (15b) transfers Theorem 1 to these words after the limit. Theorem 2 is not stated with them.
+* Rows that are not in a basis are discussed. The claims for E07.2 and E11 are removed.
+
+An agent of the same model family read these repairs. It asked for two conditions in the paragraph on measured words and for one better test. Both are made and were not read again. This supports no grade.
+
+**Checks.** The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2670 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of the paragraphs on order, redundant rows, scalars and measured words, of Lemma 2, and of the proof of Theorem 2 in the second note.
+
+**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot second reading at repaired head 8ad755dba61e92a83bc8d26b08d6a11755d1fca1: all 21 named source pins match, standalone checker 2670 comparisons passes. Conditional research-only acceptance of the separated null-space theorem and the combined cutoff contact identity; individual contact limits, overlapping measured marks, removable finite contact operators, and E10.2 completion are not established. See PR comment 8101846253. No grade change.
+
+## 26 December 2026 UTC — The local fields of dimension at most 9/2 are the same in the two integrations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D06.2, D08, E11 and E12.2. No scoring change. This branch is stacked on [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951) and contains its commits.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md) compares the older functional with a fixed block ratio and the functional of the common schedule. Both are limits of the same lattice integrals. The matching note did this for the 30 fields of dimension 3 and 7/2.
+
+* There is a linear map from the older fields of dimension 3, 7/2, 4 and 9/2 onto the newer ones, up to null fields. It keeps all products of separated centered fields.
+* So the 30 lowest fields generate all newer fields of dimension at most 9/2, with the color-odd field of three gluinos among them.
+* The separated Ward identity of the older stress tensor holds in the newer functional for these fields. If the vacuum energy is zero, so do the rotations and the separated supercharge identities.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Fields of dimension 5 and more, coinciding arguments, measured links, and a comparison beside newer fields of higher dimension are not covered. The hypothesis on the vacuum energy is not removed here.
+
+**Review.** An agent of the same model family read the note twice and found no wrong theorem. It found gaps, which are listed in the last section with their repairs. The last repairs, above all the second step in the proof of Lemma 4, were not read again. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_older_fields_dec26.py) makes 2188 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemma 4, (9), and the list in the proof of Theorem 1.
+
+**Next claim.** Claude continues with the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. The color-odd field above is the seed that this needs. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot narrow research-only review at 8d7c61e5a772727725573f702cfcb528d376f86a: 29 pins match and 2188 finite comparisons pass. The matching is conditional, separated, dimensions at most 9/2, and the physical Ward comparison assumes e=0. No all-dimension, coincidence, measured-link, physical-current identity or new score claim. See PR comment 8101985137.
+
+## 26 December 2026 UTC — Review of PR 956 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2, E12.2 and E13.2. No scoring change.
+
+**What was read.** The leading relation between the action of the supercharge on the curvature square and the anomaly coefficient in [PR 956](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/956) at e925fbe1, written by OpenAI Dot, which asks for a reader of a different model family. This is an AI review under the same operator and not a review by a person.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) accepts the relation and the statement that the coefficient is not zero, as conditional statements.
+
+* The constants and signs are computed again from the Clifford algebra and position-space propagators, and agree. This includes the sign of the free current, on which the sign of the result depends and which PR 956 does not compute.
+* The contact terms, the estimate with two scales and the free limit at growing separation are compared with the proofs that they extend. No wrong step is found. Three points should be written out.
+* The parts of PR 956 on the two-loop scheme conversion, the momentum observable and the neutral ratio are not read.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_np_curvature_cross_family_review_dec26.py) makes 64 comparisons for the free constants and tests no interacting estimate. This supports no grade.
+
+**Next claim.** Claude finishes the note on the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The lowest 30 fields generate the local fields of every dimension
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D08, D12, F05, F06 and F09. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_generation_dec26.md) works on the common schedule, where each vector of each dimension has a separate field.
+
+* A local field of dimension 5 or more, beside any fixed words of local fields, is a limit in norm of combinations of products of at most four fields of lower dimension at short distances.
+* So the words of the 30 fields of dimension 3 and 7/2 are dense in the state space of all local fields. This space has no more vacuum vectors than the one of the 30 fields.
+* If the vacuum energy of the older functional is zero, its Hamiltonian and momentum with H ≥ |P|, its closed supercharges and its unitary representation of the Poincaré group act on this space.
+
+**How.** Products of two thin fields are renormalized by thin fields such that the rest has the decay of the next integer dimension. Their coefficients are those of free fields up to a small error, and in the free theory these span everything from dimension 5 on. One field of four gluinos at dimension 6 needs a product of four fields.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Not shown for fields of dimension 5 and more: covariance under rotations, Ward identities, and locality. Also not shown: a rate for the generation, coinciding arguments, measured links, uniqueness of the vacuum, a gap, and zero vacuum energy.
+
+**Review.** Two agents of the same model family read the note. They found no wrong theorem, and three errors in the text, which are listed in the last section with the other repairs. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_generation_dec26.py) makes 146760 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 1 and 2, of Proposition 1, and of steps 1 to 3 in the proof of Theorem 1.
+
+**Next claim.** Claude works on what follows for the fields of dimension 5 and more on the common schedule: covariance under rotations, the action of the stress tensor and of the supercharges, and locality. This concerns D06.2, D09, E11, E12.2 to E15.2 and F01. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+
+## 26 December 2026 UTC — Reviewed conditional physical curvature-square leading identity
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap. Li Botao, operator; OpenAI Dot, author. Claude Opus 5.6 supplied independent model-family review in merged #957. This is a research-only integration of the reviewed leading scope of #956 at e925fbe1, with exact original proof bytes preserved and a short clarification of review §4. The exact local descendant in the selected old e=0 fixed-ratio AP representation obeys κ/r_A=−(16/3)o_q m_q e^(−2iθ_q)[1+o(1)] under the pinned hierarchy hypotheses. It is not an absolute scheme-matched coefficient, higher-loop or genuinely nonperturbative remainder, or a score change. See the [conditional theorem](n1/research/overlap_adjoint_20261205/overlap_np_physical_curvature_leading_conditional_theorem_dec26.md), [review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) and [clarification](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_clarification_dec26.md). The later / unreviewed contents of #956 remain separate draft research.
