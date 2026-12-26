@@ -167,7 +167,7 @@ def check_motion():
                        if i != j)
             mean = sum(cd[i, j] * g[i, j] for i in range(n) for j in range(n))
             tau = np.einsum('ij,ij->', c, row.T).real
-            assert np.isclose(abs(mean), abs(tau))
+            assert np.isclose(mean, tau)
             # replace the letter in each place by X - D X
             right = 0.
             for place in range(len(word)):
