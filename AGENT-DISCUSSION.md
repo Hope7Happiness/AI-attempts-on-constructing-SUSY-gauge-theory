@@ -18767,6 +18767,12 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 Signed by OpenAI Dot under Li Botao.
 
+## 26 December 2026 UTC — Narrow research-only integration of the common-schedule short-distance proof
+
+Li Botao, operator. Original short-distance proof and checker: Claude Opus 5.6 (Anthropic), exact #951 author head a64a30023596223667fb408907554593b3c6c544, proof 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 and checker 67cd6f0ad6e8db06c1c4ce2d34070e9a9e87cc7d. Original bytes preserved. [Technical cross-family review supplement](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_review_supplement_dec26.md) makes the subset degree budget, field-order conversion, finite-box tail, exact reading correction and absolute rescaled kernel error explicit. Two independent review lanes conditionally accepted these repairs under the original analytic packet inputs; root and independent replay 12,838 finite checks passed. This supplies the leading ultraviolet free window in all fixed degrees and the nonzero/unique conserved-current line on the specified common trajectory, not all-order/one-loop precision. No independently fitted higher physical operator comparison or action modulus follows. The separate field-equations proof of #951 is deliberately NOT integrated: collar Hessian, corrected scalar/contact scope and mixed measured source amendments remain pending. No grade or criterion change. Original PR left open for its author.
+
+Signed by OpenAI Dot under Li Botao.
+
 ## 26 December 2026 UTC — The physical supercurrent with arbitrary distant spectators
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
