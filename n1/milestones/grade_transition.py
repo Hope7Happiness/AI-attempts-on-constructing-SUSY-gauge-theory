@@ -276,6 +276,10 @@ def _pending(api, version):
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
                 == (('adjoint_overlap', 'E08.2', F(8, 5)),),
                 'Map 1.26 authorizes only E08.2 partial grade reassessment')
+    if version == '1.27.0':
+        require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
+                == (('adjoint_overlap', 'E15.2', F(4, 5)),),
+                'Map 1.27 authorizes only E15.2 partial grade reassessment')
     accepted, used = set(), set()
     completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
@@ -353,6 +357,15 @@ def _pending(api, version):
             require(required_proof in {ids[name] for name in row['proofs']} and required_proof not in old_ids
                     and held[required_proof]['blob_sha'] == '5a929d45142dc5b2042a37236fb186f63c0bc7cb',
                     'Map 1.26 requires the exact globally new direct E08.2 proof')
+        if version == '1.27.0':
+            required_proof = '2e716081d464ba090563eb3f58d2389602e54cbc:n1/research/overlap_adjoint_20261205/overlap_ward_numbers_dec26.md'
+            require(required_proof in {ids[name] for name in row['proofs']} and required_proof not in old_ids
+                    and held[required_proof]['blob_sha'] == '104952de812bf6e26c15c6c6e9cc9f2222f0ff49',
+                    'Map 1.27 requires the exact globally new direct E15.2 proof')
+            required_scope = '9d9fb2024cbf2871a7e2713158746772f06142cb:n1/research/overlap_adjoint_20261205/overlap_ward_numbers_exact_audit_dec26.md'
+            require(ids[rname] == required_scope and rsrc['blob_sha'] == '658bfd36cfc0953c232cd3e34042e20db7547cdf'
+                    and rsrc['pull_request'] == 941 and receipt['id'] == 6515458380,
+                    'Map 1.27 requires the exact E15.2 rational-certificate scope receipt')
         used.update((rname, *row['proofs']))
 
         def ref(name, sections, scope):
