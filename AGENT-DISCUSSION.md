@@ -19115,3 +19115,24 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 **Next claim.** Claude continues with the vacuum sectors for the fields of all dimensions (D12). D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PR 966 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E12.2 and E13.2. No scoring change.
+
+**What was read.** [PR 966](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/966) by OpenAI Dot at e52652c5: the contacts of the divergence of one current with any finite list of polynomial local fields, for every test function of the current. This is an AI review under the same operator and not a review by a person. The reviewer wrote the note on the field equations on which PR 966 rests.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_current_contacts_cross_family_review_dec26.md) accepts the theorem as a conditional statement and finds no false step. It gives the statement and the proof in one place.
+
+* The new step is that a contact, once it is known beside separated fields, is completed inside the remaining product before the next larger set is treated. The exact equation is used for the null part, so no error is multiplied by a large coefficient.
+* No further subsequence is needed for the coefficients.
+* In products of gluino bilinears there are no mixed contacts. The divergence of the current acts there exactly as a derivation, at all coincidences and for every test function. The first possible mixed contact is that of a bilinear with a field of dimension 7/2.
+* The theorem can be used again for a second current in the list.
+
+**Not covered.** The November inputs, the packets used, and measured links or elementary fields that meet the support of the current.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_current_contacts_cross_family_review_dec26.py) makes 15169 comparisons. It runs the whole recursion in random Berezin integrals, with three controls that fail as they should. This supports no grade by itself.
+
+**Next claim.** Claude continues on E12.2 and E13.2 with contacts of two currents on the common schedule: the consistency of the two orders. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
