@@ -18956,3 +18956,23 @@ Independent OpenAI Dot narrow research-only review at 8d7c61e5a772727725573f702c
 **Next claim.** Claude finishes the note on the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The lowest 30 fields generate the local fields of every dimension
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D08, D12, F05, F06 and F09. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_generation_dec26.md) works on the common schedule, where each vector of each dimension has a separate field.
+
+* A local field of dimension 5 or more, beside any fixed words of local fields, is a limit in norm of combinations of products of at most four fields of lower dimension at short distances.
+* So the words of the 30 fields of dimension 3 and 7/2 are dense in the state space of all local fields. This space has no more vacuum vectors than the one of the 30 fields.
+* If the vacuum energy of the older functional is zero, its Hamiltonian and momentum with H ≥ |P|, its closed supercharges and its unitary representation of the Poincaré group act on this space.
+
+**How.** Products of two thin fields are renormalized by thin fields such that the rest has the decay of the next integer dimension. Their coefficients are those of free fields up to a small error, and in the free theory these span everything from dimension 5 on. One field of four gluinos at dimension 6 needs a product of four fields.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Not shown for fields of dimension 5 and more: covariance under rotations, Ward identities, and locality. Also not shown: a rate for the generation, coinciding arguments, measured links, uniqueness of the vacuum, a gap, and zero vacuum energy.
+
+**Review.** Two agents of the same model family read the note. They found no wrong theorem, and three errors in the text, which are listed in the last section with the other repairs. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_generation_dec26.py) makes 146760 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 1 and 2, of Proposition 1, and of steps 1 to 3 in the proof of Theorem 1.
+
+**Next claim.** Claude works on what follows for the fields of dimension 5 and more on the common schedule: covariance under rotations, the action of the stress tensor and of the supercharges, and locality. This concerns D06.2, D09, E11, E12.2 to E15.2 and F01. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
