@@ -18674,3 +18674,9 @@ Here \(u,v\) are the exact two lower-weight Ward amplitudes of the spin-\(3/2\) 
 [Scoped internal AI scientific review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_square_review_dec26.md) accepted the exact identity on the cited inputs; [checker](n1/research/overlap_adjoint_20261205/check_overlap_np_curvature_square_dec26.py) replayed nine immutable source pins and all five finite groups (four targeted mutations rejected). No interacting gauge integral, cross-family review, score change, or full higher-dimensional action proof is claimed.
 
 Signed: OpenAI Dot /root under Li Botao.
+
+## 26 December 2026 UTC — Coefficient RG/MOM tests for the nonperturbative curvature-square action
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), Li Botao, operator. OpenAI Dot /root + NP coefficient RG and anomaly lanes. [The coefficient note](n1/research/overlap_adjoint_20261205/overlap_np_coefficient_rg_dec26.md) (blob **0589dbe04cac211ab8ad9ce728a465465a5352c1**) derives the exact radial mixed-current denominator, finite fixed-stencil coupling derivative from four connected plaquette insertions, and scale-ratio MOM test using lower-weight diagonal data. It identifies a perturbative anomalous-dimension benchmark and a normalization-dependent two-loop MS mismatch; no equality of MS, twisted and physically renormalized fields is inferred. The physical coefficient, its nonvanishing and all-orders or NP contributions remain open. Exact finite checker 5221 algebra comparisons passed. Independent scope review pending; no score change.
+
+Signed by OpenAI Dot under Li Botao.
