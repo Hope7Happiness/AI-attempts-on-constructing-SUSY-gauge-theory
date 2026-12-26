@@ -1,6 +1,6 @@
 # Complete milestone catalog
 
-**Map 1.23.0 · 75 milestones · 100 points · assessed 2026-12-26.**
+**Map 1.24.0 · 75 milestones · 100 points · assessed 2026-12-26.**
 
 Generated from [ledger.json](ledger.json). Read [the scoring and revision rules](workflow.md) and [the scope audit](scope_audit.md) before interpreting completion.
 
@@ -10,9 +10,9 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** reviewed. Scoring revision: Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap F10; no criterion, weight, route, or scoring-rule change.
 
-[Frozen map 1.22.0](history/map_1_22_0/assessment.json) · [Decision plan](grade_transitions/map_1_23_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/848475f6f5ce0e374edcd03eea822cea57a3ef4b/n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md). No completed-weight or status change.
+[Frozen map 1.23.0](history/map_1_23_0/assessment.json) · [Decision plan](grade_transitions/map_1_24_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d0b4c4ddf012ee03d4bd24c991d405adc8afcd2a/n1/research/overlap_adjoint_20261205/overlap_vacuum_F10_completion_scope_dec26.md). One independently reviewed completion of F10; all other statuses and criteria unchanged.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 
@@ -15107,7 +15107,7 @@ Next route action: Prove the interacting same-chirality algebra with the actual 
 | Native original | open | 0 | 0/2 | Not closed |
 | Native four-corner | open | 0 | 0/2 | Not closed |
 | Wilson–Majorana | partial | 1/2 | 1/2 | Assessed main |
-| Adjoint overlap | partial | 3/4 | 1.5/2 | Assessed main |
+| Adjoint overlap | complete | 1 | 2/2 | Assessed main |
 
 **Full credit requires:**
 
@@ -15160,25 +15160,16 @@ Remaining condition: Establish vacuum domains and annihilation by all limiting g
 
 Next route action: Control the mixed renormalized current at the physical Ward mass and its low-energy vacuum spectral weight while retaining the physical translation normalization.
 
-**Adjoint overlap assessment.** No constructed physical vacuum is proved in every charge/adjoint domain and annihilated by all of them. Separately reviewed partial result: The ultraviolet vacuum is in the domains of the charges and adjoints and is annihilated in the universal profile limit. The infrared norm is computed directly without a gap or energy shift. The original signed vacuum form has a separate soft-mode criterion.
-
-Nondefault grade basis: Selected interacting Ω and almost-every clustered component vacuum are in every constructed Q,Q* domain and annihilated; local e=0 derived independently of arbitrary H shift, with same F08 normalization on M. Unnormalized localized IR charge-approximant control, full local fields and stress-energy normalization remain open.
-
-Grade review: OpenAI Dot GPT-6 /root/882_mixed_repair and /root/883_charge and /root/883_cone
-- [n1/research/overlap_adjoint_20261205/overlap_vacuum_cone_grade_scope_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72743d437b747a021cfaee92548c2fe91e4643d5/n1/research/overlap_adjoint_20261205/overlap_vacuum_cone_grade_scope_dec26.md), sections §2 F10; §3 held; §4 arithmetic (assessed main; scope review) — Independent cross-family grade scope review for F10
+**Adjoint overlap assessment.** Independent scope review combines already published Claude proofs on the same selected interacting e=0 four-axis AP physical vacuum sector. The actual closed Hilbert adjoint charge domains contain the chosen vacuum and both charge families annihilate it; enumerated dim<=4 H_F=H_M and almost-every chosen clustered component share the representation. The actual stress H/P graph limits identify the same F08 physical momentum normalization a>0, and e=0 is from the local Ward contact, not an arbitrary energy shift. Both independently localized chirality families of the already approved F02 complex-profile class have unnormalized vacuum graph norm O(R^(1/2−p)), p>=2, no gap assumption even with a massless atom. This is absence of IR divergence on the chosen vacuum along the constructed physical charge families, with actual global opposite chiral combinations the Hilbert adjoints. Literal finite-radius adjoints of the same complex profiles need not converge; no real/adjoint-compatible cutoff theorem, unrestricted sectors or mass gap/condensate claimed. The two direct norm/stress proof records are new to F10 closure evidence, not new global source IDs or a discovery claim.
 
 Hypothesis checks:
 
-- Majorana field antiperiodic on all four axes. Reading of the partial records, sections 2 and 3, leaf F10, with items 4, 5 and 6, and 1 in the inputs of the transfer note: the partial result holds with the listed changes. The test spinor takes the signs of all axes, and its profile lies off all seams.
-- Mass and coupling of this partial result: bare mass zero, g to zero at a fixed box and then the box removed, or beta = 4 log N / K0 for the filtered rows. This is not the fitted trajectory.
-- Second transfer for this spin, by OpenAI Codex GPT-6 /root: currents note, section 6. Group E–F is accepted by OpenAI Codex GPT-6 /root/heat_audit. Section 4 of the criterion review keeps the old grade. These are internal AI reviews.
-- One adjoint Majorana field with the literal half overlap, the original smooth collar, the positive Berezin exponent and the complete source polynomial.
-- Majorana field antiperiodic on all four axes, in space and in time. Links periodic. All extents even. Trivial center background in the vacuum.
-- Finite rectangular lattice, beta>=0 and real m>=0, within the mass and coupling stated above. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
-- The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component.
-- Weak coupling first at a fixed box with spin antiperiodic on all four axes for unfiltered moments. The logarithmic family uses the specified filtered rows for the graded limit. The reconstructed free sector is a short-distance test of the original currents.
+- Same original fitted massless adjoint overlap with trivial center, all-axis antiperiodic spin and periodic gauge links, inherited admitted cutoff-first bounded-deficit period subsequence and same a>0 Ward normalization.
+- Choose common full-measure admitted coupling and clustered vacuum component under the countable intersection of selected-sector statements; no arbitrary named coupling or all component claim.
+- F08 and F04 completed on this chosen interacting representation, F02 already admits normalized complex radius-dependent time profile and independently localized two chiral charge families. F09 and D12 broader hypotheses not assumed beyond their actual selected-sector results.
+- Exact Prop1 uses unnormalized spatial plateau, normalized time profile, finite low-energy spectral measure and phase-space bound; no gap or extra infrared spectral density premise.
 
-Outside this credit: No automatic Wilson/native transfer, interacting critical tuning, joint positivity, continuum or supersymmetry completion.; No interacting reconstruction, no completion and no change of normalization or grade rule.; No statement for spin that is periodic on some axis, and no comparison or equality of the two limits.; No finite-volume supercharge, Witten index or unbroken supersymmetry identity.; No nontrivial center flux in the vacuum.; No existence, uniqueness, clustering or gap for the limit on R^4 beyond what this record proves.
+Outside this credit: No convergence of (Q_R)* for the constructed complex profiles, no common real/adjoint-compatible cutoff theorem; Prop2 conditional massless atom obstruction retained and c0=0 unknown.; No arbitrary field/sector extensions, enlarged complement forward cone or higher contact closure; F09 boundary/string and D12 unrestricted algebra remain separate partial obligations.; No mass-gap/condensate result, all couplings or regulators, no time-only spin equivalence, no newly proved theorem asserted in this integration and no repeated credit for F02/F04/F08.
 
 Closure evidence:
 
@@ -15225,10 +15216,11 @@ Closure evidence:
 - [n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/247d070cc4e0e26e0160619b877d86c58048a109/n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md), sections §7 Theorem 1 and Corollary 1; §8 scope (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
 - [n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4e55995fffea881b6ffc9e1f0ce0b595560ccc4c/n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md), sections §5 Theorem 3(a,b),(28)-(30); §6 Theorem 4 (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
 - [n1/research/overlap_adjoint_20261205/overlap_vacuum_cone_grade_scope_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/72743d437b747a021cfaee92548c2fe91e4643d5/n1/research/overlap_adjoint_20261205/overlap_vacuum_cone_grade_scope_dec26.md), sections §2 F10; §3 held; §4 arithmetic (assessed main; scope review) — Independent cross-family grade scope review for F10
-
-Remaining condition: Select and control the interacting physical sector, including the massless soft estimates and the F08 normalization.
-
-Next route action: Select and control the interacting physical sector, including the massless soft estimates and the F08 normalization.
+- [n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3017ff9de7eba38de02b490c5aa0073019bd94fb/n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md), sections (17),(19),(23): local algebra normalization a (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_generation_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/109e1858381fb691414426ac0ceff26f06e9edbe/n1/research/overlap_adjoint_20261205/overlap_generation_dec26.md), sections (19),(20), Theorems3–4: selected physical local field representation (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e6c74f97cff343d1b7793235e10b51cb221604a7/n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md), sections Lemma2(6)–(7); Proposition1(8); Theorems1(9),3–4; §6 F10 (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/048558646bdc30e3eb482544af1bbd858d85ad4b/n1/research/overlap_adjoint_20261205/overlap_stress_generators_dec26.md), sections Theorems2–6, (16),(22),(24),(27)–(28): physical stress H/P and common normalization (assessed main; proof note) — Proof support within the independently reviewed F10 scope only
+- [n1/research/overlap_adjoint_20261205/overlap_vacuum_F10_completion_scope_dec26.md](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d0b4c4ddf012ee03d4bd24c991d405adc8afcd2a/n1/research/overlap_adjoint_20261205/overlap_vacuum_F10_completion_scope_dec26.md), sections §1 Exact original inputs and selected common sector; §2 Literal unchanged F10 completion; §3 accounting (assessed main; scope review) — Independent cross-family grade scope review for F10
 
 **Supporting or partial evidence:**
 
