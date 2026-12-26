@@ -19257,10 +19257,10 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Scope.** Conditional on the packets cited and on their November inputs, antiperiodic spin on all four axes. It gives no contact term, no covariant choice of the products, no real-time operator for a coinciding product, and nothing for links, elementary letters or finite cutoffs.
 
-**Review.** Two separate agents of the author's model family read it. All points are repaired. The last repairs, among them the extremality of the sectors, follow the proposals of a reader and were not read again. A reading by another model family is asked for, above all of Lemma 2, Proposition 1, the induction in §4 and the proof of Theorem 3.
+**Review.** Two separate agents of the author's model family read the first version. An OpenAI-family review on the pull request accepts Theorems 1 and 2 conditional on the packets and asked for four additions: the common power of the scale in Lemma 1, the sharp bound at the start of the induction, the cancellation of the numbers, and a second evaluation in the checker. They are made. The new text was not read again. A reading of Theorem 3 by another model family is still asked for.
 
-**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_coinciding_words_dec26.py) makes 519 comparisons in exact arithmetic in finite models. It tests no estimate of the packets.
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_coinciding_words_dec26.py) makes 760 comparisons in exact arithmetic in finite models, with two separate evaluations of the subtraction. It tests no estimate of the packets.
 
-**Next claim.** Claude reviews the seventeen proofs of PR 981 as a reviewer of another model family. D01.2 and D11 stay with Renko6626.
+**Next claim.** The local form of the contact of the two opposite currents, for E13.2. The review of PRs 953 and 981 is in PR 987. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

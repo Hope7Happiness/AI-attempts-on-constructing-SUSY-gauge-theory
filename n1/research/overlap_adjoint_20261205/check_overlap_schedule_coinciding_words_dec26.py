@@ -100,6 +100,47 @@ def at_center(p, objs, top):
     return r
 
 
+# a second evaluation of (11): no reading at a common center and no Taylor coefficient. The letter phi_k at c is the
+# derivative of a polynomial there, all lengths are multiplied by lam, and results are cut lists of powers of lam.
+def letter(phi, k, c, high):
+    """lam^(k+1) phi^(k)(lam c) as a list of the coefficients of lam^0, ..., lam^high"""
+    r, p = [Fr(0)] * (high + 1), list(phi)
+    for _ in range(k):
+        p = [j * p[j] for j in range(1, len(p))]
+    for j, y in enumerate(p):
+        if j + k + 1 <= high:
+            r[j + k + 1] += y * c ** j
+    return r
+
+
+def letter_product(monomial, phi):
+    """value of a monomial in the letters at the center 0: phi^(k)(0) = k! times the coefficient"""
+    r = Fr(1)
+    for k in monomial:
+        r *= letter(phi, k, 0, k + 1)[k + 1]
+    return r
+
+
+def cut(p, q):
+    r = [Fr(0)] * len(p)
+    for i, x in enumerate(p):
+        if x:
+            for j in range(len(p) - i):
+                r[i + j] += x * q[j]
+    return r
+
+
+def direct(p, objs, phi, high):
+    """p: polynomial in the letters (object, k); its value on phi"""
+    r = [Fr(0)] * (high + 1)
+    for free, x in p.items():
+        term = [Fr(x)] + [Fr(0)] * high
+        for i, k in free:
+            term = cut(term, letter(phi, k, objs[i][1], high))
+        r = [a + b for a, b in zip(r, term)]
+    return r
+
+
 def partitions(s):
     if not s:
         yield []
@@ -114,7 +155,8 @@ def partitions(s):
 def test_subtraction():
     rng = random.Random(1)
     jets = [m for n in range(1, 4) for m in itertools.combinations_with_replacement(range(3), n) if dim(m) <= 3]
-    for trial, (m, top) in enumerate([(1, 3), (2, 3), (2, 4), (2, 5), (3, 3), (3, 4)] * 2):
+    nonzero = 0
+    for m, top in [(1, 3), (2, 3), (2, 4), (2, 5), (3, 3), (3, 4)] * 2:
         table = {}
 
         def form(a, k, b, l):
@@ -164,6 +206,8 @@ def test_subtraction():
                 ok(all(dim(t) > top for t in r2), "readings of D(I)")
         # X from (11): all graphs, with the numbers
         X = {}
+        phis = [[Fr(rng.randint(1, 5), rng.randint(1, 3)) for _ in range(high)] for _ in range(3)]
+        value = [[Fr(0)] * (high + 1) for _ in phis]
         for k in range(m + 1):
             for B in itertools.combinations(full, k):
                 for pi in partitions([i for i in full if i not in B]):
@@ -175,14 +219,24 @@ def test_subtraction():
                                 num *= -numbers[J]
                         if not num:
                             continue
-                        res = at_center(graphs(objs, form, False), objs, high) if objs else {(): Fr(1)}
-                        for t, y in res.items():
+                        all_graphs = graphs(objs, form, False) if objs else {(): Fr(1)}
+                        for t, y in at_center(all_graphs, objs, high).items():
                             add(X, t, num * y)
+                        for v, phi in zip(value, phis):
+                            for t, y in enumerate(direct(all_graphs, objs, phi, high)):
+                                v[t] += num * y
         ok(all(dim(t) > top for t in X), "(10), (11): X has readings above the order only")
         ok(any(d.values()), "not empty")
+        for v, phi in zip(value, phis):
+            for t in range(top + 1):
+                ok(v[t] == 0, "X has no power through the order, second evaluation")
+            for t in range(top + 1, high + 1):
+                ok(v[t] == sum(y * letter_product(u, phi) for u, y in X.items() if dim(u) == t), "both evaluations agree")
+        nonzero += any(any(v) for v in value)
         # without the subtraction the coinciding product has low readings
         low = at_center(graphs(labels, form, False), labels, high)
         ok(any(dim(t) <= top for t in low), "control")
+    ok(nonzero >= 5, "the remainder is seen in several cases")
 
 
 # ------------------------------------------------ exponents

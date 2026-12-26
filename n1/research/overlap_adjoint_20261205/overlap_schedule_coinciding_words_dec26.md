@@ -200,11 +200,11 @@ $O_J$, $J\subset\{1,\dots,m\}$. It depends on the $O_i$ only, and not on the thi
 $$
             \|\varphi_i\|_{C^{\mathsf R}}\le M_{0,q}^{\mathsf R} .                                                                              \tag{9}
 $$
-In the norms of physical units $\varphi_{i,o}$ is then at most
-$M_{0,q}^{2\mathsf R}$. For each nonempty $I\subset\mathbf m=\{1,\dots,m\}$ let $\psi_I$ be a fixed profile with
-$\int\psi_I=1$, such that all $\psi_I$ have pairwise disjoint supports and supports disjoint from $|y|\le\varrho$. Let
-$\varpi$ be a large integer. Put $\varpi_I=\varpi$ if the number of odd labels in $I$ is even, and
-$\varpi_I=\varpi+\frac12$ if it is odd. Let $X_o$ be the coefficient of $\eta_1\cdots\eta_m$ in
+In the norms of physical units $\varphi_{i,o}$ is then at most $M_{0,q}^{2\mathsf R}$. For each nonempty
+$I\subset\mathbf m=\{1,\dots,m\}$ let $\psi_I$ be a fixed profile with $\int\psi_I=1$, such that all $\psi_I$ have
+pairwise disjoint supports and supports disjoint from $|y|\le\varrho$. Let $\varpi$ be a large integer. Put
+$\varpi_I=\varpi$ if the number of odd labels in $I$ is even, and $\varpi_I=\varpi+\frac12$ if it is odd. Let $X_o$ be
+the coefficient of $\eta_1\cdots\eta_m$ in
 $$
    T\exp\Big(\sum_i\eta_iO_i(\varphi_{i,o})-\sum_{I\ne\varnothing}\eta_I\big(O(d_I,\psi_I)_o+N_I\big)\Big),\qquad d_I=d_I(o)\in V_{\le\varpi_I} .                                 \tag{10}
 $$
@@ -227,14 +227,30 @@ $$
 $$
 
 *Proof.* The arrays with the labels $O_i$ alone, for a subset $J\subset I$, are those of Products for the list $O_J$
-with the profiles $\varphi_{i,o}$. (6) there bounds them by $C_JM_{0,s}^{w_J-4+\frac1{20}}$ for unit profiles. This
-gives $M_{0,q}^{C_2}M_{q,s}^{C_2}$. The arrays of one thin field are at most $P_q^C|d_I|M_{q,s}^C$ by Short, Lemma 1
-(a). The array for $\eta_I$ is the sum of the array of $O_I$, that of $O(d_I,\psi_I)$ and arrays of sets that contain
-a thin field $O(d_J,\psi_J)$ and other labels. The last ones arise by the nonlinear steps only, since the thin fields
-have supports disjoint from those of all other labels and so there is no counterterm for such sets. Their entries read
-two supports at a distance of at least $\delta_1a_q$. So the proof of Short, Lemma 1 (b), applies: such an array at
-$s$ is at most $e^{-E_s}$ times the product of the norms of the factors for $s\ge q+K_0$, and the remaining $K_0$
-steps cost $P_q^C$.
+with the profiles $\varphi_{i,o}$. (6) there bounds them by $C_JM_{0,s}^{w_J-4+\frac1{20}}$ for unit profiles. With
+(9) this is at most $M_{0,q}^{C_2'}M_{q,s}^{C_2'}$. The arrays of one thin field are at most $P_q^C|d_I|M_{q,s}^C$ by
+Short, Lemma 1 (a). So there is a number $A=\max(C_1,C_2')$, which does not depend on $\varpi$, such that both kinds
+are at most $M_{0,q}^{A}P_q^CM_{q,s}^C$.
+
+*The common factor.* Put $\widehat D_s(I)=M_{0,q}^{-A|I|}D_s(I)$, and in the same way for the arrays of the sets of
+labels $O_i$ and thin fields that occur in the exponent, where a thin field with the index $J$ counts as $|J|$ labels.
+In each term of the recursion (5) of Products the sets are disjoint and their sizes add up to $|I|$. So the hatted
+arrays obey the same recursion with the same constants, and the factor $M_{0,q}^{A|I|}$ does not enter it. The two
+kinds of arrays above start with hatted norms of at most $P_q^CM_{q,s}^C$. All the following estimates are for the
+hatted arrays. The cover then has to pay for powers of $P_q$, $L$ and $M_{q,s}$ only, and never for a power of
+$M_{0,q}$. So the number $K_0$ of Short, Lemma 1 (b), is the one there and does not depend on $A$. The array for
+$\eta_I$ is the sum of the array of $O_I$, that of $O(d_I,\psi_I)$ and arrays of sets that contain a thin field
+$O(d_J,\psi_J)$ and other labels. The last ones arise by the nonlinear steps only, since the thin fields have supports
+disjoint from those of all other labels. By Products §5 the starting arrays and the local subtractions of such mixed
+sets vanish after the evaluation on the profiles, and only the reference levels of the single groups are used: the
+fixed ones for the lists $O_J$ and $q$ for the thin fields. No counterterm of a mixed set is defined or needed. The
+entries of these sets read two supports at a distance of at least $\delta_1a_q$. So the proof of Short, Lemma 1 (b),
+applies to the hatted arrays: for a mixed set $|\widehat D_s|\le e^{-E_s}$ if $s\ge q+K_0$, and the remaining $K_0$
+steps cost $P_q^C$. Together
+$$
+        |D_s(I)|\le M_{0,q}^{A|I|}\,P_q^C\,M_{q,s}^{C}\qquad(s\ge q) .                                                                   \tag{12a}
+$$
+Since $|I|\le m$, this is (12) with $C_2=mA+1$ by (8).
 
 *The number of derivatives.* The arrays of the lists $O_J$ are bounded in their own norm, with at most $\mathsf R$
 derivatives, and then evaluated on the $\varphi_{i,o}$. This gives powers of $M_{0,q}$ that do not depend on $\varpi$.
@@ -286,16 +302,20 @@ other labels are at most $e^{-E_s}$ times the product of the norms of the factor
 Lemma 1, and $P_q^C$ times this product for the $K_0$ levels before, times the number $CM_{q,s}^4$ of roots. For $s<q$
 use (13). The local subtractions below $q$ contain at most $w_J$ derivatives of the thin profiles. So for fixed $q$
 the $N_I$ are bounded, for all large $N$ and $d$. Only this is used, for the limit below. In §3 the $N_I$ cancel
-exactly. For one label the scalar is subtracted in full. For fixed $q$ let the $d_I(o)$ and $N_I$ converge on a
-further subsequence of cutoffs and periods, for finitely many $o$ and data $\varphi_i$. Then $X_o$ is defined in
-$\omega$, and $\omega$ does not change.
+exactly. For one label the scalar is subtracted in full. In a formula: let $w_s(I)$ be the number that belongs to
+$\eta_I$ at the level $s$, that is, the scalar of the step to $s$ with the local subtraction of that level, and $t(I)$
+the number of Translations (5). At each cutoff and period
+$$
+          N_I=t(I)+\sum_sw_s(I) .                                                                                                       \tag{15a}
+$$
+For fixed $q$ let the $d_I(o)$ and $N_I$ converge on a further subsequence of cutoffs and periods, for finitely many
+$o$ and data $\varphi_i$. Then $X_o$ is defined in $\omega$, and $\omega$ does not change.
 
 ## 3. The estimate in volume
 
 **Proposition 1.** *There is a number $C_5$ that does not depend on $\varpi$ and on the plane, such that for each
 product $W$ with support in $x_4>0$ at a positive distance from $\mathcal U$, for large $q$, all $o$ for which the
-profiles in (10)
-have supports in a fixed compact part of $\mathcal U$, and all $\varphi_i$ with (9)*
+profiles in (10) have supports in a fixed compact part of $\mathcal U$, and all $\varphi_i$ with (9)*
 $$
              \|[X_oW]\|\le C\,M_{0,q}^{\,C_5-\varpi} .                                                                                       \tag{16}
 $$
@@ -331,10 +351,24 @@ where $C$ depends on $\varpi$ but not on $q$. There are no starting terms and no
 Their cover is at least $c_0(m(\mathbf I)-1)M_{0,s}^{19/20}$ for $s\ge l_0$. So (20) there holds, and the choice of
 $l_0$ depends on $\varpi$ and not on $q$.
 
-*Scalars and value.* Those of the thin labels of one cell cancel with the $N_I$, those of one group $W_j$ are bounded
-per cell, and those of several groups sum to at most $Cd^4$, as there. Each term in the coefficient of all labels has
-a weight of at least $\big(\rho^mM_{l_0,q}^{\theta_{\mathbf m}-\epsilon/2}r_{l_0}^{n(W)}\big)^{M_{\rm c}^4}$, by (15).
-So the chessboard estimate gives
+*The numbers of the thin labels.* In the filled torus the exponent has for each cell $c$ the label variables
+$\eta^c_1,\dots,\eta^c_m$, with $\eta^c_I=\prod_{i\in I}\eta^c_i$, and the field
+$-\eta^c_I\big(O(d_I,\psi_I)+N_I\big)$ or its reflected image. By the recursion the arrays and numbers of a set
+$\mathbf I$ of labels depend on the labels in $\mathbf I$ only, and not on the other cells. For $\mathbf I$ inside the
+thin labels of one cell the array is $D_s(I)$, or its image, by the invariance under translations and by Reflection
+§5. So the numbers of these sets are $w_s(I)$ and $t(I)$, or their images, and the images of the $N_I$ belong to them.
+The numbers of odd sets are zero, and the other ones are even, so they commute with everything. So all sets that lie
+inside the thin labels of one cell contribute the factor
+$$
+      \exp\Big\{\sum_c\sum_{I\ne\varnothing}\eta^c_I\Big(t(I)+\sum_sw_s(I)-N_I\Big)\Big\}=1 .                                        \tag{16a}
+$$
+This holds at each cutoff and period, before any limit, and for all levels together. No bound of a single $w_s(I)$ is
+used. What is left are the numbers of one group $W_j$ and those of sets with at least two groups.
+
+*Scalars and value.* Those of one group $W_j$ are bounded per cell, and those of several groups sum to at most $Cd^4$,
+as there. Each term in the coefficient of all labels has a weight of at least
+$\big(\rho^mM_{l_0,q}^{\theta_{\mathbf m}-\epsilon/2}r_{l_0}^{n(W)}\big)^{M_{\rm c}^4}$, by (15). So the chessboard
+estimate gives
 $$
       \|[X_oW]\|\le C\rho^{-m}r_{l_0}^{-n(W)}M_{l_0,q}^{-\theta_{\mathbf m}+\epsilon/2}\le C\,M_{0,q}^{\,mC_6-\varpi} .
 $$
@@ -349,12 +383,24 @@ For $m\ge1$ let $\mathcal K_m$ be the statement of the theorem for all products 
 $m$ fields.
 
 **$\mathcal K_1$.** This is Generation, Theorem 2 (a), with products $W_i$ in the place of words. Its proof uses $W_i$
-in two places. One is Proposition 1 there. It holds for products $W_i$ as in §3. The other one is Step 2 in Generation
-§8, where a null field is a number beside $W_i$. This holds for products $W_i$ by Field equations, Theorem 1, which
-admits coincidences in the words. The proof there does not use Generation. For several planes take in (24) of
-Generation the maximum over all $i$, each norm with the plane of $i$. Proposition 1 there holds for each $i$ with the
-same $X_o$, Step 2 is a statement on $\omega$ alone, and the rest of §8 uses only that (24) is a seminorm that
-vanishes on the admitted combinations.
+in two places. One is Proposition 1 there, with its own bound
+$$
+           \|[X_oW]\|\le CP_q^CM_{0,q}^{-\theta_{\mathbf k}+\epsilon/2} .                                                              \tag{17a}
+$$
+The weaker (16) is not enough here: in Step 5 of Generation §8 the lift and the number of cells cost $M_{0,q}^{w}$,
+and this is paid by $\theta_{\mathbf k}\ge w+1-7\epsilon$. (17a) holds for products $W$ too. The thin labels are those
+of Generation §5, with (16) there, and they are not changed. In (18)–(20) there one changes only the groups of $W$:
+each factor $W_j$ in one cell is one group, with all its labels and coincidences. Its arrays obey the first line of
+Limits (3), where a group may contain coinciding labels, with $\delta=1/(40p)$ and the radii (2) there for the largest
+number $p$ of fields in a factor. So (19) holds with this $\delta$. $m(\mathbf I)$ counts groups and $n(\mathbf I)$
+the labels of $W$. A set with $m$ groups has at most $\max(k,p)\,m$ labels, so the constant in $L^{Cm}$ in (20)
+depends on $p$ and not on $q$. Different groups have positive distances that do not depend on $q$, so (20), the choice
+of $l_0$, $\rho$ and $r_*$, and the sum over the scalars are as there. The numbers of the thin labels cancel as in
+(16a). The other one is Step 2 in Generation §8, where a null field is a number beside $W_i$. This holds for products
+$W_i$ by Field equations, Theorem 1, which admits coincidences in the words. The proof there does not use Generation.
+For several planes take in (24) of Generation the maximum over all $i$, each norm with the plane of $i$. Proposition 1
+there holds for each $i$ with the same $X_o$, Step 2 is a statement on $\omega$ alone, and the rest of §8 uses only
+that (24) is a seminorm that vanishes on the admitted combinations.
 
 **From $\mathcal K_{m-1}$ to $\mathcal K_m$.** It is enough to approximate one completed product
 $P=T(O_1\cdots O_m)(h)$ with support in $\mathcal U$, beside given products $W_i$, by linear combinations of products
@@ -480,11 +526,10 @@ combinations $E_k'$ of lower words with $[E'_k]\to[P']$ and
 $[T_{\sigma e_4}((\theta E)E_k')]\to[T_{\sigma e_4}((\theta E)P')]$. So (17) holds for $E$ and $P'$. Now let $P$ be a
 product too. By Theorem 1 for the product $\theta P$, with the plane $x_4=0$, above which is $x_4<0$ here, and the
 plane $x_4=-\sigma$ with $P'$ as the other factor, there are $E_k$ with $[\theta E_k]\to[\theta P]$ in the space of
-the first plane and
-$[T_{\sigma e_4}((\theta E_k)P')]\to[T_{\sigma e_4}((\theta P)P')]$. The supports of the $\theta E_k$ are in an open
-set around that of $\theta P$ between the two planes. By the sign of $\theta$ in §1 and the graded symmetry the norm
-of $[\theta F]$ for the plane with this orientation is the norm of $[F]$ in $\mathcal H$. So $[E_k]\to[P]$, and (17)
-holds.
+the first plane and $[T_{\sigma e_4}((\theta E_k)P')]\to[T_{\sigma e_4}((\theta P)P')]$. The supports of the
+$\theta E_k$ are in an open set around that of $\theta P$ between the two planes. By the sign of $\theta$ in §1 and
+the graded symmetry the norm of $[\theta F]$ for the plane with this orientation is the norm of $[F]$ in $\mathcal H$.
+So $[E_k]\to[P]$, and (17) holds.
 
 (17) says that
 $\int z(\lambda)\,\langle[P]_\lambda,[P']_\lambda\rangle\,d\mu=\int z(\lambda)\,\omega_\lambda((\theta P)P')\,d\mu$
@@ -559,10 +604,13 @@ coincidences by Translations §4. $\square$
   local polynomial fields. D11 and fields outside of these polynomials are not treated.
 * **D12.** The same note asks for extremality on the larger algebra, for the inheritance by a chosen pure component,
   and for its infrared conditions. For the products of local fields Theorem 3 gives the first for almost every sector.
-  For the second one has to choose the sector in the set of full measure of Theorem 3. [The D12
-  supplement](np-D12-central-sector-selection-boundary-dec27.md), blob **b9eca4d02f930e260e222476bee81e28c995c7cc**,
-  allows this in its §1: further countable tests can be added to its good set. The choice needs the repair in [PR
-  982](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/982). The infrared
+  For the second one has to choose the sector in the set of full measure of Theorem 3. If the selection of D12 is
+  used, in [the adopted form](np-D12-supported-selection-adoption-dec27.md), blob
+  **f0aa2ce1b04dc6c98b0bd6797a25064e0efc42a5**, this set has to be intersected with the good set there **before** the
+  vector for the sector is chosen. [The D12 supplement](np-D12-central-sector-selection-boundary-dec27.md), blob
+  **b9eca4d02f930e260e222476bee81e28c995c7cc**, allows this in its §1: further countable tests can be added to its
+  good set. The choice needs the repair in
+  [PR 982](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/982). The infrared
   conditions are those of §2 of the supplement. They are statements on the space $\mathcal H_\lambda$ and need no
   change.
 * **F01, F05, F06.** The statements on localized charges and commutators in Operators and Sectors hold on the same
@@ -598,12 +646,16 @@ No gate is closed here, and no grade is proposed.
 
     python3 -I -B n1/research/overlap_adjoint_20261205/check_overlap_schedule_coinciding_words_dec26.py
 
-[The checker](check_overlap_schedule_coinciding_words_dec26.py) makes $519$ comparisons in exact arithmetic. It tests
+[The checker](check_overlap_schedule_coinciding_words_dec26.py) makes $760$ comparisons in exact arithmetic. It tests
 
 * the subtraction in (10) and (11) in a free model on the line, for up to three labels of which two are at one point,
   with arbitrary contractions. The vectors $d_I$ are determined one after the other by the vanishing of the readings
   through the order $\varpi$. Then the sum (11) has readings above $\varpi$ only, while the coinciding product alone
-  has lower ones. All labels are even here, so the signs in (11) and the orders $\varpi+\frac12$ are not tested;
+  has lower ones. All labels are even here, so the signs in (11) and the orders $\varpi+\frac12$ are not tested. The
+  same sums are then evaluated in a second way, without the reading at a common center: the letters of each label are
+  the derivatives of a random polynomial at the point of this label, and all lengths are multiplied by $\lambda$. Then
+  $X$ has no power of $\lambda$ through the order $\varpi$. This does not use the Taylor coefficients of the first
+  way;
 * the exponents (15);
 * the cut away from the diagonal in §4, for chains of points with steps just below $a_q/m$. A larger threshold for the
   steps is the control;
@@ -633,10 +685,19 @@ a cross-family review.
   (d)); the choice of a sector and its infrared conditions were not separated; Contacts of PR 981 was cited where it is
   not needed; the limits of (4) were not stated. Theorem 3 (d) follows the argument proposed by this reader.
 * The author replaced one own step in the proof of (17) that needed regularity near equal times.
-* The last repairs, among them Theorem 3 (d), follow the proposals of the second reader. The reader has not read them
-  again.
+* The last repairs of this first version, among them Theorem 3 (d), follow the proposals of the second reader. The
+  reader has not read them again.
+* *A reader of another model family* (OpenAI, [review
+6518015287](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/985#pullrequestreview-6518015287)
+  of the first published version, also an AI review) accepts Theorems 1 and 2 conditional on the packets. It asked for
+  four things. They are done in this version: the common factor $M_{0,q}^{A|I|}$ is taken out before the induction for
+  the mixed sets, with the reference levels of the single groups (Lemma 1, (12a)); the start $\mathcal K_1$ uses the
+  bound (17a) of Generation, with each factor of $W$ as one group; the cancellation of the numbers is written out
+  ((15a), (16a)); and the checker has a second evaluation. A common error in the Taylor coefficients of the first
+  evaluation, which the first checker did not see, is now found. The reader also notes that the choice of a sector for
+  D12 has to be made in the smaller set of full measure. This is in §6. The new text has not been read by the reader.
 
-A reading by another model family is asked for, above all of Lemma 2, Proposition 1, the induction in §4 and the proof
-of Theorem 3.
+The review by the other model family names Theorems 1 and 2. A reading of Theorem 3 by another family is still asked
+for.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
