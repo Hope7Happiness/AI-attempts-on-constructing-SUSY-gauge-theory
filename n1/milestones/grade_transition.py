@@ -24,6 +24,9 @@ COMPLETION_STAGES = {
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
     '1.24.0': (('adjoint_overlap', 'F10', F(2)),),
     '1.29.0': (('adjoint_overlap', 'F09', F(2)),),
+    # Exact four-leaf reviewed frontier.
+    '1.30.0': tuple(('adjoint_overlap', atom, F(weight)) for atom, weight in (
+        ('D03.2.2', '6/5'), ('D09', '2'), ('F01', '1'), ('F05', '2'))),
 }
 COMPLETION_REASONS = {
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
@@ -36,6 +39,8 @@ COMPLETION_REASONS = {
                'no criterion, weight, route, or scoring-rule change.'),
     '1.29.0': ('Cross-family reviewed completion of existing adjoint overlap F09; '
                'no criterion, weight, route, or scoring-rule change.'),
+    '1.30.0': ('Cross-family reviewed completion of the four existing adjoint overlap local hierarchy and '
+               'physical operator obligations; no criterion, weight, route, or scoring-rule change.'),
 }
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
 # Exact signed scientific review preserved in #968; the receipt records the scope adjudication.
@@ -43,6 +48,163 @@ F09_129_ORIGIN = 'd66dfdfc182861d55ea0725a51779b3faa8653a5:n1/research/overlap_a
 F09_129_PROOF = F09_129_ORIGIN + 'np-same-chiral-surface-filter-proof-dec27.md'
 F09_129_SCOPE = F09_129_ORIGIN + 'overlap_common_charges_cross_family_review_dec26.md'
 F09_129_HELD = ["D06.2","D09","D11","E07.2","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]
+# Exact #980 scientific authorization: exact source/receipt pins are now pinned below.
+# Once authorized, each atom maps to a dictionary with proof source IDs ->
+# (blob SHA, PR number, exact proof section), review source ID/blob/PR,
+# receipt ID, exact reviewer name and families, and review_sections.
+# Distinct scope sources and receipts remain required; no shared exception is
+# authorized by this skeleton.
+AUTH_130 = {'D03.2.2': {'proofs': {'9327f144481ac45a29055df2d0aa0bca40092993:n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md': ('405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2',
+                                                                                                                                                   952,
+                                                                                                                                                   'Theorems '
+                                                                                                                                                   '1,3,4,5: '
+                                                                                                                                                   'short-distance '
+                                                                                                                                                   'invertible '
+                                                                                                                                                   'coordinates, '
+                                                                                                                                                   'reflected '
+                                                                                                                                                   'Gram '
+                                                                                                                                                   'and '
+                                                                                                                                                   'conserved '
+                                                                                                                                                   'current '
+                                                                                                                                                   'line '
+                                                                                                                                                   'uniqueness.'),
+                        'c36e0b4c5cb1fb13f1e180425c78e3ab6bfc5bc6:n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md': ('674823e519b703f01a1f50f78ac91f3258a65b38',
+                                                                                                                                                    951,
+                                                                                                                                                    'Theorem '
+                                                                                                                                                    '1, '
+                                                                                                                                                    '(15), '
+                                                                                                                                                    'Corollary '
+                                                                                                                                                    '1 '
+                                                                                                                                                    'and '
+                                                                                                                                                    '(15b): '
+                                                                                                                                                    'exact '
+                                                                                                                                                    'physical '
+                                                                                                                                                    'null '
+                                                                                                                                                    'quotient, '
+                                                                                                                                                    'derivative/profile '
+                                                                                                                                                    'identities '
+                                                                                                                                                    'and '
+                                                                                                                                                    'admitted '
+                                                                                                                                                    'retained-level '
+                                                                                                                                                    'labels.'),
+                        'f23a36a2d1f6bc8ac34d4471d4d6321bbd58ad79:n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md': ('9619a59c52f07cfea9d24405b46bfa1a675e0575',
+                                                                                                                                                 955,
+                                                                                                                                                 'Theorem '
+                                                                                                                                                 '2(a,b,c), '
+                                                                                                                                                 '(9)–(12): '
+                                                                                                                                                 'same-trajectory '
+                                                                                                                                                 'lower '
+                                                                                                                                                 'physical '
+                                                                                                                                                 'comparison, '
+                                                                                                                                                 'bounded '
+                                                                                                                                                 'coordinates, '
+                                                                                                                                                 'onto '
+                                                                                                                                                 'quotient '
+                                                                                                                                                 'and '
+                                                                                                                                                 'exact '
+                                                                                                                                                 'separated '
+                                                                                                                                                 'correspondence.')},
+             'review': ('8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-D03-2-2-dec27.md',
+                        'ec76de7dba97662265106eca141da2f7c50c554d',
+                        980,
+                        6517896318,
+                        'OpenAI Dot GPT-6 /root/944_ward_math',
+                        'OpenAI GPT-6',
+                        'Anthropic Claude',
+                        '§5, all five unchanged D03.2.2 clauses; §1 actual proof/author pins; signed different-family '
+                        'scientific reviewer, exact root-recorder receipt.')},
+ 'D09': {'proofs': {'3d54b9c5889a93bda2add0e76c5637d2919ecc03:n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md': ('5fdc4007b02847b5bae766d53876d553a19fee4e',
+                                                                                                                                          971,
+                                                                                                                                          'Theorems '
+                                                                                                                                          '1–3, '
+                                                                                                                                          'equations '
+                                                                                                                                          '(1)–(7), '
+                                                                                                                                          'Theorem '
+                                                                                                                                          '4, '
+                                                                                                                                          '§8 '
+                                                                                                                                          'electric '
+                                                                                                                                          'limitation: '
+                                                                                                                                          'all-weight '
+                                                                                                                                          'operator '
+                                                                                                                                          'realization, '
+                                                                                                                                          'dense '
+                                                                                                                                          'energy '
+                                                                                                                                          'graph '
+                                                                                                                                          'domain '
+                                                                                                                                          'and '
+                                                                                                                                          'graded '
+                                                                                                                                          'spacelike '
+                                                                                                                                          'locality.')},
+         'review': ('8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-D09-dec27.md',
+                    'a22c0cf2a16629c381af5bcb5ee32cd174ac7859',
+                    980,
+                    6517896399,
+                    'OpenAI Dot GPT-6 /root/944_ward_math',
+                    'OpenAI GPT-6',
+                    'Anthropic Claude',
+                    '§2, unchanged D09 clauses 1–3; §1 exact repaired #971 author proof; signed different-family '
+                    'scientific reviewer, exact root-recorder receipt.')},
+ 'F01': {'proofs': {'3d54b9c5889a93bda2add0e76c5637d2919ecc03:n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md': ('5fdc4007b02847b5bae766d53876d553a19fee4e',
+                                                                                                                                          971,
+                                                                                                                                          'Theorem '
+                                                                                                                                          '2 '
+                                                                                                                                          '(5), '
+                                                                                                                                          'Theorem '
+                                                                                                                                          '3(c), '
+                                                                                                                                          'Theorem '
+                                                                                                                                          '4(b,c) '
+                                                                                                                                          '(9)–(10): '
+                                                                                                                                          'all-weight '
+                                                                                                                                          'common '
+                                                                                                                                          'physical '
+                                                                                                                                          'current '
+                                                                                                                                          'distributions, '
+                                                                                                                                          'full '
+                                                                                                                                          'spinor '
+                                                                                                                                          'localized '
+                                                                                                                                          'operators '
+                                                                                                                                          'and '
+                                                                                                                                          'energy '
+                                                                                                                                          'graph '
+                                                                                                                                          'estimates.')},
+         'review': ('8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-F01-dec27.md',
+                    '74145f31a10c9641ffb3ca5d4bb48083f9a9066e',
+                    980,
+                    6517896530,
+                    'OpenAI Dot GPT-6 /root/944_ward_math',
+                    'OpenAI GPT-6',
+                    'Anthropic Claude',
+                    '§3, unchanged F01 clauses 1–2; §1 exact repaired #971 author and inherited current pins; signed '
+                    'different-family scientific reviewer, exact root-recorder receipt.')},
+ 'F05': {'proofs': {'3d54b9c5889a93bda2add0e76c5637d2919ecc03:n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md': ('5fdc4007b02847b5bae766d53876d553a19fee4e',
+                                                                                                                                          971,
+                                                                                                                                          'Theorems '
+                                                                                                                                          '2,3(c),4(a,b,c) '
+                                                                                                                                          '(5),(8)–(10), '
+                                                                                                                                          'Corollary '
+                                                                                                                                          '1 '
+                                                                                                                                          '(28): '
+                                                                                                                                          'full '
+                                                                                                                                          'local '
+                                                                                                                                          'invariant '
+                                                                                                                                          'domain '
+                                                                                                                                          'and '
+                                                                                                                                          'exact '
+                                                                                                                                          'interleaved '
+                                                                                                                                          'charge-product '
+                                                                                                                                          'graph-limit '
+                                                                                                                                          'exchange.')},
+         'review': ('8b05560ed08307fdd531da433bc59206967755ea:n1/research/overlap_adjoint_20261205/map130-frozen-review-F05-dec27.md',
+                    'a48d89d360433cc401e2b4d1c2672db531005386',
+                    980,
+                    6517896621,
+                    'OpenAI Dot GPT-6 /root/944_ward_math',
+                    'OpenAI GPT-6',
+                    'Anthropic Claude',
+                    '§4, unchanged F05 clauses 1–3; §1 exact repaired #971 author proof and inherited graph/product '
+                    'limits; signed different-family scientific reviewer, exact root-recorder receipt.')}}
+HELD_130 = ["D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
+            "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"]
 # The one explicitly mixed stage uses a single joint cross-family receipt.
 # Other stages retain their own distinct completion-review guards.
 MIXED_128 = (
@@ -173,6 +335,8 @@ def plan_path(api, version):
 
 def plan(api, version=FIRST_VERSION):
     """Read the exact stage descriptor; source/review pin checks occur on replay."""
+    if version == '1.30.0':
+        require(AUTH_130 is not None, 'Map 1.30 scientific authorization is pending')
     raw = plan_path(api, version).read_bytes()
     obj = json.loads(raw, parse_float=F, object_pairs_hook=_object)
     require(isinstance(obj, dict) and set(obj) == PLAN_KEYS, 'invalid grade transition descriptor fields')
@@ -326,6 +490,9 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.30.0':
+        require(set(AUTH_130) == {x[1] for x in authorized} and descriptor['refused'] == HELD_130,
+                'unexpected Map 1.30 exact authorization or held frontier')
     if version == '1.29.0':
         require(descriptor['refused'] == F09_129_HELD, 'unexpected held frontier for Map 1.29')
     if version == '1.28.0':
@@ -400,6 +567,14 @@ def _pending(api, version):
                 and all(_text(x) for x in row['proof_sections'].values())
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
+        if version == '1.30.0':
+            authority = AUTH_130[atom]
+            supplied = {ids[name]: (held[ids[name]]['blob_sha'], held[ids[name]]['pull_request'],
+                                    row['proof_sections'][name]) for name in row['proofs']}
+            require(supplied == authority['proofs'], 'Map 1.30 exact new proof set changed: ' + atom)
+            require((ids[rname], rsrc['blob_sha'], rsrc['pull_request'], receipt['id'],
+                     row['reviewer'], row['reviewer_family'], row['author_family'], row['review_sections'])
+                    == authority['review'], 'Map 1.30 exact signed scope receipt changed: ' + atom)
         if version == '1.29.0':
             supplied = {ids[name]: held[ids[name]]['blob_sha'] for name in row['proofs']}
             require(supplied == {F09_129_PROOF: '2e437203a27458bef6c1961dc0aa23c30f12e3b0'}
@@ -590,6 +765,15 @@ def validate(api, ledger, candidate=False):
                 and after['total_points'] == before['total_points'] == 100
                 and after['explicit_grade_count'] == before['explicit_grade_count'] + explicit_shift,
                 'status, budget, or fractional grade count changed')
+        if version == '1.30.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(31,20)
+                    and after['route_scores'][route] == after['main_only_route_scores'][route] == F(468,5)
+                    and after['route_credit_breakdown'][route]['completed_weight'] == F(399,5)
+                    and after['explicit_grade_count'] == 13
+                    and after['grade_counts'][route] == {'0':0,'1':87,'3/4':13,'1/2':3,'1/4':0}
+                    and all(deltas[r] == 0 for r in deltas if r != route),
+                    'Map 1.30 unexpected authorized arithmetic')
         require(after['assessment_state'] == ('proposed' if candidate else 'reviewed'),
                 'candidate/publication state mismatch')
         return []
