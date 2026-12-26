@@ -58634,8 +58634,8 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Dot GPT-6 /root",
-    "review_status": "pending",
-    "distinct_code_review": "pending",
+    "review_status": "accepted",
+    "distinct_code_review": "accepted",
     "parent_commit": "d559aa53290500195b6f63484a3de6215a0998c5",
     "previous_assessed_main": "2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250",
     "source_main": "d559aa53290500195b6f63484a3de6215a0998c5",
@@ -61783,7 +61783,14 @@
         "status": "complete",
         "prior_status": "partial"
       }
-    ]
+    ],
+    "implementation_review": {
+      "path": "n1/milestones/grade_transitions/map_1_21_0_review.md",
+      "commit": "1b8150a345b5f2fae9cd2e89f98789c04ce99946",
+      "blob_sha": "ce75aa7617c27d9f4de08c17ab58f918d85b5d22",
+      "candidate": "f017ff67d9af6c4058868019442ff5beac88c7c3",
+      "reviewer": "OpenAI Dot GPT-6 /root/882_replay"
+    }
   },
   "scoring_revision_history": [
     {
