@@ -41,6 +41,25 @@ APPROVED_STAGES = {
         "completed": F("59.40"),
         "explicit_grades": 9,
     },
+    "1.16.0": {
+        "predecessor": "1.15.0",
+        "prior_ledger_blob": "c7ecfd9afaa3749409a5cfd63320bac600d12b99",
+        "prior_assessment_blob": "62df68dc83e09626ddfe272ce9e34c88518d7bf3",
+        "prior_test_blob": "9d014ec9d2b62b1cda64a529af32aa049ffbbbb4",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("D08", "adjoint_overlap"): F(2),
+                      ("D12", "adjoint_overlap"): F(1),
+                      ("F04", "adjoint_overlap"): F(1),
+                      ("F08", "adjoint_overlap"): F(2),
+                      ("F09", "adjoint_overlap"): F(2),
+                      ("F10", "adjoint_overlap"): F(2)},
+        "held": {"F05", "F02", "E14.2"},
+        "prior_grades": {("E14.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("82.05"),
+        "score": F("84.55"),
+        "completed": F("59.40"),
+        "explicit_grades": 15,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -59,7 +78,10 @@ APPROVED = APPROVED_STAGES[VERSION]
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
 ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
-HELD_ATOM = sorted(APPROVED["held"])[0]
+# The held-atom mutation must actually change a default-half grade;
+# a previously reviewed 3/4 hold would make that test a no-op.
+HELD_ATOM = next(atom for atom in sorted(APPROVED["held"])
+                 if (atom, ROUTE) not in APPROVED["prior_grades"])
 DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0))
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
