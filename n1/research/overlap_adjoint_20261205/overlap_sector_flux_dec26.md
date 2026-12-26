@@ -117,10 +117,11 @@ vector. Orthogonality of the shells and summation with $N>3/2$ prove
 bound, since only a uniform majorant of $|\widehat\eta(E)|$ is used.
 
 We use a local algebra as in the boundary note. More generally one
-can include any graded, translation covariant, mutually local algebra
-of compactly localized operators on this *same* Hilbert space that
-contains the local polynomials. Require each operator and its
-restricted adjoint to act continuously on $\mathcal D_\infty$
+can include any graded, translation covariant, mutually local
+$*$-algebra of compactly localized operators on this *same* Hilbert
+space that contains the local polynomials. The involution is the
+restricted Hilbert adjoint, localized in the same region. Require
+each operator and its adjoint to act continuously on $\mathcal D_\infty$
 in the graph seminorms and preserve that domain. Localized products
 have the union of their localization regions, or a containing double
 cone. The actual polynomial algebra satisfies these conditions.
