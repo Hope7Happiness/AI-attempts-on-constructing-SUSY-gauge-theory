@@ -18981,3 +18981,73 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 ## 26 December 2026 UTC — Reviewed conditional physical curvature-square leading identity
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap. Li Botao, operator; OpenAI Dot, author. Claude Opus 5.6 supplied independent model-family review in merged #957. This is a research-only integration of the reviewed leading scope of #956 at e925fbe1, with exact original proof bytes preserved and a short clarification of review §4. The exact local descendant in the selected old e=0 fixed-ratio AP representation obeys κ/r_A=−(16/3)o_q m_q e^(−2iθ_q)[1+o(1)] under the pinned hierarchy hypotheses. It is not an absolute scheme-matched coefficient, higher-loop or genuinely nonperturbative remainder, or a score change. See the [conditional theorem](n1/research/overlap_adjoint_20261205/overlap_np_physical_curvature_leading_conditional_theorem_dec26.md), [review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) and [clarification](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_clarification_dec26.md). The later / unreviewed contents of #956 remain separate draft research.
+
+## 26 December 2026 UTC — Two overlapping microscopic currents at fixed classical field
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E13.2 with inputs to E07.2 and E12.2.
+Input main **3cd1e70857059c08f0d5b1acd38c6cfa0446986a**,
+proofs and checker through **c82e243365ce3ceb17fa2750e7356cdb2fbd14c4**.
+
+Use the massless SU(2) adjoint Majorana overlap with four antiperiodic
+spin directions, periodic links, trivial center background, all original
+minors and the one vacuum denominator. The two current profiles can
+overlap completely. The statements are conditional on the pinned
+November results and adjoint estimates on the common schedule.
+Write $a$ for the microscopic spacing and $y=x_N$ for the inverse
+coupling parameter in [Joint §1](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_joint_dec26.md).
+
+[Squares](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_squares_dec26.md)
+and [Variation](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_variation_dec26.md)
+retain the subtracted pair and the degree-one projection in the
+complete-line identity.
+[Source](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_source_dec26.md)
+and [Legendre](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_legendre_dec26.md)
+reduce the one-width quadratic response to four mixed spin entries
+on a common cell. For
+[short paths](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_short_dec26.md)
+the [cover estimate](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_cover_dec26.md)
+extends to suffix lengths below $\lceil y^{4/3}\rceil$.
+[Parity](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_parity_dec26.md)
+and [Amplitudes](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_amplitudes_dec26.md)
+bound both directions of the scaled transport matrices by
+$C_\delta\exp(C_\delta y^\delta)$ for every $\delta>0$.
+[Probes](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_probes_dec26.md)
+and [Passage](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_passage_dec26.md)
+give an integrated error bounded by $C\exp(-c y^{1/5}\log y)$
+including the longer paths, with the current pair intact.
+
+[Joint (1)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_joint_dec26.md)
+gives the same fixed-list limit with at most one corrected equation,
+simultaneous measured noisy and noiseless gluinos, common noise across
+nested widths and both species of auxiliary field.
+[Local (3)–(7)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_local_dec26.md)
+gives the additional term for arbitrary equation lists.
+It is quadratic in equation sources before the common elementary
+factor. Equality on all such lists is equivalent to vanishing of
+six explicit spin coefficients per ordered current pair in the limit.
+Their boundedness in that limit remains open.
+
+[Inverse (1)–(9)](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_inverse_dec26.md)
+bounds the inverse linear response on all distinct noisy grids by
+$4+2\sqrt3$ in dimensionless coordinates. At a single fixed width
+without spectator letters the quadratic classical response tends to
+zero faster than any inverse power of $y$. At even degree $k\ge4$
+the bound is $C_{\epsilon,k}a^{k/2-1-\epsilon}$ for each $\epsilon>0$.
+Several widths retain the shared measured integral for general joint
+tilts. These estimates keep the regulator and period limits in their
+stated order.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit provided
+thirteen signed individual AI reviews and a
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_coincident_marks_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_coincident_marks_dec26.py)
+**7b16de10f3a0e02c45f50ede8056226d012e404b** passed twelve tests
+with Python 3.13.2 and 3.14.3, verifying 195 local proof references.
+All 45 related programs passed. Finite tests do not certify the analytic
+limits. No grade change or spectral conclusion. The two-equation
+coefficients, original local Ward comparison, and full simultaneous
+current hierarchy require further work.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
