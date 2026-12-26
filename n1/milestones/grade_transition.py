@@ -18,9 +18,16 @@ FIRST_VERSION = '1.14.0'
 ACTIVE = ('wilson_majorana', 'adjoint_overlap')
 REASON = ('Cross-family reviewed non-default partial grades on existing route(s); '
           'no criterion, status, weight, or completed-weight change.')
-COMPLETION_VERSION = '1.20.0'
-COMPLETION_REASON = ('Cross-family reviewed completion of existing adjoint overlap F02; '
-                     'no criterion, weight, route, or scoring-rule change.')
+COMPLETION_STAGES = {
+    '1.20.0': (('adjoint_overlap', 'F02', F(2)),),
+    '1.21.0': (('adjoint_overlap', 'F04', F(1)), ('adjoint_overlap', 'F08', F(2))),
+}
+COMPLETION_REASONS = {
+    '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
+               'no criterion, weight, route, or scoring-rule change.'),
+    '1.21.0': ('Cross-family reviewed completion of existing adjoint overlap F04 and F08; '
+               'no criterion, weight, route, or scoring-rule change.'),
+}
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}
 HEX = re.compile(r'[0-9a-f]{40}\Z')
 VERSION = re.compile(r'1\.([1-9][0-9]*)\.0\Z')
@@ -232,17 +239,20 @@ def _pending(api, version):
         criteria_and_decisions_blob=api['git_blob'](plan_path(api, version).read_bytes()),
         previous_route_scores_rational=old_assessment['route_scores_rational'],
         previous_main_only_route_scores_rational=old_assessment['main_only_route_scores_rational'],
-        accounting_change_reason=COMPLETION_REASON if version == COMPLETION_VERSION else REASON, prior_graded_revision=copy.deepcopy(prior),
+        accounting_change_reason=COMPLETION_REASONS.get(version, REASON), prior_graded_revision=copy.deepcopy(prior),
         arithmetic_receipt=ids[descriptor['decisions'][0]['review']], proof_decisions=[],
     )
     leaves = {part['id']: (part, weight) for m in ledger['milestones'] for part, weight in api['atomic_entries'](m)}
     require(len(leaves) == 103 and sum((weight for _, weight in leaves.values()), F(0)) == 100,
             'wrong original atomic frontier or weight budget')
     require(set(descriptor['refused']) <= set(leaves), 'unknown refused atom')
-    completion = version == COMPLETION_VERSION
+    authorized = COMPLETION_STAGES.get(version, ())
+    completion = bool(authorized)
     if completion:
-        require(len(descriptor['decisions']) == 1, 'Map 1.20 authorizes singleton F02 completion only')
+        require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
+                'unexpected authorized completion frontier for ' + version)
     accepted, used = set(), set()
+    completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
         require(isinstance(row, dict) and set(row) == DECISION_KEYS | (COMPLETION_KEYS if completion else set()), 'invalid decision fields')
         atom, route = row['atom'], row['route']
@@ -253,12 +263,12 @@ def _pending(api, version):
         part, weight = leaves[atom]
         state = part['routes'][route]
         if completion:
-            require(target == ('adjoint_overlap', 'F02') and weight == F(row['weight']) == 2
+            require((route, atom, weight) in authorized and weight == F(row['weight'])
                     and row['status'] == 'complete' and state['status'] == 'partial'
                     and F(row['prior_grade']) == api['grade_of'](state) == F(3, 4)
                     and F(row['grade']) == 1 and api['on_main'](state, held)
                     and all(k in state for k in api['GRADE_FIELDS'])
-                    and state['grade_review']['evidence'], 'Map 1.20 requires reviewed F02 partial 3/4 only')
+                    and state['grade_review']['evidence'], 'completion requires reviewed authorized partial 3/4: ' + atom)
             for key in ('hypothesis_checks', 'excluded_claims'):
                 require(isinstance(row[key], list) and row[key] and all(_text(item) for item in row[key]),
                         'missing completion ' + key)
@@ -290,6 +300,10 @@ def _pending(api, version):
                 and all(held[ids[name]]['kind'] == 'proof_note' for name in row['proofs']),
                 'missing direct proof or proof sections: ' + atom)
         if completion:
+            require(ids[rname] not in completion_reviews and receipt['id'] not in completion_receipts,
+                    'completion requires a distinct scope receipt per atom')
+            completion_reviews.add(ids[rname])
+            completion_receipts.add(receipt['id'])
             require(any(ids[name] not in old_ids for name in row['proofs']),
                     'completion requires a new direct proof')
         used.update((rname, *row['proofs']))
@@ -376,7 +390,7 @@ def validate(api, ledger, candidate=False):
         require(api['exact_json'](ledger) == api['exact_json'](expected),
                 'unexpected change to pinned grade-transition replay')
         after = api['assess_graded'](ledger)
-        completion = version == COMPLETION_VERSION
+        completion = version in COMPLETION_STAGES
         deltas = {r: F(0) for r in before['route_scores']}
         for x in changes:
             deltas[x['route']] += x['weight'] * (x['grade'] - x['previous_grade'])
@@ -403,14 +417,14 @@ def validate(api, ledger, candidate=False):
         expected_counts = {key: copy.deepcopy(before[key]) for key in ('status_counts', 'atomic_status_counts')}
         if completion:
             for counts in expected_counts.values():
-                counts['adjoint_overlap']['partial'] -= 1
-                counts['adjoint_overlap']['complete'] += 1
+                counts['adjoint_overlap']['partial'] -= len(COMPLETION_STAGES[version])
+                counts['adjoint_overlap']['complete'] += len(COMPLETION_STAGES[version])
         require(after['status_counts'] == expected_counts['status_counts']
                 and after['atomic_status_counts'] == expected_counts['atomic_status_counts']
                 and after['atomic_gate_count'] == before['atomic_gate_count'] == 103
                 and after['milestone_count'] == before['milestone_count'] == 75
                 and after['total_points'] == before['total_points'] == 100
-                and after['explicit_grade_count'] == before['explicit_grade_count'] + (-1 if completion else len(changes)),
+                and after['explicit_grade_count'] == before['explicit_grade_count'] + (-len(changes) if completion else len(changes)),
                 'status, budget, or fractional grade count changed')
         require(after['assessment_state'] == ('proposed' if candidate else 'reviewed'),
                 'candidate/publication state mismatch')
