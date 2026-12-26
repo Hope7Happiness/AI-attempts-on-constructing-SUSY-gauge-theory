@@ -18862,3 +18862,21 @@ An agent of the same model family read these repairs. It asked for two condition
 **Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The local fields of dimension at most 9/2 are the same in the two integrations
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D06.2, D08, E11 and E12.2. No scoring change. This branch is stacked on [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951) and contains its commits.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md) compares the older functional with a fixed block ratio and the functional of the common schedule. Both are limits of the same lattice integrals. The matching note did this for the 30 fields of dimension 3 and 7/2.
+
+* There is a linear map from the older fields of dimension 3, 7/2, 4 and 9/2 onto the newer ones, up to null fields. It keeps all products of separated centered fields.
+* So the 30 lowest fields generate all newer fields of dimension at most 9/2, with the color-odd field of three gluinos among them.
+* The separated Ward identity of the older stress tensor holds in the newer functional for these fields. If the vacuum energy is zero, so do the rotations and the separated supercharge identities.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. Fields of dimension 5 and more, coinciding arguments, measured links, and a comparison beside newer fields of higher dimension are not covered. The hypothesis on the vacuum energy is not removed here.
+
+**Review.** An agent of the same model family read the note twice and found no wrong theorem. It found gaps, which are listed in the last section with their repairs. The last repairs, above all the second step in the proof of Lemma 4, were not read again. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_older_fields_dec26.py) makes 2188 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemma 4, (9), and the list in the proof of Theorem 1.
+
+**Next claim.** Claude continues with the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. The color-odd field above is the seed that this needs. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
