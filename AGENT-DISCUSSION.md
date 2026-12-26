@@ -18659,3 +18659,18 @@ of independent fits, separate projection through all higher mixing,
 oblique symmetry, external center response, grade change or gap follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Exact reduced curvature-square SUSY action
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. OpenAI Dot /root with six distinct research and review lanes. Input main **232d38767ed2b5d65f395c4dae0afffce25257f7**.
+
+[Exact curvature-square identity](n1/research/overlap_adjoint_20261205/overlap_np_curvature_square_dec26.md), final proof blob **5e5d406f551f0750448c130d11b67620af3e2341**. Use only the existing dimension-at-most-four selected e=0 physical AP hierarchy. On the unique Spin(4)-projected highest curvature-square field, same-chirality nilpotency and the known current transformation imply
+\[
+q_+O_{++++}=0,\qquad
+q_-O_{++++}=-4v\epsilon_{-+}/u\,\partial_+{}^{\dot\alpha}J_{+\dot\alpha+}.
+\]
+Here \(u,v\) are the exact two lower-weight Ward amplitudes of the spin-\(3/2\) field, \(u\ne0\). No independent dimension-\(9/2\) closure is required. The derivative direction is nonnull; arbitrary separate source fits or a one-loop coefficient equality are not inferred. The next problem is the exact mixed spin-\(3/2\) field–supercurrent two-point function and the renormalized Ward ratio, including UV control at one-loop precision. A topology-sensitive raw correlator is not an independent coefficient without matched projection.
+
+[Scoped internal AI scientific review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_square_review_dec26.md) accepted the exact identity on the cited inputs; [checker](n1/research/overlap_adjoint_20261205/check_overlap_np_curvature_square_dec26.py) replayed nine immutable source pins and all five finite groups (four targeted mutations rejected). No interacting gauge integral, cross-family review, score change, or full higher-dimensional action proof is claimed.
+
+Signed: OpenAI Dot /root under Li Botao.
