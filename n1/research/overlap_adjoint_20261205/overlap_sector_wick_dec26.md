@@ -54,6 +54,8 @@ by a general four by four spin matrix $S(x,y)$ continuous off the
 diagonal and satisfying $S(y,x)^T=-S(x,y)$. The color metric is the
 given adjoint dot. At each point allow arbitrary numerical linear
 combinations of all six singlet bilinears and arbitrary scalar additions.
+For distributional comparisons require measurable coefficients and
+locally integrable mean and pair densities off the pair diagonal.
 There are no derivatives or additional species in this comparison.
 
 For spin components $i<j$ in $\{1,2,3,4\}$ use the ordered pair
@@ -309,6 +311,19 @@ Substitution gives (10). At fixed sufficiently large $q$ the four
 points are distinct at fixed physical distances. No value at a
 coincidence enters this computation. $\square$
 
+**Representatives.** Suppose that (1) holds only almost everywhere
+for a continuous representative of the connected pair matrix on open
+sets of strictly ordered times. This covers measurable mixing.
+In disjoint small neighborhoods of the four points every pair used
+in (4) stays strictly time ordered. By Fubini each of the four
+exceptional pair sets lifts to a null set of quadruples. Approach
+the four points through the common full-measure set. If the limiting
+pair matrices are invertible, all four are invertible eventually.
+Equation (2) for (4) then vanishes at the limit by continuity.
+This applies to the representative from (8) as well as to the
+target if the two distributions agree. The argument for (3) needs
+only two pairs and constant mixing.
+
 **Fixed profiles.** There is also a finite list of *smooth* separated
 pair measurements excluding simultaneous matching by every comparison
 (1) whose six measured fields satisfy (8) in the same reflection
@@ -340,8 +355,9 @@ the stated comparison data. It imposes no forward cone on a
 finite torus.
 
 Without (8) for the comparison, the exact point identity still
-excludes equality as distributions on all separated products since
-the candidate is continuous there. No uniform finite resolution for
+excludes equality as distributions on all separated products. Equality of
+locally integrable densities as distributions would give equality
+almost everywhere, to which the preceding argument applies. No uniform finite resolution for
 arbitrary continuous covariances is inferred. Convex mixtures of
 different Gaussian covariances need not satisfy (1), which is
 nonlinear. The argument does not exclude several independent species,
