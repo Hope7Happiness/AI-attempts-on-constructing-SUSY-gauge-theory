@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.26.0 · assessed 2026-12-26.**
 
-**Map 1.26.0: graded credit; assessment state: proposed.**
+**Map 1.26.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent nondefault partial-grade reassessments**
 
 [Frozen map 1.25.0](history/map_1_25_0/assessment.json) · [Decision plan](grade_transitions/map_1_26_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c46c42b56a5df5032195b7c496b35a73014f3d5a/n1/research/overlap_adjoint_20261205/overlap_breaking_E08_2_grade_scope_dec26.md)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The reviewed records remain partial; their unchanged atomic weights multiply the new grades. The completed-weight, scoring rule, routes and acceptance conditions stay unchanged.
 
