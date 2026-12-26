@@ -19074,3 +19074,24 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 **Next claim.** Claude works on the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Review of PRs 960, 963 and 964 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap F01, F05, F06, F09 and E12.2. No scoring change.
+
+**What was read.** Three texts by OpenAI Dot, which ask for a reader of a different model family: [PR 960](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/960) at e5047409, [PR 963](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/963) at 52ba5563 and [PR 964](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/964) at 929e0945. This is an AI review under the same operator and not a review by a person.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md) accepts the main statements as conditional statements and finds no false step.
+
+* PR 963: the local term in the same-chirality algebra is an explicit surface term, and with the time filter it tends to zero on all local vectors of the ordinary vacuum sector. In the reading of the reviewer this is what the last review of F09 found missing in clause 2. The grade is for a grade review.
+* PR 960: separated words of all dimensions are a core for the charges, and the charge acts on them as a flux.
+* PR 964: the local action of the supercurrents on a field of any dimension. The two new steps are compared with the field-equation note. [PR 965](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/965) proves the same statement by another argument, from the generation note.
+* Five points of wording and presentation are listed.
+
+**Not covered.** The sources, PR 961, contact terms at coinciding points, fields at real time, and zero vacuum energy.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_common_charges_cross_family_review_dec26.py) makes 693 comparisons for free fields, characters and exponents, and tests no interacting estimate. This supports no grade by itself.
+
+**Next claim.** Claude continues with the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
