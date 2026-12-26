@@ -21,17 +21,52 @@ from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VERSION = "1.14.0"
-ROUTE, ATOM = "adjoint_overlap", "E14.2"
-STEM = "map_1_14_0"
+# Independent publication-stage authorization. Keep this small stage table
+# distinct from the proposal being tested; an edited proposal cannot select
+# its own approved atom/weight set or expected score. Historical versions keep
+# their exact old tests in their pinned archive.
+APPROVED_STAGES = {
+    "1.15.0": {
+        "predecessor": "1.14.0",
+        "prior_ledger_blob": "6293dd4584f7315c489bdeee0f7e748816e09d97",
+        "prior_assessment_blob": "c3e7f80902b5248fe30d30ca3159b1598a053604",
+        "prior_test_blob": "03f01c3a2fec529dda8a305bea0f0e10a83f4a33",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("E12.2", "adjoint_overlap"): F(8, 5),
+                      ("E16.2", "adjoint_overlap"): F(4, 5)},
+        "held": {"D06.2", "E13.2", "E14.2", "E15.2"},
+        "prior_grades": {("E14.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("81.45"),
+        "score": F("82.05"),
+        "completed": F("59.40"),
+        "explicit_grades": 9,
+    },
+}
+CANDIDATE = "--candidate" in sys.argv
+if CANDIDATE:
+    sys.argv.remove("--candidate")
+if "--version" in sys.argv:
+    i = sys.argv.index("--version")
+    VERSION = sys.argv[i + 1]
+    del sys.argv[i:i + 2]
+else:
+    # Before review the live ledger may still be the frozen predecessor. CI
+    # without --candidate must dispatch from the actual reviewed live ledger.
+    VERSION = (max(APPROVED_STAGES, key=lambda v: tuple(map(int, v.split("."))))
+               if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
+assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
+APPROVED = APPROVED_STAGES[VERSION]
+PREDECESSOR = APPROVED["predecessor"]
+ROUTE = "adjoint_overlap"
+ATOM = next(atom for atom, route in APPROVED["decisions"] if route == ROUTE)
+HELD_ATOM = sorted(APPROVED["held"])[0]
+DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0))
+STEM = "map_" + VERSION.replace(".", "_")
+PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
 PLAN = "n1/milestones/grade_transitions/" + STEM + ".json"
 SOURCES = "n1/milestones/grade_transitions/" + STEM + "_sources.json"
 RECEIPT = "n1/milestones/grade_transitions/" + STEM + "_receipt.json"
 REVIEW_PIN = "n1/milestones/grade_transitions/" + STEM + "_implementation_pin.json"
-CANDIDATE = "--candidate" in sys.argv
-if CANDIDATE:
-    sys.argv.remove("--candidate")
-
 
 def read(path):
     return json.loads(path.read_bytes(), parse_float=F)
@@ -132,7 +167,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         main = cls.plan["source_main"]["commit"]
         cls.pending_project.update(observed_main=main, snapshot_date=cls.plan["date"])
         cls.pending_project["milestone_source"] = dict(
-            commit="0" * 40, branch="dot/map-1-14-grade-transition", pull_request=0,
+            commit="0" * 40, branch="dot/map-" + VERSION.rsplit(".", 1)[0].replace(".", "-") + "-grade-transition", pull_request=0,
             assessment_path="n1/milestones/assessment.json",
             assessment_blob=manager.git_blob(assessment_bytes), assessed_main=main,
             proof_commit=main, pending_pins=["commit", "pull_request"],
@@ -160,13 +195,24 @@ class IncrementalGradeTransition(unittest.TestCase):
 
     def test_archived_inputs_and_workflow_exact(self):
         _, frozen = history["verified_archive"](ROOT, self.plan)
-        self.assertEqual(history["archived_suite"](frozen, "1.13.0"), history["HISTORICAL_113"])
+        self.assertEqual(history["archived_suite"](frozen, PREDECESSOR),
+                         history["HISTORICAL_113"] if PREDECESSOR == "1.13.0"
+                         else history["SUCCESSOR_SUITE"])
         self.assertEqual(len(history["HISTORICAL_113"]), 11)
+        self.assertEqual(len(history["SUCCESSOR_SUITE"]), 4)
         self.assertEqual(len(frozen), len(self.plan["archive"]))
         self.assertEqual(manager.git_blob(frozen["n1/milestones/ledger.json"].read_bytes()),
-                         "2bdbc78f6950f589ac2075776b2a417f21aea216")
+                         APPROVED["prior_ledger_blob"])
         self.assertEqual(manager.git_blob(frozen["n1/milestones/assessment.json"].read_bytes()),
-                         "bde8b1d9342d42a749cdd7020c311d90746b675b")
+                         APPROVED["prior_assessment_blob"])
+        self.assertEqual(manager.git_blob(frozen["n1/milestones/test_grade_transition.py"].read_bytes()),
+                         APPROVED["prior_test_blob"])
+        self.assertEqual(manager.git_blob(frozen[".github/workflows/coordination.yml"].read_bytes()),
+                         APPROVED["prior_workflow_blob"])
+        # The historical runner must recurse into the prior exact workflow,
+        # whose own first step replays Map 1.13 with actual Git provenance.
+        self.assertEqual(history["archived_suite"](frozen, PREDECESSOR)[0],
+                         ("n1/milestones/replay_grade_history.py", "--require-git", "--jobs", "2"))
         # Fail closed on an archive descriptor that omits the old reviewed program.
         bad = copy.deepcopy(self.plan)
         del bad["archive"]["n1/milestones/manage.py"]
@@ -175,15 +221,22 @@ class IncrementalGradeTransition(unittest.TestCase):
 
     def test_exact_authorized_recount_and_criteria(self):
         self.assertEqual(self.plan["version"], VERSION)
-        self.assertEqual([row["atom"] for row in self.plan["decisions"]], [ATOM])
-        self.assertEqual(set(self.plan["refused"]), {"D06.2", "E12.2", "E13.2", "E15.2"})
+        self.assertEqual(self.plan["predecessor"], PREDECESSOR)
+        rows = {(row["atom"], row["route"]): row for row in self.plan["decisions"]}
+        self.assertEqual(len(rows), len(self.plan["decisions"]))
+        self.assertEqual({k: F(row["weight"]) for k, row in rows.items()},
+                         APPROVED["decisions"])
+        self.assertEqual(set(self.plan["refused"]), APPROVED["held"])
         after = self.pending_assessment
         self.assertEqual(after["assessment_state"], "proposed")
-        self.assertEqual(after["route_scores"][ROUTE], F("81.45"))
-        self.assertEqual(after["main_only_route_scores"][ROUTE], F("81.45"))
-        self.assertEqual(after["route_credit_breakdown"][ROUTE]["completed_weight"], F("59.40"))
-        self.assertEqual(after["explicit_grade_count"], 7)
-        self.assertEqual(after["route_scores"][ROUTE] - self.before_assessment["route_scores"][ROUTE], F(1, 5))
+        self.assertEqual(self.before_assessment["route_scores"][ROUTE], APPROVED["prior_score"])
+        self.assertEqual(after["route_scores"][ROUTE], APPROVED["score"])
+        self.assertEqual(after["main_only_route_scores"][ROUTE], APPROVED["score"])
+        self.assertEqual(after["route_credit_breakdown"][ROUTE]["completed_weight"],
+                         APPROVED["completed"])
+        self.assertEqual(after["explicit_grade_count"], APPROVED["explicit_grades"])
+        self.assertEqual(after["route_scores"][ROUTE] - self.before_assessment["route_scores"][ROUTE],
+                         DELTA)
         self.assertEqual(after["atomic_gate_count"], 103)
         self.assertEqual(after["total_points"], 100)
         self.assertEqual(after["status_counts"], self.before_assessment["status_counts"])
@@ -206,19 +259,35 @@ class IncrementalGradeTransition(unittest.TestCase):
                              {k: v for k, v in old_node.items() if k != "routes"})
             for route, state in node["routes"].items():
                 prior = old_node["routes"][route]
-                if (atom, route) == (ATOM, ROUTE):
+                if (atom, route) in APPROVED["decisions"]:
                     self.assertEqual(manager.grade_of(prior), F(1, 2))
                     self.assertEqual(manager.grade_of(state), F(3, 4))
                     self.assertEqual(state["status"], prior["status"])
                     self.assertEqual(state["closure_evidence"][:len(prior["closure_evidence"])],
                                      prior["closure_evidence"])
-                    self.assertEqual(len(state["closure_evidence"]) - len(prior["closure_evidence"]), 2)
+                    row = rows[(atom, route)]
+                    names = [*row["proofs"], row["review"]]
+                    prior_ids = {item["source"] for item in prior["closure_evidence"]}
+                    expected_added = []
+                    for name in names:
+                        source_id = self.plan["sources"][name]["id"]
+                        if source_id not in prior_ids:
+                            expected_added.append(source_id)
+                            prior_ids.add(source_id)
+                    self.assertEqual([item["source"] for item in state["closure_evidence"]
+                                      [len(prior["closure_evidence"]):]], expected_added)
+                    self.assertEqual(state["grade_basis"], row["grade_basis"])
+                    self.assertEqual(state["grade_review"]["reviewer"], row["reviewer"])
                 else:
                     self.assertEqual(state, prior, (atom, route))
+        for (atom, route), grade in APPROVED["prior_grades"].items():
+            self.assertEqual(manager.grade_of(previous[atom][0]["routes"][route]), grade)
+            self.assertEqual(current[atom][0]["routes"][route],
+                             previous[atom][0]["routes"][route])
         self.assertEqual(self.pending["evidence"][:len(self.before["evidence"])], self.before["evidence"])
         audit = after["physical_supplier_audit"]
         self.assertEqual(audit["scope_grade_score_increment_rational"][ROUTE],
-                         {"numerator": 1, "denominator": 5})
+                         {"numerator": DELTA.numerator, "denominator": DELTA.denominator})
         self.assertEqual(audit["new_mathematical_score_increment_rational"][ROUTE],
                          {"numerator": 0, "denominator": 1})
         self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
@@ -242,7 +311,7 @@ class IncrementalGradeTransition(unittest.TestCase):
 
     def test_malformed_decisions_rejected(self):
         def change_atom(p):
-            p["decisions"][0]["atom"] = "E12.2"
+            p["decisions"][0]["atom"] = HELD_ATOM
         def duplicate(p):
             p["decisions"].append(copy.deepcopy(p["decisions"][0]))
         def set_row(field, value):
@@ -250,7 +319,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         mutations = [
             ("held atom", change_atom),
             ("duplicate decision", duplicate),
-            ("altered weight", set_row("weight", "8/5")),
+            ("altered weight", set_row("weight", str(F(self.plan["decisions"][0]["weight"]) + F(1, 5)))),
             ("status completion", set_row("status", "complete")),
             ("grade completion", set_row("grade", "1")),
             ("wrong prior grade", set_row("prior_grade", "1/4")),
@@ -260,7 +329,7 @@ class IncrementalGradeTransition(unittest.TestCase):
             ("no proof references", set_row("proofs", [])),
             ("wrong proof section", set_row("proof_sections", {})),
             ("missing scope receipt", set_row("review_receipt", {})),
-            ("refusal overlap", lambda p: p["refused"].append(ATOM)),
+            ("refusal overlap", lambda p: p["refused"].append(p["decisions"][0]["atom"])),
         ]
         with self.fixture_modules():
             self.assertEqual(engine["validate"](vars(manager), self.pending, candidate=True), [])
@@ -283,7 +352,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 with self.subTest(path=source["path"]), altered(file, file.read_bytes() + b"\n"):
                     with self.assertRaises(ValueError):
                         pin_api["verify_sources"](self.plan, root=self.fixture)
-            archive = self.fixture / "n1/milestones/history/map_1_13_0"
+            archive = self.fixture / "n1/milestones/history" / PRIOR_STEM
             file = archive / "assessment.json"
             with altered(file, file.read_bytes() + b"\n"):
                 with self.assertRaises(ValueError):
@@ -308,7 +377,9 @@ class IncrementalGradeTransition(unittest.TestCase):
             self.assertIn(proof["commit"], original_pin["origins"])
             self.assertIn(scope["commit"], original_pin["origins"])
             relabelled_pin = copy.deepcopy(original_pin)
-            del relabelled_pin["origins"][scope["commit"]]
+            if not any(src["commit"] == scope["commit"] and name != scope_name
+                       for name, src in self.plan["sources"].items()):
+                del relabelled_pin["origins"][scope["commit"]]
 
             def relabel_ancestor(descriptor):
                 record = descriptor["sources"][scope_name]
@@ -327,9 +398,9 @@ class IncrementalGradeTransition(unittest.TestCase):
     def test_unreviewed_ledger_changes_rejected(self):
         mutations = (
             ("changed completion", lambda d: leaf_records(d)[ATOM][0]["routes"][ROUTE].update(status="complete")),
-            ("unapproved held atom", lambda d: leaf_records(d)["E12.2"][0]["routes"][ROUTE].update(grade=F(3, 4))),
+            ("unapproved held atom", lambda d: leaf_records(d)[HELD_ATOM][0]["routes"][ROUTE].update(grade=F(3, 4))),
             ("rewritten original criterion", lambda d: leaf_records(d)[ATOM][0]["acceptance"].append("forged criterion")),
-            ("rewritten prior grade basis", lambda d: leaf_records(d)["D04.2"][0]["routes"][ROUTE].update(grade_basis="forged")),
+            ("rewritten prior grade basis", lambda d: leaf_records(d)["E14.2"][0]["routes"][ROUTE].update(grade_basis="forged")),
             ("source deleted", lambda d: d["evidence"].pop()),
             ("forged reviewer approval", lambda d: d["scoring_revision"].update(review_status="accepted")),
         )
@@ -348,7 +419,7 @@ class IncrementalGradeTransition(unittest.TestCase):
             routes = set(self.pending_assessment["route_scores"])
             old = independent["validate_transition"](vars(coord), self.pending_assessment,
                     routes, self.pending_project, candidate=True, published=False)
-            self.assertEqual(old["map_version"], "1.13.0")
+            self.assertEqual(old["map_version"], PREDECESSOR)
             with self.assertRaises((coord.Invalid, ValueError)):
                 independent["validate_transition"](vars(coord), self.pending_assessment,
                         routes, self.pending_project, candidate=False, published=False)
@@ -356,10 +427,10 @@ class IncrementalGradeTransition(unittest.TestCase):
                 independent["validate_transition"](vars(coord), self.pending_assessment,
                         routes, self.pending_project, candidate=True, published=True)
             for name, edit in (
-                ("graded total", lambda a: a["route_scores"].update({ROUTE: F("81.85")})),
+                ("graded total", lambda a: a["route_scores"].update({ROUTE: APPROVED["score"] + F(1, 5)})),
                 ("completed weight", lambda a: a["route_credit_breakdown"][ROUTE].update(completed_weight=F(60))),
                 ("wrong scope audit", lambda a: a["physical_supplier_audit"]["scope_grade_score_increment_rational"]
-                                                .update({ROUTE: {"numerator": 3, "denominator": 5}})),
+                                                .update({ROUTE: {"numerator": 99, "denominator": 5}})),
                 ("false full closure", lambda a: a.update(assessment_state="reviewed")),
             ):
                 bad = copy.deepcopy(self.pending_assessment)
@@ -400,7 +471,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                          manager.git_blob((manager.exact_json(self.pending) + "\n").encode()))
         self.assertEqual(verified["blobs"]["n1/milestones/assessment.json"],
                          manager.git_blob((manager.exact_json(self.pending_assessment) + "\n").encode()))
-        for field, value in (("candidate", "c" * 40), ("reviewer", "/root/map114_history_tests"),
+        for field, value in (("candidate", "c" * 40), ("reviewer", self.plan["implementation_authors"][0]),
                              ("commit", "0" * 40)):
             record_path = self.fixture / RECEIPT
             changed = read(record_path)
