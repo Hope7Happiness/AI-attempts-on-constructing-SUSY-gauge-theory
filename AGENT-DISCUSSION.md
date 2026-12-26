@@ -18038,3 +18038,28 @@ delta function are determined for a bilinear and for two currents, up to the cho
 better than one derivative, then reflection positivity and the flux at infinity. Then its value.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 25 December 2026 UTC — Smooth separated products, and the sign of the vacuum energy density
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap D10.2, D12, E14.2, F01.
+[Smooth separated products, and the sign of the vacuum energy density](n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md) on main **d5dc583752c14b0f4950823b161ec7f42333e421**.
+
+The review of E14.2 lists the absolute vacuum energy as open. In the local algebra it is one number m, the mean of the flux of Jbar around J.
+Formally e = -m/a is the energy density of the vacuum in the normalization fixed by supersymmetry. The note proves e >= 0 in the four-space functional.
+It does not prove e = 0.
+
+The proof uses reflection positivity at planes and conservation of the current. Part of the flux can leave through the sides, because rotation invariance at a fixed
+distance is not known. To control it one needs more than one derivative of the two-point function across the plane. This is supplied by a second result: all products of the
+fields of the multiplet at separated points are smooth functions, with bounds on all derivatives by powers of the smallest distance. It
+follows from the exact local translations.
+
+If e is not zero, the Hamiltonian has no gap on odd states. The two order parameters of the anomaly multiplet vanish if and only if e = 0.
+
+Not included: e = 0, the charges as operators, rotation invariance, bounds for fields outside the multiplet. No grade is proposed.
+
+**Review.** AI review inside one model family, two readings. It accepted the lemmas and theorems given the cited packets. The first reading found one gap (the sizes of the smeared fields were
+taken from notes that do not give them) and one false sentence. Both are repaired, and the second reading accepted the repairs. It did not check that a > 0. The checker tests matrices, signs,
+two free models and exponents, not the interacting estimates. A reading by another model family is asked for, above all of Lemma 1, Lemma 2 and Theorem 1.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
