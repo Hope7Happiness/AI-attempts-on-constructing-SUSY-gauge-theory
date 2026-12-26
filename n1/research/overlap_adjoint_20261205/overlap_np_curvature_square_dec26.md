@@ -57,6 +57,8 @@ q_+A=-q_-q_+K_{+++}=-u q_-O_{++++}.
 \]
 Algebra (17) with both undotted indices \(+\) implies \(q_+R_{+\dot\beta}=J_{+\dot\beta+}\). Derivatives commute with local flux (integration by parts on the test profiles). Thus \(q_+U_{++}=\partial_+{}^{\dot\beta}J_{+\dot\beta+}\); substituting proves (2). The same nilpotency gives \(q_+O=0\) without any statement about the polynomial realization of a general weight-\(9/2\) field. In fact \(q_- \partial_+{}^{\dot\beta}J_{+\dot\beta+}=0\) follows separately from (33) and \(\partial_+{}^{\dot\beta}\partial_{+\dot\beta}=0\), the commuting symmetric derivatives contracted antisymmetrically.
 
+The current derivative on the right is itself nonnull. Algebra (7) and Theorem 2 give a nonzero normalized free highest component \(F_{++}\bar\lambda_{\dot\alpha}\). For free lightlike momenta \(k=\lambda\widetilde\lambda\), \(l=\mu\widetilde\mu\), its ordinary derivative has a two-particle amplitude proportional to \(\lambda_+^3[\widetilde\lambda,\widetilde\mu]\ne0\) generically (the derivative on the second spinor contracts \(\widetilde\mu\) with itself). Smearing the derivative on the profile of the already constructed current and applying the leading free comparison establishes nonnullness without a new dimension-\(9/2\) polynomial fit.
+
 These equalities hold in the separated functional with the same spectators and, by Generation Thm 4 and its common domain, as the stated localized physical commutator identities. They do not identify arbitrary coincident products in another independent scheme. In particular a total local derivative is not discarded.
 
 ## 3. An exact coefficient requiring only the already constructed fields
