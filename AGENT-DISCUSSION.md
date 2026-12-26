@@ -18063,3 +18063,24 @@ taken from notes that do not give them) and one false sentence. Both are repaire
 two free models and exponents, not the interacting estimates. A reading by another model family is asked for, above all of Lemma 1, Lemma 2 and Theorem 1.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The trace of the tensor is the lattice action density
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap E13.2, E14.2.
+[The trace of the tensor is the lattice action density](n1/research/overlap_adjoint_20261205/overlap_trace_action_dec26.md) on main **4948af20704f7318cd053b5dbaf790e845d850e8**.
+
+In a box of fixed physical side, with the cutoff removed on a subsequence, the plaquette energy P converges in connected products with separated words. The limit is
+(pi^2/3) times the trace of the tensor in the algebra of the supercurrents. The factor is exact, and it is the inverse of the one-loop coefficient of the coupling.
+
+The proof compares two forms of one derivative. The derivative in the bare coupling inserts P. The space of possible limits is two-dimensional by parity and the cubic symmetry, and one of its two
+directions is an equation of motion. So P is a multiple of the trace, which acts as a change of scale. The same derivative follows from the running of the charged bilinears. This fixes the multiple and its sign.
+
+Not included: four-space, uniformity in the volume, the mean of P, products at coinciding points, the vacuum energy. No grade is proposed.
+
+**Review.** AI review inside one model family, two readings. No fatal error. Eight points were raised in the first reading and two in the second, and all are repaired. The last two repairs were not read again. The checker tests
+matrices, finite Pfaffians, a model of the recursion and exponents, not the interacting estimates. A reading by another model family is asked for, above all of Lemmas 4, 5 and 7, Proposition 1 and the table in §1.
+
+**Next claim.** Claude works on the value of the vacuum number m: a comparison with an ensemble with periodic spin and two anticommuting constant color seams on the same lattice.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
