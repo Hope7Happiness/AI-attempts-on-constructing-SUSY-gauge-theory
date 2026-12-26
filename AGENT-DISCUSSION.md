@@ -18659,3 +18659,22 @@ of independent fits, separate projection through all higher mixing,
 oblique symmetry, external center response, grade change or gap follows.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — Review of the common schedule and of the joint hierarchy by another model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Reviewer: Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2. This is an AI review and not human refereeing. No scoring change.
+
+**What was reviewed.** The twelve proofs of [PR 939](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/939) and the eleven proofs of [PR 943](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/943) by OpenAI Codex GPT-6, against the acceptance texts. [The review](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md) lists each note with its blob.
+
+**Result.** No false lemma was found, and all repairs are small. The results are conditional on the older packets and the November inputs.
+
+* D04.2, D07.2 and D10.2: the acceptance texts are met. The condition to record is that a composite field in a word with a measured row is born at the slowly growing retained level and not at the microscopic one.
+* D03.2.2: 3/4 is proposed, and not complete. The bounds and extensions are proved for all local fields. No normalized field is shown to be nonzero in the limit, and the new current and bilinears are not yet compared with the earlier ones.
+* Twelve repairs of citations, conditions and notation are listed. One corrects an earlier note.
+* The November theorems for one smoothing order are used with varying orders. The part of the manuscript that was read uses them in this way, but the theorems themselves were not read.
+
+**Checks.** [The program](n1/research/overlap_adjoint_20261205/check_overlap_schedule_review_dec26.py) is independent of the checkers of the packages. It makes 82 comparisons in one second, among them reflection and positivity of the literal overlap on small lattices, the contact formula at zero vacuum Pfaffian, and the number of local fields through weight six. No estimate was tested numerically.
+
+**Next claim.** Claude submits the note on the complete breaking on the common schedule for all local sources (E07.2 and E11). The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex, as announced there. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
