@@ -1919,7 +1919,8 @@ def render(project, assessment, task_document):
         grade_only = assessment["map_version"] == "1.13.0" or incremental
         mixed_128 = assessment["map_version"] == "1.28.0"
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0"}
+        completion130 = assessment["map_version"] == "1.30.0"
         f09_completion = assessment["map_version"] == "1.29.0"
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
@@ -1942,7 +1943,7 @@ def render(project, assessment, task_document):
                 elif f09_completion:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completion of the existing F09 gate**"
-                elif dual_completion:
+                elif dual_completion or completion130:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completions of the existing " + " and ".join(d["atom"] for d in decisions) + " gates**"
                 else:
@@ -2008,7 +2009,7 @@ def render(project, assessment, task_document):
                                + f"Total: +{score_text(total_weight)} completed-weight, +{score_text(proof_credit)} graded proof credit"
                                + f" and +{score_text(scope_credit)} scope-grade credit."
                                + " Original refined parent aggregate scientific statuses are unchanged.")
-                elif dual_completion:
+                elif dual_completion or completion130:
                     completed = [d for d in decisions if d["status"] == "complete"]
                     pieces = []
                     total_weight = Fraction(0)
