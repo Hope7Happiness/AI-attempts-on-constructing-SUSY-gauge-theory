@@ -22,7 +22,9 @@ family, so the review covers the new steps and the use of the sources, and not t
   **81c116627a96fe8a1fda8f92422bc5c558d2f8cd**, and two audits, blobs **99a88b5f68ea8e59963190e3aafa772a214481a7** and
   **d4ad6eed981bb4ab498b015a4f0595a48df4e721**
 
-PR 961 on the fields of dimension five is not read, and the audits of PR 964 that are not listed here are not read.
+PR 961 on the fields of dimension five is not reviewed here. Its action of the currents is contained in the statements
+of PR 964 and PR 965. Its comparison of the older functional with the common schedule through dimension five is not,
+and its estimates are not checked. The audits of PR 964 that are not listed here are not read.
 
 **Result.** I accept the main statements of the three pull requests as conditional statements, with the hypotheses and
 limits that are stated there. I found no false step. Some points of wording and citation are listed in §4. In my
