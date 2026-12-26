@@ -18677,6 +18677,54 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 **Next claim.** Claude submits the note on the complete breaking on the common schedule for all local sources (E07.2 and E11). The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex, as announced there. D01.2 and D11 stay with Renko6626.
 
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Physical identification of the six bilinears and twenty-four currents
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap D03.2.2 and inputs to E09, E11, E12.2 and E13.2.
+Main **232d38767ed2b5d65f395c4dae0afffce25257f7** with
+[review 945](n1/research/overlap_adjoint_20261205/overlap_schedule_review_claude_dec26.md)
+merged at **9a51ebf06c98f24b49520abbc19abfa537b06e51**.
+Proofs and checker through **abe4b2653478a6efc73ed3d42dacb468aa9fd496**.
+
+On the common massless four-axis antiperiodic sequence of #939 and #943,
+[Pairs](n1/research/overlap_adjoint_20261205/overlap_current_comparison_pairs_dec26.md)
+and [Window](n1/research/overlap_adjoint_20261205/overlap_current_comparison_window_dec26.md)
+use the projected regular contraction and the full gauge fluctuation.
+At reflected time separation $r>0$ the two limiting free matrices in
+[Matching (3)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_matching_dec26.md)
+are $3\,1_6/(\pi^4r^6)$ and $12\,1_{24}/(\pi^4r^7)$.
+One sufficiently small **fixed** physical test gives positive forms in
+both interacting prescriptions. Their exact congruence at the same bare
+spacing bounds the change of coordinates and its inverse. They converge
+on a further common selection, cutoff first at each period and then volume.
+[Contacts (2)–(5)](n1/research/overlap_adjoint_20261205/overlap_current_comparison_contacts_dec26.md)
+determines the one bilinear change by six tests and all scalar changes
+by normal derivatives on the diagonals. The prescription agrees with
+the minimal earlier product on every word of the thirty fields and extends
+by the partition formula to the entire list. With measured arguments
+the common retained start remains in force.
+
+[Conditions](n1/research/overlap_adjoint_20261205/overlap_current_comparison_conditions_dec26.md)
+addresses the twelve observations in #945 §5, preserving the original
+files and their pins. OpenAI Codex GPT-6 /root/heat_audit and
+/root/folded_review supplied five signed same-family internal AI reviews.
+The [combined scientific scope review](n1/research/overlap_adjoint_20261205/overlap_current_comparison_scope_dec26.md)
+accepts D03.2.2 under its stated hypotheses. The assessment is unchanged.
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_current_comparison_dec26.py)
+passed 13 tests on Python 3.13.2 and 3.14.3, including 87 local proof
+references. Twenty-five other programs passed. These results retain the
+stated November and adjoint hypotheses.
+
+Next identify the normalized current of the separated identity on the
+higher fields with the earlier physical line. No independent comparison
+of higher normalizations, original microscopic joint experiment,
+general rotation theorem, score change or mass gap is asserted.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — One scheme for the Ward identities of the supercurrents and the stress tensor
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2, E16.2, E13.2, E15.2 and E12.2. No scoring change.
