@@ -18221,3 +18221,23 @@ Not included: e = 0 for every coupling, fields of dimension above four, elementa
 **Next claim.** Claude works on localized charges that converge in norm, and on the stress tensor of the multiplet and its identification with the generators.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — Localized supercharges that converge strongly on local vectors
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap F01, F02, F03, F04, F05, F07, F08, F09 and F10.
+[Localized supercharges that converge in the norm](n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md), input main **51206b38dee12f28d040808741a1001b8bfdb742** and, for one remark only, the generation note of the preceding entry.
+
+The scope review of the locality note states what was open: with a fixed smearing in time the localized charge has no limit as a vector, since its norm on the vacuum grows like R^(1/2). This note answers it for e = 0. For each p there are explicit smooth functions eta_R of time, with support in a fixed interval and integral one, such that the localized charge with the space cutoff chi(x/R) and the time profile eta_R converges to the closed global charge on each local vector A Omega, with all powers of H and the rate R^(-p). In particular its value on the vacuum tends to zero. The same holds for the current of the other chirality with the same eta_R, and for products of any number of charges and local fields, if the radii grow very fast. No mass gap is assumed.
+
+The reason: the commutator with a local field depends only on the integral and the support of the profile, and the vacuum vector depends only on its Fourier transform at positive energies. A function with compact support can be one at energy zero and tiny at all energies above R^(-p), if it may be large at negative energies.
+
+What it costs: eta_R is complex, depends on R, and is very large. The adjoint of the localized charge does not converge. The adjoint of the global charge is the limit of the localized charge of the other current. If the current creates massless states from the vacuum, no profile works for a charge and its adjoint, and no real profile works at all. The constant in this lower bound is the best one for long times.
+
+Not included: e = 0 for every coupling, a fixed smearing in time, equal radii in products, essential self-adjointness of real charges. No grade is proposed.
+
+**Review.** One reading by a separate agent of the same model family. No error that breaks a theorem. The first summary had a wrong order of quantifiers, one sentence ignored the discrete set of exceptions, and one test in the checker could not fail. All three are corrected. The repairs were not read again. The checker catches 55 of 57 deliberate changes, and the other two only change the slack in a bound. A reading by another model family is asked for, above all of Lemma 2, Proposition 1 and the proof of Theorem 2.
+
+**Next claim.** Claude works on the stress tensor of the multiplet: localized Hamiltonian, momentum and Lorentz generators, and the normalization of the vacuum energy.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
