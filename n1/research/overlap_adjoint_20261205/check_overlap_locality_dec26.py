@@ -166,6 +166,7 @@ def step(x):
 
 
 def local_charge():
+    ok(np.array_equal(step(np.array([0., 1., 2., 3.])), [1., 1., 0., 0.]), "cutoff plateau and support")
     pts, wt = sphere()
     for _ in range(30):
         k = RNG.normal(size=3)
@@ -245,6 +246,10 @@ def neighbours():
                 for k in (j - 1, j + 1):
                     if 0 <= k < n - 1:
                         swapped[k] = moved[k] + moved[j]
+                # Reconstruct the exchanged differences independently from the ordered points.
+                points = np.vstack([np.zeros((1, 4), complex), np.cumsum(moved, axis=0)])
+                points[[j, j + 1]] = points[[j + 1, j]]
+                ok(np.allclose(swapped, np.diff(points, axis=0), rtol=1e-12, atol=1e-12), "exchanged adjacent differences")
                 ok(not forward(moved[j]), "not in the first tube")
                 moved = swapped
             ok(all(forward(v) for v in moved), "in the tube")
@@ -280,6 +285,12 @@ def shells():
     eta = np.sinc(p / 2 / np.pi)**2
     amp = {r: np.where(p * r < 150, r**3 * transform(x, chi, np.minimum(p * r, 150)), 0) * eta * p
            for r in (10., 100., 1000., 10000.)}
+    # An independent absolute normalization at R=10, rather than only shell scaling.
+    i = np.argmin(np.abs(p - .7))
+    qx, qw = np.polynomial.legendre.leggauss(400)
+    qx = qx + 1
+    expected = 1e3 * p[i] * np.sinc(p[i] / (2 * np.pi))**2 * 4 * np.pi * np.sum(qw * step(qx) * qx**2 * np.sinc(10 * p[i] * qx / np.pi))
+    ok(abs(amp[10.][i] - expected) < 2e-6 * abs(expected), "absolute shell amplitude with time smearing")
     vol = 4 * np.pi * p**2 * dp
     pair = lambda f, g: np.sum(vol * f * g)
     local = np.where(p < 1, 1 / np.sqrt(2 * np.pi * p), 0)          # weight delta^2 in |p| < delta
