@@ -39,7 +39,7 @@ gluinos are conserved separately.
 > $$
 >       j_\mu=\sum_\alpha\zeta_\alpha J_{\mu\alpha}+\sum_{\dot\alpha}\bar\zeta_{\dot\alpha}\bar J_{\mu\dot\alpha}+\sum_\nu b_\nu\Theta_{\mu\nu}+\sum_\rho\partial_\rho\Sigma_{[\mu\rho]} ,
 > $$
-> **up to null fields and numbers, with constants $\zeta,\bar\zeta,b$ and bilinears $\Sigma_{[\mu\rho]}$. A symmetric conserved tensor of dimension four is a multiple of $\Theta$, up to a multiple of $\delta_{\mu\nu}$.**
+> **up to null fields and numbers, with constants $\zeta,\bar\zeta,b$ and bilinears $\Sigma_{[\mu\rho]}$. A symmetric conserved tensor of dimension four is a multiple of $\Theta$, up to a constant symmetric matrix $C_{\mu\nu}$. If the means are covariant, $C_{\mu\nu}=c\,\delta_{\mu\nu}$.**
 
 So conservation leaves only the span of the four components $J_\alpha,\bar J_{\dot\alpha}$ in dimension
 $\frac72$, and there is no improvement of $J$. If the current is in addition a covariant spinor, one
@@ -619,8 +619,9 @@ $\bar J_{\dot\alpha}$ transform by inequivalent representations. $\square$
 
 **Corollary 2 (symmetric tensors).** *Let $\tau_{\mu\nu}=\tau_{\nu\mu}\in\mathcal V/\mathcal N$
 with $\partial_\mu\tau_{\mu\nu}=0$ at separated points. Then $\tau=b\,\Theta$ with a number $b$.
-No covariance is assumed. All fields have mean zero here. Without this convention a multiple of
-$\delta_{\mu\nu}$ can be added.*
+No covariance is assumed. All fields have mean zero here. Without this convention any constant
+symmetric matrix $C_{\mu\nu}$ times the identity can be added. It is $c\,\delta_{\mu\nu}$ if the
+means are covariant under $\mathsf G$.*
 
 *Proof.* For each $\nu$ the current $\tau_{\cdot\nu}$ is conserved. So by Theorems 1 and 2
 $$
@@ -702,9 +703,9 @@ products note.
   scheme, for any extension of the products to coinciding points. The action on fields outside
   $\mathfrak M$ is not computed here.
 * **E14.2.** Among the tensors of dimension at most four the stress tensor is unique up to its
-  normalization, a number times $\delta_{\mu\nu}$ and the $36$ improvements
-  $\partial_\rho\Sigma_{[\mu\rho]}$. If it is symmetric there are no improvements. There is no
-  separate conserved energy of gluons or gluinos.
+  normalization, a constant matrix, which is a number times $\delta_{\mu\nu}$ if the means are
+  covariant, and the $36$ improvements $\partial_\rho\Sigma_{[\mu\rho]}$. If it is symmetric there
+  are no improvements. There is no separate conserved energy of gluons or gluinos.
 * **F01.** The localized charges of the charges note are made with the only possible current of
   dimension at most four, up to its normalization.
 
@@ -765,6 +766,12 @@ tests in Corollary 3. It also asked for arguments in Lemma 4 (the meaning of
 $\mathsf t_\nu\Lambda$), Lemma 8, the pairs of §6 and (21), and for another reference in §7 (c).
 All of this is corrected in this version. The corrected passages had no second reading.
 
-A reading inside one model family supports no grade. A review by another model family is needed,
-mainly of Lemma 4, Lemma 7, which goes through the proof of Proposition 2 of the generation note
-for a larger $K$, and §7.
+A reading inside one model family supports no grade. After that OpenAI Dot, which is of another
+model family, reviewed the version of commit e0b2d339
+([review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/926)).
+It reports that the theorems, Lemmas 4, 7, 8, 9 and §§7, 8 pass under the cited estimates, and
+that it reproduced the finite counts with its own program. It asked for one correction: without
+the convention of mean zero the constant in Corollary 2 is an arbitrary symmetric matrix, and a
+multiple of $\delta_{\mu\nu}$ only for covariant means. This is corrected in the introduction, in
+Corollary 2 and in §9. The proofs are unchanged. It keeps the grades of E09, E12.2, E14.2 and F01
+at $3/4$.
