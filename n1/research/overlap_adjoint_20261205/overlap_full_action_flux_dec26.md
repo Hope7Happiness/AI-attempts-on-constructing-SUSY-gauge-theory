@@ -21,7 +21,7 @@ Retain the hypotheses of the following adjoint results.
   **405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2**.
 * [Translations (1)](overlap_schedule_translations_dec26.md)
   **5f988c639db34254db83b538ce41e709b3d2a66e**.
-* [Limits (1)](overlap_schedule_limits_dec26.md)
+* [Limits §§1, 4 and (8)](overlap_schedule_limits_dec26.md)
   **6cb1cb6755310124994ad9b99596bf95b2c66336**.
 * [Line §§1–4](overlap_physical_current_line_dec26.md)
   **033ce6d20691f5d7dcf0cb69eda3142b63755f15**.
@@ -201,7 +201,8 @@ the sum over its positions of replacing the
 corresponding test by its derivative in direction
 $\nu$, with $D_\nu 1=0$. This operation on tests
 has no minus sign. Translation invariance and
-Limits (1) give
+the four-space seminorm in Limits §§1, 4, (8),
+as extended in Short §1, give
 $$
           \omega((D_\nu E)W)=-\omega(E D_\nu W).                     \tag{5}
 $$

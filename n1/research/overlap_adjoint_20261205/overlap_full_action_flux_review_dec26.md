@@ -9,7 +9,7 @@ reviewer. I also reviewed portions of the preceding current
 comparison and microscopic marks work.
 
 **ACCEPT [Flux (1)–(6)](overlap_full_action_flux_dec26.md)**
-at **99cdda97c5c505404b478e2cc3aa4b325adb47c3** for separated
+at **9316e4b64ba9e0dbcae94c8efed73b8657c4bad3** for separated
 local polynomial words under its stated hypotheses. I checked
 twelve local inputs on main **8fe34ccf818e7750409273e3bd343a27caa83c1f**
 and the additional [Selection](overlap_full_action_selection_dec26.md)
@@ -98,8 +98,12 @@ of all profiles by $g(\cdot-v)$ gives
 $\omega(A D_\nu W)=-\omega((D_\nu A)W)$ by
 [Translations (1)](overlap_schedule_translations_dec26.md)
 **5f988c639db34254db83b538ce41e709b3d2a66e** and the compact
-test seminorm of [Limits (1)](overlap_schedule_limits_dec26.md)
-**6cb1cb6755310124994ad9b99596bf95b2c66336**. This includes
+test seminorm of [Limits §§1, 4 and (8)](overlap_schedule_limits_dec26.md)
+**6cb1cb6755310124994ad9b99596bf95b2c66336**. The bound
+at the cutoff limits is uniform in large periods and passes
+to four-space. Short §1 retains this estimate for all
+derivative columns. Translation is differentiable in that
+test topology for the given smooth compact profiles. This includes
 the constant mean and $W=1$. The middle expression requires
 no convergence of differentiated approximants.
 
