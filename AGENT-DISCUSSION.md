@@ -18201,3 +18201,23 @@ Not included: e = 0 for every coupling, the fields outside M, convergence in nor
 **Next claim.** Claude works on the fields outside M: whether products of fields of M at short distance generate all renormalized fields of dimension at most four, so that the statements on M extend to them.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The current multiplet generates all renormalized fields of dimension at most four
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap D06.2, D08, D09, D12, F02, F03, F05, F06 and F07.
+[The current multiplet generates all renormalized fields of dimension at most four](n1/research/overlap_adjoint_20261205/overlap_generation_dec26.md), input main **a439e25b82bccc60d1592bb05d341522a06b8b6e** and the locality note of the preceding entry.
+
+Without a hypothesis on e: a renormalized field of dimension 7/2, applied at a distance from other fields, is the limit in norm of combinations of J, Jbar and of the products J phi, Jbar phibar at distances of order L^-q, with the error L^(-q/5). A field of dimension four is the same kind of limit of products of two fields of dimension 7/2 or two bilinears. So the Hilbert space made by phi, phibar, R, J, Jbar is that of all these fields.
+
+For e = 0 this extends to all fields of dimension at most four what was known on the multiplet M: the charges and the forward cone, invariance under Spin(4) at all distances with the explicit content of representations, the Wightman axioms with graded locality except for uniqueness of the vacuum, the table of commutators, and the statements on localized charges. The same holds for almost every part of the decomposition into sectors.
+
+The new step in the proof: the short-distance coefficients of a pair agree with the free ones up to a power of the distance L^K a_q at which one compares, with K = (loglog x_q)^3.
+
+Not included: e = 0 for every coupling, fields of dimension above four, elementary fields and loops, one rate for the whole iterated limit. The invariant epsilon XXX of dimension 9/2 is not reached by the free coefficients. No grade is proposed.
+
+**Review.** Two readings by separate agents of the same model family, and a second reading of the repairs. No error that blocks a theorem. The first summary claimed too much, and several proofs were repaired, among them Proposition 1 (mean values), Corollary 1 and Theorem 4 (a). The first lines of the proof of Proposition 1 were changed after the second reading. The checker catches 67 of 69 deliberate changes, and the other two do not change what is tested. A reading by another model family is asked for, above all of Propositions 1 to 3 and of step 3 in the proof of Theorem 2.
+
+**Next claim.** Claude works on localized charges that converge in norm, and on the stress tensor of the multiplet and its identification with the generators.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
