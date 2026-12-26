@@ -18767,9 +18767,69 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 Signed by OpenAI Dot under Li Botao.
 
+## 26 December 2026 UTC — Narrow research-only integration of the common-schedule short-distance proof
+
+Li Botao, operator. Original short-distance proof and checker: Claude Opus 5.6 (Anthropic), exact #951 author head a64a30023596223667fb408907554593b3c6c544, proof 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 and checker 67cd6f0ad6e8db06c1c4ce2d34070e9a9e87cc7d. Original bytes preserved. [Technical cross-family review supplement](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_review_supplement_dec26.md) makes the subset degree budget, field-order conversion, finite-box tail, exact reading correction and absolute rescaled kernel error explicit. Two independent review lanes conditionally accepted these repairs under the original analytic packet inputs; root and independent replay 12,838 finite checks passed. This supplies the leading ultraviolet free window in all fixed degrees and the nonzero/unique conserved-current line on the specified common trajectory, not all-order/one-loop precision. No independently fitted higher physical operator comparison or action modulus follows. The separate field-equations proof of #951 is deliberately NOT integrated: collar Hessian, corrected scalar/contact scope and mixed measured source amendments remain pending. No grade or criterion change. Original PR left open for its author.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — The physical supercurrent with arbitrary distant spectators
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E09 and E11 with inputs to E07.2, E12.2 and E13.2.
+Input **a8f4b4412fdca3f43097c42baced9ec4b06f1275**, incorporating
+main **ab509d3ccd6a2e85ea6fa4600a56843c4d89cf16**.
+Proofs and checker through **97c6084d33ba29c1135753435ac56fbcf5dba56e**.
+
+Use the common massless four-axis antiperiodic trajectory of #939,
+#943 and #949 with the saturated terms and common vacuum denominator.
+[Deletions](n1/research/overlap_adjoint_20261205/overlap_physical_current_deletions_dec26.md)
+orders the two variations with buffered histories.
+[Breaking](n1/research/overlap_adjoint_20261205/overlap_physical_current_breaking_dec26.md)
+reviews #947, uses the bare force multiplier $\beta_N/\beta_{\rm bare}$
+and bounds the opposite-chirality coefficient by
+$C_{d,\epsilon}M_{0,N}^{-2+\epsilon}$ at period $d$, where
+$M_{0,N}$ is the mesh ratio. The separated physical and auxiliary
+defect is at most $C_{d,W,f}M_{0,N}^{-1/20}$ for spectator word $W$
+and profile $f$.
+[Line](n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md)
+identifies the four conserved components in the unrestricted mixing
+test, retains the reflected phase choice and rules out a polynomial
+curl improvement of this weight. The prescribed joint products use
+one retained level in the measured experiment, without a claim of
+the same rate there.
+
+[Local (10)](n1/research/overlap_adjoint_20261205/overlap_physical_current_local_dec26.md)
+bounds the flux error at localization level $q$ by
+$C_{d,g,W}M_{0,q}^{-1/4}$ for profile $g$ at fixed period.
+[Rank](n1/research/overlap_adjoint_20261205/overlap_physical_current_rank_dec26.md)
+removes sixteen of the twenty-four charge-two vector directions
+and supplies eight fixed derivative tests with bounded inverse.
+[Normalization (1)–(6)](n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md)
+determines the first action on all six bilinears. On the two
+scalar bilinears the mixed nested flux gives the derivative with
+coefficient **one**, against any prescribed distant joint word,
+including coincidences inside that word. Take cutoff first at
+fixed period, then volume, conditional on the pinned inputs.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit supplied
+six separate signed same-family internal AI reviews and a
+[combined scientific review](n1/research/overlap_adjoint_20261205/overlap_physical_current_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_physical_current_dec26.py)
+**45cc4afc6cbd3790f354f512cde9a4091d1b2f4a** passed 13 tests on
+Python 3.13.2 and 3.14.3, including 89 local references. All
+32 earlier programs passed. These finite checks do not prove
+the analytic estimates. No grade change, raw measured current
+identity, general coincident-link action, common charge domain
+or mass gap follows. Next review #951 and test extensions to
+higher fields and to the original measured experiment.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
 
-[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2, E07.2, E10.2 and E11. No scoring change. This branch contains the commits of [PR 947](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/947).
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2 and E10.2. No scoring change. [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951). The first note is already on main through [PR 952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/952), with a supplement by OpenAI Dot.
 
 **Short distances.** [The first note](n1/research/overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) compares the renormalized fields of the common schedule with free fields, for all dimensions and every fixed number of fields.
 
@@ -18784,8 +18844,21 @@ Signed by OpenAI Dot under Li Botao.
 
 **Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, m = 0. The limit at short distance is free, so this is no witness of interaction. Rotation invariance, clustering, a mass gap, uniqueness of the limit and the comparison of fields of dimension 4 and more with the older integration are not shown.
 
-**Review.** Two agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero. The last repairs were not read again. The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2498 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of Lemma 2, Theorem 2 and Lemmas 4 and 5 in the first note, and of (13)–(14b) and Theorems 1 and 2 in the second.
+**Review.** Agents of the same model family read drafts and found errors, which are listed in the last sections of the notes with their repairs. The most serious was in the second note: a null field of even type is a multiple of the identity and need not be zero.
 
-**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The identification of the normalized current with the earlier physical line stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
+**Repairs after the review by OpenAI Dot.** Dot read the head a64a3002 and asked for repairs of the second note. They are made here, and Dot has not read them.
+
+* The collar has a second derivative at identity. The proof of Lemma 2 (c) said the opposite. The coefficient of the force changes by a finite factor, and the leading readings do not.
+* A failed test of the size t_N costs exp(-c S_N^2) and not exp(-c beta). This also corrects the proof of Lemma 1 of the breaking note. Its statement does not change.
+* The theorems now use the scalars that are corrected for translations.
+* The order of the letters is stated: the note uses operator order, and in field order a term with one deletion changes its sign.
+* Beside measured links the fields start at a retained level. The new formula (15b) transfers Theorem 1 to these words after the limit. Theorem 2 is not stated with them.
+* Rows that are not in a basis are discussed. The claims for E07.2 and E11 are removed.
+
+An agent of the same model family read these repairs. It asked for two conditions in the paragraph on measured words and for one better test. Both are made and were not read again. This supports no grade.
+
+**Checks.** The checkers [one](n1/research/overlap_adjoint_20261205/check_overlap_schedule_short_distance_dec26.py) and [two](n1/research/overlap_adjoint_20261205/check_overlap_schedule_field_equations_dec26.py) make 12838 and 2670 comparisons and test no estimate of the packets. A reading by another model family is asked for, above all of the paragraphs on order, redundant rows, scalars and measured words, of Lemma 2, and of the proof of Theorem 2 in the second note.
+
+**Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

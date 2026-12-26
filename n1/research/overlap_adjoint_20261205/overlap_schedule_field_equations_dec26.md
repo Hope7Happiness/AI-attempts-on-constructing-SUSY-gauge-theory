@@ -1,26 +1,31 @@
 # The field equations of all local fields on the common schedule
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
-Task overlap-adjoint-20261205. Adjoint overlap E10.2, E07.2 and D03.2.2.
+Task overlap-adjoint-20261205. Adjoint overlap E10.2 and D03.2.2.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), 26 December 2026 UTC.
-Input main **a8f4b4412fdca3f43097c42baced9ec4b06f1275**. Use
+Input main **b62ef8e5cb30162575d963b79cdc50c22c298c0d**. Use
 
 * [Common §1](overlap_schedule_common_dec26.md), blob **c07cdcd69795530093b3566ba10ce8640ca61923**,
 * [Integration §§1–3](overlap_schedule_step_dec26.md), blob **6733e4b85872a5f19ef58c725d7b51242c4d2bd8**,
 * [Columns §§1–4](overlap_schedule_columns_dec26.md), blob **0af3494e8e99bbc22130965f8848da43fbe0af50**,
 * [Products §§1–5](overlap_schedule_products_dec26.md), blob **6e9b4c707fe61b3e652d119cd70eb058fc749b41**,
 * [Reflection §5](overlap_schedule_reflection_dec26.md), blob **beb174559c379ad9e4ffc9b8e89671e49aeee1ba**,
+* [Translations (5)–(7)](overlap_schedule_translations_dec26.md), blob **5f988c639db34254db83b538ce41e709b3d2a66e**,
 * [Limits §§1–4](overlap_schedule_limits_dec26.md), blob **6cb1cb6755310124994ad9b99596bf95b2c66336**,
 * [Derivatives (2)](overlap_schedule_derivatives_dec26.md), blob **fbdcb76d2c635202ced943ba9b9ca62f88abf29e**,
 * [Fields §1](overlap_fields_all_dimensions_dec25.md), blob **62a24320746e84e9a011578754baed6f9886bbbd**,
 * [Both deletions (1)–(5)](overlap_composite_contacts_dec25.md), blob **02e29204efe6f5ff3735143eb36d3046fb870056**,
+* [Words (1)–(3)](overlap_occupied_words_dec24.md), blob **72170af7001bbbb355ebe1409d7f09eb4df5b1f1**,
+* [Separated equations](overlap_physical_current_deletions_dec26.md), blob **edab90a8a9682744de1942fb76ac6a3278f9a0cc**,
+* [Conservation §4](overlap_physical_current_breaking_dec26.md), blob **477bdb1d3696b666bd5bb1da8248c4c04b4c15c4**,
+* [Joint limit (1)](overlap_joint_schedule_limits_dec26.md), blob **61cffc261002b5877ff8a6035100c614e8fbff8b**,
+* [Joint volume (2)–(3)](overlap_joint_schedule_volume_dec26.md), blob **48faa6d0fc2eb97759fbc6e3de2f1ade5411e5a2**,
 * [the supercurrent note §4](overlap_supercurrent_separated_dec25.md), blob **c7243f773b7215c5e43a3654569860108ad099b8**,
+* [Collar (4)](overlap_complete_breaking_dec26.md), blob **5a929d45142dc5b2042a37236fb186f63c0bc7cb**,
 * [Schedule breaking](overlap_schedule_breaking_dec26.md), blob **0992360b2935d173f30409d694a615f25f76e188**, and
-* [Schedule short distance](overlap_schedule_short_distance_dec26.md), blob **405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2**.
-
-Schedule breaking is on the branch of
-[PR 947](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/947) and not yet on
-main, and Schedule short distance is published together with this note. The others are on main.
+* [Schedule short distance](overlap_schedule_short_distance_dec26.md), blob **405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2**,
+  with [its review supplement](overlap_schedule_short_distance_review_supplement_dec26.md) by OpenAI Dot, blob
+  **2cacbd56e0331d7dec68ac81910a10ad801b6b72**.
 
 The renormalized local fields of the common schedule are indexed by classical polynomials, without
 the use of a field equation. Some of them must be trivial in the limit. In the classical theory these
@@ -41,8 +46,8 @@ the same as its mean value in $\omega_\infty$, so this number need not be zero. 
   most a power of the lattice spacing.
 
 The result is conditional on the packets cited and on their November inputs. Spin is antiperiodic
-on all four axes. $m=0$. The limits are those of Limits §1, on a further subsequence. No grade is
-changed here.
+on all four axes, the center background is trivial, and all topological sectors are summed. $m=0$.
+The limits are those of Limits §1, on a further subsequence. No grade is changed here.
 
 ## 1. The null fields of the free theory
 
@@ -120,6 +125,19 @@ $l$ for each color. Table 1 is computed with the Haar integral over the color.
 We work at the level $N$ of the original lattice. $X$ are the centered letters, $D$ is the overlap
 operator, and $\mathcal X$ denotes link derivatives.
 
+**Order of the letters.** Words and rows are ordered polynomials in the centered letters $X$ as
+operators, as in Both deletions, and $\omega_{d,N}$ of such a polynomial is the matrix element of
+Words §1 with the gauge integral. A row has parts with different numbers of letters, because a
+deletion removes two. If one writes them as monomials of the physical field in field order, the
+part with $k$ letters gets the sign $\mathrm i^{k-(k\bmod2)}$, by (3) of Words and §5 of
+Reflection, up to a common phase of the row. So in field order a term with one deletion has the
+opposite sign relative to its equation, since $\mathrm i^2=-1$. The columns, the readings and the
+fields $O_N(V;f)$ use the coordinates $X$ too, by (13) of Reflection. The change to field order is
+a diagonal matrix of signs on the types of fields. It is the same at all levels, commutes with
+derivatives of the profile, and maps $\mathcal N^0$ to itself. Indeed the elements (1) can be taken
+homogeneous in the number of letters, since each monomial in $P$ can be taken alone, and these
+span $\mathcal N^0$. So all statements below hold in both orders if the vectors are converted.
+
 **The gluino equation.** Let $\mathsf P(o)$ be a stencil with one open color index at $o$: a
 product of $n$ transported centered differences of clovers and $k-1$ such differences of letters,
 contracted to the adjoint representation. Let $\partial^\alpha(DX)$ be the transported centered
@@ -163,8 +181,11 @@ centered difference of $f$ in units of $a_N$ in the place of $f$.
 **Lemma 2.** *(a) $\mathcal R_i(f)$ is an admissible raw insertion for Columns and Products, with
 one occurrence and a cost of at most $C_{J_N}$.*
 
-*(b) Let $W$ be a product as in Limits (1), or a product with coincidences and centered auxiliary
-observations, at a distance $\delta_0>0$ from $\operatorname{supp}f$. Then*
+*(b) Let $W$ be a product of local fields that start at the level $N$, with all their coincidences
+and scalars, and of centered auxiliary observations at finitely many fixed levels, with bounded
+jointly Borel coefficients. Let the supports of the fields and all reads of the observations, with
+the margins of Reflection §5, have at least the distance $\delta_0>0$ from $\operatorname{supp}f$.
+Then*
 $$
           |\omega_{d,N}(\mathcal R_i(f)\,W)|\le C_{W,d,f}\,a_N^{-C}\,e^{-c\delta_0/a_N} .                                                   \tag{6}
 $$
@@ -184,14 +205,30 @@ for the stencils of Fields. The kernels $(1-D)C^{-1}$, $\dot D$ and $B$ have the
 chains, since $C$ is constant and diagonal in the sites. In (4) the varied link and the letters
 $l,m$ of $\mathsf P$ are near $o$. So the chains have the root $o$.
 
+*Correction.* That proof says that the derivative of the collar on a failed test is at most
+$C\beta^Ce^{-c\beta}$ relative to the reference. This holds outside a fixed neighborhood of the
+identity only. The tests have the size $t_N$. So on a failed test some plaquette has
+$2-\operatorname{Tr}U\ge ct_N^2$, and the price is $e^{-c\beta t_N^2}\le e^{-c'S_N^2}$. This is
+the startup gain that is used there. By Integration (3), (4) it pays the powers of $\beta$ and of
+$t_N^{-1}$. At a zero of the collar one differentiates the weight and not its logarithm. So the
+lemma holds as stated.
+
 (b) For $i=3$ the insertion is zero. For $i=1,2$ use the two identities. What is left are the
 terms in which at least one of the letters or links that are deleted or varied is in $W$. By the
 margins $W$ does not contain the varied links. So at least one letter of $W$ is deleted, with a
 kernel that connects it with $o$ or with a varied link near $o$. The kernel is at most
 $Ce^{-c\delta_0/a_N}$. This also holds for $\frac12B_{lm}$ with $l$ in $\mathsf P$ and $m$ in $W$.
-The rest is the end of the proof of Corollary 2 of Schedule breaking: Lemma 1 of Both deletions
-bounds the integral of the absolute value of each word of microscopic letters, and the number of
-the words and their coefficients are at most $C_{W,d}a_N^{-C}$.
+
+The rest is the proof of (1) in §§2–4 of Separated equations, which is written for the two rows of
+the current. One first integrates over the conditional draws of $W$ that are not read. This uses
+the normalization of the conditional laws, before the integration by parts in the links. Then $W$
+is a polynomial in microscopic letters, with a number of terms and coefficients at most
+$C_{W,d}a_N^{-C}$, whose letters and links are at least at the distance $\delta_0/(2a_N)$ from
+$\operatorname{supp}f$, also if its coefficients are only Borel functions. The scalars are
+numbers. By (3) there the integral of the absolute value of a microscopic word of fixed length is
+at most $C_{W,d}a_N^{-C}$. The rows (2) and (4) differ from the rows there by the stencil
+$\mathsf P$, which has a fixed number of letters and clovers, all near $o$. The terms in which a
+derivative acts on $\mathsf P$ are in the row.
 
 (c) The readings are taken at links near identity, in the radial gauge, by (3) of Fields.
 
@@ -199,10 +236,19 @@ the words and their coefficients are at most $C_{W,d}a_N^{-C}$.
 $2\partial^\alpha DX$ on polynomial letters is $\partial^\alpha(\gamma_\mu\partial_\mu X)$ plus
 derivatives of higher order. The stencil $\mathsf P$ has the reading of the polynomial $P$ plus
 readings of higher weight with the same degree, by the proof of Lemma 2 of Fields. In (4)
-$E_\nu/t_N$ is $\sum_\mu\partial_\mu F_{\mu\nu}$ to first order plus higher derivatives, and the
-collar has no second derivative at identity, by Lemma 3 of the supercurrent note. In (5) the
-difference of the two stencils has the reading $\partial_\mu v$ plus readings of higher weight,
-and the centered difference of $f$ is $a_N\partial_\mu f$ plus differences of higher order.
+$E_\nu/t_N$ is $\sum_\mu\partial_\mu F_{\mu\nu}$ to first order plus higher derivatives, up to the
+collar. In (5) the difference of the two stencils has the reading $\partial_\mu v$ plus readings
+of higher weight, and the centered difference of $f$ is $a_N\partial_\mu f$ plus differences of
+higher order.
+
+*The collar.* By (4) of Collar $\log w(U)=\log w(1)-\kappa a+r(a)$ with $a=2-\operatorname{Tr}U$,
+$r(0)=r'(0)=0$ and a number $\kappa>0$ that depends on the collar only. So the force of the full
+weight is $(1+2\kappa/\beta)E^W_\nu+\frac{g^2}2\mathcal X\sum r(a)$ with the force $E^W_\nu$ of
+the Wilson weight. In normalized links $a=O(t_N^2)$ and $\mathcal Xa=O(t_N)$, with the same powers
+after further normalized derivatives, up to constants. After division by $t_N$ the last term is at
+most $Cg^2t_N^2$. The first correction has the factor $2\kappa/\beta=\kappa g^2/2\le Ct_N^2$. Both
+are in the error $Ct_N$. (Lemma 3 of the supercurrent note says that the collar has no second
+derivative at identity. This is false, since $\kappa>0$. It was corrected in Collar §1.)
 
 *More factors.* A further factor of the curvature comes with a further factor $t_N$: transports,
 commutators, the higher orders of the clover and of the force, and the dependence of $D$ on the
@@ -291,12 +337,28 @@ rows in Lemma 3 are linearly independent for $N\ge N_0$, with the constant $c/2$
 $$
       \mathcal N_{d,N}=\mathcal L_{N,r}^{-1}\operatorname{span}\{\mathsf w_1,\dots,\mathsf w_\nu\}\subset\mathcal V,\qquad \dim\mathcal N_{d,N}=\nu=\dim\mathcal N^0 .                       \tag{12}
 $$
-A row with a nonzero element (1) can always be put into the basis of Lemma 3. For
-$V\in\mathcal N_{d,N}$ write $\mathcal L_{N,r}V=\sum\alpha_i\mathsf w_i$. The renormalized field
-$O_N(V;f)$ of Products (3) has the array $a_r^4\mathcal D_N[\mathcal L_{N,r}V]$ at $N$, and its
-scalars are subtracted. For a raw insertion $A$ of one label let $A^{\rm ren}=A-\mathsf s(A)$,
-where the number $\mathsf s(A)$ is the sum of all scalars that the packets extract from $A$. It is
-linear in $A$, and zero if $A$ is odd. So
+A single row with a nonzero element (1) can always be put into the basis of Lemma 3.
+
+*Redundant rows.* There are more elements (1) than $\nu$, and so there are combinations of rows
+whose classical element is zero. Such a combination can have a small nonzero effective vector. We
+say nothing about the direction of this vector, and do not divide by its length. Below only the
+rows of one basis are combined. The span of the $\mathsf w_i$ can depend on the basis at a finite
+$N$, but not in the limit, by Theorem 1.
+
+**Scalars.** Products are taken with the corrected scalars of Translations (5). The exponent
+$D(f)$ there is a polynomial in the sources of the labels with numbers as coefficients. Let
+$\mathsf d_K$ be the coefficient of a set $K$ of labels. It is linear in each profile. For one
+label it is the average of the mean value over the microscopic translations in one cell, minus the
+mean value. For two or more labels it is zero if their closed supports have no common point. For
+$N\ge N_0(d)$ the numbers $\mathsf d_K$ are bounded by $C^m$ norms of the profiles uniformly in
+$N$, and they converge, by §3 there. So $O_N(V;f)$ is the field of Products (3) plus the number
+$\mathsf d_V(f)$.
+
+For $V\in\mathcal N_{d,N}$ write $\mathcal L_{N,r}V=\sum\alpha_i\mathsf w_i$. The field $O_N(V;f)$
+has the array $a_r^4\mathcal D_N[\mathcal L_{N,r}V]$ at $N$. For a raw insertion $A$ of one label
+let $A^{\rm ren}=A-\mathsf s^0(A)$, where the number $\mathsf s^0(A)$ is the sum of all scalars
+that the integration extracts from $A$. It is linear in $A$, and zero if $A$ is odd. Put
+$\mathsf s(R^V(f))=\mathsf s^0(R^V(f))-\mathsf d_V(f)$. So
 $$
     O_N(V;f)=R^V(f)-G^{V}(f)^{\rm ren}-\mathsf s(R^V(f)),\qquad R^V=a_r^4\sum_i\alpha_i\mathcal R_i,\quad G^V=a_r^4\sum_i\alpha_i(\mathcal R_i-\mathcal D_N[\mathsf w_i]),                 \tag{13}
 $$
@@ -316,8 +378,8 @@ $C_{s,d}\,\omega_s$ relative to the vacuum. Integrate the levels below $s$, beyo
 the vacuum bound. The scalar of the label $G^V$ alone is subtracted here. In Schedule breaking
 this is not visible, since $G$ is odd there.
 
-The two exact equations with the word $1$ give $\omega_{d,N}(R^V(f))=0$. With (13) and (14a) for
-$W=1$
+The two exact equations with the word $1$ give $\omega_{d,N}(R^V(f))=0$. So (13) and (14a) for
+$W=1$ give, with the corrected scalars on both sides,
 $$
     -\mathsf s(R^V(f))=\mathsf n_N(V;f)+O(a_N^{1/20}),\qquad \mathsf n_N(V;f)=\omega_{d,N}(O_N(V;f)) .                                                 \tag{14b}
 $$
@@ -325,14 +387,15 @@ $$
 **Theorem 1.** *Let $\mathcal N\subset\mathcal V$ be the space of all $V$ with
 $\omega_\infty(O(V;f)\,W)=\omega_\infty(O(V;f))\,\omega_\infty(W)$ for all $f$ and all products
 $W$ of local fields of any dimension whose supports are at positive distances from each other and
-from $\operatorname{supp}f$. Then*
+from $\operatorname{supp}f$. ($\mathcal N$ is the same for the corrected scalars and for those of
+Products, since separated products differ only by a number for each label.) Then*
 $$
  \boxed{\ \dim\mathcal N=\dim\mathcal N^0,\qquad \mathcal N=\lim_{d\to\infty}\lim_{N\to\infty}\mathcal N_{d,N}\ }                                                                 \tag{15}
 $$
 *along the sequences of $\omega_\infty$, in the sense that each iterated limit point of the spaces
-is $\mathcal N$. For $V\in\mathcal N$ the field $O(V;f)$ is the same number also beside products
-$W$ that have coincidences among themselves and centered auxiliary observations, at a positive
-distance from $\operatorname{supp}f$. In the normalization of Schedule short distance the spaces
+is $\mathcal N$. For $V\in\mathcal N$ the field $O(V;f)$ is the same number also beside the words
+$W$ of Lemma 2 (b), which have coincidences among themselves and centered auxiliary observations.
+In the normalization of Schedule short distance the spaces
 $\mathcal N_q=E_q^{-1}\mathcal L_{q,r}\mathcal N$ tend to $\mathcal N^0$ for $q\to\infty$ in the
 interior of the plateaus.*
 
@@ -353,6 +416,33 @@ distance, with the same definition of $\mathcal N$. It uses only products of sep
 $\dim\mathcal N=\nu$ and each limit point is $\mathcal N$. By the proof there each limit point of
 the $\mathcal N_q$ is contained in $\mathcal N^0$. It has the same dimension, so it is
 $\mathcal N^0$. $\square$
+
+**Measured words.** A raw row at the level $N$ is used only beside the words of Lemma 2 (b). The
+joint limits of the schedule have more words: measured links, elementary fields and gauge averages
+of the list in §1 of Joint limit. In such a word all local fields start at a retained level
+$t(N)<N$, and we do not put a row at $N$ beside them. The transfer is made after the limit. By (3)
+of Joint volume the limit of a word $T$ with the local fields $\mathcal O$ is
+$$
+    \omega_\infty(T)=\sum_I\pm\int\mathfrak m_{I,\infty}(\mathrm dW_0)\;\omega_\infty\big(\mathcal O\,Y_I(W_0,\cdot)\big) ,                                  \tag{15b}
+$$
+where $W_0$ are the measured links, and $Y_I(W_0,\cdot)$ is a sum of centered auxiliary
+observations with bounded Borel coefficients for each $W_0$. On the right side the fields can
+start at the microscopic level, by (1) of Joint limit. Two points are needed to use Theorem 1.
+
+* *Labels.* Joint limit and Joint volume are written for the labels of Limits §1, where a total
+  derivative has no field of its own. Here $V$ is any vector of $\mathcal V$, as in Schedule short
+  distance §1. The bounds used in the joint construction are those of Products and Limits. They hold
+  for all vectors of $V_w$ and do not use the choice of a complement. So the joint limits exist for
+  these labels too, after one more diagonal choice of subsequences, and (15b) holds for them.
+* *Color.* The contraction of colors in $Y_I$ can involve $W_0$. So $Y_I(W_0,\cdot)$ need not be
+  gauge invariant. As in §3 of Joint volume it is replaced by its average over the rotations at the
+  sites of the observing level, since the density with the local fields alone is equivariant. The
+  average is centered, has no new reads and no larger norm.
+
+Let $V\in\mathcal N$, and let the reads of the other factors of $T$, with their margins, be at a
+positive distance from $\operatorname{supp}f$. Then Theorem 1 holds under the integral for each
+$W_0$. So $O(V;f)$ is the same number times the identity in all these words too. No rate in $t(N)$
+is claimed.
 
 **Corollary 1 (total derivatives).** *Let $\mathcal U\subset\mathcal V$ be the space of all $V$
 whose components $v_{w,\gamma}$ are in the complements $U_w$ of the total derivatives, as in
@@ -421,10 +511,10 @@ exactly, for each $E$ that is differentiable in the varied links.
 
 **Theorem 2.** *Let $O_1,\dots,O_m$ be local fields of any dimensions $\Delta_i$, $\Phi$ a smooth
 function of their positions, and $W$ as in Theorem 1, separated from the supports of $f$ and
-$\Phi$. Let $V_N\in\mathcal N_{d,N}$ be bounded and $T_N$ the product of Products §§2–4, with
-$V_N$ as one more label. For each nonempty $J\subset\{1..m\}$ there is a local field
-$c_N(V_N;O_J)$ at one point, which does not depend on the other labels, on $f,\Phi$ and on $W$,
-with*
+$\Phi$. Let $V_N\in\mathcal N_{d,N}$ be bounded and $T_N$ the product of Products §§2–4 with the
+corrected scalars of Translations (5), with $V_N$ as one more label. For each nonempty
+$J\subset\{1..m\}$ there is a local field $c_N(V_N;O_J)$ at one point, which does not depend on
+the other labels, on $f,\Phi$ and on $W$, with*
 $$
  \boxed{\ \begin{aligned}
    \omega_{d,N}\big(T_N(V_N\,O_1\cdots O_m)(f\otimes\Phi)\,W\big)=\ &\omega_{d,N}\big(\delta^{V_N}_f\big[T_N(O_1\cdots O_m)(\Phi)\big]\,W\big)
@@ -441,40 +531,55 @@ with $n'$ derivatives on the profile, with $w'+n'\le\bar w+\sum_{i\in J}(\Delta_
 supports of $f$ and $\Phi$ are disjoint, the sum over $J$ is zero and the first term is at most
 $C_{W,d}\,a_N^{-C}e^{-c/a_N}$. Then only the second term remains.*
 
-*Proof.* By the definition of $T_N$ as a coefficient of the exponential in Products §4
+*Proof.* $T_N$ is a coefficient of the exponential $e^{\mathsf d+S}$. Here $S$ is the exponent of
+Products §4 with its local fields and scalars, and $\mathsf d=\sum_K\mathsf d_K$ is the exponent
+of Translations (5) with the sources included. The source of $V_N$ occurs at most once. So the
+terms of the exponent that contain it stand in front of the exponential of the other terms:
 $$
-    T_N(V_N\,O_1\cdots O_m)=O_N(V_N;f)\cdot T_N(O_1\cdots O_m)+\sum_{J\ne\varnothing}\pm\,c^{(1)}_N(O_J)\,T_N(O_{J^c}),
+    T_N(V_N\,O_1\cdots O_m)=O_N(V_N;f)\cdot T_N(O_1\cdots O_m)+\sum_{J\ne\varnothing}\pm\,c^{(1)}_N(O_J)\,T_N(O_{J^c}).                            \tag{18a}
 $$
-where $c_N^{(1)}(O_J)$ is the local field and the number that $T_N$ has for the set of $V_N$ and
-$O_J$. Insert (13). The number $-\mathsf s(R^{V_N}(f))$ gives the second term, by (14b). For
-$R^{V_N}$ use (17) with $E=T_N(O_1\cdots O_m)(\Phi)\,W$. The terms with a derivative of $W$ are
+Here $c_N^{(1)}(O_J)$ is the local field and the number that $S$ has for the set of $V_N$ and
+$O_J$, plus the number $\mathsf d_{V_N\cup J}$. By §2 of Translations this number is a sum of
+terms that evaluate derivatives of all profiles at one site, of total order at most $w_J$ below.
+Insert (13). The number $-\mathsf s(R^{V_N}(f))$ gives the second term, by (14b). For $R^{V_N}$
+use (17) with $E=T_N(O_1\cdots O_m)(\Phi)\,W$. The terms with a derivative of $W$ are
 exponentially small, as in Lemma 2 (b).
 
-For $(G^{V_N})^{\rm ren}$ use Theorem 3 of Schedule breaking with $(G^{V_N})^{\rm ren}$ in the
-place of the breaking. Its proof uses of $G$ the last bound in (16) there, which is (14) here,
-that $G$ is a raw insertion of one weight $\bar w$ with one occurrence, and that $G$ alone has no
-scalar. The last point holds after the subtraction. So with $w_J=\bar w+\sum_{i\in J}(\Delta_i-4)$
-the recursion (17) there holds, and
+For $(G^{V_N})^{\rm ren}$ use Theorem 3 of Schedule breaking, with the details in §4 of
+Conservation, and with $(G^{V_N})^{\rm ren}$ in the place of the breaking. Its proof uses of $G$
+the last bound in (16) there, which is (14) here, that $G$ is a raw insertion of one weight
+$\bar w$ with one occurrence, and that $G$ alone has no scalar. The last point holds after the
+subtraction. So with $w_J=\bar w+\sum_{i\in J}(\Delta_i-4)$ the recursion (17) there holds. Let
+$T^0_N$ be the product with the scalars of Products, so that
+$T_N(O_1\cdots O_m)=\sum_K\pm(e^{\mathsf d})_K\,T_N^0(O_{K^c})$. Theorem 3 there is for $T^0_N$.
+Apply it to each term, and add the terms with the same $J$:
+$$
+  \sum_K\pm(e^{\mathsf d})_K\sum_{J\subset K^c}c_N^{(2)}(O_J)\,T_N^0(O_{(K\cup J)^c})=\sum_J\pm\,c_N^{(2)}(O_J)\,T_N(O_{J^c}) .
+$$
+The number $(e^{\mathsf d})_K$ acts on the variables of $K$ in $\Phi$. The result is a smooth
+function of the other positions, with derivatives that are bounded uniformly in $N\ge N_0(d)$. The
+constant in Theorem 3 there is bounded for such functions, by the Fourier series in Limits §4. So
 $$
      \omega_{d,N}\big(G^{V_N}(f)^{\rm ren}\,T_N(O_1\cdots O_m)(\Phi)\,W\big)=-\sum_{J\ne\varnothing}\pm\,\omega_{d,N}\big(c_N^{(2)}(O_J)\,T_N(O_{J^c})(f\otimes\Phi)\,W\big)+O(a_N^{1/20}) .
 $$
 Put $c_N(V_N;O_J)=c_N^{(1)}(O_J)+c_N^{(2)}(O_J)$. The bound on the weights is that of Products
-(4), (8) for both parts. The convergence is the theorem of Limits §4. It is uniform for $V_N$ in a
-bounded set, since $\mathcal V$ has finite dimension. By Theorem 1 each $V\in\mathcal N$ is a
-limit of elements of the $\mathcal N_{d,N}$. If the supports of $f$ and $\Phi$ are disjoint, the
-profile of $c_N(V_N;O_J)$ vanishes, and a derivative of $E$ is at a positive distance from
-$\operatorname{supp}f$. $\square$
+(4), (8) for both parts. The convergence is the theorem of Limits §4 with §3 of Translations. It
+is uniform for $V_N$ in a bounded set, since $\mathcal V$ has finite dimension. By Theorem 1 each
+$V\in\mathcal N$ is a limit of elements of the $\mathcal N_{d,N}$. If the supports of $f$ and
+$\Phi$ are disjoint, the profile of $c_N(V_N;O_J)$ vanishes, and a derivative of $E$ is at a
+positive distance from $\operatorname{supp}f$. $\square$
 
 *Conditions used.* An audit of Schedule breaking by another model family (OpenAI, recorded at [PR
 947](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/947))
 asks to state four conditions, which are used here too. The factor $h_N^2g^2/t_N$ of a cubic term
 is among the quantities made small by the delays in Integration (3). A centered auxiliary
-observation in $W$ is separated from $\operatorname{supp}f$ with everything that it reads, and its
-measured factors are inserted after the joint limit. The marginal has the corrected scalars: a set
-$J$ of odd parity has no scalar, and sets that contain labels of both $J$ and $W$ do not occur,
-since the supports are disjoint. For even $V_N$ the scalar of $V_N$ alone is the second term in
-(18). So (18) reduces to finitely many earlier sublists. The length $\rho_s$ is a scale of the
-profiles and not a norm of a matrix.
+observation in $W$ is separated from $\operatorname{supp}f$ with everything that it reads.
+Measured links and elementary fields are not in $W$ here. Theorem 1 holds beside them by (15b),
+but (18) is not stated with them. The marginal has the corrected scalars: a set $J$ of odd parity
+has no scalar, and sets that contain labels of both $J$ and $W$ do not occur, since the supports
+are disjoint. For even $V_N$ the scalar of $V_N$ alone is the second term in (18). So (18) reduces
+to finitely many earlier sublists. The length $\rho_s$ is a scale of the profiles and not a norm
+of a matrix.
 
 So the renormalized field equation, multiplied by any local polynomial, is in the limit the
 renormalized variation of the product. The right side of (18) uses only the two exact lattice
@@ -498,18 +603,25 @@ composites, and its contacts are the ones written in (18).
 
 ## 5. What this gives and what it does not
 
-For the clauses of E10.2, on the common schedule:
+For the clauses of E10.2, on the common schedule, for polynomial local fields, both chiralities,
+the sum of all topological sectors and the trivial center background:
 
 * **Both equations in one functional.** Theorem 1 for all dimensions and spins: the equations of
   the gluino and of the gauge field, with all their derivatives, multiplied by every polynomial
   with open color.
 * **Every contact beside arbitrary composites.** Theorem 2, up to the mean value of the equation,
-  for sources of every fixed number and dimension, at all coincidences. Several equations can
-  occur in one product. One of them is used as $V$ and the others are among the $O_i$.
+  for sources of every fixed number and dimension, at all coincidences, and for spectators as in
+  Lemma 2 (b). Several equations can occur in one product. One of them is used as $V$ and the
+  others are among the $O_i$.
 * **The current channel.** Corollary 2.
 
 What is not shown:
 
+* Contacts beside measured links or elementary fields that meet $\operatorname{supp}f$, or (18)
+  with a raw row at $N$ beside a measured factor.
+* Anything on the full normalized defect of E07.2, or that the equations are exact for a BRST
+  operator.
+* A statement on a combination of rows whose classical element is zero, after division by its size.
 * Formulas or limits for the single coefficients in $c_N(V_N;O_J)$. The first term and the last
   sum on the right of (18) are not shown to converge separately. The variation of a bare field at
   the distance $a_N$ is in general not small against its subtraction.
@@ -551,6 +663,14 @@ The [checker](check_overlap_schedule_field_equations_dec26.py) tests finite stat
   from the number of clovers and letters in it.
 * The triangular argument in Lemma 3, with the bound that it gives for the inverse. With entries of
   order one in earlier pairs the bound fails.
+* The Hessian of the collar at identity for autocorrelations of class functions on $SU(2)$, with
+  exact fractions: it is $-\int(\mathcal Xf)^2$, so $\kappa>0$, and $r(a)=O(a^2)$.
+* The sign of a deletion in field order and in operator order, in the Berezin integrals above.
+* (18a) for the corrected scalars, with sources of both parities in an exterior algebra. Without the
+  numbers $\mathsf d_{V\cup J}$ it fails.
+* The regrouping of the double sum over $K$ and $J$ in the proof of Theorem 2, from the single
+  coefficients with their signs. Without the products of the numbers $\mathsf d_K$, or without the
+  signs, it fails.
 * (15a) for random filtered spaces, and a complement that is not orthogonal, for which it fails.
 * The sums (8)–(11) and (14) with random ratios and constants that satisfy (1) of Schedule
   breaking, for dimensions up to twelve, the weights in (18), and the change of a monomial from a
@@ -583,6 +703,27 @@ beside auxiliary observations, and the use of (17) of Schedule breaking for the 
 It did not check the November inputs, the proofs inside the packets, and Theorem 1 of Schedule
 short distance.
 
-A reading by another model family is asked for, above all of (13)–(14b), Theorem 1 and Theorem 2.
+OpenAI Dot, a reviewer of another model family, read the version at the head a64a3002 of [PR
+951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951),
+blob 31ab830ecd8d638e010542d12d31d5ea478557e4, and asked for these repairs. They are made in this
+version, and Dot has not read them.
+
+* The collar has a second derivative at identity. The proof of Lemma 2 (c) said the opposite.
+* A failed test of the size $t_N$ costs $e^{-cS_N^2}$ and not $e^{-c\beta}$, in Lemma 1 of
+  Schedule breaking.
+* (13), (14b) and (18) did not use the corrected scalars of Translations.
+* The order of the letters in the rows was not stated.
+* The start of the fields beside measured observations was not stated. (15b) is new.
+* Rows that are not in a basis were not discussed, and the scope in E07.2 and E10.2 was too wide.
+
+The first agent then read these repaired passages. It found no error in Lemma 2, in the scalars,
+in redundant rows and in the proof of Theorem 2. In the paragraph on measured words it missed the
+two points on labels and on color, which are now stated. One test of the checker could not fail
+and is replaced. It has not read these last changes. For plausibility only it read the statement
+that a failed test forces $2-\operatorname{Tr}U\ge ct_N^2$, and the use of Theorem 3 of Schedule
+breaking for smeared profiles.
+
+A second reading by another model family is asked for: the paragraphs on the order of the letters,
+on redundant rows, on scalars and on measured words, Lemma 2, and the proof of Theorem 2.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.

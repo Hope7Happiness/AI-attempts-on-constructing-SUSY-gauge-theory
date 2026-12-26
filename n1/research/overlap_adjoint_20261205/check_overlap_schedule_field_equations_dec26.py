@@ -108,6 +108,7 @@ def quad(m, base, half=Q(1, 2)):
 # Berezin integral over lambda, chi with the weight exp(1/2 l CD l - 1/2 c C c), field psi = l + c.
 # A word of k centered letters in operator order is i^(-k) times the word in field order.
 n = 4
+FIELD = 0
 for trial in range(12):
     C = skew(n)
     while inverse(C) is None:
@@ -160,6 +161,14 @@ for trial in range(12):
         inP = sum(K[i][j] * mean(mul(left(j, P), W), weight, 0) for j in range(n))
         inW = -sum(K[i][j] * mean(mul(P, left(j, W)), weight, 0) for j in range(n))
         need(lhs - inP == inW, "deletions split between the stencil and the source")
+        # the same equation for words of one degree without the phases: field order has the opposite sign
+        deg = random.choice((1, 3))
+        V = {sum(1 << j for j in random.sample(range(n), deg)): Q(random.randint(1, 5))}
+        row = mul({1 << j: D[i][j] for j in range(n) if D[i][j]}, V)
+        field = lambda x: mul(weight, lift(x)).get(full, Q(0))
+        cut = sum(K[i][j] * field(left(j, V)) for j in range(n))
+        need(field(row) == -cut, "sign of a deletion in field order")
+        FIELD += cut != 0
     for p in (0, 1):
         for _ in range(3):
             P, W = word(p), word(p)
@@ -172,6 +181,154 @@ for trial in range(12):
             val -= sum(mean(mul(DX[l], left(l, Y)), weight, 0) for l in range(n))
             val += sum(B[l][m] / 2 * mean(left(l, left(m, Y)), weight, 0) for l in range(n) for m in range(n))
             need(exact == val, "gauge equation (3)")
+
+need(FIELD > 10, "the test of the sign is not empty")
+
+# ---- the collar w = f*f for class functions f on SU(2), as polynomials in t = Tr U
+def pmul(a, b):
+    out = [Q(0)] * (len(a) + len(b) - 1)
+    for i, u in enumerate(a):
+        for j, v in enumerate(b):
+            out[i + j] += u * v
+    return out
+
+
+def pval(a, x):
+    return sum(c * x ** k for k, c in enumerate(a))
+
+
+chars = [[Q(1)], [Q(0), Q(1)]]                          # characters: chi_{n+1} = t chi_n - chi_{n-1}
+while len(chars) < 12:
+    up = [Q(0)] + chars[-1]
+    chars.append([u - (chars[-2][k] if k < len(chars[-2]) else 0) for k, u in enumerate(up)])
+for power in range(1, 9):
+    coef = [1]                                          # multiplicities of the characters in (2 + t)^power
+    for _ in range(power):
+        new = [0] * (len(coef) + 1)
+        for k, c in enumerate(coef):
+            new[k] += 2 * c
+            new[k + 1] += c
+            if k:
+                new[k - 1] += c
+        coef = new
+    test = [Q(0)] * (power + 1)
+    for k, c in enumerate(coef):
+        for m, u in enumerate(chars[k]):
+            test[m] += c * u
+    need(all(test[m] == comb(power, m) * 2 ** (power - m) for m in range(power + 1)), "expansion in characters")
+    w = [Q(0)] * (power + 1)                            # the convolution divides by the dimension
+    for k, c in enumerate(coef):
+        for m, u in enumerate(chars[k]):
+            w[m] += Q(c * c, k + 1) * u
+    slope = sum(m * w[m] * Q(2) ** (m - 1) for m in range(1, power + 1))
+    # along exp(sX) one has t = 2 cos(s/2), so the second derivative at identity is - slope / 2
+    energy = sum(Q(c * c * k * (k + 2), 12) for k, c in enumerate(coef))      # integral of (Xf)^2
+    need(-slope / 2 == -energy and energy > 0, "second derivative of the collar at identity")
+    kappa = slope / pval(w, Q(2))
+    rest = []
+    for a in (1e-1, 1e-2, 1e-3):
+        x = Q(2) - Q(a).limit_denominator(10 ** 6)
+        rest.append((math.log(float(pval(w, x) / pval(w, Q(2)))) + float(kappa) * a) / a ** 2)
+    need(max(map(abs, rest)) < 40 and abs(rest[1] - rest[2]) < 0.1 * (1 + abs(rest[2])), "the remainder is quadratic")
+
+# ---- (18a) and the regrouping for the corrected scalars, with sources in an exterior algebra
+# letters: generators 0..5; the source of an odd label is one more generator, of an even label a product of two
+def subsets(items):
+    return itertools.chain.from_iterable(itertools.combinations(items, r) for r in range(len(items) + 1))
+
+
+REGROUP = {"sums": 0, "signs": 0}
+for trial in range(10):
+    par = [random.randint(0, 1) for _ in range(4)]      # parities of V and three fields
+    src, pos = [], 6
+    for q in par:
+        src.append({(1 << pos): Q(1)} if q else {(3 << pos): Q(1)})
+        pos += 1 if q else 2
+
+    def source(K):
+        out = {0: Q(1)}
+        for i in K:
+            out = mul(out, src[i])
+        return out
+
+    def element(odd):
+        out = {}
+        for _ in range(3):
+            k = random.choice((1, 3) if odd else (0, 2, 4))
+            out = add((1, out), (Q(random.randint(1, 4)), {sum(1 << i for i in random.sample(range(6), k)): Q(1)}))
+        return out
+
+    sets = [K for K in subsets(range(4)) if K]
+    S = {K: mul(source(K), element(sum(par[i] for i in K) % 2)) for K in sets}
+    dd = {}
+    for K in sets:
+        if sum(par[i] for i in K) % 2 == 0:
+            c = random.randint(1, 5)
+            dd[K] = {m: c * v for m, v in source(K).items()}
+    total = add(*[(1, x) for x in S.values()], *[(1, x) for x in dd.values()])
+    withV = add(*[(1, S[K]) for K in sets if 0 in K], *[(1, dd[K]) for K in dd if 0 in K])
+    noV = add(*[(1, S[K]) for K in sets if 0 not in K], *[(1, dd[K]) for K in dd if 0 not in K])
+    maskV = next(iter(src[0]))
+    lhs = {k: v for k, v in expo(total).items() if k & maskV == maskV}
+    need(lhs == mul(withV, expo(noV)), "(18a)")
+    less = add(*[(1, S[K]) for K in sets if 0 in K], *[(1, dd[K]) for K in dd if K == (0,)])
+    if any(0 in K and len(K) > 1 for K in dd):
+        need(lhs != mul(less, expo(noV)), "(18a) needs the numbers of the larger sets")
+    # the regrouping in the proof of Theorem 2, from the single coefficients.  A set is an increasing tuple.
+    # x[K] is the coefficient of source(K), so source(K) x[K] is even.
+    def sgn(*blocks):
+        """sign for source(K1) x1 source(K2) x2 ... = sgn source(K1 u K2 ...) x1 x2 ..."""
+        flat = [i for K in blocks for i in K if par[i]]
+        out = (-1) ** sum(a > b for a, b in itertools.combinations(flat, 2))
+        for a, b in itertools.combinations(blocks, 2):
+            out *= (-1) ** (sum(par[i] for i in a) * sum(par[i] for i in b))
+        return out
+
+    def minus(A, K):
+        return tuple(i for i in A if i not in K)
+
+    def scale(k, x):
+        return {m: k * v for m, v in x.items()}
+
+    def product(x):
+        """coefficients of exp(sum source(K) x[K]) as sums over partitions"""
+        out = {(): {0: Q(1)}}
+        for A in sorted(set(subsets((1, 2, 3))) - {()}, key=len):
+            tot = {}
+            for K in subsets(A[1:]):
+                K = (A[0],) + K
+                if K in x:
+                    tot = add((1, tot), (sgn(K, minus(A, K)), mul(x[K], out[minus(A, K)])))
+            out[A] = tot
+        return out
+
+    few = [K for K in subsets((1, 2, 3)) if K]
+    odd = {K: sum(par[i] for i in K) % 2 for K in few}
+    s_ = {K: element(odd[K]) for K in few}
+    d_ = {K: {0: Q(random.randint(1, 5))} for K in few if not odd[K]}
+    con = {K: element(odd[K]) for K in few}
+    both = {K: add((1, s_[K]), (1, d_[K])) if K in d_ else s_[K] for K in few}
+    T0, T, D = product(s_), product(both), product(d_)
+    whole = expo(add(*[(1, mul(source(K), both[K])) for K in few]))
+    need(whole == add(*[(1, mul(source(A), T[A])) for A in T]), "coefficients from partitions")
+    A = (1, 2, 3)
+
+    def double(D, signs=True):
+        tot = {}
+        for K in subsets(A):
+            for J in subsets(minus(A, K)):
+                if J and D.get(K):
+                    R = minus(minus(A, K), J)
+                    tot = add((1, tot), (sgn(K, J, R) if signs else 1, mul(D[K], mul(con[J], T0[R]))))
+        return tot
+
+    clean = lambda x: {k: v for k, v in x.items() if v}
+    single = clean(add(*[(sgn(J, minus(A, J)), mul(con[J], T[minus(A, J)])) for J in few]))
+    need(clean(double(D)) == single, "regrouping")
+    REGROUP["sums"] += clean(double({**d_, (): {0: Q(1)}})) != single
+    REGROUP["signs"] += clean(double(D, signs=False)) != single
+
+need(REGROUP["sums"] > 0 and REGROUP["signs"] > 0, "the regrouping needs the exponential and the signs")
 
 # ---- (3) and the split (16) with one link z in U(1): all functions of the link are Laurent polynomials in z
 class Laurent:
