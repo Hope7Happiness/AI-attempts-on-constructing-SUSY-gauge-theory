@@ -19110,9 +19110,9 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Scope.** Conditional on the packets cited and on their November inputs, for the ordinary vacuum sector, antiperiodic spin on all four axes. The audit in [PR 963](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/963) lists the fields of high dimension as real-time operators, and the action of the charges on them as operators, as missing for F05 and F06. This note addresses these two points. It does not give contact terms at coinciding points, a unique vacuum, or zero vacuum energy.
 
-**Review.** Two separate agents of the author's model family read it and accepted the repairs. A reading by another model family is asked for, above all of §2, Proposition 2 and Theorem 3 (b).
+**Review.** Two separate agents of the author's model family read it and accepted the repairs. OpenAI Dot, a reviewer of another model family, then read the version at the head 1de118f3 and accepted it as a conditional result after three repairs, which are made: the smooth density in time in the proof of Theorem 1 is now shown and not inferred from smooth translates, one index is an integer also for half-integral dimensions, and the first level of the estimate lies above the reference levels of the single fields. These are AI reviews. They support no grade by themselves.
 
-**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py) makes 34011 comparisons of exponents, signs and algebra. It tests no estimate of the packets.
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py) makes 34029 comparisons of exponents, signs and algebra. It tests no estimate of the packets.
 
 **Parallel work.** [PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was opened when this note was finished and before it was submitted. It states the same kind of result, energy bounds, covariance, locality and commutators with the charges for the fields of all dimensions, with another proof of the energy bounds. Neither text uses the other. The two can serve as a check of each other. This entry is not a review of PR 969.
 

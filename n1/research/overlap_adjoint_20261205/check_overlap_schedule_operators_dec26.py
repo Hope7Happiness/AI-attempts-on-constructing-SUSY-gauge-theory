@@ -245,6 +245,20 @@ def test_sharp():
             dp = [(-1) ** J * x for x in pd(p, J)]
             left = pint(pm(mono, dp), 0, 1) + pint(pm(pm(mono, comp), dp), 1, 2) + pint(pm(chi0, p), 1, 2)
             ok(left == p[0], "(22)")
+        # (22) at a center t in (0, 1): the density is p(t) for every t, so the integral against c(t) is the integral of c p
+        for t in (Fr(1, 7), Fr(1, 2), Fr(5, 6)):
+            sh = [Fr(1)]
+            for _ in range(J - 1):
+                sh = pm(sh, [-t, Fr(1)])
+            sh = [x / math.factorial(J - 1) for x in sh]
+            chi0 = [Fr(0)]
+            for i in range(1, J + 1):
+                z = pm(pd(comp, i), pd(sh, J - i))
+                chi0 = [(chi0[n] if n < len(chi0) else 0) - math.comb(J, i) * (z[n] if n < len(z) else 0) for n in range(max(len(chi0), len(z)))]
+            p = [Fr(rng.randint(-5, 5)) for _ in range(rng.randint(2, J + 5))]
+            dp = [(-1) ** J * x for x in pd(p, J)]
+            left = pint(pm(sh, dp), t, 1) + pint(pm(pm(sh, comp), dp), 1, 2) + pint(pm(chi0, p), 1, 2)
+            ok(left == sum(c * t ** n for n, c in enumerate(p)), "(22) at a general center")
         # chi_1 is of class C^(J-2) = C^(j0+1) at t_0 and not more, for J = j0 + 3
         ok([pd(mono, i)[0] for i in range(J)] == [0] * (J - 1) + [1], "class of chi_1")
     for a, b, n in itertools.product((Fr(0), Fr(1, 2), Fr(3)), (Fr(1), Fr(5, 3)), range(7)):
