@@ -18415,6 +18415,57 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
+## 26 December 2026 UTC — Local generation through dimension five
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap, input 9de1549b46fc289eed6c4e8968b987d75211eaf0.
+D03.2.2, D04.2, D06.2, D07.2, D08, D09, E11, E12.2, E14.2,
+F01, F05, F06 and F09. No score change.
+
+The missing triple at free order in generation §7 has a nonzero
+first coefficient in the interaction. With the same fitted massless
+four-axis antiperiodic measure, periodic gauge links and cited
+November inputs, the [columns](n1/research/overlap_adjoint_20261205/overlap_cubic_columns_dec26.md)
+and the [ordered response](n1/research/overlap_adjoint_20261205/overlap_cubic_response_dec26.md)
+give the [alternating coefficient](n1/research/overlap_adjoint_20261205/overlap_cubic_coefficient_dec26.md)
+with determinant $4$ on each chirality after division by the common
+positive factor. The [open contractions](n1/research/overlap_adjoint_20261205/overlap_cubic_free_dec26.md)
+and [pair estimate](n1/research/overlap_adjoint_20261205/overlap_cubic_transfer_dec26.md)
+give [local generation and translation](n1/research/overlap_adjoint_20261205/overlap_cubic_generation_dec26.md)
+with separated spectators through five. Before field relations the
+last two ranks are $96+80+8+12=196$ and $60+120+160+120=460$.
+The two current numbers are kept until they cancel locally. These
+results do not use a zero vacuum energy assumption.
+
+On the selected $e=0$ sequence the [angular flux](n1/research/overlap_adjoint_20261205/overlap_cubic_rotations_dec26.md)
+and [locality](n1/research/overlap_adjoint_20261205/overlap_cubic_locality_dec26.md)
+identify the same positive-energy representation, graded spacelike
+locality, all four charge actions by local brackets and ten stress
+integrals on the enlarged core. A single output stencil is obtained
+through input dimension $9/2$. At dimension five the first variation
+is a local polynomial. The two spatial charge constructions use
+distinct indices or position-dependent time profiles.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review
+supplied eight separately signed internal AI reviews, one per
+proof, with the suffix _review_dec26.md. Their decisions assume
+the pinned estimates. The [checker](n1/research/overlap_adjoint_20261205/check_overlap_cubic_dec26.py)
+passed nine tests at cef7ad85 with Python 3.13.2 and 3.14.3,
+including 115 source references, ordered signs and finite-field
+rank certificates. The 24 prior programs listed in the PR and the
+conserved-current checker passed. The two SymPy programs used
+Python 3.14.3 and the NumPy programs used 3.13.2. The index,
+milestone and coordination checks passed. No finite test certifies
+an analytic bound.
+
+The next problem is extending the fixed-dimension argument to the
+whole generating family. No unbounded-dimension, general coincidence,
+finite-adjoint convergence or mass-gap assertion. Separate work on
+D01.2, D11 and E10.2 is unchanged.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — The two field equations in one functional
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E10.2 and E12.2. No scoring change.
