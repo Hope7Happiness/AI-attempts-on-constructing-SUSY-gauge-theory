@@ -254,6 +254,10 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.23.0':
+        require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
+                == (('adjoint_overlap', 'E13.2', F(8, 5)),),
+                'Map 1.23 authorizes only E13.2 partial grade reassessment')
     accepted, used = set(), set()
     completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
@@ -309,6 +313,9 @@ def _pending(api, version):
             completion_receipts.add(receipt['id'])
             require(any(ids[name] not in old_ids for name in row['proofs']),
                     'completion requires a new direct proof')
+        if version == '1.23.0':
+            require(any(ids[name] not in old_ids for name in row['proofs']),
+                    'Map 1.23 requires a new direct E13.2 proof')
         used.update((rname, *row['proofs']))
 
         def ref(name, sections, scope):
