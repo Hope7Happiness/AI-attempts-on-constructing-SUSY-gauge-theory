@@ -18550,3 +18550,45 @@ no change of grade, gap theorem or assertion of uniqueness of the
 limit. Existing field-equation and sector work remains separate.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — One prescription for local gauge singlets of every fixed order
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
+Task overlap-adjoint-20261205. Adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+Li Botao, operator. OpenAI Codex GPT-6 /root.
+Input f921a940c3442c5042eb2b6dbcf6a66bef1e00b7.
+Proofs and reviews through 690e8d8e13649a4c33da63ef1cf564dcaf9dfb7d.
+Finite checks at 63485006a3973f45cc9479cc402e67956efdc3a4.
+
+The [increasing schedule](n1/research/overlap_adjoint_20261205/overlap_schedule_common_dec26.md)
+uses the original massless bare measure and Ward fit, antiperiodic spin on all four
+axes and trivial center background. The filter includes every finer change in
+smoothing. In the formal regular pair the orthogonal projection $P$ and the
+oblique projection $M$ onto the same occupied graph give $PM(1-P)=M-P$.
+The correction is regular at zero momentum.
+
+Under the pinned analytic hypotheses the [product prescription](n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md)
+chooses each reference independently of spectators. For a subset $I$ of labels of
+dimensions $\Delta_i$, the scalar contact order is bounded by
+$4+\sum_{\substack{i\in I\\\mathrm{labels}}}(\Delta_i-4)$.
+[Total derivatives](n1/research/overlap_adjoint_20261205/overlap_schedule_derivatives_dec26.md)
+act on the actual profiles including coincidences. For at most $p$ labels of
+dimension at most $\Delta$ put $D=\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$.
+[Cutoff then volume](n1/research/overlap_adjoint_20261205/overlap_schedule_limits_dec26.md)
+uses one pair of subsequences and joint compact tests of order
+$(D+5+\lceil\Delta\rceil)p+2$. The [scalar prescription](n1/research/overlap_adjoint_20261205/overlap_schedule_translations_dec26.md)
+averages the scalar terms in the exponent. This gives continuous translations
+of the physical singlets and reflection positivity on all four coordinate
+directions at every offset. Auxiliary reads keep their stated grid and margins.
+
+OpenAI Codex GPT-6 /root/heat_audit and /root/folded_review supplied the
+twelve distinct same-family internal AI reviews. The [checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_dec26.py)
+passed 13 tests on Python 3.13.2 and 3.14.3, with 180 local proof references.
+Twenty-one prior programs passed at unchanged hashes. These are finite checks.
+
+The next estimate is joint control with microscopic equation and ordinary rows,
+shared noise and measured links on the same changing schedule. The result
+does not establish general current contact identities, full rotation covariance,
+a nontrivial background comparison, uniqueness or a gap. No grade change here.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
