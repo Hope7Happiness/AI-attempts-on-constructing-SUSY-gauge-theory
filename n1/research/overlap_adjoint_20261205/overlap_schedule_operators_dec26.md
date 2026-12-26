@@ -665,6 +665,13 @@ $\mathcal P_{\rm loc}\Omega$, if the radii are very different.
   $Q_\alpha(R,\eta_R)^*$, which diverges by Proposition 2 of Norm charges.
 * F06: (8) and (9) for a generating family and for the algebra it generates.
 
+[PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was opened when this note was finished and before it was submitted.
+It states energy bounds, covariance, locality and the commutators with the charges for the fields of all dimensions on
+the same schedule. Neither text uses the other. Its estimate is made with one field in each cell of side $16a_q$ at a
+level $q$ that is chosen from the energy, and with a bound of the density without fields that is linear in the volume
+of that level. Here fields at the distance $\varepsilon$ are followed through the levels. This note is not a review of
+PR 969.
+
 Whether a clause is met is for a separate review. The normalization of the current, the coefficients of the maps
 $\mathsf Q_\alpha$ at a finite scale and the scope of the family of fields enter there. **No grade is proposed here.**
 

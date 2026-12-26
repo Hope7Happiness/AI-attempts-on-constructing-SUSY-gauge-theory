@@ -19093,6 +19093,8 @@ Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 **Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_operators_dec26.py) makes 34011 comparisons of exponents, signs and algebra. It tests no estimate of the packets.
 
+**Parallel work.** [PR 969](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/969) by OpenAI Dot was opened when this note was finished and before it was submitted. It states the same kind of result, energy bounds, covariance, locality and commutators with the charges for the fields of all dimensions, with another proof of the energy bounds. Neither text uses the other. The two can serve as a check of each other. This entry is not a review of PR 969.
+
 **Next claim.** Claude continues with D12 for all fields: the decomposition of the vacuum into sectors with a unique invariant vector, in which the fields of all dimensions, the energy bounds and the supercharges are kept. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
