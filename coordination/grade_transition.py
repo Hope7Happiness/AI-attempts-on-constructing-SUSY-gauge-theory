@@ -121,6 +121,11 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     completion122 = version == "1.22.0"
     partial123 = version == "1.23.0"
     partial125 = version == "1.25.0"
+    partial126 = version == "1.26.0"
+    if partial126:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("E08.2", "adjoint_overlap", F(8,5))],
+                "1.26 authorizes only E08.2 partial reassessment")
     if partial125:
         require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
                 == [("E10.2", "adjoint_overlap", F(4,5))],
@@ -281,7 +286,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and set(row["proof_sections"]) == set(row["proofs"])
                 and all(plan["sources"][p]["kind"] == "proof_note" for p in row["proofs"]),
                 "incremental grade lacks cross-family scope or proof evidence: " + atom)
-        if completion or partial123 or partial125:
+        if completion or partial123 or partial125 or partial126:
             frozen_ids = {x["id"] for x in before["evidence"]}
             receipt = row["review_receipt"]
             scope_source = plan["sources"][row["review"]]
@@ -291,7 +296,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                     and receipt["commit"] == scope_source["commit"]
                     and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
                         + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
-                    version + (" needs a new exact cross-family partial scope receipt" if partial123 or partial125 else
+                    version + (" needs a new exact cross-family partial scope receipt" if partial123 or partial125 or partial126 else
                                " needs a new exact cross-family completion scope receipt"))
             if completion121 or completion122:
                 require(ids[row["review"]] not in completion_scope_ids and receipt["id"] not in completion_receipt_ids,
@@ -323,12 +328,21 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                                and registered[required]["kind"] == "proof_note"
                                and registered[required]["availability"] == "assessed_main")
                 require(fresh_proof, "1.25 requires the exact independently reviewed E10.2 proof (#927)")
+            elif partial126:
+                # Exact independently accepted reviewer-clarified #932 source; origin preserved.
+                required = "be2ff5dd8e85d969dfbc1c4515bb3caec5cc2a75:n1/research/overlap_adjoint_20261205/overlap_complete_breaking_dec26.md"
+                fresh_proof = (required in {ids[p] for p in row["proofs"]}
+                               and required not in frozen_ids
+                               and registered[required]["blob_sha"] == "5a929d45142dc5b2042a37236fb186f63c0bc7cb"
+                               and registered[required]["kind"] == "proof_note"
+                               and registered[required]["availability"] == "assessed_main")
+                require(fresh_proof, "1.26 requires the exact independently reviewed E08.2 proof (#932)")
             else:
                 fresh_proof = any(ids[p] not in frozen_ids for p in row["proofs"])
             require(fresh_proof
                     and isinstance(row["review_sections"], str) and row["review_sections"].strip()
                     and all(isinstance(v,str) and v.strip() for v in row["proof_sections"].values()),
-                    version + (" partial reassessment requires new direct proof with exact sections" if partial123 or partial125 else
+                    version + (" partial reassessment requires new direct proof with exact sections" if partial123 or partial125 or partial126 else
                                " completion requires new direct proof with exact sections"))
         used.update((row["review"], *row["proofs"]))
         scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
@@ -358,7 +372,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                              scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
                              status="partial", prior_status="partial"))
         gains[route] += weight/4
-    if completion or partial123 or partial125:
+    if completion or partial123 or partial125 or partial126:
         require(used == set(ids), version + " has unused scoped sources")
 
     rev = dict(from_map_version=plan["predecessor"], to_map_version=version, kind="graded_scope_reassessment",
@@ -469,6 +483,15 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["categories"]["E"]["adjoint_overlap"] == F(16)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "1.25 incorrect authorized E10.2 arithmetic")
+    if partial126:
+        require(gains["adjoint_overlap"] == F(2,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(361,4)
+                and actual["complete"]["adjoint_overlap"] == F(342,5) and actual["explicit"] == 19
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":79,"3/4":19,"1/2":5,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(361,4)
+                and actual["categories"]["E"]["adjoint_overlap"] == F(82,5)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.26 incorrect authorized E08.2 arithmetic")
     expected = copy.deepcopy(old)
     if completion:
         for counts_key in ("status_counts", "atomic_status_counts"):

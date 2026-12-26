@@ -272,6 +272,10 @@ def _pending(api, version):
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
                 == (('adjoint_overlap', 'E10.2', F(4, 5)),),
                 'Map 1.25 authorizes only E10.2 partial grade reassessment')
+    if version == '1.26.0':
+        require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions'])
+                == (('adjoint_overlap', 'E08.2', F(8, 5)),),
+                'Map 1.26 authorizes only E08.2 partial grade reassessment')
     accepted, used = set(), set()
     completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
@@ -342,6 +346,13 @@ def _pending(api, version):
             require(required_proof in {ids[name] for name in row['proofs']} and required_proof not in old_ids
                     and held[required_proof]['blob_sha'] == '03137729b0077af437f84542206828fbeeda1e5b',
                     'Map 1.25 requires the exact globally new direct E10.2 proof')
+        if version == '1.26.0':
+            # Provisional template: bind only after the corrected proof and
+            # independent scope receipt are accepted on actual main.
+            required_proof = 'be2ff5dd8e85d969dfbc1c4515bb3caec5cc2a75:n1/research/overlap_adjoint_20261205/overlap_complete_breaking_dec26.md'
+            require(required_proof in {ids[name] for name in row['proofs']} and required_proof not in old_ids
+                    and held[required_proof]['blob_sha'] == '5a929d45142dc5b2042a37236fb186f63c0bc7cb',
+                    'Map 1.26 requires the exact globally new direct E08.2 proof')
         used.update((rname, *row['proofs']))
 
         def ref(name, sections, scope):

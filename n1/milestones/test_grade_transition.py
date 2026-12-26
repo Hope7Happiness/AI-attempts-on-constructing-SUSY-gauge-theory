@@ -239,6 +239,21 @@ APPROVED_STAGES = {
         "completed": F("68.40"),
         "explicit_grades": 18,
     },
+    "1.26.0": {
+        "predecessor": "1.25.0",
+        "prior_ledger_blob": "2049c9b6c76a5a87be513ace38f3a580e401f098",
+        "prior_assessment_blob": "5ee30729844a8545df509fb9b5a1537a6767edee",
+        "prior_test_blob": "5113e281c73ba6f78043f712c40f6ba2bc48dfbc",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("E08.2", "adjoint_overlap"): F(8, 5)},
+        "held": {"D11", "E07.2", "E10.2", "E12.2"},  # Provisional; bind exact scope.
+        "prior_grades": {("E10.2", "adjoint_overlap"): F(3, 4),
+                         ("E12.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("89.85"),
+        "score": F("90.25"),
+        "completed": F("68.40"),
+        "explicit_grades": 19,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -432,6 +447,33 @@ class IncrementalGradeTransition(unittest.TestCase):
             self.assertTrue(pin_api["verify_sources"](descriptor, root=self.fixture))
             yield
 
+    @contextmanager
+    def alternate_126_proof_origin(self):
+        """An authenticated globally-new proof ID is not necessarily authorized."""
+        required = "overlap_complete_breaking_dec26.md"
+        proof = self.plan["sources"][required]
+        scope = self.plan["sources"][self.plan["decisions"][0]["review"]]
+        alternate = scope["commit"] + ":" + proof["path"]
+        self.assertNotIn(alternate, {x["id"] for x in self.before["evidence"]})
+        self.assertNotEqual(alternate, proof["id"])
+        # The later integration commit really contains both source files. Use its
+        # existing exact origin certificate instead of forging any Git objects.
+        source_pin = self.fixture / SOURCES
+        replacement_pin = read(source_pin)
+        self.assertIn(scope["commit"], replacement_pin["origins"])
+        del replacement_pin["origins"][proof["commit"]]
+
+        def replace_origin(descriptor):
+            record = descriptor["sources"][required]
+            record["commit"] = scope["commit"]
+            record["id"] = alternate
+            record["url"] = record["url"].replace(proof["commit"], scope["commit"])
+
+        with self.changed_plan(replace_origin) as descriptor, \
+                altered(source_pin, json.dumps(replacement_pin).encode()):
+            self.assertTrue(pin_api["verify_sources"](descriptor, root=self.fixture))
+            yield
+
     def test_archived_inputs_and_workflow_exact(self):
         _, frozen = history["verified_archive"](ROOT, self.plan)
         self.assertEqual(history["archived_suite"](frozen, PREDECESSOR),
@@ -502,6 +544,9 @@ class IncrementalGradeTransition(unittest.TestCase):
         if VERSION == "1.25.0":
             self.assertEqual(after["grade_counts"][ROUTE],
                              {"0": 0, "1": 79, "3/4": 18, "1/2": 6, "1/4": 0})
+        if VERSION == "1.26.0":
+            self.assertEqual(after["grade_counts"][ROUTE],
+                             {"0": 0, "1": 79, "3/4": 19, "1/2": 5, "1/4": 0})
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
@@ -657,6 +702,18 @@ class IncrementalGradeTransition(unittest.TestCase):
                 row["proofs"].remove(required)
                 del row["proof_sections"][required]
             mutations.append(("missing exact new E10.2 proof", omit_exact))
+        if VERSION == "1.26.0":
+            mutations.extend([
+                ("other equal-weight default partial instead of E08.2", set_row("atom", "D01.2")),
+                ("other active route", set_row("route", "wilson_majorana")),
+            ])
+            required = "overlap_complete_breaking_dec26.md"
+            self.assertIn(required, self.plan["decisions"][0]["proofs"])
+            def omit_exact(p):
+                row = p["decisions"][0]
+                row["proofs"].remove(required)
+                del row["proof_sections"][required]
+            mutations.append(("missing exact new E08.2 proof", omit_exact))
         if DUAL_COMPLETION:
             def second(field, value):
                 return lambda p: p["decisions"][1].__setitem__(field, value)
@@ -693,6 +750,10 @@ class IncrementalGradeTransition(unittest.TestCase):
             if VERSION == "1.25.0":
                 with self.alternate_125_proof_origin():
                     with self.assertRaisesRegex(ValueError, "exact globally new direct E10[.]2 proof"):
+                        engine["replay"](vars(manager), VERSION, candidate=True)
+            if VERSION == "1.26.0":
+                with self.alternate_126_proof_origin():
+                    with self.assertRaisesRegex(ValueError, "exact globally new direct E08[.]2 proof"):
                         engine["replay"](vars(manager), VERSION, candidate=True)
 
     def test_source_and_frozen_artifact_substitution(self):
@@ -816,6 +877,11 @@ class IncrementalGradeTransition(unittest.TestCase):
             if VERSION == "1.25.0":
                 with self.alternate_125_proof_origin():
                     with self.assertRaisesRegex(ValueError, "exact independently reviewed E10[.]2 proof"):
+                        independent["validate_transition"](vars(coord), self.pending_assessment, routes,
+                            self.pending_project, candidate=True, published=False)
+            if VERSION == "1.26.0":
+                with self.alternate_126_proof_origin():
+                    with self.assertRaisesRegex(ValueError, "exact independently reviewed E08[.]2 proof"):
                         independent["validate_transition"](vars(coord), self.pending_assessment, routes,
                             self.pending_project, candidate=True, published=False)
             if DUAL_COMPLETION:
