@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
   "snapshot_date": "2026-12-26",
-  "observed_main": "fea3ceeec8f7bd19b716fe84532bd071fd17c9b7",
+  "observed_main": "a439e25b82bccc60d1592bb05d341522a06b8b6e",
   "completion_target": "One nontrivial interacting untwisted four-dimensional N=1 SU(2) supersymmetric Yang–Mills theory, with the complete physical source hierarchy, positive local spacetime reconstruction, all four real supercharges and their algebra on a common dense domain, and a supersymmetric vacuum in a specified sector.",
   "milestone_source": {
-    "commit": "7145cd51cfe370cb5c7d29b588a86ee4ddd48f3a",
-    "branch": "dot/map-1-17-grade-transition",
-    "pull_request": 891,
+    "commit": "00937574783b6798a566b8567da7db5f20cd38db",
+    "branch": "dot/map-1-18-grade-transition",
+    "pull_request": 895,
     "assessment_path": "n1/milestones/assessment.json",
-    "assessment_blob": "52227b7fc269a0e10e374a08cd268fbb7b9d218f",
-    "assessed_main": "fea3ceeec8f7bd19b716fe84532bd071fd17c9b7",
-    "proof_commit": "fea3ceeec8f7bd19b716fe84532bd071fd17c9b7"
+    "assessment_blob": "cf6025cfa9d5dc6830537f111e74f2404b34fc08",
+    "assessed_main": "a439e25b82bccc60d1592bb05d341522a06b8b6e",
+    "proof_commit": "a439e25b82bccc60d1592bb05d341522a06b8b6e"
   },
   "routes": [
     {
