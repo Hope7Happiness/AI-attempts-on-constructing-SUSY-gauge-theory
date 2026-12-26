@@ -1,19 +1,19 @@
 # N=1 SU(2): a revisable 100-point construction map
 
-**75 concrete milestones · 100 points · version 1.22.0 · assessed 2026-12-26.**
+**75 concrete milestones · 100 points · version 1.23.0 · assessed 2026-12-26.**
 
-**Map 1.22.0: graded credit; assessment state: reviewed.**
+**Map 1.23.0: graded credit; assessment state: reviewed.**
 
-Cross-family reviewed completion of existing adjoint overlap F03 and F07; no criterion, weight, route, or scoring-rule change.
+Cross-family reviewed non-default partial grades on existing route(s); no criterion, status, weight, or completed-weight change.
 
-Each atomic route record earns its exact weight times a grade. Allowed grades: complete 1; partial 1/4, 1/2 or 3/4; open or blocked 0 or 1/4. Defaults: complete 1, partial 1/2, open 0, blocked 0. A grade other than the default needs a stated basis (clauses met and what remains) and sign-off by a reviewer from a different model family than the author. Explicit grades in this ledger: 17.
+Each atomic route record earns its exact weight times a grade. Allowed grades: complete 1; partial 1/4, 1/2 or 3/4; open or blocked 0 or 1/4. Defaults: complete 1, partial 1/2, open 0, blocked 0. A grade other than the default needs a stated basis (clauses met and what remains) and sign-off by a reviewer from a different model family than the author. Explicit grades in this ledger: 18.
 
 | Route | Weight of complete gates | Graded credit of incomplete gates | Route score | Main-only score |
 |---|---:|---:|---:|---:|
 | Native original | 25 | 14.8 | 39.8 | 34.8 |
 | Native four-corner | 26 | 11.8 | 37.8 | 32.8 |
 | Wilson–Majorana | 45.68 | 27.02 | 72.7 | 72.7 |
-| Adjoint overlap | 66.4 | 22.35 | 88.75 | 88.75 |
+| Adjoint overlap | 66.4 | 22.75 | 89.15 | 89.15 |
 
 The main-only total for each active route equals its own score. [Publication audit](../../docs/maintenance/reviews/main_evidence_20261213/README.md) covers availability only. All earlier source IDs and scientific grades are retained.
 
@@ -22,31 +22,30 @@ The main-only total for each active route equals its own score. [Publication aud
 | Native original | 24 | 0 | 34 | 0 | 45 |
 | Native four-corner | 25 | 0 | 28 | 0 | 50 |
 | Wilson–Majorana | 61 | 0 | 40 | 0 | 2 |
-| Adjoint overlap | 78 | 17 | 8 | 0 | 0 |
+| Adjoint overlap | 78 | 18 | 7 | 0 | 0 |
 
 [Frozen map 1.6.0](history/map_1_6_0/README.md) · [Overlap route specification](overlap_route_1_6.md) · [Revision history](revisions.md)
 
-**Independent completion review on the unchanged F03 and F07 criteria**
+**Independent nondefault partial-grade reassessments**
 
-[Frozen map 1.21.0](history/map_1_21_0/assessment.json) · [Decision plan](grade_transitions/map_1_22_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_conservation_F03_completion_scope_dec26.md) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_weyl_covariance_F07_completion_scope_dec26.md)
+[Frozen map 1.22.0](history/map_1_22_0/assessment.json) · [Decision plan](grade_transitions/map_1_23_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/848475f6f5ce0e374edcd03eea822cea57a3ef4b/n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md)
 
-The previously reviewed partial credit is retained and only the unearned graded share is added. The full atomic weight moves into completed credit; the scoring rule, weights, routes and acceptance conditions stay unchanged.
+The reviewed records remain partial; their unchanged atomic weights multiply the new grades. The completed-weight, scoring rule, routes and acceptance conditions stay unchanged.
 
-| Route | Atom | Weight | Prior status and grade | New status and grade | Scope reviewer | Graded proof increment | Completed-weight increment |
-|---|---|---:|---|---|---|---:|---:|
-| Adjoint overlap | F03 | 1 | partial (3/4) | complete (1) | [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_conservation_F03_completion_scope_dec26.md) | 0.25 | 1 |
-| Adjoint overlap | F07 | 1 | partial (3/4) | complete (1) | [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5773341e5ec72503fd51ec6859ebc093bd1dad1a/n1/research/overlap_adjoint_20261205/overlap_weyl_covariance_F07_completion_scope_dec26.md) | 0.25 | 1 |
+| Route | Atom | Weight | Prior grade | New grade | Scope reviewer | Graded increment |
+|---|---|---:|---:|---:|---|---:|
+| Adjoint overlap | E13.2 | 1.6 | 1/2 | 3/4 | [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/848475f6f5ce0e374edcd03eea822cea57a3ef4b/n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md) | 0.4 |
 
-No new criterion is credited. The held decisions remain at their prior grades and statuses: D08, D09, D10.2, D11, D12, F01, F05, F06, F10.
+No completion or new criterion is credited. The held grade decisions remain at their prior grades: D10.2, D11, E12.2, E14.2, E15.2, E16.2.
 
 103 atomic gates. The previous 75 aggregate statements remain in force. Each refinement allocates the previous weight exactly.
 
-| Route | Old evidence | Allocation change | Proof change | New completions |
+| Route | Old evidence | Allocation change | Scope-grade change | Partial grades reassessed |
 |---|---:|---:|---:|---|
 | Native original | 39.8 | 0 | 0 | None |
 | Native four-corner | 37.8 | 0 | 0 | None |
 | Wilson–Majorana | 72.7 | 0 | 0 | None |
-| Adjoint overlap | 88.25 | 0 | 0.5 | F03, F07 |
+| Adjoint overlap | 88.75 | 0 | 0.4 | E13.2 |
 
 On the adjoint overlap route the split parents D01, D03, D03.2, D04, D06, D07, D10, E07, E08, E10, E12, E13, E14, E15 and E16 remain incomplete. The active routes keep their distinct source and transport restrictions. Historical updates below retain their original scopes.
 
@@ -62,7 +61,7 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 
 ## Current score
 
-**Strongest coherent route 88.75/100. Main-only strongest route 88.75/100.**
+**Strongest coherent route 89.15/100. Main-only strongest route 89.15/100.**
 
 | Area | Milestones | Budget | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|---:|---:|
@@ -70,20 +69,20 @@ A mass-gap theorem, confinement, an exact condensate value, and a classification
 | [B: Regulator and physical source interface](catalog.md#b) | 10 | 10 | 2.8 | 2.8 | 9.1 | 10 |
 | [C: Uniform ultraviolet construction](catalog.md#c) | 18 | 25 | 13 | 12.5 | 20.7 | 25 |
 | [D: Interacting continuum quantum theory](catalog.md#d) | 12 | 20 | 3.5 | 1.5 | 11.3 | 15.35 |
-| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 14.1 | 15.4 |
+| [E: Renormalized supersymmetry currents and contacts](catalog.md#e) | 16 | 20 | 10.5 | 11 | 14.1 | 15.8 |
 | [F: Supercharges, algebra, and vacuum](catalog.md#f) | 10 | 15 | 0 | 0 | 7.5 | 13 |
-| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **88.75** |
+| **Total** | **75** | **100** | **39.8** | **37.8** | **72.7** | **89.15** |
 
 | Evidence included | Native original | Native four-corner | Wilson–Majorana | Adjoint overlap |
 |---|---:|---:|---:|---:|
-| Assessed main only | 34.8 | 32.8 | 72.7 | 88.75 |
-| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 88.75 |
+| Assessed main only | 34.8 | 32.8 | 72.7 | 89.15 |
+| Assessed main plus reviewed open pull requests | 39.8 | 37.8 | 72.7 | 89.15 |
 
-The cross-route inventory covers **88.75/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
+The cross-route inventory covers **89.15/100**. It counts the highest grade per gate across distinct constructions. The archived native routes retain their historical PR labels for C03, C04, C09, C10, E06.
 
 These are declared weights of proof obligations. They do not estimate a probability of success, elapsed research time, or the fraction of a known proof length. The historical 25/100 used a coarser cross-route rubric. A score changes through a reviewed status change or an other-family reviewed grade change. The assessment updates below distinguish new proofs from changes of accounting.
 
-**Adjoint overlap has completed D02, D05, F02, F03, F04, F07 and F08.** The F03 and F07 decisions concern time-independent physical charges, vanishing boundary leakage and their Weyl-spinor covariance on the selected interacting construction. The unrestricted observable hierarchy, full coincident stress/current Ward extension and remaining full-theory algebra obligations stay open.
+**Adjoint overlap has completed D02, D05, F02, F03, F04, F07 and F08.** E13.2 gains partial credit for explicit field-valued multi-current contacts and nested collision prescriptions on the selected interacting construction. Higher numerical contacts, simultaneous cutoff and original marked-lattice matching, and the unrestricted observable hierarchy stay open.
 
 ## The next work packets
 
@@ -112,7 +111,7 @@ Complete atomic gates have a scoped proof and route-specific closure evidence. E
 
 ## Evidence baseline and maintenance
 
-- Main: [`262baa0898d80e85ebe41daffcd4daa0c3c03bd5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/262baa0898d80e85ebe41daffcd4daa0c3c03bd5).
+- Main: [`fbc96bee53f5806f9f94cb8350b8e8d38556766e`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fbc96bee53f5806f9f94cb8350b8e8d38556766e).
 - Historical PR pin [#4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/4): [`7dd2f9a1126e1532cb0ecde08b77e271f8076fa1`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7dd2f9a1126e1532cb0ecde08b77e271f8076fa1).
 - Historical PR pin [#6](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/6): [`11cdc3207decc85fb4fb053057bf122dde6e9be2`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/11cdc3207decc85fb4fb053057bf122dde6e9be2).
 - Historical PR pin [#7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/7): [`dca73e7869c364b5a1a712f1da1ce65a6974ef6a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca73e7869c364b5a1a712f1da1ce65a6974ef6a).
