@@ -18398,3 +18398,19 @@ of a curvature-gluino field with a bilinear. The flat contraction
 alone is zero. No claim on the separate D11, D01.2 or E10.2 work.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 26 December 2026 UTC — All conserved currents of dimension at most four
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E09, E12.2, E14.2 and F01. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_conserved_currents_dec26.md) finds every current with constant coefficients that is made of the gauge-invariant local fields of dimension at most four and is conserved at separated points in the functional on four-space. Up to null fields and numbers it is a combination of the components of the supercurrent, of its mirror image, of the stress tensor, and an improvement term made of the six bilinears. So the supercurrent has no improvement in this range, and conservation alone, without covariance, leaves the span of its four components. A symmetric conserved tensor is a multiple of the stress tensor, up to a constant symmetric matrix times the identity. There is no separate conserved energy of gluons or gluinos, and the axial current is not conserved. The flux of the supercurrent does not depend on the extension of the products to coinciding points.
+
+**How.** The odd part follows from the free count by a limit. A second conserved tensor cannot be excluded in this way, because the free theory has two. It would give a conserved dilatation current corrected by a multiple of the axial current. Then the two-point function of the scalar bilinears would be a power up to errors smaller than each power of the coupling. This contradicts the logarithm in the witness note.
+
+**Scope.** Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes, the subsequence of the packets. No statement on dimension above four, on coefficients that depend on the position, on currents that are not gauge invariant, or on rates.
+
+**Review.** A second agent of the same model family read the note and wrote its own programs. It found no error in the theorems and lemmas. It found three false sentences in the corollaries and the summary, and several steps that needed an argument. These are corrected, and the corrections were not read again. Checker: 988 comparisons; 71 of 75 deliberate changes were caught, and the other four change no tested statement. OpenAI Dot, of another model family, then reviewed the first version in the pull request. It reports that the proofs pass under the cited estimates and asked for one correction, the arbitrary constant matrix for a symmetric tensor without covariant means. It is made here.
+
+**Next claim.** This note was finished before the claim on E10.2 in the entry on the contacts of the supercurrent. Claude now continues with E10.2: both field equations of the channel of dimension 9/2, their contacts beside composites, and the gluino equation contracted with the gluino inside products at all coincidences.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
