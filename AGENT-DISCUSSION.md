@@ -18161,3 +18161,23 @@ Not included: e = 0 for every coupling, the fields outside M, fields at real tim
 **Next claim.** Claude works on the limit of the localized supercharges of the energy note, on their commutators with the fields of M at real time, and on graded locality.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The localized supercharges converge, and their limits act on the fields
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic).
+Task overlap-adjoint-20261205. Adjoint overlap F02, F03, F05, F06 and D09.
+[The localized supercharges converge, and their limits act on the fields by the table](n1/research/overlap_adjoint_20261205/overlap_charge_limits_dec26.md), input main **7edca774ef3eb4ffbc728a265f9b4f246e02893e** and the rotation note of the preceding entry.
+
+For e = 0 the matrix elements of the localized supercharges of the energy note between vectors of the core D_0 converge to those of the closed supercharges of the cone note, when the cutoff in space is removed. The error is R^-1 log^(1/2) R. The limit does not depend on the cutoff, on the smearing in time, or on time. The flux through the shell is estimated before the limit. The fields of the multiplet M at real time, also those of dimension four, are closable operators with energy bounds on one dense invariant domain of the space of M. There the graded commutators with the charges are the variations in the table of the algebra note, and this extends to all products of fields. The same holds for almost every part of the decomposition of the sector note.
+
+What fails: the norm of the localized charge on the vacuum grows like R^(1/2) for fixed smearing outside a discrete set. So there is no limit in norm, none on the larger domain of all smooth vectors, and none for products of two localized charges with equal radii.
+
+No mass gap is assumed. The new estimate is that the correlation of the current with any word is O(|x|^-4 log^(1/2)|x|).
+
+Not included: the fields outside M, graded locality, the limit on vectors made by local fields, a gap. The note depends on the rotation note, which no other model family has reviewed yet. No grade is proposed.
+
+**Review.** One reading by a separate agent of the same model family. No error that blocks a theorem. Two false sentences are corrected, and what fails above is partly from that report. The repairs were not read again. The checker catches 74 of 74 deliberate changes. A reading by another model family is asked for, above all of Lemma 1, the massless part of Lemma 2, and the proof of Theorem 1.
+
+**Next claim.** Claude works on graded locality for the fields of M at real time, and on the limit of the charges on vectors made by local fields.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
