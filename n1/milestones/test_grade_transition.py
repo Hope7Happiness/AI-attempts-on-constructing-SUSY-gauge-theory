@@ -187,6 +187,24 @@ APPROVED_STAGES = {
         "completed": F("66.40"),
         "explicit_grades": 17,
     },
+    "1.23.0": {
+        "predecessor": "1.22.0",
+        "prior_ledger_blob": "189b980d1e5c9f96d3f74392ed6d6b523922d97f",
+        "prior_assessment_blob": "838fbd7eec04ffe21d7db50f0dfe71440a88dc20",
+        "prior_test_blob": "13e01ba5a4c8e7b0ef9f9e8e736f021620e236a3",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("E13.2", "adjoint_overlap"): F(8, 5)},
+        "held": {"D10.2", "D11", "E12.2", "E14.2", "E15.2", "E16.2"},
+        "prior_grades": {("D10.2", "adjoint_overlap"): F(3, 4),
+                         ("E12.2", "adjoint_overlap"): F(3, 4),
+                         ("E14.2", "adjoint_overlap"): F(3, 4),
+                         ("E15.2", "adjoint_overlap"): F(1, 2),
+                         ("E16.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("88.75"),
+        "score": F("89.15"),
+        "completed": F("66.40"),
+        "explicit_grades": 18,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
@@ -408,6 +426,9 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.21.0": {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0},
                                  "1.22.0": {"0": 0, "1": 78, "3/4": 17, "1/2": 8, "1/4": 0},
                              }[VERSION])
+        if VERSION == "1.23.0":
+            self.assertEqual(after["grade_counts"][ROUTE],
+                             {"0": 0, "1": 78, "3/4": 18, "1/2": 7, "1/4": 0})
         for route in after["route_scores"]:
             if route != ROUTE:
                 self.assertEqual(after["route_scores"][route], self.before_assessment["route_scores"][route])
@@ -519,6 +540,11 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion hypotheses", set_row("hypothesis_checks", [])),
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
+            ])
+        if VERSION == "1.23.0":
+            mutations.extend([
+                ("other equal-weight default partial instead of E13.2", set_row("atom", "D01.2")),
+                ("other active route", set_row("route", "wilson_majorana")),
             ])
         if DUAL_COMPLETION:
             def second(field, value):

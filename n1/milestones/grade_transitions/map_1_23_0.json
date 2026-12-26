@@ -1,0 +1,163 @@
+{
+  "version": "1.23.0",
+  "predecessor": "1.22.0",
+  "date": "2026-12-26",
+  "timezone": "UTC",
+  "human_operator": "Li Botao",
+  "implementation_author": "OpenAI Dot GPT-6 /root",
+  "implementation_authors": [
+    "/root",
+    "/root/882_shift_repair",
+    "/root/882_mixed_repair",
+    "/root/883_replay"
+  ],
+  "source_main": {
+    "commit": "fbc96bee53f5806f9f94cb8350b8e8d38556766e",
+    "tree": "544b5959b69372e7fc4bc6838878d461700a3c0e"
+  },
+  "archive": {
+    "n1/milestones/obstructions.md": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+    "n1/milestones/assessment.json": "838fbd7eec04ffe21d7db50f0dfe71440a88dc20",
+    "n1/milestones/README.md": "da01b93609784f6b6a3fbc1f4ca4fe286165f165",
+    "n1/milestones/revisions.md": "b599674cb6026eff1488e0250b7171cf04b2fcb8",
+    "n1/milestones/scope_audit.md": "60abec1e5d9c2cded2b44fb6f3363892da8b632f",
+    "n1/milestones/workflow.md": "ce8d36082677f15ad6485ba8a945665b91471dec",
+    "n1/milestones/catalog.md": "958654cea1c5885aea2d897f8e5dc33852a81fe0",
+    "n1/milestones/ledger.json": "189b980d1e5c9f96d3f74392ed6d6b523922d97f",
+    "n1/milestones/overlap_partial_grade_1_13.py": "df617b7b9b328431237fc1486904d72fcda76b37",
+    "coordination/assessment.json": "838fbd7eec04ffe21d7db50f0dfe71440a88dc20",
+    "n1/milestones/partial_grade_published_pin.py": "2f5e985f09bf29340a85269e3b38164940d67b5e",
+    "n1/milestones/published_pin.py": "cf0ad2edb03450f5b0f0a7ff5c170e5cdf2cd065",
+    "coordination/project.json": "85a87e1fbdfde73c31200570a3d971e6694d8cdc",
+    "n1/milestones/manage.py": "980f144e49c5fe7da47042570def5df021654656",
+    "COORDINATION.md": "7220273f6c0f435317da284c292bda2e298c6538",
+    "coordination/manage.py": "002c2d463e436abd7e88e4c066eaef2b8e76b95c",
+    "n1/milestones/test_overlap_partial_grade.py": "d9dd07a46a2df00c0b2d40669c808af0f1611fa8",
+    "n1/milestones/replay_grade_history.py": "16bc14e29d3723c4fdcdce63f9203fe7c5cee3cf",
+    "n1/milestones/grade_transition.py": "b6d0894c25f7f2f8e6db721c101136e6a6376552",
+    "n1/milestones/grade_transition_pin.py": "d269b6bbe0c29c596d2e2a36e1f3c9835ff96b39",
+    ".github/workflows/coordination.yml": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+    "n1/milestones/test_graded_scoring.py": "512730bb88907b6d58c58ef8cce9cf6b6fd38f93",
+    "n1/milestones/test_grade_transition.py": "13e01ba5a4c8e7b0ef9f9e8e736f021620e236a3",
+    "n1/milestones/test_overlap_spin.py": "8827b674e846a6f5a36958e536602f0e109962e3",
+    "coordination/grade_transition.py": "7176f440743c47cc7363098cc41ffa2c794d4c0f"
+  },
+  "sources": {
+    "overlap_current_contacts_dec26.md": {
+      "id": "c8a0a8a5f8f82c440b13b0ea6c446f0046dad645:n1/research/overlap_adjoint_20261205/overlap_current_contacts_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_current_contacts_dec26.md",
+      "commit": "c8a0a8a5f8f82c440b13b0ea6c446f0046dad645",
+      "blob_sha": "45912f1080e1fef6680f00a638a5fa509117777d",
+      "kind": "proof_note",
+      "pull_request": 919,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8a0a8a5f8f82c440b13b0ea6c446f0046dad645/n1/research/overlap_adjoint_20261205/overlap_current_contacts_dec26.md"
+    },
+    "overlap_marked_identity_dec26.md": {
+      "id": "c8a0a8a5f8f82c440b13b0ea6c446f0046dad645:n1/research/overlap_adjoint_20261205/overlap_marked_identity_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_marked_identity_dec26.md",
+      "commit": "c8a0a8a5f8f82c440b13b0ea6c446f0046dad645",
+      "blob_sha": "42e7bd87deb31f5a72dc61563e70c0e81b69614a",
+      "kind": "proof_note",
+      "pull_request": 919,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c8a0a8a5f8f82c440b13b0ea6c446f0046dad645/n1/research/overlap_adjoint_20261205/overlap_marked_identity_dec26.md"
+    },
+    "overlap_current_contacts_E13_2_grade_scope_dec26.md": {
+      "id": "848475f6f5ce0e374edcd03eea822cea57a3ef4b:n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md",
+      "path": "n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md",
+      "commit": "848475f6f5ce0e374edcd03eea822cea57a3ef4b",
+      "blob_sha": "2a3984c99dc20c3e44fbccbffc9c412eeed578df",
+      "kind": "scope_review",
+      "pull_request": 920,
+      "availability": "assessed_main",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/848475f6f5ce0e374edcd03eea822cea57a3ef4b/n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md"
+    }
+  },
+  "decisions": [
+    {
+      "atom": "E13.2",
+      "route": "adjoint_overlap",
+      "weight": "8/5",
+      "prior_grade": "1/2",
+      "grade": "3/4",
+      "status": "partial",
+      "grade_basis": "On the same selected interacting four-axis AP overlap trajectory, the renormalized hierarchy of arbitrary finitely many admitted currents and bilinears has all field-valued coincidence Ward contacts (one to three labels), explicit stress, derivative and improvement terms, and factorization and cutoff-order compatibility for nested limits; pair field counterterms and removable pair divergence numbers are identified. The finite renormalized marked Legendre identity and explicit bare-pair clover correction give real partial same-prescription bridges for fixed renormalized vectors and restricted auxiliary functions; the late-born mark exchange vanishes only by noise decoupling. Higher scalar contacts, simultaneous overlapping cutoffs, broader fields/tensors, original level-N current with block/links and raw auxiliary words, original-conserved matrix and original Ward contact/defect and nonzero physical exchange matching remain open. The entire original physical multi-current hierarchy and same-prescription identity are not complete.",
+      "review": "overlap_current_contacts_E13_2_grade_scope_dec26.md",
+      "reviewer": "OpenAI Dot GPT-6 /root/883_cone and /root/882_mixed_repair and /root/882_shift_repair",
+      "reviewer_family": "OpenAI GPT-6",
+      "author_family": "Anthropic Claude Opus 5.6",
+      "review_sections": "\u00a71 Independent analytic review; \u00a72 Unchanged E13.2; \u00a73 Held grades; \u00a74 Arithmetic only",
+      "review_receipt": {
+        "id": 6513347553,
+        "commit": "848475f6f5ce0e374edcd03eea822cea57a3ef4b",
+        "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/920#pullrequestreview-6513347553"
+      },
+      "proofs": [
+        "overlap_current_contacts_dec26.md",
+        "overlap_marked_identity_dec26.md"
+      ],
+      "proof_sections": {
+        "overlap_current_contacts_dec26.md": "Lemmas 1\u20133; Theorems 1\u20133; (11)\u2013(18); Proposition 1; \u00a77",
+        "overlap_marked_identity_dec26.md": "Theorems 1\u20133; (4),(7),(9)\u2013(10); \u00a75 explicit remaining comparison"
+      }
+    }
+  ],
+  "refused": [
+    "D10.2",
+    "D11",
+    "E12.2",
+    "E14.2",
+    "E15.2",
+    "E16.2"
+  ],
+  "reviewed_paths": [
+    ".github/workflows/coordination.yml",
+    "coordination/grade_transition.py",
+    "coordination/manage.py",
+    "coordination/project.json",
+    "n1/milestones/assessment.json",
+    "n1/milestones/grade_transition.py",
+    "n1/milestones/grade_transition_pin.py",
+    "n1/milestones/grade_transitions/map_1_23_0.json",
+    "n1/milestones/grade_transitions/map_1_23_0_sources.json",
+    "n1/milestones/history/map_1_22_0/COORDINATION.md",
+    "n1/milestones/history/map_1_22_0/README.md",
+    "n1/milestones/history/map_1_22_0/assessment.json",
+    "n1/milestones/history/map_1_22_0/catalog.md",
+    "n1/milestones/history/map_1_22_0/coordination_assessment.json",
+    "n1/milestones/history/map_1_22_0/ledger.json",
+    "n1/milestones/history/map_1_22_0/obstructions.md",
+    "n1/milestones/history/map_1_22_0/programs/.github/workflows/coordination.yml",
+    "n1/milestones/history/map_1_22_0/programs/coordination/grade_transition.py",
+    "n1/milestones/history/map_1_22_0/programs/coordination/manage.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/grade_transition.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/grade_transition_pin.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/manage.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/published_pin.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/replay_grade_history.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/test_grade_transition.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/test_graded_scoring.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/history/map_1_22_0/programs/n1/milestones/test_overlap_spin.py",
+    "n1/milestones/history/map_1_22_0/project.json",
+    "n1/milestones/history/map_1_22_0/revisions.md",
+    "n1/milestones/history/map_1_22_0/scope_audit.md",
+    "n1/milestones/history/map_1_22_0/workflow.md",
+    "n1/milestones/ledger.json",
+    "n1/milestones/manage.py",
+    "n1/milestones/overlap_partial_grade_1_13.py",
+    "n1/milestones/partial_grade_published_pin.py",
+    "n1/milestones/published_pin.py",
+    "n1/milestones/replay_grade_history.py",
+    "n1/milestones/test_grade_transition.py",
+    "n1/milestones/test_graded_scoring.py",
+    "n1/milestones/test_overlap_partial_grade.py",
+    "n1/milestones/test_overlap_spin.py",
+    "n1/research/overlap_adjoint_20261205/overlap_current_contacts_E13_2_grade_scope_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_current_contacts_dec26.md",
+    "n1/research/overlap_adjoint_20261205/overlap_marked_identity_dec26.md"
+  ]
+}
