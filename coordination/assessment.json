@@ -244,7 +244,7 @@
     }
   },
   "explicit_grade_count": 17,
-  "assessment_state": "proposed",
+  "assessment_state": "reviewed",
   "scoring_revision": {
     "from_map_version": "1.28.0",
     "to_map_version": "1.29.0",
@@ -253,8 +253,8 @@
     "timezone": "UTC",
     "human_operator": "Li Botao",
     "implementation_author": "OpenAI Dot GPT-6 /root",
-    "review_status": "pending",
-    "distinct_code_review": "pending",
+    "review_status": "accepted",
+    "distinct_code_review": "accepted",
     "parent_commit": "82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3",
     "previous_assessed_main": "9a51ebf06c98f24b49520abbc19abfa537b06e51",
     "source_main": "82d5d824ba48bfc9e8c70e57f5fbf51eb44e08f3",
@@ -4102,7 +4102,14 @@
         "status": "complete",
         "prior_status": "partial"
       }
-    ]
+    ],
+    "implementation_review": {
+      "path": "n1/milestones/grade_transitions/map_1_29_0_review.md",
+      "commit": "0be6ae06335d52b88a0e844700e0d885ff4ecd47",
+      "blob_sha": "ade0606711cd3cbf4a21c07665f2568cfa0d4bee",
+      "candidate": "5ec0b4252ee044c3e7edcac199260d0caec9101b",
+      "reviewer": "OpenAI Dot GPT-6 /root/944_ward_math"
+    }
   },
   "refined_milestones": {
     "B08": {
