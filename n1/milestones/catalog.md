@@ -10,13 +10,11 @@ Each atomic gate earns its weight times its grade on each route. Default grades:
 
 **103 atomic gates within 75 stable milestone identifiers.**
 
-**Assessment state:** proposed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap F09; no criterion, weight, route, or scoring-rule change.
+**Assessment state:** reviewed. Scoring revision: Cross-family reviewed completion of existing adjoint overlap F09; no criterion, weight, route, or scoring-rule change.
 
-[Frozen map 1.28.0](history/map_1_28_0/assessment.json) · [Decision plan](grade_transitions/map_1_29_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d66dfdfc182861d55ea0725a51779b3faa8653a5/n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md). One proposed completion of F09 in the specified ordinary vacuum sector; all other statuses and criteria unchanged.
+[Frozen map 1.28.0](history/map_1_28_0/assessment.json) · [Decision plan](grade_transitions/map_1_29_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d66dfdfc182861d55ea0725a51779b3faa8653a5/n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md). One independently reviewed completion of F09 in the specified ordinary vacuum sector; all other statuses and criteria unchanged.
 
 **Reading refined parents:** Their aggregate route statuses, parent-level gap and next-action prose are frozen historical records; consult the atomic leaves for current closure and credit. On adjoint overlap, every atomic leaf of D04, D07 and D10 is complete under the retained-level mixed composite prescription. Their broader parent prose is not a new open atomic obligation.
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 **Finite volume of Adjoint overlap.** The full literal donor overlap matrix, one adjoint Majorana field and fixed Berezin orientation, actual smooth positive-type plaquette factor times Wilson factor, complete source polynomial and every admitted component. Finite rectangular lattice with even extents>=2, periodic gauge links, trivial center background in the vacuum and on the trajectory, Majorana field antiperiodic on all four axes, beta>=0, real m>=0. The trajectory and the declared limits use equal physical sides. Negative-mass polynomial continuation is not a nonzero-normalization theorem.
 

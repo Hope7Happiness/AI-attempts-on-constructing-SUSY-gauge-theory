@@ -2,7 +2,7 @@
 
 **75 concrete milestones · 100 points · version 1.29.0 · assessed 2026-12-26.**
 
-**Map 1.29.0: graded credit; assessment state: proposed.**
+**Map 1.29.0: graded credit; assessment state: reviewed.**
 
 Cross-family reviewed completion of existing adjoint overlap F09; no criterion, weight, route, or scoring-rule change.
 
@@ -29,8 +29,6 @@ The main-only total for each active route equals its own score. [Publication aud
 **Independent completion review on the unchanged F09 criterion**
 
 [Frozen map 1.28.0](history/map_1_28_0/assessment.json) · [Decision plan](grade_transitions/map_1_29_0.json) · [Independent scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/d66dfdfc182861d55ea0725a51779b3faa8653a5/n1/research/overlap_adjoint_20261205/overlap_common_charges_cross_family_review_dec26.md)
-
-**Local candidate, not published.** Independent implementation review is pending.
 
 The actual same-chirality surface improvement is retained and suppressed in every fixed energy graph norm under the admitted filters. Completion is on the specified ordinary gauge-singlet vacuum sector only; no wall, string or other center-sector algebra is claimed.
 
