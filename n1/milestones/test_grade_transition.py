@@ -60,6 +60,22 @@ APPROVED_STAGES = {
         "completed": F("59.40"),
         "explicit_grades": 15,
     },
+    "1.17.0": {
+        "predecessor": "1.16.0",
+        "prior_ledger_blob": "11c933224bc82042099418265d5f17d857d57f10",
+        "prior_assessment_blob": "5218ad8371ebbc12aca5bcf3440263c02025b0b6",
+        "prior_test_blob": "e4858c7b201fdc6604ae1a77587e663da18e2e05",
+        "prior_workflow_blob": "be9bbbcbb9d52ce269ed1daf48d282a0f0e56d52",
+        "decisions": {("D06.2", "adjoint_overlap"): F(4, 5),
+                      ("F07", "adjoint_overlap"): F(1)},
+        "held": {"D08", "F02", "F05", "E14.2"},
+        "prior_grades": {("D08", "adjoint_overlap"): F(3, 4),
+                         ("E14.2", "adjoint_overlap"): F(3, 4)},
+        "prior_score": F("84.55"),
+        "score": F("85.00"),
+        "completed": F("59.40"),
+        "explicit_grades": 17,
+    },
 }
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:

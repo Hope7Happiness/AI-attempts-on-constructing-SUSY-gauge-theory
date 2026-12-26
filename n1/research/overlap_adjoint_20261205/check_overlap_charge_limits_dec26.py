@@ -314,6 +314,9 @@ def smooth_vectors():
                     return 4 * math.pi * p ** 3 / E * vector * charge
                 pair.append(panels(g, -14. - math.log(R), 3. - math.log(R), 80))
             ok(abs(math.log10(pair[1] / pair[0]) - (.5 - delta)) < 5e-3 and pair[0] > 1, "unbounded pairing")
+            # Independent large-R normalization: substitute k=Rp and integrate k^(3/2+delta)e^(-k^2/2).
+            coefficient = 4 * math.pi * math.exp(-m * m / 2) / math.sqrt(m) * 2 ** (.25 + delta / 2) * math.gamma(1.25 + delta / 2)
+            ok(abs(pair[1] / (1e4 ** (.5 - delta) * coefficient) - 1) < 2e-3, "normalized unbounded pairing")
 
 
 # ---------------------------------------------------------------- (15): signs in a graded matrix model
