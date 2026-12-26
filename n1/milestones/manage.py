@@ -1556,7 +1556,7 @@ SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_
 # Successors are explicitly admitted; files or arbitrary ledger versions do not
 # automatically become executable scoring stages. Each listed stage is bound to
 # a reviewed manifest and its receipt by the incremental engine.
-INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0')
+INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0')
 LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
 
 
