@@ -1,0 +1,29 @@
+2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250
+a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.14 Sympy 1.14.0 NumPy 2.3.5
+'MixedRows.diagonal' depends on axioms: [propext, Quot.sound]
+'MixedRows.low_pair' depends on axioms: [propext, Quot.sound]
+'MixedRows.mark_count' depends on axioms: [propext, Quot.sound]
+'MixedRows.odd_trace' depends on axioms: [propext, Quot.sound]
+'MixedRows.forced_slot' depends on axioms: [propext]
+'MixedRows.no_unfilled_zero' depends on axioms: [propext, Quot.sound]
+'MixedRows.leading_mark' depends on axioms: [propext, Quot.sound]
+'MixedRows.spare_stretch' depends on axioms: [propext, Quot.sound]
+'MixedRows.no_second_path' depends on axioms: [propext, Quot.sound]
+'MixedRows.low_subset' depends on axioms: [propext]
+'MixedRows.low_trace_lower' depends on axioms: [propext]
+'MixedRows.low_trace_upper' depends on axioms: [propext, Quot.sound]
+SYM pinned source blobs 57 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250
+symbolic massive quartet: GW, vacuum, 6 ordered minors, centered top
+complementary Pfaffians: 7 kernel strata, 14 ordered mixed tests
+four-quartet repeated-height Taylor lists 256
+flat AP pole, spin/color distinction and 4 ternary digit means
+four exact periodic edge-tube counts
+16 projected union bounds and 12288 ordered near-pair cases
+AP resonant flat connection: 8 kernel slots (4,4)
+axis 3 curved False low cross (no row factor) 1.2500000000000 paired full 0.7955343811095
+axis 0 curved False low cross (no row factor) 0.0000000000000 paired full 0.7955343811095
+curved max adjoint plaquette deviation 0.0002
+axis 3 curved True low cross (no row factor) 1.2499999975961 paired full 0.7955343784067
+complete 192-slot floating check passed

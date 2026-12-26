@@ -1,0 +1,40 @@
+51 cited local input and replay blobs match 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'D11.pullback' does not depend on any axioms
+'D11.lift_periods' does not depend on any axioms
+'D11.projective_parity' does not depend on any axioms
+'D11.ap_star' does not depend on any axioms
+'D11.move_strip' does not depend on any axioms
+'D11.pivot' does not depend on any axioms
+'D11.cartan_face' depends on axioms: [propext, Quot.sound]
+'D11.census' does not depend on any axioms
+Built FluxArithmetic.olean
+SymPy 1.14.0
+Periodic-color obstruction (12,13,14,23,24,34): ['001011', '010101', '011110', '100110', '101101', '110011', '111000']
+{'AP fibers': 6, 'Cartan corrected face': 135552, 'Clifford grading': 1, 'GW': 256, 'Landau spin line': 4, 'Pfaffian root enclosure': 3, 'actual Wilson square': 256, 'actual half-overlap square': 256, 'all wedge prices': 5625, 'central commutator': 1536, 'charge pairs k and -k': 256, 'complete parity image': 1, 'compressed minor inequality': 12, 'cover dimensions': 72, 'degree times base': 72, 'exactly seven AP cancellations': 1, 'flat direction': 36, 'full 192-slot nullity': 35, 'integral Darboux': 28, 'integral lift': 64, 'mass-reduced clip': 1250, 'modulation energy': 1, 'nonidentical flat Pfaffians': 1, 'odd mass coefficient': 2, 'onsite force': 12, 'ordered cofactor sign': 2, 'positive collar bound': 64, 'pulled periods': 72, 'quadratic source sign': 2, 'reduced monotonic loss': 1250, 'single magnetic mesh': 1, 'top saturation': 2, 'unique color character set': 35, 'untwisted AP': 1, 'zero spin block': 1}
+146768 independent finite checks passed
+check_nonabelian_center_index.py
+24 directional orders, 6 orientations, donor gap and 12-round threshold: exact
+16 center assignments on a noncommuting strip, mixed and transverse lifts: exact
+check_overlap_corner_frames_dec19.py
+{'clamped': 11389, 'coarse': 484, 'miss': 484, 'period': 17085, 'tail': 27990, 'prefix': 27990, 'first': 2616, 'endpoint': 96, 'reversal': 96, 'edges': 48, 'shared': 3, 'Schur': 396, 'zero': 396, 'norm': 396, 'floor': 1023, 'price': 62, 'disk': 62, 'Jacobian': 62}
+90678 exact assertions passed
+check_overlap_vertical_trace_dec19.py
+{'orthogonal': 2197, 'mixed': 2197, 'meeting': 55, 'all scales': 10, 'ordered': 150, 'opposite': 75, 'half': 75, 'telescope': 75, 'kernel': 1, 'first error': 20335, 'second error': 20335, 'sum': 960, 'low': 960, 'cut': 960, 'clip': 960}
+49345 exact assertions passed
+check_overlap_pressure_variation_dec19.py
+{'frame derivative': 576, 'new norm': 576, 'gradient': 576, 'tangent': 576, 'sign': 144, 'Haar': 200, 'two tilts': 112, 'tangent at zero': 1536, 'two signs': 1536, 'entropy nonnegative': 1536, 'absorption': 23, 'round': 48, 'cost': 48, 'force': 48, 'wall': 48, 'tail': 48, 'trace': 48, 'limit': 48, 'poles': 1521}
+9248 exact assertions passed
+check_overlap_corner_pressure_dec19.py
+{'polynomial': 1024, 'positive': 1024, 'real lift': 3072, 'marks': 849, 'variance': 849, 'forced': 849, 'lower integral': 1000, 'phase': 2142, 'real mean': 1071, 'HS cost': 1071, 'norm': 1071, 'perturbation': 1681, 'completion': 1681, 'price': 78, 'small mass': 78, 'rank': 78, 'inverse': 78, 'gain': 78, 'cyclic': 78, 'absorption': 78, 'contour limitation': 78, 'increment': 1482, 'matching': 1482, 'minor': 360}
+21332 exact assertions passed
+check_overlap_rectangle_moments_dec13.py
+Overlap rectangle moments: 10453 exact checks passed
+check_overlap_binary_averages_dec13.py
+Overlap binary averages: 8670 exact checks passed
+check_overlap_color_resolution_dec13.py
+Overlap color resolution: 6996 exact checks passed
+check_overlap_resolution_fourth_dec13.py
+Overlap resolution fourth: 20344 exact checks passed
+check_overlap_all_rank_inverse_dec13.py
+Overlap all rank inverse: 7210 exact checks passed
