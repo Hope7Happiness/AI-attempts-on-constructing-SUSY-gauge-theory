@@ -41,10 +41,12 @@ stress tensor. Here it is proved for every null field, and the identities that f
   supersymmetry algebra on all coinciding products, beside every separated product. No hypothesis on the vacuum energy
   is needed (Theorem 3).
 
-The recursion in §§2–3 is that of PR 966. It is written for any null field, with a proof that does not refer to that
-PR. The result is conditional on the packets cited and on their November inputs. It is about gauge-invariant local
-polynomial fields in the one functional $\omega_\infty$. Spin is antiperiodic on all four axes. No grade is changed
-here.
+The recursion in §§2–3 is that of PR 966, which is in main since PR
+[978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/978) as
+[local contacts of one current](np-multi-active-FE18-recursive-contact-rebase-dec27.md). Here it is written for any
+null field, with a proof that does not refer to that text. The result is conditional on the packets cited and on their
+November inputs. It is about gauge-invariant local polynomial fields in the one functional $\omega_\infty$. Spin is
+antiperiodic on all four axes. No grade is changed here.
 
 ## 1. Statements
 
