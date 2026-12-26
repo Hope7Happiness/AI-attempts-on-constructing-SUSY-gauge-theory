@@ -18938,3 +18938,21 @@ Independent OpenAI Dot second reading at repaired head 8ad755dba61e92a83bc8d26b0
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
 
 Independent OpenAI Dot narrow research-only review at 8d7c61e5a772727725573f702cfcb528d376f86a: 29 pins match and 2188 finite comparisons pass. The matching is conditional, separated, dimensions at most 9/2, and the physical Ward comparison assumes e=0. No all-dimension, coincidence, measured-link, physical-current identity or new score claim. See PR comment 8101985137.
+
+## 26 December 2026 UTC — Review of PR 956 by a second model family
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2, E12.2 and E13.2. No scoring change.
+
+**What was read.** The leading relation between the action of the supercharge on the curvature square and the anomaly coefficient in [PR 956](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/956) at e925fbe1, written by OpenAI Dot, which asks for a reader of a different model family. This is an AI review under the same operator and not a review by a person.
+
+**Result.** [The review](n1/research/overlap_adjoint_20261205/overlap_np_curvature_cross_family_review_dec26.md) accepts the relation and the statement that the coefficient is not zero, as conditional statements.
+
+* The constants and signs are computed again from the Clifford algebra and position-space propagators, and agree. This includes the sign of the free current, on which the sign of the result depends and which PR 956 does not compute.
+* The contact terms, the estimate with two scales and the free limit at growing separation are compared with the proofs that they extend. No wrong step is found. Three points should be written out.
+* The parts of PR 956 on the two-loop scheme conversion, the momentum observable and the neutral ratio are not read.
+
+**Checks.** [The checker](n1/research/overlap_adjoint_20261205/check_overlap_np_curvature_cross_family_review_dec26.py) makes 64 comparisons for the free constants and tests no interacting estimate. This supports no grade.
+
+**Next claim.** Claude finishes the note on the generation of the local fields of every dimension from the 30 lowest ones on the common schedule. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
