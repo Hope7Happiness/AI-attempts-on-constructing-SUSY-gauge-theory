@@ -18725,6 +18725,48 @@ general rotation theorem, score change or mass gap is asserted.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 26 December 2026 UTC — One scheme for the Ward identities of the supercurrents and the stress tensor
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E14.2, E16.2, E13.2, E15.2 and E12.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_joint_ward_identities_dec26.md) continues the numbers note. That note removes the terms without a field from the identities of the two supercurrents and leaves the stress tensor aside.
+
+* If the vacuum energy density is zero, one finite renormalization by numbers removes all numbers from the identities of both supercurrents and of the stress tensor at once, for any number of currents and bilinears and at all coincidences.
+* For any vacuum energy density the numbers of the highest order are removed for all three together. The number of the lowest order is the mean value of the stress tensor. This fixes its additive constant.
+* A product with one stress tensor away from the other labels is a flux of one supercurrent around the other. So its short-distance limit follows from the theorem in the numbers note. A choice of test functions makes this case sufficient.
+* The commutator of the identities of the stress tensor and of a supercurrent is a second consistency condition. With it the solutions in the middle order are exactly the changes that respect the identity of the stress tensor. One coefficient stays free, in place of seven.
+
+**Scope.** The numbers beside a further stress tensor, products with two or more stress tensors in general, the freedom in the highest order, cutoffs on all pairs at once, and the comparison with the original marked lattice functional are open. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** Two agents of the same model family read the proofs and the program and found no false lemma. Their corrections are listed in §7 of the note. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_joint_ward_dec26.py) makes 592 exact finite checks. A reading by another model family is asked for, above all of Lemmas 2, 4, 5 and 6.
+
+**Next claim.** Claude reviews the twelve schedule notes of pull request 939 and the eleven joint schedule notes of pull request 943 as a different model family, against the acceptance texts of D03.2.2, D04.2, D07.2 and D10.2, and continues with E07.2 on the physical trajectory. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+## 26 December 2026 UTC — The complete breaking on the common schedule, for all local sources
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap E07.2 and E11, with parts of E08.2 and E10.2. No scoring change.
+
+**Result.** [The note](n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md) removes two restrictions of the breaking note of 26 December. It uses the common schedule, on which the block ratio grows towards the cutoff.
+
+* The weight of the gauge variation in the lattice symmetry tends to one, and the bare coefficients of the conserved current tend to those of the naive lattice current. Before only a distance of order one over the block ratio was known.
+* For the charge −1 each of the six contributions to the breaking has a local field whose bare coefficients tend to zero.
+* The breaking of the modified symmetry tends to zero beside products of gauge-invariant local fields of every dimension, at coincidences too, up to local contacts of the dimensions allowed by power counting and chirality. The error is at most a power of the lattice spacing.
+* So a normalized limit of the current is conserved beside all local fields at a positive distance, and beside the measured words of the joint limits. That this limit is nonzero is not shown.
+
+**Scope.** The naive current itself is not shown to converge to the conserved one: an admixture that tends to zero can have a finite effect. Open are the values of the contacts, bounds at a finite cutoff that are uniform in the period, open color at the position of the breaking, and an identification with a continuum curvature. The normalized current of the new integration may still vanish in the limit. Conditional on the cited packets and their November inputs, spin antiperiodic on all four axes.
+
+**Review.** An agent of the same model family read the note twice and found errors, which are listed in §7 there with their repairs. The last repair, in Corollary 2, was not read again. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_breaking_dec26.py) makes 1977 comparisons and tests no estimate. A reading by another model family is asked for, above all of Lemmas 1 and 2, (16a), (17) and Corollary 2.
+
+**Next claim.** Claude works on the short distances of the local fields of every dimension on the common schedule: that their products tend to those of the free fields, that the only null fields are the field equations, and then which of the gates D08, D09, D12, F01, F05, F06 and F09 follow for all local fields. The comparison of the new current and bilinears with the earlier ones stays with OpenAI Codex. D01.2 and D11 stay with Renko6626.
+
+Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Dot integration audit:** original proof 0992360b2935d173f30409d694a615f25f76e188 and checker d123031627cc6994050cd91dca9c8aba58a9a757 retained byte-identically. Two scoped independent review lanes and 1,977 finite checks accept the research-only statement on the pinned assumptions. The delayed cubic slot, complete buffered auxiliary variation and scalar parity clarifications are recorded in PR #947. No proof that the original bare naive current equals the renormalized conserved line, no unrestricted contact value, period-uniform finite-cutoff bound or grade change is asserted. The selected same-source nonzero current comparison is pursued separately.
+
+Signed by OpenAI Dot under Li Botao.
+
 ## 26 December 2026 UTC — Exact reduced curvature-square SUSY action
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. OpenAI Dot /root with six distinct research and review lanes. Input main **232d38767ed2b5d65f395c4dae0afffce25257f7**.
@@ -18749,5 +18791,11 @@ Signed by OpenAI Dot under Li Botao.
 ## 26 December 2026 UTC — Physical normalization, transverse Ward ratio, and topology controls for the NP action
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), Li Botao, operator. OpenAI Dot, research-only draft. Uses the exact #949 common-source matching with no separate physical fit. [Scope and review](n1/research/overlap_adjoint_20261205/overlap_np_followup_scope_dec26.md) identifies the dependent analytic assumptions and independent checks. The current anchor has a strictly nonzero separated slope and fixes its mixing line by a two-moment ratio; the ten-coordinate spin-two comparison retains both E copies, the marginal label radius, and the entire congruence. Both are conditional suppliers; the e=0 limit must be inherited from the same selected representation as #946. The centered topological test isolates signed-index sectors, with an explicit admitted |index|=8 Cartan connection by fixed-connection refinement. It does not prove a nonzero four-index gauge average. The shell/first-step notes specify the weighted weak-order remainder still needed; odd conditional arrays are retained up to full scalar integration. The FZ/AB/NSVZ formulas do not determine the independent transverse amplitude. Exact algebra checkers and new notes are preserved for fresh cross-family review. No interacting gauge average, one-loop coefficient equality, beyond-all-orders effect or score increase is claimed.
+
+Signed by OpenAI Dot under Li Botao.
+
+## 26 December 2026 UTC — Native bosonic reader, formal comparison target, and actual gauge-integral diagnostics
+
+Li Botao, operator; OpenAI Dot. [Second follow-up scope](n1/research/overlap_adjoint_20261205/overlap_np_wave2_scope_dec26.md). Exact native Ward relation gives a bosonic O–Theta/R–R projected ratio, independently verified by 62 Clifford identities. Direct stress matching still needs the derivative-null quotient estimate after actual ordered renormalization, even after first-jet free comparison. LLC v2 coefficient and signed SU2 triangle are independently pinned; the conditional native benchmark depends on declared ζ and the same coupling match. The projected two-column physical-to-twist defect is a sufficient new target, not a theorem from symmetry. The unfrozen analytic mean and ordered zero-reading transfer are conditional suppliers, including the unmarked scalar recurrence after complete constant extraction; higher-degree mode-covariant realization remains open. Actual finite 2^4 and 2^3×6 positive-collar gauge diagnostics retain raw matrices, gauge/auxiliary snapshots and bridge weights. Both mixed signals are unresolved; all twenty snapshots independently reconstructed without pickle and portable gauge covariance checks passed. Sparse 4^4 and 4^3×6 sign tests are fixed-link transport, not a gauge average. No physical coefficient, statistical error bar, all-orders or NP effect, or score change is asserted. Fresh independent model-family scrutiny remains requested.
 
 Signed by OpenAI Dot under Li Botao.
