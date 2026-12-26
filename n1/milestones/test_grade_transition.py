@@ -270,6 +270,21 @@ APPROVED_STAGES = {
         "completed": F("68.40"),
         "explicit_grades": 20,
     },
+    "1.29.0": {
+        "predecessor": "1.28.0",
+        "prior_ledger_blob": "f62b86fb4343c62c5755b08a98afeb419fa76ff0",
+        "prior_assessment_blob": "733761430296021087b3c5cf2e2e1e5ee4bc9a80",
+        "prior_test_blob": "78208a31c85b6aabb7174d675bf8713af0dfb165",
+        "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+        "decisions": {("F09", "adjoint_overlap"): F(2)},
+        "held": set(["D06.2","D09","D11","E07.2","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]),
+        "prior_grades": {(atom, "adjoint_overlap"): F(3,4) for atom in
+                         ["D06.2","D09","E11","E12.2","E13.2","E14.2","E15.2","E16.2","F01","F05","F06"]},
+        "prior_score": F("91.55"),
+        "score": F("92.05"),
+        "completed": F("73.60"),
+        "explicit_grades": 17,
+    },
     "1.28.0": {
         "predecessor": "1.27.0",
         "prior_ledger_blob": "bea110ff792725454c367d8e71704d9fdb6d708b",
@@ -303,7 +318,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0")
 MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
@@ -327,9 +342,9 @@ COMPLETE_ATOMS = (set(APPROVED["decisions"]) if COMPLETION else
                   {("D04.2", ROUTE), ("D07.2", ROUTE), ("D10.2", ROUTE)} if MIXED else set())
 COMPLETE_DELTA = sum((APPROVED["decisions"][key] for key in COMPLETE_ATOMS), F(0))
 SCOPE_DELTA = DELTA - COMPLETE_DELTA / 4
-FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED
+FORGED_REVIEWER = ("OpenAI Codex GPT-6 /root/forged_reviewer" if MIXED or VERSION == "1.29.0"
                    else "Anthropic Claude Opus 5.6 /root/forged_reviewer")
-FORGED_FAMILY = "OpenAI GPT-6" if MIXED else "Claude Opus 6"
+FORGED_FAMILY = "OpenAI GPT-6" if MIXED or VERSION == "1.29.0" else "Claude Opus 6"
 STEM = "map_" + VERSION.replace(".", "_")
 PRIOR_STEM = "map_" + PREDECESSOR.replace(".", "_")
 PLAN = "n1/milestones/grade_transitions/" + STEM + ".json"
@@ -613,6 +628,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.21.0": {"0": 0, "1": 76, "3/4": 19, "1/2": 8, "1/4": 0},
                                  "1.22.0": {"0": 0, "1": 78, "3/4": 17, "1/2": 8, "1/4": 0},
                                  "1.24.0": {"0": 0, "1": 79, "3/4": 17, "1/2": 7, "1/4": 0},
+                                 "1.29.0": {"0": 0, "1": 83, "3/4": 17, "1/2": 3, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.23.0":
             self.assertEqual(after["grade_counts"][ROUTE],
@@ -748,6 +764,10 @@ class IncrementalGradeTransition(unittest.TestCase):
                 ("empty completion exclusions", set_row("excluded_claims", [])),
                 ("empty completion next action", set_row("next_action", "")),
             ])
+        if VERSION == "1.29.0":
+            mutations.extend([("wrong F09 receipt ID", lambda p: p["decisions"][0]["review_receipt"].update(id=6517343813, url=p["decisions"][0]["review_receipt"]["url"].replace("6517343812", "6517343813"))),
+                              ("wrong atom-specific scope", set_row("review_sections", "§2 PR 960")),
+                              ("other equally weighted partial", set_row("atom", "F05"))])
         if VERSION == "1.24.0":
             def alternate_equal_weight(p):
                 p["decisions"][0]["atom"] = "F09"
@@ -927,6 +947,34 @@ class IncrementalGradeTransition(unittest.TestCase):
                          if src["kind"] == "proof_note")
             scope_name, scope = next((name, src) for name, src in self.plan["sources"].items()
                                      if src["kind"] == "scope_review")
+            if VERSION == "1.29.0":
+                # The two verbatim sources share one extraction origin. An
+                # authenticated main merge is another real tree containing
+                # these exact bytes, but is not the reviewed extraction head.
+                self.assertEqual(proof["commit"], scope["commit"])
+                for name, src in ((scope_name, scope), (Path(proof["path"]).name, proof)):
+                    alternate = self.plan["source_main"]["commit"]
+                    self.assertNotEqual(src["commit"], alternate)
+                    relabelled_pin = copy.deepcopy(original_pin)
+                    folders = {"/".join(src["path"].split("/")[:i])
+                               for i in range(len(src["path"].split("/")))}
+                    relabelled_pin["origins"][alternate] = {
+                        "commit": original_pin["commit"],
+                        "trees": {folder: original_pin["trees"][folder] for folder in folders}}
+                    def relabel_main(descriptor):
+                        record = descriptor["sources"][name]
+                        record["commit"] = alternate
+                        record["id"] = alternate + ":" + record["path"]
+                        record["url"] = record["url"].replace(src["commit"], alternate)
+                        for decision in descriptor["decisions"]:
+                            if decision["review"] == name:
+                                decision["review_receipt"]["commit"] = alternate
+                    with self.subTest(alternate_origin=name), self.changed_plan(relabel_main) as relabelled, \
+                            altered(source_pin, json.dumps(relabelled_pin).encode()):
+                        self.assertTrue(pin_api["verify_sources"](relabelled, root=self.fixture))
+                        with self.assertRaises(ValueError):
+                            engine["replay"](vars(manager), VERSION, candidate=True)
+                return
             self.assertNotEqual(proof["commit"], scope["commit"])
             self.assertIn(proof["commit"], original_pin["origins"])
             self.assertIn(scope["commit"], original_pin["origins"])
