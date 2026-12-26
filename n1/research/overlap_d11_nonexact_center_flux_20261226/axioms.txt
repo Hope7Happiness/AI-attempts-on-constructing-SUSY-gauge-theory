@@ -1,0 +1,5 @@
+'CenterFlux.integralLift' does not depend on any axioms
+'CenterFlux.massOrder' depends on axioms: [propext, Quot.sound]
+'CenterFlux.spinSheets' depends on axioms: [propext]
+'CenterFlux.clipOne' depends on axioms: [propext]
+'CenterFlux.clipProduct' depends on axioms: [propext]

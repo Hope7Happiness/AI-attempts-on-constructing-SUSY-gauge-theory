@@ -1,0 +1,5 @@
+'CenterSheet.foldStep' depends on axioms: [propext, Quot.sound]
+'CenterSheet.secondStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterSheet.activeStep' depends on axioms: [propext, Quot.sound]
+'CenterSheet.stationaryStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterSheet.edge' depends on axioms: [propext, Classical.choice, Quot.sound]

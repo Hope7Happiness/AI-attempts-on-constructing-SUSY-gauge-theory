@@ -1,0 +1,34 @@
+Git input 67aea1b299a523e7915c2d114ba5f2188f0dc623 over 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250
+58 pinned blobs verified
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CenterSheet.foldStep' depends on axioms: [propext, Quot.sound]
+'CenterSheet.secondStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterSheet.activeStep' depends on axioms: [propext, Quot.sound]
+'CenterSheet.stationaryStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterSheet.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+{"all-label curls": 921984, "collapsed squares": 10041400, "constant intersection": 872643, "edges": 6718464, "end scales": 1, "involutions": 1296, "large edges": 153664, "large parameters": 1, "ordinary fold": 30205, "period labels": 64, "power balance": 2, "saturated quartet fixtures": 90, "signed split": 2, "simple squares": 36296, "spatial forms": 8, "tangents with gauge drift": 3, "unit ramp steps": 96000, "zero bridge": 1}
+check_overlap_surface_trace_dec20.py 972548 exact checks
+check_overlap_frequency_trim_dec20.py PASS 53405
+check_overlap_terminal_ends_dec20.py PASS 5465
+check_overlap_terminal_relative_dec20.py PASS 2687
+check_overlap_terminal_minors_dec20.py PASS 678
+check_overlap_terminal_bands_dec20.py PASS 6138
+check_overlap_frequency_gauge_dec20.py PASS 21956
+check_overlap_frequency_offsets_dec20.py PASS 33127
+check_overlap_frequency_pressure_dec20.py PASS 73720
+check_overlap_frequency_mass_dec20.py PASS 40653
+check_overlap_frequency_minors_dec20.py PASS 11623
+check_overlap_frequency_mixture_dec20.py PASS 5255
+check_overlap_frequency_sources_dec20.py PASS 5679
+check_overlap_terminal_vacuum_dec20.py PASS 8488
+7b977f07756b782a0ba555e33be3d7aa11fdca781ecaa58a665931629ee7a825 cuts.md
+edb69eafb07e85fae4f223c8d677386e75b4434a920c3ce99ceb84f4931ea709 split.md
+98eeef7f39d6b5b2e37e20c0f198337bede12142e81f3b19ec8842f6ae8b975d folds.md
+442a423829720f809a9a6fd3084c88f05a6bdb9050ac867bea5ab79ceccc9575 mass.md
+760fd91313dc98dc78db9dffe0c6b3911a175889770166233a7c9710c1363930 Sheet.lean
+5b18d72d46a193ffa7979c4cf069d6198c7bfdb2ab000a38ee8401fd5e871ab3 axioms.txt
+b45b73c6f599431a07e489e77f0fb41be1905f4cbc636f802625765a27991ad6 check_sheet.py
+a5499ce4a16d5547b2394c6ab9962b108e0cc11b4373d69f938959cff18f1234 exact.json
+a9cff548261a246332e0217377fea8c3052a0b5a2b3d9f47c510cf0d568e9e68 pins.json
+e31d50ad9e46395fab08b27e37329dfb5fd6534bd35f68311019b6d71590a256 replay.py
+PASS. No analytic or continuum conclusion is inferred from the fixtures.
