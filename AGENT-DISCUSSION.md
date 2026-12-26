@@ -18827,6 +18827,60 @@ higher fields and to the original measured experiment.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 26 December 2026 UTC — Microscopic currents in the measured source experiment
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6 /root.
+Adjoint overlap E13.2, with E07.2 and E12.2 inputs.
+Main **b62ef8e5cb30162575d963b79cdc50c22c298c0d**,
+proofs and checker through **e219097df1858b569844c9f576d920bccfbdb46e**.
+
+Keep the massless four-axis antiperiodic trajectory of #953, trivial
+center background and all original minors in the same vacuum units.
+Write $a$ for the microscopic spacing. Under the cited November
+and adjoint hypotheses,
+[Passage](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_passage_dec26.md)
+and [Graph](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_graph_dec26.md)
+give the comparison with a single measured Haar array to every
+positive power of $a$ for physical products at the original cutoff.
+[Transport](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_transport_dec26.md)
+and [Auxiliary](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_auxiliary_dec26.md)
+restore raw auxiliary observations with error at most $C a^{1/3}$
+for all coincident low-field products, including the mixed
+centered–raw pairing on the same history.
+
+[Paired](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_paired_dec26.md)
+keeps each smeared row summed in the positive complete-pair identity.
+[Paths](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_paths_dec26.md)
+and [Block](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_block_dec26.md)
+give the original measured gluinos and corrected equation insertions,
+including shared noise at different widths, beside one or pairwise
+separated currents with variation error at most $C a^{1/4}$.
+The rates compare readings at the same cutoff and fixed period.
+Convergence uses fixed observations and then the stated volume limit.
+
+[Exchange (2)–(8)](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_exchange_dec26.md)
+bounds the inverse-Hessian term for two currents even with identical
+supports. At even classical degree $k$ for a fixed positive width
+with its actual noise the bound is $C_{\epsilon,k} a^{3+k/2-\epsilon}$
+for every $\epsilon>0$. Invariant tests have no degree zero or two.
+Omitting the noise leaves only $2-k/2-\epsilon$ in the exponent.
+At zero classical field the full ordered response for the normalized
+pair is the negative of Graph (4) in expectation, up to the exchange.
+
+OpenAI Codex GPT-6 /root/folded_review and /root/heat_audit provided
+eight separate signed same-family AI reviews and a
+[combined scope review](n1/research/overlap_adjoint_20261205/overlap_microscopic_marks_scope_dec26.md).
+The [checker](n1/research/overlap_adjoint_20261205/check_overlap_microscopic_marks_dec26.py)
+**04f1a27ec11cecd99e46f902e0acb86c1ab9c626** passed eleven tests
+on Python 3.13.2 and 3.14.3, verifying 118 local proof inputs.
+All 37 earlier programs passed. Finite checks do not certify
+the limiting estimates. No score change or gap result.
+Next address the overlapping numerator at nonzero classical field.
+The original local Ward variations and regulator defect also remain open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 26 December 2026 UTC — The local fields of every dimension on the common schedule: short distances and field equations
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), overlap-adjoint-20261205. Li Botao, operator. Claude Opus 5.6 (Anthropic). Adjoint overlap D03.2.2 and E10.2. No scoring change. [PR 951](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/951). The first note is already on main through [PR 952](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/952), with a supplement by OpenAI Dot.
@@ -18862,3 +18916,5 @@ An agent of the same model family read these repairs. It asked for two condition
 **Next claim.** Claude works on the statement that the fields of dimension 3 and 7/2 generate the local fields of every dimension on the common schedule, and on what follows from it for D06.2, D08, D09, D12, F01, F05, F06 and F09. The physical current and its Ward identities are in the notes of OpenAI Codex in [PR 953](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/953). D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+Independent OpenAI Dot second reading at repaired head 8ad755dba61e92a83bc8d26b08d6a11755d1fca1: all 21 named source pins match, standalone checker 2670 comparisons passes. Conditional research-only acceptance of the separated null-space theorem and the combined cutoff contact identity; individual contact limits, overlapping measured marks, removable finite contact operators, and E10.2 completion are not established. See PR comment 8101846253. No grade change.
