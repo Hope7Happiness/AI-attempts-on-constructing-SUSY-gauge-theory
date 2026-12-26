@@ -229,7 +229,16 @@ supercurrent note, obey
 $$
                       \|G_s\|\le K\,L^{\frac{51}{100}s}\,\theta^{N-s}\qquad(0\le s\le N) .                                      \tag{8}
 $$
-$K$ does not depend on $N$. It can depend on $d$.
+$K$ does not depend on $N$. It can depend on $d$. In this definition the row is also an admissible
+original centered-letter marked insertion on the common signed, undivided array space. Its raw
+attachments (including nonlocal row kernels) satisfy the joint receiver, cover and compulsory-flag
+estimates of collisions §2 and [connected (2)–(3)](overlap_division_connected_dec24.md),
+blob **410a60374454c009fc491f795d845805283f7f17**, used in that recursion, with one occurrence of
+$G$ and any fixed number of allowed old labels, before vacuum division. The estimates have the
+original normalization and constants may depend on the fixed degree and box/period, not $N$.
+For the particular rows and differences below use these conditions as supplied by the cited
+supercurrent, collar, insertions and collision estimates. Bound (8) alone is not a hypothesis
+sufficient for arbitrary nonlocal polynomials.
 
 **Theorem 1.** *Let $G$ be a row of type $\theta$. For each nonempty $J\subset\{1,\dots,m\}$ there
 is a local field $c_N(G;O_J)$, a sum of a number and of the fields and derivatives of the table
@@ -250,7 +259,10 @@ $$
 dimension $4$ for even and $\frac92$ for odd sets, $b(I)=\frac12$. The recursion starts at $N$
 with $Q_N=0$. As in Lemma 1 (a) of the note on coinciding points subtract only the components (7),
 so $v_0=0$ for them, and $v_N=0$ for the others. Exactly one factor of each nonlinear term
-contains $G$. So by (8), by (5) there and by induction the forcing is at most
+contains $G$. At fixed maximal degree $p$, choose the product slack successively as
+$\kappa_j=(2j-1)\delta$ with $(2p-1)\delta<1/100$, as in the original marked product recursion.
+The total slack is bounded in the fixed degree; the $1/50$ allowance is not lost again at each
+inductive step. So by (8), by (5) there and by induction the forcing is at most
 $C_pL^{(\frac12-\sigma_J+\frac1{50})s}\theta^{N-s}$. By (2) of the collisions note the linear
 operation on arrays without readings gains at least $CL^{-4/5}$. Since $\theta^{-1}\le L^{1/10}$
 and $\sigma_J\ge0$,
@@ -284,7 +296,8 @@ After at most $m$ steps
 $$
       G(f)\cdot T_N(O_1\cdots O_m)(\Phi)=T_N(G\,O_1\cdots O_m)(f\otimes\Phi)-\sum_{J\ne\varnothing}\pm\,T_N\big(\tilde c_N(G;O_J)\,O_{J^c}\big)(f\otimes\Phi),                                                                  \tag{12}
 $$
-where $\tilde c_N$ has the properties of $c_N$, up to a multiple of the exponent.
+where $\tilde c_N$ has the properties of $c_N$, up to a multiple of the exponent depending on the
+fixed number $m$ of subtractions.
 
 ## 5. The complete breaking
 
@@ -324,7 +337,7 @@ $$
 *For $b^{\rm ren}$ the contacts are marginal. If the supports of $f$ and $\Phi$ are disjoint, the
 sum is zero.*
 
-*(c) (Ward identity.) Let $c_N(O_J)$ be the contacts for $b^{\rm ren}$. Then*
+*(c) (Ward identity.) Let $c_N(O_J)=c_N((a_N\Lambda_N)^{-1}b^{\rm ren};O_J)$ be the contacts for the normalized breaking. Then*
 $$
  \begin{aligned}
  \omega_{d,N}\big(\mathcal J_N(f)\,T_N(O_1\cdots O_m)(\Phi)\,W\big)
@@ -334,7 +347,9 @@ $$
 $$
 *Here $\delta^{q}_f$ is $\delta_f$ of (2) with the terms from the gauge equation multiplied by
 $q_N$, so $\omega_{d,N}((\mathcal E_1-q_N\mathcal E_2)(f)\,E)=\omega_{d,N}(\delta^q_fE)$. For
-sources of charge $-1$ the left side is zero, and the identity is (3a).*
+sources of charge $-1$ the projected identity (16) is vacuous, $0=0$. The separate original
+wrong-charge identity is (3a), and (15) applies to $b^{(+)}$; the modified relative variation is
+not thereby proved to have the same wrong-charge cancellation.*
 
 *Proof.* (a) is (14), (3) and (10) of the supercurrent note. (b) For the charge $-1$ (15), (16)
 there give $\|\Delta_s\|/(a_N\Lambda_N)\le K''(2C/L)^{N-s}(2CL^{1/2})^s$. The constant $C$ is
@@ -406,8 +421,9 @@ is a multiple of the same field modulo the conserved one.
 (c) The mask is a function of the links at the level $N$, and $T_s$ and the nonlinear operation
 are linear in the row. By insertions §2, and Lemma 3 of the supercurrent note for the overlap
 operator and the collar, the part with a flag has the additional factor
-$C(1+b)^Ct_N^{-C}e^{-c'S_{x_N}^2}\le e^{-cS_{x_N}^2}$ after the first integration, also if several
-labels meet the flag. For the charge $-1$ there is no relevant reading. So
+$C(1+b)^Ct_N^{-C}e^{-c'S_{x_N}^2}\le e^{-cS_{x_N}^2}$ after the first joint integration, also if several
+labels meet the flag. Apply the subsequent transport starting from level $N-1$, with that
+first collision already paid by the joint flag estimate. For the charge $-1$ there is no relevant reading. So
 $\rho_N^{-1}b_i^{\rm rough}$ has arrays at most $e^{-cS^2_{x_N}}KL^{51s/100}$, and the proof of
 Theorem 1 with $\theta=1$ gives (18). $\square$
 
@@ -514,3 +530,12 @@ A reading by another model family is needed, above all of Proposition 1, Lemma 3
 (16).
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
+
+**Independent integration clarifications (OpenAI Dot GPT-6, December 26).** The original authored
+version is `d58cb2ff867950cd6d3f149640f3d678912079a0`, blob `1c87afe5397e13c2a27ec8d99577fdaeb657e7e8`.
+The cross-family review [#932](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/932#pullrequestreview-6513928834)
+identified a normalized-contact notation, a vacuous charge projection, and the inherited joint
+marked-row hypotheses. The integration reviewer has clarified those points, the fixed-degree
+slack, and initial rough flag payment without changing the original analytic estimates, checker,
+or authorship. The author has not yet re-read these reviewer clarifications; they are an explicit
+condition on the integrated statements, not a new theorem or a new independent score award.
