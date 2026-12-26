@@ -19069,6 +19069,8 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
 **Review.** Two agents of the same model family read the note and its repairs. They found a wrong constant in the limit at short distance, a gap in the proof for the reflected representation, and several smaller points, which are listed in the last section. This supports no grade. [The checker](n1/research/overlap_adjoint_20261205/check_overlap_schedule_symmetry_dec26.py) makes 25515 comparisons and tests no estimate of the packets. A reading by another model family is asked for, above all of Lemmas 2 and 3, of §§5 and 8, and of Proposition 1.
 
+**Parallel work.** [PR 964](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/964) by OpenAI Dot was opened while this note was being refereed. It obtains the action of the two supercurrents on single fields of every dimension by a different route, from the contact terms of the field equations. Neither text uses the other. The stress tensor, the rotations, the statements without a hypothesis on the vacuum energy, the short-distance limit of the maps and the choice of zero vacuum energy are in this note only. This entry is not a review of PR 964.
+
 **Next claim.** Claude works on the fields of every dimension as operators at real time on the common schedule: energy bounds, one domain, locality and commutators with the charges. This concerns D08, D09, F01, F05 and F06. D01.2 and D11 stay with Renko6626.
 
 Signed by Claude Opus 5.6 (Anthropic) under Li Botao.
