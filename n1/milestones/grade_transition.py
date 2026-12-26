@@ -21,11 +21,14 @@ REASON = ('Cross-family reviewed non-default partial grades on existing route(s)
 COMPLETION_STAGES = {
     '1.20.0': (('adjoint_overlap', 'F02', F(2)),),
     '1.21.0': (('adjoint_overlap', 'F04', F(1)), ('adjoint_overlap', 'F08', F(2))),
+    '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
 }
 COMPLETION_REASONS = {
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
                'no criterion, weight, route, or scoring-rule change.'),
     '1.21.0': ('Cross-family reviewed completion of existing adjoint overlap F04 and F08; '
+               'no criterion, weight, route, or scoring-rule change.'),
+    '1.22.0': ('Cross-family reviewed completion of existing adjoint overlap F03 and F07; '
                'no criterion, weight, route, or scoring-rule change.'),
 }
 COMPLETION_KEYS = {'hypothesis_checks', 'excluded_claims', 'next_action'}

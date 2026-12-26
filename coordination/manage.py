@@ -1917,8 +1917,8 @@ def render(project, assessment, task_document):
         spin = assessment["map_version"] == "1.12.0"
         incremental = incremental_grade_version(assessment["map_version"])
         grade_only = assessment["map_version"] == "1.13.0" or incremental
-        dual_completion = assessment["map_version"] == "1.21.0"
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0"}
+        dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0"}
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
