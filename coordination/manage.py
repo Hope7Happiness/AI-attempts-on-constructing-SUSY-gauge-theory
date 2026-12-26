@@ -1917,7 +1917,8 @@ def render(project, assessment, task_document):
         spin = assessment["map_version"] == "1.12.0"
         incremental = incremental_grade_version(assessment["map_version"])
         grade_only = assessment["map_version"] == "1.13.0" or incremental
-        completion = assessment["map_version"] == "1.20.0"
+        dual_completion = assessment["map_version"] == "1.21.0"
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0"}
         physical = grade_only or spin or spectral or ward or products or assessment["map_version"] == "1.8.0"
         while physical and "prior_graded_revision" in revision:
             revision = revision["prior_graded_revision"]
@@ -1932,8 +1933,12 @@ def render(project, assessment, task_document):
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
             if incremental:
-                title = ("**Reviewed completion of the existing F02 gate**" if completion
-                         else "**Reviewed incremental partial-grade reassessment, no new completed gates**")
+                if dual_completion:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completions of the existing " + " and ".join(d["atom"] for d in decisions) + " gates**"
+                else:
+                    title = ("**Reviewed completion of the existing F02 gate**" if completion
+                             else "**Reviewed incremental partial-grade reassessment, no new completed gates**")
                 criteria = incremental_grade_api()["plan_path"](assessment["map_version"]).removeprefix("n1/milestones/")
                 scope = None
             elif grade_only:
@@ -1976,18 +1981,37 @@ def render(project, assessment, task_document):
                     completed_atoms = ", ".join(d["atom"] for d in decisions
                                                 if completion and d["route"] == name and d["status"] == "complete")
                     lines.append("| " + " | ".join([route["title"], *vals, completed_atoms or "None"]) + " |")
-                message = ("F02 is complete; its completed-weight increases by 2 and graded proof credit by 0.5."
-                           if completion else
-                           ("All reviewed decisions remain partial; completed-weight is unchanged." if incremental
-                            else "All six atoms remain partial; completed-weight is unchanged."))
+                if dual_completion:
+                    completed = [d for d in decisions if d["status"] == "complete"]
+                    pieces = []
+                    total_weight = Fraction(0)
+                    total_proof = Fraction(0)
+                    for d in completed:
+                        weight = Fraction(str(d["weight"]))
+                        gain = weight * (Fraction(str(d["grade"])) - Fraction(str(d["prior_grade"])))
+                        pieces.append(f'{d["atom"]}: +{score_text(weight)} completed-weight, +{score_text(gain)} graded proof credit')
+                        total_weight += weight
+                        total_proof += gain
+                    phase = "Proposed completions" if assessment.get("assessment_state") == "proposed" else "Reviewed completions"
+                    message = phase + ": " + "; ".join(pieces) + f". Total: +{score_text(total_weight)} completed-weight and +{score_text(total_proof)} graded proof credit."
+                else:
+                    message = ("F02 is complete; its completed-weight increases by 2 and graded proof credit by 0.5."
+                               if completion else
+                               ("All reviewed decisions remain partial; completed-weight is unchanged." if incremental
+                                else "All six atoms remain partial; completed-weight is unchanged."))
                 lines += ["", message, "",
                           "| Atom | Previous grade | Reviewed grade | Scientific scope review |",
                           "|---|---:|---:|---|"]
                 for decision in decisions:
                     commit, path = decision["scope_review"].split(":",1)
+                    if dual_completion:
+                        prior_label = str(Fraction(str(decision["prior_grade"])))
+                        grade_label = str(Fraction(str(decision["grade"]))) + (" (complete)" if decision["status"] == "complete" else "")
+                    else:
+                        prior_label = "3/4" if completion else "1/2"
+                        grade_label = "1 (complete)" if completion else "3/4"
                     lines.append("| {} | {} | {} | {} |".format(
-                        decision["atom"], "3/4" if completion else "1/2",
-                        "1 (complete)" if completion else "3/4",
+                        decision["atom"], prior_label, grade_label,
                         file_link(project,path,commit,"Cross-family review")))
                 lines += ["", ("The previous " + predecessor + " assessment, proof decisions and review history stay frozen."
                                 if incremental else "The previous 1.12.0 spin, proof decisions and review history stay frozen."), ""]

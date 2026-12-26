@@ -19,6 +19,8 @@ REASON = ("Cross-family reviewed non-default partial grades on existing route(s)
           "no criterion, status, weight, or completed-weight change.")
 COMPLETION_REASON = ("Cross-family reviewed completion of existing adjoint overlap F02; "
                      "no criterion, weight, route, or scoring-rule change.")
+COMPLETION_121_REASON = ("Cross-family reviewed completion of existing adjoint overlap F04 and F08; "
+                         "no criterion, weight, route, or scoring-rule change.")
 ACTIVE_ROUTES = ("wilson_majorana", "adjoint_overlap")
 PLAN_PREFIX = "n1/milestones/grade_transitions/"
 # The first generic step is anchored to the actually published map, not any
@@ -110,11 +112,18 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
-    completion = version == "1.20.0"
-    if completion:
+    completion = version in {"1.20.0", "1.21.0"}
+    completion121 = version == "1.21.0"
+    if version == "1.20.0":
         require(len(plan["decisions"]) == 1 and plan["decisions"][0]["atom"] == "F02"
                 and plan["decisions"][0]["route"] == "adjoint_overlap",
                 "1.20 authorized completion singleton changed")
+    if completion121:
+        require([(d["atom"], d["route"], F(d["weight"])) for d in plan["decisions"]]
+                == [("F04", "adjoint_overlap", F(1)), ("F08", "adjoint_overlap", F(2))],
+                "1.21 ordered F04/F08 completion decision set changed")
+    completion_weights = ({"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
+    completed_count = 2 if completion121 else 1
     if version == "1.14.0":
         require(all(plan["archive"].get(p) == h for p, h in BASELINE_113.items()),
                 "incremental grade anchor differs from published 1.13")
@@ -197,6 +206,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     gains = {r: F(0) for r in route_ids}
     completion_gains = {r: F(0) for r in route_ids}
     used = set()
+    completion_scope_ids, completion_receipt_ids = set(), set()
     require(isinstance(plan["decisions"], list) and plan["decisions"], "empty incremental grade decisions")
     for row in plan["decisions"]:
         decision_fields = {"atom", "route", "weight", "prior_grade", "grade", "status", "grade_basis",
@@ -213,19 +223,20 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         leaf, weight = leaves[atom]
         st = leaf["routes"][route]
         if completion:
-            require(atom == "F02" and route == "adjoint_overlap" and weight == F(row["weight"]) == 2
+            require(atom in completion_weights and route == "adjoint_overlap"
+                    and weight == F(row["weight"]) == completion_weights[atom]
                     and st["status"] == "partial" and row["status"] == "complete"
                     and F(row["prior_grade"]) == F(3,4) and F(st["grade"]) == F(3,4)
                     and F(row["grade"]) == 1
                     and all(k in st for k in ("grade", "grade_basis", "grade_review"))
                     and st["grade_review"]["evidence"]
                     and "completion_status_review" not in st,
-                    "1.20 must complete only the original F02 3/4 state")
+                    version + " must complete only the authorized original 3/4 state")
             require(all(isinstance(row[k], list) and row[k]
                         and all(isinstance(x, str) and x.strip() for x in row[k])
                         for k in ("hypothesis_checks", "excluded_claims"))
                     and isinstance(row["next_action"], str) and row["next_action"].strip(),
-                    "1.20 completion missing exact scoped hypotheses, exclusions or next action")
+                    version + " completion missing exact scoped hypotheses, exclusions or next action")
         else:
             require(weight == F(row["weight"]) and row["status"] == st["status"] == "partial"
                     and F(row["prior_grade"]) == F(1,2) and F(row["grade"]) == F(3,4)
@@ -254,11 +265,16 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                     and receipt["commit"] == scope_source["commit"]
                     and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
                         + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
-                    "1.20 needs a new exact cross-family completion scope receipt")
+                    version + " needs a new exact cross-family completion scope receipt")
+            if completion121:
+                require(ids[row["review"]] not in completion_scope_ids and receipt["id"] not in completion_receipt_ids,
+                        "1.21 requires independent distinct scope sources and review receipt IDs")
+                completion_scope_ids.add(ids[row["review"]])
+                completion_receipt_ids.add(receipt["id"])
             require(any(ids[p] not in frozen_ids for p in row["proofs"])
                     and isinstance(row["review_sections"], str) and row["review_sections"].strip()
                     and all(isinstance(v,str) and v.strip() for v in row["proof_sections"].values()),
-                    "1.20 completion requires new direct proof with exact sections")
+                    version + " completion requires new direct proof with exact sections")
         used.update((row["review"], *row["proofs"]))
         scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
                          scope="Independent cross-family grade scope review for " + atom)
@@ -288,7 +304,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                              status="partial", prior_status="partial"))
         gains[route] += weight/4
     if completion:
-        require(used == set(ids), "1.20 has unused completion sources")
+        require(used == set(ids), version + " has unused completion sources")
 
     rev = dict(from_map_version=plan["predecessor"], to_map_version=version, kind="graded_scope_reassessment",
                date=plan["date"], timezone=plan["timezone"], human_operator=plan["human_operator"],
@@ -300,7 +316,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                criteria_and_decisions_blob=blob(raw_plan),
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
-               accounting_change_reason=(COMPLETION_REASON if completion else REASON),
+               accounting_change_reason=(COMPLETION_121_REASON if completion121 else
+                                         COMPLETION_REASON if completion else REASON),
                prior_graded_revision=before["scoring_revision"],
                arithmetic_receipt=ids[plan["decisions"][0]["review"]], proof_decisions=rows)
     verified = None
@@ -314,13 +331,14 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     actual = api["grade_totals"](live)
     if completion:
         status_expected = copy.deepcopy(prior["statuses"])
-        status_expected["adjoint_overlap"]["partial"] -= 1
-        status_expected["adjoint_overlap"]["complete"] += 1
-        require(actual["explicit"] == prior["explicit"] - 1
+        status_expected["adjoint_overlap"]["partial"] -= completed_count
+        status_expected["adjoint_overlap"]["complete"] += completed_count
+        require(actual["explicit"] == prior["explicit"] - completed_count
                 and same(actual["statuses"], status_expected)
                 and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
-                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":74,"3/4":21,"1/2":8,"1/4":0},
-                "1.20 invalid completion frontier or count")
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":76 if completion121 else 74,
+                    "3/4":19 if completion121 else 21,"1/2":8,"1/4":0},
+                version + " invalid completion frontier or count")
     else:
         require(actual["explicit"] == prior["explicit"] + len(rows)
                 and same(actual["statuses"], prior["statuses"]) and same(actual["complete"], prior["complete"]),
@@ -345,17 +363,25 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["complete"]["adjoint_overlap"] == F(297,5),
                 "incorrect authorized 1.14 E14.2 arithmetic")
 
-    if completion:
+    if version == "1.20.0":
         require(gains["adjoint_overlap"] == F(1,2) and actual["scores"]["adjoint_overlap"] == F(175,2)
                 and actual["complete"]["adjoint_overlap"] == F(307,5)
                 and actual["explicit"] == 21
                 and actual["coverage"] == actual["main_coverage"] == F(175,2),
                 "1.20 incorrect authorized F02 arithmetic")
+    if completion121:
+        require(gains["adjoint_overlap"] == F(3,4) and completion_gains["adjoint_overlap"] == F(3)
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(353,4)
+                and actual["complete"]["adjoint_overlap"] == F(322,5) and actual["explicit"] == 19
+                and actual["coverage"] == actual["main_coverage"] == F(353,4)
+                and actual["categories"]["F"]["adjoint_overlap"] == F(25,2)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "1.21 incorrect authorized F04/F08 arithmetic")
     expected = copy.deepcopy(old)
     if completion:
         for counts_key in ("status_counts", "atomic_status_counts"):
-            expected[counts_key]["adjoint_overlap"]["partial"] -= 1
-            expected[counts_key]["adjoint_overlap"]["complete"] += 1
+            expected[counts_key]["adjoint_overlap"]["partial"] -= completed_count
+            expected[counts_key]["adjoint_overlap"]["complete"] += completed_count
     expected.update(map_version=version, assessment_date=rev["date"],
                     assessment_state=assessment["assessment_state"], scoring_revision=rev,
                     route_scores=actual["scores"], main_only_route_scores=actual["main"],
