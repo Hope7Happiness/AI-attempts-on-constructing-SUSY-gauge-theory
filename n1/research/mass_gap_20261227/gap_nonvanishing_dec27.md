@@ -4,7 +4,7 @@
 overlap-adjoint-20261205. Li Botao, operator. OpenAI Codex GPT-6.
 Input main **6014833c8c867d2ed4291d3f3c4c06a9a8e8d0c1**.
 Use [Functional](gap_periodic_functional_dec27.md) at
-**ae8d572368fd1859ecc2c08de3085cf0e5478498**,
+**6b379569e2c298e522ac14ab311f9d38655e6d35**,
 [Pair](gap_twisted_pair_dec27.md) and [Band](gap_twisted_band_dec27.md).
 This is a written implication under the cited construction results
 and their November hypotheses. It goes beyond D08, D09 and F05 and
