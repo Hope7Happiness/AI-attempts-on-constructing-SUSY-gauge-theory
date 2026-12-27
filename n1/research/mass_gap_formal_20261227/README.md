@@ -710,7 +710,7 @@ control both tails, then send the first moments to zero at each site.
 probability kernels of shrinking radii. Their compressed products
 converge in operator norm to $U$ at each fixed cutoff and unit system.
 The common smooth domain, strong resolutions, time group data and
-spacelike form of locality are inputs. Section 2.16 fixes a sector. H1 still
+spacelike form of locality are inputs. Section 2.17 fixes a sector. H1 still
 requires these products to be realized in it.
 
 ### 2.11. Boosts and the zero-transfer term
@@ -817,7 +817,7 @@ $$
 $$
 The spectral realizations, covariance, energy domain, local density
 and vacuum hypotheses enter explicitly. H1 must realize them together
-on the sector of §2.16. The strict timelike estimate belongs to C5.
+on the sector of §2.17. The strict timelike estimate belongs to C5.
 
 ### 2.12. Timelike vectors created from the vacuum
 
@@ -911,7 +911,7 @@ $$
 over the fixed angular subdivision and spin expansion. There is no
 uniform strict rate here as $s$ tends to zero. The common realization
 of the domains, joint spectral calculus and covariant field orbits
-on the sector of §2.16 belongs to H1.
+on the sector of §2.17 belongs to H1.
 
 ### 2.13. Displacement integral and endpoints
 
@@ -1003,7 +1003,7 @@ a uniform even boost family with fixed-separation timelike inputs,
 and a uniform odd boost frame at the terminal energy. The unit
 identity supplies the same primitive and the high point derivatives.
 Deriving these data simultaneously for all samples and tests from
-the continuum hypotheses on the sector of §2.16 belongs to H1.
+the continuum hypotheses on the sector of §2.17 belongs to H1.
 
 ### 2.14. Two real circles through both poles
 
@@ -1137,7 +1137,71 @@ timelike projection. This uses the same compression and translations
 for both chiralities, including the two families of circle inputs.
 The null part of the vacuum vector requires a separate argument.
 
-### 2.16. Common domain and translation spectrum
+### 2.16. The null cone and the innermost transfer
+
+Input **8050f2740bc2237c508c00f275188c3d2c42de19**,
+proof **ec101b730e82ddf05a762b4f4280586d24b979c0**.
+[Distinct internal AI review](formal_cone_review_dec27.md), D2.
+Xu Appendix D.1, lines 1920–1942.
+
+Let $s(k,v)$ be the squared axial spectral amplitude at momentum $k$
+on a pair $v$ of Weyl test spinors. With a common sigma-finite
+control measure $\mu$, covariance gives
+$$
+ s(k,v)\,d\mu(k)=s(gk,gv)\,d((g^{-1})_*\mu)(k).
+$$
+[Cross multiplication](XuGap/ConeDensity.lean) for tests $v,w$,
+[Fubini](XuGap/ConeOrbit.lean) and a countable dense family give,
+for almost every $k$ with nonzero form and almost every $g$,
+$s(gk,gv)=c_gs(k,v)$ for all $v$, with $c_g>0$.
+At such a $k$, take any $h$ fixing $k$. Right translation preserves
+Haar null sets. Choose $g$ for which both $g$ and $gh$ work. Then
+[for every stabilizer element](XuGap/ConeStabilizer.lean)
+$$
+ c_gs(k,hv)=s(gk,g(hv))=c_{gh}s(k,v).
+$$
+
+For the Pauli matrix $K$ of $k$ and dotted spinor $w$, put
+$n=(-(Kw)_1,(Kw)_0)^t$ and $Au=(u^tKw)n$.
+[At $\det K=0$](XuGap/ConeSymbol.lean),
+$A^2=A^tK=K\bar A=0$. Hence $1+tA$ stabilizes $k$.
+For the bilinear axial amplitude $J$, a nonunit factor forces $J=0$
+by applying the identity first to $(Au,\bar A z)$, then to
+$(Au,z),(u,\bar A z),(u,z)$. At unit factor, use
+$\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ with the two signs of each
+shear. [The two parameters](XuGap/ConeShear.lean) $t=1,i$ give
+$$
+ J(Au,z)+J(u,\bar A z)=0,\qquad
+ iJ(Au,z)-iJ(u,\bar A z)=0.
+$$
+[Both axial curls vanish](XuGap/ConeDerivative.lean), including
+at $k=0$ by the derivative symbol. The two graded variations commute
+with the timelike projection on vacuum vectors by
+[ConeCharges](XuGap/ConeCharges.lean). The two cubics of §2.15
+therefore [remove the null contribution](XuGap/ConeTensor.lean)
+of every Cartesian component.
+
+For each fixed $0<E\le1/8$ let $U_n$ be the inner cutoff at transfer
+$4^{-n}E$, with $U_0=P_ED_IP_E$. Every component is a sum of
+derivatives, so [the final cutoff tends to zero](XuGap/ConeLow.lean).
+Thus
+$$
+ \|U_n-U_{n+1}\|\le CE^5\,8^{-n},\qquad
+ \|U_n\|\le \tfrac87 CE^5\,8^{-n}.
+$$
+Apply the timelike limit to the finitely many differences up to $n$
+and then send $n$ to infinity. [TensorMotion.strict_vacuum](XuGap/ConeStrict.lean)
+gives
+$$
+ B(E)\le\tfrac87 CE^5,\qquad
+ \lim_{E\downarrow0}\frac{\|P_ED_I\Omega\|}{E^5}=0 .
+$$
+Common spectral amplitudes, spin covariance, band actions and the
+input realization of §2.15 remain necessary for composition. The
+operator limit with the same denominator needs the local estimates
+of D3–D6.
+
+### 2.17. Common domain and translation spectrum
 
 Proof **7c5c309c8330a523a8d706a79c22038df7f11f14**.
 [Independent internal AI review of A1 and A2](formal_sector_review_dec27.md).
@@ -1171,7 +1235,7 @@ continuum inputs. [LorentzSupport](XuGap/LorentzSupport.lean) passes
 covariance to the support of the joint spectrum, including longitudinal
 boosts in each spatial direction.
 
-### 2.17. Uniform measurements in a small cone
+### 2.18. Uniform measurements in a small cone
 
 Proof **3e2786751009bf13db031b11244bafebdc71ca85**.
 [Independent internal AI review of D3](formal_measurement_review_dec27.md).
@@ -1207,7 +1271,7 @@ compressed norm. Real and imaginary parts give the assertion for
 all even contractions. At $r=\eta/E$ this gives the uniform bound
 $C\eta$ used in separation.
 
-### 2.18. Short time supports and local columns
+### 2.19. Short time supports and local columns
 
 Proof **efa1d469ebb69fd4d4ea313bcf502d9f72848c79**.
 [Independent internal AI review of D4](formal_short_review_dec27.md).
@@ -1233,7 +1297,7 @@ vacuum convergence and a summable bound for the high tail.
 [ShortLift](XuGap/ShortLift.lean) retains the conjugate coefficients
 in the adjoint vacuum vector.
 
-### 2.19. Bounded local approximation and separation
+### 2.20. Bounded local approximation and separation
 
 Proof **e5fc3d90e6f95f2fbc65f64f129e8c3c4237de13**.
 [Independent internal AI review of D5](formal_graph_review_dec27.md).
@@ -1262,7 +1326,7 @@ tolerances using a fixed upper bound for $\|B\|$. Only after this
 choice is the threshold on the adjoint vacuum vector used. This
 order gives a norm estimate on the whole band.
 
-### 2.20. Strict smallness on the physical band
+### 2.21. Strict smallness on the physical band
 
 Proof **e433e8af8b890734f8ac935676243e96e567a898**.
 [Independent internal AI review of D6](formal_lift_review_dec27.md).
@@ -1296,7 +1360,7 @@ scale. Common bounds on those columns are proved in the lift.
 The reviewed D6 implication leaves the realization of these
 identities on the sector to the composition step.
 
-### 2.21. A fixed profile for the translation charge
+### 2.22. A fixed profile for the translation charge
 
 Proof **95ced22d810684b69e3d963e4dc45e0f7cf09779**.
 [Independent internal AI review of E1](formal_hook_review_dec27.md).
